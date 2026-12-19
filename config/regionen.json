@@ -1,0 +1,12 @@
+{
+  "_info": "Regionen, die im Voraus gerechnet werden. bbox = [S, W, N, E]. Linien werden auf die bbox zugeschnitten und enden an der letzten Haltestelle innerhalb. topo_d = maximale Distanz in Metern, bis zu der parallele Abschnitte zusammengelegt werden. loom_methode: comb-no-ilp (ohne Solver, Standard) oder comb (mit ILP-Solver CBC, exakter bei schwierigen Knoten).",
+  "regionen": [
+    {
+      "id": "bern",
+      "name": "Bern",
+      "bbox": [46.85, 7.30, 47.05, 7.62],
+      "modes": "train,metro,tram,bus,ferry",
+      "topo_d": 30
+    }
+  ]
+}

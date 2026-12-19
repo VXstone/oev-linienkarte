@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ÖV-Linienkarte</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1d1b;--mute:#6b6b66;--line:#e4e2dc;--acc:#c60018}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{font:15px/1.4 "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:#fff;display:grid;grid-template-columns:340px 1fr;height:100vh}
+@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:50vh 1fr}#side{order:2}}
+#side{overflow:auto;border-right:1px solid var(--line)}
+header{padding:14px 16px 10px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:2}
+h1{font-size:22px;line-height:1.1;margin:0 0 6px}
+#status{font-size:13px;color:var(--mute);min-height:18px}
+#status.err{color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
+button,select,input[type=search]{font:inherit;font-size:13px;border:1px solid var(--line);background:#fafaf8;border-radius:6px;padding:5px 9px}
+button{cursor:pointer}button:hover{background:#f0efea}
+input[type=search]{flex:1 1 140px;background:#fff;font-size:14px}
+label.opt{font-size:13px;display:inline-flex;gap:6px;align-items:center}
+input[type=range]{width:110px}
+:focus-visible{outline:2px solid #0080c8;outline-offset:1px}
+details.mode{border-bottom:1px solid var(--line)}
+details.mode>summary{list-style:none;cursor:pointer;padding:10px 16px;display:flex;gap:8px;align-items:center;font-weight:700}
+details.mode>summary::-webkit-details-marker{display:none}
+summary small{font-weight:400;color:var(--mute);margin-left:auto}
+.net{padding:4px 16px 10px}
+.nh{display:flex;gap:7px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:13px;font-weight:600;margin:6px 0 5px}
+.nh label{display:inline-flex;gap:6px;align-items:center}.nh small{color:var(--mute);font-weight:400}
+.nb{display:inline-flex;gap:3px}
+.mini{font-size:12px;padding:2px 7px;border-radius:5px;line-height:1.3}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chip{min-width:32px;height:24px;padding:0 6px;border:0;border-radius:4px;color:#fff;font-weight:700;font-size:12.5px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.chip.light{color:#1d1d1b;box-shadow:inset 0 0 0 1px #0002}
+.chip.unk{background-image:repeating-linear-gradient(135deg,#0000 0 4px,#fff4 4px 7px)}
+.chip.off{opacity:.2}
+input[type=checkbox]{width:17px;height:17px;margin:0}
+#map{height:100%;background:#f4f3ef}
+footer{padding:12px 16px;font-size:12px;color:var(--mute)}
+.leaflet-tooltip{font:13px "Source Sans 3",sans-serif}
+</style>
+</head>
+<body>
+<aside id="side">
+  <header>
+    <h1>ÖV-Linienkarte</h1>
+    <div id="status">Lade Liniengraph …</div>
+    <div class="row">
+      <select id="region" aria-label="Region"></select>
+      <label class="opt">Datei <input type="file" id="file" accept=".json" multiple></label>
+    </div>
+    <div class="row">
+      <label class="opt">Linienbreite <input type="range" id="w" min="2" max="8" step="0.5" value="4"></label>
+      <label class="opt">Abstand <input type="range" id="gap" min="0" max="4" step="0.5" value="1"></label>
+    </div>
+    <div class="row">
+      <select id="base" aria-label="Hintergrundkarte">
+        <option value="gray">Hintergrund grau</option>
+        <option value="ch">Landeskarte CH grau</option>
+        <option value="osm">OSM Standard</option>
+        <option value="none">Kein Hintergrund</option>
+      </select>
+      <input type="search" id="filt" placeholder="Linien filtern">
+    </div>
+  </header>
+  <div id="groups"></div>
+  <footer>Reihenfolge der Linien: LOOM (Uni Freiburg), berechnet im Voraus. Ausgeblendete Linien werden aus jedem Bündel entfernt und die übrigen zusammengeschoben – dabei entstehen keine neuen Kreuzungen. Daten © OpenStreetMap-Mitwirkende.</footer>
+</aside>
+<div id="map"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const status=$("status");
+if(typeof L==="undefined"){status.textContent="Leaflet konnte nicht geladen werden.";return}
+
+// Regionen: Dateien liegen neben der Seite unter data/<region>/, Liste in data/index.json
+let REGIONS=[{id:"bern",name:"Bern",center:[46.948,7.44],zoom:14}];
+function fillRegions(){$("region").innerHTML=REGIONS.map(r=>`<option value="${esc(r.id)}">${esc(r.name)}${r.stand?" · Stand "+esc(r.stand):""}</option>`).join("")}
+
+const MODES=[{id:"train",name:"Zug / S-Bahn",w:1.15},{id:"metro",name:"U-Bahn / Stadtbahn",w:1.1},{id:"tram",name:"Tram",w:1},{id:"bus",name:"Bus / Trolleybus",w:.8},{id:"ferry",name:"Schiff / Fähre",w:.8}];
+const MW=Object.fromEntries(MODES.map(m=>[m.id,m.w]));
+
+const map=L.map("map",{zoomSnap:.5}).setView([46.948,7.44],13);
+const osmA='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+const bases={
+  gray:L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxNativeZoom:16,maxZoom:19,attribution:"© Esri · "+osmA}),
+  ch:L.tileLayer("https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-grau/default/current/3857/{z}/{x}/{y}.jpeg",{maxNativeZoom:18,maxZoom:19,attribution:"© swisstopo · "+osmA}),
+  osm:L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:osmA})
+};
+let base=null;function setBase(k){if(base)map.removeLayer(base);base=bases[k]||null;if(base){base.setOpacity(.55);base.addTo(map)}}
+setBase("gray");$("base").onchange=e=>setBase(e.target.value);
+const R=L.canvas({padding:.4,tolerance:4});
+
+// ---------- Daten ----------
+let edges=[],nodes=new Map(),lines={};   // edges: {id,from,to,ll:[[lat,lon]],order:[lineId]}
+const off=new Set(),modeOff=new Set(),netOff=new Set();
+let F="";
+function ingest(graph,meta){
+  edges=[];nodes=new Map();lines=meta||{};
+  for(const f of graph.features||[]){
+    const p=f.properties||{},g=f.geometry;if(!g)continue;
+    if(g.type==="Point"){nodes.set(p.id,[g.coordinates[1],g.coordinates[0]]);continue}
+    if(g.type!=="LineString"||!p.lines||!p.lines.length)continue;
+    const order=[];
+    for(const ln of p.lines){
+      order.push(ln.id);
+      if(!lines[ln.id])lines[ln.id]={id:ln.id,label:ln.label,color:ln.color,mode:"bus",betreiber:"?",namen:[],farbquelle:"LOOM"};
+    }
+    edges.push({id:p.id,from:p.from,to:p.to,ll:g.coordinates.map(c=>[c[1],c[0]]),order});
+  }
+  for(const l of Object.values(lines)){l.css="#"+String(l.color||"8f8f8a").replace(/^#/,"")}
+  render();draw();
+  const b=L.latLngBounds([]);for(const e of edges)for(const p of e.ll)b.extend(p);
+  if(b.isValid())map.fitBounds(b,{maxZoom:15});
+  status.className="";status.textContent=`${Object.keys(lines).length} Linien · ${edges.length} Abschnitte`;
+}
+const visible=id=>{const l=lines[id];return l&&!modeOff.has(l.mode)&&!netOff.has(l.mode+"|"+l.betreiber)&&!off.has(id)&&matchF(l)};
+const matchF=l=>!F||(l.label+" "+l.betreiber+" "+(l.namen||[]).join(" ")).toLowerCase().includes(F);
+
+// ---------- Versatz ----------
+// Pixel-Versatz einer Polylinie (Normale je Segment, an Ecken gemittelt).
+// Nach LOOM (transitmap SvgRenderer): Position 0 liegt in Richtung from->to ganz rechts.
+function offsetPx(pts,d){
+  const n=pts.length,out=[];
+  const nrm=[];
+  for(let i=0;i<n-1;i++){const dx=pts[i+1].x-pts[i].x,dy=pts[i+1].y-pts[i].y,len=Math.hypot(dx,dy)||1;nrm.push([-dy/len,dx/len])}
+  for(let i=0;i<n;i++){
+    const a=nrm[Math.max(0,i-1)],b=nrm[Math.min(nrm.length-1,i)];
+    let mx=a[0]+b[0],my=a[1]+b[1];const ml=Math.hypot(mx,my)||1;mx/=ml;my/=ml;
+    const cos=mx*b[0]+my*b[1],k=Math.min(3,1/Math.max(cos,.33));
+    out.push(L.point(pts[i].x+mx*d*k,pts[i].y+my*d*k));
+  }
+  return out;
+}
+let drawn=[];
+function draw(){
+  for(const l of drawn)map.removeLayer(l);drawn=[];
+  const z=map.getZoom(),wBase=+$("w").value*Math.min(1,Math.max(.45,(z-10)/5)),gap=+$("gap").value;
+  const ends=new Map(); // node -> line -> [{pt(latlng), e}]
+  for(const e of edges){
+    const vis=e.order.filter(visible);if(!vis.length)continue;
+    const pts=e.ll.map(p=>map.latLngToLayerPoint(p));
+    const ws=vis.map(id=>wBase*(MW[lines[id].mode]||1));
+    const total=ws.reduce((s,w)=>s+w,0)+gap*(vis.length-1);
+    let acc=0;
+    vis.forEach((id,i)=>{
+      const w=ws[i];
+      // Bildschirm-y zeigt nach unten: die Normale (-dy,dx) zeigt nach rechts der Richtung from->to.
+      // Position 0 liegt ganz rechts (wie LOOM), die folgenden nach links.
+      const d=total/2-acc-w/2;
+      acc+=w+gap;
+      const op=offsetPx(pts,d).map(p=>map.layerPointToLatLng(p));
+      const l=lines[id];
+      const pl=L.polyline(op,{renderer:R,color:l.css,weight:w,opacity:.95,lineCap:"butt",lineJoin:"round"});
+      pl.bindTooltip(()=>`<b>${esc(l.label)}</b> · ${esc(l.betreiber)}<br>${(l.namen||[]).slice(0,2).map(esc).join("<br>")}`,{sticky:true});
+      pl.addTo(map);drawn.push(pl);
+      for(const [nid,ll] of [[e.from,op[0]],[e.to,op[op.length-1]]]){
+        if(!ends.has(nid))ends.set(nid,new Map());const m=ends.get(nid);
+        if(!m.has(id))m.set(id,[]);m.get(id).push(ll);
+      }
+    });
+  }
+  // Knoten: gleiche Linie zwischen zwei Abschnitten verbinden (sonst kleine Sprünge)
+  for(const m of ends.values()) for(const [id,arr] of m){
+    if(arr.length!==2)continue;const l=lines[id];
+    const pl=L.polyline(arr,{renderer:R,color:l.css,weight:wBase*(MW[l.mode]||1),opacity:.95,lineCap:"round",interactive:false});
+    pl.addTo(map);drawn.push(pl);
+  }
+}
+map.on("zoomend",draw);
+["w","gap"].forEach(k=>$(k).addEventListener("input",draw));
+
+// ---------- Liste ----------
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const light=c=>{const v=[1,3,5].map(i=>parseInt(c.substr(i,2),16));return v[0]*.299+v[1]*.587+v[2]*.114>170};
+const num=s=>{const m=String(s).match(/\d+/);return m?+m[0]:1e9};
+function render(){
+  const by={};for(const l of Object.values(lines)){if(!matchF(l))continue;((by[l.mode]??={})[l.betreiber]??=[]).push(l)}
+  $("groups").innerHTML=MODES.filter(m=>by[m.id]).map(m=>{
+    const nets=Object.entries(by[m.id]).sort((a,b)=>b[1].length-a[1].length);
+    return `<details class="mode" open><summary><input type="checkbox" data-mode="${m.id}"${modeOff.has(m.id)?"":" checked"}>${esc(m.name)}<small>${nets.reduce((s,n)=>s+n[1].length,0)} Linien</small></summary>${
+      nets.map(([n,ls])=>{ls.sort((a,b)=>num(a.label)-num(b.label)||String(a.label).localeCompare(b.label));const nk=m.id+"|"+n;
+      return `<div class="net"><div class="nh"><label><input type="checkbox" data-net="${esc(nk)}"${netOff.has(nk)?"":" checked"}> ${esc(n)} <small>(${ls.length})</small></label><span class="nb"><button class="mini" data-all="${esc(nk)}">alle</button><button class="mini" data-none="${esc(nk)}">keine</button></span></div><div class="chips">${
+      ls.map(l=>`<button class="chip${light(l.css)?" light":""}${l.farbquelle==="unbekannt"?" unk":""}${off.has(l.id)?" off":""}" style="background-color:${esc(l.css)}" data-k="${esc(l.id)}" title="${esc((l.namen||[])[0]||l.label)}">${esc(l.label)}</button>`).join("")}</div></div>`}).join("")}</details>`}).join("");
+}
+const inNet=nk=>Object.values(lines).filter(l=>l.mode+"|"+l.betreiber===nk);
+$("groups").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+  if(d.all){netOff.delete(d.all);inNet(d.all).forEach(l=>off.delete(l.id))}
+  else if(d.none){inNet(d.none).forEach(l=>off.add(l.id))}
+  else if(d.k){off.has(d.k)?off.delete(d.k):off.add(d.k)}
+  else return;
+  render();draw();
+});
+$("groups").addEventListener("change",e=>{const t=e.target;if(t.dataset.mode)t.checked?modeOff.delete(t.dataset.mode):modeOff.add(t.dataset.mode);else if(t.dataset.net)t.checked?netOff.delete(t.dataset.net):netOff.add(t.dataset.net);draw()});
+$("filt").addEventListener("input",e=>{F=e.target.value.trim().toLowerCase();render();draw()});
+
+// ---------- Laden ----------
+async function loadRegion(id){
+  status.className="";status.textContent="Lade "+id+" …";
+  try{
+    const [g,m]=await Promise.all([fetch(`data/${id}/loom.json`).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}),fetch(`data/${id}/lines.json`).then(r=>r.ok?r.json():{}).catch(()=>({}))]);
+    ingest(g,m);
+  }catch(err){status.className="err";status.textContent="Region nicht geladen ("+err.message+"). Lokal geöffnet? Dann loom.json und lines.json über «Datei» wählen."}
+}
+$("region").onchange=e=>{history.replaceState(null,"","#region="+e.target.value);loadRegion(e.target.value)};
+$("file").addEventListener("change",async e=>{
+  let g=null,m={};
+  for(const f of e.target.files){const d=JSON.parse(await f.text());if(d.type==="FeatureCollection")g=d;else m=d}
+  if(g)ingest(g,m);else{status.className="err";status.textContent="Keine loom.json (FeatureCollection) dabei."}
+});
+(async()=>{
+  try{const r=await fetch("data/index.json");if(r.ok){const d=await r.json();if(d.regionen&&d.regionen.length)REGIONS=d.regionen}}catch(e){}
+  fillRegions();
+  const want=(location.hash.match(/region=([\w-]+)/)||[])[1];
+  const first=REGIONS.find(r=>r.id===want)||REGIONS[0];
+  $("region").value=first.id;loadRegion(first.id);
+})();
+})();
+</script>
+</body>
+</html>

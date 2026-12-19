@@ -1,0 +1,98 @@
+# ÖV-Linienkarte
+
+Interaktive Karte des öffentlichen Verkehrs: Bus-, Tram- und Bahnlinien lassen sich
+einzeln ein- und ausblenden, erscheinen in ihren Linienfarben und liegen auf
+gemeinsamen Strecken **nebeneinander** in einer Reihenfolge mit möglichst wenigen
+Kreuzungen (LOOM-Verfahren).
+
+## So funktioniert es
+
+```
+OSM-Auszug (.osm.pbf, Geofabrik)
+   │  pipeline/build_network.py   TransitForge: saubere Linienverläufe + Haltestellen
+   ▼
+network.pkl
+   │  pipeline/tf2loom.py         je Region zuschneiden, an Haltestellen zerlegen, Farben
+   ▼
+graph.json (LOOM-Liniengraph)
+   │  topo                        überlappende Abschnitte zu einem Graphen zusammenlegen
+   │  loom                        Reihenfolge der Linien je Abschnitt optimieren
+   ▼
+web/data/<region>/loom.json + lines.json
+   │
+   ▼
+web/linienkarte.html              zeichnet versetzt, Ein-/Ausblenden im Browser
+```
+
+Ausblenden braucht keine neue Berechnung: Lässt man aus einer guten Reihenfolge
+Linien weg, entstehen unter den übrigen keine neuen Kreuzungen. Die Karte schiebt
+die sichtbaren Linien je Abschnitt einfach zusammen.
+
+## Ordner
+
+| Pfad | Inhalt |
+|---|---|
+| `pipeline/build_network.py` | TransitForge-Aufruf, mit Korrektur für den ersten Weg einer Linie (siehe Bekannte Probleme) |
+| `pipeline/tf2loom.py` | Umwandlung TransitForge → LOOM-Format, Farben aus `config/farben.json` und OSM-Tag `colour` |
+| `pipeline/run_regions.py` | rechnet alle Regionen aus `config/regionen.json`, schreibt `web/data/` |
+| `config/regionen.json` | Regionen (bbox, Verkehrsmittel, Parameter) |
+| `config/farben.json` | feste Linienfarben aus offiziellen Plänen (Bern: Libero/Bernmobil, S-Bahn Bern) |
+| `web/linienkarte.html` | Karte mit LOOM-Reihenfolge (lädt `web/data/`) |
+| `web/live-welt.html` | Karte weltweit, lädt live über Overpass (ohne Versatz) |
+| `web/live-bern.html` | erste Bern-Version, lädt live über Overpass (ohne Versatz) |
+| `.github/workflows/regionen-rechnen.yml` | rechnet wöchentlich oder auf Knopfdruck und checkt `web/data/` ein |
+| `docs/plan.md` | Projektplan und offene Punkte |
+| `test/` | synthetisches Testnetz und Prüfskript |
+
+## Rechnen
+
+**Auf GitHub:** Reiter *Actions* → *Regionen rechnen* → *Run workflow*. Optional
+nur bestimmte Regionen angeben (z. B. `bern`). Läuft zusätzlich jeden Montag.
+
+**Lokal** (Linux/macOS, Python 3.13, [uv](https://docs.astral.sh/uv/), cmake, g++):
+
+```bash
+# einmalig
+git clone --recurse-submodules https://github.com/ad-freiburg/loom.git tools/loom
+cmake -S tools/loom -B tools/loom/build -DCMAKE_BUILD_TYPE=Release
+make -C tools/loom/build -j4 topo loom transitmap
+git clone https://github.com/EPFL-LASUR/transitforge.git tools/transitforge
+(cd tools/transitforge && uv sync --frozen)
+
+# Daten
+curl -L -o data/raw/switzerland.osm.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
+
+# rechnen
+uv run --project tools/transitforge python pipeline/build_network.py data/raw/switzerland.osm.pbf data/work/network.pkl
+uv run --project tools/transitforge python pipeline/run_regions.py --network data/work/network.pkl \
+    --pbf data/raw/switzerland.osm.pbf --loom-bin tools/loom/build --only bern
+```
+
+**Test ohne echte Daten:** `bash test/run_test.sh` baut ein kleines synthetisches
+Netz und prüft die ganze Kette.
+
+## Karte ansehen
+
+`web/` als statische Seite ausliefern (GitHub Pages oder eckenstein.net). Lokal:
+`python -m http.server -d web` und dann <http://localhost:8000/linienkarte.html>.
+Direkt per Doppelklick geöffnet kann der Browser `data/` nicht laden; dann
+`loom.json` und `lines.json` über «Datei» wählen.
+
+## Bekannte Probleme
+
+- **TransitForge 0.2.0 – erster Weg:** Die Ausrichtung des ersten Wegs einer Linie wird
+  nicht geprüft. Ist er in OSM gegen die Fahrtrichtung gezeichnet, löscht die
+  Schlaufen-Bereinigung ihn. `build_network.py` korrigiert das vorab. Meldung an die
+  Autoren (EPFL-LASUR) offen.
+- **TransitForge mit pip:** scheitert an `dataclasses>=0.8`. Mit `uv sync --frozen` klappt es.
+- **TransitForge übernimmt `colour` nicht:** `tf2loom.py` liest die Farben selbst aus der PBF.
+- **topo braucht Haltestellen an jedem Linienende:** sonst löscht es die Linie («orphan
+  line»). `tf2loom.py` zerlegt jede Linie deshalb an ihren Haltestellen; Haltestellen
+  mit gleichem Namen werden zusammengelegt.
+- **Knoten in der Karte:** Linien werden an Haltestellen noch mit kurzen Geraden
+  verbunden; LOOM selbst zeichnet dort Bögen. Verbesserung geplant.
+
+## Lizenzen
+
+Daten © OpenStreetMap-Mitwirkende (ODbL). LOOM und TransitForge stehen unter GPL-3.0
+und werden hier nur aufgerufen, nicht mitgeliefert.

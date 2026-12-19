@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ÖV-Linienkarte Welt</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1d1b;--mute:#6b6b66;--line:#e4e2dc;--acc:#c60018}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{font:15px/1.4 "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:#fff;display:grid;grid-template-columns:340px 1fr;height:100vh}
+@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:50vh 1fr}#side{order:2}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+#side{overflow:auto;border-right:1px solid var(--line)}
+header{padding:14px 16px 10px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:2}
+h1{font-size:22px;line-height:1.1;margin:0 0 6px}
+#status{font-size:13px;color:var(--mute);min-height:18px}
+#status.err{color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
+button,select,input[type=search]{font:inherit;font-size:13px;border:1px solid var(--line);background:#fafaf8;border-radius:6px;padding:5px 9px}
+button{cursor:pointer}button:hover{background:#f0efea}
+input[type=search]{flex:1 1 140px;background:#fff;font-size:14px}
+label.opt{font-size:13px;display:inline-flex;gap:5px;align-items:center}
+:focus-visible{outline:2px solid #0080c8;outline-offset:1px}
+details.mode{border-bottom:1px solid var(--line)}
+details.mode>summary{list-style:none;cursor:pointer;padding:10px 16px;display:flex;gap:8px;align-items:center;font-weight:700}
+details.mode>summary::-webkit-details-marker{display:none}
+summary small,.net small{font-weight:400;color:var(--mute);margin-left:auto}
+.net{padding:4px 16px 10px 16px}
+.nh{display:flex;gap:7px;align-items:center;font-size:13px;font-weight:600;margin:6px 0 5px}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chip{min-width:32px;height:24px;padding:0 6px;border:0;border-radius:4px;color:#fff;font-weight:700;font-size:12.5px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.chip.light{color:#1d1d1b;box-shadow:inset 0 0 0 1px #0002}
+.chip.unk{background-image:repeating-linear-gradient(135deg,#0000 0 4px,#fff4 4px 7px)}
+.chip.off{opacity:.2}
+input[type=checkbox]{width:17px;height:17px;margin:0}
+#fb{font-size:13px;margin-top:8px}#fb summary{cursor:pointer;color:#0060a0}#fb ol{padding-left:18px;margin:6px 0}
+#errs{font-size:12px;color:var(--mute);white-space:pre-wrap}
+.nh{justify-content:space-between;flex-wrap:wrap}.nh label{display:inline-flex;gap:6px;align-items:center}.nh small{color:var(--mute);font-weight:400}
+.nb{display:inline-flex;gap:3px}
+.mini{font-size:12px;padding:2px 7px;border-radius:5px;line-height:1.3}
+.mini.on{background:#1d1d1b;color:#fff;border-color:#1d1d1b}
+.edhint{font-size:12px;color:var(--mute);margin:0 0 6px}
+.editing .chip{outline:1px dashed #0006;outline-offset:1px}
+#cp{position:fixed;width:1px;height:1px;opacity:0;border:0;padding:0;pointer-events:none}
+#map{height:100%;background:#eee}
+#hint{position:absolute;z-index:1000;left:50%;transform:translateX(-50%);top:10px;background:#fff;padding:6px 12px;border-radius:6px;font-size:13px;box-shadow:0 1px 4px #0003;display:none}
+footer{padding:12px 16px;font-size:12px;color:var(--mute)}
+.leaflet-tooltip{font:13px "Source Sans 3",sans-serif}
+</style>
+</head>
+<body>
+<aside id="side">
+  <header>
+    <h1>ÖV-Linienkarte</h1>
+    <div id="status">Karte wird vorbereitet …</div>
+    <form class="row" id="sf"><input type="search" id="q" placeholder="Ort suchen, z. B. Lyon"><button>Los</button></form>
+    <div class="row">
+      <button id="load">Ausschnitt laden</button>
+      <label class="opt"><input type="checkbox" id="auto" checked> automatisch</label>
+      <button id="clear" title="Geladene Linien verwerfen">Leeren</button>
+    </div>
+    <div class="row">
+      <select id="base" aria-label="Hintergrundkarte">
+        <option value="gray">Hintergrund grau</option>
+        <option value="osmde">OSM (deutscher Stil)</option>
+        <option value="osm">OSM Standard</option>
+        <option value="ch">Landeskarte CH grau</option>
+        <option value="none">Kein Hintergrund</option>
+      </select>
+      <select id="unk" aria-label="Linien ohne bekannte Farbe">
+        <option value="grey">Ohne Farbe: grau</option>
+        <option value="auto">Ohne Farbe: automatisch</option>
+      </select>
+    </div>
+    <div class="row"><input type="search" id="filt" placeholder="Linien filtern (Nummer, Name, Netz)"></div>
+    <details id="fb">
+      <summary>Laden klappt nicht? Daten von Hand holen</summary>
+      <ol>
+        <li><a id="turbo" href="#" target="_blank" rel="noopener">Abfrage für diesen Ausschnitt in overpass-turbo öffnen</a></li>
+        <li>«Exportieren» → «GeoJSON» oder «Rohe OSM-Daten»</li>
+        <li><input type="file" id="file" accept=".json,.geojson,application/json"></li>
+      </ol>
+      <div id="errs"></div>
+    </details>
+  </header>
+  <div id="groups"></div>
+  <footer>Linien und Farben: OpenStreetMap (Tag <code>colour</code>), live via Overpass. Bus und Tram ab Zoom 12, Bahn ab Zoom 8. Raum Bern: Farben aus den Liniennetzplänen Libero/Bernmobil und S-Bahn Bern (Fahrplan 2027). Gestreifte Felder = Farbe unbekannt.</footer>
+</aside>
+<div id="map"><div id="hint"></div></div>
+<input type="color" id="cp" aria-label="Linienfarbe wählen" tabindex="-1">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const status=$("status");
+if(typeof L==="undefined"){status.textContent="Leaflet konnte nicht geladen werden (Internet?).";return}
+
+// ---------- Planfarben Raum Bern ----------
+const BM={"3":"#a9bdc8","6":"#0080c8","7":"#e3000f","8":"#ed6da6","9":"#fdc300","10":"#00963f","11":"#18bbee","12":"#f39100","15":"#e54f53","16":"#51bbab","17":"#b0a907","19":"#84003f","20":"#84003f","21":"#efd100","22":"#a9bdc8","26":"#f59c0e","27":"#665f0d","28":"#b0a907","29":"#e54f53","30":"#a9bdc8","31":"#afca06","32":"#51bbab","33":"#665f0d","34":"#4e1b07","36":"#51bbab","40":"#51bbab","41":"#e54f53","43":"#a9bdc8","44":"#665f0d","46":"#b0a907","47":"#e54f53","100":"#51bbab","101":"#4e1b07","102":"#665f0d","103":"#f59c0e","104":"#84003f","105":"#b0a907","106":"#d53c0a","107":"#a9bdc8","340":"#b0a907","451":"#84003f","570":"#b0a907","631":"#665f0d"};
+const SB={"S1":"#4fb848","S2":"#00abe6","S3":"#8b6baf","S4":"#4bc0ad","S5":"#800041","S6":"#ea5a5b","S7":"#f68a39","S8":"#231f20","S9":"#ed1c24","S20":"#ea5a5b","S21":"#a5a322","S31":"#a5a322","S35":"#f99d28","S36":"#00abe6","S37":"#5e5913","S41":"#f99d28","S42":"#ea5a5b","S44":"#5e5913","S45":"#a5a322","S52":"#eace0b","RE1":"#eace0b","RE2":"#9ab3bf","RE3":"#800041","RE5":"#800041","RE7":"#800041","R9":"#a5a322"};
+const BERN=[46.55,6.85,47.35,8.0]; // S,W,N,E
+const inBern=c=>c&&c[0]>BERN[0]&&c[0]<BERN[2]&&c[1]>BERN[1]&&c[1]<BERN[3];
+function planColor(t,mode,center){
+  if(!inBern(center)) return null;
+  const ref=(t.ref||"").trim(),on=((t.operator||"")+" "+(t.network||""));
+  if((mode==="bus"||mode==="tram")&&/bernmobil|libero/i.test(on)&&BM[ref]) return BM[ref];
+  if(mode==="train"&&SB[ref]){ if(ref==="S21"&&/tpf|fribourgeois/i.test(on)) return "#f99d28"; return SB[ref]; }
+  return null;
+}
+
+// ---------- Modi ----------
+const MODES=[
+  {id:"train",name:"Zug / S-Bahn",routes:["train"],minZ:8,w:4.5},
+  {id:"metro",name:"U-Bahn / Stadtbahn",routes:["subway","light_rail","monorail"],minZ:10,w:4.5},
+  {id:"tram",name:"Tram",routes:["tram"],minZ:12,w:4},
+  {id:"bus",name:"Bus / Trolleybus",routes:["bus","trolleybus"],minZ:12,w:3},
+  {id:"ferry",name:"Schiff / Fähre",routes:["ferry"],minZ:9,w:3}
+];
+const modeOf=r=>{for(const m of MODES)if(m.routes.includes(r))return m.id;return null};
+const MODE=Object.fromEntries(MODES.map(m=>[m.id,m]));
+
+// ---------- Karte ----------
+const start=(()=>{const m=location.hash.match(/map=([\d.]+)\/(-?[\d.]+)\/(-?[\d.]+)/);if(m)return[+m[2],+m[3],+m[1]];try{const s=JSON.parse(localStorage.getItem("oevwelt:view"));if(s)return s}catch(e){}return[46.9343,7.4214,13]})();
+const map=L.map("map",{preferCanvas:true,zoomSnap:.5}).setView([start[0],start[1]],start[2]);
+const osmA='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+const bases={
+  gray:L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxNativeZoom:16,maxZoom:19,attribution:"Hintergrund © Esri · Linien "+osmA}),
+  osmde:L.tileLayer("https://tile.openstreetmap.de/{z}/{x}/{y}.png",{maxZoom:19,attribution:osmA}),
+  osm:L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:osmA}),
+  ch:L.tileLayer("https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-grau/default/current/3857/{z}/{x}/{y}.jpeg",{maxNativeZoom:18,maxZoom:19,attribution:'© swisstopo · Linien '+osmA})
+};
+const order=["gray","osmde","osm","ch"];
+let baseKey=null,base=null,errCount=0;
+function setBase(k){if(base)map.removeLayer(base);baseKey=k;base=bases[k]||null;errCount=0;if(base)base.addTo(map);$("base").value=k}
+for(const [k,b] of Object.entries(bases)) b.on("tileerror",()=>{if(k!==baseKey||++errCount<4)return;const i=order.indexOf(k);const nx=order[i+1];hint(nx?"Hintergrund blockiert – wechsle Karte …":"Hintergrundkarte blockiert – Linien werden trotzdem gezeichnet.");if(nx)setBase(nx)});
+setBase("gray");
+$("base").onchange=e=>setBase(e.target.value);
+let hintT;function hint(t,ms=4000){const h=$("hint");h.textContent=t;h.style.display=t?"block":"none";clearTimeout(hintT);if(t&&ms)hintT=setTimeout(()=>h.style.display="none",ms)}
+new ResizeObserver(()=>map.invalidateSize()).observe($("map"));
+
+// ---------- Datenhaltung ----------
+const rels=new Map();   // id -> {tags, ways:[ref]}
+const ways=new Map();   // ref -> [[lat,lon],...][]
+const loaded=[];        // {b:LatLngBounds, modes:"train,bus"}
+let lines=new Map(),layers=new Map();
+const off=new Set(),modeOff=new Set(),netOff=new Set();
+let synth=0;
+function segs(geom){const out=[];let cur=[];for(const p of geom||[]){if(!p||p.lat==null){if(cur.length>1)out.push(cur);cur=[];continue}cur.push([p.lat,p.lon])}if(cur.length>1)out.push(cur);return out}
+function ingest(data){
+  if(data&&data.type==="FeatureCollection") data=fromGeoJSON(data);
+  let n=0;
+  for(const e of data.elements||[]){
+    if(e.type==="way"&&e.geometry){const s=segs(e.geometry);const old=ways.get(e.id);if(!old||s.flat().length>old.flat().length)ways.set(e.id,s)}
+  }
+  for(const e of data.elements||[]){
+    if(e.type!=="relation"||!e.tags||!modeOf(e.tags.route)) continue;
+    const r=rels.get(e.id)||{tags:e.tags,ways:[]};r.tags=e.tags;
+    const have=new Set(r.ways);
+    for(const m of e.members||[]){
+      if(m.type!=="way"||(m.role&&/platform|stop/.test(m.role))) continue;
+      let ref=m.ref;
+      if(m.geometry){if(ref==null)ref="s"+(synth++);const s=segs(m.geometry);const old=ways.get(ref);if(!old||s.flat().length>old.flat().length)ways.set(ref,s)}
+      if(ref!=null&&!have.has(ref)){have.add(ref);r.ways.push(ref)}
+    }
+    rels.set(e.id,r);n++;
+  }
+  return n;
+}
+function fromGeoJSON(gj){
+  const els=[],by=new Map();
+  const ls=g=>!g?[]:g.type==="LineString"?[g.coordinates]:g.type==="MultiLineString"?g.coordinates:g.type==="GeometryCollection"?g.geometries.flatMap(ls):[];
+  const mem=(cs,id)=>cs.map((c,i)=>({type:"way",ref:id+"_"+i,role:"",geometry:c.map(p=>({lat:p[1],lon:p[0]}))}));
+  for(const f of gj.features||[]){
+    const p=f.properties||{},id=String(p["@id"]||p.id||f.id||""),t=p.tags||p;
+    if((/relation/.test(id)||p.type==="relation")&&t.route){els.push({type:"relation",id,tags:t,members:mem(ls(f.geometry),id)});continue}
+    for(const r of p["@relations"]||p.relations||[]){if(!r.reltags||!r.reltags.route)continue;let e=by.get(r.rel);if(!e){e={type:"relation",id:"r"+r.rel,tags:r.reltags,members:[]};by.set(r.rel,e)}e.members.push(...mem(ls(f.geometry),id))}
+  }
+  return {elements:[...els,...by.values()]};
+}
+
+// ---------- Linien bilden ----------
+const hash=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return h};
+const autoCol=k=>`hsl(${Math.abs(hash(k))%360} 65% 42%)`;
+const netName=t=>(t.operator||t.network||"ohne Betreiberangabe").split(";")[0].trim();
+function normCol(c){if(!c)return null;c=String(c).split(";")[0].trim();if(/^[0-9a-f]{6}$/i.test(c))c="#"+c;const s=new Option().style;s.color=c;return s.color?c:null}
+function rebuild(){
+  const m=new Map();
+  for(const [id,r] of rels){
+    const t=r.tags,mode=modeOf(t.route);if(!mode)continue;
+    const ref=(t.ref||t.name||"?").trim(),net=netName(t),key=mode+"|"+net+"|"+ref;
+    const paths=[];for(const w of r.ways){const s=ways.get(w);if(s)paths.push(...s)}
+    if(!paths.length) continue;
+    let L1=m.get(key);
+    if(!L1){L1={key,mode,net,ref,names:new Set(),paths:[],seen:new Set(),plan:null,osm:null};m.set(key,L1)}
+    for(const w of r.ways){if(L1.seen.has(w))continue;L1.seen.add(w);const s=ways.get(w);if(s)L1.paths.push(...s)}
+    L1.names.add(t.name||ref);
+    const c=paths[Math.floor(paths.length/2)];const mid=c&&c[Math.floor(c.length/2)];
+    L1.plan=L1.plan||planColor(t,mode,mid);
+    L1.osm=L1.osm||normCol(t.colour);
+  }
+  const unk=$("unk").value;
+  for(const l of m.values()){const cu=custom[l.key];l.src=cu?"eigene":l.plan?"Plan Bern":l.osm?"OSM":"unbekannt";l.color=cu||l.plan||l.osm||(unk==="auto"?autoCol(l.key):"#8f8f8a")}
+  for(const lay of layers.values()) map.removeLayer(lay);
+  lines=m;layers=new Map();
+  for(const l of lines.values()) layers.set(l.key,makeLayer(l));
+  applyVis();render();
+}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Eine gemeinsame Zeichenfläche: sonst fängt die oberste Ebene (Bahn) alle Mausereignisse ab
+const R=L.canvas({padding:.3,tolerance:5});
+const ORDER=["ferry","bus","tram","metro","train"];
+const tip=l=>`<b>${esc(l.ref)}</b> · ${esc(l.net)}<br>${[...l.names].slice(0,2).map(esc).join("<br>")}<br><small>Farbe: ${esc(l.src)} · Rechtsklick: Farbe ändern</small>`;
+function makeLayer(l){
+  const lay=L.polyline(l.paths,{color:l.color,weight:MODE[l.mode].w,opacity:.9,lineCap:"round",lineJoin:"round",renderer:R,dashArray:l.mode==="ferry"?"6 6":null});
+  lay.bindTooltip(()=>tip(l),{sticky:true});
+  lay.on("mouseover",()=>lay.setStyle({weight:MODE[l.mode].w+3}));
+  lay.on("mouseout",()=>lay.setStyle({weight:MODE[l.mode].w}));
+  lay.on("contextmenu",e=>{L.DomEvent.preventDefault(e.originalEvent);pickColor(l.key,e.originalEvent.clientX,e.originalEvent.clientY)});
+  return lay;
+}
+const visible=l=>!modeOff.has(l.mode)&&!netOff.has(l.mode+"|"+l.net)&&!off.has(l.key)&&matchF(l);
+let F="";const matchF=l=>!F||(l.ref+" "+l.net+" "+[...l.names].join(" ")).toLowerCase().includes(F);
+function applyVis(){
+  let added=false;
+  for(const l of lines.values()){const lay=layers.get(l.key),v=visible(l);if(v&&!map.hasLayer(lay)){lay.addTo(map);added=true}else if(!v&&map.hasLayer(lay))map.removeLayer(lay)}
+  if(added) for(const mo of ORDER) for(const l of lines.values()) if(l.mode===mo&&map.hasLayer(layers.get(l.key))) layers.get(l.key).bringToFront();
+}
+// ---------- eigene Farben ----------
+let custom={};try{custom=JSON.parse(localStorage.getItem("oevwelt:colors"))||{}}catch(e){}
+const saveCustom=()=>{try{localStorage.setItem("oevwelt:colors",JSON.stringify(custom))}catch(e){}};
+const toHex=c=>{const d=document.createElement("canvas").getContext("2d");d.fillStyle="#000";d.fillStyle=c;return /^#/.test(d.fillStyle)?d.fillStyle:"#888888"};
+const editNets=new Set();
+function setLineColor(key,c,src){
+  const l=lines.get(key);if(!l)return;l.color=c;l.src=src;
+  layers.get(key).setStyle({color:c});
+  for(const ch of document.querySelectorAll(".chip"))if(ch.dataset.k===key){ch.style.backgroundColor=c;ch.classList.toggle("light",light(c));ch.classList.toggle("unk",src==="unbekannt")}
+}
+function pickColor(key,x,y){
+  const l=lines.get(key);if(!l)return;
+  const inp=$("cp");inp.style.left=x+"px";inp.style.top=y+"px";inp.value=toHex(l.color);
+  inp.oninput=()=>setLineColor(key,inp.value,"eigene");
+  inp.onchange=()=>{custom[key]=inp.value;saveCustom();setLineColor(key,inp.value,"eigene");status.className="";status.textContent=`Farbe für ${l.ref} (${l.net}) gespeichert.`};
+  try{inp.showPicker()}catch(e){inp.click()}
+}
+function resetNet(net){for(const k of Object.keys(custom))if(k.startsWith(net+"|"))delete custom[k];saveCustom();rebuild()}
+const isLight=c=>{const d=document.createElement("canvas").getContext("2d");d.fillStyle=c;const h=d.fillStyle;if(!/^#/.test(h))return false;const v=[1,3,5].map(i=>parseInt(h.substr(i,2),16));return v[0]*.299+v[1]*.587+v[2]*.114>170};
+const lightC=new Map();const light=c=>{if(!lightC.has(c))lightC.set(c,isLight(c));return lightC.get(c)};
+const num=s=>{const m=s.match(/\d+/);return m?+m[0]:1e9};
+const openModes=new Set(["train","tram","bus","metro","ferry"]);
+function render(){
+  const by={};for(const l of lines.values()){if(!matchF(l))continue;((by[l.mode]??={})[l.net]??=[]).push(l)}
+  $("groups").innerHTML=MODES.filter(m=>by[m.id]).map(m=>{
+    const nets=Object.entries(by[m.id]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
+    const cnt=nets.reduce((s,n)=>s+n[1].length,0);
+    return `<details class="mode" data-m="${m.id}"${openModes.has(m.id)?" open":""}><summary><input type="checkbox" data-mode="${m.id}"${modeOff.has(m.id)?"":" checked"}>${esc(m.name)}<small>${cnt} Linien</small></summary>${
+      nets.map(([n,ls])=>{ls.sort((a,b)=>num(a.ref)-num(b.ref)||a.ref.localeCompare(b.ref));
+        const nk=m.id+"|"+n,ed=editNets.has(nk),hasCu=ls.some(l=>custom[l.key]);
+        return `<div class="net${ed?" editing":""}"><div class="nh"><label><input type="checkbox" data-net="${esc(nk)}"${netOff.has(nk)?"":" checked"}> ${esc(n)} <small>(${ls.length})</small></label><span class="nb"><button class="mini" data-all="${esc(nk)}">alle</button><button class="mini" data-none="${esc(nk)}">keine</button><button class="mini${ed?" on":""}" data-edit="${esc(nk)}" title="Farben bearbeiten">Farben</button></span></div>${
+        ed?`<div class="edhint">Klick auf eine Linie öffnet die Farbwahl.${hasCu?` <button class="mini" data-reset="${esc(nk)}">eigene Farben zurücksetzen</button>`:""}</div>`:""}<div class="chips">${
+        ls.map(l=>`<button class="chip${light(l.color)?" light":""}${l.src==="unbekannt"?" unk":""}${off.has(l.key)?" off":""}" style="background-color:${esc(l.color)}" data-k="${esc(l.key)}" title="${esc([...l.names][0]+" · Farbe: "+l.src+" · Rechtsklick: Farbe ändern")}">${esc(l.ref.length>8?l.ref.slice(0,8)+"…":l.ref)}</button>`).join("")}</div></div>`}).join("")}</details>`}).join("");
+}
+const netLines=nk=>[...lines.values()].filter(l=>l.mode+"|"+l.net===nk);
+$("groups").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+  if(d.all){netOff.delete(d.all);for(const l of netLines(d.all))off.delete(l.key);applyVis();render();return}
+  if(d.none){for(const l of netLines(d.none))off.add(l.key);applyVis();render();return}
+  if(d.edit){editNets.has(d.edit)?editNets.delete(d.edit):editNets.add(d.edit);render();return}
+  if(d.reset){resetNet(d.reset);return}
+  if(!d.k)return;const k=d.k;
+  if(b.closest(".editing")){const r=b.getBoundingClientRect();pickColor(k,r.left,r.bottom);return}
+  off.has(k)?off.delete(k):off.add(k);b.classList.toggle("off",off.has(k));applyVis();
+});
+$("groups").addEventListener("contextmenu",e=>{const c=e.target.closest(".chip");if(!c)return;e.preventDefault();pickColor(c.dataset.k,e.clientX,e.clientY)});
+$("groups").addEventListener("change",e=>{const t=e.target;if(t.dataset.mode){t.checked?modeOff.delete(t.dataset.mode):modeOff.add(t.dataset.mode)}else if(t.dataset.net){t.checked?netOff.delete(t.dataset.net):netOff.add(t.dataset.net)}applyVis()});
+$("groups").addEventListener("toggle",e=>{const d=e.target;if(d.dataset&&d.dataset.m)d.open?openModes.add(d.dataset.m):openModes.delete(d.dataset.m)},true);
+$("filt").addEventListener("input",e=>{F=e.target.value.trim().toLowerCase();applyVis();render()});
+$("unk").onchange=rebuild;
+
+// ---------- Overpass ----------
+const EPS=["https://overpass-api.de/api/interpreter","https://overpass.private.coffee/api/interpreter","https://overpass.kumi.systems/api/interpreter"];
+let epI=0;
+function withTimeout(p,ms){let t;return Promise.race([p,new Promise((_,rej)=>{t=setTimeout(()=>rej(new Error("Zeitüberschreitung")),ms)})]).finally(()=>clearTimeout(t))}
+function query(b,routes){
+  const bb=[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()].map(x=>x.toFixed(5)).join(",");
+  return `[out:json][timeout:60];\nrel[type=route][route~"^(${routes.join("|")})$"](${bb})->.r;\nway(r.r)(${bb})->.w;\n.r out body;\n.w out geom;`;
+}
+// Lesbarer Text aus einer Nicht-JSON-Antwort (Overpass-Fehlerseite oder Proxy-Sperrseite)
+function explain(txt){
+  const m=txt.match(/<remark>([\s\S]*?)<\/remark>/i)||txt.match(/<strong[^>]*>\s*Error\s*<\/strong>\s*:?([\s\S]*?)<\/p>/i)||txt.match(/<title>([\s\S]*?)<\/title>/i);
+  let t=(m?m[1]:txt).replace(/<[^>]+>/g," ").replace(/&quot;/g,'"').replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&").replace(/\s+/g," ").trim();
+  if(/^<\?xml/i.test(txt)&&!m) t=txt.replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+  return t.slice(0,220)||"(leere Antwort)";
+}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function tryOnce(ep,q,host){
+  const r=await withTimeout(fetch(ep,{method:"POST",body:"data="+encodeURIComponent(q),headers:{"Content-Type":"application/x-www-form-urlencoded"}}),90000);
+  let txt;
+  if(r.ok&&r.body&&r.body.getReader){const rd=r.body.getReader();let got=0;const ch=[];for(;;){const {done,value}=await rd.read();if(done)break;ch.push(value);got+=value.length;status.textContent=`Empfange ${(got/1e6).toFixed(1)} MB von ${host} …`}txt=await new Blob(ch).text()}
+  else txt=await r.text().catch(()=>"");
+  if(!r.ok){const e=new Error("HTTP "+r.status+(r.status===429?" (zu viele Anfragen)":r.status===502||r.status===503||r.status===504?" (Server überlastet)":"")+(txt?" – "+explain(txt):""));e.retry=[429,502,503,504].includes(r.status);throw e}
+  let d;try{d=JSON.parse(txt)}catch(_){const x=explain(txt);const e=new Error("keine Daten, Antwort: "+x);e.retry=/timeout|too busy|rate_limited|dispatcher|load|Zeit/i.test(x);throw e}
+  if(d.remark&&/runtime error|timed out|out of memory/i.test(d.remark)){const e=new Error(d.remark.slice(0,160));e.retry=/timed out|load/i.test(d.remark);throw e}
+  return d;
+}
+async function runQuery(q){
+  let errs=[];
+  for(let round=0;round<2;round++){
+    errs=[];let anyRetry=false;
+    for(let i=0;i<EPS.length;i++){
+      const ep=EPS[(epI+i)%EPS.length],host=new URL(ep).host;
+      try{status.textContent=`Frage ${host} an …`;const d=await tryOnce(ep,q,host);epI=(epI+i)%EPS.length;return d}
+      catch(e){if(e.retry)anyRetry=true;errs.push(host+": "+(e instanceof TypeError?"Verbindung blockiert ("+e.message+")":e.message))}
+    }
+    if(!anyRetry||round===1) break;
+    for(let s=8;s>0;s--){status.textContent=`Overpass überlastet – neuer Versuch in ${s} s …`;await sleep(1000)}
+  }
+  throw new Error(errs.join("\n"));
+}
+let busy=false,again=false;
+function wantedModes(){const z=map.getZoom();return MODES.filter(m=>z>=m.minZ&&!modeOff.has(m.id))}
+function covered(b,ids){return loaded.some(x=>x.b.contains(b)&&ids.every(i=>x.modes.includes(i)))}
+async function loadView(manual){
+  if(busy){again=true;return}
+  const ms=wantedModes();
+  if(!ms.length){status.className="";status.textContent=`Zum Laden hineinzoomen (Bahn ab Zoom 8, Bus/Tram ab 12; jetzt ${map.getZoom()}).`;return}
+  const b=map.getBounds().pad(.15),ids=ms.map(m=>m.id);
+  if(!manual&&covered(map.getBounds(),ids)) return;
+  busy=true;status.className="";status.textContent=`Lade ${ms.map(m=>m.name).join(", ")} …`;
+  try{
+    const d=await runQuery(query(b,ms.flatMap(m=>m.routes)));
+    const n=ingest(d);loaded.push({b,modes:ids});
+    rebuild();
+    const ts=d.osm3s&&d.osm3s.timestamp_osm_base?" · OSM-Stand "+d.osm3s.timestamp_osm_base.slice(0,10):"";
+    status.textContent=`${lines.size} Linien geladen (+${n} Relationen)${ts}`;
+    $("errs").textContent="";
+    const z=map.getZoom(),skip=MODES.filter(m=>z<m.minZ).map(m=>m.name);
+    if(skip.length) hint(`Für ${skip.join(", ")} weiter hineinzoomen.`);
+  }catch(e){
+    status.className="err";status.textContent="Overpass nicht erreichbar oder überlastet. Details unten.";
+    const tipT=/memory|timed out|Zeitüberschreitung/i.test(e.message)?"\n\nTipp: Der Ausschnitt ist zu gross – weiter hineinzoomen oder Bus vorübergehend abwählen (Häkchen beim Verkehrsmittel).":/verweigert|blocked|denied|filter|proxy/i.test(e.message)?"\n\nTipp: Das sieht nach einer Sperre im Firmennetz aus – dann den Weg über overpass-turbo und Datei-Import nehmen.":"";
+    $("errs").textContent=e.message+tipT;$("fb").open=true;
+  }finally{busy=false;if(again){again=false;loadView()}}
+}
+let mt;
+map.on("moveend",()=>{
+  const c=map.getCenter(),z=map.getZoom();
+  history.replaceState(null,"",`#map=${z}/${c.lat.toFixed(4)}/${c.lng.toFixed(4)}`);
+  try{localStorage.setItem("oevwelt:view",JSON.stringify([c.lat,c.lng,z]))}catch(e){}
+  updTurbo();
+  if($("auto").checked){clearTimeout(mt);mt=setTimeout(()=>loadView(false),700)}
+});
+$("load").onclick=()=>loadView(true);
+$("clear").onclick=()=>{rels.clear();ways.clear();loaded.length=0;rebuild();status.textContent="Geleert."};
+function updTurbo(){const ms=wantedModes();$("turbo").href="https://overpass-turbo.eu/?Q="+encodeURIComponent(query(map.getBounds(),(ms.length?ms:MODES).flatMap(m=>m.routes)))+"&R"}
+$("file").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;try{const n=ingest(JSON.parse(await f.text()));rebuild();status.className="";status.textContent=`${lines.size} Linien (+${n} Relationen aus Datei)`}catch(err){status.className="err";status.textContent="Datei nicht lesbar: "+err.message}});
+
+// ---------- Ortssuche ----------
+$("sf").addEventListener("submit",async e=>{
+  e.preventDefault();const q=$("q").value.trim();if(!q)return;
+  status.className="";status.textContent="Suche «"+q+"» …";
+  try{const r=await withTimeout(fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&q="+encodeURIComponent(q)),15000);const d=await r.json();
+    if(!d.length){status.textContent="Ort nicht gefunden.";return}
+    const bb=d[0].boundingbox.map(Number);map.fitBounds([[bb[0],bb[2]],[bb[1],bb[3]]],{maxZoom:13});
+  }catch(err){status.className="err";status.textContent="Ortssuche nicht erreichbar."}
+});
+
+updTurbo();
+rebuild();
+loadView(false);
+})();
+</script>
+</body>
+</html>

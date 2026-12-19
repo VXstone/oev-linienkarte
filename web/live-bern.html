@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liniennetz Bern interaktiv</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#1d1d1b;--mute:#6b6b66;--line:#e4e2dc;--acc:#eb0000}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{font:15px/1.4 "Source Sans 3",system-ui,sans-serif;color:var(--ink);display:grid;grid-template-columns:330px 1fr;height:100vh}
+@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:45vh 1fr}#side{order:2}}
+#side{overflow:auto;border-right:1px solid var(--line);background:var(--bg)}
+header{padding:16px 16px 10px;border-bottom:1px solid var(--line)}
+h1{font-size:22px;line-height:1.1;margin:0 0 4px}
+#status{font-size:13px;color:var(--mute)}
+#status.err{color:var(--acc)}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+button,select{font:inherit;font-size:13px;border:1px solid var(--line);background:#fafaf8;border-radius:6px;padding:5px 9px;cursor:pointer}
+button:hover{background:#f0efea}
+button:focus-visible,label:focus-within{outline:2px solid #0080c8;outline-offset:1px}
+.grp{border-bottom:1px solid var(--line);padding:10px 16px 12px}
+.gh{display:flex;align-items:center;gap:8px;font-weight:700}
+.gh input{width:18px;height:18px;margin:0}
+.gh small{font-weight:400;color:var(--mute);margin-left:auto}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.chip{min-width:34px;height:26px;padding:0 6px;border:0;border-radius:4px;color:#fff;font-weight:700;font-size:13px;display:inline-flex;align-items:center;justify-content:center}
+.chip.off{opacity:.22}
+.chip.light{color:#1d1d1b}
+#map{height:100%;background:#eee}
+.leaflet-tooltip{font:13px "Source Sans 3",sans-serif}
+#fb{margin-top:10px;font-size:13px}#fb summary{cursor:pointer;color:#0060a0}#fb ol{padding-left:18px;margin:8px 0}#fb li{margin-bottom:6px}#fb input{font-size:13px;max-width:100%;margin-top:4px}
+#errs{font-size:12px;color:var(--mute);white-space:pre-wrap}
+footer{padding:12px 16px;font-size:12px;color:var(--mute)}
+</style>
+</head>
+<body>
+<aside id="side">
+  <header>
+    <h1>Liniennetz Bern</h1>
+    <div id="status">Lade Linien aus OpenStreetMap …</div>
+    <div class="tools">
+      <button id="all">Alle an</button>
+      <button id="none">Alle aus</button>
+      <select id="base" aria-label="Hintergrundkarte">
+        <option value="light">Landeskarte grau</option>
+        <option value="color">Landeskarte farbig</option>
+        <option value="osm">OSM Standard</option>
+        <option value="none">Kein Hintergrund</option>
+      </select>
+      <button id="reload">Neu laden</button>
+    </div>
+    <details id="fb">
+      <summary>Laden klappt nicht? Daten von Hand holen</summary>
+      <ol>
+        <li><a id="turbo" href="#" target="_blank" rel="noopener">Abfrage in overpass-turbo öffnen</a>. Sie startet dort automatisch (dauert etwas).</li>
+        <li>Dann «Exportieren» → «GeoJSON» oder «Rohe OSM-Daten» herunterladen (beides geht).</li>
+        <li>Die Datei hier laden: <input type="file" id="file" accept=".json,application/json"></li>
+      </ol>
+      <div id="errs"></div>
+    </details>
+  </header>
+  <div id="groups"></div>
+  <footer>Farben: Liniennetz Bern (Libero/Bernmobil) und Liniennetz S-Bahn Bern, gültig ab 13.12.2026. Verläufe: OpenStreetMap-Linienrelationen via Overpass, live geladen. Linien ohne Planfarbe erscheinen grau.</footer>
+</aside>
+<div id="map"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(()=>{
+// --- Farben aus den Plänen (extrahiert aus den PDF-Vektordaten) ---
+const BM={"3":"#a9bdc8","6":"#0080c8","7":"#e3000f","8":"#ed6da6","9":"#fdc300","10":"#00963f","11":"#18bbee","12":"#f39100","15":"#e54f53","16":"#51bbab","17":"#b0a907","19":"#84003f","20":"#84003f","21":"#efd100","22":"#a9bdc8","26":"#f59c0e","27":"#665f0d","28":"#b0a907","29":"#e54f53","30":"#a9bdc8","31":"#afca06","32":"#51bbab","33":"#665f0d","34":"#4e1b07","36":"#51bbab","40":"#51bbab","41":"#e54f53","43":"#a9bdc8","44":"#665f0d","46":"#b0a907","47":"#e54f53","100":"#51bbab","101":"#4e1b07","102":"#665f0d","103":"#f59c0e","104":"#84003f","105":"#b0a907","106":"#d53c0a","107":"#a9bdc8","340":"#b0a907","451":"#84003f","570":"#b0a907","631":"#665f0d"};
+const SB={"S1":"#4fb848","S2":"#00abe6","S3":"#8b6baf","S4":"#4bc0ad","S5":"#800041","S6":"#ea5a5b","S7":"#f68a39","S8":"#231f20","S9":"#ed1c24","S20":"#ea5a5b","S21":"#a5a322","S31":"#a5a322","S35":"#f99d28","S36":"#00abe6","S37":"#5e5913","S41":"#f99d28","S42":"#ea5a5b","S44":"#5e5913","S45":"#a5a322","S52":"#eace0b","RE1":"#eace0b","RE2":"#9ab3bf","RE3":"#800041","RE5":"#800041","RE7":"#800041","R9":"#a5a322"};
+const S21_TPF="#f99d28"; // S21 Neuchâtel–Fribourg ist im Plan orange
+const GREY="#9a9a94";
+
+const GROUPS=[
+  {id:"tram",name:"Tram Bernmobil",on:true},
+  {id:"bus",name:"Bus Bernmobil",on:true},
+  {id:"busr",name:"Bus regional (PostAuto u. a.)",on:false},
+  {id:"bls",name:"S-Bahn BLS",on:true},
+  {id:"sbb",name:"S-Bahn SBB",on:true},
+  {id:"rbs",name:"S-Bahn RBS",on:true},
+  {id:"so",name:"S-Bahn andere (TPF, ASm …)",on:false},
+  {id:"re",name:"RegioExpress / Regio",on:false}
+];
+
+const BBOX="46.84,7.28,47.06,7.66";
+const PARTS={
+ urban:`relation["type"="route"]["route"~"^(tram|bus|trolleybus)$"]["network"~"libero|bernmobil",i](${BBOX});
+ relation["type"="route"]["route"~"^(tram|bus|trolleybus)$"]["operator"~"bernmobil",i](${BBOX});`,
+ rail:`relation["type"="route"]["route"="train"]["ref"~"^(S|RE|R)[0-9]+$"](${BBOX});`
+};
+const mkQ=body=>`[out:json][timeout:90];\n(\n ${body}\n);\nout geom;`;
+const Q=mkQ(PARTS.urban+"\n "+PARTS.rail);
+const EPS=["https://overpass-api.de/api/interpreter","https://overpass.private.coffee/api/interpreter","https://overpass.kumi.systems/api/interpreter"];
+
+function classify(t){
+  const ref=(t.ref||"").trim(), op=(t.operator||"")+" "+(t.network||""), r=t.route;
+  if(r==="tram") return "tram";
+  if(r==="bus"||r==="trolleybus") return /bernmobil/i.test(t.operator||"")?"bus":"busr";
+  if(/^R/.test(ref)&&!/^RE?\d/.test(ref)) return "re";
+  if(/^RE?\d/.test(ref)) return "re";
+  if(/\bRBS\b|regionalverkehr bern-solothurn/i.test(op)) return "rbs";
+  if(/\bBLS\b/i.test(op)) return "bls";
+  if(/\bSBB\b|schweizerische bundesbahnen|CFF/i.test(op)) return "sbb";
+  return "so";
+}
+function colorOf(t,g){
+  const ref=(t.ref||"").trim();
+  if(g==="tram"||g==="bus"||g==="busr") return BM[ref]||t.colour||GREY;
+  if(ref==="S21"&&/tpf|fribourgeois/i.test((t.operator||"")+(t.network||""))) return S21_TPF;
+  return SB[ref]||t.colour||GREY;
+}
+// Relationen -> Linien {key, ref, group, color, names[], paths[[ [lat,lon]... ]]}
+function buildLines(els){
+  const lines=new Map();
+  for(const e of els){
+    if(e.type!=="relation"||!e.tags) continue;
+    const t=e.tags, ref=(t.ref||"").trim(); if(!ref) continue;
+    const g=classify(t), key=g+"|"+ref;
+    let L=lines.get(key);
+    if(!L){L={key,ref,group:g,color:colorOf(t,g),names:new Set(),paths:[],seen:new Set()};lines.set(key,L)}
+    L.names.add(t.name||ref);
+    for(const m of e.members||[]){
+      if(m.type!=="way"||!m.geometry||(m.role&&/platform|stop/.test(m.role))) continue;
+      if(L.seen.has(m.ref)) continue; L.seen.add(m.ref);
+      L.paths.push(m.geometry.filter(Boolean).map(p=>[p.lat,p.lon]));
+    }
+  }
+  const out=[...lines.values()].filter(l=>l.paths.length);
+  const num=s=>parseInt(s.replace(/\D/g,""))||0;
+  out.sort((a,b)=>num(a.ref)-num(b.ref)||a.ref.localeCompare(b.ref));
+  return out;
+}
+
+// --- Karte ---
+if(typeof L==="undefined"){document.getElementById("status").textContent="Leaflet konnte nicht geladen werden (Internet?).";return}
+const map=L.map("map",{preferCanvas:true,zoomSnap:.5}).setView([46.9343,7.4214],13);
+const swt=layer=>L.tileLayer(`https://wmts.geo.admin.ch/1.0.0/${layer}/default/current/3857/{z}/{x}/{y}.jpeg`,{maxNativeZoom:18,maxZoom:19,attribution:'© <a href="https://www.swisstopo.admin.ch/">swisstopo</a> · Linien © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
+const bases={
+  light:swt("ch.swisstopo.pixelkarte-grau"),
+  color:swt("ch.swisstopo.pixelkarte-farbe"),
+  osm:L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'})
+};
+let base=bases.light.addTo(map);
+let tileErr=false;
+for(const b of Object.values(bases)) b.on("tileerror",()=>{if(tileErr)return;tileErr=true;const n=document.createElement("div");n.id="tilenote";n.textContent="Hintergrundkarte wird blockiert – die Linien werden trotzdem gezeichnet.";n.style.cssText="position:absolute;z-index:1000;left:50px;top:10px;background:#fff;padding:6px 10px;border-radius:6px;font-size:13px;box-shadow:0 1px 4px #0003";document.getElementById("map").appendChild(n)});
+new ResizeObserver(()=>map.invalidateSize()).observe(document.getElementById("map"));
+document.getElementById("base").addEventListener("change",e=>{map.removeLayer(base);base=bases[e.target.value];if(base)base.addTo(map)});
+const pane=g=>{if(!map.getPane(g)){const p=map.createPane(g);p.style.zIndex={busr:401,bus:402,re:403,so:404,sbb:405,bls:406,rbs:407,tram:408}[g]}return g};
+
+const state={lines:[],layers:new Map(),on:new Set()};
+const status=document.getElementById("status");
+const isLight=c=>{const h=c.replace("#","");const v=[0,2,4].map(i=>parseInt(h.substr(i,2),16));return v[0]*.299+v[1]*.587+v[2]*.114>170};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function weight(g){return g==="tram"?5:(g==="bus"||g==="busr")?3.5:4.5}
+function makeLayer(l){
+  const lay=L.polyline(l.paths,{color:l.color,weight:weight(l.group),opacity:.9,lineCap:"round",lineJoin:"round",pane:pane(l.group),dashArray:l.group==="re"?"8 6":null});
+  lay.bindTooltip(`<b>${esc(l.ref)}</b><br>${[...l.names].slice(0,2).map(esc).join("<br>")}`,{sticky:true});
+  return lay;
+}
+function setLine(key,on){
+  const lay=state.layers.get(key); if(!lay) return;
+  if(on){state.on.add(key);lay.addTo(map)}else{state.on.delete(key);map.removeLayer(lay)}
+  const chip=document.querySelector(`[data-k="${CSS.escape(key)}"]`); if(chip) chip.classList.toggle("off",!on);
+}
+function syncGroupBox(g){
+  const ls=state.lines.filter(l=>l.group===g), n=ls.filter(l=>state.on.has(l.key)).length, box=document.getElementById("g-"+g);
+  if(!box) return; box.checked=n>0; box.indeterminate=n>0&&n<ls.length;
+}
+function render(){
+  const root=document.getElementById("groups");
+  root.innerHTML=GROUPS.map(g=>{
+    const ls=state.lines.filter(l=>l.group===g.id); if(!ls.length) return "";
+    return `<section class="grp"><label class="gh"><input type="checkbox" id="g-${g.id}" data-g="${g.id}">${esc(g.name)}<small>${ls.length} Linien</small></label>
+    <div class="chips">${ls.map(l=>`<button class="chip${isLight(l.color)?" light":""}" style="background:${esc(l.color)}" data-k="${esc(l.key)}" title="${esc([...l.names][0])}">${esc(l.ref)}</button>`).join("")}</div></section>`}).join("");
+  root.onclick=e=>{const c=e.target.closest(".chip");if(!c)return;const k=c.dataset.k;setLine(k,!state.on.has(k));syncGroupBox(k.split("|")[0])};
+  root.onchange=e=>{const g=e.target.dataset.g;if(!g)return;for(const l of state.lines)if(l.group===g)setLine(l.key,e.target.checked);syncGroupBox(g)};
+  for(const g of GROUPS){for(const l of state.lines)if(l.group===g.id)setLine(l.key,g.on);syncGroupBox(g.id)}
+}
+document.getElementById("all").onclick=()=>{for(const l of state.lines)setLine(l.key,true);GROUPS.forEach(g=>syncGroupBox(g.id))};
+document.getElementById("none").onclick=()=>{for(const l of state.lines)setLine(l.key,false);GROUPS.forEach(g=>syncGroupBox(g.id))};
+
+// GeoJSON (overpass-turbo Export) -> Overpass-ähnliche Elemente
+function fromGeoJSON(gj){
+  const els=[],byRel=new Map();
+  const lines=g=>!g?[]:g.type==="LineString"?[g.coordinates]:g.type==="MultiLineString"?g.coordinates:g.type==="GeometryCollection"?g.geometries.flatMap(lines):[];
+  const toMembers=(cs,base)=>cs.map((c,i)=>({type:"way",ref:base+"_"+i,role:"",geometry:c.map(p=>({lat:p[1],lon:p[0]}))}));
+  for(const f of gj.features||[]){
+    const p=f.properties||{},id=String(p["@id"]||p.id||f.id||""),tags=p.tags||p;
+    if((/relation/.test(id)||p.type==="relation")&&tags.route){els.push({type:"relation",id,tags,members:toMembers(lines(f.geometry),id)});continue}
+    for(const r of p["@relations"]||p.relations||[]){
+      if(!r.reltags||!r.reltags.route) continue;
+      let e=byRel.get(r.rel);if(!e){e={type:"relation",id:r.rel,tags:r.reltags,members:[]};byRel.set(r.rel,e)}
+      e.members.push(...toMembers(lines(f.geometry),id));
+    }
+  }
+  return {elements:[...els,...byRel.values()]};
+}
+function describe(data){
+  const els=data.elements||[],c={};
+  for(const e of els){const k=e.type+(e.tags&&e.tags.route?"("+e.tags.route+")":"");c[k]=(c[k]||0)+1}
+  const withGeom=els.filter(e=>e.type==="relation"&&(e.members||[]).some(m=>m.geometry)).length;
+  return `Inhalt: ${Object.entries(c).map(([k,v])=>v+"× "+k).join(", ")||"keine Elemente"} · Relationen mit Geometrie: ${withGeom}`;
+}
+function show(data,src){
+  if(data&&data.type==="FeatureCollection") data=fromGeoJSON(data);
+  for(const lay of state.layers.values()) map.removeLayer(lay);
+  state.lines=buildLines(data.elements||[]);state.layers=new Map(state.lines.map(l=>[l.key,makeLayer(l)]));state.on=new Set();
+  render();
+  map.invalidateSize();
+  if(state.on.size){
+    const b=L.latLngBounds([]);for(const k of state.on)b.extend(state.layers.get(k).getBounds());
+    if(b.isValid()&&!map.getBounds().intersects(b)) map.fitBounds(b,{maxZoom:13});
+  }
+  const ts=data.osm3s&&data.osm3s.timestamp_osm_base?" · Stand OSM "+data.osm3s.timestamp_osm_base.slice(0,10):"";
+  status.className="";status.textContent=state.lines.length?`${state.lines.length} Linien geladen${ts} (${src})`:"Daten geladen, aber keine passenden Linien gefunden.";
+  if(!state.lines.length){const eb=document.getElementById("errs");eb.textContent=describe(data);document.getElementById("fb").open=true}
+}
+// Ohne AbortSignal: manche Umgebungen leiten fetch per postMessage um und können das Signal nicht übergeben
+function withTimeout(p,ms){let t;return Promise.race([p,new Promise((_,rej)=>{t=setTimeout(()=>rej(new Error("Zeitüberschreitung nach "+ms/1000+" s")),ms)})]).finally(()=>clearTimeout(t))}
+async function readBody(r,label){
+  if(r.body&&r.body.getReader){
+    const reader=r.body.getReader();let got=0;const chunks=[];
+    for(;;){const {done,value}=await reader.read();if(done)break;chunks.push(value);got+=value.length;status.textContent=`${label}: ${(got/1e6).toFixed(1)} MB empfangen …`}
+    return new Blob(chunks).text();
+  }
+  status.textContent=`${label}: empfange Daten …`;return r.text();
+}
+async function fetchPart(ep,q,label){
+  try{
+    let r;
+    try{r=await withTimeout(fetch(ep,{method:"POST",body:"data="+encodeURIComponent(q),headers:{"Content-Type":"application/x-www-form-urlencoded"}}),100000)}
+    catch(e){if(/Zeitüberschreitung/.test(e.message))throw e;r=await withTimeout(fetch(ep+"?data="+encodeURIComponent(q)),100000)}
+    if(!r.ok){const t=await r.text().catch(()=>"");throw new Error("HTTP "+r.status+(r.status===429?" (zu viele Anfragen)":r.status===504?" (Server überlastet)":"")+(t.match(/runtime error[^<]*/i)?" – "+t.match(/runtime error[^<]*/i)[0]:""))}
+    return JSON.parse(await withTimeout(readBody(r,label),120000));
+  }catch(e){
+    if(e instanceof TypeError) throw new Error("Verbindung blockiert ("+e.message+")");
+    throw e;
+  }
+}
+async function load(){
+  const errs=[];const eb=document.getElementById("errs");eb.textContent="";
+  if(!/^(file|https?):$/.test(location.protocol)||window.top!==window.self){
+    errs.push("Hinweis: Die Seite läuft eingebettet (z. B. in einer Vorschau). Dort sind Anfragen an Overpass meist gesperrt – Datei herunterladen und direkt im Browser öffnen.");
+  }
+  status.className="";
+  for(const ep of EPS){
+    const host=new URL(ep).host;
+    try{
+      status.textContent=`Lade Bus/Tram von ${host} …`;
+      const a=await fetchPart(ep,mkQ(PARTS.urban),"Bus/Tram");
+      status.textContent=`Lade S-Bahn von ${host} …`;
+      const b=await fetchPart(ep,mkQ(PARTS.rail),"S-Bahn");
+      show({elements:[...(a.elements||[]),...(b.elements||[])],osm3s:a.osm3s},host);
+      return;
+    }catch(err){errs.push(host+": "+err.message);console.warn(ep,err)}
+  }
+  status.className="err";status.textContent="Overpass nicht erreichbar. Details und Ausweichweg unten.";
+  eb.textContent="Fehler:\n"+errs.join("\n");
+  document.getElementById("fb").open=true;
+}
+document.getElementById("turbo").href="https://overpass-turbo.eu/?Q="+encodeURIComponent(Q)+"&R";
+document.getElementById("file").addEventListener("change",async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{status.className="";status.textContent="Lese Datei …";show(JSON.parse(await f.text()),"aus Datei")}
+  catch(err){status.className="err";status.textContent="Datei konnte nicht gelesen werden: "+err.message}
+});
+document.getElementById("reload").onclick=load;
+window.__bern={buildLines,classify,colorOf};
+load();
+})();
+</script>
+</body>
+</html>

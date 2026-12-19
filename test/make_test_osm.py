@@ -1,0 +1,76 @@
+"""Erzeugt ein kleines synthetisches OSM-Netz rund um Bern als .osm.pbf.
+
+Ein Stamm (Bahnhof -> Zytglogge) wird von vier Linien geteilt, die von
+verschiedenen Seiten zu- und wegfahren. So muss loom eine Reihenfolge
+finden, die Kreuzungen vermeidet. Jede Buslinie gibt es in beiden
+Richtungen (zwei Relationen), wie in echten PTv2-Daten.
+"""
+import sys
+import osmium
+
+out = sys.argv[1] if len(sys.argv) > 1 else "test.osm.pbf"
+
+# Knoten (lon, lat)
+P = {
+    "W1": (7.4300, 46.9530),  # Zulauf West-Nord (Linie 12)
+    "W2": (7.4300, 46.9470),  # Zulauf West-Süd (Tram 9)
+    "A": (7.4360, 46.9500),   # Stammanfang
+    "B": (7.4400, 46.9500),
+    "C": (7.4440, 46.9500),   # Stammende
+    "E1": (7.4500, 46.9540),  # Ast Ost-Nord (Linie 10)
+    "E2": (7.4500, 46.9460),  # Ast Ost-Süd (Linie 19)
+    "S": (7.4360, 46.9440),   # Zulauf Süd (Linie 10 Start)
+    "N": (7.4360, 46.9560),   # Zulauf Nord (Linie 19 Start)
+}
+nid = {k: i + 1 for i, k in enumerate(P)}
+
+# Wege: id -> Knotenfolge
+W = {
+    101: ["A", "B"],
+    102: ["B", "C"],
+    103: ["C", "E1"],
+    104: ["C", "E2"],
+    105: ["W1", "A"],
+    106: ["W2", "A"],
+    107: ["S", "A"],
+    108: ["N", "A"],
+}
+
+# Linien: (rel_id, route, ref, operator, colour, wege in Fahrtrichtung)
+R = [
+    (1001, "bus", "10", "BERNMOBIL", "#00963f", [107, 101, 102, 103]),
+    (1002, "bus", "10", "BERNMOBIL", "#00963f", [103, 102, 101, 107]),  # Gegenrichtung
+    (1003, "bus", "19", "BERNMOBIL", "#84003f", [108, 101, 102, 104]),
+    (1004, "bus", "19", "BERNMOBIL", "#84003f", [104, 102, 101, 108]),
+    (1005, "bus", "12", "BERNMOBIL", "#f39100", [105, 101, 102, 103]),
+    (1006, "tram", "9", "BERNMOBIL", "#fdc300", [106, 101, 102, 104]),
+    (1007, "bus", "77", "Testbus AG", None, [105, 101]),              # ohne Farbe
+]
+
+# Haltestellen auf A, B, C
+STOP = {"A": "Bahnhof", "B": "Bärenplatz", "C": "Zytglogge", "W1": "Bierhübeli", "W2": "Inselspital", "S": "Monbijou", "N": "Lorraine", "E1": "Wankdorf", "E2": "Ostring"}
+
+w = osmium.SimpleWriter(out)
+for k, (lon, lat) in P.items():
+    tags = {}
+    if k in STOP:
+        tags = {"public_transport": "stop_position", "name": STOP[k]}
+    w.add_node(osmium.osm.mutable.Node(id=nid[k], location=(lon, lat), tags=tags, version=1))
+for wid, ns in W.items():
+    w.add_way(osmium.osm.mutable.Way(id=wid, nodes=[nid[n] for n in ns], tags={"highway": "primary"}, version=1))
+for rid, route, ref, op, col, ways in R:
+    members = []
+    seen = []
+    for wid in ways:
+        for n in W[wid]:
+            if n in STOP and n not in seen:
+                seen.append(n)
+    members += [("n", nid[n], "stop") for n in seen]
+    members += [("w", wid, "") for wid in ways]
+    tags = {"type": "route", "route": route, "ref": ref, "operator": op,
+            "network": "Libero", "name": f"{route} {ref}", "public_transport:version": "2"}
+    if col:
+        tags["colour"] = col
+    w.add_relation(osmium.osm.mutable.Relation(id=rid, members=members, tags=tags, version=1))
+w.close()
+print("geschrieben:", out)
