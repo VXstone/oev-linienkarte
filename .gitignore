@@ -1,0 +1,6 @@
+data/raw/
+data/work/
+tools/
+test/out/
+__pycache__/
+*.pkl
