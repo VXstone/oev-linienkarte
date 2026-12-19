@@ -1,0 +1,110 @@
+name: Regionen rechnen
+
+# Holt den Schweiz-Auszug von Geofabrik, baut mit TransitForge das Liniennetz,
+# rechnet je Region topo + loom und legt das Ergebnis unter web/data/ ab.
+on:
+  workflow_dispatch:
+    inputs:
+      regionen:
+        description: "Nur diese Regionen (IDs, kommagetrennt). Leer = alle aus config/regionen.json"
+        required: false
+        default: ""
+  schedule:
+    - cron: "17 3 * * 1"   # montags 03:17 UTC
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regionen-rechnen
+  cancel-in-progress: false
+
+env:
+  LOOM_SHA: 1e4757838104d1e4d22186c9b77d5fc4b98681a0
+  TRANSITFORGE_SHA: 582bd36e750c7ced06a74f91c5534e6ac86d7f79
+  PBF_URL: https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
+
+jobs:
+  rechnen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      # ---------- LOOM (topo, loom, transitmap) ----------
+      - name: Pakete für LOOM (Solver CBC, libzip)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends cmake g++ coinor-libcbc-dev libzip-dev
+
+      - name: LOOM aus dem Cache
+        id: loomcache
+        uses: actions/cache@v4
+        with:
+          path: tools/loom-bin
+          key: loom-${{ env.LOOM_SHA }}-cbc
+
+      - name: LOOM bauen
+        if: steps.loomcache.outputs.cache-hit != 'true'
+        run: |
+          git clone --recurse-submodules https://github.com/ad-freiburg/loom.git tools/loom
+          git -C tools/loom checkout "$LOOM_SHA"
+          git -C tools/loom submodule update --init --recursive
+          cmake -S tools/loom -B tools/loom/build -DCMAKE_BUILD_TYPE=Release
+          make -C tools/loom/build -j"$(nproc)" topo loom transitmap
+          mkdir -p tools/loom-bin
+          cp tools/loom/build/topo tools/loom/build/loom tools/loom/build/transitmap tools/loom-bin/
+
+      # ---------- TransitForge ----------
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+
+      - name: TransitForge holen
+        run: |
+          git clone https://github.com/EPFL-LASUR/transitforge.git tools/transitforge
+          git -C tools/transitforge checkout "$TRANSITFORGE_SHA"
+          # pip scheitert an der Abhängigkeit dataclasses>=0.8; mit der Sperrdatei klappt es
+          cd tools/transitforge && uv sync --frozen
+
+      # ---------- OSM-Auszug ----------
+      - name: Wochen-Schlüssel
+        id: woche
+        run: echo "w=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+
+      - name: OSM-Auszug aus dem Cache
+        id: pbfcache
+        uses: actions/cache@v4
+        with:
+          path: data/raw/switzerland.osm.pbf
+          key: pbf-ch-${{ steps.woche.outputs.w }}
+
+      - name: OSM-Auszug herunterladen
+        if: steps.pbfcache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p data/raw
+          curl -fL --retry 3 -o data/raw/switzerland.osm.pbf "$PBF_URL"
+          ls -lh data/raw
+
+      # ---------- Rechnen ----------
+      - name: Liniennetz bauen (TransitForge)
+        run: |
+          mkdir -p data/work
+          uv run --project tools/transitforge python pipeline/build_network.py \
+            data/raw/switzerland.osm.pbf data/work/network.pkl
+
+      - name: Regionen rechnen (tf2loom, topo, loom)
+        run: |
+          ONLY="${{ github.event.inputs.regionen }}"
+          uv run --project tools/transitforge python pipeline/run_regions.py \
+            --network data/work/network.pkl --pbf data/raw/switzerland.osm.pbf \
+            --loom-bin tools/loom-bin ${ONLY:+--only "$ONLY"}
+
+      - name: Ergebnis einchecken
+        run: |
+          git config user.name "linienkarte-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/data
+          if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
+          git commit -m "Regionen gerechnet ($(date -u +%Y-%m-%d))"
+          git push
