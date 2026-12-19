@@ -47,8 +47,12 @@ def main():
 
     regs = json.load(open(a.config, encoding="utf-8"))["regionen"]
     if a.only:
-        keep = set(a.only.split(","))
-        regs = [r for r in regs if r["id"] in keep]
+        keep = {x.strip().lower() for x in a.only.split(",") if x.strip()}
+        known = {r["id"].lower() for r in regs}
+        unknown = sorted(keep - known)
+        if unknown:
+            raise SystemExit(f"Unbekannte Region(en): {', '.join(unknown)}. Vorhanden: {', '.join(sorted(known))}")
+        regs = [r for r in regs if r["id"].lower() in keep]
     out, work, binp = pathlib.Path(a.out), pathlib.Path(a.work), pathlib.Path(a.loom_bin)
     work.mkdir(parents=True, exist_ok=True)
 

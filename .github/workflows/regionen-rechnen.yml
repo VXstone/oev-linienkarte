@@ -31,6 +31,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Regionen prüfen
+        run: |
+          ONLY="${{ github.event.inputs.regionen }}"
+          python3 - "$ONLY" <<'PY'
+          import json, sys
+          only = {x.strip().lower() for x in sys.argv[1].split(",") if x.strip()}
+          known = {r["id"].lower() for r in json.load(open("config/regionen.json"))["regionen"]}
+          bad = sorted(only - known)
+          if bad:
+              sys.exit(f"Unbekannte Region(en): {', '.join(bad)}. Vorhanden: {', '.join(sorted(known))}")
+          print("Regionen:", ", ".join(sorted(only or known)))
+          PY
+
       # ---------- LOOM (topo, loom, transitmap) ----------
       - name: Pakete für LOOM (Solver CBC, libzip)
         run: |
@@ -107,4 +120,6 @@ jobs:
           git add web/data
           if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
           git commit -m "Regionen gerechnet ($(date -u +%Y-%m-%d))"
+          # falls main während des Laufs geändert wurde: Ergebnis obendrauf setzen
+          git pull --rebase origin "${GITHUB_REF_NAME}"
           git push
