@@ -112,6 +112,52 @@ def station(nid, coord, sid, label):
             "properties": {"id": nid, "station_id": sid, "station_label": label}}
 
 
+MERGE_DIST = 0.0015  # Grad, ca. 120 m
+
+
+def merge_nodes(feats, dist=MERGE_DIST):
+    """Gleiche Haltestelle (gleiche station_id, näher als dist) -> ein Knoten.
+
+    Ohne das hat jeder Abschnitt eigene Endknoten, der Graph zerfällt in
+    tausende Einzelteile, und topo (distConnectedComponents) vergleicht jeden
+    Knoten mit allen anderen im Umkreis von 10 km – quadratischer Aufwand.
+    Die Endpunkte der Abschnitte werden auf den gemeinsamen Knoten gesetzt.
+    """
+    pts = {f["properties"]["id"]: f for f in feats if f["geometry"]["type"] == "Point"}
+    keep, remap = {}, {}          # station_id -> [(lon, lat, id)], alte id -> neue id
+    cell = {}                     # Rasterzelle -> ids, für ungeteilte Knoten (ohne station_id)
+    for nid, f in pts.items():
+        p = f["properties"]
+        lon, lat = f["geometry"]["coordinates"]
+        sid = p.get("station_id")
+        if sid is None:
+            keep.setdefault(("_", nid), []).append((lon, lat, nid))
+            remap[nid] = nid
+            continue
+        hit = None
+        for (x, y, kid) in keep.get(sid, []):
+            if abs(x - lon) < dist and abs(y - lat) < dist:
+                hit = kid
+                break
+        if hit is None:
+            keep.setdefault(sid, []).append((lon, lat, nid))
+            hit = nid
+        remap[nid] = hit
+    out = [pts[k] for k in sorted(set(remap.values()))]
+    for f in feats:
+        if f["geometry"]["type"] != "LineString":
+            continue
+        p = f["properties"]
+        p["from"], p["to"] = remap[p["from"]], remap[p["to"]]
+        cs = f["geometry"]["coordinates"]
+        cs[0] = list(pts[p["from"]]["geometry"]["coordinates"])
+        cs[-1] = list(pts[p["to"]]["geometry"]["coordinates"])
+        if p["from"] == p["to"] and len(cs) <= 2:
+            continue  # zu Punkt geschrumpft
+        out.append(f)
+    return out
+
+
 def slug(s):
     return re.sub(r"[^A-Za-z0-9]+", "_", s).strip("_")[:60] or "x"
 
@@ -200,6 +246,8 @@ def main():
     for f in feats:
         for ln in f["properties"].get("lines", []):
             ln["color"] = lines[ln["id"]]["color"]
+
+    feats = merge_nodes(feats)
 
     json.dump({"type": "FeatureCollection", "features": feats}, open(a.out, "w"), separators=(",", ":"))
     if a.lines:

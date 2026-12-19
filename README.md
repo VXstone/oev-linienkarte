@@ -89,6 +89,10 @@ Direkt per Doppelklick geöffnet kann der Browser `data/` nicht laden; dann
 - **topo braucht Haltestellen an jedem Linienende:** sonst löscht es die Linie («orphan
   line»). `tf2loom.py` zerlegt jede Linie deshalb an ihren Haltestellen; Haltestellen
   mit gleichem Namen werden zusammengelegt.
+- **topo braucht gemeinsame Knoten:** Haben aneinanderstossende Abschnitte eigene
+  Endknoten, zerfällt der Graph in tausende Teile und topo rechnet quadratisch
+  (Bern: über 30 Min. statt 29 s). `tf2loom.py` legt deshalb gleiche Haltestellen
+  (gleicher Name, < ~120 m) auf einen Knoten zusammen.
 - **Knoten in der Karte:** Linien werden an Haltestellen noch mit kurzen Geraden
   verbunden; LOOM selbst zeichnet dort Bögen. Verbesserung geplant.
 
