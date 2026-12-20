@@ -6,8 +6,8 @@ Aufruf:
 topo erzeugt an Abzweigungen manchmal winzige Dreiecke oder Schlaufen aus
 Abschnitten von 20–30 m (Bern, Abzweig S6 / S3-S4 bei Ausserholligen). In der
 Karte werden daraus Spitzkehren. Hier werden Abschnitte kürzer als --min-len
-Meter auf einen Knoten zusammengezogen – ausser sie verbinden zwei verschiedene
-Haltestellen. Dabei entstehende Doppelabschnitte zwischen denselben zwei
+Meter auf einen Knoten zusammengezogen, sofern keiner ihrer Endknoten eine
+Haltestelle ist (Haltestellen bleiben, wo sie sind). Dabei entstehende Doppelabschnitte zwischen denselben zwei
 Knoten werden zu einem vereinigt (Linien zusammen), Schlaufen entfernt.
 """
 import argparse
@@ -49,8 +49,8 @@ def clean(fc, min_len=40.0):
                 continue
             if length_m(e["geometry"]["coordinates"]) >= min_len:
                 break
-            if is_st(u) and is_st(v) and nodes[u]["properties"].get("station_id") != nodes[v]["properties"].get("station_id"):
-                continue  # zwei echte Haltestellen: nicht verschmelzen
+            if is_st(u) or is_st(v):
+                continue  # Haltestellen bleiben, wo sie sind; nur reine Verzweigungsknoten zusammenziehen
             # Haltestelle behalten, sonst den Knoten mit mehr Abschnitten
             keep, drop = (u, v)
             if is_st(v) and not is_st(u) or (is_st(u) == is_st(v) and deg.get(v, 0) > deg.get(u, 0)):

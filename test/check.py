@@ -19,7 +19,11 @@ if trunk:
     need(order.index("10") < order.index("19"), "Linie 10 südlich von 19 (keine unnötige Kreuzung am Bahnhof)")
 need(any({nm[e["from"]], nm[e["to"]]} == {"Bärenplatz", "Zytglogge"} for e in E), "Abschnitt Bärenplatz–Zytglogge")
 need(not any("Wankdorf" in (nm[e["from"]], nm[e["to"]]) for e in E), "Ast Wankdorf ausserhalb der Region weggeschnitten")
-mixed = [e for e in E if any(l["label"] == "S1" for l in e["lines"]) and any(l["label"] != "S1" for l in e["lines"])]
+RAIL = {"S1", "S2"}
+mixed = [e for e in E if {l["label"] for l in e["lines"]} & RAIL and {l["label"] for l in e["lines"]} - RAIL]
 need(not mixed, "kein Abschnitt mit S-Bahn und Bus zusammen (Kreuzung nicht zusammengelegt)")
 need(any(any(l["label"] == "S1" for l in e["lines"]) for e in E), "S-Bahn S1 ist vorhanden")
+both = [e for e in E if {"S1", "S2"} <= {l["label"] for l in e["lines"]}
+        and "Bern Fischermätteli" in (nm.get(e["from"]), nm.get(e["to"]))]
+need(bool(both), "S1 und S2 (verschiedene Perrongleise) teilen sich den Fahrweg ab dem Bahnhof (logischer Fahrweg)")
 sys.exit(0 if ok else 1)

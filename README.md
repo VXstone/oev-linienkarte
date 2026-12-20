@@ -125,9 +125,17 @@ Direkt per Doppelklick geöffnet kann der Browser `data/` nicht laden; dann
 - **topo braucht gemeinsame Knoten:** Haben aneinanderstossende Abschnitte eigene
   Endknoten, zerfällt der Graph in tausende Teile und topo rechnet quadratisch
   (Bern: über 30 Min. statt 29 s). `tf2loom.py` legt deshalb gleiche Haltestellen
-  (gleicher Name, < 40 m, `halt_radius_m`) auf einen Knoten zusammen. Ein grösserer
-  Radius macht topo schneller, zieht aber Haltepunkte auf verschiedenen Strassen
-  zusammen (Köniz Zentrum).
+  (gleicher Name, < 10 m, `halt_radius_m`) auf einen Knoten zusammen – nur praktisch
+  gleiche Positionen; jede Linie fährt an ihren eigenen Haltepunkt.
+- **topo verwirft gleichnamige Haltestellen:** Beim Wiedereinfügen fasst topo alle
+  Haltestellen mit gleichem Namen im ganzen Graphen zusammen und fügt je Name höchstens 3
+  wieder ein; Linien ohne Haltestelle am Ende werden zurückgeschnitten. `tf2loom.py`
+  benennt Haltestellen für topo darum eindeutig («Name#Knoten»), `run_regions.py`
+  entfernt das Kennzeichen nach loom wieder.
+- **Grosse Bahnhöfe:** Jede Zugsrelation fährt über ihr eigenes Perrongleis; topo legt
+  die weit auseinanderliegenden Gleise nicht zusammen (Schleifen in Bern). Darum
+  «logischer Fahrweg» (`bahnhof_logisch`): je Bahnhof Mittelpunkt und Radius aus den
+  Haltepositionen, innerhalb des Kreises fährt jede Bahnlinie gerade durch den Mittelpunkt.
 - **Darstellung:** Abschnitte enden kurz vor dem Knoten, durchgehende Linien werden mit
   Bögen verbunden; Ecken des Versatzes sind begrenzt (sonst Stacheln); Linienbreite
   passt sich dem Zoom an. Wo viele Haltestellen dicht beieinander liegen (Bahnhof Bern),

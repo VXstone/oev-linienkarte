@@ -81,7 +81,9 @@ def main():
             subprocess.run([sys.executable, str(ROOT / "pipeline/tf2loom.py"), a.network, str(g), "--pbf", a.pbf,
                             "--bbox", ",".join(map(str, r["bbox"])), "--modes", ",".join(grp),
                             "--farben", a.farben, "--betreiber", a.betreiber, "--lines", str(lf),
-                            "--halt-radius", str(r.get("halt_radius_m", 40))], check=True)
+                            "--halt-radius", str(r.get("halt_radius_m", 10))]
+                           + (["--bahnhof-logisch"] if r.get("bahnhof_logisch", True) and set(grp) & {"train", "metro"} else []),
+                           check=True)
             if count(g) == 0:
                 continue
             topo_cmd = [str(binp / "topo"), "-d", str(r.get("topo_d", 30))]

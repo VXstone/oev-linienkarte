@@ -125,12 +125,13 @@ def station(nid, coord, sid, label):
             "properties": {"id": nid, "station_id": sid, "station_label": label}}
 
 
-def merge_nodes(feats, radius_m=40):
+def merge_nodes(feats, radius_m=10):
     """Gleiche Haltestelle (gleiche station_id, näher als radius_m) -> ein Knoten.
 
-    Der Radius ist bewusst klein (Standard 40 m): Haltepunkte derselben Haltestelle
-    auf verschiedenen Strassen (Köniz Zentrum, Brühlplatz) bleiben getrennt, nur
-    gegenüberliegende Kanten und mehrfach erfasste Haltepositionen fallen zusammen.
+    Der Radius ist bewusst klein (Standard 10 m): Jede Linie fährt an ihren eigenen
+    Haltepunkt; zusammen fallen nur praktisch gleiche Positionen (dieselbe Halteposition
+    in mehreren Relationen). Bahnhöfe laufen über den logischen Fahrweg (alle Linien
+    durch denselben Mittelpunkt) und fallen dadurch ohnehin zusammen.
 
     Ohne das hat jeder Abschnitt eigene Endknoten, der Graph zerfällt in
     tausende Einzelteile, und topo (distConnectedComponents) vergleicht jeden
@@ -172,6 +173,90 @@ def merge_nodes(feats, radius_m=40):
     return out
 
 
+# ---------- Logischer Fahrweg durch Bahnhöfe (nur Bahn) ----------
+# In grossen Bahnhöfen fährt jede Relation über ihr eigenes Perrongleis und ihre eigene
+# Weichenstrasse; topo kann diese 30–150 m auseinanderliegenden Gleise nicht zusammenlegen,
+# es entstehen Schleifen (Bern). Darum: je Bahnhof Mittelpunkt C und Radius R aus den
+# Haltepositionen selbst (R = grösster Abstand einer Halteposition von C + Zuschlag), und
+# innerhalb des Kreises führt jede Linie gerade durch C. Ausserhalb bleibt die Gleisgeometrie.
+STATION_MARGIN_M = 80
+STATION_R_MIN, STATION_R_MAX = 60, 450
+SAME_STATION_M = 700   # gleichnamige Haltepositionen bis zu diesem Abstand = derselbe Bahnhof
+
+
+def _to_m(lon, lat, lat0):
+    return (lon * 111320 * math.cos(math.radians(lat0)), lat * 110540)
+
+
+def _from_m(x, y, lat0):
+    return (x / (111320 * math.cos(math.radians(lat0))), y / 110540)
+
+
+def rail_stations(routes):
+    """Bahnhöfe aus allen Bahn-Haltepositionen: [(name, lon, lat, radius_m)]."""
+    by = {}
+    for r in routes:
+        for st in r.stops or []:
+            if st.name:
+                by.setdefault(st.name.strip(), []).append((st.lon, st.lat))
+    out = []
+    for name, pts in by.items():
+        clusters = []
+        for lon, lat in pts:
+            for c in clusters:
+                cl = c["sum"]
+                if math.hypot(*(a - b for a, b in zip(_to_m(lon, lat, lat), _to_m(cl[0] / c["n"], cl[1] / c["n"], lat)))) < SAME_STATION_M:
+                    c["pts"].append((lon, lat)); c["sum"] = (cl[0] + lon, cl[1] + lat); c["n"] += 1
+                    break
+            else:
+                clusters.append({"pts": [(lon, lat)], "sum": (lon, lat), "n": 1})
+        for c in clusters:
+            clon, clat = c["sum"][0] / c["n"], c["sum"][1] / c["n"]
+            cx, cy = _to_m(clon, clat, clat)
+            ext = max(math.hypot(*(a - b for a, b in zip(_to_m(lon, lat, clat), (cx, cy)))) for lon, lat in c["pts"])
+            out.append((name, clon, clat, min(STATION_R_MAX, max(STATION_R_MIN, ext + STATION_MARGIN_M))))
+    return out
+
+
+def snap_through_stations(line, stops, stations):
+    """Linie innerhalb jedes Bahnhofskreises gerade durch den Bahnhofsmittelpunkt führen.
+    Gibt (neue Linie, {Haltestellenname: (lon, lat)}) zurück."""
+    lat0 = line.coords[0][1]
+    lm = LineString([_to_m(x, y, lat0) for x, y in line.coords])
+    moved = {}
+    names = {(s.name or "").strip() for s in stops or []}
+    for name, clon, clat, rad in stations:
+        if name not in names:
+            continue
+        C = Point(_to_m(clon, clat, lat0))
+        if lm.distance(C) > rad:
+            continue
+        inside = lm.intersection(C.buffer(rad, 32))
+        pieces = [inside] if isinstance(inside, LineString) else [g for g in getattr(inside, "geoms", []) if isinstance(g, LineString)]
+        pieces = [pc for pc in pieces if not pc.is_empty and len(pc.coords) >= 2]
+        if not pieces:
+            continue
+        pc = min(pieces, key=lambda g: g.distance(C))
+        d0, d1 = sorted((lm.project(Point(pc.coords[0])), lm.project(Point(pc.coords[-1]))))
+        head = list(substring(lm, 0, d0).coords) if d0 > 0.5 else []
+        tail = list(substring(lm, d1, lm.length).coords) if d1 < lm.length - 0.5 else []
+        coords = head + [(C.x, C.y)] + tail
+        dedup = [coords[0]] + [c for a, c in zip(coords, coords[1:]) if math.hypot(c[0] - a[0], c[1] - a[1]) > 0.01]
+        if len(dedup) < 2:
+            continue
+        lm = LineString(dedup)
+        moved[name] = (clon, clat)
+    return LineString([_from_m(x, y, lat0) for x, y in lm.coords]), moved
+
+
+class _Stop:
+    __slots__ = ("name", "lon", "lat", "osm_id")
+
+    def __init__(self, s, lonlat=None):
+        self.name, self.osm_id = s.name, s.osm_id
+        self.lon, self.lat = lonlat if lonlat else (s.lon, s.lat)
+
+
 def slug(s):
     return re.sub(r"[^A-Za-z0-9]+", "_", s).strip("_")[:60] or "x"
 
@@ -185,7 +270,9 @@ def main():
     ap.add_argument("--modes", default="train,metro,tram,bus,ferry")
     ap.add_argument("--farben", help="config/farben.json")
     ap.add_argument("--betreiber", help="config/betreiber.json (Namen vereinheitlichen)")
-    ap.add_argument("--halt-radius", type=float, default=40,
+    ap.add_argument("--bahnhof-logisch", action="store_true",
+                    help="Bahnlinien innerhalb von Bahnhöfen gerade durch den Bahnhofsmittelpunkt führen")
+    ap.add_argument("--halt-radius", type=float, default=10,
                     help="gleichnamige Haltestellen bis zu diesem Abstand (m) auf einen Knoten legen")
     ap.add_argument("--lines", help="Ausgabe lines.json")
     a = ap.parse_args()
@@ -202,6 +289,11 @@ def main():
 
     feats, lines = [], {}
     skipped = 0
+    stations = []
+    if a.bahnhof_logisch:
+        stations = rail_stations([r for r in net.routes.values()
+                                  if MODES.get(r.route_type) in ("train", "metro") and MODES.get(r.route_type) in modes])
+        print(f"{len(stations)} Bahnhöfe für den logischen Fahrweg", file=sys.stderr)
     for rid, r in net.routes.items():
         mode = MODES.get(r.route_type)
         if mode not in modes or r.geometry is None:
@@ -243,7 +335,11 @@ def main():
         # line» und gelöscht). Darum: Linie an ihren Haltestellen zerlegen,
         # Knoten mit station_id/station_label (wie gtfs2graph).
         for i, p in enumerate(parts):
-            cuts = stop_cuts(p, r.stops)
+            stops = r.stops
+            if stations and mode in ("train", "metro"):
+                p, moved = snap_through_stations(p, r.stops, stations)
+                stops = [_Stop(st, moved.get((st.name or "").strip())) for st in (r.stops or [])]
+            cuts = stop_cuts(p, stops)
             if len(cuts) < 2:
                 # ohne brauchbare Haltestellen: Endpunkte als Haltestellen
                 # Name leer lassen: der Start-/Zielname der Linie stimmt am zugeschnittenen Ende nicht
