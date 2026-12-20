@@ -8,6 +8,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 321: Toffen → Riggisberg",
    "Bus 321: Toffen → Riggisberg → Rüeggisberg → Riggisberg",
@@ -28,6 +31,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S2: Langnau i.E. => Laupen",
    "S2: Laupen => Langnau i.E."
@@ -46,6 +52,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S44: Solothurn => Thun",
    "S44: Thun => Solothurn",
@@ -68,6 +77,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 100: Bern → Aarberg",
    "Bus 100: Aarberg → Bern"
@@ -86,6 +98,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 365: Aarberg → Seedorf BE",
    "Bus 365: Seedorf BE → Aarberg",
@@ -106,6 +121,9 @@
   "route": "train",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS"
+  ],
   "namen": [
    "S8: Jegenstorf → Bern",
    "S8: Bern → Jegenstorf",
@@ -128,6 +146,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S1: Thun => Fribourg",
    "S1: Fribourg => Thun"
@@ -146,6 +167,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 38: Mattstetten → Bäriswil BE → Schönbühl RBS",
    "Bus 38: Schönbühl RBS → Mattstetten",
@@ -170,6 +194,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S6: Schwarzenburg → Bern",
    "S6: Bern → Schwarzenburg"
@@ -188,6 +215,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S5: Neuchâtel => Bern",
    "S5: Bern => Avenches",
@@ -210,6 +240,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S51: Bern Brünnen Westside → Bern",
    "S51: Bern → Bern Brünnen Westside"
@@ -228,6 +261,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S52: Murten => Bern",
    "S52: Bern => Murten"
@@ -246,6 +282,9 @@
   "route": "train",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS"
+  ],
   "namen": [
    "S7: Bern → Worb Dorf",
    "S7: Worb Dorf → Bern",
@@ -268,6 +307,9 @@
   "route": "train",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS"
+  ],
   "namen": [
    "S9: Unterzollikofen → Bern",
    "S9: Bern → Unterzollikofen"
@@ -286,6 +328,9 @@
   "route": "tram",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Tram 7: Bümpliz → Bahnhof → Ostring",
    "Tram 7: Ostring → Bahnhof → Bümpliz"
@@ -304,6 +349,9 @@
   "route": "tram",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Tram 3: Weissenbühl → Bahnhof",
    "Tram 3: Bahnhof → Weissenbühl"
@@ -322,6 +370,9 @@
   "route": "tram",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Tram 6: Fischermätteli → Bahnhof → Worb Dorf",
    "Tram 6: Worb Dorf → Bahnhof → Fischermätteli"
@@ -340,6 +391,9 @@
   "route": "tram",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Tram 9: Wankdorf Bahnhof → Bahnhof → Wabern",
    "Tram 9: Wabern → Bahnhof → Wankdorf Bahnhof"
@@ -358,6 +412,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 15: Ostermundigen, Rüti → Bern, Bahnhof",
    "Bus 15: Bern, Bahnhof → Ostermundigen, Rüti"
@@ -376,6 +433,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 16: Spiegel, Gurten-Gartenstadt → Köniz, Zentrum",
    "Bus 16: Köniz, Zentrum → Spiegel, Gurten-Gartenstadt"
@@ -394,6 +454,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 17: Bern, Bahnhof → Köniz, Weiermatt",
    "Bus 17: Köniz, Weiermatt → Bern, Bahnhof"
@@ -412,6 +475,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 19: Bern, Elfenau → Bahnhof → Spiegel, Blinzern",
    "Bus 19: Spiegel, Blinzern → Gurten-Gartenstadt → Bahnhof → Bern, Elfenau",
@@ -436,6 +502,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 26: Bern, Breitenrain → Wylergut",
    "Bus 26: Bern, Wylergut → Breitenrain"
@@ -454,6 +523,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 28: Bern, Wankdorf Bahnhof → Weissenbühl Bahnhof",
    "Bus 28: Bern, Weissenbühl Bahnhof → Wankdorf Bahnhof",
@@ -476,6 +548,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 30: Bern, Bahnhof → Marzilistrasse",
    "Bus 30: Bern, Marzilistrasse → Bahnhof"
@@ -494,6 +569,9 @@
   "route": "train",
   "betreiber": "SBB",
   "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
   "namen": [
    "IC 1: Genève-Aéroport => St. Gallen",
    "IC 1 : St. Gallen => Genève-Aéroport"
@@ -512,6 +590,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus M78: Belp => Bern Bahnhof",
    "Bus M78: Bern Bahnhof => Wabern => Belp"
@@ -530,6 +611,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 101: Bern → Hinterkappelen",
    "Bus 101: Bern → Kappelenring",
@@ -556,6 +640,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 36: Bern, Breitenrain → Münchenbuchsee, Hüslimoos",
    "Bus 36: Münchenbuchsee, Hüslimoos → Bern, Breitenrain",
@@ -578,6 +665,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 130: Thörishaus Dorf, Bahnhof → Neuenegg, Louelemoos",
    "Bus 130: Neuenegg, Louelemoos → Thörishaus Dorf, Bahnhof"
@@ -596,6 +686,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 104: Bern → Wahlendorf",
    "Bus 104: Wahlendorf → Bern"
@@ -614,6 +707,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 41: Zollikofen, Bahnhof → Bern, Breitenrain",
    "Bus 41: Bern, Breitenrain → Zollikofen, Bahnhof",
@@ -636,6 +732,9 @@
   "route": "trolleybus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 10: Schliern → Bern, Bahnhof",
    "Bus 10: Bern, Bahnhof → Schliern"
@@ -654,6 +753,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 102: Bern → Säriswil",
    "Bus 102: Säriswil → Bern"
@@ -672,6 +774,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 106: Bern → Zollikofen",
    "Bus 106: Zollikofen → Bern"
@@ -690,6 +795,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 107: Bern → Uettligen",
    "Bus 107: Uettligen → Bern",
@@ -712,6 +820,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 40: Allmendingen bei Bern → Ittigen, Kappelisacker",
    "Bus 40: Ittigen, Kappelisacker → Allmendingen bei Bern",
@@ -736,6 +847,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 29: Niederwangen, Bahnhof → Wabern, Lindenweg",
    "Bus 29: Wabern, Lindenweg → Niederwangen, Bahnhof"
@@ -754,6 +868,10 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil",
+   "SVB"
+  ],
   "namen": [
    "Bus 31: Niederwangen, Erle → Bern, Brunnadernstrasse",
    "Bus 31: Bern, Brunnadernstrasse → Niederwangen, Erle",
@@ -780,6 +898,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 160: Konolfingen => Bern Flughafen",
    "Bus 160: Bern Flughafen => Konolfingen",
@@ -810,6 +931,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 27: Niederwangen, Bahnhof → Bern, Weyermannshaus Bad",
    "Bus 27: Bern, Weyermannshaus Bad → Niederwangen, Bahnhof"
@@ -828,6 +952,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 32: Riedbach, Bahnhof → Bümpliz, Bachmätteli",
    "Bus 32: Bümpliz, Bachmätteli → Riedbach, Bahnhof"
@@ -846,6 +973,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 21: Bern, Bahnhof → Bremgarten BE, Stuckishaus",
    "Bus 21: Bremgarten BE, Stuckishaus → Bern, Bahnhof"
@@ -864,6 +994,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 34: Unterzollikofen, Bahnhof → Zollikofen, Hirzenfeld",
    "Bus 34: Zollikofen, Hirzenfeld → Unterzollikofen → Bern, Bahnhof",
@@ -888,6 +1021,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 43: Ittigen, Bahnhof → Kappelisacker",
    "Bus 43: Ittigen, Kappelisacker → Bahnhof"
@@ -906,6 +1042,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 46: Bolligen, Bahnhof → Habstetten, Rössli",
    "Bus 46: Habstetten, Rössli → Bolligen, Bahnhof"
@@ -924,6 +1063,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 47: Ittigen, Mannenberg → Bolligen, Bahnhof",
    "Bus 47: Bolligen, Bahnhof → Ittigen, Mannenberg"
@@ -942,6 +1084,10 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS",
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 44: Bolligen, Bahnhof → Gümligen, Sonnenfeld",
    "Bus 44: Gümligen, Sonnenfeld → Bolligen, Bahnhof",
@@ -972,6 +1118,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 48: Papiermühle → Ittigen → Habstetten, Rössli",
    "Bus 48: Papiermühle → Ittigen → Habstetten → Bolligen, Altes Schulhaus",
@@ -992,6 +1141,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 332: Belp, Bahnhof → Aemmenmatt",
    "Bus 332: Belp, Aemmenmatt → Bahnhof"
@@ -1010,6 +1162,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 331: Belp, Bahnhof → Riedli",
    "Bus 331: Belp, Riedli → Bahnhof"
@@ -1028,6 +1183,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus M81: Bern Bahnhof → Bern, Monbijou → Liebefeld, Liebefeld Park → Köniz, Schloss → Schliern, Bus-Endstation",
    "Bus M81: Schliern, Bus-Endstation → Köniz, Schloss → Liebefeld, Liebefeld Park → Bern, Monbijou → Bern Bahnhof"
@@ -1046,6 +1204,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 340: Niedermuhlern → Kühlewil → Wabern",
    "Bus 340: Wabern → Kühlewil → Niedermuhlern",
@@ -1068,6 +1229,9 @@
   "route": "train",
   "betreiber": "SBB",
   "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
   "namen": [
    "IC 8: Brig => Romanshorn",
    "IC 8: Romanshorn => Brig"
@@ -1086,6 +1250,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 871: Jegenstorf → Balm bei Messen",
    "Bus 871: Balm bei Messen → Jegenstorf",
@@ -1112,6 +1279,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 791: Worb Dorf → Walkringen",
    "Bus 791: Walkringen → Worb Dorf"
@@ -1130,6 +1300,9 @@
   "route": "train",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS"
+  ],
   "namen": [
    "RE5: Bern → Fraubrunnen → Solothurn",
    "RE5: Solothurn → Fraubrunnen → Bern",
@@ -1152,6 +1325,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S3: Biel/Bienne => Belp",
    "S3: Belp => Biel/Bienne"
@@ -1170,6 +1346,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S4: Thun => Langnau i.E.",
    "S4: Langnau i.E. => Thun"
@@ -1188,6 +1367,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 570: Mühleberg → Oberei bei Mühleberg → Bern Brünnen Westside",
    "Bus 570: Bern Brünnen Westside → Oberei bei Mühleberg → Mühleberg"
@@ -1206,6 +1388,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 560: Mühleberg → Gümmenen → Bern Brünnen Westside",
    "Bus 560: Bern Brünnen Westside → Gümmenen → Mühleberg",
@@ -1232,6 +1417,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 631: Köniz → Riggisberg",
    "Bus 631: Riggisberg → Köniz"
@@ -1250,6 +1438,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 451: Hindelbank => Bolligen",
    "Bus 451: Bolligen => Hindelbank"
@@ -1268,6 +1459,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 781: Boll-Utzigen → Utzigen",
    "Bus 781: Utzigen → Boll-Utzigen"
@@ -1286,6 +1480,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 782: Boll-Utzigen → Boll → Boll-Utzigen"
   ],
@@ -1302,6 +1499,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 792: Worb Dorf → Biglen",
    "Bus 792: Biglen → Worb Dorf"
@@ -1320,6 +1520,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 793: Worb Dorf → Schlosswil → Grosshöchstetten",
    "Bus 793: Grosshöchstetten → Schlosswil → Worb Dorf",
@@ -1344,6 +1547,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 105: Bern → Lyss",
    "Bus 105: Seedorf → Bern",
@@ -1366,6 +1572,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 131: Flamatt → Niedermettlen → Albligen",
    "Bus 131: Albligen → Niedermettlen → Flamatt",
@@ -1388,6 +1597,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 103: Bern, Hauptbahnhof → Neufeld P+R",
    "Bus 103: Bern, Neufeld P+R → Hauptbahnhof"
@@ -1406,6 +1618,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
   "namen": [
    "Bus 898: Büren an der Aare → Schnottwil → Münchenbuchsee",
    "Bus 898: Münchenbuchsee → Schnottwil → Büren an der Aare",
@@ -1428,6 +1643,9 @@
   "route": "train",
   "betreiber": "SBB",
   "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
   "namen": [
    "IC 6: Brig => Basel SBB",
    "IC 6: Basel SBB => Brig"
@@ -1446,6 +1664,9 @@
   "route": "train",
   "betreiber": "SBB",
   "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
   "namen": [
    "IC 61: Interlaken Ost => Basel SBB",
    "IC 61: Basel SBB => Interlaken Ost"
@@ -1464,6 +1685,9 @@
   "route": "train",
   "betreiber": "SBB",
   "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
   "namen": [
    "IR 15: Luzern => Genève-Aéroport",
    "IR 15: Genève-Aéroport => Luzern"
@@ -1482,6 +1706,9 @@
   "route": "train",
   "betreiber": "SBB",
   "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
   "namen": [
    "IR16: Zürich => Bern",
    "IR16: Bern => Zürich"
@@ -1500,6 +1727,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "ch-integral",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [],
   "relationen": [
    7795135,
@@ -1515,6 +1745,9 @@
   "route": "tram",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Tram 8: Saali → Bahnhof → Brünnen Westside Bahnhof",
    "Tram 8: Brünnen Westside Bahnhof → Bahnhof → Saali"
@@ -1533,6 +1766,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 22: Wabern, Kleinwabern → Bern, Brünnen Westside Bahnhof",
    "Bus 22: Bern, Brünnen Westside Bahnhof → Wabern, Kleinwabern"
@@ -1551,6 +1787,9 @@
   "route": "bus",
   "betreiber": "Flixbus",
   "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
   "namen": [
    "Flixbus N106: München ZOB => Lyon, Gerland",
    "Flixbus N106: Lyon, Gerland => München ZOB"
@@ -1569,6 +1808,9 @@
   "route": "bus",
   "betreiber": "Flixbus",
   "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
   "namen": [
    "Flixbus 106: München ZOB => Lyon, Gerland",
    "Flixbus 106: Lyon, Gerland => München ZOB"
@@ -1587,6 +1829,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 168: Worb Dorf => Trimstein => Münsingen",
    "Bus 168: Münsingen => Trimstein => Worb Dorf",
@@ -1609,6 +1854,9 @@
   "route": "bus",
   "betreiber": "Moonliner",
   "network": "Moonliner",
+  "betreiber_osm": [
+   "Moonliner"
+  ],
   "namen": [
    "Bus M19: Moonliner Belp -> Gurzelen"
   ],
@@ -1625,6 +1873,9 @@
   "route": "bus",
   "betreiber": "Flixbus",
   "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
   "namen": [
    "Flixbus 417: Udine, Autostazione => Fribourg, BCF Arena",
    "Flixbus 417: Fribourg, BCF Arena => Udine, Autostazione"
@@ -1643,6 +1894,9 @@
   "route": "bus",
   "betreiber": "Flixbus",
   "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
   "namen": [
    "Flixbus 437: Fribourg, BCF Arena => Milano, Lampugnano",
    "Flixbus 437: Milano, Lampugnano => Fribourg, BCF Arena"
@@ -1661,6 +1915,9 @@
   "route": "bus",
   "betreiber": "Flixbus",
   "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
   "namen": [
    "Flixbus 306: Ulm, Eberhard-Finckh-Straße => Lyon, Gerland",
    "Flixbus 306: Lyon, Gerland => Ulm, Eberhard-Finckh-Straße"
@@ -1679,6 +1936,9 @@
   "route": "bus",
   "betreiber": "Flixbus",
   "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
   "namen": [
    "Flixbus 477: Milano, Lampugnano => Bern, Car-Terminal Neufeld",
    "Flixbus 477: Bern, Car-Terminal Neufeld => Milano, Lampugnano"
@@ -1697,6 +1957,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 25: Bern, Gäbelbach → Bümpliz",
    "Bus 25: Bern, Bümpliz → Gäbelbach"
@@ -1715,6 +1978,9 @@
   "route": "trolleybus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 12: Bern, Zentrum Paul Klee → Bahnhof → Holligen",
    "Bus 12: Bern, Holligen → Bahnhof → Zentrum Paul Klee"
@@ -1733,6 +1999,9 @@
   "route": "trolleybus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 20: Bern, Wankdorf Bahnhof → Bahnhof → Länggasse",
    "Bus 20: Bern, Länggasse → Bahnhof → Wankdorf Bahnhof"
@@ -1751,6 +2020,9 @@
   "route": "trolleybus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Bus 11: Bern, Neufeld P+R → Bahnhof",
    "Bus 11: Bern, Bahnhof → Neufeld P+R"
@@ -1769,6 +2041,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 167: Oberdiessbach => Münsingen",
    "Bus 167: Münsingen => Oberdiessbach"
@@ -1787,6 +2062,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 165: Kirchdorf BE => Münsingen",
    "Bus 165: Münsingen => Kirchdorf BE"
@@ -1805,6 +2083,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 162: Münsingen, Bahnhof => Sonnhalde",
    "Bus 162: Münsingen, Sonnhalde => Bahnhof"
@@ -1823,6 +2104,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 161: Münsingen, Spital => Bahnhof",
    "Bus 161: Münsingen, Bahnhof => Spital"
@@ -1841,6 +2125,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 163: Münsingen, Brückreuti => Schlossmatt => Bahnhof",
    "Bus 163: Münsingen, Bahnhof => Schlossmatt => Brückreuti",
@@ -1875,6 +2162,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 166: Kaufdorf => Wichtrach",
    "Bus 166: Wichtrach => Kaufdorf"
@@ -1893,6 +2183,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "ch-integral",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "IR65: Biel -> Bern",
    "IR65: Bern -> Biel"
@@ -1911,6 +2204,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero;CH-VS",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "RE1: Domodossola => Bern",
    "RE1: Bern => Domodossola"
@@ -1929,6 +2225,9 @@
   "route": "bus",
   "betreiber": "Flixbus",
   "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
   "namen": [
    "Flixbus 122: Frankfurt (Main) Hauptbahnhof => Lyon, Gerland",
    "Flixbus 122: Lyon, Gerland => Frankfurt (Main) Hauptbahnhof"
@@ -1947,6 +2246,9 @@
   "route": "bus",
   "betreiber": "Flixbus",
   "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
   "namen": [
    "Flixbus N122: Frankfurt (Main) Hauptbahnhof => Lyon, Gerland",
    "Flixbus N122: Lyon, Gerland => Frankfurt (Main) Hauptbahnhof"
@@ -1965,6 +2267,9 @@
   "route": "bus",
   "betreiber": "Flixbus",
   "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
   "namen": [
    "Flixbus N1156: Zürich HB, Carpark Sihlquai → Lisboa, Sete Rios (Jardim Zoológico) (IC)"
   ],
@@ -1981,6 +2286,9 @@
   "route": "bus",
   "betreiber": "RBS",
   "network": "Libero",
+  "betreiber_osm": [
+   "RBS"
+  ],
   "namen": [
    "Bus 33: Bremgarten BE, Seftau → Worblaufen, Bahnhof",
    "Bus 33: Worblaufen, Bahnhof → Bremgarten BE, Seftau",
@@ -2003,6 +2311,9 @@
   "route": "train",
   "betreiber": "SBB",
   "network": "ch-direct",
+  "betreiber_osm": [
+   "SBB"
+  ],
   "namen": [
    "EC: Milano Centrale => Basel SBB",
    "EC: Basel SBB => Milano Centrale"
@@ -2021,6 +2332,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 795: Rubigen → Worb Dorf",
    "Bus 795: Worb Dorf → Rubigen"
@@ -2039,6 +2353,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 794: Rüfenacht, Sperlisacher → Worb Dorf",
    "Bus 794: Worb Dorf → Rüfenacht, Sperlisacher"
@@ -2057,6 +2374,9 @@
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
   "namen": [
    "Bus 621: Oberbalm → Niederscherli",
    "Bus 621: Niederscherli → Oberbalm"
@@ -2075,6 +2395,9 @@
   "route": "train",
   "betreiber": "SBB",
   "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
   "namen": [
    "IR35: Chur => Bern",
    "IR35: Bern => Chur"
@@ -2093,6 +2416,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "ch-integral",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "IR 66: Bern -> La Chaux-de-Fonds",
    "IR 66: La Chaux-de-Fonds -> Bern"
@@ -2111,6 +2437,9 @@
   "route": "train",
   "betreiber": "tpf",
   "network": "Frimobil;Libero",
+  "betreiber_osm": [
+   "TPF"
+  ],
   "namen": [
    "RE2: Bern => Broc-Chocolaterie",
    "RE2: Broc-Chocolaterie => Bern"
@@ -2129,6 +2458,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S31: Belp => Biel/Bienne",
    "S31: Biel/Bienne => Belp"
@@ -2147,6 +2479,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S41: Thun => Solothurn",
    "S41: Solothurn => Thun"
@@ -2165,6 +2500,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S42: Thun => Hasle-Rüegsau",
    "S42: Hasle-Rüegsau => Thun"
@@ -2183,6 +2521,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S43: Thun => Konolfingen",
    "S43: Konolfingen => Thun"
@@ -2201,6 +2542,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S21: Thun => Konolfingen",
    "S21: Konolfingen => Thun"
@@ -2219,6 +2563,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S46: Solothurn => Ostermundigen"
   ],
@@ -2235,6 +2582,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S11: Thun => Bern"
   ],
@@ -2251,6 +2601,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "S22: Langnau i.E. => Bern",
    "S22: Bern => Langnau i.E."
@@ -2269,6 +2622,9 @@
   "route": "train",
   "betreiber": "SBB",
   "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
   "namen": [
    "IC 81: Interlaken Ost => Romanshorn",
    "IC 81: Romanshorn => Interlaken Ost"
@@ -2287,6 +2643,9 @@
   "route": "train",
   "betreiber": "BLS",
   "network": "Libero;Passepartout",
+  "betreiber_osm": [
+   "BLS"
+  ],
   "namen": [
    "RE7: Luzern => Bern",
    "RE7: Bern => Luzern"
@@ -2305,6 +2664,9 @@
   "route": "bus",
   "betreiber": "Verkehrsbetriebe Biel",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "VB"
+  ],
   "namen": [
    "Moonliner M10: Biel/Bienne, Bahnhof/Gare → Brügg → Studen → Lyss → Schüpfen → Bern, Bahnhof",
    "Moonliner M10: Bern, Bahnhof → Schüpfen → Lyss → Studen → Brügg → Biel/Bienne, Bahnhof/Gare → Biel/Bienne, Orpundplatz",
@@ -2325,6 +2687,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Moonliner M74: Bern, Ostring → Sonnenhof",
    "Moonliner M74: Bern, Ostring → Bärenpark → Bahnhof",
@@ -2345,6 +2710,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Moonliner M71: Bern, Guisanplatz Expo → Breitenrain → Bahnhof",
    "Moonliner M71: Bern, Bahnhof → Breitenrain → Guisanplatz Expo"
@@ -2363,6 +2731,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Moonliner M88: Bern, Länggasse → Bahnhof",
    "Moonliner M88: Bern, Bahnhof → Länggasse"
@@ -2381,6 +2752,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Moonliner M89: Bremgarten BE, Stuckishaus → Bern, Rossfeld → Bern, Bierhübeli → Bern, Bahnhof",
    "Moonliner M89: Bern, Bahnhof → Bern, Bierhübeli → Bern, Rossfeld → Bremgarten BE, Stuckishaus"
@@ -2399,6 +2773,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Moonliner M76: Bern, Saali → Thunplatz → Bahnhof",
    "Moonliner M76: Bern, Bahnhof → Thunplatz → Saali"
@@ -2417,6 +2794,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Moonliner M73: Ostermundigen, Rüti → Bern, Rosengarteni → Bern, Bahnhof",
    "Moonliner M73: Bern, Bahnhof → Bern, Rosengarteni → Ostermundigen, Wegmühlegässli",
@@ -2439,6 +2819,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Moonliner M77: Bern, Elfenau → Tierpark → Bahnhof",
    "Moonliner M77: Bern, Bahnhof → Tierpark → Elfenau"
@@ -2457,6 +2840,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Moonliner M82: Spiegel, Blinzern → Bern, Wander → Bern, Bahnhof",
    "Moonliner M82: Bern, Bahnhof → Bern, Wander → Spiegel, Blinzern"
@@ -2475,6 +2861,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Moonliner M80: Köniz, Weiermatt → Bern, Fischermätteli → Bern, Brunnhof → Bern Bahnhof",
    "Moonliner M80: Bern Bahnhof → Bern, Brunnhof → Bern, Fischermätteli → Köniz, Weiermatt"
@@ -2493,6 +2882,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero;Moonliner",
+  "betreiber_osm": [
+   "Bernmobil"
+  ],
   "namen": [
    "Moonliner M79: Wabern, Kleinwabern → Wabern, Tram-Endstation → Bern, Sandrain → Bern, Sulgenau → Bern Bahnhof",
    "Moonliner M79: Bern Bahnhof → Bern, Sulgenau → Bern, Sandrain → Wabern, Tram-Endstation → Wabern, Kleinwabern"
@@ -2511,6 +2903,9 @@
   "route": "bus",
   "betreiber": "Bernmobil",
   "network": "Libero",
+  "betreiber_osm": [
+   "SVB"
+  ],
   "namen": [
    "Bus 333: Belp, Bahnhof → Hühnerhubel",
    "Bus 333: Hühnerhubel → Belp, Bahnhof"

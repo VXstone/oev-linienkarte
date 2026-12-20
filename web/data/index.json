@@ -16,6 +16,23 @@
    "stand": "2026-12-20",
    "linien": 131,
    "abschnitte": 1683
+  },
+  {
+   "id": "engadin",
+   "name": "Engadin",
+   "bbox": [
+    46.36,
+    9.66,
+    46.92,
+    10.5
+   ],
+   "center": [
+    46.64,
+    10.08
+   ],
+   "stand": "2026-12-20",
+   "linien": 77,
+   "abschnitte": 949
   }
  ]
 }

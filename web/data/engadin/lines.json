@@ -1,0 +1,1711 @@
+{
+ "train_RhB_R_16": {
+  "id": "train_RhB_R_16",
+  "label": "R 16",
+  "color": "3a89c0",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "R 16: Chur => Arosa",
+   "R 16: Arosa => Chur"
+  ],
+  "relationen": [
+   89789,
+   19392474
+  ]
+ },
+ "train_RhB_RE24_RE4": {
+  "id": "train_RhB_RE24_RE4",
+  "label": "RE24;RE4",
+  "color": "a36e08",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "RE4/RE24: Scuol-Tarasp => Klosters Platz => Landquart",
+   "RE24/RE4: Landquart => Klosters Platz => Scuol-Tarasp"
+  ],
+  "relationen": [
+   89792,
+   20786089
+  ]
+ },
+ "train_RhB_IR38": {
+  "id": "train_RhB_IR38",
+  "label": "IR38",
+  "color": "ea8d1d",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "IR38: Chur => St. Moritz",
+   "IR38: St. Moritz => Chur"
+  ],
+  "relationen": [
+   89799,
+   19392909
+  ]
+ },
+ "train_RhB_RE24_RE2": {
+  "id": "train_RhB_RE24_RE2",
+  "label": "RE24;RE2",
+  "color": "a36e08",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "RE24/RE2: Landquart => Klosters Platz => Davos Platz",
+   "RE2/RE24: Davos Platz => Klosters Platz => Landquart"
+  ],
+  "relationen": [
+   89802,
+   20786088
+  ]
+ },
+ "train_RhB_RE13_RE1_R1": {
+  "id": "train_RhB_RE13_RE1_R1",
+  "label": "RE13;RE1;R1",
+  "color": "18acaa",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "RE13/RE1/R1: Landquart => Klosters Platz => Filisur",
+   "R1/RE1/RE13: Filisur => Klosters Platz => Landquart"
+  ],
+  "relationen": [
+   89815,
+   20786091
+  ]
+ },
+ "train_Rh_tische_Bahn_915": {
+  "id": "train_Rh_tische_Bahn_915",
+  "label": "915",
+  "color": "5b2e91",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Rhätische Bahn",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "Rhätische Bahn"
+  ],
+  "namen": [
+   "R1/R11: Davos Platz => Filisur",
+   "R1/R11: Filisur => Davos Platz"
+  ],
+  "relationen": [
+   89834,
+   19392910
+  ]
+ },
+ "train_RhB_R15": {
+  "id": "train_RhB_R15",
+  "label": "R15",
+  "color": "cc191f",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "R15: Scuol-Tarasp => Pontresina",
+   "R15: Pontresina => Scuol-Tarasp"
+  ],
+  "relationen": [
+   89839,
+   19391746
+  ]
+ },
+ "bus_PostAuto_AG_923": {
+  "id": "bus_PostAuto_AG_923",
+  "label": "923",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 923: Sur En → Tarasp",
+   "Bus 923: Scuol-Tarasp → Sent",
+   "Bus 923: Tarasp → Scuol-Tarasp",
+   "Bus 923: Tarasp → Sur En",
+   "Bus 923: Sent → Scuol-Tarasp",
+   "Bus 923: Scuol-Tarasp → Tarasp"
+  ],
+  "relationen": [
+   407724,
+   12293263,
+   12293264,
+   12293265,
+   12293266,
+   12293267
+  ]
+ },
+ "bus_PostAuto_AG_631": {
+  "id": "bus_PostAuto_AG_631",
+  "label": "631",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR;Arcobaleno",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 631: St. Moritz → Lugano",
+   "Bus 631: Lugano → St. Moritz"
+  ],
+  "relationen": [
+   1126984,
+   12278732
+  ]
+ },
+ "bus_BuS_eb_606": {
+  "id": "bus_BuS_eb_606",
+  "label": "606",
+  "color": "439cd9",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BuS/eb",
+  "network": "CH-GR;Engadinmobil",
+  "betreiber_osm": [
+   "BuS/eb"
+  ],
+  "namen": [
+   "Bus 606: Chamues-ch → St. Moritz",
+   "Bus 606: St. Moritz → Chamues-ch"
+  ],
+  "relationen": [
+   1389951,
+   12182196
+  ]
+ },
+ "bus_BGB_592": {
+  "id": "bus_BGB_592",
+  "label": "592",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BGB",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "BGB"
+  ],
+  "namen": [
+   "Bus 592: Bergün/Bravuogn => Val Tuors",
+   "Bus 592: Val Tuors => Bergün/Bravuogn"
+  ],
+  "relationen": [
+   1749747,
+   12270491
+  ]
+ },
+ "bus_BGB_591": {
+  "id": "bus_BGB_591",
+  "label": "591",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BGB",
+  "network": null,
+  "betreiber_osm": [
+   "BGB"
+  ],
+  "namen": [
+   "Bus 591: Bergün/Bravuogn => Stugl/Stuls",
+   "Bus 591: Stugl/Stuls => Bergün/Bravuogn"
+  ],
+  "relationen": [
+   1752173,
+   12270476
+  ]
+ },
+ "bus_PostAuto_AG_701": {
+  "id": "bus_PostAuto_AG_701",
+  "label": "701",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 701: Samedan → Le Prese",
+   "Bus 701: Le Prese → Samedan"
+  ],
+  "relationen": [
+   2257824,
+   12285472
+  ]
+ },
+ "bus_PostAuto_AG_851": {
+  "id": "bus_PostAuto_AG_851",
+  "label": "851",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 851: Guarda, Staziun → Guarda, Cumün",
+   "Bus 851: Guarda, Cumün → Guarda, Staziun"
+  ],
+  "relationen": [
+   2423958,
+   12290083
+  ]
+ },
+ "bus_PostAuto_AG_811": {
+  "id": "bus_PostAuto_AG_811",
+  "label": "811",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 811: Zernez → Mals/Malles",
+   "Bus 811: Mals/Malles → Zernez"
+  ],
+  "relationen": [
+   2458019,
+   12289360
+  ]
+ },
+ "bus_ASL_815": {
+  "id": "bus_ASL_815",
+  "label": "815",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASL",
+  "network": null,
+  "betreiber_osm": [
+   "ASL"
+  ],
+  "namen": [
+   "Bus 815: Zernez → Livigno",
+   "Bus 815: Livigno → Zernez"
+  ],
+  "relationen": [
+   2458020,
+   12289515
+  ]
+ },
+ "bus_PostAuto_AG_832": {
+  "id": "bus_PostAuto_AG_832",
+  "label": "832",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 832: Fuldera → Lü",
+   "Bus 832: Lü → Fuldera"
+  ],
+  "relationen": [
+   2458041,
+   12290070
+  ]
+ },
+ "bus_PostAuto_AG_831": {
+  "id": "bus_PostAuto_AG_831",
+  "label": "831",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 831: Fuldera → Pra da Vau",
+   "Bus 831: Pra da Vau → Fuldera"
+  ],
+  "relationen": [
+   2458042,
+   12290066
+  ]
+ },
+ "bus_PostAuto_AG_921": {
+  "id": "bus_PostAuto_AG_921",
+  "label": "921",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 921: Ftan → Samnaun-Dorf",
+   "Bus 921: Ftan → Scuol-Tarasp",
+   "Bus 921: Scuol-Tarasp → Sent → Samnaun-Dorf",
+   "Bus 921: Scuol-Tarasp → Martina",
+   "Bus 921: Samnaun-Dorf → Sent → Scuol-Tarasp",
+   "Bus 921: Scuol-Tarasp → Ftan",
+   "Bus 921: Martina → Scuol-Tarasp",
+   "Bus 921: Samnaun-Dorf → Ftan"
+  ],
+  "relationen": [
+   2459154,
+   12293087,
+   12293158,
+   12293159,
+   12293173,
+   12293174,
+   12293175,
+   12293418
+  ]
+ },
+ "bus_PostAuto_AG_821": {
+  "id": "bus_PostAuto_AG_821",
+  "label": "821",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 821: Müstair → Tirano",
+   "Bus 821: Tirano → Müstair"
+  ],
+  "relationen": [
+   2462307,
+   12289916
+  ]
+ },
+ "bus_Ming_Bus_AG_621": {
+  "id": "bus_Ming_Bus_AG_621",
+  "label": "621",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Ming Bus AG",
+  "network": null,
+  "betreiber_osm": [
+   "Ming Bus AG"
+  ],
+  "namen": [
+   "Bus 621: Furtschellasbahn => Baselgia => Maria => Furtschellasbahn",
+   "Bus 621: Furtschellasbahn => Maria => Baselgia => Furtschellasbahn"
+  ],
+  "relationen": [
+   2660653,
+   12278107
+  ]
+ },
+ "bus_PostAuto_AG_183": {
+  "id": "bus_PostAuto_AG_183",
+  "label": "183",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 183: Davos Platz => Lenzerheide/Lai",
+   "Bus 183: Lenzerheide/Lai => Davos Platz"
+  ],
+  "relationen": [
+   2682945,
+   12216688
+  ]
+ },
+ "bus_PostAuto_AG_913": {
+  "id": "bus_PostAuto_AG_913",
+  "label": "913",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 913: Scuol-Tarasp → S-charl",
+   "Bus 913: S-charl → Scuol-Tarasp"
+  ],
+  "relationen": [
+   2695617,
+   12290212
+  ]
+ },
+ "train_RhB_Autoverlad_Vereina_RhB_Autoverlad_Vereina": {
+  "id": "train_RhB_Autoverlad_Vereina_RhB_Autoverlad_Vereina",
+  "label": "RhB Autoverlad Vereina",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB Autoverlad Vereina",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB Autoverlad Vereina"
+  ],
+  "namen": [
+   "RhB Autoverlad Vereina"
+  ],
+  "relationen": [
+   2713059
+  ]
+ },
+ "bus_VBD_301": {
+  "id": "bus_VBD_301",
+  "label": "301",
+  "color": "356296",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBD",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "VBD"
+  ],
+  "namen": [
+   "Bus 301: Davos Laret Landhaus => Davos Glaris Ortolfi",
+   "Bus 301: Davos Platz Spital => Davos Dorf",
+   "Bus 301: Davos Glaris Ortolfi => Davos Wolfgang",
+   "Bus 301: Davos Glaris Ortolfi => Davos Laret Landhaus",
+   "Bus 301: Davos Dorf => Davos Platz Spital",
+   "Bus 301: Davos Wolfgang => Davos Glaris Ortolfi"
+  ],
+  "relationen": [
+   2897694,
+   12236122,
+   12236123,
+   12236124,
+   12236125,
+   12236126
+  ]
+ },
+ "bus_PostAuto_AG_901": {
+  "id": "bus_PostAuto_AG_901",
+  "label": "901",
+  "color": "416b3a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 901: Scuol-Tarasp → Scuol, Plaz → Scuol-Tarasp"
+  ],
+  "relationen": [
+   3258125
+  ]
+ },
+ "bus_BuS_eb_608": {
+  "id": "bus_BuS_eb_608",
+  "label": "608",
+  "color": "985595",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BuS/eb",
+  "network": "CH-GR;Engadinmobil",
+  "betreiber_osm": [
+   "BuS/eb"
+  ],
+  "namen": [
+   "Bus 608: Chamues-ch → Cinuos-chel-Brail",
+   "Bus 608: Cinuos-chel-Brail → Chamues-ch",
+   "Bus 608: S-chanf, Parc Naziunal → Chamues-ch",
+   "Bus 608: Chamues-ch → S-chanf, Parc Naziunal"
+  ],
+  "relationen": [
+   4162673,
+   12183190,
+   12273411,
+   12273412
+  ]
+ },
+ "bus_PostAuto_AG_331": {
+  "id": "bus_PostAuto_AG_331",
+  "label": "331",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 331: Davos Platz => Susch (Flüelapass-Linie)",
+   "Bus 331: Susch => Davos Platz (Flüelapass-Linie)"
+  ],
+  "relationen": [
+   4165078,
+   12236740
+  ]
+ },
+ "bus_PostAuto_AG_222": {
+  "id": "bus_PostAuto_AG_222",
+  "label": "222",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 222: Küblis => St. Antönien",
+   "Bus 222: St. Antönien => Küblis",
+   "Bus 222: St. Antönien, Garstett P6 => Küblis",
+   "Bus 222: Küblis => St. Antönien, Garstett P6"
+  ],
+  "relationen": [
+   5510571,
+   12220999,
+   12221000,
+   12221001
+  ]
+ },
+ "bus_BuS_eb_601": {
+  "id": "bus_BuS_eb_601",
+  "label": "601",
+  "color": "4aa356",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BuS/eb",
+  "network": "CH-GR;Engadinmobil",
+  "betreiber_osm": [
+   "BuS/eb"
+  ],
+  "namen": [
+   "Bus 601: St. Moritz → Surlej",
+   "Bus 601: Surlej → St. Moritz",
+   "Bus 601: Sils/Segl Maria → St. Moritz",
+   "Bus 601: St. Moritz → Sils/Segl Maria"
+  ],
+  "relationen": [
+   5670036,
+   12173387,
+   12273375,
+   12273376
+  ]
+ },
+ "bus_OBSM_609": {
+  "id": "bus_OBSM_609",
+  "label": "609",
+  "color": "bf682f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "OBSM",
+  "network": "CH-GR;Engadinmobil",
+  "betreiber_osm": [
+   "OBSM"
+  ],
+  "namen": [
+   "Bus 609: St. Moritz, Bahnhof → Youth Hostel",
+   "Bus 609: Youth Hostel → St. Moritz, Bahnhof"
+  ],
+  "relationen": [
+   6034434,
+   12175242
+  ]
+ },
+ "bus_PostAuto_AG_182": {
+  "id": "bus_PostAuto_AG_182",
+  "label": "182",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 182 (Julierpass-Linie): Chur => St. Moritz",
+   "Bus 182 (Julierpass-Linie): St. Moritz => Chur"
+  ],
+  "relationen": [
+   6787868,
+   12214206
+  ]
+ },
+ "bus_PostAuto_AG_604": {
+  "id": "bus_PostAuto_AG_604",
+  "label": "604",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR;Engadinmobil",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 604: Pontresina => Chiavenna",
+   "Bus 604: Pontresina → Maloja",
+   "Bus 604: Chiavenna => Pontresina",
+   "Bus 604: Maloja → Pontresina"
+  ],
+  "relationen": [
+   6949381,
+   12271498,
+   12271585,
+   12271637
+  ]
+ },
+ "bus_PostAuto_AG_902": {
+  "id": "bus_PostAuto_AG_902",
+  "label": "902",
+  "color": "89272b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 902: Scuol-Tarasp → Scuol, Ospidal/Spital → Scuol-Tarasp"
+  ],
+  "relationen": [
+   7933483
+  ]
+ },
+ "train_RhB_RE9": {
+  "id": "train_RhB_RE9",
+  "label": "RE9",
+  "color": "00944b",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "RE9: St. Moritz => Tirano",
+   "RE9: Tirano => St. Moritz"
+  ],
+  "relationen": [
+   8009425,
+   20698417
+  ]
+ },
+ "bus_PostAuto_AG_572": {
+  "id": "bus_PostAuto_AG_572",
+  "label": "572",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 572: Filisur => Tiefencastel",
+   "Bus 572: Tiefencastel => Filisur"
+  ],
+  "relationen": [
+   8370995,
+   12270154
+  ]
+ },
+ "bus_OGS_620": {
+  "id": "bus_OGS_620",
+  "label": "620",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "OGS",
+  "network": "CH-GR;Engadinmobil",
+  "betreiber_osm": [
+   "OGS"
+  ],
+  "namen": [
+   "Bus 620: Corvatschbahn → Mandra",
+   "Bus 620: Mandra → Corvatschbahn"
+  ],
+  "relationen": [
+   10739914,
+   21014191
+  ]
+ },
+ "bus_BuS_eb_605": {
+  "id": "bus_BuS_eb_605",
+  "label": "605",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BuS/eb",
+  "network": "CH-GR;Engadinmobil",
+  "betreiber_osm": [
+   "BuS/eb"
+  ],
+  "namen": [
+   "Bus 605: St. Moritz → Sils/Segl Maria",
+   "Bus 605: Sils/Segl Maria → St. Moritz"
+  ],
+  "relationen": [
+   12173963,
+   12174198
+  ]
+ },
+ "bus_PostAuto_AG_812": {
+  "id": "bus_PostAuto_AG_812",
+  "label": "812",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 812: Cinuos-chel-Brail → Zernez",
+   "Bus 812: Zernez → Cinuos-chel-Brail"
+  ],
+  "relationen": [
+   12182493,
+   12182591
+  ]
+ },
+ "bus_PostAuto_AG_41": {
+  "id": "bus_PostAuto_AG_41",
+  "label": "41",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 41: Peist => Chur",
+   "Bus 41: Chur => Peist"
+  ],
+  "relationen": [
+   12205512,
+   12205515
+  ]
+ },
+ "bus_AVB_62": {
+  "id": "bus_AVB_62",
+  "label": "62",
+  "color": "fdee53",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AVB",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "AVB"
+  ],
+  "namen": [
+   "Bus 62: Hörnli => Prätschli",
+   "Bus 62: Prätschli => Hörnli"
+  ],
+  "relationen": [
+   12206036,
+   12208379
+  ]
+ },
+ "bus_AVB_61": {
+  "id": "bus_AVB_61",
+  "label": "61",
+  "color": "33518f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AVB",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "AVB"
+  ],
+  "namen": [
+   "Bus 61: Untersee => Hörnli",
+   "Bus 61: Hörnli => Untersee"
+  ],
+  "relationen": [
+   12208377,
+   12208378
+  ]
+ },
+ "bus_PostAuto_AG_221": {
+  "id": "bus_PostAuto_AG_221",
+  "label": "221",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 221: Küblis => Schiers",
+   "Bus 221: Strahlegg => Schiers",
+   "Bus 221: Schiers => Küblis",
+   "Bus 221: Schiers => Strahlegg"
+  ],
+  "relationen": [
+   12220346,
+   12220347,
+   12220348,
+   12220349,
+   12220350,
+   12220351
+  ]
+ },
+ "bus_PostAuto_AG_223": {
+  "id": "bus_PostAuto_AG_223",
+  "label": "223",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 223: Tälfsch => Küblis",
+   "Bus 223: Küblis => Tälfsch",
+   "Bus 223: Tälfsch => Conters",
+   "Bus 223: Küblis => Conters",
+   "Bus 223: Conters => Küblis",
+   "Bus 223: Conters => Tälfsch"
+  ],
+  "relationen": [
+   12221565,
+   12221566,
+   12230963,
+   12230974,
+   12230976,
+   12230977
+  ]
+ },
+ "bus_Heuberge_AG_225": {
+  "id": "bus_Heuberge_AG_225",
+  "label": "225",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Heuberge AG",
+  "network": null,
+  "betreiber_osm": [
+   "Heuberge AG"
+  ],
+  "namen": [
+   "Bus 225: Küblis => Fideris Heuberg",
+   "Bus 225: Fideris Heuberg => Küblis"
+  ],
+  "relationen": [
+   12231001,
+   12231003
+  ]
+ },
+ "bus_PostAuto_AG_231": {
+  "id": "bus_PostAuto_AG_231",
+  "label": "231",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 231: Küblis => Klosters",
+   "Bus 231: Klosters => Küblis"
+  ],
+  "relationen": [
+   12232221,
+   12232308
+  ]
+ },
+ "bus_PostAuto_AG_232": {
+  "id": "bus_PostAuto_AG_232",
+  "label": "232",
+  "color": "009551",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 232: Monbiel => Klosters",
+   "Bus 232: Klosters => Monbiel"
+  ],
+  "relationen": [
+   12232921,
+   12232922,
+   12232923,
+   12232924
+  ]
+ },
+ "bus_PostAuto_AG_234": {
+  "id": "bus_PostAuto_AG_234",
+  "label": "234",
+  "color": "549fc9",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 234: Oberselfranga => Klosters",
+   "Bus 234: Klosters => Oberselfranga"
+  ],
+  "relationen": [
+   12232967,
+   12232968
+  ]
+ },
+ "bus_PostAuto_AG_235": {
+  "id": "bus_PostAuto_AG_235",
+  "label": "235",
+  "color": "396aa1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 235: Madrisabahn => Klosters",
+   "Bus 235: Klosters => Madrisabahn"
+  ],
+  "relationen": [
+   12233099,
+   12233100
+  ]
+ },
+ "bus_PostAuto_AG_237": {
+  "id": "bus_PostAuto_AG_237",
+  "label": "237",
+  "color": "60462f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 237: Russna => Klosters",
+   "Bus 237: Klosters => Russna"
+  ],
+  "relationen": [
+   12235614,
+   12235615
+  ]
+ },
+ "bus_VBD_303": {
+  "id": "bus_VBD_303",
+  "label": "303",
+  "color": "cb4b41",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBD",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "VBD"
+  ],
+  "namen": [
+   "Bus 303: Davos Platz => Davos Dorf",
+   "Bus 303: Davos Dorf Stilli => Davos Platz"
+  ],
+  "relationen": [
+   12236200,
+   12236201
+  ]
+ },
+ "bus_VBD_304": {
+  "id": "bus_VBD_304",
+  "label": "304",
+  "color": "cb4b41",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBD",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "VBD"
+  ],
+  "namen": [
+   "Bus 304: Davos Platz => Davos Dorf Stilli",
+   "Bus 304: Davos Dorf => Davos Platz"
+  ],
+  "relationen": [
+   12236268,
+   12236269
+  ]
+ },
+ "bus_VBD_308": {
+  "id": "bus_VBD_308",
+  "label": "308",
+  "color": "d5749d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBD",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "VBD"
+  ],
+  "namen": [
+   "Bus 308: Sertig => Davos Platz",
+   "Bus 308: Davos Clavadel Klinik => Davos Platz",
+   "Bus 308: Davos Platz => Davos Clavadel Klinik",
+   "Bus 308: Davos Platz => Sertig"
+  ],
+  "relationen": [
+   12236334,
+   12236335,
+   12236336,
+   12236337
+  ]
+ },
+ "bus_VBD_310": {
+  "id": "bus_VBD_310",
+  "label": "310",
+  "color": "1a1919",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBD",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "VBD"
+  ],
+  "namen": [
+   "Bus 310: Davos Monstein => Davos Glaris",
+   "Bus 310: Davos Glaris => Davos Monstein"
+  ],
+  "relationen": [
+   12236383,
+   12236384
+  ]
+ },
+ "bus_VBD_312": {
+  "id": "bus_VBD_312",
+  "label": "312",
+  "color": "ffffff",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBD",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "VBD"
+  ],
+  "namen": [
+   "Bus 312: Dürrboden => Davos Dorf",
+   "Bus 312: Davos Dorf => Dürrboden"
+  ],
+  "relationen": [
+   12236524,
+   12236525
+  ]
+ },
+ "bus_VBD_313": {
+  "id": "bus_VBD_313",
+  "label": "313",
+  "color": "009551",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBD",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "VBD"
+  ],
+  "namen": [
+   "Bus 313: Davos Dorf Duchli => Davos Dorf",
+   "Bus 313: Davos Dorf => Davos Dorf Duchli",
+   "Bus 313: Davos Dischma Teufi => Davos Dorf",
+   "Bus 313: Davos Dorf => Davos Dischma Teufi"
+  ],
+  "relationen": [
+   12236549,
+   12236550,
+   12236551,
+   12236552
+  ]
+ },
+ "bus_LPF_593": {
+  "id": "bus_LPF_593",
+  "label": "593",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "LPF",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "LPF"
+  ],
+  "namen": [
+   "Bus 593: Chamues-ch => Preda",
+   "Bus 593: Preda => Chamues-ch"
+  ],
+  "relationen": [
+   12270538,
+   12270539
+  ]
+ },
+ "bus_BuS_eb_602": {
+  "id": "bus_BuS_eb_602",
+  "label": "602",
+  "color": "cc433c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BuS/eb",
+  "network": "CH-GR;Engadinmobil",
+  "betreiber_osm": [
+   "BuS/eb"
+  ],
+  "namen": [
+   "Bus 602: Surlej → Bernina",
+   "Bus 602: Bernina → Surlej",
+   "Bus 602: Silvaplana → Pontresina",
+   "Bus 602: Pontresina → Silvaplana"
+  ],
+  "relationen": [
+   12271290,
+   12271291,
+   12271310,
+   12271312
+  ]
+ },
+ "bus_BuS_eb_607": {
+  "id": "bus_BuS_eb_607",
+  "label": "607",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BuS/eb",
+  "network": "CH-GR;Engadinmobil",
+  "betreiber_osm": [
+   "BuS/eb"
+  ],
+  "namen": [
+   "Bus 607: Samedan → Pontresina",
+   "Bus 607: Pontresina → Samedan"
+  ],
+  "relationen": [
+   12271311,
+   12271313
+  ]
+ },
+ "bus_PostAuto_AG_702": {
+  "id": "bus_PostAuto_AG_702",
+  "label": "702",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 702: Campocologno → Percosta",
+   "Bus 702: Percosta → Campocologno"
+  ],
+  "relationen": [
+   12285832,
+   12285916
+  ]
+ },
+ "bus_PostAuto_AG_703": {
+  "id": "bus_PostAuto_AG_703",
+  "label": "703",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 703: Alp Camp → Sfazù",
+   "Bus 703: Sfazú → Alp Camp"
+  ],
+  "relationen": [
+   12285936,
+   12285937
+  ]
+ },
+ "bus_ASL_705": {
+  "id": "bus_ASL_705",
+  "label": "705",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASL",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "ASL"
+  ],
+  "namen": [
+   "Bus 705: St. Moritz → Livigno",
+   "Bus 705: Livigno → St. Moritz"
+  ],
+  "relationen": [
+   12286033,
+   12286056
+  ]
+ },
+ "bus_ASL_707": {
+  "id": "bus_ASL_707",
+  "label": "707",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASL",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "ASL"
+  ],
+  "namen": [
+   "Bus 707: Tirano → Livigno",
+   "Bus 707: Livigno → Tirano"
+  ],
+  "relationen": [
+   12286083,
+   12286084
+  ]
+ },
+ "bus_PostAuto_AG_822": {
+  "id": "bus_PostAuto_AG_822",
+  "label": "822",
+  "color": "4fb2c2",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 822: Sportbus Val Müstair: Minschuns => Müstair",
+   "Bus 822: Sportbus Val Müstair: Müstair => Minschuns"
+  ],
+  "relationen": [
+   12290049,
+   12290050
+  ]
+ },
+ "bus_PostAuto_AG_900": {
+  "id": "bus_PostAuto_AG_900",
+  "label": "900",
+  "color": "4fb2c2",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 900: Scuol-Tarasp → Scuol, Ospidal/Spital → Scuol, Plaz → Scuol-Tarasp"
+  ],
+  "relationen": [
+   12290177
+  ]
+ },
+ "bus_PostAuto_AG_922": {
+  "id": "bus_PostAuto_AG_922",
+  "label": "922",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 922: Scuol-Tarasp → Martina",
+   "Bus 922: Martina → Scuol-Tarasp",
+   "Bus 922: Ardez → Guarda",
+   "Bus 922: Guarda → Scuol-Tarasp",
+   "Bus 922: Guarda → Scuol",
+   "Bus 922: Scuol → Guarda",
+   "Bus 922: Sur En → Scuol-Tarasp",
+   "Bus 922: Scuol-Tarasp → Sur En",
+   "Bus 922: Scuol → Tarasp",
+   "Bus 922: Tarasp → Scuol",
+   "Bus 922: Scuol → Ftan",
+   "Bus 922: Ftan → Scuol"
+  ],
+  "relationen": [
+   12293088,
+   12293176,
+   21070829,
+   21070830,
+   21070831,
+   21070832,
+   21070836,
+   21070837,
+   21070838,
+   21070839,
+   21070840,
+   21070841
+  ]
+ },
+ "bus_PostAuto_AG_925": {
+  "id": "bus_PostAuto_AG_925",
+  "label": "925",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 925: Val Sinestra → Scuol → Scuol-Tarasp",
+   "Bus 925: Scuol-Tarasp → Val Sinestra",
+   "Bus 925: Val Sinestra → Scuol-Tarasp",
+   "Bus 925: Scuol → Val Sinestra"
+  ],
+  "relationen": [
+   12293293,
+   12293294,
+   21069829,
+   21069830
+  ]
+ },
+ "bus_PostAuto_AG_931": {
+  "id": "bus_PostAuto_AG_931",
+  "label": "931",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 931: Vnà → Ramosch",
+   "Bus 931: Ramosch → Vnà"
+  ],
+  "relationen": [
+   12293307,
+   12293308
+  ]
+ },
+ "bus_PostAuto_AG_941": {
+  "id": "bus_PostAuto_AG_941",
+  "label": "941",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 941: Tschlin → Strada i. E.",
+   "Bus 941: Strada i. E. → Tschlin"
+  ],
+  "relationen": [
+   12293317,
+   12293318
+  ]
+ },
+ "bus_TVS_270": {
+  "id": "bus_TVS_270",
+  "label": "270",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TVS",
+  "network": "TVS",
+  "betreiber_osm": [
+   "TVS"
+  ],
+  "namen": [
+   "Bus 270: Stilfserjoch=> Trafoi => Stilfs",
+   "Bus 270: Stilfs => Trafoi => Stilfserjoch"
+  ],
+  "relationen": [
+   14383252,
+   14383253
+  ]
+ },
+ "train_Matterhorn_Gotthard_Bahn_PE": {
+  "id": "train_Matterhorn_Gotthard_Bahn_PE",
+  "label": "PE",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Matterhorn Gotthard Bahn",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "Matterhorn Gotthard Bahn"
+  ],
+  "namen": [
+   "Glacier Express: St. Moritz => Zermatt",
+   "Glacier Express: Zermatt => St. Moritz"
+  ],
+  "relationen": [
+   14616806,
+   14616807
+  ]
+ },
+ "train_RhB_R28": {
+  "id": "train_RhB_R28",
+  "label": "R28",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "Viaduktshuttle: Alvaneu => Filisur",
+   "Viaduktshuttle: Filisur => Alvaneu"
+  ],
+  "relationen": [
+   19184852,
+   19184853
+  ]
+ },
+ "train_RhB_RE13_RE3": {
+  "id": "train_RhB_RE13_RE3",
+  "label": "RE13;RE3",
+  "color": "18acaa",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "RE13/RE3: Landquart => Klosters Platz => St. Moritz",
+   "RE3/RE13: St. Moritz => Klosters Platz => Landquart"
+  ],
+  "relationen": [
+   19392623,
+   20786090
+  ]
+ },
+ "train_RhB_RE_6": {
+  "id": "train_RhB_RE_6",
+  "label": "RE 6",
+  "color": "005da4",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "RE 6: Chur => Arosa",
+   "RE 6: Arosa => Chur"
+  ],
+  "relationen": [
+   20688956,
+   20688957
+  ]
+ },
+ "train_RhB_R19": {
+  "id": "train_RhB_R19",
+  "label": "R19",
+  "color": "00944b",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "R19: St. Moritz => Tirano",
+   "R19: Tirano => St. Moritz"
+  ],
+  "relationen": [
+   20698413,
+   20698420
+  ]
+ },
+ "train_RhB_PE_BEX": {
+  "id": "train_RhB_PE_BEX",
+  "label": "PE BEX",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "Bernina Express: St. Moritz => Tirano",
+   "Bernina Express: Tirano => St. Moritz",
+   "Bernina Express: Tirano => Chur",
+   "Bernina Express: Chur => Tirano"
+  ],
+  "relationen": [
+   20698414,
+   20698416,
+   20796925,
+   20796926
+  ]
+ },
+ "bus_BuS_eb_603": {
+  "id": "bus_BuS_eb_603",
+  "label": "603",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BuS/eb",
+  "network": "CH-GR;Engadinmobil",
+  "betreiber_osm": [
+   "BuS/eb"
+  ],
+  "namen": [
+   "Bus 603: St. Moritz Bad → Samedan",
+   "Bus 603: Samedan → St. Moritz Bad"
+  ],
+  "relationen": [
+   21014187,
+   21014188
+  ]
+ }
+}
