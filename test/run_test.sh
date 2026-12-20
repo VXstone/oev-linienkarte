@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 LOOM_BIN="${LOOM_BIN:-tools/loom/build}"
 RUN="uv run --project tools/transitforge python"
-mkdir -p test/out
+rm -rf test/out && mkdir -p test/out
 $RUN test/make_test_osm.py test/out/test.osm.pbf
 $RUN pipeline/build_network.py test/out/test.osm.pbf test/out/test.pkl
 $RUN pipeline/run_regions.py --network test/out/test.pkl --pbf test/out/test.osm.pbf \

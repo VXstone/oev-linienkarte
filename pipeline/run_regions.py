@@ -69,7 +69,10 @@ def main():
         subprocess.run([sys.executable, str(ROOT / "pipeline/tf2loom.py"), a.network, str(g), "--pbf", a.pbf,
                         "--bbox", ",".join(map(str, r["bbox"])), "--modes", r.get("modes", "train,metro,tram,bus,ferry"),
                         "--farben", a.farben, "--lines", str(d / "lines.json")], check=True)
-        s_topo = run([str(binp / "topo"), "-d", str(r.get("topo_d", 30))], g, t)
+        topo_cmd = [str(binp / "topo"), "-d", str(r.get("topo_d", 30))]
+        if r.get("topo_smooth", 0):
+            topo_cmd += ["--smooth", str(r["topo_smooth"])]
+        s_topo = run(topo_cmd, g, t)
         s_loom = run([str(binp / "loom"), "-m", r.get("loom_methode", "comb-no-ilp")], t, lj)
         (d / "loom.json").write_bytes(lj.read_bytes())
         n_lines = len(json.load(open(d / "lines.json", encoding="utf-8")))
