@@ -270,6 +270,17 @@ def main():
             ln["color"] = lines[ln["id"]]["color"]
 
     feats = merge_nodes(feats, a.halt_radius)
+    # topo fasst beim Wiedereinfügen alle Haltestellen mit gleichem Namen im ganzen Graphen
+    # zu einer Gruppe zusammen und fügt je Gruppe höchstens 3 wieder ein (StatInserter,
+    # MAX_INSERTS). Gleichnamige Haltestellen an verschiedenen Orten (zweimal «Weiermatt»)
+    # und die namenlosen Hilfspunkte gehen dabei verloren, und topo schneidet Linien ohne
+    # Haltestelle am Ende zurück. Darum für topo eindeutig machen: «Name#Knoten-ID».
+    # run_regions.py entfernt das Kennzeichen nach loom wieder.
+    for f in feats:
+        p = f["properties"]
+        if f["geometry"]["type"] == "Point" and "station_label" in p:
+            p["station_label"] = f"{p['station_label']}#{p['id']}"
+            p["station_id"] = p["id"]
 
     json.dump({"type": "FeatureCollection", "features": feats}, open(a.out, "w"), separators=(",", ":"))
     if a.lines:

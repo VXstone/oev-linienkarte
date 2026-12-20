@@ -99,6 +99,11 @@ def main():
                 for k in ("id", "from", "to"):
                     if k in p:
                         p[k] = f"g{gi}_{p[k]}"
+                # Kennzeichen «#Knoten-ID» aus tf2loom wieder entfernen (nur für topo nötig)
+                if "station_label" in p:
+                    p["station_label"] = str(p["station_label"]).split("#")[0]
+                    if not p["station_label"]:
+                        del p["station_label"]   # Hilfspunkt ohne Namen
                 feats.append(f)
             lines.update(json.load(open(lf, encoding="utf-8")))
             n_ab += count(lj)
