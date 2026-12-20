@@ -225,7 +225,10 @@ def main():
 
         L = lines.setdefault(lid, {"id": lid, "label": ref, "color": col, "farbquelle": src, "mode": mode,
                                    "route": r.route_type, "betreiber": who, "network": r.network,
-                                   "namen": [], "relationen": []})
+                                   "betreiber_osm": [], "namen": [], "relationen": []})
+        raw = (r.operator or r.network or "ohne Betreiber").split(";")[0].strip()
+        if raw not in L["betreiber_osm"]:
+            L["betreiber_osm"].append(raw)   # Originalname(n) aus OSM, für die Anzeige der Zusammenlegung
         if L["farbquelle"] == "unbekannt" and src != "unbekannt":
             L["color"], L["farbquelle"] = col, src
         if r.name and r.name not in L["namen"]:

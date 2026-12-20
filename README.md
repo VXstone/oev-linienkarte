@@ -44,6 +44,31 @@ die sichtbaren Linien je Abschnitt einfach zusammen.
 | `docs/plan.md` | Projektplan und offene Punkte |
 | `test/` | synthetisches Testnetz und Prüfskript |
 
+## Konfiguration
+
+**Regionen** – `config/regionen.json`. Eine neue Region ist ein Eintrag mit `id`
+(klein, ohne Leerzeichen), `name`, `bbox` [S, W, N, E] und den Parametern; danach den
+Workflow mit dieser `id` starten (oder leer lassen = alle Regionen). Die Karte zeigt
+neue Regionen im Auswahlfeld, sobald sie gerechnet sind.
+
+**Betreibernamen** – `config/betreiber.json`. In OSM steht derselbe Betreiber oft unter
+verschiedenen Namen (z. B. Bernmobil auch als «SVB» = Städtische Verkehrsbetriebe Bern,
+RBS-Busse als «RBS Auto», PostAuto als «PAG»). `tf2loom.py` legt sie zu einem Namen
+zusammen (Vergleich ohne Gross-/Kleinschreibung, nur der erste Wert bei «A;B»). Linien
+desselben Betreibers mit gleicher Nummer werden dadurch zu einer Linie. Die
+Originalnamen bleiben in `lines.json` unter `betreiber_osm`; die Karte zeigt in der
+Fusszeile, welche Namen in der gewählten Region zusammengelegt wurden.
+Nicht zusammengelegt wird eine Marke ohne Betreiber (z. B. «Moonliner» bei M19), solange
+der fahrende Betrieb nicht bekannt ist.
+
+**Farben** – `config/farben.json`. Feste Linienfarben aus offiziellen Plänen, je Regel mit
+Verkehrsmittel, Betreiber (Regex), Gebiet und Nummer → Farbe. Sonst gilt das OSM-Tag
+`colour`, sonst grau (in der Karte gestreift).
+
+**Nachtlinien** – in der Karte (`web/linienkarte.html`, Funktion `isNight`): Nummer
+M1–M999 oder N1–N99, oder Name mit «Moonliner»/«Nachtbus». Hat ein Betreiber Tag- und
+Nachtlinien, erscheint er als «… Tag» und «… Nacht».
+
 ## Rechnen
 
 **Auf GitHub:** Reiter *Actions* → *Regionen rechnen* → *Run workflow*. Optional

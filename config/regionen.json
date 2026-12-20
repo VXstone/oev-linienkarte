@@ -4,7 +4,25 @@
     {
       "id": "bern",
       "name": "Bern",
-      "bbox": [46.85, 7.30, 47.05, 7.62],
+      "bbox": [
+        46.85,
+        7.3,
+        47.05,
+        7.62
+      ],
+      "modes": "train,metro,tram,bus,ferry",
+      "topo_d": 30,
+      "topo_smooth": 5
+    },
+    {
+      "id": "engadin",
+      "name": "Engadin",
+      "bbox": [
+        46.36,
+        9.66,
+        46.92,
+        10.5
+      ],
       "modes": "train,metro,tram,bus,ferry",
       "topo_d": 30,
       "topo_smooth": 5
