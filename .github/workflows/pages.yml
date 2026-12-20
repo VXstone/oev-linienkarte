@@ -1,0 +1,46 @@
+name: Karte veröffentlichen (GitHub Pages)
+
+# Veröffentlicht den Ordner web/ als Seite unter
+# https://vxstone.github.io/oev-linienkarte/linienkarte.html
+# Läuft bei Änderungen in web/, nach jedem Lauf von «Regionen rechnen»
+# (dessen Commit löst keinen push-Workflow aus) und auf Knopfdruck.
+on:
+  push:
+    branches: [main]
+    paths: ["web/**"]
+  workflow_run:
+    workflows: ["Regionen rechnen"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Startseite
+        run: |
+          cat > web/index.html <<'HTML'
+          <!DOCTYPE html><html lang="de"><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=linienkarte.html"><title>ÖV-Linienkarte</title><a href="linienkarte.html">ÖV-Linienkarte</a> · <a href="live-welt.html">Weltkarte live</a> · <a href="live-bern.html">Bern live</a></html>
+          HTML
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+      - id: deploy
+        uses: actions/deploy-pages@v4
