@@ -40,6 +40,7 @@ def main():
     ap.add_argument("--loom-bin", required=True, help="Ordner mit topo und loom")
     ap.add_argument("--config", default=str(ROOT / "config/regionen.json"))
     ap.add_argument("--farben", default=str(ROOT / "config/farben.json"))
+    ap.add_argument("--betreiber", default=str(ROOT / "config/betreiber.json"))
     ap.add_argument("--out", default=str(ROOT / "web/data"))
     ap.add_argument("--work", default=str(ROOT / "data/work"))
     ap.add_argument("--only", help="nur diese Region-ID(s), kommagetrennt")
@@ -68,7 +69,7 @@ def main():
         g, t, lj = work / f"{rid}_graph.json", work / f"{rid}_topo.json", work / f"{rid}_loom.json"
         subprocess.run([sys.executable, str(ROOT / "pipeline/tf2loom.py"), a.network, str(g), "--pbf", a.pbf,
                         "--bbox", ",".join(map(str, r["bbox"])), "--modes", r.get("modes", "train,metro,tram,bus,ferry"),
-                        "--farben", a.farben, "--lines", str(d / "lines.json")], check=True)
+                        "--farben", a.farben, "--betreiber", a.betreiber, "--lines", str(d / "lines.json")], check=True)
         topo_cmd = [str(binp / "topo"), "-d", str(r.get("topo_d", 30))]
         if r.get("topo_smooth", 0):
             topo_cmd += ["--smooth", str(r["topo_smooth"])]

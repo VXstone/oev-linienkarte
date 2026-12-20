@@ -1,0 +1,20 @@
+{
+  "_info": "Verschiedene Schreibweisen desselben Betreibers in OSM (Tag operator) auf einen Namen zusammenlegen. Vergleich ohne Gross-/Kleinschreibung. Linien desselben Betreibers mit gleicher Nummer werden dadurch zu einer Linie.",
+  "namen": {
+    "SVB": "Bernmobil",
+    "BERNMOBIL": "Bernmobil",
+    "Städtische Verkehrsbetriebe Bern": "Bernmobil",
+    "PAG": "PostAuto",
+    "PostAuto AG": "PostAuto",
+    "PostAuto Schweiz AG": "PostAuto",
+    "RBS Auto": "RBS",
+    "Regionalverkehr Bern-Solothurn": "RBS",
+    "VB": "Verkehrsbetriebe Biel",
+    "BLS AG": "BLS",
+    "BLS Bus": "BLS",
+    "Schweizerische Bundesbahnen": "SBB",
+    "SBB CFF FFS": "SBB",
+    "TPF": "tpf",
+    "Transports publics fribourgeois": "tpf"
+  }
+}

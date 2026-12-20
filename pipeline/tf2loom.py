@@ -75,9 +75,21 @@ def load_rules(path):
     return rules
 
 
-def rule_colour(rules, route, center):
+def load_aliases(path):
+    if not path:
+        return {}
+    return {k.strip().lower(): v for k, v in json.load(open(path, encoding="utf-8"))["namen"].items()}
+
+
+def canonical(name, aliases):
+    """Betreibername vereinheitlichen (z. B. SVB -> Bernmobil, RBS Auto -> RBS)."""
+    n = (name or "").split(";")[0].strip()
+    return aliases.get(n.lower(), n)
+
+
+def rule_colour(rules, route, center, who_canon=""):
     lat, lon = center
-    who = f"{route.operator or ''} {route.network or ''}"
+    who = f"{who_canon} {route.operator or ''} {route.network or ''}"
     ref = (route.ref or "").strip()
     for r in rules:
         s, w, n, e = r["bbox"]
@@ -170,12 +182,14 @@ def main():
     ap.add_argument("--bbox", help="S,W,N,E – Linien auf diesen Ausschnitt zuschneiden")
     ap.add_argument("--modes", default="train,metro,tram,bus,ferry")
     ap.add_argument("--farben", help="config/farben.json")
+    ap.add_argument("--betreiber", help="config/betreiber.json (Namen vereinheitlichen)")
     ap.add_argument("--lines", help="Ausgabe lines.json")
     a = ap.parse_args()
 
     net = TransitRouteNetwork.load(a.network)
     colours = read_colours(a.pbf) if a.pbf else {}
     rules = load_rules(a.farben)
+    aliases = load_aliases(a.betreiber)
     modes = set(a.modes.split(","))
     clip = None
     if a.bbox:
@@ -199,11 +213,11 @@ def main():
             skipped += 1
             continue
 
-        who = (r.operator or r.network or "ohne Betreiber").split(";")[0].strip()
+        who = canonical(r.operator or r.network or "ohne Betreiber", aliases)
         ref = (r.ref or r.name or str(rid)).strip()
         lid = slug(f"{mode}_{who}_{ref}")
         mid = r.geometry.interpolate(0.5, normalized=True)
-        col, src = rule_colour(rules, r, (mid.y, mid.x))
+        col, src = rule_colour(rules, r, (mid.y, mid.x), who)
         if not col:
             col, src = norm_colour(colours.get(rid)), "OSM"
         if not col:
