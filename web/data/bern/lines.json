@@ -1,0 +1,2551 @@
+{
+ "bus_PAG_321": {
+  "id": "bus_PAG_321",
+  "label": "321",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 321: Toffen → Riggisberg",
+   "Bus 321: Toffen → Riggisberg → Rüeggisberg → Riggisberg",
+   "Bus 321: Riggisberg → Toffen"
+  ],
+  "relationen": [
+   26970,
+   12360201,
+   12360202
+  ]
+ },
+ "train_BLS_S2": {
+  "id": "train_BLS_S2",
+  "label": "S2",
+  "color": "00abe6",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S2: Langnau i.E. => Laupen",
+   "S2: Laupen => Langnau i.E."
+  ],
+  "relationen": [
+   26989,
+   5663075
+  ]
+ },
+ "train_BLS_S44": {
+  "id": "train_BLS_S44",
+  "label": "S44",
+  "color": "5e5913",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S44: Solothurn => Thun",
+   "S44: Thun => Solothurn",
+   "S44: Thun => Sumiswald-Grünen",
+   "S44: Sumiswald-Grünen => Thun"
+  ],
+  "relationen": [
+   27108,
+   5661649,
+   5661655,
+   5661669
+  ]
+ },
+ "bus_PAG_100": {
+  "id": "bus_PAG_100",
+  "label": "100",
+  "color": "51bbab",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 100: Bern → Aarberg",
+   "Bus 100: Aarberg → Bern"
+  ],
+  "relationen": [
+   32754,
+   10515047
+  ]
+ },
+ "bus_PAG_365": {
+  "id": "bus_PAG_365",
+  "label": "365",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 365: Aarberg → Seedorf BE",
+   "Bus 365: Seedorf BE → Aarberg",
+   "Bus 365: Seedorf BE → Lobsigen → Aarberg"
+  ],
+  "relationen": [
+   32756,
+   11264551,
+   12114289
+  ]
+ },
+ "train_RBS_S8": {
+  "id": "train_RBS_S8",
+  "label": "S8",
+  "color": "231f20",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RBS",
+  "network": "Libero",
+  "namen": [
+   "S8: Jegenstorf → Bern",
+   "S8: Bern → Jegenstorf",
+   "S8: Bätterkinden → Bern",
+   "S8: Bern → Bätterkinden"
+  ],
+  "relationen": [
+   67302,
+   5625356,
+   9441939,
+   9441940
+  ]
+ },
+ "train_BLS_S1": {
+  "id": "train_BLS_S1",
+  "label": "S1",
+  "color": "4fb848",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S1: Thun => Fribourg",
+   "S1: Fribourg => Thun"
+  ],
+  "relationen": [
+   160945,
+   5662965
+  ]
+ },
+ "bus_RBS_Auto_38": {
+  "id": "bus_RBS_Auto_38",
+  "label": "38",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 38: Mattstetten → Bäriswil BE → Schönbühl RBS",
+   "Bus 38: Schönbühl RBS → Mattstetten",
+   "Bus 38: Mattstetten → Schönbühl RBS",
+   "Bus 38: Schönbühl RBS → Bäriswil BE",
+   "Bus 38: Bäriswil BE → Schönbühl RBS"
+  ],
+  "relationen": [
+   324916,
+   4284806,
+   4284864,
+   4284865,
+   12122189
+  ]
+ },
+ "train_BLS_S6": {
+  "id": "train_BLS_S6",
+  "label": "S6",
+  "color": "ea5a5b",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S6: Schwarzenburg → Bern",
+   "S6: Bern → Schwarzenburg"
+  ],
+  "relationen": [
+   371334,
+   5661040
+  ]
+ },
+ "train_BLS_S5": {
+  "id": "train_BLS_S5",
+  "label": "S5",
+  "color": "800041",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S5: Neuchâtel => Bern",
+   "S5: Bern => Avenches",
+   "S5: Avenches => Bern",
+   "S5: Bern => Neuchâtel"
+  ],
+  "relationen": [
+   371335,
+   5661082,
+   5661083,
+   5661084
+  ]
+ },
+ "train_BLS_S51": {
+  "id": "train_BLS_S51",
+  "label": "S51",
+  "color": "a3c413",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S51: Bern Brünnen Westside → Bern",
+   "S51: Bern → Bern Brünnen Westside"
+  ],
+  "relationen": [
+   371336,
+   9584649
+  ]
+ },
+ "train_BLS_S52": {
+  "id": "train_BLS_S52",
+  "label": "S52",
+  "color": "eace0b",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S52: Murten => Bern",
+   "S52: Bern => Murten"
+  ],
+  "relationen": [
+   371337,
+   9584650
+  ]
+ },
+ "train_RBS_S7": {
+  "id": "train_RBS_S7",
+  "label": "S7",
+  "color": "f68a39",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RBS",
+  "network": "Libero",
+  "namen": [
+   "S7: Bern → Worb Dorf",
+   "S7: Worb Dorf → Bern",
+   "S7: Bolligen → Bern",
+   "S7: Bern → Bolligen"
+  ],
+  "relationen": [
+   371365,
+   4006930,
+   12249571,
+   12249572
+  ]
+ },
+ "train_RBS_S9": {
+  "id": "train_RBS_S9",
+  "label": "S9",
+  "color": "ed1c24",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RBS",
+  "network": "Libero",
+  "namen": [
+   "S9: Unterzollikofen → Bern",
+   "S9: Bern → Unterzollikofen"
+  ],
+  "relationen": [
+   371366,
+   5625481
+  ]
+ },
+ "tram_Bernmobil_7": {
+  "id": "tram_Bernmobil_7",
+  "label": "7",
+  "color": "e3000f",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Tram 7: Bümpliz → Bahnhof → Ostring",
+   "Tram 7: Ostring → Bahnhof → Bümpliz"
+  ],
+  "relationen": [
+   1358500,
+   4152199
+  ]
+ },
+ "tram_Bernmobil_3": {
+  "id": "tram_Bernmobil_3",
+  "label": "3",
+  "color": "a9bdc8",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Tram 3: Weissenbühl → Bahnhof",
+   "Tram 3: Bahnhof → Weissenbühl"
+  ],
+  "relationen": [
+   1358501,
+   4089341
+  ]
+ },
+ "tram_Bernmobil_6": {
+  "id": "tram_Bernmobil_6",
+  "label": "6",
+  "color": "0080c8",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Tram 6: Fischermätteli → Bahnhof → Worb Dorf",
+   "Tram 6: Worb Dorf → Bahnhof → Fischermätteli"
+  ],
+  "relationen": [
+   1358503,
+   4089818
+  ]
+ },
+ "tram_Bernmobil_9": {
+  "id": "tram_Bernmobil_9",
+  "label": "9",
+  "color": "fdc300",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Tram 9: Wankdorf Bahnhof → Bahnhof → Wabern",
+   "Tram 9: Wabern → Bahnhof → Wankdorf Bahnhof"
+  ],
+  "relationen": [
+   1358504,
+   5507193
+  ]
+ },
+ "bus_Bernmobil_15": {
+  "id": "bus_Bernmobil_15",
+  "label": "15",
+  "color": "e54f53",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 15: Ostermundigen, Rüti → Bern, Bahnhof",
+   "Bus 15: Bern, Bahnhof → Ostermundigen, Rüti"
+  ],
+  "relationen": [
+   1358972,
+   4113619
+  ]
+ },
+ "bus_Bernmobil_16": {
+  "id": "bus_Bernmobil_16",
+  "label": "16",
+  "color": "51bbab",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 16: Spiegel, Gurten-Gartenstadt → Köniz, Zentrum",
+   "Bus 16: Köniz, Zentrum → Spiegel, Gurten-Gartenstadt"
+  ],
+  "relationen": [
+   1359101,
+   4152315
+  ]
+ },
+ "bus_Bernmobil_17": {
+  "id": "bus_Bernmobil_17",
+  "label": "17",
+  "color": "b0a907",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 17: Bern, Bahnhof → Köniz, Weiermatt",
+   "Bus 17: Köniz, Weiermatt → Bern, Bahnhof"
+  ],
+  "relationen": [
+   1359131,
+   4152516
+  ]
+ },
+ "bus_Bernmobil_19": {
+  "id": "bus_Bernmobil_19",
+  "label": "19",
+  "color": "84003f",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 19: Bern, Elfenau → Bahnhof → Spiegel, Blinzern",
+   "Bus 19: Spiegel, Blinzern → Gurten-Gartenstadt → Bahnhof → Bern, Elfenau",
+   "Bus 19: Spiegel, Blinzern → Bahnhof → Bern, Elfenau",
+   "Bus 19: Spiegel, Blinzern → Bern, Bahnhof",
+   "Bus 19: Bern, Bahnhof → Spiegel, Blinzern"
+  ],
+  "relationen": [
+   1359172,
+   8468182,
+   8468183,
+   11987721,
+   11987722
+  ]
+ },
+ "bus_Bernmobil_26": {
+  "id": "bus_Bernmobil_26",
+  "label": "26",
+  "color": "f59c0e",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 26: Bern, Breitenrain → Wylergut",
+   "Bus 26: Bern, Wylergut → Breitenrain"
+  ],
+  "relationen": [
+   1365023,
+   4152318
+  ]
+ },
+ "bus_Bernmobil_28": {
+  "id": "bus_Bernmobil_28",
+  "label": "28",
+  "color": "b0a907",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 28: Bern, Wankdorf Bahnhof → Weissenbühl Bahnhof",
+   "Bus 28: Bern, Weissenbühl Bahnhof → Wankdorf Bahnhof",
+   "Bus 28: Bern, Brunnadernstrasse → Wankdorf Bahnhof",
+   "Bus 28: Bern, Wankdorf Bahnhof → Brunnadernstrasse"
+  ],
+  "relationen": [
+   1368148,
+   3317086,
+   11987719,
+   11987720
+  ]
+ },
+ "bus_Bernmobil_30": {
+  "id": "bus_Bernmobil_30",
+  "label": "30",
+  "color": "a9bdc8",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 30: Bern, Bahnhof → Marzilistrasse",
+   "Bus 30: Bern, Marzilistrasse → Bahnhof"
+  ],
+  "relationen": [
+   1368209,
+   11987718
+  ]
+ },
+ "train_SBB_IC1": {
+  "id": "train_SBB_IC1",
+  "label": "IC1",
+  "color": "dd3327",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "namen": [
+   "IC 1: Genève-Aéroport => St. Gallen",
+   "IC 1 : St. Gallen => Genève-Aéroport"
+  ],
+  "relationen": [
+   1411908,
+   5637249
+  ]
+ },
+ "bus_SVB_M78": {
+  "id": "bus_SVB_M78",
+  "label": "M78",
+  "color": "009790",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Bus M78: Belp => Bern Bahnhof",
+   "Bus M78: Bern Bahnhof => Wabern => Belp"
+  ],
+  "relationen": [
+   1480103,
+   4521004
+  ]
+ },
+ "bus_PAG_101": {
+  "id": "bus_PAG_101",
+  "label": "101",
+  "color": "4e1b07",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 101: Bern → Hinterkappelen",
+   "Bus 101: Bern → Kappelenring",
+   "Bus 101: Hinterkappelen → Bern",
+   "Bus 101: Kappelenring → Bern",
+   "Bus 101: Bern, Güterbahnhof → Hauptbahnhof",
+   "Bus 101: Bern, Hauptbahnhof → Güterbahnhof"
+  ],
+  "relationen": [
+   2145307,
+   6636954,
+   6636955,
+   6636956,
+   10483552,
+   10483553
+  ]
+ },
+ "bus_RBS_Auto_36": {
+  "id": "bus_RBS_Auto_36",
+  "label": "36",
+  "color": "51bbab",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 36: Bern, Breitenrain → Münchenbuchsee, Hüslimoos",
+   "Bus 36: Münchenbuchsee, Hüslimoos → Bern, Breitenrain",
+   "Bus 36: Zollikofen → Münchenbuchsee, Hüslimoos",
+   "Bus 36: Münchenbuchsee, Hüslimoos → Zollikofen"
+  ],
+  "relationen": [
+   2552314,
+   2566543,
+   12208526,
+   12208527
+  ]
+ },
+ "bus_PAG_130": {
+  "id": "bus_PAG_130",
+  "label": "130",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 130: Thörishaus Dorf, Bahnhof → Neuenegg, Louelemoos",
+   "Bus 130: Neuenegg, Louelemoos → Thörishaus Dorf, Bahnhof"
+  ],
+  "relationen": [
+   2578897,
+   12382206
+  ]
+ },
+ "bus_PAG_104": {
+  "id": "bus_PAG_104",
+  "label": "104",
+  "color": "84003f",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 104: Bern → Wahlendorf",
+   "Bus 104: Wahlendorf → Bern"
+  ],
+  "relationen": [
+   2655108,
+   10508129
+  ]
+ },
+ "bus_RBS_Auto_41": {
+  "id": "bus_RBS_Auto_41",
+  "label": "41",
+  "color": "e54f53",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 41: Zollikofen, Bahnhof → Bern, Breitenrain",
+   "Bus 41: Bern, Breitenrain → Zollikofen, Bahnhof",
+   "Bus 41: Papiermühle, Bahnhof → Zollikofen, Bahnhof",
+   "Bus 41: Bern, Breitenrain → Papiermühle, Bahnhof"
+  ],
+  "relationen": [
+   3313512,
+   4152298,
+   12122022,
+   12122023
+  ]
+ },
+ "bus_Bernmobil_10": {
+  "id": "bus_Bernmobil_10",
+  "label": "10",
+  "color": "00963f",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 10: Schliern → Bern, Bahnhof",
+   "Bus 10: Bern, Bahnhof → Schliern"
+  ],
+  "relationen": [
+   4113571,
+   4113620
+  ]
+ },
+ "bus_PAG_102": {
+  "id": "bus_PAG_102",
+  "label": "102",
+  "color": "665f0d",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 102: Bern → Säriswil",
+   "Bus 102: Säriswil → Bern"
+  ],
+  "relationen": [
+   4119093,
+   10496341
+  ]
+ },
+ "bus_PAG_106": {
+  "id": "bus_PAG_106",
+  "label": "106",
+  "color": "d53c0a",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 106: Bern → Zollikofen",
+   "Bus 106: Zollikofen → Bern"
+  ],
+  "relationen": [
+   4119094,
+   10488766
+  ]
+ },
+ "bus_PAG_107": {
+  "id": "bus_PAG_107",
+  "label": "107",
+  "color": "a9bdc8",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 107: Bern → Uettligen",
+   "Bus 107: Uettligen → Bern",
+   "Bus 107: Zollikofen → Uettligen → Bern",
+   "Bus 107: Bern → Uettligen → Zollikofen"
+  ],
+  "relationen": [
+   4119137,
+   10489040,
+   10490644,
+   10490645
+  ]
+ },
+ "bus_RBS_Auto_40": {
+  "id": "bus_RBS_Auto_40",
+  "label": "40",
+  "color": "51bbab",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 40: Allmendingen bei Bern → Ittigen, Kappelisacker",
+   "Bus 40: Ittigen, Kappelisacker → Allmendingen bei Bern",
+   "Bus 40: Ittigen, Kappelisacker → Gümligen, Sonnenfeld",
+   "Bus 40: Gümligen, Sonnenfeld → Ittigen, Kappelisacker",
+   "Bus 40: Ittigen, Kappelisacker → Gümligen, Sonnenfeld → Allmendingen bei Bern"
+  ],
+  "relationen": [
+   4119243,
+   4164261,
+   4280033,
+   4280034,
+   9442534
+  ]
+ },
+ "bus_SVB_29": {
+  "id": "bus_SVB_29",
+  "label": "29",
+  "color": "e54f53",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 29: Niederwangen, Bahnhof → Wabern, Lindenweg",
+   "Bus 29: Wabern, Lindenweg → Niederwangen, Bahnhof"
+  ],
+  "relationen": [
+   4152687,
+   4153542
+  ]
+ },
+ "bus_Bernmobil_31": {
+  "id": "bus_Bernmobil_31",
+  "label": "31",
+  "color": "afca06",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 31: Niederwangen, Erle → Bern, Brunnadernstrasse",
+   "Bus 31: Bern, Brunnadernstrasse → Niederwangen, Erle",
+   "Bus 31: Bern, Brunnadernstrasse → Bern, Europaplatz Bahnhof",
+   "Bus 31: Bern, Europaplatz Bahnhof → Bern, Brunnadernstrasse"
+  ],
+  "relationen": [
+   4152731,
+   4153064,
+   11987725,
+   11987728
+  ]
+ },
+ "bus_SVB_160": {
+  "id": "bus_SVB_160",
+  "label": "160",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 160: Konolfingen => Bern Flughafen",
+   "Bus 160: Bern Flughafen => Konolfingen",
+   "Bus 160: Belp => Bern Flughafen",
+   "Bus 160: Bern Flughafen => Belp",
+   "Bus 160: Rubigen => Bern Flughafen",
+   "Bus 160: Bern Flughafen => Rubigen",
+   "Bus 160: Konolfingen => Münsingen",
+   "Bus 160: Münsingen => Konolfingen"
+  ],
+  "relationen": [
+   4152785,
+   4212393,
+   10018510,
+   10018511,
+   12427369,
+   12427370,
+   12427371,
+   12427372
+  ]
+ },
+ "bus_Bernmobil_27": {
+  "id": "bus_Bernmobil_27",
+  "label": "27",
+  "color": "665f0d",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 27: Niederwangen, Bahnhof → Bern, Weyermannshaus Bad",
+   "Bus 27: Bern, Weyermannshaus Bad → Niederwangen, Bahnhof"
+  ],
+  "relationen": [
+   4163642,
+   4163695
+  ]
+ },
+ "bus_Bernmobil_32": {
+  "id": "bus_Bernmobil_32",
+  "label": "32",
+  "color": "51bbab",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 32: Riedbach, Bahnhof → Bümpliz, Bachmätteli",
+   "Bus 32: Bümpliz, Bachmätteli → Riedbach, Bahnhof"
+  ],
+  "relationen": [
+   4163805,
+   4163861
+  ]
+ },
+ "bus_SVB_21": {
+  "id": "bus_SVB_21",
+  "label": "21",
+  "color": "efd100",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 21: Bern, Bahnhof → Bremgarten BE, Stuckishaus",
+   "Bus 21: Bremgarten BE, Stuckishaus → Bern, Bahnhof"
+  ],
+  "relationen": [
+   4163942,
+   4163943
+  ]
+ },
+ "bus_RBS_Auto_34": {
+  "id": "bus_RBS_Auto_34",
+  "label": "34",
+  "color": "4e1b07",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 34: Unterzollikofen, Bahnhof → Zollikofen, Hirzenfeld",
+   "Bus 34: Zollikofen, Hirzenfeld → Unterzollikofen → Bern, Bahnhof",
+   "Bus 34: Bern, Bahnhof → Unterzollikofen → Zollikofen, Hirzenfeld",
+   "Bus 34: Zollikofen, Hirzenfeld → Unterzollikofen, Bahnhof",
+   "Bus 34: Unterzollikofen, Bahnhof → Betagtenheim → Zollikofen, Hirzenfeld"
+  ],
+  "relationen": [
+   4175808,
+   9440396,
+   9440397,
+   9440398,
+   9440399
+  ]
+ },
+ "bus_RBS_Auto_43": {
+  "id": "bus_RBS_Auto_43",
+  "label": "43",
+  "color": "a9bdc8",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 43: Ittigen, Bahnhof → Kappelisacker",
+   "Bus 43: Ittigen, Kappelisacker → Bahnhof"
+  ],
+  "relationen": [
+   4175859,
+   12120766
+  ]
+ },
+ "bus_RBS_Auto_46": {
+  "id": "bus_RBS_Auto_46",
+  "label": "46",
+  "color": "b0a907",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 46: Bolligen, Bahnhof → Habstetten, Rössli",
+   "Bus 46: Habstetten, Rössli → Bolligen, Bahnhof"
+  ],
+  "relationen": [
+   4175944,
+   12120763
+  ]
+ },
+ "bus_RBS_Auto_47": {
+  "id": "bus_RBS_Auto_47",
+  "label": "47",
+  "color": "e54f53",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 47: Ittigen, Mannenberg → Bolligen, Bahnhof",
+   "Bus 47: Bolligen, Bahnhof → Ittigen, Mannenberg"
+  ],
+  "relationen": [
+   4175945,
+   4235650
+  ]
+ },
+ "bus_RBS_44": {
+  "id": "bus_RBS_44",
+  "label": "44",
+  "color": "665f0d",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS",
+  "network": "Libero",
+  "namen": [
+   "Bus 44: Bolligen, Bahnhof → Gümligen, Sonnenfeld",
+   "Bus 44: Bolligen → Ostermundigen",
+   "Bus 44: Bolligen → Gümligen",
+   "Bus 44: Ostermundigen → Bolligen",
+   "Bus 44: Gümligen → Bolligen",
+   "Bus 44: Gümligen, Moosstrasse → Bahnhof",
+   "Bus 44: Gümligen, Bahnhof → Moosstrasse"
+  ],
+  "relationen": [
+   4177684,
+   4177735,
+   4279966,
+   4279967,
+   4279993,
+   9442575,
+   9442576
+  ]
+ },
+ "bus_RBS_Auto_44": {
+  "id": "bus_RBS_Auto_44",
+  "label": "44",
+  "color": "665f0d",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 44: Gümligen, Sonnenfeld → Bolligen, Bahnhof"
+  ],
+  "relationen": [
+   4177728
+  ]
+ },
+ "bus_RBS_Auto_48": {
+  "id": "bus_RBS_Auto_48",
+  "label": "48",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 48: Papiermühle → Ittigen → Habstetten, Rössli",
+   "Bus 48: Papiermühle → Ittigen → Habstetten → Bolligen, Altes Schulhaus",
+   "Bus 48: Habstetten, Rössli → Boilligen → Papiermühle"
+  ],
+  "relationen": [
+   4178266,
+   12120764,
+   12120765
+  ]
+ },
+ "bus_SVB_332": {
+  "id": "bus_SVB_332",
+  "label": "332",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 332: Belp, Bahnhof → Aemmenmatt",
+   "Bus 332: Belp, Aemmenmatt → Bahnhof"
+  ],
+  "relationen": [
+   4208149,
+   4211651
+  ]
+ },
+ "bus_SVB_331": {
+  "id": "bus_SVB_331",
+  "label": "331",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 331: Belp, Bahnhof → Riedli",
+   "Bus 331: Belp, Riedli → Bahnhof"
+  ],
+  "relationen": [
+   4211964,
+   4211965
+  ]
+ },
+ "bus_Bernmobil_M81": {
+  "id": "bus_Bernmobil_M81",
+  "label": "M81",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Bus M81: Bern Bahnhof → Bern, Monbijou → Liebefeld, Liebefeld Park → Köniz, Schloss → Schliern, Bus-Endstation",
+   "Bus M81: Schliern, Bus-Endstation → Köniz, Schloss → Liebefeld, Liebefeld Park → Bern, Monbijou → Bern Bahnhof"
+  ],
+  "relationen": [
+   4215379,
+   20424893
+  ]
+ },
+ "bus_PAG_340": {
+  "id": "bus_PAG_340",
+  "label": "340",
+  "color": "b0a907",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 340: Niedermuhlern → Kühlewil → Wabern",
+   "Bus 340: Wabern → Kühlewil → Niedermuhlern",
+   "Bus 340: Wabern → Niedermuhlern",
+   "Bus 340: Niedermuhlern → Wabern"
+  ],
+  "relationen": [
+   4235793,
+   12345839,
+   12345851,
+   12345852
+  ]
+ },
+ "train_SBB_IC8": {
+  "id": "train_SBB_IC8",
+  "label": "IC8",
+  "color": "1a8fce",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "namen": [
+   "IC 8: Brig => Romanshorn",
+   "IC 8: Romanshorn => Brig"
+  ],
+  "relationen": [
+   4421941,
+   4421942
+  ]
+ },
+ "bus_RBS_Auto_871": {
+  "id": "bus_RBS_Auto_871",
+  "label": "871",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 871: Jegenstorf → Balm bei Messen",
+   "Bus 871: Balm bei Messen → Jegenstorf",
+   "Bus 871: Waltwil → Jegenstorf",
+   "Bus 871: Jegenstorf → Waltwil",
+   "Bus 871: Messen → Jegenstorf",
+   "Bus 871: Jegenstorf → Messen"
+  ],
+  "relationen": [
+   4600402,
+   4845245,
+   7778252,
+   7778255,
+   12120377,
+   12120378
+  ]
+ },
+ "bus_PAG_791": {
+  "id": "bus_PAG_791",
+  "label": "791",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 791: Worb Dorf → Walkringen",
+   "Bus 791: Walkringen → Worb Dorf"
+  ],
+  "relationen": [
+   4645274,
+   6434788
+  ]
+ },
+ "train_RBS_RE5": {
+  "id": "train_RBS_RE5",
+  "label": "RE5",
+  "color": "800041",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RBS",
+  "network": "Libero",
+  "namen": [
+   "RE5: Bern → Fraubrunnen → Solothurn",
+   "RE5: Solothurn → Fraubrunnen → Bern",
+   "RE5: Bern → Solothurn",
+   "RE5: Solothurn → Bern"
+  ],
+  "relationen": [
+   5625493,
+   5625494,
+   12249569,
+   12249570
+  ]
+ },
+ "train_BLS_S3": {
+  "id": "train_BLS_S3",
+  "label": "S3",
+  "color": "8b6baf",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S3: Biel/Bienne => Belp",
+   "S3: Belp => Biel/Bienne"
+  ],
+  "relationen": [
+   5660973,
+   5660974
+  ]
+ },
+ "train_BLS_S4": {
+  "id": "train_BLS_S4",
+  "label": "S4",
+  "color": "4bc0ad",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S4: Thun => Langnau i.E.",
+   "S4: Langnau i.E. => Thun"
+  ],
+  "relationen": [
+   5661696,
+   5661725
+  ]
+ },
+ "bus_PAG_570": {
+  "id": "bus_PAG_570",
+  "label": "570",
+  "color": "b0a907",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 570: Mühleberg → Oberei bei Mühleberg → Bern Brünnen Westside",
+   "Bus 570: Bern Brünnen Westside → Oberei bei Mühleberg → Mühleberg"
+  ],
+  "relationen": [
+   5665396,
+   5665397
+  ]
+ },
+ "bus_PAG_560": {
+  "id": "bus_PAG_560",
+  "label": "560",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 560: Mühleberg → Gümmenen → Bern Brünnen Westside",
+   "Bus 560: Bern Brünnen Westside → Gümmenen → Mühleberg",
+   "Bus 560: Bern Brünnen Westside → Allenlüften → Mühleberg",
+   "Bus 560: Mühleberg → Allenlüften → Bern Brünnen Westside",
+   "Bus 560: Bern Brünnen Westside → Mühleberg",
+   "Bus 560: Mühleberg → Bern Brünnen Westside"
+  ],
+  "relationen": [
+   5665720,
+   5665721,
+   12441489,
+   12441490,
+   21143885,
+   21143886
+  ]
+ },
+ "bus_PAG_631": {
+  "id": "bus_PAG_631",
+  "label": "631",
+  "color": "665f0d",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 631: Köniz → Riggisberg",
+   "Bus 631: Riggisberg → Köniz"
+  ],
+  "relationen": [
+   6295872,
+   12444874
+  ]
+ },
+ "bus_PAG_451": {
+  "id": "bus_PAG_451",
+  "label": "451",
+  "color": "84003f",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 451: Hindelbank => Bolligen",
+   "Bus 451: Bolligen => Hindelbank"
+  ],
+  "relationen": [
+   6434667,
+   6434692
+  ]
+ },
+ "bus_PAG_781": {
+  "id": "bus_PAG_781",
+  "label": "781",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 781: Boll-Utzigen → Utzigen",
+   "Bus 781: Utzigen → Boll-Utzigen"
+  ],
+  "relationen": [
+   6434709,
+   6434714
+  ]
+ },
+ "bus_PAG_782": {
+  "id": "bus_PAG_782",
+  "label": "782",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 782: Boll-Utzigen → Boll → Boll-Utzigen"
+  ],
+  "relationen": [
+   6434717
+  ]
+ },
+ "bus_PAG_792": {
+  "id": "bus_PAG_792",
+  "label": "792",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 792: Worb Dorf → Biglen",
+   "Bus 792: Biglen → Worb Dorf"
+  ],
+  "relationen": [
+   6434775,
+   6434785
+  ]
+ },
+ "bus_PAG_793": {
+  "id": "bus_PAG_793",
+  "label": "793",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 793: Worb Dorf → Schlosswil → Grosshöchstetten",
+   "Bus 793: Grosshöchstetten → Schlosswil → Worb Dorf",
+   "Bus 793: Grosshöchstetten, Talacker → Worb Dorf",
+   "Bus 793: Worb Dorf → Schlosswil → Grosshöchstetten, Talacker",
+   "Bus 793: Grosshöchstetten → Worb Dorf"
+  ],
+  "relationen": [
+   6434801,
+   6434812,
+   12425696,
+   12425697,
+   12425702
+  ]
+ },
+ "bus_PAG_105": {
+  "id": "bus_PAG_105",
+  "label": "105",
+  "color": "b0a907",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 105: Bern → Lyss",
+   "Bus 105: Seedorf → Bern",
+   "Bus 105: Bern → Seedorf",
+   "Bus 105: Lyss → Bern"
+  ],
+  "relationen": [
+   6634844,
+   10521708,
+   10521709,
+   10521710
+  ]
+ },
+ "bus_PAG_131": {
+  "id": "bus_PAG_131",
+  "label": "131",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 131: Flamatt → Niedermettlen → Albligen",
+   "Bus 131: Albligen → Niedermettlen → Flamatt",
+   "Bus 131: Flamatt → Albligen",
+   "Bus 131: Albligen → Flamatt"
+  ],
+  "relationen": [
+   7070322,
+   12382203,
+   12382204,
+   12382205
+  ]
+ },
+ "bus_PAG_103": {
+  "id": "bus_PAG_103",
+  "label": "103",
+  "color": "f59c0e",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 103: Bern, Hauptbahnhof → Neufeld P+R",
+   "Bus 103: Bern, Neufeld P+R → Hauptbahnhof"
+  ],
+  "relationen": [
+   7509304,
+   10488813
+  ]
+ },
+ "bus_RBS_Auto_898": {
+  "id": "bus_RBS_Auto_898",
+  "label": "898",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS Auto",
+  "network": "Libero",
+  "namen": [
+   "Bus 898: Büren an der Aare → Schnottwil → Münchenbuchsee",
+   "Bus 898: Münchenbuchsee → Schnottwil → Büren an der Aare",
+   "Bus 898: Zollikofen → Schnottwil → Büren an der Aare",
+   "Bus 898: Büren an der Aare → Schnottwil → Zollikofen"
+  ],
+  "relationen": [
+   7778122,
+   7778142,
+   12117379,
+   12117380
+  ]
+ },
+ "train_SBB_IC_6": {
+  "id": "train_SBB_IC_6",
+  "label": "IC 6",
+  "color": "93c13e",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "namen": [
+   "IC 6: Brig => Basel SBB",
+   "IC 6: Basel SBB => Brig"
+  ],
+  "relationen": [
+   7791231,
+   7791232
+  ]
+ },
+ "train_SBB_IC_61": {
+  "id": "train_SBB_IC_61",
+  "label": "IC 61",
+  "color": "e95097",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "namen": [
+   "IC 61: Interlaken Ost => Basel SBB",
+   "IC 61: Basel SBB => Interlaken Ost"
+  ],
+  "relationen": [
+   7791337,
+   7791338
+  ]
+ },
+ "train_SBB_IR15": {
+  "id": "train_SBB_IR15",
+  "label": "IR15",
+  "color": "15ae8d",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "namen": [
+   "IR 15: Luzern => Genève-Aéroport",
+   "IR 15: Genève-Aéroport => Luzern"
+  ],
+  "relationen": [
+   7793335,
+   7793336
+  ]
+ },
+ "train_SBB_IR_16": {
+  "id": "train_SBB_IR_16",
+  "label": "IR 16",
+  "color": "a36b1f",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "namen": [
+   "IR16: Zürich => Bern",
+   "IR16: Bern => Zürich"
+  ],
+  "relationen": [
+   7794140,
+   7794141
+  ]
+ },
+ "train_BLS_IR_17": {
+  "id": "train_BLS_IR_17",
+  "label": "IR 17",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "ch-integral",
+  "namen": [],
+  "relationen": [
+   7795135,
+   7795136
+  ]
+ },
+ "tram_Bernmobil_8": {
+  "id": "tram_Bernmobil_8",
+  "label": "8",
+  "color": "ed6da6",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Tram 8: Saali → Bahnhof → Brünnen Westside Bahnhof",
+   "Tram 8: Brünnen Westside Bahnhof → Bahnhof → Saali"
+  ],
+  "relationen": [
+   8468175,
+   8468176
+  ]
+ },
+ "bus_SVB_22": {
+  "id": "bus_SVB_22",
+  "label": "22",
+  "color": "a9bdc8",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 22: Wabern, Kleinwabern → Bern, Brünnen Westside Bahnhof",
+   "Bus 22: Bern, Brünnen Westside Bahnhof → Wabern, Kleinwabern"
+  ],
+  "relationen": [
+   9097957,
+   11642464
+  ]
+ },
+ "bus_Flixbus_N106": {
+  "id": "bus_Flixbus_N106",
+  "label": "N106",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "namen": [
+   "Flixbus N106: München ZOB => Lyon, Gerland",
+   "Flixbus N106: Lyon, Gerland => München ZOB"
+  ],
+  "relationen": [
+   9128937,
+   9135716
+  ]
+ },
+ "bus_Flixbus_106": {
+  "id": "bus_Flixbus_106",
+  "label": "106",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "namen": [
+   "Flixbus 106: München ZOB => Lyon, Gerland",
+   "Flixbus 106: Lyon, Gerland => München ZOB"
+  ],
+  "relationen": [
+   9137219,
+   9137553
+  ]
+ },
+ "bus_SVB_168": {
+  "id": "bus_SVB_168",
+  "label": "168",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 168: Worb Dorf => Trimstein => Münsingen",
+   "Bus 168: Münsingen => Trimstein => Worb Dorf",
+   "Bus 168: Worb Dorf => Münsingen",
+   "Bus 168: Münsingen => Worb Dorf"
+  ],
+  "relationen": [
+   9184870,
+   9184871,
+   9184872,
+   9184873
+  ]
+ },
+ "bus_Moonliner_M19": {
+  "id": "bus_Moonliner_M19",
+  "label": "M19",
+  "color": "7c1854",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Moonliner",
+  "network": "Moonliner",
+  "namen": [
+   "Bus M19: Moonliner Belp -> Gurzelen"
+  ],
+  "relationen": [
+   9248195
+  ]
+ },
+ "bus_Flixbus_417": {
+  "id": "bus_Flixbus_417",
+  "label": "417",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "namen": [
+   "Flixbus 417: Udine, Autostazione => Fribourg, BCF Arena",
+   "Flixbus 417: Fribourg, BCF Arena => Udine, Autostazione"
+  ],
+  "relationen": [
+   9382088,
+   9382089
+  ]
+ },
+ "bus_Flixbus_437": {
+  "id": "bus_Flixbus_437",
+  "label": "437",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "namen": [
+   "Flixbus 437: Fribourg, BCF Arena => Milano, Lampugnano",
+   "Flixbus 437: Milano, Lampugnano => Fribourg, BCF Arena"
+  ],
+  "relationen": [
+   9382135,
+   9382136
+  ]
+ },
+ "bus_Flixbus_306": {
+  "id": "bus_Flixbus_306",
+  "label": "306",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "namen": [
+   "Flixbus 306: Ulm, Eberhard-Finckh-Straße => Lyon, Gerland",
+   "Flixbus 306: Lyon, Gerland => Ulm, Eberhard-Finckh-Straße"
+  ],
+  "relationen": [
+   9524659,
+   9524660
+  ]
+ },
+ "bus_Flixbus_477": {
+  "id": "bus_Flixbus_477",
+  "label": "477",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "namen": [
+   "Flixbus 477: Milano, Lampugnano => Bern, Car-Terminal Neufeld",
+   "Flixbus 477: Bern, Car-Terminal Neufeld => Milano, Lampugnano"
+  ],
+  "relationen": [
+   9759073,
+   9759074
+  ]
+ },
+ "bus_Bernmobil_25": {
+  "id": "bus_Bernmobil_25",
+  "label": "25",
+  "color": "a4a221",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 25: Bern, Gäbelbach → Bümpliz",
+   "Bus 25: Bern, Bümpliz → Gäbelbach"
+  ],
+  "relationen": [
+   9981185,
+   9981186
+  ]
+ },
+ "bus_Bernmobil_12": {
+  "id": "bus_Bernmobil_12",
+  "label": "12",
+  "color": "f39100",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 12: Bern, Zentrum Paul Klee → Bahnhof → Holligen",
+   "Bus 12: Bern, Holligen → Bahnhof → Zentrum Paul Klee"
+  ],
+  "relationen": [
+   10394509,
+   10394510
+  ]
+ },
+ "bus_Bernmobil_20": {
+  "id": "bus_Bernmobil_20",
+  "label": "20",
+  "color": "84003f",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 20: Bern, Wankdorf Bahnhof → Bahnhof → Länggasse",
+   "Bus 20: Bern, Länggasse → Bahnhof → Wankdorf Bahnhof"
+  ],
+  "relationen": [
+   10394513,
+   10394514
+  ]
+ },
+ "bus_Bernmobil_11": {
+  "id": "bus_Bernmobil_11",
+  "label": "11",
+  "color": "18bbee",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "Bernmobil",
+  "network": "Libero",
+  "namen": [
+   "Bus 11: Bern, Neufeld P+R → Bahnhof",
+   "Bus 11: Bern, Bahnhof → Neufeld P+R"
+  ],
+  "relationen": [
+   10394515,
+   10394516
+  ]
+ },
+ "bus_SVB_167": {
+  "id": "bus_SVB_167",
+  "label": "167",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 167: Oberdiessbach => Münsingen",
+   "Bus 167: Münsingen => Oberdiessbach"
+  ],
+  "relationen": [
+   10402971,
+   10402972
+  ]
+ },
+ "bus_SVB_165": {
+  "id": "bus_SVB_165",
+  "label": "165",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 165: Kirchdorf BE => Münsingen",
+   "Bus 165: Münsingen => Kirchdorf BE"
+  ],
+  "relationen": [
+   10402973,
+   10402974
+  ]
+ },
+ "bus_SVB_162": {
+  "id": "bus_SVB_162",
+  "label": "162",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 162: Münsingen, Bahnhof => Sonnhalde",
+   "Bus 162: Münsingen, Sonnhalde => Bahnhof"
+  ],
+  "relationen": [
+   10402975,
+   10402976
+  ]
+ },
+ "bus_SVB_161": {
+  "id": "bus_SVB_161",
+  "label": "161",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 161: Münsingen, Spital => Bahnhof",
+   "Bus 161: Münsingen, Bahnhof => Spital"
+  ],
+  "relationen": [
+   10402979,
+   10402980
+  ]
+ },
+ "bus_SVB_163": {
+  "id": "bus_SVB_163",
+  "label": "163",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 163: Münsingen, Brückreuti => Schlossmatt => Bahnhof",
+   "Bus 163: Münsingen, Bahnhof => Schlossmatt => Brückreuti",
+   "Bus 163: Münsingen, Bahnhof => PZM => Brückreuti",
+   "Bus 163: Münsingen, Brückreuti => Badi => Bahnhof",
+   "Bus 163: Münsingen, Brückreuti => PZM => Bahnhof",
+   "Bus 163: Münsingen, Brückreuti => Zelgweg => Bahnhof",
+   "Bus 163: Münsingen, Brückreuti => Lindenweg => Bahnhof",
+   "Bus 163: Münsingen, Bahnhof => Lindenweg => Brückreuti",
+   "Bus 163: Münsingen, Bahnhof => Zelgweg => Brückreuti",
+   "Bus 163: Münsingen, Bahnhof => Badi => Brückreuti"
+  ],
+  "relationen": [
+   10411477,
+   10411478,
+   10411479,
+   12427373,
+   12427374,
+   12427375,
+   12427376,
+   12427377,
+   12427378,
+   12427379
+  ]
+ },
+ "bus_SVB_166": {
+  "id": "bus_SVB_166",
+  "label": "166",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 166: Kaufdorf => Wichtrach",
+   "Bus 166: Wichtrach => Kaufdorf"
+  ],
+  "relationen": [
+   10411480,
+   10411481
+  ]
+ },
+ "train_BLS_IR_65": {
+  "id": "train_BLS_IR_65",
+  "label": "IR 65",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "ch-integral",
+  "namen": [
+   "IR65: Biel -> Bern",
+   "IR65: Bern -> Biel"
+  ],
+  "relationen": [
+   10533323,
+   10533324
+  ]
+ },
+ "train_BLS_RE1": {
+  "id": "train_BLS_RE1",
+  "label": "RE1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero;CH-VS",
+  "namen": [
+   "RE1: Domodossola => Bern",
+   "RE1: Bern => Domodossola"
+  ],
+  "relationen": [
+   11612242,
+   11612421
+  ]
+ },
+ "bus_Flixbus_122": {
+  "id": "bus_Flixbus_122",
+  "label": "122",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "namen": [
+   "Flixbus 122: Frankfurt (Main) Hauptbahnhof => Lyon, Gerland",
+   "Flixbus 122: Lyon, Gerland => Frankfurt (Main) Hauptbahnhof"
+  ],
+  "relationen": [
+   11733930,
+   11733931
+  ]
+ },
+ "bus_Flixbus_N122": {
+  "id": "bus_Flixbus_N122",
+  "label": "N122",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "namen": [
+   "Flixbus N122: Frankfurt (Main) Hauptbahnhof => Lyon, Gerland",
+   "Flixbus N122: Lyon, Gerland => Frankfurt (Main) Hauptbahnhof"
+  ],
+  "relationen": [
+   11734148,
+   11734149
+  ]
+ },
+ "bus_Flixbus_N1156": {
+  "id": "bus_Flixbus_N1156",
+  "label": "N1156",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "namen": [
+   "Flixbus N1156: Zürich HB, Carpark Sihlquai → Lisboa, Sete Rios (Jardim Zoológico) (IC)"
+  ],
+  "relationen": [
+   11896858
+  ]
+ },
+ "bus_SVB_31": {
+  "id": "bus_SVB_31",
+  "label": "31",
+  "color": "afca06",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 31: Niederwangen, Erle → Bern, Europaplatz Bahnhof",
+   "Bus 31: Bern, Europaplatz Bahnhof → Niederwangen, Erle"
+  ],
+  "relationen": [
+   11987726,
+   11987727
+  ]
+ },
+ "bus_RBS_33": {
+  "id": "bus_RBS_33",
+  "label": "33",
+  "color": "665f0d",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS",
+  "network": "Libero",
+  "namen": [
+   "Bus 33: Bremgarten BE, Seftau → Worblaufen, Bahnhof",
+   "Bus 33: Worblaufen, Bahnhof → Bremgarten BE, Seftau",
+   "Bus 33: Bremgarten BE, Seftau → Ittigen, Talgut-Zentrum",
+   "Bus 33: Ittigen, Talgut-Zentrum → Bremgarten BE, Seftau"
+  ],
+  "relationen": [
+   12120767,
+   12120768,
+   18479782,
+   18479903
+  ]
+ },
+ "train_SBB_EC": {
+  "id": "train_SBB_EC",
+  "label": "EC",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-direct",
+  "namen": [
+   "EC: Milano Centrale => Basel SBB",
+   "EC: Basel SBB => Milano Centrale"
+  ],
+  "relationen": [
+   12225715,
+   12225922
+  ]
+ },
+ "bus_PAG_795": {
+  "id": "bus_PAG_795",
+  "label": "795",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 795: Rubigen → Worb Dorf",
+   "Bus 795: Worb Dorf → Rubigen"
+  ],
+  "relationen": [
+   12425698,
+   12425699
+  ]
+ },
+ "bus_PAG_794": {
+  "id": "bus_PAG_794",
+  "label": "794",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 794: Rüfenacht, Sperlisacher → Worb Dorf",
+   "Bus 794: Worb Dorf → Rüfenacht, Sperlisacher"
+  ],
+  "relationen": [
+   12425700,
+   12425701
+  ]
+ },
+ "bus_PAG_621": {
+  "id": "bus_PAG_621",
+  "label": "621",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG",
+  "network": "Libero",
+  "namen": [
+   "Bus 621: Oberbalm → Niederscherli",
+   "Bus 621: Niederscherli → Oberbalm"
+  ],
+  "relationen": [
+   12468639,
+   12468640
+  ]
+ },
+ "train_SBB_IR_35": {
+  "id": "train_SBB_IR_35",
+  "label": "IR 35",
+  "color": "005619",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "namen": [
+   "IR35: Chur => Bern",
+   "IR35: Bern => Chur"
+  ],
+  "relationen": [
+   13131233,
+   13131418
+  ]
+ },
+ "train_BLS_IR_66": {
+  "id": "train_BLS_IR_66",
+  "label": "IR 66",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "ch-integral",
+  "namen": [
+   "IR 66: Bern -> La Chaux-de-Fonds",
+   "IR 66: La Chaux-de-Fonds -> Bern"
+  ],
+  "relationen": [
+   14048691,
+   14049005
+  ]
+ },
+ "train_TPF_RE2": {
+  "id": "train_TPF_RE2",
+  "label": "RE2",
+  "color": "9ab3bf",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "TPF",
+  "network": "Frimobil;Libero",
+  "namen": [
+   "RE2: Bern => Broc-Chocolaterie",
+   "RE2: Broc-Chocolaterie => Bern"
+  ],
+  "relationen": [
+   15413941,
+   15417818
+  ]
+ },
+ "train_BLS_S31": {
+  "id": "train_BLS_S31",
+  "label": "S31",
+  "color": "a5a322",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S31: Belp => Biel/Bienne",
+   "S31: Biel/Bienne => Belp"
+  ],
+  "relationen": [
+   15418771,
+   15418851
+  ]
+ },
+ "train_BLS_S41": {
+  "id": "train_BLS_S41",
+  "label": "S41",
+  "color": "f99d28",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S41: Thun => Solothurn",
+   "S41: Solothurn => Thun"
+  ],
+  "relationen": [
+   17691416,
+   17719727
+  ]
+ },
+ "train_BLS_S42": {
+  "id": "train_BLS_S42",
+  "label": "S42",
+  "color": "ea5a5b",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S42: Thun => Hasle-Rüegsau",
+   "S42: Hasle-Rüegsau => Thun"
+  ],
+  "relationen": [
+   17721913,
+   17726868
+  ]
+ },
+ "train_BLS_S43": {
+  "id": "train_BLS_S43",
+  "label": "S43",
+  "color": "aabdc7",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S43: Thun => Konolfingen",
+   "S43: Konolfingen => Thun"
+  ],
+  "relationen": [
+   17721915,
+   17721916
+  ]
+ },
+ "train_BLS_S21": {
+  "id": "train_BLS_S21",
+  "label": "S21",
+  "color": "a5a322",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S21: Thun => Konolfingen",
+   "S21: Konolfingen => Thun"
+  ],
+  "relationen": [
+   17729988,
+   17729989
+  ]
+ },
+ "train_BLS_S46": {
+  "id": "train_BLS_S46",
+  "label": "S46",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S46: Solothurn => Ostermundigen"
+  ],
+  "relationen": [
+   17732995
+  ]
+ },
+ "train_BLS_S11": {
+  "id": "train_BLS_S11",
+  "label": "S11",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S11: Thun => Bern"
+  ],
+  "relationen": [
+   17733316
+  ]
+ },
+ "train_BLS_S22": {
+  "id": "train_BLS_S22",
+  "label": "S22",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "namen": [
+   "S22: Langnau i.E. => Bern",
+   "S22: Bern => Langnau i.E."
+  ],
+  "relationen": [
+   17744673,
+   17744780
+  ]
+ },
+ "train_SBB_IC81": {
+  "id": "train_SBB_IC81",
+  "label": "IC81",
+  "color": "7da9c0",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "namen": [
+   "IC 81: Interlaken Ost => Romanshorn",
+   "IC 81: Romanshorn => Interlaken Ost"
+  ],
+  "relationen": [
+   19364836,
+   19364837
+  ]
+ },
+ "train_BLS_RE7": {
+  "id": "train_BLS_RE7",
+  "label": "RE7",
+  "color": "800041",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero;Passepartout",
+  "namen": [
+   "RE7: Luzern => Bern",
+   "RE7: Bern => Luzern"
+  ],
+  "relationen": [
+   19926594,
+   19926595
+  ]
+ },
+ "bus_VB_M10": {
+  "id": "bus_VB_M10",
+  "label": "M10",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VB",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Moonliner M10: Biel/Bienne, Bahnhof/Gare → Brügg → Studen → Lyss → Schüpfen → Bern, Bahnhof",
+   "Moonliner M10: Bern, Bahnhof → Schüpfen → Lyss → Studen → Brügg → Biel/Bienne, Bahnhof/Gare → Biel/Bienne, Orpundplatz",
+   "Moonliner M10: Bern, Bahnhof → Schüpfen → Lyss → Studen → Brügg → Biel/Bienne, Bahnhof/Gare"
+  ],
+  "relationen": [
+   20367818,
+   20367819,
+   20367821
+  ]
+ },
+ "bus_Bernmobil_M74": {
+  "id": "bus_Bernmobil_M74",
+  "label": "M74",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Moonliner M74: Bern, Ostring → Sonnenhof",
+   "Moonliner M74: Bern, Ostring → Bärenpark → Bahnhof",
+   "Moonliner M74: Bern, Bahnhof → Bärenpark → Schosshalde → Ostring"
+  ],
+  "relationen": [
+   20375867,
+   20375869,
+   20375871
+  ]
+ },
+ "bus_Bernmobil_M71": {
+  "id": "bus_Bernmobil_M71",
+  "label": "M71",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Moonliner M71: Bern, Guisanplatz Expo → Breitenrain → Bahnhof",
+   "Moonliner M71: Bern, Bahnhof → Breitenrain → Guisanplatz Expo"
+  ],
+  "relationen": [
+   20376454,
+   20376455
+  ]
+ },
+ "bus_Bernmobil_M88": {
+  "id": "bus_Bernmobil_M88",
+  "label": "M88",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Moonliner M88: Bern, Länggasse → Bahnhof",
+   "Moonliner M88: Bern, Bahnhof → Länggasse"
+  ],
+  "relationen": [
+   20378963,
+   20378964
+  ]
+ },
+ "bus_Bernmobil_M89": {
+  "id": "bus_Bernmobil_M89",
+  "label": "M89",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Moonliner M89: Bremgarten BE, Stuckishaus → Bern, Rossfeld → Bern, Bierhübeli → Bern, Bahnhof",
+   "Moonliner M89: Bern, Bahnhof → Bern, Bierhübeli → Bern, Rossfeld → Bremgarten BE, Stuckishaus"
+  ],
+  "relationen": [
+   20379341,
+   20379342
+  ]
+ },
+ "bus_Bernmobil_M76": {
+  "id": "bus_Bernmobil_M76",
+  "label": "M76",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Moonliner M76: Bern, Saali → Thunplatz → Bahnhof",
+   "Moonliner M76: Bern, Bahnhof → Thunplatz → Saali"
+  ],
+  "relationen": [
+   20382700,
+   20382701
+  ]
+ },
+ "bus_Bernmobil_M73": {
+  "id": "bus_Bernmobil_M73",
+  "label": "M73",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Moonliner M73: Ostermundigen, Rüti → Bern, Rosengarteni → Bern, Bahnhof",
+   "Moonliner M73: Bern, Bahnhof → Bern, Rosengarteni → Ostermundigen, Wegmühlegässli",
+   "Moonliner M73: Bern, Bahnhof → Bern, Rosengarteni → Ostermundigen, Rüti",
+   "Moonliner M73: Bern, Bahnhof → Bern, Rosengarten → Ostermundigen, Tiefenmösli → Ostermundigen, Rüti"
+  ],
+  "relationen": [
+   20392557,
+   20392558,
+   20392559,
+   20392560
+  ]
+ },
+ "bus_Bernmobil_M77": {
+  "id": "bus_Bernmobil_M77",
+  "label": "M77",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Moonliner M77: Bern, Elfenau → Tierpark → Bahnhof",
+   "Moonliner M77: Bern, Bahnhof → Tierpark → Elfenau"
+  ],
+  "relationen": [
+   20407689,
+   20407690
+  ]
+ },
+ "bus_Bernmobil_M82": {
+  "id": "bus_Bernmobil_M82",
+  "label": "M82",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Moonliner M82: Spiegel, Blinzern → Bern, Wander → Bern, Bahnhof",
+   "Moonliner M82: Bern, Bahnhof → Bern, Wander → Spiegel, Blinzern"
+  ],
+  "relationen": [
+   20414192,
+   20414193
+  ]
+ },
+ "bus_Bernmobil_M80": {
+  "id": "bus_Bernmobil_M80",
+  "label": "M80",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Moonliner M80: Köniz, Weiermatt → Bern, Fischermätteli → Bern, Brunnhof → Bern Bahnhof",
+   "Moonliner M80: Bern Bahnhof → Bern, Brunnhof → Bern, Fischermätteli → Köniz, Weiermatt"
+  ],
+  "relationen": [
+   20704338,
+   20704343
+  ]
+ },
+ "bus_Bernmobil_M79": {
+  "id": "bus_Bernmobil_M79",
+  "label": "M79",
+  "color": "fff9d1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bernmobil",
+  "network": "Libero;Moonliner",
+  "namen": [
+   "Moonliner M79: Wabern, Kleinwabern → Wabern, Tram-Endstation → Bern, Sandrain → Bern, Sulgenau → Bern Bahnhof",
+   "Moonliner M79: Bern Bahnhof → Bern, Sulgenau → Bern, Sandrain → Wabern, Tram-Endstation → Wabern, Kleinwabern"
+  ],
+  "relationen": [
+   20979484,
+   20979485
+  ]
+ },
+ "bus_SVB_333": {
+  "id": "bus_SVB_333",
+  "label": "333",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SVB",
+  "network": "Libero",
+  "namen": [
+   "Bus 333: Belp, Bahnhof → Hühnerhubel",
+   "Bus 333: Hühnerhubel → Belp, Bahnhof"
+  ],
+  "relationen": [
+   23098181,
+   23098182
+  ]
+ }
+}
