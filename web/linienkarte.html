@@ -45,6 +45,7 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
 #mapping:not(:empty){margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid var(--line)}
 #mapping b{color:var(--ink);font-weight:600}
 .leaflet-tooltip{font:13px "Source Sans 3",sans-serif}
+.stlabel span{display:inline-block;white-space:nowrap;font:600 11.5px/16px "Source Sans 3",sans-serif;color:#1d1d1b;padding:0 3px;background:rgba(255,255,255,.82);border-radius:3px}
 </style>
 </head>
 <body>
@@ -59,6 +60,10 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
     <div class="row">
       <label class="opt">Linienbreite <input type="range" id="w" min="2" max="8" step="0.5" value="4"></label>
       <label class="opt">Abstand <input type="range" id="gap" min="0" max="4" step="0.5" value="1"></label>
+    </div>
+    <div class="row">
+      <label class="opt"><input type="checkbox" id="stops" checked> Haltestellen</label>
+      <label class="opt"><input type="checkbox" id="names" checked> Namen (ab Zoom 15)</label>
     </div>
     <div class="row">
       <select id="base" aria-label="Hintergrundkarte">
@@ -109,7 +114,7 @@ function ingest(graph,meta){
   edges=[];nodes=new Map();lines=meta||{};
   for(const f of graph.features||[]){
     const p=f.properties||{},g=f.geometry;if(!g)continue;
-    if(g.type==="Point"){nodes.set(p.id,[g.coordinates[1],g.coordinates[0]]);continue}
+    if(g.type==="Point"){nodes.set(p.id,{ll:[g.coordinates[1],g.coordinates[0]],name:p.station_label||null,ns:new Set(p.not_serving||[])});continue}
     if(g.type!=="LineString"||!p.lines||!p.lines.length)continue;
     const order=[];
     for(const ln of p.lines){
@@ -121,6 +126,7 @@ function ingest(graph,meta){
   for(const l of Object.values(lines)){l.css="#"+String(l.color||"8f8f8a").replace(/^#/,"")}
   assignNets();
   showMapping();
+  buildStations();
   render();draw();
   const b=L.latLngBounds([]);for(const e of edges)for(const p of e.ll)b.extend(p);
   if(b.isValid())map.fitBounds(b,{maxZoom:15});
@@ -232,10 +238,60 @@ function draw(){
     pl.on("mouseout",()=>pl.setStyle({weight:Math.max(.8,W*(MW[l.mode]||1))}));
     pl.addTo(map);drawn.push(pl);
   }
+  drawStations();
 }
 map.on("zoomend",draw);
+map.on("moveend",drawStations);
+["stops","names"].forEach(k=>$(k).addEventListener("change",drawStations));
 ["w","gap"].forEach(k=>$(k).addEventListener("input",draw));
 
+// ---------- Haltestellen ----------
+// Je Name ein Punkt pro Gruppe nahe beieinander liegender Knoten (Bahnsteige, beide Richtungen).
+// Sichtbar ist eine Haltestelle, wenn eine eingeblendete Linie dort hält.
+let stations=[];
+const SR=L.canvas({padding:.4});
+function buildStations(){
+  const serve=new Map();  // Knoten -> Linien, die dort halten
+  for(const e of edges)for(const nid of [e.from,e.to]){const n=nodes.get(nid);if(!n||!n.name)continue;if(!serve.has(nid))serve.set(nid,new Set());for(const id of e.order)if(!n.ns.has(id))serve.get(nid).add(id)}
+  const byName=new Map();
+  for(const [nid,set] of serve){const n=nodes.get(nid);if(!byName.has(n.name))byName.set(n.name,[]);byName.get(n.name).push({ll:n.ll,lines:set})}
+  stations=[];
+  for(const [name,arr] of byName){
+    const cl=[];
+    for(const a of arr){let c=cl.find(c=>Math.abs(c.lat-a.ll[0])<.0012&&Math.abs(c.lon-a.ll[1])<.0016);
+      if(!c){c={name,lat:0,lon:0,n:0,lines:new Set()};cl.push(c)}
+      c.lat=(c.lat*c.n+a.ll[0])/(c.n+1);c.lon=(c.lon*c.n+a.ll[1])/(c.n+1);c.n++;a.lines.forEach(x=>c.lines.add(x))}
+    stations.push(...cl);
+  }
+  // wichtige Haltestellen (viele Linien) zuerst beschriften
+  stations.sort((a,b)=>b.lines.size-a.lines.size);
+  drawStations();
+}
+let stLayers=[];
+function drawStations(){
+  for(const l of stLayers)map.removeLayer(l);stLayers=[];
+  if(!$("stops").checked)return;
+  const z=map.getZoom();if(z<12.5)return;
+  const r=z>=16?5:z>=15?4:z>=14?3:2.2;
+  const view=map.getBounds().pad(.1),labels=$("names").checked&&z>=15,boxes=[];
+  for(const st of stations){
+    if(!view.contains([st.lat,st.lon]))continue;
+    let any=false;for(const id of st.lines)if(visible(id)){any=true;break}
+    if(!any)continue;
+    const big=st.lines.size>=6;
+    const m=L.circleMarker([st.lat,st.lon],{renderer:SR,radius:big?r*1.25:r,weight:big?2:1.5,color:"#1d1d1b",fillColor:"#fff",fillOpacity:1});
+    m.bindTooltip(()=>`<b>${esc(st.name)}</b><br>${[...st.lines].filter(visible).map(id=>esc(lines[id].label)).sort((a,b)=>num(a)-num(b)).join(" · ")}`);
+    m.addTo(map);stLayers.push(m);
+    if(labels){
+      const pt=map.latLngToContainerPoint([st.lat,st.lon]),w=st.name.length*6.6+8,h=16;
+      const bx={x:pt.x+r+3,y:pt.y-h/2,w,h};
+      if(boxes.some(b=>bx.x<b.x+b.w&&b.x<bx.x+bx.w&&bx.y<b.y+b.h&&b.y<bx.y+bx.h))continue;
+      boxes.push(bx);
+      const t=L.marker([st.lat,st.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"stlabel",html:`<span>${esc(st.name)}</span>`,iconSize:[0,0],iconAnchor:[-(r+3),8]})});
+      t.addTo(map);stLayers.push(t);
+    }
+  }
+}
 // ---------- Liste ----------
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const light=c=>{const v=[1,3,5].map(i=>parseInt(c.substr(i,2),16));return v[0]*.299+v[1]*.587+v[2]*.114>170};

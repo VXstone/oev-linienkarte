@@ -21,6 +21,10 @@ P = {
     "E2": (7.4500, 46.9460),  # Ast Ost-Süd (Linie 19)
     "S": (7.4360, 46.9440),   # Zulauf Süd (Linie 10 Start)
     "N": (7.4360, 46.9560),   # Zulauf Nord (Linie 19 Start)
+    # S-Bahn kreuzt den Busstamm in spitzem Winkel (~15°) beim Bärenplatz (wie Bern Fischermätteli)
+    "TA": (7.4365, 46.9506),
+    "TB": (7.4400, 46.9500),
+    "TC": (7.4435, 46.9494),
 }
 nid = {k: i + 1 for i, k in enumerate(P)}
 
@@ -34,6 +38,8 @@ W = {
     106: ["W2", "A"],
     107: ["S", "A"],
     108: ["N", "A"],
+    201: ["TA", "TB"],
+    202: ["TB", "TC"],
 }
 
 # Linien: (rel_id, route, ref, operator, colour, wege in Fahrtrichtung)
@@ -45,10 +51,11 @@ R = [
     (1005, "bus", "12", "BERNMOBIL", "#f39100", [105, 101, 102, 103]),
     (1006, "tram", "9", "BERNMOBIL", "#fdc300", [106, 101, 102, 104]),
     (1007, "bus", "77", "Testbus AG", None, [105, 101]),              # ohne Farbe
+    (1008, "train", "S1", "BLS AG", "#4fb848", [201, 202]),           # S-Bahn kreuzt den Busstamm
 ]
 
 # Haltestellen auf A, B, C
-STOP = {"A": "Bahnhof", "B": "Bärenplatz", "C": "Zytglogge", "W1": "Bierhübeli", "W2": "Inselspital", "S": "Monbijou", "N": "Lorraine", "E1": "Wankdorf", "E2": "Ostring"}
+STOP = {"A": "Bahnhof", "B": "Bärenplatz", "C": "Zytglogge", "W1": "Bierhübeli", "W2": "Inselspital", "S": "Monbijou", "N": "Lorraine", "E1": "Wankdorf", "E2": "Ostring", "TA": "Bern Wankdorf Nord", "TB": "Bern Fischermätteli", "TC": "Bern Weissenbühl"}
 
 w = osmium.SimpleWriter(out)
 for k, (lon, lat) in P.items():

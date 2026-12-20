@@ -65,6 +65,12 @@ der fahrende Betrieb nicht bekannt ist.
 Verkehrsmittel, Betreiber (Regex), Gebiet und Nummer → Farbe. Sonst gilt das OSM-Tag
 `colour`, sonst grau (in der Karte gestreift).
 
+**Bahn und Strasse getrennt** – `run_regions.py` rechnet je Region zwei Graphen (Zug,
+U-Bahn, Stadtbahn | Tram, Bus, Schiff) und führt sie erst für die Karte zusammen. Sonst
+legt topo dort, wo Gleis und Strasse sich in spitzem Winkel nahe kommen, beide zu einem
+Abschnitt zusammen (Bern Fischermätteli: S-Bahn knickte zur Bushaltestelle ab). Anpassbar
+je Region über `gruppen` in `config/regionen.json`.
+
 **Nachtlinien** – in der Karte (`web/linienkarte.html`, Funktion `isNight`): Nummer
 M1–M999 oder N1–N99, oder Name mit «Moonliner»/«Nachtbus». Hat ein Betreiber Tag- und
 Nachtlinien, erscheint er als «… Tag» und «… Nacht».

@@ -19,4 +19,7 @@ if trunk:
     need(order.index("10") < order.index("19"), "Linie 10 südlich von 19 (keine unnötige Kreuzung am Bahnhof)")
 need(any({nm[e["from"]], nm[e["to"]]} == {"Bärenplatz", "Zytglogge"} for e in E), "Abschnitt Bärenplatz–Zytglogge")
 need(not any("Wankdorf" in (nm[e["from"]], nm[e["to"]]) for e in E), "Ast Wankdorf ausserhalb der Region weggeschnitten")
+mixed = [e for e in E if any(l["label"] == "S1" for l in e["lines"]) and any(l["label"] != "S1" for l in e["lines"])]
+need(not mixed, "kein Abschnitt mit S-Bahn und Bus zusammen (Kreuzung nicht zusammengelegt)")
+need(any(any(l["label"] == "S1" for l in e["lines"]) for e in E), "S-Bahn S1 ist vorhanden")
 sys.exit(0 if ok else 1)

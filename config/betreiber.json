@@ -18,6 +18,11 @@
     "Transports publics fribourgeois": "tpf",
     "PostAuto": "PostAuto AG",
     "CarPostal": "PostAuto AG",
-    "AutoPostale": "PostAuto AG"
+    "AutoPostale": "PostAuto AG",
+    "Rhätische Bahn": "RhB",
+    "Rhaetische Bahn": "RhB",
+    "Ferrovia retica": "RhB",
+    "Viafier retica": "RhB",
+    "Matterhorn Gotthard Bahn": "MGB"
   }
 }

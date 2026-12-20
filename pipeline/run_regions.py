@@ -5,7 +5,7 @@ Aufruf (nach build_network.py):
     python pipeline/run_regions.py --network data/work/network.pkl \
         --pbf data/raw/switzerland.osm.pbf --loom-bin tools/loom/build [--only bern]
 
-Kette je Region:  tf2loom.py  ->  topo  ->  loom
+Kette je Region und Gruppe (Bahn | Strasse):  tf2loom.py  ->  topo  ->  loom
 """
 import argparse
 import datetime as dt
@@ -16,6 +16,8 @@ import sys
 import time
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+# Verkehrsmittel, die gemeinsam zu einem Graphen zusammengelegt werden (Bahn | Strasse)
+GRUPPEN = [["train", "metro"], ["tram", "bus", "ferry"]]
 
 
 def run(cmd, stdin_path, stdout_path):
@@ -66,21 +68,43 @@ def main():
         print(f"== {r['name']} ({rid})", flush=True)
         d = out / rid
         d.mkdir(parents=True, exist_ok=True)
-        g, t, lj = work / f"{rid}_graph.json", work / f"{rid}_topo.json", work / f"{rid}_loom.json"
-        subprocess.run([sys.executable, str(ROOT / "pipeline/tf2loom.py"), a.network, str(g), "--pbf", a.pbf,
-                        "--bbox", ",".join(map(str, r["bbox"])), "--modes", r.get("modes", "train,metro,tram,bus,ferry"),
-                        "--farben", a.farben, "--betreiber", a.betreiber, "--lines", str(d / "lines.json")], check=True)
-        topo_cmd = [str(binp / "topo"), "-d", str(r.get("topo_d", 30))]
-        if r.get("topo_smooth", 0):
-            topo_cmd += ["--smooth", str(r["topo_smooth"])]
-        s_topo = run(topo_cmd, g, t)
-        s_loom = run([str(binp / "loom"), "-m", r.get("loom_methode", "comb-no-ilp")], t, lj)
-        (d / "loom.json").write_bytes(lj.read_bytes())
-        n_lines = len(json.load(open(d / "lines.json", encoding="utf-8")))
-        print(f"   topo {s_topo:.1f}s, loom {s_loom:.1f}s, {count(lj)} Abschnitte, {n_lines} Linien", flush=True)
+        # Bahn und Strasse getrennt: sonst legt topo z. B. S-Bahn-Gleise und eine Tramstrecke
+        # zusammen, wo sie weniger als topo_d auseinanderliegen (Bern Fischermätteli).
+        want = set(r.get("modes", "train,metro,tram,bus,ferry").split(","))
+        groups = [[m for m in grp if m in want] for grp in r.get("gruppen", GRUPPEN)]
+        groups = [grp for grp in groups if grp]
+        feats, lines, n_ab, t_topo, t_loom = [], {}, 0, 0.0, 0.0
+        for gi, grp in enumerate(groups):
+            tag = f"{rid}_{'-'.join(grp)}"
+            g, t, lj, lf = (work / f"{tag}_graph.json", work / f"{tag}_topo.json",
+                            work / f"{tag}_loom.json", work / f"{tag}_lines.json")
+            subprocess.run([sys.executable, str(ROOT / "pipeline/tf2loom.py"), a.network, str(g), "--pbf", a.pbf,
+                            "--bbox", ",".join(map(str, r["bbox"])), "--modes", ",".join(grp),
+                            "--farben", a.farben, "--betreiber", a.betreiber, "--lines", str(lf)], check=True)
+            if count(g) == 0:
+                continue
+            topo_cmd = [str(binp / "topo"), "-d", str(r.get("topo_d", 30))]
+            if r.get("topo_smooth", 0):
+                topo_cmd += ["--smooth", str(r["topo_smooth"])]
+            t_topo += run(topo_cmd, g, t)
+            t_loom += run([str(binp / "loom"), "-m", r.get("loom_methode", "comb-no-ilp")], t, lj)
+            # Knoten-IDs aus topo/loom sind nur je Lauf eindeutig -> Präfix je Gruppe
+            for f in json.load(open(lj))["features"]:
+                p = f["properties"]
+                for k in ("id", "from", "to"):
+                    if k in p:
+                        p[k] = f"g{gi}_{p[k]}"
+                feats.append(f)
+            lines.update(json.load(open(lf, encoding="utf-8")))
+            n_ab += count(lj)
+        json.dump({"type": "FeatureCollection", "features": feats}, open(d / "loom.json", "w"), separators=(",", ":"))
+        json.dump(lines, open(d / "lines.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        n_lines = len(lines)
+        print(f"   topo {t_topo:.1f}s, loom {t_loom:.1f}s, {n_ab} Abschnitte, {n_lines} Linien "
+              f"({' | '.join(','.join(g) for g in groups)})", flush=True)
         s, w, n, e = r["bbox"]
         by_id[rid] = {"id": rid, "name": r["name"], "bbox": r["bbox"], "center": [(s + n) / 2, (w + e) / 2],
-                      "stand": dt.date.today().isoformat(), "linien": n_lines, "abschnitte": count(lj)}
+                      "stand": dt.date.today().isoformat(), "linien": n_lines, "abschnitte": n_ab}
 
     index["regionen"] = sorted(by_id.values(), key=lambda x: x["name"])
     json.dump(index, open(idx_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
