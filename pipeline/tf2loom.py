@@ -246,7 +246,8 @@ def main():
             cuts = stop_cuts(p, r.stops)
             if len(cuts) < 2:
                 # ohne brauchbare Haltestellen: Endpunkte als Haltestellen
-                cuts = [(0.0, f"end_{rid}_{i}_a", r.from_name or ref), (p.length, f"end_{rid}_{i}_b", r.to_name or ref)]
+                # Name leer lassen: der Start-/Zielname der Linie stimmt am zugeschnittenen Ende nicht
+                cuts = [(0.0, f"end_{rid}_{i}_a", ""), (p.length, f"end_{rid}_{i}_b", "")]
             for k in range(len(cuts) - 1):
                 d0, s0, n0 = cuts[k]
                 d1, s1, n1 = cuts[k + 1]
