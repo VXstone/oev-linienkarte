@@ -15,7 +15,7 @@
    ],
    "stand": "2026-12-20",
    "linien": 131,
-   "abschnitte": 1683
+   "abschnitte": 1359
   },
   {
    "id": "engadin",
@@ -32,7 +32,7 @@
    ],
    "stand": "2026-12-20",
    "linien": 77,
-   "abschnitte": 949
+   "abschnitte": 669
   }
  ]
 }

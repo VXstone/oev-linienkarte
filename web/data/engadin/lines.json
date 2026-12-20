@@ -104,14 +104,14 @@
    20786091
   ]
  },
- "train_Rh_tische_Bahn_915": {
-  "id": "train_Rh_tische_Bahn_915",
+ "train_RhB_915": {
+  "id": "train_RhB_915",
   "label": "915",
   "color": "5b2e91",
   "farbquelle": "OSM",
   "mode": "train",
   "route": "train",
-  "betreiber": "Rhätische Bahn",
+  "betreiber": "RhB",
   "network": "CH-GR",
   "betreiber_osm": [
    "Rhätische Bahn"
@@ -144,6 +144,176 @@
   "relationen": [
    89839,
    19391746
+  ]
+ },
+ "train_RhB_Autoverlad_Vereina_RhB_Autoverlad_Vereina": {
+  "id": "train_RhB_Autoverlad_Vereina_RhB_Autoverlad_Vereina",
+  "label": "RhB Autoverlad Vereina",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB Autoverlad Vereina",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB Autoverlad Vereina"
+  ],
+  "namen": [
+   "RhB Autoverlad Vereina"
+  ],
+  "relationen": [
+   2713059
+  ]
+ },
+ "train_RhB_RE9": {
+  "id": "train_RhB_RE9",
+  "label": "RE9",
+  "color": "00944b",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "RE9: St. Moritz => Tirano",
+   "RE9: Tirano => St. Moritz"
+  ],
+  "relationen": [
+   8009425,
+   20698417
+  ]
+ },
+ "train_MGB_PE": {
+  "id": "train_MGB_PE",
+  "label": "PE",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "MGB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "Matterhorn Gotthard Bahn"
+  ],
+  "namen": [
+   "Glacier Express: St. Moritz => Zermatt",
+   "Glacier Express: Zermatt => St. Moritz"
+  ],
+  "relationen": [
+   14616806,
+   14616807
+  ]
+ },
+ "train_RhB_R28": {
+  "id": "train_RhB_R28",
+  "label": "R28",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "Viaduktshuttle: Alvaneu => Filisur",
+   "Viaduktshuttle: Filisur => Alvaneu"
+  ],
+  "relationen": [
+   19184852,
+   19184853
+  ]
+ },
+ "train_RhB_RE13_RE3": {
+  "id": "train_RhB_RE13_RE3",
+  "label": "RE13;RE3",
+  "color": "18acaa",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "RE13/RE3: Landquart => Klosters Platz => St. Moritz",
+   "RE3/RE13: St. Moritz => Klosters Platz => Landquart"
+  ],
+  "relationen": [
+   19392623,
+   20786090
+  ]
+ },
+ "train_RhB_RE_6": {
+  "id": "train_RhB_RE_6",
+  "label": "RE 6",
+  "color": "005da4",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "RhB",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "RE 6: Chur => Arosa",
+   "RE 6: Arosa => Chur"
+  ],
+  "relationen": [
+   20688956,
+   20688957
+  ]
+ },
+ "train_RhB_R19": {
+  "id": "train_RhB_R19",
+  "label": "R19",
+  "color": "00944b",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "R19: St. Moritz => Tirano",
+   "R19: Tirano => St. Moritz"
+  ],
+  "relationen": [
+   20698413,
+   20698420
+  ]
+ },
+ "train_RhB_PE_BEX": {
+  "id": "train_RhB_PE_BEX",
+  "label": "PE BEX",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RhB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "RhB"
+  ],
+  "namen": [
+   "Bernina Express: St. Moritz => Tirano",
+   "Bernina Express: Tirano => St. Moritz",
+   "Bernina Express: Tirano => Chur",
+   "Bernina Express: Chur => Tirano"
+  ],
+  "relationen": [
+   20698414,
+   20698416,
+   20796925,
+   20796926
   ]
  },
  "bus_PostAuto_AG_923": {
@@ -502,25 +672,6 @@
    12290212
   ]
  },
- "train_RhB_Autoverlad_Vereina_RhB_Autoverlad_Vereina": {
-  "id": "train_RhB_Autoverlad_Vereina_RhB_Autoverlad_Vereina",
-  "label": "RhB Autoverlad Vereina",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "RhB Autoverlad Vereina",
-  "network": "RhB",
-  "betreiber_osm": [
-   "RhB Autoverlad Vereina"
-  ],
-  "namen": [
-   "RhB Autoverlad Vereina"
-  ],
-  "relationen": [
-   2713059
-  ]
- },
  "bus_VBD_301": {
   "id": "bus_VBD_301",
   "label": "301",
@@ -749,27 +900,6 @@
   ],
   "relationen": [
    7933483
-  ]
- },
- "train_RhB_RE9": {
-  "id": "train_RhB_RE9",
-  "label": "RE9",
-  "color": "00944b",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "RhB",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "RhB"
-  ],
-  "namen": [
-   "RE9: St. Moritz => Tirano",
-   "RE9: Tirano => St. Moritz"
-  ],
-  "relationen": [
-   8009425,
-   20698417
   ]
  },
  "bus_PostAuto_AG_572": {
@@ -1555,136 +1685,6 @@
   "relationen": [
    14383252,
    14383253
-  ]
- },
- "train_Matterhorn_Gotthard_Bahn_PE": {
-  "id": "train_Matterhorn_Gotthard_Bahn_PE",
-  "label": "PE",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "Matterhorn Gotthard Bahn",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "Matterhorn Gotthard Bahn"
-  ],
-  "namen": [
-   "Glacier Express: St. Moritz => Zermatt",
-   "Glacier Express: Zermatt => St. Moritz"
-  ],
-  "relationen": [
-   14616806,
-   14616807
-  ]
- },
- "train_RhB_R28": {
-  "id": "train_RhB_R28",
-  "label": "R28",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "RhB",
-  "network": "RhB",
-  "betreiber_osm": [
-   "RhB"
-  ],
-  "namen": [
-   "Viaduktshuttle: Alvaneu => Filisur",
-   "Viaduktshuttle: Filisur => Alvaneu"
-  ],
-  "relationen": [
-   19184852,
-   19184853
-  ]
- },
- "train_RhB_RE13_RE3": {
-  "id": "train_RhB_RE13_RE3",
-  "label": "RE13;RE3",
-  "color": "18acaa",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "RhB",
-  "network": "RhB",
-  "betreiber_osm": [
-   "RhB"
-  ],
-  "namen": [
-   "RE13/RE3: Landquart => Klosters Platz => St. Moritz",
-   "RE3/RE13: St. Moritz => Klosters Platz => Landquart"
-  ],
-  "relationen": [
-   19392623,
-   20786090
-  ]
- },
- "train_RhB_RE_6": {
-  "id": "train_RhB_RE_6",
-  "label": "RE 6",
-  "color": "005da4",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "RhB",
-  "network": "RhB",
-  "betreiber_osm": [
-   "RhB"
-  ],
-  "namen": [
-   "RE 6: Chur => Arosa",
-   "RE 6: Arosa => Chur"
-  ],
-  "relationen": [
-   20688956,
-   20688957
-  ]
- },
- "train_RhB_R19": {
-  "id": "train_RhB_R19",
-  "label": "R19",
-  "color": "00944b",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "RhB",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "RhB"
-  ],
-  "namen": [
-   "R19: St. Moritz => Tirano",
-   "R19: Tirano => St. Moritz"
-  ],
-  "relationen": [
-   20698413,
-   20698420
-  ]
- },
- "train_RhB_PE_BEX": {
-  "id": "train_RhB_PE_BEX",
-  "label": "PE BEX",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "RhB",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "RhB"
-  ],
-  "namen": [
-   "Bernina Express: St. Moritz => Tirano",
-   "Bernina Express: Tirano => St. Moritz",
-   "Bernina Express: Tirano => Chur",
-   "Bernina Express: Chur => Tirano"
-  ],
-  "relationen": [
-   20698414,
-   20698416,
-   20796925,
-   20796926
   ]
  },
  "bus_BuS_eb_603": {

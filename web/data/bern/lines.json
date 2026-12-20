@@ -1,27 +1,4 @@
 {
- "bus_PostAuto_AG_321": {
-  "id": "bus_PostAuto_AG_321",
-  "label": "321",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": "Libero",
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 321: Toffen → Riggisberg",
-   "Bus 321: Toffen → Riggisberg → Rüeggisberg → Riggisberg",
-   "Bus 321: Riggisberg → Toffen"
-  ],
-  "relationen": [
-   26970,
-   12360201,
-   12360202
-  ]
- },
  "train_BLS_S2": {
   "id": "train_BLS_S2",
   "label": "S2",
@@ -68,50 +45,6 @@
    5661669
   ]
  },
- "bus_PostAuto_AG_100": {
-  "id": "bus_PostAuto_AG_100",
-  "label": "100",
-  "color": "51bbab",
-  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": "Libero",
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 100: Bern → Aarberg",
-   "Bus 100: Aarberg → Bern"
-  ],
-  "relationen": [
-   32754,
-   10515047
-  ]
- },
- "bus_PostAuto_AG_365": {
-  "id": "bus_PostAuto_AG_365",
-  "label": "365",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": "Libero",
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 365: Aarberg → Seedorf BE",
-   "Bus 365: Seedorf BE → Aarberg",
-   "Bus 365: Seedorf BE → Lobsigen → Aarberg"
-  ],
-  "relationen": [
-   32756,
-   11264551,
-   12114289
-  ]
- },
  "train_RBS_S8": {
   "id": "train_RBS_S8",
   "label": "S8",
@@ -156,33 +89,6 @@
   "relationen": [
    160945,
    5662965
-  ]
- },
- "bus_RBS_38": {
-  "id": "bus_RBS_38",
-  "label": "38",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "RBS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "RBS Auto"
-  ],
-  "namen": [
-   "Bus 38: Mattstetten → Bäriswil BE → Schönbühl RBS",
-   "Bus 38: Schönbühl RBS → Mattstetten",
-   "Bus 38: Mattstetten → Schönbühl RBS",
-   "Bus 38: Schönbühl RBS → Bäriswil BE",
-   "Bus 38: Bäriswil BE → Schönbühl RBS"
-  ],
-  "relationen": [
-   324916,
-   4284806,
-   4284864,
-   4284865,
-   12122189
   ]
  },
  "train_BLS_S6": {
@@ -317,6 +223,643 @@
   "relationen": [
    371366,
    5625481
+  ]
+ },
+ "train_SBB_IC1": {
+  "id": "train_SBB_IC1",
+  "label": "IC1",
+  "color": "dd3327",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
+  "namen": [
+   "IC 1: Genève-Aéroport => St. Gallen",
+   "IC 1 : St. Gallen => Genève-Aéroport"
+  ],
+  "relationen": [
+   1411908,
+   5637249
+  ]
+ },
+ "train_SBB_IC8": {
+  "id": "train_SBB_IC8",
+  "label": "IC8",
+  "color": "1a8fce",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
+  "namen": [
+   "IC 8: Brig => Romanshorn",
+   "IC 8: Romanshorn => Brig"
+  ],
+  "relationen": [
+   4421941,
+   4421942
+  ]
+ },
+ "train_RBS_RE5": {
+  "id": "train_RBS_RE5",
+  "label": "RE5",
+  "color": "800041",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "RBS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "RBS"
+  ],
+  "namen": [
+   "RE5: Bern → Fraubrunnen → Solothurn",
+   "RE5: Solothurn → Fraubrunnen → Bern",
+   "RE5: Bern → Solothurn",
+   "RE5: Solothurn → Bern"
+  ],
+  "relationen": [
+   5625493,
+   5625494,
+   12249569,
+   12249570
+  ]
+ },
+ "train_BLS_S3": {
+  "id": "train_BLS_S3",
+  "label": "S3",
+  "color": "8b6baf",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "S3: Biel/Bienne => Belp",
+   "S3: Belp => Biel/Bienne"
+  ],
+  "relationen": [
+   5660973,
+   5660974
+  ]
+ },
+ "train_BLS_S4": {
+  "id": "train_BLS_S4",
+  "label": "S4",
+  "color": "4bc0ad",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "S4: Thun => Langnau i.E.",
+   "S4: Langnau i.E. => Thun"
+  ],
+  "relationen": [
+   5661696,
+   5661725
+  ]
+ },
+ "train_SBB_IC_6": {
+  "id": "train_SBB_IC_6",
+  "label": "IC 6",
+  "color": "93c13e",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
+  "namen": [
+   "IC 6: Brig => Basel SBB",
+   "IC 6: Basel SBB => Brig"
+  ],
+  "relationen": [
+   7791231,
+   7791232
+  ]
+ },
+ "train_SBB_IC_61": {
+  "id": "train_SBB_IC_61",
+  "label": "IC 61",
+  "color": "e95097",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
+  "namen": [
+   "IC 61: Interlaken Ost => Basel SBB",
+   "IC 61: Basel SBB => Interlaken Ost"
+  ],
+  "relationen": [
+   7791337,
+   7791338
+  ]
+ },
+ "train_SBB_IR15": {
+  "id": "train_SBB_IR15",
+  "label": "IR15",
+  "color": "15ae8d",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
+  "namen": [
+   "IR 15: Luzern => Genève-Aéroport",
+   "IR 15: Genève-Aéroport => Luzern"
+  ],
+  "relationen": [
+   7793335,
+   7793336
+  ]
+ },
+ "train_SBB_IR_16": {
+  "id": "train_SBB_IR_16",
+  "label": "IR 16",
+  "color": "a36b1f",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
+  "namen": [
+   "IR16: Zürich => Bern",
+   "IR16: Bern => Zürich"
+  ],
+  "relationen": [
+   7794140,
+   7794141
+  ]
+ },
+ "train_BLS_IR_17": {
+  "id": "train_BLS_IR_17",
+  "label": "IR 17",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [],
+  "relationen": [
+   7795135,
+   7795136
+  ]
+ },
+ "train_BLS_IR_65": {
+  "id": "train_BLS_IR_65",
+  "label": "IR 65",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "IR65: Biel -> Bern",
+   "IR65: Bern -> Biel"
+  ],
+  "relationen": [
+   10533323,
+   10533324
+  ]
+ },
+ "train_BLS_RE1": {
+  "id": "train_BLS_RE1",
+  "label": "RE1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero;CH-VS",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "RE1: Domodossola => Bern",
+   "RE1: Bern => Domodossola"
+  ],
+  "relationen": [
+   11612242,
+   11612421
+  ]
+ },
+ "train_SBB_EC": {
+  "id": "train_SBB_EC",
+  "label": "EC",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-direct",
+  "betreiber_osm": [
+   "SBB"
+  ],
+  "namen": [
+   "EC: Milano Centrale => Basel SBB",
+   "EC: Basel SBB => Milano Centrale"
+  ],
+  "relationen": [
+   12225715,
+   12225922
+  ]
+ },
+ "train_SBB_IR_35": {
+  "id": "train_SBB_IR_35",
+  "label": "IR 35",
+  "color": "005619",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
+  "namen": [
+   "IR35: Chur => Bern",
+   "IR35: Bern => Chur"
+  ],
+  "relationen": [
+   13131233,
+   13131418
+  ]
+ },
+ "train_BLS_IR_66": {
+  "id": "train_BLS_IR_66",
+  "label": "IR 66",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "IR 66: Bern -> La Chaux-de-Fonds",
+   "IR 66: La Chaux-de-Fonds -> Bern"
+  ],
+  "relationen": [
+   14048691,
+   14049005
+  ]
+ },
+ "train_tpf_RE2": {
+  "id": "train_tpf_RE2",
+  "label": "RE2",
+  "color": "9ab3bf",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "tpf",
+  "network": "Frimobil;Libero",
+  "betreiber_osm": [
+   "TPF"
+  ],
+  "namen": [
+   "RE2: Bern => Broc-Chocolaterie",
+   "RE2: Broc-Chocolaterie => Bern"
+  ],
+  "relationen": [
+   15413941,
+   15417818
+  ]
+ },
+ "train_BLS_S31": {
+  "id": "train_BLS_S31",
+  "label": "S31",
+  "color": "a5a322",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "S31: Belp => Biel/Bienne",
+   "S31: Biel/Bienne => Belp"
+  ],
+  "relationen": [
+   15418771,
+   15418851
+  ]
+ },
+ "train_BLS_S41": {
+  "id": "train_BLS_S41",
+  "label": "S41",
+  "color": "f99d28",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "S41: Thun => Solothurn",
+   "S41: Solothurn => Thun"
+  ],
+  "relationen": [
+   17691416,
+   17719727
+  ]
+ },
+ "train_BLS_S42": {
+  "id": "train_BLS_S42",
+  "label": "S42",
+  "color": "ea5a5b",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "S42: Thun => Hasle-Rüegsau",
+   "S42: Hasle-Rüegsau => Thun"
+  ],
+  "relationen": [
+   17721913,
+   17726868
+  ]
+ },
+ "train_BLS_S43": {
+  "id": "train_BLS_S43",
+  "label": "S43",
+  "color": "aabdc7",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "S43: Thun => Konolfingen",
+   "S43: Konolfingen => Thun"
+  ],
+  "relationen": [
+   17721915,
+   17721916
+  ]
+ },
+ "train_BLS_S21": {
+  "id": "train_BLS_S21",
+  "label": "S21",
+  "color": "a5a322",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "S21: Thun => Konolfingen",
+   "S21: Konolfingen => Thun"
+  ],
+  "relationen": [
+   17729988,
+   17729989
+  ]
+ },
+ "train_BLS_S46": {
+  "id": "train_BLS_S46",
+  "label": "S46",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "S46: Solothurn => Ostermundigen"
+  ],
+  "relationen": [
+   17732995
+  ]
+ },
+ "train_BLS_S11": {
+  "id": "train_BLS_S11",
+  "label": "S11",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "S11: Thun => Bern"
+  ],
+  "relationen": [
+   17733316
+  ]
+ },
+ "train_BLS_S22": {
+  "id": "train_BLS_S22",
+  "label": "S22",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "S22: Langnau i.E. => Bern",
+   "S22: Bern => Langnau i.E."
+  ],
+  "relationen": [
+   17744673,
+   17744780
+  ]
+ },
+ "train_SBB_IC81": {
+  "id": "train_SBB_IC81",
+  "label": "IC81",
+  "color": "7da9c0",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB",
+  "network": "ch-integral",
+  "betreiber_osm": [
+   "SBB"
+  ],
+  "namen": [
+   "IC 81: Interlaken Ost => Romanshorn",
+   "IC 81: Romanshorn => Interlaken Ost"
+  ],
+  "relationen": [
+   19364836,
+   19364837
+  ]
+ },
+ "train_BLS_RE7": {
+  "id": "train_BLS_RE7",
+  "label": "RE7",
+  "color": "800041",
+  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "BLS",
+  "network": "Libero;Passepartout",
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "RE7: Luzern => Bern",
+   "RE7: Bern => Luzern"
+  ],
+  "relationen": [
+   19926594,
+   19926595
+  ]
+ },
+ "bus_PostAuto_AG_321": {
+  "id": "bus_PostAuto_AG_321",
+  "label": "321",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 321: Toffen → Riggisberg",
+   "Bus 321: Toffen → Riggisberg → Rüeggisberg → Riggisberg",
+   "Bus 321: Riggisberg → Toffen"
+  ],
+  "relationen": [
+   26970,
+   12360201,
+   12360202
+  ]
+ },
+ "bus_PostAuto_AG_100": {
+  "id": "bus_PostAuto_AG_100",
+  "label": "100",
+  "color": "51bbab",
+  "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 100: Bern → Aarberg",
+   "Bus 100: Aarberg → Bern"
+  ],
+  "relationen": [
+   32754,
+   10515047
+  ]
+ },
+ "bus_PostAuto_AG_365": {
+  "id": "bus_PostAuto_AG_365",
+  "label": "365",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 365: Aarberg → Seedorf BE",
+   "Bus 365: Seedorf BE → Aarberg",
+   "Bus 365: Seedorf BE → Lobsigen → Aarberg"
+  ],
+  "relationen": [
+   32756,
+   11264551,
+   12114289
+  ]
+ },
+ "bus_RBS_38": {
+  "id": "bus_RBS_38",
+  "label": "38",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBS",
+  "network": "Libero",
+  "betreiber_osm": [
+   "RBS Auto"
+  ],
+  "namen": [
+   "Bus 38: Mattstetten → Bäriswil BE → Schönbühl RBS",
+   "Bus 38: Schönbühl RBS → Mattstetten",
+   "Bus 38: Mattstetten → Schönbühl RBS",
+   "Bus 38: Schönbühl RBS → Bäriswil BE",
+   "Bus 38: Bäriswil BE → Schönbühl RBS"
+  ],
+  "relationen": [
+   324916,
+   4284806,
+   4284864,
+   4284865,
+   12122189
   ]
  },
  "tram_Bernmobil_7": {
@@ -558,27 +1101,6 @@
   "relationen": [
    1368209,
    11987718
-  ]
- },
- "train_SBB_IC1": {
-  "id": "train_SBB_IC1",
-  "label": "IC1",
-  "color": "dd3327",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "SBB"
-  ],
-  "namen": [
-   "IC 1: Genève-Aéroport => St. Gallen",
-   "IC 1 : St. Gallen => Genève-Aéroport"
-  ],
-  "relationen": [
-   1411908,
-   5637249
   ]
  },
  "bus_Bernmobil_M78": {
@@ -1220,27 +1742,6 @@
    12345852
   ]
  },
- "train_SBB_IC8": {
-  "id": "train_SBB_IC8",
-  "label": "IC8",
-  "color": "1a8fce",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "SBB"
-  ],
-  "namen": [
-   "IC 8: Brig => Romanshorn",
-   "IC 8: Romanshorn => Brig"
-  ],
-  "relationen": [
-   4421941,
-   4421942
-  ]
- },
  "bus_RBS_871": {
   "id": "bus_RBS_871",
   "label": "871",
@@ -1289,73 +1790,6 @@
   "relationen": [
    4645274,
    6434788
-  ]
- },
- "train_RBS_RE5": {
-  "id": "train_RBS_RE5",
-  "label": "RE5",
-  "color": "800041",
-  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "RBS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "RBS"
-  ],
-  "namen": [
-   "RE5: Bern → Fraubrunnen → Solothurn",
-   "RE5: Solothurn → Fraubrunnen → Bern",
-   "RE5: Bern → Solothurn",
-   "RE5: Solothurn → Bern"
-  ],
-  "relationen": [
-   5625493,
-   5625494,
-   12249569,
-   12249570
-  ]
- },
- "train_BLS_S3": {
-  "id": "train_BLS_S3",
-  "label": "S3",
-  "color": "8b6baf",
-  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "S3: Biel/Bienne => Belp",
-   "S3: Belp => Biel/Bienne"
-  ],
-  "relationen": [
-   5660973,
-   5660974
-  ]
- },
- "train_BLS_S4": {
-  "id": "train_BLS_S4",
-  "label": "S4",
-  "color": "4bc0ad",
-  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "S4: Thun => Langnau i.E.",
-   "S4: Langnau i.E. => Thun"
-  ],
-  "relationen": [
-   5661696,
-   5661725
   ]
  },
  "bus_PostAuto_AG_570": {
@@ -1632,108 +2066,6 @@
    7778142,
    12117379,
    12117380
-  ]
- },
- "train_SBB_IC_6": {
-  "id": "train_SBB_IC_6",
-  "label": "IC 6",
-  "color": "93c13e",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "SBB"
-  ],
-  "namen": [
-   "IC 6: Brig => Basel SBB",
-   "IC 6: Basel SBB => Brig"
-  ],
-  "relationen": [
-   7791231,
-   7791232
-  ]
- },
- "train_SBB_IC_61": {
-  "id": "train_SBB_IC_61",
-  "label": "IC 61",
-  "color": "e95097",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "SBB"
-  ],
-  "namen": [
-   "IC 61: Interlaken Ost => Basel SBB",
-   "IC 61: Basel SBB => Interlaken Ost"
-  ],
-  "relationen": [
-   7791337,
-   7791338
-  ]
- },
- "train_SBB_IR15": {
-  "id": "train_SBB_IR15",
-  "label": "IR15",
-  "color": "15ae8d",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "SBB"
-  ],
-  "namen": [
-   "IR 15: Luzern => Genève-Aéroport",
-   "IR 15: Genève-Aéroport => Luzern"
-  ],
-  "relationen": [
-   7793335,
-   7793336
-  ]
- },
- "train_SBB_IR_16": {
-  "id": "train_SBB_IR_16",
-  "label": "IR 16",
-  "color": "a36b1f",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "SBB"
-  ],
-  "namen": [
-   "IR16: Zürich => Bern",
-   "IR16: Bern => Zürich"
-  ],
-  "relationen": [
-   7794140,
-   7794141
-  ]
- },
- "train_BLS_IR_17": {
-  "id": "train_BLS_IR_17",
-  "label": "IR 17",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [],
-  "relationen": [
-   7795135,
-   7795136
   ]
  },
  "tram_Bernmobil_8": {
@@ -2174,48 +2506,6 @@
    10411481
   ]
  },
- "train_BLS_IR_65": {
-  "id": "train_BLS_IR_65",
-  "label": "IR 65",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "IR65: Biel -> Bern",
-   "IR65: Bern -> Biel"
-  ],
-  "relationen": [
-   10533323,
-   10533324
-  ]
- },
- "train_BLS_RE1": {
-  "id": "train_BLS_RE1",
-  "label": "RE1",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero;CH-VS",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "RE1: Domodossola => Bern",
-   "RE1: Bern => Domodossola"
-  ],
-  "relationen": [
-   11612242,
-   11612421
-  ]
- },
  "bus_Flixbus_122": {
   "id": "bus_Flixbus_122",
   "label": "122",
@@ -2302,27 +2592,6 @@
    18479903
   ]
  },
- "train_SBB_EC": {
-  "id": "train_SBB_EC",
-  "label": "EC",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": "ch-direct",
-  "betreiber_osm": [
-   "SBB"
-  ],
-  "namen": [
-   "EC: Milano Centrale => Basel SBB",
-   "EC: Basel SBB => Milano Centrale"
-  ],
-  "relationen": [
-   12225715,
-   12225922
-  ]
- },
  "bus_PostAuto_AG_795": {
   "id": "bus_PostAuto_AG_795",
   "label": "795",
@@ -2384,275 +2653,6 @@
   "relationen": [
    12468639,
    12468640
-  ]
- },
- "train_SBB_IR_35": {
-  "id": "train_SBB_IR_35",
-  "label": "IR 35",
-  "color": "005619",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "SBB"
-  ],
-  "namen": [
-   "IR35: Chur => Bern",
-   "IR35: Bern => Chur"
-  ],
-  "relationen": [
-   13131233,
-   13131418
-  ]
- },
- "train_BLS_IR_66": {
-  "id": "train_BLS_IR_66",
-  "label": "IR 66",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "IR 66: Bern -> La Chaux-de-Fonds",
-   "IR 66: La Chaux-de-Fonds -> Bern"
-  ],
-  "relationen": [
-   14048691,
-   14049005
-  ]
- },
- "train_tpf_RE2": {
-  "id": "train_tpf_RE2",
-  "label": "RE2",
-  "color": "9ab3bf",
-  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "tpf",
-  "network": "Frimobil;Libero",
-  "betreiber_osm": [
-   "TPF"
-  ],
-  "namen": [
-   "RE2: Bern => Broc-Chocolaterie",
-   "RE2: Broc-Chocolaterie => Bern"
-  ],
-  "relationen": [
-   15413941,
-   15417818
-  ]
- },
- "train_BLS_S31": {
-  "id": "train_BLS_S31",
-  "label": "S31",
-  "color": "a5a322",
-  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "S31: Belp => Biel/Bienne",
-   "S31: Biel/Bienne => Belp"
-  ],
-  "relationen": [
-   15418771,
-   15418851
-  ]
- },
- "train_BLS_S41": {
-  "id": "train_BLS_S41",
-  "label": "S41",
-  "color": "f99d28",
-  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "S41: Thun => Solothurn",
-   "S41: Solothurn => Thun"
-  ],
-  "relationen": [
-   17691416,
-   17719727
-  ]
- },
- "train_BLS_S42": {
-  "id": "train_BLS_S42",
-  "label": "S42",
-  "color": "ea5a5b",
-  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "S42: Thun => Hasle-Rüegsau",
-   "S42: Hasle-Rüegsau => Thun"
-  ],
-  "relationen": [
-   17721913,
-   17726868
-  ]
- },
- "train_BLS_S43": {
-  "id": "train_BLS_S43",
-  "label": "S43",
-  "color": "aabdc7",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "S43: Thun => Konolfingen",
-   "S43: Konolfingen => Thun"
-  ],
-  "relationen": [
-   17721915,
-   17721916
-  ]
- },
- "train_BLS_S21": {
-  "id": "train_BLS_S21",
-  "label": "S21",
-  "color": "a5a322",
-  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "S21: Thun => Konolfingen",
-   "S21: Konolfingen => Thun"
-  ],
-  "relationen": [
-   17729988,
-   17729989
-  ]
- },
- "train_BLS_S46": {
-  "id": "train_BLS_S46",
-  "label": "S46",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "S46: Solothurn => Ostermundigen"
-  ],
-  "relationen": [
-   17732995
-  ]
- },
- "train_BLS_S11": {
-  "id": "train_BLS_S11",
-  "label": "S11",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "S11: Thun => Bern"
-  ],
-  "relationen": [
-   17733316
-  ]
- },
- "train_BLS_S22": {
-  "id": "train_BLS_S22",
-  "label": "S22",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "S22: Langnau i.E. => Bern",
-   "S22: Bern => Langnau i.E."
-  ],
-  "relationen": [
-   17744673,
-   17744780
-  ]
- },
- "train_SBB_IC81": {
-  "id": "train_SBB_IC81",
-  "label": "IC81",
-  "color": "7da9c0",
-  "farbquelle": "OSM",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": "ch-integral",
-  "betreiber_osm": [
-   "SBB"
-  ],
-  "namen": [
-   "IC 81: Interlaken Ost => Romanshorn",
-   "IC 81: Romanshorn => Interlaken Ost"
-  ],
-  "relationen": [
-   19364836,
-   19364837
-  ]
- },
- "train_BLS_RE7": {
-  "id": "train_BLS_RE7",
-  "label": "RE7",
-  "color": "800041",
-  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "BLS",
-  "network": "Libero;Passepartout",
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "RE7: Luzern => Bern",
-   "RE7: Bern => Luzern"
-  ],
-  "relationen": [
-   19926594,
-   19926595
   ]
  },
  "bus_Verkehrsbetriebe_Biel_M10": {
