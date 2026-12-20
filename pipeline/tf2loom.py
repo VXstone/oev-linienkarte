@@ -17,6 +17,7 @@ Zwei Ausgaben:
 """
 import argparse
 import json
+import math
 import re
 import sys
 
@@ -124,11 +125,12 @@ def station(nid, coord, sid, label):
             "properties": {"id": nid, "station_id": sid, "station_label": label}}
 
 
-MERGE_DIST = 0.0015  # Grad, ca. 120 m
+def merge_nodes(feats, radius_m=40):
+    """Gleiche Haltestelle (gleiche station_id, näher als radius_m) -> ein Knoten.
 
-
-def merge_nodes(feats, dist=MERGE_DIST):
-    """Gleiche Haltestelle (gleiche station_id, näher als dist) -> ein Knoten.
+    Der Radius ist bewusst klein (Standard 40 m): Haltepunkte derselben Haltestelle
+    auf verschiedenen Strassen (Köniz Zentrum, Brühlplatz) bleiben getrennt, nur
+    gegenüberliegende Kanten und mehrfach erfasste Haltepositionen fallen zusammen.
 
     Ohne das hat jeder Abschnitt eigene Endknoten, der Graph zerfällt in
     tausende Einzelteile, und topo (distConnectedComponents) vergleicht jeden
@@ -148,7 +150,7 @@ def merge_nodes(feats, dist=MERGE_DIST):
             continue
         hit = None
         for (x, y, kid) in keep.get(sid, []):
-            if abs(x - lon) < dist and abs(y - lat) < dist:
+            if math.hypot((x - lon) * 111320 * math.cos(math.radians(lat)), (y - lat) * 110540) < radius_m:
                 hit = kid
                 break
         if hit is None:
@@ -183,6 +185,8 @@ def main():
     ap.add_argument("--modes", default="train,metro,tram,bus,ferry")
     ap.add_argument("--farben", help="config/farben.json")
     ap.add_argument("--betreiber", help="config/betreiber.json (Namen vereinheitlichen)")
+    ap.add_argument("--halt-radius", type=float, default=40,
+                    help="gleichnamige Haltestellen bis zu diesem Abstand (m) auf einen Knoten legen")
     ap.add_argument("--lines", help="Ausgabe lines.json")
     a = ap.parse_args()
 
@@ -264,7 +268,7 @@ def main():
         for ln in f["properties"].get("lines", []):
             ln["color"] = lines[ln["id"]]["color"]
 
-    feats = merge_nodes(feats)
+    feats = merge_nodes(feats, a.halt_radius)
 
     json.dump({"type": "FeatureCollection", "features": feats}, open(a.out, "w"), separators=(",", ":"))
     if a.lines:

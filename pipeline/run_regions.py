@@ -5,7 +5,7 @@ Aufruf (nach build_network.py):
     python pipeline/run_regions.py --network data/work/network.pkl \
         --pbf data/raw/switzerland.osm.pbf --loom-bin tools/loom/build [--only bern]
 
-Kette je Region und Gruppe (Bahn | Strasse):  tf2loom.py  ->  topo  ->  loom
+Kette je Region und Gruppe (Bahn | Strasse):  tf2loom.py  ->  topo  ->  clean_graph.py  ->  loom
 """
 import argparse
 import datetime as dt
@@ -80,14 +80,19 @@ def main():
                             work / f"{tag}_loom.json", work / f"{tag}_lines.json")
             subprocess.run([sys.executable, str(ROOT / "pipeline/tf2loom.py"), a.network, str(g), "--pbf", a.pbf,
                             "--bbox", ",".join(map(str, r["bbox"])), "--modes", ",".join(grp),
-                            "--farben", a.farben, "--betreiber", a.betreiber, "--lines", str(lf)], check=True)
+                            "--farben", a.farben, "--betreiber", a.betreiber, "--lines", str(lf),
+                            "--halt-radius", str(r.get("halt_radius_m", 40))], check=True)
             if count(g) == 0:
                 continue
             topo_cmd = [str(binp / "topo"), "-d", str(r.get("topo_d", 30))]
             if r.get("topo_smooth", 0):
                 topo_cmd += ["--smooth", str(r["topo_smooth"])]
             t_topo += run(topo_cmd, g, t)
-            t_loom += run([str(binp / "loom"), "-m", r.get("loom_methode", "comb-no-ilp")], t, lj)
+            # Mini-Abschnitte (Dreiecke/Schlaufen an Abzweigungen) vor loom zusammenziehen
+            c = work / f"{tag}_clean.json"
+            subprocess.run([sys.executable, str(ROOT / "pipeline/clean_graph.py"), str(t), str(c),
+                            "--min-len", str(r.get("min_abschnitt_m", 40))], check=True)
+            t_loom += run([str(binp / "loom"), "-m", r.get("loom_methode", "comb-no-ilp")], c, lj)
             # Knoten-IDs aus topo/loom sind nur je Lauf eindeutig -> Präfix je Gruppe
             for f in json.load(open(lj))["features"]:
                 p = f["properties"]

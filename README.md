@@ -16,6 +16,7 @@ network.pkl
    ▼
 graph.json (LOOM-Liniengraph)
    │  topo                        überlappende Abschnitte zu einem Graphen zusammenlegen
+   │  pipeline/clean_graph.py     Mini-Abschnitte (Dreiecke an Abzweigungen) zusammenziehen
    │  loom                        Reihenfolge der Linien je Abschnitt optimieren
    ▼
 web/data/<region>/loom.json + lines.json
@@ -34,6 +35,7 @@ die sichtbaren Linien je Abschnitt einfach zusammen.
 |---|---|
 | `pipeline/build_network.py` | TransitForge-Aufruf, mit Korrektur für den ersten Weg einer Linie (siehe Bekannte Probleme) |
 | `pipeline/tf2loom.py` | Umwandlung TransitForge → LOOM-Format, Farben aus `config/farben.json` und OSM-Tag `colour` |
+| `pipeline/clean_graph.py` | zieht Abschnitte unter 40 m nach topo zusammen (sonst Spitzkehren in der Karte) |
 | `pipeline/run_regions.py` | rechnet alle Regionen aus `config/regionen.json`, schreibt `web/data/` |
 | `config/regionen.json` | Regionen (bbox, Verkehrsmittel, Parameter) |
 | `config/farben.json` | feste Linienfarben aus offiziellen Plänen (Bern: Libero/Bernmobil, S-Bahn Bern) |
@@ -123,7 +125,9 @@ Direkt per Doppelklick geöffnet kann der Browser `data/` nicht laden; dann
 - **topo braucht gemeinsame Knoten:** Haben aneinanderstossende Abschnitte eigene
   Endknoten, zerfällt der Graph in tausende Teile und topo rechnet quadratisch
   (Bern: über 30 Min. statt 29 s). `tf2loom.py` legt deshalb gleiche Haltestellen
-  (gleicher Name, < ~120 m) auf einen Knoten zusammen.
+  (gleicher Name, < 40 m, `halt_radius_m`) auf einen Knoten zusammen. Ein grösserer
+  Radius macht topo schneller, zieht aber Haltepunkte auf verschiedenen Strassen
+  zusammen (Köniz Zentrum).
 - **Darstellung:** Abschnitte enden kurz vor dem Knoten, durchgehende Linien werden mit
   Bögen verbunden; Ecken des Versatzes sind begrenzt (sonst Stacheln); Linienbreite
   passt sich dem Zoom an. Wo viele Haltestellen dicht beieinander liegen (Bahnhof Bern),

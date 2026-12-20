@@ -246,7 +246,8 @@ map.on("moveend",drawStations);
 ["w","gap"].forEach(k=>$(k).addEventListener("input",draw));
 
 // ---------- Haltestellen ----------
-// Je Name ein Punkt pro Gruppe nahe beieinander liegender Knoten (Bahnsteige, beide Richtungen).
+// Je Name ein Punkt pro Gruppe nahe beieinander liegender Knoten (bis ca. 50 m). Haltepunkte derselben
+// Haltestelle auf verschiedenen Strassen bleiben getrennt; beschriftet wird der Name nur einmal.
 // Sichtbar ist eine Haltestelle, wenn eine eingeblendete Linie dort hält.
 let stations=[];
 const SR=L.canvas({padding:.4});
@@ -258,7 +259,7 @@ function buildStations(){
   stations=[];
   for(const [name,arr] of byName){
     const cl=[];
-    for(const a of arr){let c=cl.find(c=>Math.abs(c.lat-a.ll[0])<.0012&&Math.abs(c.lon-a.ll[1])<.0016);
+    for(const a of arr){let c=cl.find(c=>Math.abs(c.lat-a.ll[0])<.00045&&Math.abs(c.lon-a.ll[1])<.00065);   // ca. 50 m
       if(!c){c={name,lat:0,lon:0,n:0,lines:new Set()};cl.push(c)}
       c.lat=(c.lat*c.n+a.ll[0])/(c.n+1);c.lon=(c.lon*c.n+a.ll[1])/(c.n+1);c.n++;a.lines.forEach(x=>c.lines.add(x))}
     stations.push(...cl);
@@ -273,7 +274,7 @@ function drawStations(){
   if(!$("stops").checked)return;
   const z=map.getZoom();if(z<12.5)return;
   const r=z>=16?5:z>=15?4:z>=14?3:2.2;
-  const view=map.getBounds().pad(.1),labels=$("names").checked&&z>=15,boxes=[];
+  const view=map.getBounds().pad(.1),labels=$("names").checked&&z>=15,boxes=[],named=new Set();
   for(const st of stations){
     if(!view.contains([st.lat,st.lon]))continue;
     let any=false;for(const id of st.lines)if(visible(id)){any=true;break}
@@ -282,11 +283,11 @@ function drawStations(){
     const m=L.circleMarker([st.lat,st.lon],{renderer:SR,radius:big?r*1.25:r,weight:big?2:1.5,color:"#1d1d1b",fillColor:"#fff",fillOpacity:1});
     m.bindTooltip(()=>`<b>${esc(st.name)}</b><br>${[...st.lines].filter(visible).map(id=>esc(lines[id].label)).sort((a,b)=>num(a)-num(b)).join(" · ")}`);
     m.addTo(map);stLayers.push(m);
-    if(labels){
+    if(labels&&!named.has(st.name)){   // jeden Namen nur einmal beschriften (Haltepunkt mit den meisten Linien)
       const pt=map.latLngToContainerPoint([st.lat,st.lon]),w=st.name.length*6.6+8,h=16;
       const bx={x:pt.x+r+3,y:pt.y-h/2,w,h};
       if(boxes.some(b=>bx.x<b.x+b.w&&b.x<bx.x+bx.w&&bx.y<b.y+b.h&&b.y<bx.y+bx.h))continue;
-      boxes.push(bx);
+      boxes.push(bx);named.add(st.name);
       const t=L.marker([st.lat,st.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"stlabel",html:`<span>${esc(st.name)}</span>`,iconSize:[0,0],iconAnchor:[-(r+3),8]})});
       t.addTo(map);stLayers.push(t);
     }
