@@ -1,12 +1,12 @@
 {
- "bus_PostAuto_321": {
-  "id": "bus_PostAuto_321",
+ "bus_PostAuto_AG_321": {
+  "id": "bus_PostAuto_AG_321",
   "label": "321",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 321: Toffen → Riggisberg",
@@ -59,14 +59,14 @@
    5661669
   ]
  },
- "bus_PostAuto_100": {
-  "id": "bus_PostAuto_100",
+ "bus_PostAuto_AG_100": {
+  "id": "bus_PostAuto_AG_100",
   "label": "100",
   "color": "51bbab",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 100: Bern → Aarberg",
@@ -77,14 +77,14 @@
    10515047
   ]
  },
- "bus_PostAuto_365": {
-  "id": "bus_PostAuto_365",
+ "bus_PostAuto_AG_365": {
+  "id": "bus_PostAuto_AG_365",
   "label": "365",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 365: Aarberg → Seedorf BE",
@@ -521,14 +521,14 @@
    4521004
   ]
  },
- "bus_PostAuto_101": {
-  "id": "bus_PostAuto_101",
+ "bus_PostAuto_AG_101": {
+  "id": "bus_PostAuto_AG_101",
   "label": "101",
   "color": "4e1b07",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 101: Bern → Hinterkappelen",
@@ -569,14 +569,14 @@
    12208527
   ]
  },
- "bus_PostAuto_130": {
-  "id": "bus_PostAuto_130",
+ "bus_PostAuto_AG_130": {
+  "id": "bus_PostAuto_AG_130",
   "label": "130",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 130: Thörishaus Dorf, Bahnhof → Neuenegg, Louelemoos",
@@ -587,14 +587,14 @@
    12382206
   ]
  },
- "bus_PostAuto_104": {
-  "id": "bus_PostAuto_104",
+ "bus_PostAuto_AG_104": {
+  "id": "bus_PostAuto_AG_104",
   "label": "104",
   "color": "84003f",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 104: Bern → Wahlendorf",
@@ -645,14 +645,14 @@
    4113620
   ]
  },
- "bus_PostAuto_102": {
-  "id": "bus_PostAuto_102",
+ "bus_PostAuto_AG_102": {
+  "id": "bus_PostAuto_AG_102",
   "label": "102",
   "color": "665f0d",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 102: Bern → Säriswil",
@@ -663,14 +663,14 @@
    10496341
   ]
  },
- "bus_PostAuto_106": {
-  "id": "bus_PostAuto_106",
+ "bus_PostAuto_AG_106": {
+  "id": "bus_PostAuto_AG_106",
   "label": "106",
   "color": "d53c0a",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 106: Bern → Zollikofen",
@@ -681,14 +681,14 @@
    10488766
   ]
  },
- "bus_PostAuto_107": {
-  "id": "bus_PostAuto_107",
+ "bus_PostAuto_AG_107": {
+  "id": "bus_PostAuto_AG_107",
   "label": "107",
   "color": "a9bdc8",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 107: Bern → Uettligen",
@@ -1037,14 +1037,14 @@
    20424893
   ]
  },
- "bus_PostAuto_340": {
-  "id": "bus_PostAuto_340",
+ "bus_PostAuto_AG_340": {
+  "id": "bus_PostAuto_AG_340",
   "label": "340",
   "color": "b0a907",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 340: Niedermuhlern → Kühlewil → Wabern",
@@ -1103,14 +1103,14 @@
    12120378
   ]
  },
- "bus_PostAuto_791": {
-  "id": "bus_PostAuto_791",
+ "bus_PostAuto_AG_791": {
+  "id": "bus_PostAuto_AG_791",
   "label": "791",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 791: Worb Dorf → Walkringen",
@@ -1179,14 +1179,14 @@
    5661725
   ]
  },
- "bus_PostAuto_570": {
-  "id": "bus_PostAuto_570",
+ "bus_PostAuto_AG_570": {
+  "id": "bus_PostAuto_AG_570",
   "label": "570",
   "color": "b0a907",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 570: Mühleberg → Oberei bei Mühleberg → Bern Brünnen Westside",
@@ -1197,14 +1197,14 @@
    5665397
   ]
  },
- "bus_PostAuto_560": {
-  "id": "bus_PostAuto_560",
+ "bus_PostAuto_AG_560": {
+  "id": "bus_PostAuto_AG_560",
   "label": "560",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 560: Mühleberg → Gümmenen → Bern Brünnen Westside",
@@ -1223,14 +1223,14 @@
    21143886
   ]
  },
- "bus_PostAuto_631": {
-  "id": "bus_PostAuto_631",
+ "bus_PostAuto_AG_631": {
+  "id": "bus_PostAuto_AG_631",
   "label": "631",
   "color": "665f0d",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 631: Köniz → Riggisberg",
@@ -1241,14 +1241,14 @@
    12444874
   ]
  },
- "bus_PostAuto_451": {
-  "id": "bus_PostAuto_451",
+ "bus_PostAuto_AG_451": {
+  "id": "bus_PostAuto_AG_451",
   "label": "451",
   "color": "84003f",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 451: Hindelbank => Bolligen",
@@ -1259,14 +1259,14 @@
    6434692
   ]
  },
- "bus_PostAuto_781": {
-  "id": "bus_PostAuto_781",
+ "bus_PostAuto_AG_781": {
+  "id": "bus_PostAuto_AG_781",
   "label": "781",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 781: Boll-Utzigen → Utzigen",
@@ -1277,14 +1277,14 @@
    6434714
   ]
  },
- "bus_PostAuto_782": {
-  "id": "bus_PostAuto_782",
+ "bus_PostAuto_AG_782": {
+  "id": "bus_PostAuto_AG_782",
   "label": "782",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 782: Boll-Utzigen → Boll → Boll-Utzigen"
@@ -1293,14 +1293,14 @@
    6434717
   ]
  },
- "bus_PostAuto_792": {
-  "id": "bus_PostAuto_792",
+ "bus_PostAuto_AG_792": {
+  "id": "bus_PostAuto_AG_792",
   "label": "792",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 792: Worb Dorf → Biglen",
@@ -1311,14 +1311,14 @@
    6434785
   ]
  },
- "bus_PostAuto_793": {
-  "id": "bus_PostAuto_793",
+ "bus_PostAuto_AG_793": {
+  "id": "bus_PostAuto_AG_793",
   "label": "793",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 793: Worb Dorf → Schlosswil → Grosshöchstetten",
@@ -1335,14 +1335,14 @@
    12425702
   ]
  },
- "bus_PostAuto_105": {
-  "id": "bus_PostAuto_105",
+ "bus_PostAuto_AG_105": {
+  "id": "bus_PostAuto_AG_105",
   "label": "105",
   "color": "b0a907",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 105: Bern → Lyss",
@@ -1357,14 +1357,14 @@
    10521710
   ]
  },
- "bus_PostAuto_131": {
-  "id": "bus_PostAuto_131",
+ "bus_PostAuto_AG_131": {
+  "id": "bus_PostAuto_AG_131",
   "label": "131",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 131: Flamatt → Niedermettlen → Albligen",
@@ -1379,14 +1379,14 @@
    12382205
   ]
  },
- "bus_PostAuto_103": {
-  "id": "bus_PostAuto_103",
+ "bus_PostAuto_AG_103": {
+  "id": "bus_PostAuto_AG_103",
   "label": "103",
   "color": "f59c0e",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 103: Bern, Hauptbahnhof → Neufeld P+R",
@@ -2012,14 +2012,14 @@
    12225922
   ]
  },
- "bus_PostAuto_795": {
-  "id": "bus_PostAuto_795",
+ "bus_PostAuto_AG_795": {
+  "id": "bus_PostAuto_AG_795",
   "label": "795",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 795: Rubigen → Worb Dorf",
@@ -2030,14 +2030,14 @@
    12425699
   ]
  },
- "bus_PostAuto_794": {
-  "id": "bus_PostAuto_794",
+ "bus_PostAuto_AG_794": {
+  "id": "bus_PostAuto_AG_794",
   "label": "794",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 794: Rüfenacht, Sperlisacher → Worb Dorf",
@@ -2048,14 +2048,14 @@
    12425701
   ]
  },
- "bus_PostAuto_621": {
-  "id": "bus_PostAuto_621",
+ "bus_PostAuto_AG_621": {
+  "id": "bus_PostAuto_AG_621",
   "label": "621",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PostAuto",
+  "betreiber": "PostAuto AG",
   "network": "Libero",
   "namen": [
    "Bus 621: Oberbalm → Niederscherli",
