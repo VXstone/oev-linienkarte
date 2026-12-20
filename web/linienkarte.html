@@ -28,6 +28,7 @@ details.mode{border-bottom:1px solid var(--line)}
 details.mode>summary{list-style:none;cursor:pointer;padding:10px 16px;display:flex;gap:8px;align-items:center;font-weight:700}
 details.mode>summary::-webkit-details-marker{display:none}
 summary small{font-weight:400;color:var(--mute);margin-left:auto}
+summary .nb{margin-left:8px}
 .net{padding:4px 16px 10px}
 .nh{display:flex;gap:7px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:13px;font-weight:600;margin:6px 0 5px}
 .nh label{display:inline-flex;gap:6px;align-items:center}.nh small{color:var(--mute);font-weight:400}
@@ -87,6 +88,7 @@ const MODES=[{id:"train",name:"Zug / S-Bahn",w:1.15},{id:"metro",name:"U-Bahn / 
 const MW=Object.fromEntries(MODES.map(m=>[m.id,m.w]));
 
 const map=L.map("map",{zoomSnap:.5}).setView([46.948,7.44],13);
+window.oevMap=map; // für Tests und Fehlersuche
 const osmA='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
 const bases={
   gray:L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxNativeZoom:16,maxZoom:19,attribution:"© Esri · "+osmA}),
@@ -115,61 +117,110 @@ function ingest(graph,meta){
     edges.push({id:p.id,from:p.from,to:p.to,ll:g.coordinates.map(c=>[c[1],c[0]]),order});
   }
   for(const l of Object.values(lines)){l.css="#"+String(l.color||"8f8f8a").replace(/^#/,"")}
+  assignNets();
   render();draw();
   const b=L.latLngBounds([]);for(const e of edges)for(const p of e.ll)b.extend(p);
   if(b.isValid())map.fitBounds(b,{maxZoom:15});
   status.className="";status.textContent=`${Object.keys(lines).length} Linien · ${edges.length} Abschnitte`;
 }
-const visible=id=>{const l=lines[id];return l&&!modeOff.has(l.mode)&&!netOff.has(l.mode+"|"+l.betreiber)&&!off.has(id)&&matchF(l)};
+const visible=id=>{const l=lines[id];return l&&!modeOff.has(l.mode)&&!netOff.has(l.mode+"|"+l.net)&&!off.has(id)&&matchF(l)};
+// Nachtlinien: Nummer beginnt mit M (Moonliner Bern) oder N, oder Name nennt Nacht/Moonliner.
+// Hat ein Betreiber Tag- und Nachtlinien, wird er in «… Tag» und «… Nacht» geteilt.
+const isNight=l=>/^(M\s?\d{1,3}|N\s?\d{1,2})$/i.test(String(l.label).trim())||/\b(moonliner|nachtbus|nachtnetz|night ?bus)\b/i.test((l.namen||[]).join(" "));
+function assignNets(){
+  const night=new Set(),day=new Set();
+  for(const l of Object.values(lines))(isNight(l)?night:day).add(l.mode+"|"+l.betreiber);
+  for(const l of Object.values(lines)){
+    const k=l.mode+"|"+l.betreiber,both=night.has(k)&&day.has(k);
+    l.net=both?l.betreiber+(isNight(l)?" Nacht":" Tag"):l.betreiber;
+  }
+}
 const matchF=l=>!F||(l.label+" "+l.betreiber+" "+(l.namen||[]).join(" ")).toLowerCase().includes(F);
 
-// ---------- Versatz ----------
-// Pixel-Versatz einer Polylinie (Normale je Segment, an Ecken gemittelt).
-// Nach LOOM (transitmap SvgRenderer): Position 0 liegt in Richtung from->to ganz rechts.
-function offsetPx(pts,d){
+// ---------- Zeichnen ----------
+// Reihenfolge nach LOOM (transitmap SvgRenderer): Position 0 liegt in Richtung from->to ganz rechts.
+// Bildschirm-y zeigt nach unten, darum zeigt die Normale (-dy,dx) nach rechts.
+const P=(x,y)=>({x,y});
+const sub=(a,b)=>P(a.x-b.x,a.y-b.y),add=(a,b)=>P(a.x+b.x,a.y+b.y),mul=(a,k)=>P(a.x*k,a.y*k);
+const len=a=>Math.hypot(a.x,a.y),unit=a=>{const l=len(a)||1;return P(a.x/l,a.y/l)};
+const nrm=a=>{const u=unit(a);return P(-u.y,u.x)};
+
+// Linie auf Länge kürzen: ab Anfang um t0 Pixel, am Ende um t1 Pixel
+function trim(pts,t0,t1){
+  const segs=[];let tot=0;
+  for(let i=0;i<pts.length-1;i++){const l=len(sub(pts[i+1],pts[i]));segs.push(l);tot+=l}
+  if(tot<=t0+t1+1)return null;
+  const at=d=>{let acc=0;for(let i=0;i<segs.length;i++){if(acc+segs[i]>=d){const k=(d-acc)/(segs[i]||1);return[i,add(pts[i],mul(sub(pts[i+1],pts[i]),k))]}acc+=segs[i]}return[segs.length-1,pts[pts.length-1]]};
+  const [i0,p0]=at(t0),[i1,p1]=at(tot-t1);
+  return [p0,...pts.slice(i0+1,i1+1),p1];
+}
+// Parallelversatz mit begrenzter Ecke (Gehrung höchstens 2x, sonst abgeschrägt)
+function offsetLine(pts,d){
+  if(Math.abs(d)<1e-6)return pts.slice();
   const n=pts.length,out=[];
-  const nrm=[];
-  for(let i=0;i<n-1;i++){const dx=pts[i+1].x-pts[i].x,dy=pts[i+1].y-pts[i].y,len=Math.hypot(dx,dy)||1;nrm.push([-dy/len,dx/len])}
-  for(let i=0;i<n;i++){
-    const a=nrm[Math.max(0,i-1)],b=nrm[Math.min(nrm.length-1,i)];
-    let mx=a[0]+b[0],my=a[1]+b[1];const ml=Math.hypot(mx,my)||1;mx/=ml;my/=ml;
-    const cos=mx*b[0]+my*b[1],k=Math.min(3,1/Math.max(cos,.33));
-    out.push(L.point(pts[i].x+mx*d*k,pts[i].y+my*d*k));
+  const N=[];for(let i=0;i<n-1;i++)N.push(nrm(sub(pts[i+1],pts[i])));
+  out.push(add(pts[0],mul(N[0],d)));
+  for(let i=1;i<n-1;i++){
+    const a=N[i-1],b=N[i];const m=unit(add(a,b));const cos=m.x*b.x+m.y*b.y;
+    if(cos>0.5){out.push(add(pts[i],mul(m,d/cos)))}
+    else{out.push(add(pts[i],mul(a,d)),add(pts[i],mul(b,d)))}
   }
+  out.push(add(pts[n-1],mul(N[n-2],d)));
   return out;
+}
+function bezier(p0,t0,p3,t3){
+  const k=len(sub(p3,p0))*0.45,c1=add(p0,mul(t0,k)),c2=add(p3,mul(t3,k)),o=[];
+  for(let i=0;i<=10;i++){const t=i/10,u=1-t;o.push(P(u*u*u*p0.x+3*u*u*t*c1.x+3*u*t*t*c2.x+t*t*t*p3.x,u*u*u*p0.y+3*u*u*t*c1.y+3*u*t*t*c2.y+t*t*t*p3.y))}
+  return o;
 }
 let drawn=[];
 function draw(){
   for(const l of drawn)map.removeLayer(l);drawn=[];
-  const z=map.getZoom(),wBase=+$("w").value*Math.min(1,Math.max(.45,(z-10)/5)),gap=+$("gap").value;
-  const ends=new Map(); // node -> line -> [{pt(latlng), e}]
+  const z=map.getZoom();
+  const s=Math.min(1.2,Math.max(.28,Math.pow(2,(z-15)*.75)));     // Massstab der Linienbreite
+  const W=+$("w").value*s,G=+$("gap").value*s;
+  const parts=new Map();   // Linie -> [[latlng...],...]
+  const ends=new Map();    // Knoten -> Linie -> [{p, t}]  (t: Richtung vom Abschnitt in den Knoten hinein)
+  const push=(id,pts)=>{if(!parts.has(id))parts.set(id,[]);parts.get(id).push(pts.map(q=>map.layerPointToLatLng(L.point(q.x,q.y))))};
   for(const e of edges){
     const vis=e.order.filter(visible);if(!vis.length)continue;
-    const pts=e.ll.map(p=>map.latLngToLayerPoint(p));
-    const ws=vis.map(id=>wBase*(MW[lines[id].mode]||1));
-    const total=ws.reduce((s,w)=>s+w,0)+gap*(vis.length-1);
+    let pts=L.LineUtil.simplify(e.ll.map(p=>map.latLngToLayerPoint(p)),1.2).map(q=>P(q.x,q.y));
+    if(pts.length<2)continue;
+    const ws=vis.map(id=>Math.max(.8,W*(MW[lines[id].mode]||1)));
+    const total=ws.reduce((a,w)=>a+w,0)+G*(vis.length-1);
+    // vor dem Knoten Platz für den Bogen lassen (höchstens ein Drittel des Abschnitts)
+    let tl=0;for(let i=0;i<pts.length-1;i++)tl+=len(sub(pts[i+1],pts[i]));
+    const r=Math.min(total*.6+3,tl/3);
+    const tp=trim(pts,r,r)||pts;
+    if(tp.length<2)continue;
+    const tStart=unit(sub(tp[0],tp[1])),tEnd=unit(sub(tp[tp.length-1],tp[tp.length-2]));
     let acc=0;
     vis.forEach((id,i)=>{
-      const w=ws[i];
-      // Bildschirm-y zeigt nach unten: die Normale (-dy,dx) zeigt nach rechts der Richtung from->to.
-      // Position 0 liegt ganz rechts (wie LOOM), die folgenden nach links.
-      const d=total/2-acc-w/2;
-      acc+=w+gap;
-      const op=offsetPx(pts,d).map(p=>map.layerPointToLatLng(p));
-      const l=lines[id];
-      const pl=L.polyline(op,{renderer:R,color:l.css,weight:w,opacity:.95,lineCap:"butt",lineJoin:"round"});
-      pl.bindTooltip(()=>`<b>${esc(l.label)}</b> · ${esc(l.betreiber)}<br>${(l.namen||[]).slice(0,2).map(esc).join("<br>")}`,{sticky:true});
-      pl.addTo(map);drawn.push(pl);
-      for(const [nid,ll] of [[e.from,op[0]],[e.to,op[op.length-1]]]){
+      const w=ws[i],d=total/2-acc-w/2;acc+=w+G;
+      const op=offsetLine(tp,d);push(id,op);
+      for(const [nid,p,t] of [[e.from,op[0],tStart],[e.to,op[op.length-1],tEnd]]){
         if(!ends.has(nid))ends.set(nid,new Map());const m=ends.get(nid);
-        if(!m.has(id))m.set(id,[]);m.get(id).push(ll);
+        if(!m.has(id))m.set(id,[]);m.get(id).push({p,t});
       }
     });
   }
-  // Knoten: gleiche Linie zwischen zwei Abschnitten verbinden (sonst kleine Sprünge)
+  // Bögen an Knoten: Enden derselben Linie paarweise verbinden, die geradeste Fortsetzung zuerst
   for(const m of ends.values()) for(const [id,arr] of m){
-    if(arr.length!==2)continue;const l=lines[id];
-    const pl=L.polyline(arr,{renderer:R,color:l.css,weight:wBase*(MW[l.mode]||1),opacity:.95,lineCap:"round",interactive:false});
+    if(arr.length<2)continue;
+    const used=new Set(),pairs=[];
+    for(let i=0;i<arr.length;i++)for(let j=i+1;j<arr.length;j++)pairs.push([arr[i].t.x*arr[j].t.x+arr[i].t.y*arr[j].t.y,i,j]);
+    pairs.sort((a,b)=>a[0]-b[0]);
+    for(const [dot,i,j] of pairs){if(used.has(i)||used.has(j)||dot>0.5)continue;used.add(i);used.add(j);push(id,bezier(arr[i].p,arr[i].t,arr[j].p,arr[j].t))}
+  }
+  // eine Leaflet-Linie je ÖV-Linie, Reihenfolge der Verkehrsmittel: Bahn obenauf
+  const rank={ferry:0,bus:1,tram:2,metro:3,train:4};
+  const ids=[...parts.keys()].sort((a,b)=>(rank[lines[a].mode]??1)-(rank[lines[b].mode]??1));
+  for(const id of ids){
+    const l=lines[id];
+    const pl=L.polyline(parts.get(id),{renderer:R,color:l.css,weight:Math.max(.8,W*(MW[l.mode]||1)),opacity:.95,lineCap:"round",lineJoin:"round"});
+    pl.bindTooltip(()=>`<b>${esc(l.label)}</b> · ${esc(l.betreiber)}<br>${(l.namen||[]).slice(0,2).map(esc).join("<br>")}`,{sticky:true});
+    pl.on("mouseover",()=>pl.setStyle({weight:Math.max(.8,W*(MW[l.mode]||1))+2}));
+    pl.on("mouseout",()=>pl.setStyle({weight:Math.max(.8,W*(MW[l.mode]||1))}));
     pl.addTo(map);drawn.push(pl);
   }
 }
@@ -181,18 +232,26 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const light=c=>{const v=[1,3,5].map(i=>parseInt(c.substr(i,2),16));return v[0]*.299+v[1]*.587+v[2]*.114>170};
 const num=s=>{const m=String(s).match(/\d+/);return m?+m[0]:1e9};
 function render(){
-  const by={};for(const l of Object.values(lines)){if(!matchF(l))continue;((by[l.mode]??={})[l.betreiber]??=[]).push(l)}
+  const by={};for(const l of Object.values(lines)){if(!matchF(l))continue;((by[l.mode]??={})[l.net]??=[]).push(l)}
   $("groups").innerHTML=MODES.filter(m=>by[m.id]).map(m=>{
-    const nets=Object.entries(by[m.id]).sort((a,b)=>b[1].length-a[1].length);
-    return `<details class="mode" open><summary><input type="checkbox" data-mode="${m.id}"${modeOff.has(m.id)?"":" checked"}>${esc(m.name)}<small>${nets.reduce((s,n)=>s+n[1].length,0)} Linien</small></summary>${
+    // grösste Betreiber zuerst, Tag vor Nacht beim selben Betreiber
+    const base=n=>n.replace(/ (Tag|Nacht)$/,""),cnt={};for(const [n,ls] of Object.entries(by[m.id]))cnt[base(n)]=(cnt[base(n)]||0)+ls.length;
+    const nets=Object.entries(by[m.id]).sort((a,b)=>cnt[base(b[0])]-cnt[base(a[0])]||base(a[0]).localeCompare(base(b[0]))||/Nacht$/.test(a[0])-/Nacht$/.test(b[0]));
+    return `<details class="mode"${closedModes.has(m.id)?"":" open"} data-m="${m.id}"><summary><input type="checkbox" data-mode="${m.id}"${modeOff.has(m.id)?"":" checked"}>${esc(m.name)}<small>${nets.reduce((s,n)=>s+n[1].length,0)} Linien</small><span class="nb"><button class="mini" data-mall="${m.id}">alle</button><button class="mini" data-mnone="${m.id}">keine</button></span></summary>${
       nets.map(([n,ls])=>{ls.sort((a,b)=>num(a.label)-num(b.label)||String(a.label).localeCompare(b.label));const nk=m.id+"|"+n;
       return `<div class="net"><div class="nh"><label><input type="checkbox" data-net="${esc(nk)}"${netOff.has(nk)?"":" checked"}> ${esc(n)} <small>(${ls.length})</small></label><span class="nb"><button class="mini" data-all="${esc(nk)}">alle</button><button class="mini" data-none="${esc(nk)}">keine</button></span></div><div class="chips">${
       ls.map(l=>`<button class="chip${light(l.css)?" light":""}${l.farbquelle==="unbekannt"?" unk":""}${off.has(l.id)?" off":""}" style="background-color:${esc(l.css)}" data-k="${esc(l.id)}" title="${esc((l.namen||[])[0]||l.label)}">${esc(l.label)}</button>`).join("")}</div></div>`}).join("")}</details>`}).join("");
 }
-const inNet=nk=>Object.values(lines).filter(l=>l.mode+"|"+l.betreiber===nk);
+const inNet=nk=>Object.values(lines).filter(l=>l.mode+"|"+l.net===nk);
+const inMode=m=>Object.values(lines).filter(l=>l.mode===m);
+const closedModes=new Set();
+$("groups").addEventListener("toggle",e=>{const d=e.target;if(d.dataset&&d.dataset.m)d.open?closedModes.delete(d.dataset.m):closedModes.add(d.dataset.m)},true);
 $("groups").addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;const d=b.dataset;
-  if(d.all){netOff.delete(d.all);inNet(d.all).forEach(l=>off.delete(l.id))}
+  if(b.closest("summary"))e.preventDefault();   // Knopf in der Kopfzeile klappt die Gruppe nicht zu
+  if(d.mall){modeOff.delete(d.mall);inMode(d.mall).forEach(l=>{off.delete(l.id);netOff.delete(l.mode+"|"+l.net)})}
+  else if(d.mnone){inMode(d.mnone).forEach(l=>off.add(l.id))}
+  else if(d.all){netOff.delete(d.all);inNet(d.all).forEach(l=>off.delete(l.id))}
   else if(d.none){inNet(d.none).forEach(l=>off.add(l.id))}
   else if(d.k){off.has(d.k)?off.delete(d.k):off.add(d.k)}
   else return;

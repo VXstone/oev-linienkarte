@@ -93,8 +93,10 @@ Direkt per Doppelklick geöffnet kann der Browser `data/` nicht laden; dann
   Endknoten, zerfällt der Graph in tausende Teile und topo rechnet quadratisch
   (Bern: über 30 Min. statt 29 s). `tf2loom.py` legt deshalb gleiche Haltestellen
   (gleicher Name, < ~120 m) auf einen Knoten zusammen.
-- **Knoten in der Karte:** Linien werden an Haltestellen noch mit kurzen Geraden
-  verbunden; LOOM selbst zeichnet dort Bögen. Verbesserung geplant.
+- **Darstellung:** Abschnitte enden kurz vor dem Knoten, durchgehende Linien werden mit
+  Bögen verbunden; Ecken des Versatzes sind begrenzt (sonst Stacheln); Linienbreite
+  passt sich dem Zoom an. Wo viele Haltestellen dicht beieinander liegen (Bahnhof Bern),
+  entstehen noch kleine Knäuel.
 
 ## Lizenzen
 
