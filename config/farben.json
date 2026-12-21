@@ -1,26 +1,139 @@
 {
-  "_info": "Feste Linienfarben, die vor dem OSM-Tag colour gelten. Eine Regel greift, wenn route, betreiber (Regex auf operator+network) und ref passen und die Linienmitte in bbox [S,W,N,E] liegt.",
-  "regeln": [
-    {
-      "name": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027)",
-      "route": ["bus", "trolleybus", "tram"],
-      "betreiber": "bernmobil|libero|svb",
-      "bbox": [46.55, 6.85, 47.35, 8.0],
-      "farben": {"3":"a9bdc8","6":"0080c8","7":"e3000f","8":"ed6da6","9":"fdc300","10":"00963f","11":"18bbee","12":"f39100","15":"e54f53","16":"51bbab","17":"b0a907","19":"84003f","20":"84003f","21":"efd100","22":"a9bdc8","26":"f59c0e","27":"665f0d","28":"b0a907","29":"e54f53","30":"a9bdc8","31":"afca06","32":"51bbab","33":"665f0d","34":"4e1b07","36":"51bbab","40":"51bbab","41":"e54f53","43":"a9bdc8","44":"665f0d","46":"b0a907","47":"e54f53","100":"51bbab","101":"4e1b07","102":"665f0d","103":"f59c0e","104":"84003f","105":"b0a907","106":"d53c0a","107":"a9bdc8","340":"b0a907","451":"84003f","570":"b0a907","631":"665f0d"}
-    },
-    {
-      "name": "S-Bahn Fribourg S21 (orange im Plan S-Bahn Bern)",
-      "route": ["train"],
-      "betreiber": "tpf|fribourgeois",
-      "bbox": [46.55, 6.85, 47.35, 8.0],
-      "farben": {"S21": "f99d28"}
-    },
-    {
-      "name": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
-      "route": ["train"],
-      "betreiber": ".*",
-      "bbox": [46.55, 6.85, 47.35, 8.0],
-      "farben": {"S1":"4fb848","S2":"00abe6","S3":"8b6baf","S4":"4bc0ad","S5":"800041","S6":"ea5a5b","S7":"f68a39","S8":"231f20","S9":"ed1c24","S20":"ea5a5b","S21":"a5a322","S31":"a5a322","S35":"f99d28","S36":"00abe6","S37":"5e5913","S41":"f99d28","S42":"ea5a5b","S44":"5e5913","S45":"a5a322","S52":"eace0b","RE1":"eace0b","RE2":"9ab3bf","RE3":"800041","RE5":"800041","RE7":"800041","R9":"a5a322"}
-    }
-  ]
+ "_info": "Feste Linienfarben, die vor dem OSM-Tag colour gelten. Eine Regel greift, wenn route, betreiber (Regex auf operator+network) und ref passen und die Linienmitte in bbox [S,W,N,E] liegt. Ortslinien (Nr. < 100) gelten nur in der Agglomeration Bern, weil Biel, Solothurn und Fribourg dieselben Nummern haben.",
+ "regeln": [
+  {
+   "name": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027) – Ortslinien",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": "bernmobil|libero|svb",
+   "bbox": [
+    46.84,
+    7.28,
+    47.06,
+    7.66
+   ],
+   "farben": {
+    "3": "a9bdc8",
+    "6": "0080c8",
+    "7": "e3000f",
+    "8": "ed6da6",
+    "9": "fdc300",
+    "10": "00963f",
+    "11": "18bbee",
+    "12": "f39100",
+    "15": "e54f53",
+    "16": "51bbab",
+    "17": "b0a907",
+    "19": "84003f",
+    "20": "84003f",
+    "21": "efd100",
+    "22": "a9bdc8",
+    "26": "f59c0e",
+    "27": "665f0d",
+    "28": "b0a907",
+    "29": "e54f53",
+    "30": "a9bdc8",
+    "31": "afca06",
+    "32": "51bbab",
+    "33": "665f0d",
+    "34": "4e1b07",
+    "36": "51bbab",
+    "40": "51bbab",
+    "41": "e54f53",
+    "43": "a9bdc8",
+    "44": "665f0d",
+    "46": "b0a907",
+    "47": "e54f53"
+   }
+  },
+  {
+   "name": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027) – Regionallinien",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": "bernmobil|libero|svb|postauto|pag|rbs|bls",
+   "bbox": [
+    46.7,
+    7.05,
+    47.15,
+    7.85
+   ],
+   "farben": {
+    "100": "51bbab",
+    "101": "4e1b07",
+    "102": "665f0d",
+    "103": "f59c0e",
+    "104": "84003f",
+    "105": "b0a907",
+    "106": "d53c0a",
+    "107": "a9bdc8",
+    "340": "b0a907",
+    "451": "84003f",
+    "570": "b0a907",
+    "631": "665f0d"
+   }
+  },
+  {
+   "name": "S-Bahn Fribourg S21 (orange im Plan S-Bahn Bern)",
+   "route": [
+    "train"
+   ],
+   "betreiber": "tpf|fribourgeois",
+   "bbox": [
+    46.55,
+    6.85,
+    47.35,
+    8.0
+   ],
+   "farben": {
+    "S21": "f99d28"
+   }
+  },
+  {
+   "name": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+   "route": [
+    "train"
+   ],
+   "betreiber": ".*",
+   "bbox": [
+    46.55,
+    6.85,
+    47.35,
+    8.0
+   ],
+   "farben": {
+    "S1": "4fb848",
+    "S2": "00abe6",
+    "S3": "8b6baf",
+    "S4": "4bc0ad",
+    "S5": "800041",
+    "S6": "ea5a5b",
+    "S7": "f68a39",
+    "S8": "231f20",
+    "S9": "ed1c24",
+    "S20": "ea5a5b",
+    "S21": "a5a322",
+    "S31": "a5a322",
+    "S35": "f99d28",
+    "S36": "00abe6",
+    "S37": "5e5913",
+    "S41": "f99d28",
+    "S42": "ea5a5b",
+    "S44": "5e5913",
+    "S45": "a5a322",
+    "S52": "eace0b",
+    "RE1": "eace0b",
+    "RE2": "9ab3bf",
+    "RE3": "800041",
+    "RE5": "800041",
+    "RE7": "800041",
+    "R9": "a5a322"
+   }
+  }
+ ]
 }
