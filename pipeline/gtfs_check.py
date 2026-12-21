@@ -132,7 +132,8 @@ def read_gtfs(path, bboxes, aliases, ref_dates):
             continue
         key = r.get("didok") or r.get("parent_station") or r["stop_id"]
         stops[r["stop_id"]] = {"key": key, "name": r["stop_name"], "lat": lat, "lon": lon}
-        st_station.setdefault(key, {"key": key, "name": r["stop_name"], "lat": lat, "lon": lon})
+        g = st_station.setdefault(key, {"key": key, "name": r["stop_name"], "lat": lat, "lon": lon, "pts": []})
+        g["pts"].append((lat, lon))   # alle Kanten/Gleise: Abstand zur nächsten
     print(f"GTFS: {len(st_station)} Haltestellen in den Regionen", file=sys.stderr)
 
     agency = {r["agency_id"]: r["agency_name"] for r in rd("agency.txt")}
@@ -187,17 +188,40 @@ def read_gtfs(path, bboxes, aliases, ref_dates):
     return st_station, patterns
 
 
+def name_tokens(s):
+    """Wörter ohne Klammerzusatz: «Bern Bahnhof (M)» = «Bern, Bahnhof» = {bern, bahnhof}."""
+    s = re.sub(r"\(.*?\)", " ", (s or "").lower())
+    s = s.replace("ä", "a").replace("ö", "o").replace("ü", "u").replace("é", "e").replace("è", "e")
+    return frozenset(t for t in re.split(r"[^a-z0-9]+", s) if t)
+
+
+def name_score(osm, gtfs):
+    """0 = gleich, 1 = ein Name enthält den anderen (mit/ohne Ortsname), None = verschieden."""
+    if norm_name(osm) and (norm_name(osm) == norm_name(gtfs) or full_norm(osm) == full_norm(gtfs)):
+        return 0
+    a, b = name_tokens(osm), name_tokens(gtfs)
+    if not a or not b:
+        return None
+    if a == b:
+        return 0
+    if a <= b or b <= a:
+        return 1
+    return None
+
+
 def match_osm_stop(st, gstations, radius=150):
-    """OSM-Haltestelle -> Schlüssel der Fahrplan-Haltestelle (Name + Lage)."""
-    nn = norm_name(st.name)
+    """OSM-Haltestelle -> Schlüssel der Fahrplan-Haltestelle (Name + Lage).
+    Abstand zur nächsten Kante der Fahrplan-Haltestelle; gleicher Name zählt am meisten,
+    enthaltener Name («Europaplatz Bahnhof» / «Bern Europaplatz, Bahnhof») etwas weniger,
+    ohne Namensbezug nur, wenn sehr nah (< 40 m)."""
     best, bd = None, 1e9
     for g in gstations:
-        d = dist_m(st.lon, st.lat, g["lon"], g["lat"])
+        d = min(dist_m(st.lon, st.lat, lo, la) for la, lo in g.get("pts") or [(g["lat"], g["lon"])])
         if d > radius:
             continue
-        same = nn and (norm_name(g["name"]) == nn or full_norm(g["name"]) == full_norm(st.name))
-        score = d - (1000 if same else 0)
-        if (same or d < 40) and score < bd:
+        ns = name_score(st.name, g["name"])
+        score = d - (2000 if ns == 0 else 1000 if ns == 1 else 0)
+        if (ns is not None or d < 40) and score < bd:
             best, bd = g["key"], score
     return best
 
@@ -214,7 +238,7 @@ def check_region(reg, net, st_station, patterns, aliases):
 
     def near(st):
         cy, cx = round(st.lat / 0.002), round(st.lon / 0.003)
-        return [g for dy in (-1, 0, 1) for dx in (-1, 0, 1) for g in grid.get((cy + dy, cx + dx), [])]
+        return [g for dy in (-2, -1, 0, 1, 2) for dx in (-2, -1, 0, 1, 2) for g in grid.get((cy + dy, cx + dx), [])]
 
     by_key = {g["key"]: g for g in gst}
     rows, unmatched_osm, used_patterns = [], [], set()
@@ -344,6 +368,9 @@ def main():
         regs = [r for r in regs if r["id"].lower() in keep]
     aliases = {k.strip().lower(): v for k, v in json.load(open(a.betreiber, encoding="utf-8"))["namen"].items()}
     base = dt.date.fromisoformat(a.datum) if a.datum else dt.date.today()
+    if not a.datum and ((base.month == 12 and base.day >= 18) or (base.month == 1 and base.day <= 6)):
+        # Festtage meiden (Sonderfahrpläne): erste Januarwoche danach
+        base = dt.date(base.year + (base.month == 12), 1, 7)
     lo, hi = feed_range(a.gtfs)
     if lo and hi:   # Bezugswoche muss in der Gültigkeit der Fahrplandatei liegen
         if base + dt.timedelta(days=7) > hi:
