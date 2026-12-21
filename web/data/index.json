@@ -2,20 +2,20 @@
  "regionen": [
   {
    "id": "bern",
-   "name": "Bern",
+   "name": "Bern – Fribourg – Biel – Solothurn",
    "bbox": [
-    46.85,
-    7.3,
-    47.05,
-    7.62
+    46.76,
+    7.08,
+    47.24,
+    7.68
    ],
    "center": [
-    46.95,
-    7.46
+    47.0,
+    7.38
    ],
    "stand": "2026-12-21",
-   "linien": 131,
-   "abschnitte": 1647
+   "linien": 307,
+   "abschnitte": 4517
   },
   {
    "id": "engadin",

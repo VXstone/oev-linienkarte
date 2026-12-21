@@ -6,6 +6,41 @@
  ],
  "linien": [
   {
+   "relation": 89789,
+   "linie": "R 16",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R 16: Chur => Arosa",
+   "osm_haltestellen": 4,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 19,
+   "fahrplan_von": "Peist",
+   "fahrplan_nach": "Arosa",
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "ok"
+  },
+  {
+   "relation": 89792,
+   "linie": "RE24;RE4",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE4/RE24: Scuol-Tarasp => Klosters Platz => Landquart",
+   "osm_haltestellen": 8,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 14,
+   "fahrplan_von": "Scuol-Tarasp",
+   "fahrplan_nach": "Klosters Platz",
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [
+    "Klosters Dorf",
+    "Küblis"
+   ],
+   "ohne_zuordnung": [],
+   "status": "abweichung"
+  },
+  {
    "relation": 89799,
    "linie": "IR38",
    "mode": "train",
@@ -20,6 +55,52 @@
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "status": "ok"
+  },
+  {
+   "relation": 89802,
+   "linie": "RE24;RE2",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE24/RE2: Landquart => Klosters Platz => Davos Platz",
+   "osm_haltestellen": 8,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 5,
+   "fahrplan_von": "Küblis",
+   "fahrplan_nach": "Davos Platz",
+   "fehlt_in_osm": [
+    {
+     "name": "Saas im Prättigau",
+     "nach": "Küblis",
+     "lat": 46.90740324,
+     "lon": 9.81036647,
+     "anteil_kurse": 0.2
+    }
+   ],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "abweichung"
+  },
+  {
+   "relation": 89815,
+   "linie": "RE13;RE1;R1",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE13/RE1/R1: Landquart => Klosters Platz => Filisur",
+   "osm_haltestellen": 10,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 14,
+   "fahrplan_von": "Davos Platz",
+   "fahrplan_nach": "Filisur",
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [
+    "Davos Dorf",
+    "Klosters Platz",
+    "Küblis"
+   ],
+   "ohne_zuordnung": [
+    "Saas"
+   ],
+   "status": "abweichung"
   },
   {
    "relation": 89839,
@@ -2146,6 +2227,62 @@
    "status": "ok"
   },
   {
+   "relation": 19392474,
+   "linie": "R 16",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R 16: Arosa => Chur",
+   "osm_haltestellen": 4,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 20,
+   "fahrplan_von": "Arosa",
+   "fahrplan_nach": "Peist",
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "ok"
+  },
+  {
+   "relation": 19392623,
+   "linie": "RE13;RE3",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE13/RE3: Landquart => Klosters Platz => St. Moritz",
+   "osm_haltestellen": 9,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 1,
+   "fahrplan_von": "Küblis",
+   "fahrplan_nach": "St. Moritz",
+   "fehlt_in_osm": [
+    {
+     "name": "Susch",
+     "nach": "Klosters Platz",
+     "lat": 46.75205729,
+     "lon": 10.07945681,
+     "anteil_kurse": 0.23
+    },
+    {
+     "name": "Cinuos-chel-Brail",
+     "nach": "Zernez",
+     "lat": 46.63778821,
+     "lon": 10.02174006,
+     "anteil_kurse": 0.06
+    },
+    {
+     "name": "Bever",
+     "nach": "Zuoz",
+     "lat": 46.54976238,
+     "lon": 9.8885199,
+     "anteil_kurse": 0.32
+    }
+   ],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [
+    "Saas"
+   ],
+   "status": "abweichung"
+  },
+  {
    "relation": 19392909,
    "linie": "IR38",
    "mode": "train",
@@ -2156,6 +2293,38 @@
    "fahrplan_kurse": 7,
    "fahrplan_von": "St. Moritz",
    "fahrplan_nach": "Filisur",
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "ok"
+  },
+  {
+   "relation": 20688956,
+   "linie": "RE 6",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE 6: Chur => Arosa",
+   "osm_haltestellen": 3,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 3,
+   "fahrplan_von": "Langwies GR",
+   "fahrplan_nach": "Arosa",
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "ok"
+  },
+  {
+   "relation": 20688957,
+   "linie": "RE 6",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE 6: Arosa => Chur",
+   "osm_haltestellen": 3,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 3,
+   "fahrplan_von": "Arosa",
+   "fahrplan_nach": "Langwies GR",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
@@ -2208,6 +2377,144 @@
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "status": "ok"
+  },
+  {
+   "relation": 20786088,
+   "linie": "RE24;RE2",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE2/RE24: Davos Platz => Klosters Platz => Landquart",
+   "osm_haltestellen": 8,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 3,
+   "fahrplan_von": "Davos Platz",
+   "fahrplan_nach": "Küblis",
+   "fehlt_in_osm": [
+    {
+     "name": "Saas im Prättigau",
+     "nach": "Klosters Dorf",
+     "lat": 46.90740324,
+     "lon": 9.81036647,
+     "anteil_kurse": 0.2
+    }
+   ],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "abweichung"
+  },
+  {
+   "relation": 20786089,
+   "linie": "RE24;RE4",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE24/RE4: Landquart => Klosters Platz => Scuol-Tarasp",
+   "osm_haltestellen": 8,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 1,
+   "fahrplan_von": "Küblis",
+   "fahrplan_nach": "Scuol-Tarasp",
+   "fehlt_in_osm": [
+    {
+     "name": "Saas im Prättigau",
+     "nach": "Küblis",
+     "lat": 46.90740324,
+     "lon": 9.81036647,
+     "anteil_kurse": 0.03
+    }
+   ],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "abweichung"
+  },
+  {
+   "relation": 20786090,
+   "linie": "RE13;RE3",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE3/RE13: St. Moritz => Klosters Platz => Landquart",
+   "osm_haltestellen": 9,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 1,
+   "fahrplan_von": "St. Moritz",
+   "fahrplan_nach": "Küblis",
+   "fehlt_in_osm": [
+    {
+     "name": "Bever",
+     "nach": "Samedan",
+     "lat": 46.54976238,
+     "lon": 9.8885199,
+     "anteil_kurse": 0.32
+    },
+    {
+     "name": "La Punt Chamues-ch",
+     "nach": "Bever",
+     "lat": 46.57884647,
+     "lon": 9.92390454,
+     "anteil_kurse": 0.29
+    },
+    {
+     "name": "Madulain",
+     "nach": "La Punt Chamues-ch",
+     "lat": 46.58702722,
+     "lon": 9.93818775,
+     "anteil_kurse": 0.29
+    },
+    {
+     "name": "Cinuos-chel-Brail",
+     "nach": "S-chanf",
+     "lat": 46.63778821,
+     "lon": 10.02174006,
+     "anteil_kurse": 0.06
+    },
+    {
+     "name": "Susch",
+     "nach": "Zernez",
+     "lat": 46.75205729,
+     "lon": 10.07945681,
+     "anteil_kurse": 0.23
+    },
+    {
+     "name": "Klosters Dorf",
+     "nach": "Klosters Platz",
+     "lat": 46.8836351,
+     "lon": 9.87511704,
+     "anteil_kurse": 0.03
+    },
+    {
+     "name": "Saas im Prättigau",
+     "nach": "Klosters Dorf",
+     "lat": 46.90740324,
+     "lon": 9.81036647,
+     "anteil_kurse": 0.03
+    }
+   ],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [
+    "Saas"
+   ],
+   "status": "abweichung"
+  },
+  {
+   "relation": 20786091,
+   "linie": "RE13;RE1;R1",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R1/RE1/RE13: Filisur => Klosters Platz => Landquart",
+   "osm_haltestellen": 10,
+   "fahrplan_betreiber": "RhB",
+   "fahrplan_kurse": 14,
+   "fahrplan_von": "Filisur",
+   "fahrplan_nach": "Davos Platz",
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [
+    "Davos Dorf",
+    "Klosters Platz",
+    "Küblis"
+   ],
+   "ohne_zuordnung": [
+    "Saas"
+   ],
+   "status": "abweichung"
   },
   {
    "relation": 21014187,
@@ -2450,46 +2757,6 @@
   }
  ],
  "osm_ohne_fahrplan": [
-  {
-   "relation": 89789,
-   "linie": "R 16",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "R 16: Chur => Arosa",
-   "osm_haltestellen": 4,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
-   "relation": 89792,
-   "linie": "RE24;RE4",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "RE4/RE24: Scuol-Tarasp => Klosters Platz => Landquart",
-   "osm_haltestellen": 8,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
-   "relation": 89802,
-   "linie": "RE24;RE2",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "RE24/RE2: Landquart => Klosters Platz => Davos Platz",
-   "osm_haltestellen": 8,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
-   "relation": 89815,
-   "linie": "RE13;RE1;R1",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "RE13/RE1/R1: Landquart => Klosters Platz => Filisur",
-   "osm_haltestellen": 10,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
   {
    "relation": 89834,
    "linie": "915",
@@ -2881,52 +3148,12 @@
    "grund": "Liniennummer im Fahrplan nicht gefunden"
   },
   {
-   "relation": 19392474,
-   "linie": "R 16",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "R 16: Arosa => Chur",
-   "osm_haltestellen": 4,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
-   "relation": 19392623,
-   "linie": "RE13;RE3",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "RE13/RE3: Landquart => Klosters Platz => St. Moritz",
-   "osm_haltestellen": 9,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
    "relation": 19392910,
    "linie": "915",
    "mode": "train",
    "betreiber": "RhB",
    "name": "R1/R11: Filisur => Davos Platz",
    "osm_haltestellen": 6,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
-   "relation": 20688956,
-   "linie": "RE 6",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "RE 6: Chur => Arosa",
-   "osm_haltestellen": 3,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
-   "relation": 20688957,
-   "linie": "RE 6",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "RE 6: Arosa => Chur",
-   "osm_haltestellen": 3,
    "status": "ohne_fahrplan",
    "grund": "Liniennummer im Fahrplan nicht gefunden"
   },
@@ -2947,46 +3174,6 @@
    "betreiber": "RhB",
    "name": "Bernina Express: Tirano => St. Moritz",
    "osm_haltestellen": 4,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
-   "relation": 20786088,
-   "linie": "RE24;RE2",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "RE2/RE24: Davos Platz => Klosters Platz => Landquart",
-   "osm_haltestellen": 8,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
-   "relation": 20786089,
-   "linie": "RE24;RE4",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "RE24/RE4: Landquart => Klosters Platz => Scuol-Tarasp",
-   "osm_haltestellen": 8,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
-   "relation": 20786090,
-   "linie": "RE13;RE3",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "RE3/RE13: St. Moritz => Klosters Platz => Landquart",
-   "osm_haltestellen": 9,
-   "status": "ohne_fahrplan",
-   "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
-   "relation": 20786091,
-   "linie": "RE13;RE1;R1",
-   "mode": "train",
-   "betreiber": "RhB",
-   "name": "R1/RE1/RE13: Filisur => Klosters Platz => Landquart",
-   "osm_haltestellen": 10,
    "status": "ohne_fahrplan",
    "grund": "Liniennummer im Fahrplan nicht gefunden"
   },
@@ -3042,7 +3229,7 @@
    "linie": "570",
    "mode": "bus",
    "betreiber": "PostAuto AG",
-   "kurse": 75
+   "kurse": 76
   },
   {
    "linie": "061",
@@ -3057,58 +3244,16 @@
    "kurse": 62
   },
   {
-   "linie": "RE1",
-   "mode": "train",
-   "betreiber": "RhB",
-   "kurse": 59
-  },
-  {
-   "linie": "RE2",
-   "mode": "train",
-   "betreiber": "RhB",
-   "kurse": 46
-  },
-  {
    "linie": "N34",
    "mode": "bus",
    "betreiber": "Verkehrsbetrieb der Landschaft Davos",
    "kurse": 42
   },
   {
-   "linie": "R16",
-   "mode": "train",
-   "betreiber": "RhB",
-   "kurse": 39
-  },
-  {
-   "linie": "RE4",
-   "mode": "train",
-   "betreiber": "RhB",
-   "kurse": 37
-  },
-  {
    "linie": "305",
    "mode": "bus",
    "betreiber": "Verkehrsbetrieb der Landschaft Davos",
    "kurse": 36
-  },
-  {
-   "linie": "RE3",
-   "mode": "train",
-   "betreiber": "RhB",
-   "kurse": 31
-  },
-  {
-   "linie": "RE13",
-   "mode": "train",
-   "betreiber": "RhB",
-   "kurse": 28
-  },
-  {
-   "linie": "RE24",
-   "mode": "train",
-   "betreiber": "RhB",
-   "kurse": 27
   },
   {
    "linie": "613",
@@ -3145,12 +3290,6 @@
    "mode": "bus",
    "betreiber": "Bus und Service AG",
    "kurse": 8
-  },
-  {
-   "linie": "RE6",
-   "mode": "train",
-   "betreiber": "RhB",
-   "kurse": 6
   },
   {
    "linie": "BEX",

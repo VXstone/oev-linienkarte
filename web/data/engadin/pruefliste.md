@@ -1,6 +1,6 @@
 # Prüfliste Engadin: OSM-Linien gegen Fahrplan
 
-Stand: 2026-12-21. Fahrplan: Kurse an einem Mittwoch und einem Samstag. 141 OSM-Linienvarianten zugeordnet, davon 119 ohne Abweichung, 22 mit Abweichung; 58 ohne Fahrplan-Gegenstück; 28 Fahrplan-Linien ohne OSM-Relation.
+Stand: 2026-12-21. Fahrplan: Kurse an einem Mittwoch und einem Samstag. 153 OSM-Linienvarianten zugeordnet, davon 123 ohne Abweichung, 30 mit Abweichung; 46 ohne Fahrplan-Gegenstück; 20 Fahrplan-Linien ohne OSM-Relation.
 
 Hinweis: «fehlt in OSM» heisst, der Fahrplan bedient die Haltestelle zwischen den OSM-Haltestellen dieser Variante, die Relation führt sie aber nicht. Anteil = Anteil der Kurse dieser Linie, die dort halten.
 
@@ -30,6 +30,14 @@ Hinweis: «fehlt in OSM» heisst, der Fahrplan bedient die Haltestelle zwischen 
 | 631 | PostAuto AG | Bus 631: St. Moritz → Lugano |  | Sils/Segl Baselgia, Biblioteca |  | [1126984](https://www.openstreetmap.org/relation/1126984) |
 | 631 | PostAuto AG | Bus 631: Lugano → St. Moritz |  | Sils/Segl Baselgia, Biblioteca |  | [12278732](https://www.openstreetmap.org/relation/12278732) |
 | 922 | PostAuto AG | Bus 922: Ardez → Guarda | Guarda, Pitschen (nach Guarda, staziun), 10 %; Guarda, cumün (nach Guarda, Pitschen), 11 % |  |  | [21070829](https://www.openstreetmap.org/relation/21070829) |
+| RE13;RE3 | RhB | RE13/RE3: Landquart => Klosters Platz => St. Moritz | Susch (nach Klosters Platz), 23 %; Cinuos-chel-Brail (nach Zernez), 6 %; Bever (nach Zuoz), 32 % |  | Saas | [19392623](https://www.openstreetmap.org/relation/19392623) |
+| RE13;RE3 | RhB | RE3/RE13: St. Moritz => Klosters Platz => Landquart | Bever (nach Samedan), 32 %; La Punt Chamues-ch (nach Bever), 28 %; Madulain (nach La Punt Chamues-ch), 28 %; Cinuos-chel-Brail (nach S-chanf), 6 %; Susch (nach Zernez), 23 %; Klosters Dorf (nach Klosters Platz), 3 %; Saas im Prättigau (nach Klosters Dorf), 3 % |  | Saas | [20786090](https://www.openstreetmap.org/relation/20786090) |
+| RE24;RE2 | RhB | RE24/RE2: Landquart => Klosters Platz => Davos Platz | Saas im Prättigau (nach Küblis), 20 % |  |  | [89802](https://www.openstreetmap.org/relation/89802) |
+| RE24;RE2 | RhB | RE2/RE24: Davos Platz => Klosters Platz => Landquart | Saas im Prättigau (nach Klosters Dorf), 20 % |  |  | [20786088](https://www.openstreetmap.org/relation/20786088) |
+| RE24;RE4 | RhB | RE4/RE24: Scuol-Tarasp => Klosters Platz => Landquart |  | Klosters Dorf; Küblis |  | [89792](https://www.openstreetmap.org/relation/89792) |
+| RE24;RE4 | RhB | RE24/RE4: Landquart => Klosters Platz => Scuol-Tarasp | Saas im Prättigau (nach Küblis), 3 % |  |  | [20786089](https://www.openstreetmap.org/relation/20786089) |
+| RE13;RE1;R1 | RhB | RE13/RE1/R1: Landquart => Klosters Platz => Filisur |  | Davos Dorf; Klosters Platz; Küblis | Saas | [89815](https://www.openstreetmap.org/relation/89815) |
+| RE13;RE1;R1 | RhB | R1/RE1/RE13: Filisur => Klosters Platz => Landquart |  | Davos Dorf; Klosters Platz; Küblis | Saas | [20786091](https://www.openstreetmap.org/relation/20786091) |
 
 ## OSM-Linien ohne Fahrplan-Gegenstück
 
@@ -71,22 +79,10 @@ Hinweis: «fehlt in OSM» heisst, der Fahrplan bedient die Haltestelle zwischen 
 | 925 | bus | PostAuto AG | Bus 925: Scuol-Tarasp → Val Sinestra | Liniennummer im Fahrplan nicht gefunden | [12293294](https://www.openstreetmap.org/relation/12293294) |
 | 925 | bus | PostAuto AG | Bus 925: Val Sinestra → Scuol-Tarasp | Liniennummer im Fahrplan nicht gefunden | [21069829](https://www.openstreetmap.org/relation/21069829) |
 | 925 | bus | PostAuto AG | Bus 925: Scuol → Val Sinestra | Liniennummer im Fahrplan nicht gefunden | [21069830](https://www.openstreetmap.org/relation/21069830) |
-| RE 6 | train | RhB | RE 6: Chur => Arosa | Liniennummer im Fahrplan nicht gefunden | [20688956](https://www.openstreetmap.org/relation/20688956) |
-| RE 6 | train | RhB | RE 6: Arosa => Chur | Liniennummer im Fahrplan nicht gefunden | [20688957](https://www.openstreetmap.org/relation/20688957) |
-| R 16 | train | RhB | R 16: Chur => Arosa | Liniennummer im Fahrplan nicht gefunden | [89789](https://www.openstreetmap.org/relation/89789) |
-| R 16 | train | RhB | R 16: Arosa => Chur | Liniennummer im Fahrplan nicht gefunden | [19392474](https://www.openstreetmap.org/relation/19392474) |
 | R28 | train | RhB | Viaduktshuttle: Alvaneu => Filisur | Liniennummer im Fahrplan nicht gefunden | [19184852](https://www.openstreetmap.org/relation/19184852) |
 | R28 | train | RhB | Viaduktshuttle: Filisur => Alvaneu | Liniennummer im Fahrplan nicht gefunden | [19184853](https://www.openstreetmap.org/relation/19184853) |
-| RE13;RE3 | train | RhB | RE13/RE3: Landquart => Klosters Platz => St. Moritz | Liniennummer im Fahrplan nicht gefunden | [19392623](https://www.openstreetmap.org/relation/19392623) |
-| RE13;RE3 | train | RhB | RE3/RE13: St. Moritz => Klosters Platz => Landquart | Liniennummer im Fahrplan nicht gefunden | [20786090](https://www.openstreetmap.org/relation/20786090) |
-| RE24;RE2 | train | RhB | RE24/RE2: Landquart => Klosters Platz => Davos Platz | Liniennummer im Fahrplan nicht gefunden | [89802](https://www.openstreetmap.org/relation/89802) |
-| RE24;RE2 | train | RhB | RE2/RE24: Davos Platz => Klosters Platz => Landquart | Liniennummer im Fahrplan nicht gefunden | [20786088](https://www.openstreetmap.org/relation/20786088) |
-| RE24;RE4 | train | RhB | RE4/RE24: Scuol-Tarasp => Klosters Platz => Landquart | Liniennummer im Fahrplan nicht gefunden | [89792](https://www.openstreetmap.org/relation/89792) |
-| RE24;RE4 | train | RhB | RE24/RE4: Landquart => Klosters Platz => Scuol-Tarasp | Liniennummer im Fahrplan nicht gefunden | [20786089](https://www.openstreetmap.org/relation/20786089) |
 | 915 | train | RhB | R1/R11: Davos Platz => Filisur | Liniennummer im Fahrplan nicht gefunden | [89834](https://www.openstreetmap.org/relation/89834) |
 | 915 | train | RhB | R1/R11: Filisur => Davos Platz | Liniennummer im Fahrplan nicht gefunden | [19392910](https://www.openstreetmap.org/relation/19392910) |
-| RE13;RE1;R1 | train | RhB | RE13/RE1/R1: Landquart => Klosters Platz => Filisur | Liniennummer im Fahrplan nicht gefunden | [89815](https://www.openstreetmap.org/relation/89815) |
-| RE13;RE1;R1 | train | RhB | R1/RE1/RE13: Filisur => Klosters Platz => Landquart | Liniennummer im Fahrplan nicht gefunden | [20786091](https://www.openstreetmap.org/relation/20786091) |
 | PE | train | MGB | Glacier Express: St. Moritz => Zermatt | Liniennummer im Fahrplan nicht gefunden | [14616806](https://www.openstreetmap.org/relation/14616806) |
 | PE | train | MGB | Glacier Express: Zermatt => St. Moritz | Liniennummer im Fahrplan nicht gefunden | [14616807](https://www.openstreetmap.org/relation/14616807) |
 | PE BEX | train | RhB | Bernina Express: St. Moritz => Tirano | Liniennummer im Fahrplan nicht gefunden | [20698414](https://www.openstreetmap.org/relation/20698414) |
@@ -99,25 +95,17 @@ Hinweis: «fehlt in OSM» heisst, der Fahrplan bedient die Haltestelle zwischen 
 | Linie | Verkehrsmittel | Betreiber | Kurse |
 |---|---|---|---|
 | 062 | bus | Aroser Verkehrsbetriebe | 76 |
-| 570 | bus | PostAuto AG | 75 |
+| 570 | bus | PostAuto AG | 76 |
 | 061 | bus | Aroser Verkehrsbetriebe | 74 |
 | 610 | bus | Bus und Service AG | 62 |
-| RE1 | train | RhB | 59 |
-| RE2 | train | RhB | 46 |
 | N34 | bus | Verkehrsbetrieb der Landschaft Davos | 42 |
-| R16 | train | RhB | 39 |
-| RE4 | train | RhB | 37 |
 | 305 | bus | Verkehrsbetrieb der Landschaft Davos | 36 |
-| RE3 | train | RhB | 31 |
-| RE13 | train | RhB | 28 |
-| RE24 | train | RhB | 27 |
 | 613 | bus | Autoverkehr RhB | 20 |
 | 615 | bus | Gemeinde Celerina/Schlarigna | 20 |
 | 850 | bus | Autoverkehr RhB | 16 |
 | 614 | bus | Gemeinde Celerina/Schlarigna | 15 |
 | R18 | train | RhB | 10 |
 | 611 | bus | Bus und Service AG | 8 |
-| RE6 | train | RhB | 6 |
 | BEX | train | RhB | 6 |
 | 40 | bus | Autoverkehr RhB | 5 |
 | N31 | bus | Verkehrsbetrieb der Landschaft Davos | 4 |
