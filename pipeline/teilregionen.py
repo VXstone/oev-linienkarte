@@ -1,6 +1,7 @@
 """Teilregionen vorschlagen: Bus-, Tram- und Schifflinien so in Gruppen teilen, dass zwischen den
 Gruppen möglichst wenig gemeinsame Strecke liegt. Jede Linie gehört ganz zu einer Gruppe (nichts wird
-abgeschnitten). Selten fahrende Linien (Fernbusse, Nachtlinien u. ä.) zählen beim Schneiden nicht.
+abgeschnitten). Selten fahrende Linien (Fernbusse, Nachtlinien, touristische und saisonale Linien) zählen
+beim Schneiden nicht: erkannt am Namen und, mit --gtfs, an weniger als 12 Kursen an den drei Bezugstagen.
 Die Bahn wird nicht geteilt (eigene, landesweite Gruppe).
 
 Vorgehen:
@@ -8,6 +9,8 @@ Vorgehen:
   2. Gewicht zwischen zwei Linien = Anzahl gemeinsamer Zellen (= gemeinsam befahrene Strecke).
   3. Gemeinschaften im Liniengraphen (Louvain): Liniennetze, die stark zusammenhängen (eine Stadt,
      ein Tal) landen zusammen.
+     Stadt- und Ortsnetze (Betreiber, deren Linien alle in einem kleinen Gebiet liegen, z. B. Bernmobil)
+     werden vorher fest verbunden, damit sie nie geteilt werden.
   4. Kleine Gemeinschaften mit dem Nachbarn verschmelzen, mit dem sie am meisten Strecke teilen,
      bis jede Gruppe zwischen --min und --max Linien hat.
 
@@ -28,6 +31,7 @@ from shapely.ops import unary_union
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import tf2loom  # noqa: E402
+import gtfs_check  # noqa: E402
 from transitforge import TransitRouteNetwork  # noqa: E402
 
 STRASSE = {"bus", "tram", "ferry"}
@@ -55,6 +59,9 @@ def main():
     ap.add_argument("--max", type=int, default=450, help="höchstens so viele Linien je Teilregion")
     ap.add_argument("--min", type=int, default=120, help="kleinere Gruppen werden verschmolzen")
     ap.add_argument("--aufloesung", type=float, default=1.0, help="Louvain-Auflösung (grösser = kleinere Gemeinschaften)")
+    ap.add_argument("--gtfs", help="Fahrplan (GTFS-ZIP): Linien mit weniger als --selten Kursen gelten als selten")
+    ap.add_argument("--selten", type=int, default=12, help="Kurse an Mi+Sa+So zusammen, darunter = selten")
+    ap.add_argument("--ortsnetz-km", type=float, default=30, help="Betreiber, deren Linien alle in so einem Gebiet liegen, nie teilen")
     a = ap.parse_args()
 
     net = TransitRouteNetwork.load(a.network)
@@ -80,10 +87,40 @@ def main():
             L["selten"] = True
     print(f"{len(lines)} Linien (Bus/Tram/Schiff), davon selten: {sum(L['selten'] for L in lines.values())}", file=sys.stderr)
 
+    for lid, L in lines.items():
+        L["zellen"] = set().union(*(zellen(g) for g in L["geoms"]))
+
+    if a.gtfs:
+        # Kurse je OSM-Linie: Fahrplan-Haltefolgen mit passender Nummer, deren Halte im Gebiet der Linie liegen
+        ref_dates = gtfs_check.bezugstage(a.gtfs)
+        ch = {"ch": [45.8, 5.95, 47.81, 10.5]}
+        st_station, patterns, _ = gtfs_check.read_gtfs(a.gtfs, ch, aliases, ref_dates)
+        cell_of = {k: (int(g["lat"] // ZELLE[0]), int(g["lon"] // ZELLE[1])) for k, g in st_station.items()}
+        by_ref = collections.defaultdict(list)
+        for (short, mode, agency), cnt in patterns.items():
+            by_ref[(gtfs_check.nref(short), mode)].append(cnt)
+        n_sel = 0
+        for lid, L in lines.items():
+            near = set()
+            for (y, x) in L["zellen"]:
+                near.update((y + dy, x + dx) for dy in (-1, 0, 1) for dx in (-1, 0, 1))
+            kurse, gefunden = 0, False
+            for v in gtfs_check.ref_variants(L["ref"], next(iter(L["namen"]), "")):
+                for cnt in by_ref.get((v, L["mode"]), []):
+                    for pat, c in cnt.items():
+                        if sum(1 for k in pat if cell_of.get(k) in near) >= 2:
+                            kurse += c
+                            gefunden = True
+            L["kurse"] = kurse if gefunden else None
+            if gefunden and kurse < a.selten and not L["selten"]:
+                L["selten"] = True
+                n_sel += 1
+        print(f"Fahrplan: {sum(1 for L in lines.values() if L.get('kurse') is not None)} Linien gefunden, "
+              f"{n_sel} zusätzlich als selten erkannt (< {a.selten} Kurse an {', '.join(map(str, ref_dates))})", file=sys.stderr)
+
     # Rasterzellen und Nachbarschaft
     idx = collections.defaultdict(set)
     for lid, L in lines.items():
-        L["zellen"] = set().union(*(zellen(g) for g in L["geoms"]))
         if not L["selten"]:
             for c in L["zellen"]:
                 idx[c].add(lid)
@@ -99,6 +136,24 @@ def main():
                 w[(ls[i], ls[j])] += 1
     for (x, y), k in w.items():
         G.add_edge(x, y, weight=k)
+    # Orts- und Stadtnetze: alle Linien eines Betreibers, die zusammen in ein kleines Gebiet passen
+    by_op = collections.defaultdict(list)
+    for lid, L in lines.items():
+        if not L["selten"]:
+            by_op[L["betreiber"]].append(lid)
+    km = a.ortsnetz_km / 111.0
+    ortsnetze = []
+    for op, ids in by_op.items():
+        if len(ids) < 3:
+            continue
+        ys = [y * ZELLE[0] for i in ids for (y, x) in lines[i]["zellen"]]
+        xs = [x * ZELLE[1] for i in ids for (y, x) in lines[i]["zellen"]]
+        if max(ys) - min(ys) <= km and (max(xs) - min(xs)) * 0.68 <= km:
+            ortsnetze.append((op, len(ids)))
+            for i in ids[1:]:
+                G.add_edge(ids[0], i, weight=G.get_edge_data(ids[0], i, {}).get("weight", 0) + 10000)
+    print(f"Ortsnetze nie geteilt: {len(ortsnetze)} Betreiber, z. B. "
+          + ", ".join(f"{o} ({n})" for o, n in sorted(ortsnetze, key=lambda x: -x[1])[:12]), file=sys.stderr)
     print(f"Liniengraph: {G.number_of_nodes()} Linien, {G.number_of_edges()} Nachbarschaften", file=sys.stderr)
 
     comms = [set(c) for c in nx.community.louvain_communities(G, weight="weight", resolution=a.aufloesung, seed=1)]

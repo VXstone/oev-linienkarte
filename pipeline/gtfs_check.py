@@ -118,6 +118,22 @@ def feed_range(path):
         return None, None
 
 
+def bezugstage(gtfs, datum=None):
+    """Mittwoch, Samstag und Sonntag einer gewöhnlichen Woche innerhalb der Gültigkeit der Fahrplandatei."""
+    base = dt.date.fromisoformat(datum) if datum else dt.date.today()
+    if not datum and ((base.month == 12 and base.day >= 18) or (base.month == 1 and base.day <= 6)):
+        # Festtage meiden (Sonderfahrpläne): erste Januarwoche danach
+        base = dt.date(base.year + (base.month == 12), 1, 7)
+    lo, hi = feed_range(gtfs)
+    if lo and hi:   # Bezugswoche muss in der Gültigkeit der Fahrplandatei liegen
+        if base + dt.timedelta(days=7) > hi:
+            base = hi - dt.timedelta(days=7)
+        if base < lo:
+            base = lo
+        print(f"GTFS gültig {lo} bis {hi}, Bezugswoche ab {base}", file=sys.stderr)
+    return [next_weekday(base, 2), next_weekday(base, 5), next_weekday(base, 6)]   # Mi, Sa, So
+
+
 def read_gtfs(path, bboxes, aliases, ref_dates):
     z = zipfile.ZipFile(path)
     rd = lambda n: csv.DictReader(io.TextIOWrapper(z.open(n), "utf-8-sig"))
@@ -493,18 +509,7 @@ def main():
     else:
         regs = [r for r in regs if not r.get("nur_auf_anfrage")]
     aliases = {k.strip().lower(): v for k, v in json.load(open(a.betreiber, encoding="utf-8"))["namen"].items()}
-    base = dt.date.fromisoformat(a.datum) if a.datum else dt.date.today()
-    if not a.datum and ((base.month == 12 and base.day >= 18) or (base.month == 1 and base.day <= 6)):
-        # Festtage meiden (Sonderfahrpläne): erste Januarwoche danach
-        base = dt.date(base.year + (base.month == 12), 1, 7)
-    lo, hi = feed_range(a.gtfs)
-    if lo and hi:   # Bezugswoche muss in der Gültigkeit der Fahrplandatei liegen
-        if base + dt.timedelta(days=7) > hi:
-            base = hi - dt.timedelta(days=7)
-        if base < lo:
-            base = lo
-        print(f"GTFS gültig {lo} bis {hi}, Bezugswoche ab {base}", file=sys.stderr)
-    ref_dates = [next_weekday(base, 2), next_weekday(base, 5), next_weekday(base, 6)]   # Mi, Sa, So
+    ref_dates = bezugstage(a.gtfs, a.datum)
     bboxes = {r["id"]: r["bbox"] for r in regs}
     st_station, patterns, pat_days = read_gtfs(a.gtfs, bboxes, aliases, ref_dates)
     ref_days = [d.strftime("%Y%m%d") for d in ref_dates]

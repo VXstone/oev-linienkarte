@@ -57,10 +57,26 @@ jobs:
           mkdir -p data/work
           uv run --project tools/transitforge python pipeline/build_network.py \
             data/raw/switzerland.osm.pbf data/work/network.pkl
+      - name: Fahrplan (GTFS) finden
+        id: gtfs
+        run: |
+          URL=$(python3 pipeline/gtfs_find.py)
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "key=gtfs-$(basename "$URL" .zip)" >> "$GITHUB_OUTPUT"
+      - name: Fahrplan aus dem Cache
+        id: gtfscache
+        uses: actions/cache@v4
+        with:
+          path: data/raw/gtfs.zip
+          key: ${{ steps.gtfs.outputs.key }}
+          restore-keys: gtfs-
+      - name: Fahrplan herunterladen
+        if: steps.gtfscache.outputs.cache-hit != 'true'
+        run: mkdir -p data/raw && curl -fL --retry 3 -m 900 -o data/raw/gtfs.zip "${{ steps.gtfs.outputs.url }}"
       - name: Teilregionen vorschlagen
         run: |
           uv run --project tools/transitforge python pipeline/teilregionen.py data/work/network.pkl \
-            --betreiber config/betreiber.json --out web/data/teilregionen \
+            --betreiber config/betreiber.json --out web/data/teilregionen --gtfs data/raw/gtfs.zip \
             --max "${{ github.event.inputs.max }}" --min "${{ github.event.inputs.min }}" \
             --aufloesung "${{ github.event.inputs.aufloesung }}"
       - name: Ergebnis einchecken
