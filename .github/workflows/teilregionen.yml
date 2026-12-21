@@ -1,0 +1,73 @@
+name: Teilregionen vorschlagen
+
+# Teilt die Bus-, Tram- und Schifflinien der Schweiz in Teilregionen, ohne Linien abzuschneiden
+# (pipeline/teilregionen.py). Ergebnis: web/data/teilregionen/vorschlag.* und Vorschau web/teilregionen.html.
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Höchstens so viele Linien je Teilregion"
+        default: "450"
+      min:
+        description: "Kleinere Gruppen werden verschmolzen"
+        default: "120"
+      aufloesung:
+        description: "Louvain-Auflösung (grösser = kleinere Gemeinschaften)"
+        default: "1.0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regionen-rechnen
+  cancel-in-progress: false
+
+env:
+  TRANSITFORGE_SHA: 582bd36e750c7ced06a74f91c5534e6ac86d7f79
+  PBF_URL: https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
+
+jobs:
+  vorschlag:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+      - name: TransitForge holen
+        run: |
+          git clone https://github.com/EPFL-LASUR/transitforge.git tools/transitforge
+          git -C tools/transitforge checkout "$TRANSITFORGE_SHA"
+          cd tools/transitforge && uv sync --frozen
+      - name: OSM-Auszug aus dem Cache
+        id: pbfcache
+        uses: actions/cache/restore@v4
+        with:
+          path: data/raw/switzerland.osm.pbf
+          key: pbf-ch-keiner
+          restore-keys: pbf-ch-
+      - name: OSM-Auszug herunterladen
+        if: steps.pbfcache.outputs.cache-matched-key == ''
+        run: |
+          mkdir -p data/raw
+          curl -fL --retry 3 -o data/raw/switzerland.osm.pbf "$PBF_URL"
+      - name: Liniennetz bauen (TransitForge)
+        run: |
+          mkdir -p data/work
+          uv run --project tools/transitforge python pipeline/build_network.py \
+            data/raw/switzerland.osm.pbf data/work/network.pkl
+      - name: Teilregionen vorschlagen
+        run: |
+          uv run --project tools/transitforge python pipeline/teilregionen.py data/work/network.pkl \
+            --betreiber config/betreiber.json --out web/data/teilregionen \
+            --max "${{ github.event.inputs.max }}" --min "${{ github.event.inputs.min }}" \
+            --aufloesung "${{ github.event.inputs.aufloesung }}"
+      - name: Ergebnis einchecken
+        run: |
+          git config user.name "linienkarte-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/data/teilregionen
+          git commit -m "Teilregionen vorgeschlagen ($(date -u +%Y-%m-%d))" || exit 0
+          git pull --rebase origin main
+          git push
