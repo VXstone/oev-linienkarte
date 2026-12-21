@@ -209,6 +209,28 @@ def name_score(osm, gtfs):
     return None
 
 
+def nref(s):
+    return re.sub(r"\s+", "", s or "").upper()
+
+
+def ref_variants(ref, name):
+    """Liniennummern, unter denen eine OSM-Relation im Fahrplan stehen kann:
+    «RE24;RE4» -> RE24, RE4; «RE 6» -> RE6; «PE BEX» -> PEBEX, PE;
+    dazu Nummern aus dem Namen vor dem Doppelpunkt («R1/R11: Davos …» bei ref 915)."""
+    out = set()
+    for part in re.split(r"[;,/]", ref or ""):
+        part = part.strip()
+        if part:
+            out.add(nref(part))
+            if not re.search(r"\d", part):      # «PE BEX» -> PE; «RE 6» bleibt RE6
+                out.add(nref(part.split()[0]))
+    head = (name or "").split(":")[0]
+    if ":" in (name or ""):
+        for m in re.finditer(r"\b([A-Z]{1,3}\s?\d{1,3})\b", head):
+            out.add(nref(m.group(1)))
+    return out
+
+
 def match_osm_stop(st, gstations, radius=150):
     """OSM-Haltestelle -> Schlüssel der Fahrplan-Haltestelle (Name + Lage).
     Abstand zur nächsten Kante der Fahrplan-Haltestelle; gleicher Name zählt am meisten,
@@ -253,7 +275,8 @@ def check_region(reg, net, st_station, patterns, aliases):
         who = canon(r.operator or r.network or "", aliases)
         keys = [match_osm_stop(st, near(st)) for st in ost]
         seq = [k for k in keys if k]
-        cands = [(k, c) for k, c in patterns.items() if k[0] == ref and k[1] == mode]
+        rv = ref_variants(ref, r.name)
+        cands = [(k, c) for k, c in patterns.items() if nref(k[0]) in rv and k[1] == mode]
         same_op = [(k, c) for k, c in cands if k[2] == who]
         cands = same_op or cands
         best = None
@@ -262,7 +285,7 @@ def check_region(reg, net, st_station, patterns, aliases):
                 sc = len(lcs(seq, list(pat)))
                 if best is None or (sc, ntrips) > (best[0], best[3]):
                     best = (sc, k, pat, ntrips)
-        entry = {"relation": rid, "linie": ref, "mode": mode, "betreiber": who, "name": r.name,
+        entry = {"_rv": sorted(rv), "relation": rid, "linie": ref, "mode": mode, "betreiber": who, "name": r.name,
                  "osm_haltestellen": len(ost)}
         if not best or best[0] < 2:
             entry["status"] = "ohne_fahrplan"
@@ -304,12 +327,12 @@ def check_region(reg, net, st_station, patterns, aliases):
         rows.append(entry)
 
     # Fahrplan-Linien mit vielen Kursen in der Region, die in OSM fehlen
-    osm_lines = {(e["linie"], e["mode"]) for e in rows + unmatched_osm}
+    osm_lines = {(v, e["mode"]) for e in rows + unmatched_osm for v in e.pop("_rv", [nref(e["linie"])])}
     gtfs_only = []
     for k, cnt in patterns.items():
         if not any(by_key.get(x) for pat in cnt for x in pat):
             continue
-        if k[1] in modes and (k[0], k[1]) not in osm_lines:
+        if k[1] in modes and (nref(k[0]), k[1]) not in osm_lines:
             inside = max((sum(1 for x in pat if x in by_key) for pat in cnt), default=0)
             if inside >= 2:
                 gtfs_only.append({"linie": k[0], "mode": k[1], "betreiber": k[2], "kurse": sum(cnt.values())})

@@ -107,6 +107,10 @@ jobs:
           uv run --project tools/transitforge python pipeline/build_network.py \
             data/raw/switzerland.osm.pbf data/work/network.pkl
 
+      - name: Netzgrösse (Schweiz und Regionen)
+        continue-on-error: true
+        run: uv run --project tools/transitforge python pipeline/netz_statistik.py data/work/network.pkl config/regionen.json
+
       - name: Regionen rechnen (tf2loom, topo, loom)
         run: |
           ONLY="${{ github.event.inputs.regionen }}"

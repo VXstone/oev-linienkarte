@@ -23,6 +23,16 @@
     "Rhaetische Bahn": "RhB",
     "Ferrovia retica": "RhB",
     "Viafier retica": "RhB",
-    "Matterhorn Gotthard Bahn": "MGB"
+    "Matterhorn Gotthard Bahn": "MGB",
+    "Service d'automobiles TPF": "tpf",
+    "TPF Trafic": "tpf",
+    "Transports publics fribourgeois Trafic (TPF) SA": "tpf",
+    "Busbetrieb Solothurn und Umgebung": "BSU",
+    "BSU Busbetrieb Solothurn und Umgebung AG": "BSU",
+    "Aare Seeland mobil": "ASm",
+    "Aare Seeland mobil AG": "ASm",
+    "ASM": "ASm",
+    "Verkehrsbetriebe Biel/Transports publics biennois": "Verkehrsbetriebe Biel",
+    "Transports publics biennois": "Verkehrsbetriebe Biel"
   }
 }
