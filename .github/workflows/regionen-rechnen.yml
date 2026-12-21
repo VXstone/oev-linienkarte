@@ -91,6 +91,7 @@ jobs:
         with:
           path: data/raw/switzerland.osm.pbf
           key: pbf-ch-${{ steps.woche.outputs.w }}
+          restore-keys: pbf-ch-
 
       - name: OSM-Auszug herunterladen
         if: steps.pbfcache.outputs.cache-hit != 'true'
@@ -112,6 +113,37 @@ jobs:
           uv run --project tools/transitforge python pipeline/run_regions.py \
             --network data/work/network.pkl --pbf data/raw/switzerland.osm.pbf \
             --loom-bin tools/loom-bin ${ONLY:+--only "$ONLY"}
+
+      # ---------- Fahrplan-Abgleich (Prüfliste) ----------
+      - name: Fahrplan (GTFS) finden
+        id: gtfs
+        continue-on-error: true
+        run: |
+          URL=$(python3 pipeline/gtfs_find.py)
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "key=gtfs-$(basename "$URL" .zip)" >> "$GITHUB_OUTPUT"
+
+      - name: Fahrplan aus dem Cache
+        id: gtfscache
+        uses: actions/cache@v4
+        with:
+          path: data/raw/gtfs.zip
+          key: ${{ steps.gtfs.outputs.key || 'gtfs-unbekannt' }}
+          restore-keys: gtfs-
+
+      - name: Fahrplan herunterladen
+        if: steps.gtfscache.outputs.cache-hit != 'true' && steps.gtfs.outputs.url != ''
+        continue-on-error: true
+        run: curl -fL --retry 3 -m 900 -o data/raw/gtfs.zip "${{ steps.gtfs.outputs.url }}" && ls -lh data/raw/gtfs.zip
+
+      - name: Prüfliste (OSM gegen Fahrplan)
+        if: hashFiles('data/raw/gtfs.zip') != ''
+        continue-on-error: true
+        run: |
+          ONLY="${{ github.event.inputs.regionen }}"
+          uv run --project tools/transitforge python pipeline/gtfs_check.py --gtfs data/raw/gtfs.zip \
+            --network data/work/network.pkl --config config/regionen.json --betreiber config/betreiber.json \
+            --out web/data ${ONLY:+--only "$ONLY"}
 
       - name: Ergebnis einchecken
         run: |

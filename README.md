@@ -36,6 +36,8 @@ die sichtbaren Linien je Abschnitt einfach zusammen.
 | `pipeline/build_network.py` | TransitForge-Aufruf, mit Korrektur für den ersten Weg einer Linie (siehe Bekannte Probleme) |
 | `pipeline/tf2loom.py` | Umwandlung TransitForge → LOOM-Format, Farben aus `config/farben.json` und OSM-Tag `colour` |
 | `pipeline/clean_graph.py` | zieht Abschnitte unter 40 m nach topo zusammen (sonst Spitzkehren in der Karte) |
+| `pipeline/gtfs_check.py` | Prüfliste: OSM-Linien gegen den Fahrplan (GTFS) |
+| `pipeline/gtfs_find.py` | findet die neueste Fahrplandatei (opendata.swiss) |
 | `pipeline/run_regions.py` | rechnet alle Regionen aus `config/regionen.json`, schreibt `web/data/` |
 | `config/regionen.json` | Regionen (bbox, Verkehrsmittel, Parameter) |
 | `config/farben.json` | feste Linienfarben aus offiziellen Plänen (Bern: Libero/Bernmobil, S-Bahn Bern) |
@@ -72,6 +74,14 @@ U-Bahn, Stadtbahn | Tram, Bus, Schiff) und führt sie erst für die Karte zusamm
 legt topo dort, wo Gleis und Strasse sich in spitzem Winkel nahe kommen, beide zu einem
 Abschnitt zusammen (Bern Fischermätteli: S-Bahn knickte zur Bushaltestelle ab). Anpassbar
 je Region über `gruppen` in `config/regionen.json`.
+
+**Abgleich mit dem Fahrplan** – `pipeline/gtfs_check.py` vergleicht jede OSM-Linienvariante
+mit dem Schweizer Fahrplan (GTFS von opentransportdata.swiss, neueste Datei über
+`pipeline/gtfs_find.py`). Ergebnis je Region: `web/data/<region>/pruefliste.md` (lesbar auf
+GitHub) und `pruefliste.json`. Gemeldet werden Haltestellen, die laut Fahrplan bedient werden,
+in der OSM-Relation aber fehlen (z. B. Bus 29 Sportweg/Thomasweg), OSM-Halte ohne Halt im
+Fahrplan sowie Linien, die nur in OSM oder nur im Fahrplan vorkommen. Die Karte zeigt eine
+Zusammenfassung mit Link in der Fusszeile. Ein Fehler beim Fahrplan blockiert die Karte nicht.
 
 **Nachtlinien** – in der Karte (`web/linienkarte.html`, Funktion `isNight`): Nummer
 M1–M999 oder N1–N99, oder Name mit «Moonliner»/«Nachtbus». Hat ein Betreiber Tag- und

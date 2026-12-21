@@ -42,7 +42,7 @@ summary .nb{margin-left:8px}
 input[type=checkbox]{width:17px;height:17px;margin:0}
 #map{height:100%;background:#f4f3ef}
 footer{padding:12px 16px;font-size:12px;color:var(--mute)}
-#mapping:not(:empty){margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+#pruef:not(:empty),#mapping:not(:empty){margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid var(--line)}
 #mapping b{color:var(--ink);font-weight:600}
 .leaflet-tooltip{font:13px "Source Sans 3",sans-serif}
 .stlabel span{display:inline-block;white-space:nowrap;font:600 11.5px/16px "Source Sans 3",sans-serif;color:#1d1d1b;padding:0 3px;background:rgba(255,255,255,.82);border-radius:3px}
@@ -76,7 +76,7 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
     </div>
   </header>
   <div id="groups"></div>
-  <footer><div id="mapping"></div>Reihenfolge der Linien: LOOM (Uni Freiburg), berechnet im Voraus. Ausgeblendete Linien werden aus jedem Bündel entfernt und die übrigen zusammengeschoben – dabei entstehen keine neuen Kreuzungen. Daten © OpenStreetMap-Mitwirkende.</footer>
+  <footer><div id="pruef"></div><div id="mapping"></div>Reihenfolge der Linien: LOOM (Uni Freiburg), berechnet im Voraus. Ausgeblendete Linien werden aus jedem Bündel entfernt und die übrigen zusammengeschoben – dabei entstehen keine neuen Kreuzungen. Daten © OpenStreetMap-Mitwirkende.</footer>
 </aside>
 <div id="map"></div>
 
@@ -327,7 +327,19 @@ $("groups").addEventListener("change",e=>{const t=e.target;if(t.dataset.mode)t.c
 $("filt").addEventListener("input",e=>{F=e.target.value.trim().toLowerCase();render();draw()});
 
 // ---------- Laden ----------
+// Prüfliste (Abgleich OSM gegen Fahrplan), falls für die Region vorhanden
+const REPO="https://github.com/VXstone/oev-linienkarte/blob/main/web/data/";
+async function loadPruef(id){
+  $("pruef").innerHTML="";
+  try{
+    const r=await fetch(`data/${id}/pruefliste.json`);if(!r.ok)return;const d=await r.json();
+    const ab=(d.linien||[]).filter(x=>x.status!=="ok");
+    const nf=ab.reduce((s,x)=>s+(x.fehlt_in_osm||[]).length,0);
+    $("pruef").innerHTML=`<b>Abgleich mit dem Fahrplan</b> (Stand ${esc(d.stand||"")}): ${ab.length} Linienvarianten mit Abweichungen, ${nf} Haltestellen fehlen in OSM, ${(d.fahrplan_ohne_osm||[]).length} Fahrplan-Linien ohne OSM-Relation. <a href="${REPO}${encodeURIComponent(id)}/pruefliste.md" target="_blank" rel="noopener">Prüfliste öffnen</a>`;
+  }catch(e){}
+}
 async function loadRegion(id){
+  loadPruef(id);
   status.className="";status.textContent="Lade "+id+" …";
   try{
     const [g,m]=await Promise.all([fetch(`data/${id}/loom.json`).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}),fetch(`data/${id}/lines.json`).then(r=>r.ok?r.json():{}).catch(()=>({}))]);
