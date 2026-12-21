@@ -10,6 +10,7 @@ Kette je Region und Gruppe (Bahn | Strasse):  tf2loom.py  ->  topo  ->  clean_gr
 import argparse
 import datetime as dt
 import json
+import os
 import pathlib
 import subprocess
 import sys
@@ -20,13 +21,22 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 GRUPPEN = [["train", "metro"], ["tram", "bus", "ferry"]]
 
 
+RAM = {}   # Programm -> grösster Speicherbedarf (MB) in diesem Lauf
+
+
 def run(cmd, stdin_path, stdout_path):
+    """Programm mit Datei als Eingabe/Ausgabe; misst Zeit und Speicher (max. RSS)."""
     t = time.time()
-    with open(stdin_path, "rb") as i, open(stdout_path, "wb") as o:
-        p = subprocess.run(cmd, stdin=i, stdout=o, stderr=subprocess.PIPE)
-    if p.returncode != 0:
-        sys.stderr.write(p.stderr.decode(errors="replace")[-2000:])
-        raise SystemExit(f"{cmd[0]} fehlgeschlagen ({p.returncode})")
+    with open(stdin_path, "rb") as i, open(stdout_path, "wb") as o, open(str(stdout_path) + ".log", "wb") as e:
+        p = subprocess.Popen(cmd, stdin=i, stdout=o, stderr=e)
+        _, status, ru = os.wait4(p.pid, 0)
+    rc = os.waitstatus_to_exitcode(status)
+    name = pathlib.Path(cmd[0]).name
+    mb = ru.ru_maxrss / 1024
+    RAM[name] = max(RAM.get(name, 0), mb)
+    if rc != 0:
+        sys.stderr.write(open(str(stdout_path) + ".log", errors="replace").read()[-2000:])
+        raise SystemExit(f"{cmd[0]} fehlgeschlagen ({rc}, {mb:.0f} MB)")
     return time.time() - t
 
 
@@ -63,8 +73,15 @@ def main():
     index = json.load(open(idx_path)) if idx_path.exists() else {"regionen": []}
     by_id = {r["id"]: r for r in index["regionen"]}
 
+    if not a.only:   # sehr grosse Regionen (z. B. ganze Schweiz) nur auf ausdrückliche Anfrage
+        skip = [r["id"] for r in regs if r.get("nur_auf_anfrage")]
+        if skip:
+            print("nur auf Anfrage, übersprungen:", ", ".join(skip))
+        regs = [r for r in regs if not r.get("nur_auf_anfrage")]
     for r in regs:
         rid = r["id"]
+        RAM.clear()
+        t_reg = time.time()
         print(f"== {r['name']} ({rid})", flush=True)
         d = out / rid
         d.mkdir(parents=True, exist_ok=True)
@@ -114,6 +131,8 @@ def main():
         n_lines = len(lines)
         print(f"   topo {t_topo:.1f}s, loom {t_loom:.1f}s, {n_ab} Abschnitte, {n_lines} Linien "
               f"({' | '.join(','.join(g) for g in groups)})", flush=True)
+        print(f"   gesamt {time.time() - t_reg:.0f}s, Speicher " + ", ".join(f"{k} {v:.0f} MB" for k, v in RAM.items())
+              + f", loom.json {(d / 'loom.json').stat().st_size / 1e6:.1f} MB", flush=True)
         s, w, n, e = r["bbox"]
         by_id[rid] = {"id": rid, "name": r["name"], "bbox": r["bbox"], "center": [(s + n) / 2, (w + e) / 2],
                       "stand": dt.date.today().isoformat(), "linien": n_lines, "abschnitte": n_ab}

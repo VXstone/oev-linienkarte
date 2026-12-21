@@ -141,7 +141,7 @@ def read_gtfs(path, bboxes, aliases, ref_dates):
     for r in rd("routes.txt"):
         mo = mode_of_gtfs(r["route_type"])
         if mo:
-            routes[r["route_id"]] = {"short": r["route_short_name"].strip(), "mode": mo,
+            routes[r["route_id"]] = {"short": r["route_short_name"].strip() or r.get("route_desc", "").strip(), "mode": mo,
                                      "agency": canon(agency.get(r["agency_id"], ""), aliases),
                                      "agency_raw": agency.get(r["agency_id"], "")}
     # aktive Verkehrstage
@@ -158,11 +158,14 @@ def read_gtfs(path, bboxes, aliases, ref_dates):
                 active.add((r["service_id"], r["date"]))
             else:
                 active.discard((r["service_id"], r["date"]))
-    active_sids = {s for s, _ in active}
-    trips = {}
+    sid_days = defaultdict(set)
+    for sid, dstr in active:
+        sid_days[sid].add(dstr)
+    trips, trip_days = {}, {}
     for r in rd("trips.txt"):
-        if r["service_id"] in active_sids and r["route_id"] in routes:
+        if r["service_id"] in sid_days and r["route_id"] in routes:
             trips[r["trip_id"]] = r["route_id"]
+            trip_days[r["trip_id"]] = frozenset(sid_days[r["service_id"]])
     print(f"GTFS: {len(trips)} Kurse an {', '.join(ds)}", file=sys.stderr)
 
     seqs = defaultdict(list)
@@ -175,6 +178,7 @@ def read_gtfs(path, bboxes, aliases, ref_dates):
 
     # Haltefolgen je Linie (Nummer, Verkehrsmittel, Betreiber)
     patterns = defaultdict(Counter)   # (short, mode, agency) -> Counter(tuple(keys))
+    pat_days = defaultdict(set)       # ((short, mode, agency), tuple(keys)) -> Bezugstage
     for tid, lst in seqs.items():
         lst.sort()
         keys = []
@@ -184,8 +188,10 @@ def read_gtfs(path, bboxes, aliases, ref_dates):
                 keys.append(k)
         if len(keys) >= 2:
             ro = routes[trips[tid]]
-            patterns[(ro["short"], ro["mode"], ro["agency"])][tuple(keys)] += 1
-    return st_station, patterns
+            lk = (ro["short"], ro["mode"], ro["agency"])
+            patterns[lk][tuple(keys)] += 1
+            pat_days[(lk, tuple(keys))] |= trip_days[tid]
+    return st_station, patterns, pat_days
 
 
 def name_tokens(s):
@@ -252,7 +258,21 @@ def match_osm_stop(st, gstations, radius=150):
     return best
 
 
-def check_region(reg, net, st_station, patterns, aliases):
+NIGHT = re.compile(r"^(M\s?\d{1,3}|N\s?\d{1,3})$", re.I)
+LOW_TEXT = re.compile(r"moonliner|nachtbus|nachtnetz|night|flix", re.I)
+SELTEN = 12          # weniger Kurse an den drei Bezugstagen zusammen -> seltene Linie
+TEILWEISE = 0.5      # Haltestelle wird von weniger als der Hälfte der Kurse auf dem Abschnitt bedient
+TAGNAME = {0: "Mo", 1: "Di", 2: "Mi", 3: "Do", 4: "Fr", 5: "Sa", 6: "So"}
+
+
+def low_priority(ref, who, name, kurse=None):
+    """Nachtlinien (Moonliner u. a.), Fernbusse (Flix) und selten fahrende Linien: geringe Priorität."""
+    if NIGHT.match((ref or "").strip()) or LOW_TEXT.search(f"{who} {name}"):
+        return True
+    return kurse is not None and kurse < SELTEN
+
+
+def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_days=()):
     s, w, n, e = reg["bbox"]
     modes = set(reg.get("modes", "train,metro,tram,bus,ferry").split(","))
     inb = lambda lat, lon: s <= lat <= n and w <= lon <= e
@@ -293,6 +313,7 @@ def check_region(reg, net, st_station, patterns, aliases):
                  "osm_haltestellen": len(ost)}
         if not best or best[0] < 2:
             entry["status"] = "ohne_fahrplan"
+            entry["prioritaet"] = "niedrig" if low_priority(ref, who, r.name) else "normal"
             entry["grund"] = ("Linie im Fahrplan vorhanden, aber keine passende Haltefolge (Richtung/Variante)"
                               if cands else "Liniennummer im Fahrplan nicht gefunden")
             unmatched_osm.append(entry)
@@ -309,25 +330,64 @@ def check_region(reg, net, st_station, patterns, aliases):
         for p2, c2 in patterns[k].items():
             for kk in set(p2):
                 served[kk] += c2
-        fehlt = []
-        for j in range(j0, j1 + 1):
-            kk = pat[j]
-            if kk in matched:
-                continue
-            g = by_key.get(kk, {"name": kk, "lat": None, "lon": None})
-            fehlt.append({"name": g["name"], "nach": by_key.get(pat[j - 1], {}).get("name") if j > 0 else None,
-                          "lat": g["lat"], "lon": g["lon"], "anteil_kurse": round(served[kk] / tot, 2) if tot else None})
+        def days_of(pp):
+            d = set()
+            for p2 in pp:
+                d |= (pat_days or {}).get((k, p2), set())
+            return d
+
+        def days_label(d):
+            if not ref_days or not d or set(ref_days) <= d:
+                return None
+            return "nur " + "/".join(TAGNAME[dt.datetime.strptime(x, "%Y%m%d").weekday()] for x in sorted(d))
+
+        # Je Abschnitt zwischen zwei aufeinanderfolgenden zugeordneten OSM-Halten a -> b:
+        # alle Kurse dieser Linie, die a und danach b befahren (gleiche Richtung), und alle
+        # Halte dazwischen, die nicht in der OSM-Relation stehen -> Anteil der Kurse dort.
+        osm_keys = set(k2 for k2 in keys if k2)
+        fehlt, teilweise, seen = [], [], set()
+        pjs = sorted(pj)
+        for i1, i2 in zip(pjs, pjs[1:]):
+            a, b = pat[i1], pat[i2]
+            den, cnt, prev, with_k, order = 0, Counter(), {}, defaultdict(list), []
+            for p2, c2 in sorted(patterns[k].items(), key=lambda x: x[0] != pat):
+                if a in p2 and b in p2:
+                    ia, ib = p2.index(a), p2.index(b)
+                    if ia < ib:
+                        den += c2
+                        for jj in range(ia + 1, ib):
+                            kk = p2[jj]
+                            if kk in osm_keys:
+                                continue
+                            if kk not in cnt:
+                                order.append(kk)
+                                prev[kk] = p2[jj - 1]
+                            cnt[kk] += c2
+                            with_k[kk].append(p2)
+            for kk in order:
+                if kk in seen:
+                    continue
+                seen.add(kk)
+                share = cnt[kk] / den if den else None
+                g = by_key.get(kk, {"name": kk, "lat": None, "lon": None})
+                item = {"name": g["name"], "nach": by_key.get(prev[kk], {}).get("name"),
+                        "lat": g["lat"], "lon": g["lon"], "anteil_kurse": round(share, 2) if share is not None else None,
+                        "kurse": cnt[kk], "tage": days_label(days_of(with_k[kk]))}
+                (fehlt if share is None or share >= TEILWEISE else teilweise).append(item)
         nicht, ohne = [], []
-        pset = set(pat)
         for st, kk in zip(ost, keys):
             if kk is None:
                 ohne.append(st.name or str(st.osm_id))
-            elif kk not in pset:
+            elif not served.get(kk):           # von keinem Kurs dieser Linie bedient
                 nicht.append(by_key.get(kk, {}).get("name", st.name))
+        line_trips = sum(patterns[k].values())
         entry.update({"fahrplan_betreiber": k[2], "fahrplan_kurse": ntrips,
                       "fahrplan_von": by_key.get(pat[0], {}).get("name"), "fahrplan_nach": by_key.get(pat[-1], {}).get("name"),
-                      "fehlt_in_osm": fehlt, "nicht_im_fahrplan": sorted(set(nicht)), "ohne_zuordnung": sorted(set(ohne)),
-                      "status": "ok" if not (fehlt or nicht or ohne) else "abweichung"})
+                      "fehlt_in_osm": fehlt, "teilweise": teilweise,
+                      "nicht_im_fahrplan": sorted(set(nicht)), "ohne_zuordnung": sorted(set(ohne)),
+                      "kurse_linie": line_trips, "variante_tage": days_label(days_of([pat])),
+                      "prioritaet": "niedrig" if low_priority(ref, who, r.name, line_trips) else "normal",
+                      "status": "abweichung" if (fehlt or nicht or ohne) else ("teilweise" if teilweise else "ok")})
         rows.append(entry)
 
     # Fahrplan-Linien mit vielen Kursen in der Region, die in OSM fehlen
@@ -339,42 +399,75 @@ def check_region(reg, net, st_station, patterns, aliases):
         if k[1] in modes and (nref(k[0]), k[1]) not in osm_lines:
             inside = max((sum(1 for x in pat if x in by_key) for pat in cnt), default=0)
             if inside >= 2:
-                gtfs_only.append({"linie": k[0], "mode": k[1], "betreiber": k[2], "kurse": sum(cnt.values())})
+                kn = sum(cnt.values())
+                gtfs_only.append({"linie": k[0], "mode": k[1], "betreiber": k[2], "kurse": kn,
+                                  "prioritaet": "niedrig" if low_priority(k[0], k[2], "", kn) else "normal"})
     gtfs_only.sort(key=lambda x: (-x["kurse"]))
     return rows, unmatched_osm, gtfs_only
 
 
-def write_md(path, reg, rows, unmatched, gtfs_only, stand):
+def write_md(path, reg, rows, unmatched, gtfs_only, stand, ref_dates=()):
     def osm(rid):
         return f"[{rid}](https://www.openstreetmap.org/relation/{rid})"
     num = lambda s: (int(re.sub(r"\D", "", s) or 1e9), s)
-    ab = sorted([r for r in rows if r["status"] != "ok"], key=lambda r: (r["mode"], num(r["linie"])))
+    key = lambda r: (r["mode"], num(r["linie"]))
+    cell = lambda t: (t or "").replace("|", "/")
+    tage = ", ".join(f"{TAGNAME[d.weekday()]} {d.strftime('%d.%m.%Y')}" for d in ref_dates)
+
+    def halt(x, mit_anteil=True):
+        t = x["name"] + (f" (nach {x['nach']})" if x.get("nach") else "")
+        extra = []
+        if mit_anteil and x.get("anteil_kurse") is not None and x["anteil_kurse"] < 0.95:
+            extra.append(f"{int(round(x['anteil_kurse'] * 100))} %")
+        if x.get("tage"):
+            extra.append(x["tage"])
+        return t + (f", {', '.join(extra)}" if extra else "")
+
+    ab = [r for r in rows if r["status"] == "abweichung"]
+    tw = [r for r in rows if r["status"] == "teilweise"]
+    hoch = sorted([r for r in ab if r.get("prioritaet") != "niedrig"], key=key)
+    tief = sorted([r for r in ab if r.get("prioritaet") == "niedrig"], key=key)
     ok = sum(1 for r in rows if r["status"] == "ok")
     L = [f"# Prüfliste {reg['name']}: OSM-Linien gegen Fahrplan", "",
-         f"Stand: {stand}. Fahrplan: Kurse an einem Mittwoch und einem Samstag. "
-         f"{len(rows)} OSM-Linienvarianten zugeordnet, davon {ok} ohne Abweichung, {len(ab)} mit Abweichung; "
+         f"Stand: {stand}. Fahrplan-Bezugstage: {tage}.", "",
+         f"{len(rows)} OSM-Linienvarianten zugeordnet: {ok} ohne Abweichung, {len(hoch)} mit Abweichung, "
+         f"{len(tief)} mit Abweichung bei geringer Priorität (Nachtlinien, Fernbusse, seltene Linien), "
+         f"{len(tw)} nur mit Halten, die ein Teil der Kurse bedient. "
          f"{len(unmatched)} ohne Fahrplan-Gegenstück; {len(gtfs_only)} Fahrplan-Linien ohne OSM-Relation.", "",
-         "Hinweis: «fehlt in OSM» heisst, der Fahrplan bedient die Haltestelle zwischen den OSM-Haltestellen dieser "
-         "Variante, die Relation führt sie aber nicht. Anteil = Anteil der Kurse dieser Linie, die dort halten.", ""]
-    if ab:
-        L += ["## Abweichungen", "", "| Linie | Betreiber | Richtung (OSM) | Fehlt in OSM | Nicht im Fahrplan | Ohne Zuordnung | Relation |",
-              "|---|---|---|---|---|---|---|"]
-        for r in ab:
-            f = "; ".join(f"{x['name']}" + (f" (nach {x['nach']})" if x.get("nach") else "") +
-                          (f", {int(x['anteil_kurse'] * 100)} %" if x.get("anteil_kurse") is not None and x["anteil_kurse"] < 0.95 else "")
-                          for x in r["fehlt_in_osm"])
-            L.append(f"| {r['linie']} | {r['betreiber']} | {(r['name'] or '').replace('|', '/')} | {f} | "
-                     f"{'; '.join(r['nicht_im_fahrplan'])} | {'; '.join(r['ohne_zuordnung'])} | {osm(r['relation'])} |")
+         "Lesehilfe:",
+         "- **Fehlt in OSM**: Auf diesem Abschnitt hält mindestens die Hälfte der Kurse in dieser Richtung dort, "
+         "die Relation führt die Haltestelle aber nicht. Prozent = Anteil der Kurse auf dem Abschnitt "
+         "(Kurse zwischen den beiden benachbarten OSM-Haltestellen, gleiche Richtung).",
+         "- **Nur Teil der Kurse**: weniger als die Hälfte der Kurse hält dort (z. B. Randzeiten, andere "
+         "Haltepolitik) – meist kein Fehler.",
+         "- **Nicht im Fahrplan**: Haltestelle in der Relation, an der an den Bezugstagen kein Kurs dieser Linie hält.",
+         "- «nur So» u. ä.: nur an diesen Bezugstagen bedient.", ""]
+
+    def table(title, rs):
+        if not rs:
+            return
+        L.extend([f"## {title}", "", "| Linie | Betreiber | Richtung (OSM) | Fehlt in OSM | Nur Teil der Kurse | Nicht im Fahrplan | Ohne Zuordnung | Relation |",
+                  "|---|---|---|---|---|---|---|---|"])
+        for r in rs:
+            name = cell(r["name"]) + (f" ({r['variante_tage']})" if r.get("variante_tage") else "")
+            L.append(f"| {r['linie']} | {r['betreiber']} | {name} | {'; '.join(halt(x) for x in r['fehlt_in_osm'])} | "
+                     f"{'; '.join(halt(x) for x in r.get('teilweise', []))} | {'; '.join(r['nicht_im_fahrplan'])} | "
+                     f"{'; '.join(r['ohne_zuordnung'])} | {osm(r['relation'])} |")
         L.append("")
+
+    table("Abweichungen", hoch)
+    table("Nur Halte, die ein Teil der Kurse bedient", sorted(tw, key=key))
+    table("Geringe Priorität: Nachtlinien, Fernbusse, seltene Linien", tief)
     if unmatched:
-        L += ["## OSM-Linien ohne Fahrplan-Gegenstück", "", "| Linie | Verkehrsmittel | Betreiber | Name | Grund | Relation |", "|---|---|---|---|---|---|"]
-        for r in sorted(unmatched, key=lambda r: (r["mode"], num(r["linie"]))):
-            L.append(f"| {r['linie']} | {r['mode']} | {r['betreiber']} | {(r['name'] or '').replace('|', '/')} | {r.get('grund', '')} | {osm(r['relation'])} |")
+        L += ["## OSM-Linien ohne Fahrplan-Gegenstück", "", "| Linie | Verkehrsmittel | Betreiber | Name | Grund | Priorität | Relation |", "|---|---|---|---|---|---|---|"]
+        for r in sorted(unmatched, key=lambda r: (r.get("prioritaet") == "niedrig",) + key(r)):
+            L.append(f"| {r['linie']} | {r['mode']} | {r['betreiber']} | {cell(r['name'])} | {r.get('grund', '')} | "
+                     f"{r.get('prioritaet', '')} | {osm(r['relation'])} |")
         L.append("")
     if gtfs_only:
-        L += ["## Fahrplan-Linien ohne OSM-Relation in der Region", "", "| Linie | Verkehrsmittel | Betreiber | Kurse |", "|---|---|---|---|"]
-        for r in gtfs_only[:80]:
-            L.append(f"| {r['linie']} | {r['mode']} | {r['betreiber']} | {r['kurse']} |")
+        L += ["## Fahrplan-Linien ohne OSM-Relation in der Region", "", "| Linie | Verkehrsmittel | Betreiber | Kurse | Priorität |", "|---|---|---|---|---|"]
+        for r in sorted(gtfs_only, key=lambda r: (r.get("prioritaet") == "niedrig", -r["kurse"]))[:120]:
+            L.append(f"| {r['linie']} | {r['mode']} | {r['betreiber']} | {r['kurse']} | {r.get('prioritaet', '')} |")
         L.append("")
     path.write_text("\n".join(L), encoding="utf-8")
 
@@ -393,6 +486,8 @@ def main():
     if a.only:
         keep = {x.strip().lower() for x in a.only.split(",") if x.strip()}
         regs = [r for r in regs if r["id"].lower() in keep]
+    else:
+        regs = [r for r in regs if not r.get("nur_auf_anfrage")]
     aliases = {k.strip().lower(): v for k, v in json.load(open(a.betreiber, encoding="utf-8"))["namen"].items()}
     base = dt.date.fromisoformat(a.datum) if a.datum else dt.date.today()
     if not a.datum and ((base.month == 12 and base.day >= 18) or (base.month == 1 and base.day <= 6)):
@@ -405,20 +500,21 @@ def main():
         if base < lo:
             base = lo
         print(f"GTFS gültig {lo} bis {hi}, Bezugswoche ab {base}", file=sys.stderr)
-    ref_dates = [next_weekday(base, 2), next_weekday(base, 5)]   # Mittwoch, Samstag
+    ref_dates = [next_weekday(base, 2), next_weekday(base, 5), next_weekday(base, 6)]   # Mi, Sa, So
     bboxes = {r["id"]: r["bbox"] for r in regs}
-    st_station, patterns = read_gtfs(a.gtfs, bboxes, aliases, ref_dates)
+    st_station, patterns, pat_days = read_gtfs(a.gtfs, bboxes, aliases, ref_dates)
+    ref_days = [d.strftime("%Y%m%d") for d in ref_dates]
     net = TransitRouteNetwork.load(a.network)
     stand = dt.date.today().isoformat()
     for reg in regs:
-        rows, unmatched, gtfs_only = check_region(reg, net, st_station, patterns, aliases)
+        rows, unmatched, gtfs_only = check_region(reg, net, st_station, patterns, aliases, pat_days, ref_days)
         d = pathlib.Path(a.out) / reg["id"]
         d.mkdir(parents=True, exist_ok=True)
         json.dump({"stand": stand, "bezugstage": [x.isoformat() for x in ref_dates], "linien": rows,
                    "osm_ohne_fahrplan": unmatched, "fahrplan_ohne_osm": gtfs_only},
                   open(d / "pruefliste.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        write_md(d / "pruefliste.md", reg, rows, unmatched, gtfs_only, stand)
-        nab = sum(1 for r in rows if r["status"] != "ok")
+        write_md(d / "pruefliste.md", reg, rows, unmatched, gtfs_only, stand, ref_dates)
+        nab = sum(1 for r in rows if r["status"] == "abweichung")
         print(f"Prüfliste {reg['name']}: {len(rows)} zugeordnet, {nab} mit Abweichung, "
               f"{len(unmatched)} ohne Fahrplan, {len(gtfs_only)} Fahrplan-Linien ohne OSM", file=sys.stderr)
 
