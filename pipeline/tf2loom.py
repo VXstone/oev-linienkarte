@@ -67,6 +67,51 @@ def norm_colour(c):
     return NAMED.get(c)
 
 
+NAHE = 0.03   # Grad, ca. 3 km: Relationen gleicher Nummer und gleichen Betreibers gehören zur selben Linie
+
+
+def line_clusters(net, modes, aliases):
+    """Gleiche Nummer, gleicher Betreiber, aber weit auseinander (z. B. Postauto 631 Köniz–Riggisberg
+    und 631 St. Moritz–Lugano) = verschiedene Linien. Relationen je (Verkehrsmittel, Betreiber, Nummer)
+    nach Nähe gruppieren; ab der zweiten Gruppe bekommt die Linien-ID einen Zusatz «~<Ort>»."""
+    groups = {}
+    for rid, r in net.routes.items():
+        mode = MODES.get(r.route_type)
+        if mode not in modes or r.geometry is None:
+            continue
+        who = canonical(r.operator or r.network or "ohne Betreiber", aliases)
+        ref = (r.ref or r.name or str(rid)).strip()
+        groups.setdefault((mode, who, ref), []).append(rid)
+    out = {}
+    for key, rids in groups.items():
+        if len(rids) < 2:
+            continue
+        parent = list(range(len(rids)))
+        def root(i):
+            while parent[i] != i:
+                parent[i] = parent[parent[i]]; i = parent[i]
+            return i
+        geoms = [net.routes[rid].geometry for rid in rids]
+        for i in range(len(rids)):
+            for j in range(i + 1, len(rids)):
+                if root(i) != root(j) and geoms[i].distance(geoms[j]) < NAHE:
+                    parent[root(i)] = root(j)
+        roots = {}
+        for i in range(len(rids)):
+            roots.setdefault(root(i), []).append(i)
+        if len(roots) < 2:
+            continue
+        # Gruppe mit den meisten Relationen (bei Gleichstand: längere) behält die ID ohne Zusatz;
+        # die anderen bekommen ihre Lage (Breite/Länge gerundet) angehängt
+        parts = sorted(roots.values(), key=lambda m: (-len(m), -sum(geoms[i].length for i in m)))
+        for m in parts[1:]:
+            c = geoms[m[0]].centroid
+            tag = f"~{c.y:.2f}_{c.x:.2f}"
+            for i in m:
+                out[rids[i]] = tag
+    return out
+
+
 def load_rules(path):
     if not path:
         return []
@@ -294,6 +339,7 @@ def main():
         stations = rail_stations([r for r in net.routes.values()
                                   if MODES.get(r.route_type) in ("train", "metro") and MODES.get(r.route_type) in modes])
         print(f"{len(stations)} Bahnhöfe für den logischen Fahrweg", file=sys.stderr)
+    cluster = line_clusters(net, modes, aliases)
     for rid, r in net.routes.items():
         mode = MODES.get(r.route_type)
         if mode not in modes or r.geometry is None:
@@ -311,7 +357,7 @@ def main():
 
         who = canonical(r.operator or r.network or "ohne Betreiber", aliases)
         ref = (r.ref or r.name or str(rid)).strip()
-        lid = slug(f"{mode}_{who}_{ref}")
+        lid = slug(f"{mode}_{who}_{ref}") + cluster.get(rid, "")
         mid = r.geometry.interpolate(0.5, normalized=True)
         col, src = rule_colour(rules, r, (mid.y, mid.x), who)
         if not col:
