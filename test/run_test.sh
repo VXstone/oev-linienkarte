@@ -16,3 +16,7 @@ $RUN test/make_test_gtfs.py test/out/test.gtfs.zip
 $RUN pipeline/gtfs_check.py --gtfs test/out/test.gtfs.zip --network test/out/test.pkl \
      --config test/regionen_test.json --betreiber config/betreiber.json --out test/out/web
 python3 test/check_gtfs.py test/out/web/test/pruefliste.json
+# Bezugsdatum nach Ablauf der Fahrplandatei (Fehler vom 21.12.2026): muss in die Gültigkeit zurückfallen
+$RUN pipeline/gtfs_check.py --gtfs test/out/test.gtfs.zip --network test/out/test.pkl --datum 2031-05-01 \
+     --config test/regionen_test.json --betreiber config/betreiber.json --out test/out/web2 2>&1 | grep -E "gültig|Kurse an"
+python3 test/check_gtfs.py test/out/web2/test/pruefliste.json || exit 1

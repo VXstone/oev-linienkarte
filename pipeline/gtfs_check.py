@@ -101,6 +101,23 @@ def next_weekday(d, wd):
     return d + dt.timedelta(days=(wd - d.weekday()) % 7)
 
 
+def feed_range(path):
+    """Gültigkeit der Fahrplandatei (feed_info, sonst calendar)."""
+    z = zipfile.ZipFile(path)
+    rd = lambda n: csv.DictReader(io.TextIOWrapper(z.open(n), "utf-8-sig"))
+    p = lambda x: dt.date(int(x[:4]), int(x[4:6]), int(x[6:8]))
+    try:
+        if "feed_info.txt" in z.namelist():
+            fi = next(rd("feed_info.txt"))
+            if fi.get("feed_start_date") and fi.get("feed_end_date"):
+                return p(fi["feed_start_date"]), p(fi["feed_end_date"])
+        cal = list(rd("calendar.txt"))
+        return p(min(r["start_date"] for r in cal)), p(max(r["end_date"] for r in cal))
+    except Exception as e:
+        print(f"GTFS: Gültigkeit unbekannt ({e})", file=sys.stderr)
+        return None, None
+
+
 def read_gtfs(path, bboxes, aliases, ref_dates):
     z = zipfile.ZipFile(path)
     rd = lambda n: csv.DictReader(io.TextIOWrapper(z.open(n), "utf-8-sig"))
@@ -327,6 +344,13 @@ def main():
         regs = [r for r in regs if r["id"].lower() in keep]
     aliases = {k.strip().lower(): v for k, v in json.load(open(a.betreiber, encoding="utf-8"))["namen"].items()}
     base = dt.date.fromisoformat(a.datum) if a.datum else dt.date.today()
+    lo, hi = feed_range(a.gtfs)
+    if lo and hi:   # Bezugswoche muss in der Gültigkeit der Fahrplandatei liegen
+        if base + dt.timedelta(days=7) > hi:
+            base = hi - dt.timedelta(days=7)
+        if base < lo:
+            base = lo
+        print(f"GTFS gültig {lo} bis {hi}, Bezugswoche ab {base}", file=sys.stderr)
     ref_dates = [next_weekday(base, 2), next_weekday(base, 5)]   # Mittwoch, Samstag
     bboxes = {r["id"]: r["bbox"] for r in regs}
     st_station, patterns = read_gtfs(a.gtfs, bboxes, aliases, ref_dates)
