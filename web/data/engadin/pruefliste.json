@@ -1,8 +1,8 @@
 {
  "stand": "2026-12-21",
  "bezugstage": [
-  "2026-12-23",
-  "2026-12-26"
+  "2027-01-13",
+  "2027-01-09"
  ],
  "linien": [
   {
@@ -13,7 +13,7 @@
    "name": "IR38: Chur => St. Moritz",
    "osm_haltestellen": 7,
    "fahrplan_betreiber": "RhB",
-   "fahrplan_kurse": 7,
+   "fahrplan_kurse": 6,
    "fahrplan_von": "Filisur",
    "fahrplan_nach": "St. Moritz",
    "fehlt_in_osm": [],
@@ -103,7 +103,7 @@
    "name": "Bus 591: Bergün/Bravuogn => Stugl/Stuls",
    "osm_haltestellen": 4,
    "fahrplan_betreiber": "Busbetrieb Gemeinde Bergün",
-   "fahrplan_kurse": 5,
+   "fahrplan_kurse": 8,
    "fahrplan_von": "Bergün/Bravuogn, posta",
    "fahrplan_nach": "Stugl/Stuls, Dorf",
    "fehlt_in_osm": [],
@@ -124,10 +124,8 @@
    "fahrplan_nach": "Pozzulasc, Fermata",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Pozzulasc"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 2423958,
@@ -158,10 +156,8 @@
    "fahrplan_nach": "Taufers, Rifair/Tubre, Rivaira",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Taufers, Grenze - Tubre, Confine"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 2458020,
@@ -176,10 +172,8 @@
    "fahrplan_nach": "Livigno, Centro Bus Station",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Punt dal Gall"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 2458041,
@@ -237,7 +231,7 @@
    "name": "Bus 183: Davos Platz => Lenzerheide/Lai",
    "osm_haltestellen": 20,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 29,
+   "fahrplan_kurse": 31,
    "fahrplan_von": "Davos Platz, Bahnhof",
    "fahrplan_nach": "Schmitten (Albula), Chappali",
    "fehlt_in_osm": [],
@@ -256,20 +250,10 @@
    "fahrplan_kurse": 28,
    "fahrplan_von": "Davos Laret, Landhaus",
    "fahrplan_nach": "Davos Glaris, Ortolfi",
-   "fehlt_in_osm": [
-    {
-     "name": "Davos Wolfgang (Bus)",
-     "nach": "Davos Laret, Unter Laret",
-     "lat": 46.83259503,
-     "lon": 9.85371018,
-     "anteil_kurse": 0.73
-    }
-   ],
-   "nicht_im_fahrplan": [
-    "Davos Wolfgang"
-   ],
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 3258125,
@@ -311,7 +295,7 @@
    "name": "Bus 222: Küblis => St. Antönien",
    "osm_haltestellen": 4,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 27,
+   "fahrplan_kurse": 28,
    "fahrplan_von": "Küblis, Bahnhof",
    "fahrplan_nach": "Luzein, alte Post",
    "fehlt_in_osm": [],
@@ -423,7 +407,7 @@
    "name": "Bus 572: Filisur => Tiefencastel",
    "osm_haltestellen": 3,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 29,
+   "fahrplan_kurse": 30,
    "fahrplan_von": "Filisur, Bahnhof",
    "fahrplan_nach": "Alvaneu Bad, Solas",
    "fehlt_in_osm": [
@@ -757,7 +741,7 @@
    "name": "Bus 222: St. Antönien => Küblis",
    "osm_haltestellen": 4,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 30,
+   "fahrplan_kurse": 31,
    "fahrplan_von": "Luzein, alte Post",
    "fahrplan_nach": "Küblis, Bahnhof",
    "fehlt_in_osm": [],
@@ -773,7 +757,7 @@
    "name": "Bus 222: St. Antönien, Garstett P6 => Küblis",
    "osm_haltestellen": 4,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 30,
+   "fahrplan_kurse": 31,
    "fahrplan_von": "Luzein, alte Post",
    "fahrplan_nach": "Küblis, Bahnhof",
    "fehlt_in_osm": [],
@@ -789,7 +773,7 @@
    "name": "Bus 222: Küblis => St. Antönien, Garstett P6",
    "osm_haltestellen": 4,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 27,
+   "fahrplan_kurse": 28,
    "fahrplan_von": "Küblis, Bahnhof",
    "fahrplan_nach": "Luzein, alte Post",
    "fehlt_in_osm": [],
@@ -933,7 +917,7 @@
    "name": "Bus 231: Küblis => Klosters",
    "osm_haltestellen": 30,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 55,
+   "fahrplan_kurse": 56,
    "fahrplan_von": "Küblis, Bahnhof",
    "fahrplan_nach": "Klosters Platz, Bahnhof",
    "fehlt_in_osm": [],
@@ -958,7 +942,7 @@
      "nach": "Küblis, Prada",
      "lat": 46.91434386,
      "lon": 9.77751508,
-     "anteil_kurse": 0.83
+     "anteil_kurse": 0.84
     }
    ],
    "nicht_im_fahrplan": [],
@@ -989,7 +973,7 @@
    "name": "Bus 232: Monbiel => Klosters",
    "osm_haltestellen": 11,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 27,
+   "fahrplan_kurse": 28,
    "fahrplan_von": "Klosters, Monbiel Parkplatz",
    "fahrplan_nach": "Klosters Platz, Bahnhof",
    "fehlt_in_osm": [],
@@ -1005,7 +989,7 @@
    "name": "Bus 232: Klosters => Monbiel",
    "osm_haltestellen": 13,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 27,
+   "fahrplan_kurse": 28,
    "fahrplan_von": "Klosters Platz, Bahnhof",
    "fahrplan_nach": "Klosters, Monbiel Parkplatz",
    "fehlt_in_osm": [],
@@ -1153,11 +1137,9 @@
    "fahrplan_von": "Davos Glaris, Ortolfi",
    "fahrplan_nach": "Davos Laret, Landhaus",
    "fehlt_in_osm": [],
-   "nicht_im_fahrplan": [
-    "Davos Wolfgang"
-   ],
+   "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 12236124,
@@ -1170,20 +1152,10 @@
    "fahrplan_kurse": 24,
    "fahrplan_von": "Davos Glaris, Ortolfi",
    "fahrplan_nach": "Davos Laret, Landhaus",
-   "fehlt_in_osm": [
-    {
-     "name": "Davos Wolfgang (Bus)",
-     "nach": "Davos Wolfgang, Hochgebirgskl.",
-     "lat": 46.83259503,
-     "lon": 9.85371018,
-     "anteil_kurse": 0.73
-    }
-   ],
-   "nicht_im_fahrplan": [
-    "Davos Wolfgang"
-   ],
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 12236125,
@@ -1213,11 +1185,9 @@
    "fahrplan_von": "Davos Laret, Landhaus",
    "fahrplan_nach": "Davos Glaris, Ortolfi",
    "fehlt_in_osm": [],
-   "nicht_im_fahrplan": [
-    "Davos Wolfgang"
-   ],
+   "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 12236200,
@@ -1267,7 +1237,7 @@
    "name": "Bus 304: Davos Platz => Davos Dorf Stilli",
    "osm_haltestellen": 13,
    "fahrplan_betreiber": "Verkehrsbetrieb der Landschaft Davos",
-   "fahrplan_kurse": 69,
+   "fahrplan_kurse": 40,
    "fahrplan_von": "Davos Platz, Bahnhof",
    "fahrplan_nach": "Davos Dorf, Stilli",
    "fehlt_in_osm": [],
@@ -1283,7 +1253,7 @@
    "name": "Bus 304: Davos Dorf => Davos Platz",
    "osm_haltestellen": 8,
    "fahrplan_betreiber": "Verkehrsbetrieb der Landschaft Davos",
-   "fahrplan_kurse": 76,
+   "fahrplan_kurse": 46,
    "fahrplan_von": "Davos Dorf, Bahnhof",
    "fahrplan_nach": "Davos Platz, Bahnhof",
    "fehlt_in_osm": [
@@ -1292,7 +1262,7 @@
      "nach": "Davos Platz, Tobelmühlestrasse",
      "lat": 46.79371579,
      "lon": 9.82331119,
-     "anteil_kurse": 0.46
+     "anteil_kurse": 0.44
     }
    ],
    "nicht_im_fahrplan": [],
@@ -1323,7 +1293,7 @@
    "name": "Bus 308: Davos Clavadel Klinik => Davos Platz",
    "osm_haltestellen": 7,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 3,
+   "fahrplan_kurse": 4,
    "fahrplan_von": "Davos Clavadel, Klinik",
    "fahrplan_nach": "Davos Platz, Bahnhof",
    "fehlt_in_osm": [],
@@ -1339,7 +1309,7 @@
    "name": "Bus 308: Davos Platz => Davos Clavadel Klinik",
    "osm_haltestellen": 7,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 4,
+   "fahrplan_kurse": 5,
    "fahrplan_von": "Davos Platz, Bahnhof",
    "fahrplan_nach": "Davos Clavadel, Klinik",
    "fehlt_in_osm": [],
@@ -1371,7 +1341,7 @@
    "name": "Bus 310: Davos Monstein => Davos Glaris",
    "osm_haltestellen": 8,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 24,
+   "fahrplan_kurse": 26,
    "fahrplan_von": "Davos Monstein, Dorf",
    "fahrplan_nach": "Davos Glaris, Bahnhof",
    "fehlt_in_osm": [],
@@ -1387,7 +1357,7 @@
    "name": "Bus 310: Davos Glaris => Davos Monstein",
    "osm_haltestellen": 8,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 24,
+   "fahrplan_kurse": 26,
    "fahrplan_von": "Davos Glaris, Bahnhof",
    "fahrplan_nach": "Davos Monstein, Dorf",
    "fehlt_in_osm": [],
@@ -1444,7 +1414,7 @@
      "nach": "Davos Dischma, Hof",
      "lat": 46.78605836,
      "lon": 9.86997867,
-     "anteil_kurse": 0.52
+     "anteil_kurse": 0.54
     }
    ],
    "nicht_im_fahrplan": [],
@@ -1468,7 +1438,7 @@
      "nach": "Davos Dischma, Chaiseren",
      "lat": 46.78605836,
      "lon": 9.86997867,
-     "anteil_kurse": 0.52
+     "anteil_kurse": 0.54
     }
    ],
    "nicht_im_fahrplan": [],
@@ -1521,7 +1491,7 @@
    "name": "Bus 591: Stugl/Stuls => Bergün/Bravuogn",
    "osm_haltestellen": 4,
    "fahrplan_betreiber": "Busbetrieb Gemeinde Bergün",
-   "fahrplan_kurse": 5,
+   "fahrplan_kurse": 8,
    "fahrplan_von": "Stugl/Stuls, Dorf",
    "fahrplan_nach": "Bergün/Bravuogn, posta",
    "fehlt_in_osm": [],
@@ -1788,10 +1758,8 @@
    "fahrplan_nach": "Samedan, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Pozzulasc"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 12285832,
@@ -1833,15 +1801,13 @@
    "name": "Bus 815: Livigno → Zernez",
    "osm_haltestellen": 8,
    "fahrplan_betreiber": "Autoservizi Silvestri Livigno",
-   "fahrplan_kurse": 12,
+   "fahrplan_kurse": 11,
    "fahrplan_von": "Livigno, Centro Bus Station",
    "fahrplan_nach": "Zernez, staziun",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Punt dal Gall"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 12290070,
@@ -1851,7 +1817,7 @@
    "name": "Bus 832: Lü → Fuldera",
    "osm_haltestellen": 9,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 20,
+   "fahrplan_kurse": 21,
    "fahrplan_von": "Lü, cumün",
    "fahrplan_nach": "Fuldera, cumün",
    "fehlt_in_osm": [],
@@ -1883,7 +1849,7 @@
    "name": "Bus 921: Ftan → Scuol-Tarasp",
    "osm_haltestellen": 8,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 34,
+   "fahrplan_kurse": 35,
    "fahrplan_von": "Ftan, cumün",
    "fahrplan_nach": "Scuol-Tarasp, staziun",
    "fehlt_in_osm": [],
@@ -1947,7 +1913,7 @@
    "name": "Bus 921: Samnaun-Dorf → Sent → Scuol-Tarasp",
    "osm_haltestellen": 35,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 5,
+   "fahrplan_kurse": 6,
    "fahrplan_von": "Martina, cunfin",
    "fahrplan_nach": "Scuol-Tarasp, staziun",
    "fehlt_in_osm": [],
@@ -2123,7 +2089,7 @@
    "name": "Bus 941: Tschlin → Strada i. E.",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 20,
+   "fahrplan_kurse": 22,
    "fahrplan_von": "Tschlin, cumün",
    "fahrplan_nach": "Strada i. E., Cuncalada",
    "fehlt_in_osm": [],
@@ -2139,7 +2105,7 @@
    "name": "Bus 941: Strada i. E. → Tschlin",
    "osm_haltestellen": 7,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 20,
+   "fahrplan_kurse": 22,
    "fahrplan_von": "Strada i. E., Cuncalada",
    "fahrplan_nach": "Tschlin, cumün",
    "fehlt_in_osm": [],
@@ -2203,7 +2169,7 @@
    "name": "R19: St. Moritz => Tirano",
    "osm_haltestellen": 12,
    "fahrplan_betreiber": "RhB",
-   "fahrplan_kurse": 10,
+   "fahrplan_kurse": 9,
    "fahrplan_von": "St. Moritz",
    "fahrplan_nach": "Cavaglia",
    "fehlt_in_osm": [],
@@ -3100,7 +3066,7 @@
    "linie": "RE2",
    "mode": "train",
    "betreiber": "RhB",
-   "kurse": 44
+   "kurse": 46
   },
   {
    "linie": "N34",
@@ -3133,12 +3099,6 @@
    "kurse": 31
   },
   {
-   "linie": "613",
-   "mode": "bus",
-   "betreiber": "Autoverkehr RhB",
-   "kurse": 30
-  },
-  {
    "linie": "RE13",
    "mode": "train",
    "betreiber": "RhB",
@@ -3149,6 +3109,12 @@
    "mode": "train",
    "betreiber": "RhB",
    "kurse": 27
+  },
+  {
+   "linie": "613",
+   "mode": "bus",
+   "betreiber": "Autoverkehr RhB",
+   "kurse": 20
   },
   {
    "linie": "615",
@@ -3169,28 +3135,10 @@
    "kurse": 15
   },
   {
-   "linie": "38",
-   "mode": "train",
-   "betreiber": "RhB",
-   "kurse": 11
-  },
-  {
    "linie": "R18",
    "mode": "train",
    "betreiber": "RhB",
    "kurse": 10
-  },
-  {
-   "linie": "EXT",
-   "mode": "train",
-   "betreiber": "RhB",
-   "kurse": 9
-  },
-  {
-   "linie": "BEX",
-   "mode": "train",
-   "betreiber": "RhB",
-   "kurse": 8
   },
   {
    "linie": "611",
@@ -3205,10 +3153,10 @@
    "kurse": 6
   },
   {
-   "linie": "GEX",
+   "linie": "BEX",
    "mode": "train",
    "betreiber": "RhB",
-   "kurse": 5
+   "kurse": 6
   },
   {
    "linie": "40",
@@ -3221,6 +3169,12 @@
    "mode": "bus",
    "betreiber": "Verkehrsbetrieb der Landschaft Davos",
    "kurse": 4
+  },
+  {
+   "linie": "GEX",
+   "mode": "train",
+   "betreiber": "RhB",
+   "kurse": 2
   },
   {
    "linie": "33",
@@ -3236,6 +3190,12 @@
   },
   {
    "linie": "R",
+   "mode": "train",
+   "betreiber": "RhB",
+   "kurse": 1
+  },
+  {
+   "linie": "EXT",
    "mode": "train",
    "betreiber": "RhB",
    "kurse": 1

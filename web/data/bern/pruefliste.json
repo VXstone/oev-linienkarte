@@ -1,8 +1,8 @@
 {
  "stand": "2026-12-21",
  "bezugstage": [
-  "2026-12-23",
-  "2026-12-26"
+  "2027-01-13",
+  "2027-01-09"
  ],
  "linien": [
   {
@@ -29,7 +29,7 @@
    "name": "S2: Langnau i.E. => Laupen",
    "osm_haltestellen": 14,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 39,
+   "fahrplan_kurse": 40,
    "fahrplan_von": "Tägertschi",
    "fahrplan_nach": "Flamatt Dorf",
    "fehlt_in_osm": [],
@@ -45,7 +45,7 @@
    "name": "S44: Solothurn => Thun",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 19,
+   "fahrplan_kurse": 21,
    "fahrplan_von": "Hindelbank",
    "fahrplan_nach": "Toffen",
    "fehlt_in_osm": [],
@@ -61,7 +61,7 @@
    "name": "Bus 100: Bern → Aarberg",
    "osm_haltestellen": 11,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 49,
+   "fahrplan_kurse": 50,
    "fahrplan_von": "Bern, Hauptbahnhof",
    "fahrplan_nach": "Innerberg BE, Weidhaus",
    "fehlt_in_osm": [],
@@ -77,7 +77,7 @@
    "name": "Bus 365: Aarberg → Seedorf BE",
    "osm_haltestellen": 6,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 27,
+   "fahrplan_kurse": 32,
    "fahrplan_von": "Seedorf BE, Aspi",
    "fahrplan_nach": "Seedorf BE, Gemeindeverwaltung",
    "fehlt_in_osm": [],
@@ -93,25 +93,13 @@
    "name": "S8: Jegenstorf → Bern",
    "osm_haltestellen": 9,
    "fahrplan_betreiber": "RBS",
-   "fahrplan_kurse": 87,
+   "fahrplan_kurse": 77,
    "fahrplan_von": "Jegenstorf",
    "fahrplan_nach": "Bern",
-   "fehlt_in_osm": [
-    {
-     "name": "Zollikofen",
-     "nach": "Moosseedorf",
-     "lat": 47.00182522,
-     "lon": 7.46290694,
-     "anteil_kurse": 1.0
-    }
-   ],
-   "nicht_im_fahrplan": [
-    "Zollikofen, Bahnhof"
-   ],
-   "ohne_zuordnung": [
-    "Bern RBS"
-   ],
-   "status": "abweichung"
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 160945,
@@ -137,7 +125,7 @@
    "name": "Bus 38: Mattstetten → Bäriswil BE → Schönbühl RBS",
    "osm_haltestellen": 17,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 57,
+   "fahrplan_kurse": 60,
    "fahrplan_von": "Mattstetten, Dorf",
    "fahrplan_nach": "Schönbühl RBS, Bahnhof",
    "fehlt_in_osm": [],
@@ -155,7 +143,7 @@
    "name": "S6: Schwarzenburg → Bern",
    "osm_haltestellen": 9,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 39,
+   "fahrplan_kurse": 41,
    "fahrplan_von": "Schwarzwasserbrücke",
    "fahrplan_nach": "Bern",
    "fehlt_in_osm": [],
@@ -171,7 +159,7 @@
    "name": "S5: Neuchâtel => Bern",
    "osm_haltestellen": 3,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 21,
+   "fahrplan_kurse": 22,
    "fahrplan_von": "Bern Brünnen Westside",
    "fahrplan_nach": "Bern",
    "fehlt_in_osm": [],
@@ -191,9 +179,11 @@
    "fahrplan_von": "Bern Riedbach",
    "fahrplan_nach": "Bern",
    "fehlt_in_osm": [],
-   "nicht_im_fahrplan": [],
+   "nicht_im_fahrplan": [
+    "Bern Riedbach, Bahnhof"
+   ],
    "ohne_zuordnung": [],
-   "status": "ok"
+   "status": "abweichung"
   },
   {
    "relation": 371365,
@@ -203,15 +193,13 @@
    "name": "S7: Bern → Worb Dorf",
    "osm_haltestellen": 11,
    "fahrplan_betreiber": "RBS",
-   "fahrplan_kurse": 123,
+   "fahrplan_kurse": 133,
    "fahrplan_von": "Bern",
    "fahrplan_nach": "Worb Dorf",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern RBS"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 371366,
@@ -221,15 +209,13 @@
    "name": "S9: Unterzollikofen → Bern",
    "osm_haltestellen": 6,
    "fahrplan_betreiber": "RBS",
-   "fahrplan_kurse": 70,
+   "fahrplan_kurse": 63,
    "fahrplan_von": "Unterzollikofen",
    "fahrplan_nach": "Bern",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern RBS"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 1358500,
@@ -239,31 +225,13 @@
    "name": "Tram 7: Bümpliz → Bahnhof → Ostring",
    "osm_haltestellen": 24,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 234,
+   "fahrplan_kurse": 260,
    "fahrplan_von": "Bern, Bümpliz",
    "fahrplan_nach": "Bern, Ostring",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern Europaplatz, Bahnhof",
-     "nach": "Bern, Bümpliz Unterführung",
-     "lat": 46.94319516,
-     "lon": 7.40619629,
-     "anteil_kurse": 0.97
-    },
-    {
-     "name": "Bern, Kaufmännischer Verband",
-     "nach": "Bern, Loryplatz",
-     "lat": 46.94558084,
-     "lon": 7.42600414,
-     "anteil_kurse": 0.97
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Europaplatz Bahnhof",
-    "Kaufmännischer Verband"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 1358501,
@@ -273,15 +241,13 @@
    "name": "Tram 3: Weissenbühl → Bahnhof",
    "osm_haltestellen": 7,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 202,
+   "fahrplan_kurse": 150,
    "fahrplan_von": "Bern, Weissenbühl (Tram)",
    "fahrplan_nach": "Bern, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (J)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 1358503,
@@ -291,23 +257,13 @@
    "name": "Tram 6: Fischermätteli → Bahnhof → Worb Dorf",
    "osm_haltestellen": 26,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 166,
+   "fahrplan_kurse": 179,
    "fahrplan_von": "Bern, Fischermätteli",
    "fahrplan_nach": "Worb Dorf",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Kaufmännischer Verband",
-     "nach": "Bern, Brunnhof",
-     "lat": 46.94558084,
-     "lon": 7.42600414,
-     "anteil_kurse": 0.5
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Kaufmännischer Verband"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 1358504,
@@ -317,23 +273,13 @@
    "name": "Tram 9: Wankdorf Bahnhof → Bahnhof → Wabern",
    "osm_haltestellen": 20,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 277,
+   "fahrplan_kurse": 293,
    "fahrplan_von": "Bern Wankdorf, Bahnhof",
    "fahrplan_nach": "Wabern, Tram-Endstation",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Bahnhof",
-     "nach": "Bern, Bärenplatz",
-     "lat": 46.94810747,
-     "lon": 7.44020651,
-     "anteil_kurse": 0.95
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (C)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 1358972,
@@ -343,15 +289,13 @@
    "name": "Bus 15: Ostermundigen, Rüti → Bern, Bahnhof",
    "osm_haltestellen": 18,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 173,
+   "fahrplan_kurse": 62,
    "fahrplan_von": "Ostermundigen, Rüti",
    "fahrplan_nach": "Bern, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (I)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 1359101,
@@ -361,7 +305,7 @@
    "name": "Bus 16: Spiegel, Gurten-Gartenstadt → Köniz, Zentrum",
    "osm_haltestellen": 12,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 44,
+   "fahrplan_kurse": 84,
    "fahrplan_von": "Spiegel, Gurten-Gartenstadt",
    "fahrplan_nach": "Köniz, Zentrum",
    "fehlt_in_osm": [],
@@ -377,15 +321,13 @@
    "name": "Bus 17: Bern, Bahnhof → Köniz, Weiermatt",
    "osm_haltestellen": 15,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 217,
+   "fahrplan_kurse": 213,
    "fahrplan_von": "Bern, Bahnhof",
    "fahrplan_nach": "Köniz, Weiermatt",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (M)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 1359172,
@@ -395,7 +337,7 @@
    "name": "Bus 19: Bern, Elfenau → Bahnhof → Spiegel, Blinzern",
    "osm_haltestellen": 29,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 207,
+   "fahrplan_kurse": 187,
    "fahrplan_von": "Bern, Elfenau",
    "fahrplan_nach": "Spiegel, Blinzern",
    "fehlt_in_osm": [],
@@ -411,7 +353,7 @@
    "name": "Bus 26: Bern, Breitenrain → Wylergut",
    "osm_haltestellen": 4,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 42,
+   "fahrplan_kurse": 84,
    "fahrplan_von": "Bern, Breitenrain",
    "fahrplan_nach": "Bern, Wylergut",
    "fehlt_in_osm": [],
@@ -451,19 +393,10 @@
      "lat": 46.94613279,
      "lon": 7.47764829,
      "anteil_kurse": 1.0
-    },
-    {
-     "name": "Bern, Aegertenstrasse",
-     "nach": "Bern, Thunplatz",
-     "lat": 46.94122029,
-     "lon": 7.44789609,
-     "anteil_kurse": 0.63
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Aegertenstrasse"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -549,9 +482,7 @@
     "Wabern, Eichholz",
     "Wabern, Gurtenbahn"
    ],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (M)"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -562,23 +493,13 @@
    "name": "Bus 101: Bern → Hinterkappelen",
    "osm_haltestellen": 14,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 93,
+   "fahrplan_kurse": 104,
    "fahrplan_von": "Bern, Hauptbahnhof",
    "fahrplan_nach": "Hinterkappelen, Schlossmatt",
-   "fehlt_in_osm": [
-    {
-     "name": "Eymatt b. Bern, Camping",
-     "nach": "Bern, Melchiorstrasse",
-     "lat": 46.96187303,
-     "lon": 7.38515775,
-     "anteil_kurse": 0.9
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Eymatt Camping"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 2552314,
@@ -597,7 +518,7 @@
      "nach": "Steinibach, Bahnhof",
      "lat": 46.99197937,
      "lon": 7.45682534,
-     "anteil_kurse": 0.4
+     "anteil_kurse": 0.35
     }
    ],
    "nicht_im_fahrplan": [
@@ -624,7 +545,7 @@
      "nach": "Zollikofen, alte Post",
      "lat": 46.99197937,
      "lon": 7.45682534,
-     "anteil_kurse": 0.4
+     "anteil_kurse": 0.35
     }
    ],
    "nicht_im_fahrplan": [
@@ -658,7 +579,7 @@
    "name": "Bus 104: Bern → Wahlendorf",
    "osm_haltestellen": 26,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 42,
+   "fahrplan_kurse": 44,
    "fahrplan_von": "Bern, Hauptbahnhof",
    "fahrplan_nach": "Wahlendorf, Wendeplatz",
    "fehlt_in_osm": [],
@@ -677,20 +598,10 @@
    "fahrplan_kurse": 25,
    "fahrplan_von": "Zollikofen, Bahnhof",
    "fahrplan_nach": "Bern, Breitenrain",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Markuskirche",
-     "nach": "Bern, Wyler",
-     "lat": 46.96387779,
-     "lon": 7.45773264,
-     "anteil_kurse": 0.84
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Markuskirche"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 3317086,
@@ -716,15 +627,13 @@
    "name": "S7: Worb Dorf → Bern",
    "osm_haltestellen": 11,
    "fahrplan_betreiber": "RBS",
-   "fahrplan_kurse": 122,
+   "fahrplan_kurse": 132,
    "fahrplan_von": "Worb Dorf",
    "fahrplan_nach": "Bern",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern RBS"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4089341,
@@ -734,15 +643,13 @@
    "name": "Tram 3: Bahnhof → Weissenbühl",
    "osm_haltestellen": 7,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 207,
+   "fahrplan_kurse": 213,
    "fahrplan_von": "Bern, Bahnhof",
    "fahrplan_nach": "Bern, Weissenbühl (Tram)",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (J)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4089818,
@@ -752,23 +659,13 @@
    "name": "Tram 6: Worb Dorf → Bahnhof → Fischermätteli",
    "osm_haltestellen": 25,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 162,
+   "fahrplan_kurse": 144,
    "fahrplan_von": "Worb Dorf",
    "fahrplan_nach": "Bern, Fischermätteli",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Bahnhof",
-     "nach": "Bern, Bärenplatz",
-     "lat": 46.94810747,
-     "lon": 7.44020651,
-     "anteil_kurse": 0.98
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (C)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4113571,
@@ -778,15 +675,13 @@
    "name": "Bus 10: Schliern → Bern, Bahnhof",
    "osm_haltestellen": 16,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 269,
+   "fahrplan_kurse": 299,
    "fahrplan_von": "Schliern, Bus-Endstation",
    "fahrplan_nach": "Bern, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (L)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4113619,
@@ -796,32 +691,13 @@
    "name": "Bus 15: Bern, Bahnhof → Ostermundigen, Rüti",
    "osm_haltestellen": 18,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 161,
+   "fahrplan_kurse": 54,
    "fahrplan_von": "Bern, Bahnhof",
    "fahrplan_nach": "Ostermundigen, Rüti",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Zytglogge",
-     "nach": "Bern, Bundesplatz",
-     "lat": 46.94691163,
-     "lon": 7.44791405,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Ostermundigen, Bahnhof",
-     "nach": "Ostermundigen, Waldeck",
-     "lat": 46.95641015,
-     "lon": 7.48270581,
-     "anteil_kurse": 1.0
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (I)",
-    "Ostermundigen Bahnhof",
-    "Zytglogge"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4113620,
@@ -831,15 +707,13 @@
    "name": "Bus 10: Bern, Bahnhof → Schliern",
    "osm_haltestellen": 15,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 269,
+   "fahrplan_kurse": 299,
    "fahrplan_von": "Bern, Bahnhof",
    "fahrplan_nach": "Schliern, Bus-Endstation",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (L)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4119093,
@@ -849,7 +723,7 @@
    "name": "Bus 102: Bern → Säriswil",
    "osm_haltestellen": 22,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 51,
+   "fahrplan_kurse": 66,
    "fahrplan_von": "Bern, Hauptbahnhof",
    "fahrplan_nach": "Säriswil, Wendeplatz",
    "fehlt_in_osm": [],
@@ -884,20 +758,10 @@
    "fahrplan_kurse": 33,
    "fahrplan_von": "Bern, Hauptbahnhof",
    "fahrplan_nach": "Uettligen, Dorf",
-   "fehlt_in_osm": [
-    {
-     "name": "Eymatt b. Bern, Camping",
-     "nach": "Bern, Weyermannshaus",
-     "lat": 46.96187303,
-     "lon": 7.38515775,
-     "anteil_kurse": 0.99
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Eymatt Camping"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4119243,
@@ -907,7 +771,7 @@
    "name": "Bus 40: Allmendingen bei Bern → Ittigen, Kappelisacker",
    "osm_haltestellen": 29,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 60,
+   "fahrplan_kurse": 63,
    "fahrplan_von": "Allmendingen b. B., Käserei",
    "fahrplan_nach": "Ittigen, Kappelisacker",
    "fehlt_in_osm": [],
@@ -923,7 +787,7 @@
    "name": "Tram 7: Ostring → Bahnhof → Bümpliz",
    "osm_haltestellen": 24,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 233,
+   "fahrplan_kurse": 260,
    "fahrplan_von": "Bern, Ostring",
    "fahrplan_nach": "Bern, Bümpliz",
    "fehlt_in_osm": [
@@ -936,9 +800,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (D)"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -965,7 +827,7 @@
    "name": "Bus 16: Köniz, Zentrum → Spiegel, Gurten-Gartenstadt",
    "osm_haltestellen": 8,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 44,
+   "fahrplan_kurse": 84,
    "fahrplan_von": "Köniz, Zentrum",
    "fahrplan_nach": "Spiegel, Gurten-Gartenstadt",
    "fehlt_in_osm": [],
@@ -981,7 +843,7 @@
    "name": "Bus 26: Bern, Wylergut → Breitenrain",
    "osm_haltestellen": 14,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 42,
+   "fahrplan_kurse": 84,
    "fahrplan_von": "Bern, Wylergut",
    "fahrplan_nach": "Bern, Breitenrain",
    "fehlt_in_osm": [],
@@ -997,15 +859,13 @@
    "name": "Bus 17: Köniz, Weiermatt → Bern, Bahnhof",
    "osm_haltestellen": 15,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 217,
+   "fahrplan_kurse": 214,
    "fahrplan_von": "Köniz, Weiermatt",
    "fahrplan_nach": "Bern, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (M)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4152687,
@@ -1015,7 +875,7 @@
    "name": "Bus 29: Niederwangen, Bahnhof → Wabern, Lindenweg",
    "osm_haltestellen": 28,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 102,
+   "fahrplan_kurse": 117,
    "fahrplan_von": "Niederwangen, Bahnhof",
    "fahrplan_nach": "Wabern, Lindenweg",
    "fehlt_in_osm": [
@@ -1031,14 +891,14 @@
      "nach": "Liebefeld, Neuhausplatz",
      "lat": 46.93119152,
      "lon": 7.41603284,
-     "anteil_kurse": 0.93
+     "anteil_kurse": 0.94
     },
     {
      "name": "Liebefeld, Sportweg",
      "nach": "Liebefeld, Thomasweg",
      "lat": 46.93297659,
      "lon": 7.41724557,
-     "anteil_kurse": 0.93
+     "anteil_kurse": 0.94
     }
    ],
    "nicht_im_fahrplan": [],
@@ -1056,28 +916,10 @@
    "fahrplan_kurse": 33,
    "fahrplan_von": "Niederwangen, Bahnhof",
    "fahrplan_nach": "Bern, Brunnadernstrasse",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern Bümpliz Süd, Bahnhof",
-     "nach": "Bern, Weidmatt",
-     "lat": 46.93754023,
-     "lon": 7.39503922,
-     "anteil_kurse": 0.7
-    },
-    {
-     "name": "Bern Europaplatz, Bahnhof",
-     "nach": "Bern, Bodenweid",
-     "lat": 46.94319516,
-     "lon": 7.40619629,
-     "anteil_kurse": 0.93
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bümpliz Süd Bahnhof",
-    "Europaplatz Bahnhof"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4152785,
@@ -1108,39 +950,32 @@
    "fahrplan_nach": "Niederwangen, Bahnhof",
    "fehlt_in_osm": [
     {
-     "name": "Bern, Aegertenstrasse",
-     "nach": "Bern, Thunplatz",
-     "lat": 46.94122029,
-     "lon": 7.44789609,
-     "anteil_kurse": 0.88
-    },
-    {
      "name": "Bern, Huberstrasse",
      "nach": "Bern, Fischermätteli",
      "lat": 46.9421096,
      "lon": 7.41606878,
-     "anteil_kurse": 0.81
+     "anteil_kurse": 0.55
     },
     {
      "name": "Bern Europaplatz, Bahnhof",
      "nach": "Bern, Steigerhubel",
      "lat": 46.94319516,
      "lon": 7.40619629,
-     "anteil_kurse": 0.93
+     "anteil_kurse": 0.95
     },
     {
      "name": "Bern Bümpliz Süd, Bahnhof",
      "nach": "Bern, Bodenweid",
      "lat": 46.93754023,
      "lon": 7.39503922,
-     "anteil_kurse": 0.7
+     "anteil_kurse": 0.8
     },
     {
      "name": "Bern, Hallmattstrasse",
      "nach": "Bern, Chueweid",
      "lat": 46.93213007,
      "lon": 7.38619081,
-     "anteil_kurse": 0.7
+     "anteil_kurse": 0.8
     }
    ],
    "nicht_im_fahrplan": [
@@ -1148,9 +983,7 @@
     "Niederwangen, Meriedweg",
     "Niederwangen, Moos"
    ],
-   "ohne_zuordnung": [
-    "Aegertenstrasse"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -1161,7 +994,7 @@
    "name": "Bus 29: Wabern, Lindenweg → Niederwangen, Bahnhof",
    "osm_haltestellen": 23,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 100,
+   "fahrplan_kurse": 108,
    "fahrplan_von": "Wabern, Lindenweg",
    "fahrplan_nach": "Niederwangen, Bahnhof",
    "fehlt_in_osm": [
@@ -1170,21 +1003,21 @@
      "nach": "Liebefeld, Hessstrasse",
      "lat": 46.93297659,
      "lon": 7.41724557,
-     "anteil_kurse": 0.93
+     "anteil_kurse": 0.94
     },
     {
      "name": "Liebefeld, Thomasweg",
      "nach": "Liebefeld, Sportweg",
      "lat": 46.93119152,
      "lon": 7.41603284,
-     "anteil_kurse": 0.93
+     "anteil_kurse": 0.94
     },
     {
      "name": "Liebefeld, Neuhausplatz",
      "nach": "Liebefeld, Thomasweg",
      "lat": 46.92936958,
      "lon": 7.41644607,
-     "anteil_kurse": 0.93
+     "anteil_kurse": 0.94
     },
     {
      "name": "Köniz, Mösliweg",
@@ -1213,7 +1046,7 @@
    "name": "Bus 27: Niederwangen, Bahnhof → Bern, Weyermannshaus Bad",
    "osm_haltestellen": 17,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 91,
+   "fahrplan_kurse": 85,
    "fahrplan_von": "Niederwangen, Bahnhof",
    "fahrplan_nach": "Bern, Weyermannshaus Bad",
    "fehlt_in_osm": [
@@ -1222,20 +1055,6 @@
      "nach": "Bern, Hohliebi",
      "lat": 46.93213007,
      "lon": 7.38619081,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Bern, Bachmätteli",
-     "nach": "Bern Bümpliz Süd, Bahnhof",
-     "lat": 46.93966243,
-     "lon": 7.38978407,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Bern Bümpliz Nord, Bahnhof",
-     "nach": "Bern, Bümpliz Schloss",
-     "lat": 46.94567897,
-     "lon": 7.39065544,
      "anteil_kurse": 1.0
     },
     {
@@ -1253,12 +1072,8 @@
      "anteil_kurse": 1.0
     }
    ],
-   "nicht_im_fahrplan": [
-    "Bern Bümpliz Nord"
-   ],
-   "ohne_zuordnung": [
-    "Bachmätteli"
-   ],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -1269,7 +1084,7 @@
    "name": "Bus 27: Bern, Weyermannshaus Bad → Niederwangen, Bahnhof",
    "osm_haltestellen": 16,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 90,
+   "fahrplan_kurse": 106,
    "fahrplan_von": "Bern, Weyermannshaus Bad",
    "fahrplan_nach": "Niederwangen, Bahnhof",
    "fehlt_in_osm": [
@@ -1314,17 +1129,10 @@
    "name": "Bus 32: Riedbach, Bahnhof → Bümpliz, Bachmätteli",
    "osm_haltestellen": 10,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 70,
+   "fahrplan_kurse": 73,
    "fahrplan_von": "Bern Riedbach, Bahnhof",
    "fahrplan_nach": "Bern, Bachmätteli",
    "fehlt_in_osm": [
-    {
-     "name": "Bern, Oberbottigen Flühli",
-     "nach": "Bern Riedbach, Bahnhof",
-     "lat": 46.93746049,
-     "lon": 7.3402869,
-     "anteil_kurse": 1.0
-    },
     {
      "name": "Bern, Statthalterstrasse",
      "nach": "Bern, Bümpliz",
@@ -1334,9 +1142,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Flühli"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -1347,7 +1153,7 @@
    "name": "Bus 32: Bümpliz, Bachmätteli → Riedbach, Bahnhof",
    "osm_haltestellen": 10,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 70,
+   "fahrplan_kurse": 73,
    "fahrplan_von": "Bern, Bachmätteli",
    "fahrplan_nach": "Bern Riedbach, Bahnhof",
    "fehlt_in_osm": [
@@ -1371,7 +1177,7 @@
    "name": "Bus 21: Bern, Bahnhof → Bremgarten BE, Stuckishaus",
    "osm_haltestellen": 23,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 217,
+   "fahrplan_kurse": 224,
    "fahrplan_von": "Bern, Bahnhof",
    "fahrplan_nach": "Bremgarten BE, Stuckishaus",
    "fehlt_in_osm": [
@@ -1384,9 +1190,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (H)"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -1397,17 +1201,10 @@
    "name": "Bus 21: Bremgarten BE, Stuckishaus → Bern, Bahnhof",
    "osm_haltestellen": 22,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 228,
+   "fahrplan_kurse": 235,
    "fahrplan_von": "Bremgarten BE, Stuckishaus",
    "fahrplan_nach": "Bern, Bahnhof",
    "fehlt_in_osm": [
-    {
-     "name": "Bremgarten BE, Zentrum",
-     "nach": "Bremgarten BE, Kunoweg",
-     "lat": 46.97567183,
-     "lon": 7.43675698,
-     "anteil_kurse": 1.0
-    },
     {
      "name": "Bern, Henkerbrünnli",
      "nach": "Bern, Bierhübeli",
@@ -1417,10 +1214,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (H)",
-    "Bremgarten Zentrum"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -1431,38 +1225,13 @@
    "name": "Bus 40: Ittigen, Kappelisacker → Allmendingen bei Bern",
    "osm_haltestellen": 29,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 29,
+   "fahrplan_kurse": 56,
    "fahrplan_von": "Ittigen, Kappelisacker",
    "fahrplan_nach": "Allmendingen b. B., Käserei",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Guisanplatz Expo",
-     "nach": "Bern, Wankdorf Center",
-     "lat": 46.95874007,
-     "lon": 7.46447899,
-     "anteil_kurse": 0.86
-    },
-    {
-     "name": "Gümligen, Sonnenfeld",
-     "nach": "Muri b. Bern, Gümligenfeld",
-     "lat": 46.92779296,
-     "lon": 7.50984391,
-     "anteil_kurse": 0.37
-    },
-    {
-     "name": "Allmendingen b. B., Garten-C.",
-     "nach": "Gümligen, Sonnenfeld",
-     "lat": 46.92032029,
-     "lon": 7.51355395,
-     "anteil_kurse": 0.52
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Garten-Center",
-    "Guisanplatz Expo"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4175808,
@@ -1490,7 +1259,7 @@
    "name": "Bus 43: Ittigen, Bahnhof → Kappelisacker",
    "osm_haltestellen": 15,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 51,
+   "fahrplan_kurse": 52,
    "fahrplan_von": "Ittigen, Bahnhof",
    "fahrplan_nach": "Ittigen, Kappelisacker",
    "fehlt_in_osm": [],
@@ -1506,7 +1275,7 @@
    "name": "Bus 46: Bolligen, Bahnhof → Habstetten, Rössli",
    "osm_haltestellen": 13,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 75,
+   "fahrplan_kurse": 78,
    "fahrplan_von": "Bolligen, Bahnhof",
    "fahrplan_nach": "Habstetten, Rössli",
    "fehlt_in_osm": [],
@@ -1538,31 +1307,13 @@
    "name": "Bus 44: Bolligen, Bahnhof → Gümligen, Sonnenfeld",
    "osm_haltestellen": 32,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 33,
+   "fahrplan_kurse": 2,
    "fahrplan_von": "Bolligen, Bahnhof",
    "fahrplan_nach": "Gümligen, Sonnenfeld",
-   "fehlt_in_osm": [
-    {
-     "name": "Ostermundigen, Bahnhof",
-     "nach": "Ostermundigen, Waldeck",
-     "lat": 46.95641015,
-     "lon": 7.48270581,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Gümligen, Bahnhof (Bus)",
-     "nach": "Gümligen, Melchenbühl (Bus)",
-     "lat": 46.93371269,
-     "lon": 7.50505589,
-     "anteil_kurse": 0.85
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Gümligen Bahnhof",
-    "Ostermundigen Bahnhof"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4177728,
@@ -1572,23 +1323,13 @@
    "name": "Bus 44: Gümligen, Sonnenfeld → Bolligen, Bahnhof",
    "osm_haltestellen": 29,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 33,
+   "fahrplan_kurse": 2,
    "fahrplan_von": "Gümligen, Sonnenfeld",
    "fahrplan_nach": "Bolligen, Bahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Gümligen, Melchenbühl (Bus)",
-     "nach": "Gümligen, Bahnhof (Bus)",
-     "lat": 46.93523392,
-     "lon": 7.49835446,
-     "anteil_kurse": 0.85
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Melchenbühl"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4177735,
@@ -1598,15 +1339,13 @@
    "name": "Bus 44: Bolligen → Ostermundigen",
    "osm_haltestellen": 12,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 33,
+   "fahrplan_kurse": 62,
    "fahrplan_von": "Bolligen, Bahnhof",
-   "fahrplan_nach": "Gümligen, Sonnenfeld",
+   "fahrplan_nach": "Gümligen, Bahnhof (Bus)",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Ostermundigen Bahnhof"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4178266,
@@ -1672,7 +1411,7 @@
    "name": "Bus 331: Belp, Bahnhof → Riedli",
    "osm_haltestellen": 8,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 14,
+   "fahrplan_kurse": 19,
    "fahrplan_von": "Belp, Bahnhof",
    "fahrplan_nach": "Belp, Riedli",
    "fehlt_in_osm": [],
@@ -1688,7 +1427,7 @@
    "name": "Bus 331: Belp, Riedli → Bahnhof",
    "osm_haltestellen": 8,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 14,
+   "fahrplan_kurse": 22,
    "fahrplan_von": "Belp, Riedli",
    "fahrplan_nach": "Belp, Bahnhof",
    "fehlt_in_osm": [],
@@ -1725,10 +1464,8 @@
    "fahrplan_nach": "Schliern, Bus-Endstation",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (I)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4235650,
@@ -1754,7 +1491,7 @@
    "name": "Bus 340: Niedermuhlern → Kühlewil → Wabern",
    "osm_haltestellen": 30,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 38,
+   "fahrplan_kurse": 40,
    "fahrplan_von": "Niedermuhlern, Baumgärtli",
    "fahrplan_nach": "Wabern, Tram-Endstation",
    "fehlt_in_osm": [],
@@ -1770,23 +1507,13 @@
    "name": "Bus 44: Bolligen → Gümligen",
    "osm_haltestellen": 30,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 33,
+   "fahrplan_kurse": 62,
    "fahrplan_von": "Bolligen, Bahnhof",
-   "fahrplan_nach": "Gümligen, Sonnenfeld",
-   "fehlt_in_osm": [
-    {
-     "name": "Ostermundigen, Bahnhof",
-     "nach": "Ostermundigen, Waldeck",
-     "lat": 46.95641015,
-     "lon": 7.48270581,
-     "anteil_kurse": 1.0
-    }
-   ],
+   "fahrplan_nach": "Gümligen, Bahnhof (Bus)",
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Ostermundigen Bahnhof"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4279967,
@@ -1796,14 +1523,27 @@
    "name": "Bus 44: Ostermundigen → Bolligen",
    "osm_haltestellen": 9,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 33,
-   "fahrplan_von": "Gümligen, Sonnenfeld",
+   "fahrplan_kurse": 62,
+   "fahrplan_von": "Gümligen, Bahnhof (Bus)",
    "fahrplan_nach": "Bolligen, Bahnhof",
-   "fehlt_in_osm": [],
-   "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Ostermundigen Bahnhof"
+   "fehlt_in_osm": [
+    {
+     "name": "Ostermundigen, Waldeck",
+     "nach": "Ostermundigen, Bahnhof",
+     "lat": 46.95433767,
+     "lon": 7.47754948,
+     "anteil_kurse": 0.93
+    },
+    {
+     "name": "Bern, Zent",
+     "nach": "Ostermundigen, Waldeck",
+     "lat": 46.95750155,
+     "lon": 7.47533962,
+     "anteil_kurse": 0.93
+    }
    ],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -1814,23 +1554,13 @@
    "name": "Bus 44: Gümligen → Bolligen",
    "osm_haltestellen": 27,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 33,
-   "fahrplan_von": "Gümligen, Sonnenfeld",
+   "fahrplan_kurse": 62,
+   "fahrplan_von": "Gümligen, Bahnhof (Bus)",
    "fahrplan_nach": "Bolligen, Bahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Gümligen, Melchenbühl (Bus)",
-     "nach": "Gümligen, Bahnhof (Bus)",
-     "lat": 46.93523392,
-     "lon": 7.49835446,
-     "anteil_kurse": 0.85
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Melchenbühl"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4280033,
@@ -1840,31 +1570,13 @@
    "name": "Bus 40: Ittigen, Kappelisacker → Gümligen, Sonnenfeld",
    "osm_haltestellen": 31,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 28,
+   "fahrplan_kurse": 56,
    "fahrplan_von": "Ittigen, Kappelisacker",
    "fahrplan_nach": "Gümligen, Sonnenfeld",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Guisanplatz Expo",
-     "nach": "Bern, Wankdorf Center",
-     "lat": 46.95874007,
-     "lon": 7.46447899,
-     "anteil_kurse": 0.86
-    },
-    {
-     "name": "Gümligen, Bahnhof (Bus)",
-     "nach": "Gümligen, Moosstrasse",
-     "lat": 46.93371269,
-     "lon": 7.50505589,
-     "anteil_kurse": 0.21
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Guisanplatz Expo",
-    "Gümligen Bahnhof"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4280034,
@@ -1874,23 +1586,13 @@
    "name": "Bus 40: Gümligen, Sonnenfeld → Ittigen, Kappelisacker",
    "osm_haltestellen": 31,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 23,
+   "fahrplan_kurse": 51,
    "fahrplan_von": "Gümligen, Sonnenfeld",
    "fahrplan_nach": "Ittigen, Kappelisacker",
-   "fehlt_in_osm": [
-    {
-     "name": "Gümligen, Bahnhof (Bus)",
-     "nach": "Gümligen, Tannacker",
-     "lat": 46.93371269,
-     "lon": 7.50505589,
-     "anteil_kurse": 0.21
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Gümligen Bahnhof"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 4284806,
@@ -1900,22 +1602,21 @@
    "name": "Bus 38: Schönbühl RBS → Mattstetten",
    "osm_haltestellen": 13,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 66,
+   "fahrplan_kurse": 2,
    "fahrplan_von": "Schönbühl RBS, Bahnhof",
    "fahrplan_nach": "Mattstetten, Dorf",
    "fehlt_in_osm": [
     {
-     "name": "Bäriswil BE, Mätteli",
-     "nach": "Schönbühl, Hohrain",
-     "lat": 47.0199927,
-     "lon": 7.52398339,
-     "anteil_kurse": 0.93
+     "name": "Bäriswil BE, Brunnen",
+     "nach": "Bäriswil BE, Mätteli",
+     "lat": 47.01892707,
+     "lon": 7.52767547,
+     "anteil_kurse": 0.51
     }
    ],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [
-    "Mattstetten",
-    "Mätteli"
+    "Mattstetten"
    ],
    "status": "abweichung"
   },
@@ -1927,7 +1628,7 @@
    "name": "Bus 38: Mattstetten → Schönbühl RBS",
    "osm_haltestellen": 11,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 57,
+   "fahrplan_kurse": 60,
    "fahrplan_von": "Mattstetten, Dorf",
    "fahrplan_nach": "Schönbühl RBS, Bahnhof",
    "fehlt_in_osm": [
@@ -1943,7 +1644,7 @@
      "nach": "Bäriswil BE, Mätteli",
      "lat": 47.01892707,
      "lon": 7.52767547,
-     "anteil_kurse": 0.52
+     "anteil_kurse": 0.51
     },
     {
      "name": "Bäriswil BE, Mätteli",
@@ -2020,9 +1721,7 @@
     "Bern, Sulgenau",
     "Bern, Wander"
    ],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (L)"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -2049,7 +1748,7 @@
    "name": "Bus 791: Worb Dorf → Walkringen",
    "osm_haltestellen": 27,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 19,
+   "fahrplan_kurse": 20,
    "fahrplan_von": "Worb Dorf, Bahnhof",
    "fahrplan_nach": "Walkringen, Bahnhof",
    "fehlt_in_osm": [],
@@ -2081,23 +1780,13 @@
    "name": "Tram 9: Wabern → Bahnhof → Wankdorf Bahnhof",
    "osm_haltestellen": 22,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 276,
+   "fahrplan_kurse": 291,
    "fahrplan_von": "Wabern, Tram-Endstation",
    "fahrplan_nach": "Bern Wankdorf, Bahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Zytglogge",
-     "nach": "Bern, Bärenplatz",
-     "lat": 46.94691163,
-     "lon": 7.44791405,
-     "anteil_kurse": 0.95
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Zytglogge"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 5625356,
@@ -2107,15 +1796,13 @@
    "name": "S8: Bern → Jegenstorf",
    "osm_haltestellen": 9,
    "fahrplan_betreiber": "RBS",
-   "fahrplan_kurse": 106,
+   "fahrplan_kurse": 101,
    "fahrplan_von": "Bern",
    "fahrplan_nach": "Jegenstorf",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern RBS"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 5625481,
@@ -2125,15 +1812,45 @@
    "name": "S9: Bern → Unterzollikofen",
    "osm_haltestellen": 6,
    "fahrplan_betreiber": "RBS",
-   "fahrplan_kurse": 68,
+   "fahrplan_kurse": 61,
    "fahrplan_von": "Bern",
    "fahrplan_nach": "Unterzollikofen",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern RBS"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
+  },
+  {
+   "relation": 5625493,
+   "linie": "RE5",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "RE5: Bern → Fraubrunnen → Solothurn",
+   "osm_haltestellen": 2,
+   "fahrplan_betreiber": "RBS",
+   "fahrplan_kurse": 63,
+   "fahrplan_von": "Bern",
+   "fahrplan_nach": "Jegenstorf",
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "ok"
+  },
+  {
+   "relation": 5625494,
+   "linie": "RE5",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "RE5: Solothurn → Fraubrunnen → Bern",
+   "osm_haltestellen": 2,
+   "fahrplan_betreiber": "RBS",
+   "fahrplan_kurse": 64,
+   "fahrplan_von": "Jegenstorf",
+   "fahrplan_nach": "Bern",
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 5660973,
@@ -2159,7 +1876,7 @@
    "name": "S3: Belp => Biel/Bienne",
    "osm_haltestellen": 12,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 47,
+   "fahrplan_kurse": 48,
    "fahrplan_von": "Belp",
    "fahrplan_nach": "Schüpfen",
    "fehlt_in_osm": [],
@@ -2175,7 +1892,7 @@
    "name": "S6: Bern → Schwarzenburg",
    "osm_haltestellen": 9,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 43,
+   "fahrplan_kurse": 44,
    "fahrplan_von": "Bern",
    "fahrplan_nach": "Schwarzwasserbrücke",
    "fehlt_in_osm": [],
@@ -2207,7 +1924,7 @@
    "name": "S5: Avenches => Bern",
    "osm_haltestellen": 3,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 21,
+   "fahrplan_kurse": 22,
    "fahrplan_von": "Bern Brünnen Westside",
    "fahrplan_nach": "Bern",
    "fehlt_in_osm": [],
@@ -2239,7 +1956,7 @@
    "name": "S44: Thun => Solothurn",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 19,
+   "fahrplan_kurse": 20,
    "fahrplan_von": "Toffen",
    "fahrplan_nach": "Hindelbank",
    "fehlt_in_osm": [],
@@ -2255,7 +1972,7 @@
    "name": "S44: Thun => Sumiswald-Grünen",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 19,
+   "fahrplan_kurse": 20,
    "fahrplan_von": "Toffen",
    "fahrplan_nach": "Hindelbank",
    "fehlt_in_osm": [],
@@ -2271,7 +1988,7 @@
    "name": "S44: Sumiswald-Grünen => Thun",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 19,
+   "fahrplan_kurse": 21,
    "fahrplan_von": "Hindelbank",
    "fahrplan_nach": "Toffen",
    "fehlt_in_osm": [],
@@ -2287,7 +2004,7 @@
    "name": "S4: Thun => Langnau i.E.",
    "osm_haltestellen": 7,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 28,
+   "fahrplan_kurse": 26,
    "fahrplan_von": "Toffen",
    "fahrplan_nach": "Hindelbank",
    "fehlt_in_osm": [],
@@ -2303,7 +2020,7 @@
    "name": "S4: Langnau i.E. => Thun",
    "osm_haltestellen": 7,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 23,
+   "fahrplan_kurse": 24,
    "fahrplan_von": "Hindelbank",
    "fahrplan_nach": "Toffen",
    "fehlt_in_osm": [],
@@ -2415,7 +2132,7 @@
    "name": "Bus 631: Köniz → Riggisberg",
    "osm_haltestellen": 21,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 36,
+   "fahrplan_kurse": 37,
    "fahrplan_von": "Köniz, Bahnhof",
    "fahrplan_nach": "Niedermuhlern, Baumgärtli",
    "fehlt_in_osm": [],
@@ -2431,7 +2148,7 @@
    "name": "Bus 451: Hindelbank => Bolligen",
    "osm_haltestellen": 19,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 17,
+   "fahrplan_kurse": 22,
    "fahrplan_von": "Hindelbank, Bahnhof",
    "fahrplan_nach": "Bolligen, Bahnhof",
    "fehlt_in_osm": [],
@@ -2447,7 +2164,7 @@
    "name": "Bus 451: Bolligen => Hindelbank",
    "osm_haltestellen": 20,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 20,
+   "fahrplan_kurse": 29,
    "fahrplan_von": "Bolligen, Bahnhof",
    "fahrplan_nach": "Hindelbank, Bahnhof",
    "fehlt_in_osm": [],
@@ -2463,7 +2180,7 @@
    "name": "Bus 781: Boll-Utzigen → Utzigen",
    "osm_haltestellen": 12,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 58,
+   "fahrplan_kurse": 63,
    "fahrplan_von": "Boll-Utzigen, Bahnhof",
    "fahrplan_nach": "Utzigen, Wohn- und Pflegeheim",
    "fehlt_in_osm": [],
@@ -2479,7 +2196,7 @@
    "name": "Bus 781: Utzigen → Boll-Utzigen",
    "osm_haltestellen": 12,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 58,
+   "fahrplan_kurse": 63,
    "fahrplan_von": "Utzigen, Wohn- und Pflegeheim",
    "fahrplan_nach": "Boll-Utzigen, Bahnhof",
    "fehlt_in_osm": [],
@@ -2495,7 +2212,7 @@
    "name": "Bus 782: Boll-Utzigen → Boll → Boll-Utzigen",
    "osm_haltestellen": 16,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 57,
+   "fahrplan_kurse": 61,
    "fahrplan_von": "Boll-Utzigen, Bahnhof",
    "fahrplan_nach": "Boll-Utzigen, Bahnhof",
    "fehlt_in_osm": [],
@@ -2527,7 +2244,7 @@
    "name": "Bus 792: Biglen → Worb Dorf",
    "osm_haltestellen": 13,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 26,
+   "fahrplan_kurse": 27,
    "fahrplan_von": "Enggistein, Metzgerhüsi",
    "fahrplan_nach": "Worb Dorf, Bahnhof",
    "fehlt_in_osm": [],
@@ -2543,7 +2260,7 @@
    "name": "Bus 791: Walkringen → Worb Dorf",
    "osm_haltestellen": 27,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 34,
+   "fahrplan_kurse": 35,
    "fahrplan_von": "Walkringen, Bahnhof",
    "fahrplan_nach": "Worb Dorf, Bahnhof",
    "fehlt_in_osm": [],
@@ -2559,23 +2276,13 @@
    "name": "Bus 793: Worb Dorf → Schlosswil → Grosshöchstetten",
    "osm_haltestellen": 21,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 32,
+   "fahrplan_kurse": 34,
    "fahrplan_von": "Worb Dorf, Bahnhof",
    "fahrplan_nach": "Schlosswil, Ried",
-   "fehlt_in_osm": [
-    {
-     "name": "Schlosswil, Abzw. Lochi",
-     "nach": "Richigen, Dorf",
-     "lat": 46.91780463,
-     "lon": 7.6024153,
-     "anteil_kurse": 0.84
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Abzweigung Lochi"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 6434812,
@@ -2585,7 +2292,7 @@
    "name": "Bus 793: Grosshöchstetten → Schlosswil → Worb Dorf",
    "osm_haltestellen": 21,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 22,
+   "fahrplan_kurse": 23,
    "fahrplan_von": "Schlosswil, Ried",
    "fahrplan_nach": "Worb Dorf, Bahnhof",
    "fehlt_in_osm": [],
@@ -2601,7 +2308,7 @@
    "name": "Bus 105: Bern → Lyss",
    "osm_haltestellen": 32,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 7,
+   "fahrplan_kurse": 14,
    "fahrplan_von": "Bern, Hauptbahnhof",
    "fahrplan_nach": "Wiler bei Seedorf, Dorf",
    "fehlt_in_osm": [
@@ -2611,19 +2318,10 @@
      "lat": 46.97876703,
      "lon": 7.41785642,
      "anteil_kurse": 0.49
-    },
-    {
-     "name": "Saurenhorn, Abzw.",
-     "nach": "Winterswil, Abzw.",
-     "lat": 47.02639823,
-     "lon": 7.33900231,
-     "anteil_kurse": 1.0
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Saurenhorn, Abzweigung"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -2634,23 +2332,13 @@
    "name": "Bus 101: Bern → Kappelenring",
    "osm_haltestellen": 13,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 92,
+   "fahrplan_kurse": 103,
    "fahrplan_von": "Bern, Hauptbahnhof",
    "fahrplan_nach": "Kappelenring, West",
-   "fehlt_in_osm": [
-    {
-     "name": "Eymatt b. Bern, Camping",
-     "nach": "Bern, Melchiorstrasse",
-     "lat": 46.96187303,
-     "lon": 7.38515775,
-     "anteil_kurse": 0.9
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Eymatt Camping"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 6636955,
@@ -2660,23 +2348,13 @@
    "name": "Bus 101: Hinterkappelen → Bern",
    "osm_haltestellen": 14,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 93,
+   "fahrplan_kurse": 104,
    "fahrplan_von": "Hinterkappelen, Schlossmatt",
    "fahrplan_nach": "Bern, Hauptbahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Eymatt b. Bern, Camping",
-     "nach": "Hinterkappelen, Bernstrasse",
-     "lat": 46.96187303,
-     "lon": 7.38515775,
-     "anteil_kurse": 0.9
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Eymatt Camping"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 6636956,
@@ -2686,23 +2364,13 @@
    "name": "Bus 101: Kappelenring → Bern",
    "osm_haltestellen": 14,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 91,
+   "fahrplan_kurse": 102,
    "fahrplan_von": "Kappelenring, West",
    "fahrplan_nach": "Bern, Hauptbahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Eymatt b. Bern, Camping",
-     "nach": "Hinterkappelen, Bernstrasse",
-     "lat": 46.96187303,
-     "lon": 7.38515775,
-     "anteil_kurse": 0.9
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Eymatt Camping"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 7070322,
@@ -2728,7 +2396,7 @@
    "name": "Bus 103: Bern, Hauptbahnhof → Neufeld P+R",
    "osm_haltestellen": 11,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 22,
+   "fahrplan_kurse": 45,
    "fahrplan_von": "Bern, Hauptbahnhof",
    "fahrplan_nach": "Bern, Neufeld P+R",
    "fehlt_in_osm": [],
@@ -2744,7 +2412,7 @@
    "name": "Bus 898: Büren an der Aare → Schnottwil → Münchenbuchsee",
    "osm_haltestellen": 12,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 39,
+   "fahrplan_kurse": 41,
    "fahrplan_von": "Lätti, Hauptstrasse",
    "fahrplan_nach": "Münchenbuchsee, Bahnhof",
    "fehlt_in_osm": [],
@@ -2760,7 +2428,7 @@
    "name": "Bus 898: Münchenbuchsee → Schnottwil → Büren an der Aare",
    "osm_haltestellen": 10,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 39,
+   "fahrplan_kurse": 40,
    "fahrplan_von": "Münchenbuchsee, Bahnhof",
    "fahrplan_nach": "Lätti, Hauptstrasse",
    "fehlt_in_osm": [],
@@ -2808,7 +2476,7 @@
    "name": "Tram 8: Saali → Bahnhof → Brünnen Westside Bahnhof",
    "osm_haltestellen": 26,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 233,
+   "fahrplan_kurse": 260,
    "fahrplan_von": "Bern, Saali",
    "fahrplan_nach": "Bern Brünnen Westside, Bahnhof",
    "fehlt_in_osm": [
@@ -2818,21 +2486,10 @@
      "lat": 46.94818106,
      "lon": 7.44336858,
      "anteil_kurse": 0.93
-    },
-    {
-     "name": "Bern, Bahnhof",
-     "nach": "Bern, Bärenplatz",
-     "lat": 46.94810747,
-     "lon": 7.44020651,
-     "anteil_kurse": 0.95
     }
    ],
-   "nicht_im_fahrplan": [
-    "Bern Brünnen Westside"
-   ],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (C)"
-   ],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -2843,39 +2500,20 @@
    "name": "Tram 8: Brünnen Westside Bahnhof → Bahnhof → Saali",
    "osm_haltestellen": 27,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 234,
+   "fahrplan_kurse": 262,
    "fahrplan_von": "Bern Brünnen Westside, Bahnhof",
    "fahrplan_nach": "Bern, Saali",
    "fehlt_in_osm": [
-    {
-     "name": "Bern Europaplatz, Bahnhof",
-     "nach": "Bern, Bümpliz Unterführung",
-     "lat": 46.94319516,
-     "lon": 7.40619629,
-     "anteil_kurse": 0.96
-    },
-    {
-     "name": "Bern, Kaufmännischer Verband",
-     "nach": "Bern, Loryplatz",
-     "lat": 46.94558084,
-     "lon": 7.42600414,
-     "anteil_kurse": 0.96
-    },
     {
      "name": "Bern, Hirschengraben",
      "nach": "Bern, Kocherpark",
      "lat": 46.94642715,
      "lon": 7.43752055,
-     "anteil_kurse": 0.94
+     "anteil_kurse": 0.95
     }
    ],
-   "nicht_im_fahrplan": [
-    "Bern Brünnen Westside"
-   ],
-   "ohne_zuordnung": [
-    "Europaplatz Bahnhof",
-    "Kaufmännischer Verband"
-   ],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -2886,14 +2524,16 @@
    "name": "Bus 19: Spiegel, Blinzern → Gurten-Gartenstadt → Bahnhof → Bern, Elfenau",
    "osm_haltestellen": 40,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 80,
+   "fahrplan_kurse": 176,
    "fahrplan_von": "Spiegel, Blinzern",
    "fahrplan_nach": "Bern, Elfenau",
    "fehlt_in_osm": [],
-   "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (M)"
+   "nicht_im_fahrplan": [
+    "Spiegel, Gartenstrasse",
+    "Spiegel, Gurten-Gartenstadt",
+    "Spiegel, Jurablick"
    ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -2904,7 +2544,7 @@
    "name": "Bus 19: Spiegel, Blinzern → Bahnhof → Bern, Elfenau",
    "osm_haltestellen": 22,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 126,
+   "fahrplan_kurse": 176,
    "fahrplan_von": "Spiegel, Blinzern",
    "fahrplan_nach": "Bern, Elfenau",
    "fehlt_in_osm": [
@@ -2952,9 +2592,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (M)"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -2965,7 +2603,7 @@
    "name": "Bus 22: Wabern, Kleinwabern → Bern, Brünnen Westside Bahnhof",
    "osm_haltestellen": 23,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 29,
+   "fahrplan_kurse": 56,
    "fahrplan_von": "Wabern, Kleinwabern",
    "fahrplan_nach": "Bern Brünnen Westside, Bahnhof",
    "fehlt_in_osm": [
@@ -2981,7 +2619,7 @@
      "nach": "Köniz, Mösliweg",
      "lat": 46.92000124,
      "lon": 7.40308812,
-     "anteil_kurse": 0.97
+     "anteil_kurse": 0.98
     }
    ],
    "nicht_im_fahrplan": [],
@@ -3092,9 +2730,7 @@
     "Steinibach",
     "Unterzollikofen"
    ],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (G)"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -3120,9 +2756,7 @@
    "nicht_im_fahrplan": [
     "Unterzollikofen"
    ],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (G)"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -3179,25 +2813,13 @@
    "name": "S8: Bätterkinden → Bern",
    "osm_haltestellen": 9,
    "fahrplan_betreiber": "RBS",
-   "fahrplan_kurse": 87,
+   "fahrplan_kurse": 77,
    "fahrplan_von": "Jegenstorf",
    "fahrplan_nach": "Bern",
-   "fehlt_in_osm": [
-    {
-     "name": "Zollikofen",
-     "nach": "Moosseedorf",
-     "lat": 47.00182522,
-     "lon": 7.46290694,
-     "anteil_kurse": 1.0
-    }
-   ],
-   "nicht_im_fahrplan": [
-    "Zollikofen, Bahnhof"
-   ],
-   "ohne_zuordnung": [
-    "Bern RBS"
-   ],
-   "status": "abweichung"
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 9441940,
@@ -3207,15 +2829,13 @@
    "name": "S8: Bern → Bätterkinden",
    "osm_haltestellen": 9,
    "fahrplan_betreiber": "RBS",
-   "fahrplan_kurse": 106,
+   "fahrplan_kurse": 101,
    "fahrplan_von": "Bern",
    "fahrplan_nach": "Jegenstorf",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern RBS"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 9442534,
@@ -3225,31 +2845,13 @@
    "name": "Bus 40: Ittigen, Kappelisacker → Gümligen, Sonnenfeld → Allmendingen bei Bern",
    "osm_haltestellen": 30,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 29,
+   "fahrplan_kurse": 5,
    "fahrplan_von": "Ittigen, Kappelisacker",
    "fahrplan_nach": "Allmendingen b. B., Käserei",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Guisanplatz Expo",
-     "nach": "Bern, Wankdorf Center",
-     "lat": 46.95874007,
-     "lon": 7.46447899,
-     "anteil_kurse": 0.86
-    },
-    {
-     "name": "Allmendingen b. B., Garten-C.",
-     "nach": "Gümligen, Sonnenfeld",
-     "lat": 46.92032029,
-     "lon": 7.51355395,
-     "anteil_kurse": 0.52
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Garten-Center",
-    "Guisanplatz Expo"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 9442575,
@@ -3259,16 +2861,14 @@
    "name": "Bus 44: Gümligen, Moosstrasse → Bahnhof",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 33,
+   "fahrplan_kurse": 2,
    "fahrplan_von": "Gümligen, Sonnenfeld",
    "fahrplan_nach": "Bolligen, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [
     "Gümligen, Moosstrasse"
    ],
-   "ohne_zuordnung": [
-    "Gümligen Bahnhof"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -3279,16 +2879,14 @@
    "name": "Bus 44: Gümligen, Bahnhof → Moosstrasse",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 33,
+   "fahrplan_kurse": 2,
    "fahrplan_von": "Bolligen, Bahnhof",
    "fahrplan_nach": "Gümligen, Sonnenfeld",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [
     "Gümligen, Moosstrasse"
    ],
-   "ohne_zuordnung": [
-    "Gümligen Bahnhof"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -3299,13 +2897,15 @@
    "name": "S52: Bern => Murten",
    "osm_haltestellen": 4,
    "fahrplan_betreiber": "BLS",
-   "fahrplan_kurse": 29,
+   "fahrplan_kurse": 30,
    "fahrplan_von": "Bern",
    "fahrplan_nach": "Bern Riedbach",
    "fehlt_in_osm": [],
-   "nicht_im_fahrplan": [],
+   "nicht_im_fahrplan": [
+    "Bern Riedbach, Bahnhof"
+   ],
    "ohne_zuordnung": [],
-   "status": "ok"
+   "status": "abweichung"
   },
   {
    "relation": 10018510,
@@ -3347,7 +2947,7 @@
    "name": "Bus 12: Bern, Zentrum Paul Klee → Bahnhof → Holligen",
    "osm_haltestellen": 18,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 278,
+   "fahrplan_kurse": 308,
    "fahrplan_von": "Bern, Zentrum Paul Klee",
    "fahrplan_nach": "Bern, Holligen",
    "fehlt_in_osm": [
@@ -3385,7 +2985,7 @@
    "name": "Bus 12: Bern, Holligen → Bahnhof → Zentrum Paul Klee",
    "osm_haltestellen": 21,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 283,
+   "fahrplan_kurse": 310,
    "fahrplan_von": "Bern, Holligen",
    "fahrplan_nach": "Bern, Zentrum Paul Klee",
    "fehlt_in_osm": [],
@@ -3401,23 +3001,13 @@
    "name": "Bus 20: Bern, Wankdorf Bahnhof → Bahnhof → Länggasse",
    "osm_haltestellen": 23,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 285,
+   "fahrplan_kurse": 314,
    "fahrplan_von": "Bern Wankdorf, Bahnhof",
    "fahrplan_nach": "Bern, Länggasse",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Markuskirche",
-     "nach": "Bern, Morgartenstrasse",
-     "lat": 46.96387779,
-     "lon": 7.45773264,
-     "anteil_kurse": 0.98
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Markuskirche"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 10394514,
@@ -3427,7 +3017,7 @@
    "name": "Bus 20: Bern, Länggasse → Bahnhof → Wankdorf Bahnhof",
    "osm_haltestellen": 23,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 284,
+   "fahrplan_kurse": 312,
    "fahrplan_von": "Bern, Länggasse",
    "fahrplan_nach": "Bern Wankdorf, Bahnhof",
    "fehlt_in_osm": [],
@@ -3443,15 +3033,13 @@
    "name": "Bus 11: Bern, Neufeld P+R → Bahnhof",
    "osm_haltestellen": 12,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 224,
+   "fahrplan_kurse": 170,
    "fahrplan_von": "Bern, Neufeld P+R",
    "fahrplan_nach": "Bern, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (G)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 10394516,
@@ -3461,15 +3049,13 @@
    "name": "Bus 11: Bern, Bahnhof → Neufeld P+R",
    "osm_haltestellen": 12,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 218,
+   "fahrplan_kurse": 174,
    "fahrplan_von": "Bern, Bahnhof",
    "fahrplan_nach": "Bern, Neufeld P+R",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (G)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 10402971,
@@ -3511,7 +3097,7 @@
    "name": "Bus 165: Kirchdorf BE => Münsingen",
    "osm_haltestellen": 6,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 30,
+   "fahrplan_kurse": 32,
    "fahrplan_von": "Wichtrach, Dorfplatz",
    "fahrplan_nach": "Münsingen, Bahnhof",
    "fehlt_in_osm": [],
@@ -3527,7 +3113,7 @@
    "name": "Bus 165: Münsingen => Kirchdorf BE",
    "osm_haltestellen": 7,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 29,
+   "fahrplan_kurse": 31,
    "fahrplan_von": "Münsingen, Bahnhof",
    "fahrplan_nach": "Wichtrach, Dorfplatz",
    "fehlt_in_osm": [],
@@ -3543,7 +3129,7 @@
    "name": "Bus 162: Münsingen, Bahnhof => Sonnhalde",
    "osm_haltestellen": 10,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 55,
+   "fahrplan_kurse": 75,
    "fahrplan_von": "Münsingen, Bahnhof",
    "fahrplan_nach": "Münsingen, Sonnhalde",
    "fehlt_in_osm": [],
@@ -3559,7 +3145,7 @@
    "name": "Bus 162: Münsingen, Sonnhalde => Bahnhof",
    "osm_haltestellen": 6,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 55,
+   "fahrplan_kurse": 75,
    "fahrplan_von": "Münsingen, Sonnhalde",
    "fahrplan_nach": "Münsingen, Bahnhof",
    "fehlt_in_osm": [],
@@ -3575,7 +3161,7 @@
    "name": "Bus 161: Münsingen, Spital => Bahnhof",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 26,
+   "fahrplan_kurse": 38,
    "fahrplan_von": "Münsingen, Spital",
    "fahrplan_nach": "Münsingen, Bahnhof",
    "fehlt_in_osm": [],
@@ -3591,7 +3177,7 @@
    "name": "Bus 161: Münsingen, Bahnhof => Spital",
    "osm_haltestellen": 9,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 26,
+   "fahrplan_kurse": 38,
    "fahrplan_von": "Münsingen, Bahnhof",
    "fahrplan_nach": "Münsingen, Spital",
    "fehlt_in_osm": [],
@@ -3623,7 +3209,7 @@
    "name": "Bus 163: Münsingen, Bahnhof => Schlossmatt => Brückreuti",
    "osm_haltestellen": 13,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 24,
+   "fahrplan_kurse": 26,
    "fahrplan_von": "Münsingen, Bahnhof",
    "fahrplan_nach": "Münsingen, Brückreuti",
    "fehlt_in_osm": [],
@@ -3639,7 +3225,7 @@
    "name": "Bus 163: Münsingen, Bahnhof => PZM => Brückreuti",
    "osm_haltestellen": 18,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 5,
+   "fahrplan_kurse": 25,
    "fahrplan_von": "Münsingen, Bahnhof",
    "fahrplan_nach": "Münsingen, Brückreuti",
    "fehlt_in_osm": [],
@@ -3655,7 +3241,7 @@
    "name": "Bus 101: Bern, Güterbahnhof → Hauptbahnhof",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 93,
+   "fahrplan_kurse": 104,
    "fahrplan_von": "Hinterkappelen, Schlossmatt",
    "fahrplan_nach": "Bern, Hauptbahnhof",
    "fehlt_in_osm": [],
@@ -3671,7 +3257,7 @@
    "name": "Bus 101: Bern, Hauptbahnhof → Güterbahnhof",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 93,
+   "fahrplan_kurse": 104,
    "fahrplan_von": "Bern, Hauptbahnhof",
    "fahrplan_nach": "Hinterkappelen, Schlossmatt",
    "fehlt_in_osm": [],
@@ -3703,7 +3289,7 @@
    "name": "Bus 103: Bern, Neufeld P+R → Hauptbahnhof",
    "osm_haltestellen": 11,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 22,
+   "fahrplan_kurse": 45,
    "fahrplan_von": "Bern, Neufeld P+R",
    "fahrplan_nach": "Bern, Hauptbahnhof",
    "fehlt_in_osm": [],
@@ -3719,23 +3305,13 @@
    "name": "Bus 107: Uettligen → Bern",
    "osm_haltestellen": 20,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 31,
+   "fahrplan_kurse": 32,
    "fahrplan_von": "Uettligen, Dorf",
    "fahrplan_nach": "Bern, Hauptbahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Eymatt b. Bern, Camping",
-     "nach": "Hinterkappelen, Bernstrasse",
-     "lat": 46.96187303,
-     "lon": 7.38515775,
-     "anteil_kurse": 0.99
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Eymatt Camping"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 10490644,
@@ -3748,20 +3324,10 @@
    "fahrplan_kurse": 14,
    "fahrplan_von": "Zollikofen, Bahnhof",
    "fahrplan_nach": "Bern, Hauptbahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Eymatt b. Bern, Camping",
-     "nach": "Hinterkappelen, Bernstrasse",
-     "lat": 46.96187303,
-     "lon": 7.38515775,
-     "anteil_kurse": 0.99
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Eymatt Camping"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 10490645,
@@ -3776,13 +3342,6 @@
    "fahrplan_nach": "Zollikofen, Bahnhof",
    "fehlt_in_osm": [
     {
-     "name": "Eymatt b. Bern, Camping",
-     "nach": "Bern, Weyermannshaus",
-     "lat": 46.96187303,
-     "lon": 7.38515775,
-     "anteil_kurse": 0.99
-    },
-    {
      "name": "Uettligen, Dorf",
      "nach": "Uettligen, Schule",
      "lat": 46.98755519,
@@ -3791,9 +3350,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Eymatt Camping"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -3804,7 +3361,7 @@
    "name": "Bus 102: Säriswil → Bern",
    "osm_haltestellen": 21,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 53,
+   "fahrplan_kurse": 69,
    "fahrplan_von": "Säriswil, Wendeplatz",
    "fahrplan_nach": "Bern, Hauptbahnhof",
    "fehlt_in_osm": [],
@@ -3820,31 +3377,13 @@
    "name": "Bus 104: Wahlendorf → Bern",
    "osm_haltestellen": 26,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 45,
+   "fahrplan_kurse": 48,
    "fahrplan_von": "Wahlendorf, Wendeplatz",
    "fahrplan_nach": "Bern, Hauptbahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Meikirch, Abzw. Aetzikofen",
-     "nach": "Meikirch, Grächwil",
-     "lat": 47.00566014,
-     "lon": 7.38295688,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Meikirch, Abzw. Weissenstein",
-     "nach": "Meikirch, Abzw. Aetzikofen",
-     "lat": 46.99976062,
-     "lon": 7.38750235,
-     "anteil_kurse": 1.0
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Ortschwaben, Aetzikofen Abzweigung",
-    "Ortschwaben, Weissenstein Abzweigung"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 10515047,
@@ -3854,7 +3393,7 @@
    "name": "Bus 100: Aarberg → Bern",
    "osm_haltestellen": 11,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 47,
+   "fahrplan_kurse": 49,
    "fahrplan_von": "Innerberg BE, Weidhaus",
    "fahrplan_nach": "Bern, Hauptbahnhof",
    "fehlt_in_osm": [],
@@ -3870,39 +3409,13 @@
    "name": "Bus 105: Seedorf → Bern",
    "osm_haltestellen": 27,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 9,
-   "fahrplan_von": "Seedorf BE, Gemeindeverwaltung",
+   "fahrplan_kurse": 14,
+   "fahrplan_von": "Wiler bei Seedorf, Dorf",
    "fahrplan_nach": "Bern, Hauptbahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Saurenhorn, Abzw.",
-     "nach": "Frienisberg, Dorf",
-     "lat": 47.02639823,
-     "lon": 7.33900231,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Meikirch, Abzw. Aetzikofen",
-     "nach": "Meikirch, Postgässli",
-     "lat": 47.00566014,
-     "lon": 7.38295688,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Meikirch, Abzw. Weissenstein",
-     "nach": "Meikirch, Abzw. Aetzikofen",
-     "lat": 46.99976062,
-     "lon": 7.38750235,
-     "anteil_kurse": 1.0
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Ortschwaben, Aetzikofen Abzweigung",
-    "Ortschwaben, Weissenstein Abzweigung",
-    "Saurenhorn, Abzweigung"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 10521709,
@@ -3912,9 +3425,9 @@
    "name": "Bus 105: Bern → Seedorf",
    "osm_haltestellen": 26,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 10,
+   "fahrplan_kurse": 14,
    "fahrplan_von": "Bern, Hauptbahnhof",
-   "fahrplan_nach": "Seedorf BE, Gemeindeverwaltung",
+   "fahrplan_nach": "Wiler bei Seedorf, Dorf",
    "fehlt_in_osm": [
     {
      "name": "Herrenschwanden, Dorf",
@@ -3922,19 +3435,10 @@
      "lat": 46.97876703,
      "lon": 7.41785642,
      "anteil_kurse": 0.49
-    },
-    {
-     "name": "Saurenhorn, Abzw.",
-     "nach": "Winterswil, Abzw.",
-     "lat": 47.02639823,
-     "lon": 7.33900231,
-     "anteil_kurse": 1.0
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Saurenhorn, Abzweigung"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -3945,38 +3449,20 @@
    "name": "Bus 105: Lyss → Bern",
    "osm_haltestellen": 34,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 7,
+   "fahrplan_kurse": 14,
    "fahrplan_von": "Wiler bei Seedorf, Dorf",
    "fahrplan_nach": "Bern, Hauptbahnhof",
    "fehlt_in_osm": [
     {
-     "name": "Saurenhorn, Abzw.",
-     "nach": "Frienisberg, Dorf",
-     "lat": 47.02639823,
-     "lon": 7.33900231,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Meikirch, Abzw. Aetzikofen",
-     "nach": "Meikirch, Postgässli",
-     "lat": 47.00566014,
-     "lon": 7.38295688,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Meikirch, Abzw. Weissenstein",
-     "nach": "Meikirch, Abzw. Aetzikofen",
-     "lat": 46.99976062,
-     "lon": 7.38750235,
-     "anteil_kurse": 1.0
+     "name": "Herrenschwanden, Dorf",
+     "nach": "Ortschwaben, Ausserortschwaben",
+     "lat": 46.97876703,
+     "lon": 7.41785642,
+     "anteil_kurse": 0.49
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Ortschwaben, Aetzikofen Abzweigung",
-    "Ortschwaben, Weissenstein Abzweigung",
-    "Saurenhorn, Abzweigung"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -3987,7 +3473,7 @@
    "name": "Bus 365: Seedorf BE → Aarberg",
    "osm_haltestellen": 6,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 21,
+   "fahrplan_kurse": 25,
    "fahrplan_von": "Seedorf BE, Gemeindeverwaltung",
    "fahrplan_nach": "Seedorf BE, Aspi",
    "fehlt_in_osm": [],
@@ -4003,7 +3489,7 @@
    "name": "Bus 22: Bern, Brünnen Westside Bahnhof → Wabern, Kleinwabern",
    "osm_haltestellen": 24,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 29,
+   "fahrplan_kurse": 56,
    "fahrplan_von": "Bern Brünnen Westside, Bahnhof",
    "fahrplan_nach": "Wabern, Kleinwabern",
    "fehlt_in_osm": [
@@ -4012,7 +3498,7 @@
      "nach": "Köniz, Leen",
      "lat": 46.92000124,
      "lon": 7.40308812,
-     "anteil_kurse": 0.97
+     "anteil_kurse": 0.98
     }
    ],
    "nicht_im_fahrplan": [],
@@ -4119,7 +3605,7 @@
    "name": "Bus 19: Spiegel, Blinzern → Bern, Bahnhof",
    "osm_haltestellen": 14,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 126,
+   "fahrplan_kurse": 176,
    "fahrplan_von": "Spiegel, Blinzern",
    "fahrplan_nach": "Bern, Elfenau",
    "fehlt_in_osm": [
@@ -4132,9 +3618,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (K1)"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -4145,7 +3629,7 @@
    "name": "Bus 19: Bern, Bahnhof → Spiegel, Blinzern",
    "osm_haltestellen": 13,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 207,
+   "fahrplan_kurse": 187,
    "fahrplan_von": "Bern, Elfenau",
    "fahrplan_nach": "Spiegel, Blinzern",
    "fehlt_in_osm": [
@@ -4165,9 +3649,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (K1)"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -4181,20 +3663,10 @@
    "fahrplan_kurse": 32,
    "fahrplan_von": "Bern, Brunnadernstrasse",
    "fahrplan_nach": "Niederwangen, Bahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Aegertenstrasse",
-     "nach": "Bern, Thunplatz",
-     "lat": 46.94122029,
-     "lon": 7.44789609,
-     "anteil_kurse": 0.88
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Aegertenstrasse"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 11987726,
@@ -4206,21 +3678,11 @@
    "fahrplan_betreiber": "Bernmobil",
    "fahrplan_kurse": 33,
    "fahrplan_von": "Niederwangen, Bahnhof",
-   "fahrplan_nach": "Bern, Brunnadernstrasse",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern Bümpliz Süd, Bahnhof",
-     "nach": "Bern, Weidmatt",
-     "lat": 46.93754023,
-     "lon": 7.39503922,
-     "anteil_kurse": 0.7
-    }
-   ],
+   "fahrplan_nach": "Bern Europaplatz, Bahnhof",
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bümpliz Süd Bahnhof"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 11987727,
@@ -4230,26 +3692,16 @@
    "name": "Bus 31: Bern, Europaplatz Bahnhof → Niederwangen, Erle",
    "osm_haltestellen": 14,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 32,
-   "fahrplan_von": "Bern, Brunnadernstrasse",
+   "fahrplan_kurse": 34,
+   "fahrplan_von": "Bern Europaplatz, Bahnhof",
    "fahrplan_nach": "Niederwangen, Bahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern Bümpliz Süd, Bahnhof",
-     "nach": "Bern, Bodenweid",
-     "lat": 46.93754023,
-     "lon": 7.39503922,
-     "anteil_kurse": 0.7
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [
     "Niederwangen, Erle",
     "Niederwangen, Meriedweg",
     "Niederwangen, Moos"
    ],
-   "ohne_zuordnung": [
-    "Bümpliz Süd Bahnhof"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -4276,7 +3728,7 @@
    "name": "Bus 365: Seedorf BE → Lobsigen → Aarberg",
    "osm_haltestellen": 10,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 21,
+   "fahrplan_kurse": 25,
    "fahrplan_von": "Seedorf BE, Gemeindeverwaltung",
    "fahrplan_nach": "Seedorf BE, Aspi",
    "fehlt_in_osm": [],
@@ -4360,7 +3812,7 @@
    "name": "Bus 46: Habstetten, Rössli → Bolligen, Bahnhof",
    "osm_haltestellen": 8,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 75,
+   "fahrplan_kurse": 78,
    "fahrplan_von": "Habstetten, Rössli",
    "fahrplan_nach": "Bolligen, Bahnhof",
    "fehlt_in_osm": [],
@@ -4446,7 +3898,7 @@
    "name": "Bus 33: Bremgarten BE, Seftau → Worblaufen, Bahnhof",
    "osm_haltestellen": 26,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 18,
+   "fahrplan_kurse": 34,
    "fahrplan_von": "Bremgarten BE, Seftau",
    "fahrplan_nach": "Worblaufen, Bahnhof",
    "fehlt_in_osm": [],
@@ -4462,8 +3914,8 @@
    "name": "Bus 33: Worblaufen, Bahnhof → Bremgarten BE, Seftau",
    "osm_haltestellen": 28,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 18,
-   "fahrplan_von": "Worblaufen, Bahnhof",
+   "fahrplan_kurse": 32,
+   "fahrplan_von": "Ittigen, Talgut-Zentrum",
    "fahrplan_nach": "Bremgarten BE, Seftau",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
@@ -4510,7 +3962,7 @@
    "name": "Bus 38: Bäriswil BE → Schönbühl RBS",
    "osm_haltestellen": 12,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 57,
+   "fahrplan_kurse": 60,
    "fahrplan_von": "Mattstetten, Dorf",
    "fahrplan_nach": "Schönbühl RBS, Bahnhof",
    "fehlt_in_osm": [
@@ -4519,7 +3971,7 @@
      "nach": "Bäriswil BE, Mätteli",
      "lat": 47.01892707,
      "lon": 7.52767547,
-     "anteil_kurse": 0.52
+     "anteil_kurse": 0.51
     }
    ],
    "nicht_im_fahrplan": [],
@@ -4534,7 +3986,7 @@
    "name": "Bus 36: Zollikofen → Münchenbuchsee, Hüslimoos",
    "osm_haltestellen": 16,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 61,
+   "fahrplan_kurse": 85,
    "fahrplan_von": "Zollikofen, Bahnhof",
    "fahrplan_nach": "Münchenbuchsee, Hüslimoos",
    "fehlt_in_osm": [],
@@ -4550,9 +4002,41 @@
    "name": "Bus 36: Münchenbuchsee, Hüslimoos → Zollikofen",
    "osm_haltestellen": 15,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 60,
+   "fahrplan_kurse": 84,
    "fahrplan_von": "Münchenbuchsee, Hüslimoos",
    "fahrplan_nach": "Zollikofen, Bahnhof",
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "ok"
+  },
+  {
+   "relation": 12249569,
+   "linie": "RE5",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "RE5: Bern → Solothurn",
+   "osm_haltestellen": 2,
+   "fahrplan_betreiber": "RBS",
+   "fahrplan_kurse": 63,
+   "fahrplan_von": "Bern",
+   "fahrplan_nach": "Jegenstorf",
+   "fehlt_in_osm": [],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
+   "status": "ok"
+  },
+  {
+   "relation": 12249570,
+   "linie": "RE5",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "RE5: Solothurn → Bern",
+   "osm_haltestellen": 2,
+   "fahrplan_betreiber": "RBS",
+   "fahrplan_kurse": 64,
+   "fahrplan_von": "Jegenstorf",
+   "fahrplan_nach": "Bern",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
@@ -4566,15 +4050,13 @@
    "name": "S7: Bolligen → Bern",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "RBS",
-   "fahrplan_kurse": 122,
+   "fahrplan_kurse": 132,
    "fahrplan_von": "Worb Dorf",
    "fahrplan_nach": "Bern",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern RBS"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 12249572,
@@ -4584,15 +4066,13 @@
    "name": "S7: Bern → Bolligen",
    "osm_haltestellen": 5,
    "fahrplan_betreiber": "RBS",
-   "fahrplan_kurse": 123,
+   "fahrplan_kurse": 133,
    "fahrplan_von": "Bern",
    "fahrplan_nach": "Worb Dorf",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern RBS"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 12345839,
@@ -4602,23 +4082,13 @@
    "name": "Bus 340: Wabern → Kühlewil → Niedermuhlern",
    "osm_haltestellen": 29,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 38,
+   "fahrplan_kurse": 40,
    "fahrplan_von": "Wabern, Tram-Endstation",
    "fahrplan_nach": "Niedermuhlern, Baumgärtli",
-   "fehlt_in_osm": [
-    {
-     "name": "Kehrsatz, Zimmerwaldstr/Talstr",
-     "nach": "Kehrsatz, Bahnhof",
-     "lat": 46.90734801,
-     "lon": 7.46703919,
-     "anteil_kurse": 1.0
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Zimmerwaldstrasse/Talstrasse"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 12345851,
@@ -4631,20 +4101,10 @@
    "fahrplan_kurse": 5,
    "fahrplan_von": "Wabern, Tram-Endstation",
    "fahrplan_nach": "Niedermuhlern, Baumgärtli",
-   "fehlt_in_osm": [
-    {
-     "name": "Kehrsatz, Zimmerwaldstr/Talstr",
-     "nach": "Kehrsatz, Bahnhof",
-     "lat": 46.90734801,
-     "lon": 7.46703919,
-     "anteil_kurse": 1.0
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Zimmerwaldstrasse/Talstrasse"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 12345852,
@@ -4734,7 +4194,7 @@
    "name": "Bus 130: Neuenegg, Louelemoos → Thörishaus Dorf, Bahnhof",
    "osm_haltestellen": 7,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 39,
+   "fahrplan_kurse": 36,
    "fahrplan_von": "Neuenegg, Bahnhof",
    "fahrplan_nach": "Thörishaus Dorf, Bahnhof",
    "fehlt_in_osm": [],
@@ -4750,15 +4210,13 @@
    "name": "Bus 793: Grosshöchstetten, Talacker → Worb Dorf",
    "osm_haltestellen": 15,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 10,
+   "fahrplan_kurse": 11,
    "fahrplan_von": "Schlosswil, Ried",
    "fahrplan_nach": "Worb Dorf, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Ried bei Worb"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 12425697,
@@ -4768,23 +4226,13 @@
    "name": "Bus 793: Worb Dorf → Schlosswil → Grosshöchstetten, Talacker",
    "osm_haltestellen": 21,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 32,
+   "fahrplan_kurse": 34,
    "fahrplan_von": "Worb Dorf, Bahnhof",
    "fahrplan_nach": "Schlosswil, Ried",
-   "fehlt_in_osm": [
-    {
-     "name": "Schlosswil, Abzw. Lochi",
-     "nach": "Richigen, Dorf",
-     "lat": 46.91780463,
-     "lon": 7.6024153,
-     "anteil_kurse": 0.84
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Abzweigung Lochi"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 12425698,
@@ -4794,7 +4242,7 @@
    "name": "Bus 795: Rubigen → Worb Dorf",
    "osm_haltestellen": 10,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 13,
+   "fahrplan_kurse": 23,
    "fahrplan_von": "Rubigen, Bahnhof",
    "fahrplan_nach": "Worb Dorf, Bahnhof",
    "fehlt_in_osm": [],
@@ -4810,7 +4258,7 @@
    "name": "Bus 795: Worb Dorf → Rubigen",
    "osm_haltestellen": 10,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 13,
+   "fahrplan_kurse": 23,
    "fahrplan_von": "Worb Dorf, Bahnhof",
    "fahrplan_nach": "Rubigen, Bahnhof",
    "fehlt_in_osm": [],
@@ -4826,7 +4274,7 @@
    "name": "Bus 794: Rüfenacht, Sperlisacher → Worb Dorf",
    "osm_haltestellen": 17,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 11,
+   "fahrplan_kurse": 19,
    "fahrplan_von": "Rüfenacht, Sperlisacher",
    "fahrplan_nach": "Worb Dorf, Bahnhof",
    "fehlt_in_osm": [],
@@ -4842,7 +4290,7 @@
    "name": "Bus 794: Worb Dorf → Rüfenacht, Sperlisacher",
    "osm_haltestellen": 17,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 11,
+   "fahrplan_kurse": 19,
    "fahrplan_von": "Worb Dorf, Bahnhof",
    "fahrplan_nach": "Rüfenacht, Sperlisacher",
    "fehlt_in_osm": [],
@@ -4858,15 +4306,13 @@
    "name": "Bus 793: Grosshöchstetten → Worb Dorf",
    "osm_haltestellen": 15,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 10,
+   "fahrplan_kurse": 11,
    "fahrplan_von": "Schlosswil, Ried",
    "fahrplan_nach": "Worb Dorf, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Ried bei Worb"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 12427369,
@@ -4940,7 +4386,7 @@
    "name": "Bus 163: Münsingen, Brückreuti => Badi => Bahnhof",
    "osm_haltestellen": 10,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 21,
+   "fahrplan_kurse": 23,
    "fahrplan_von": "Münsingen, Brückreuti",
    "fahrplan_nach": "Münsingen, Bahnhof",
    "fehlt_in_osm": [],
@@ -4958,7 +4404,7 @@
    "name": "Bus 163: Münsingen, Brückreuti => PZM => Bahnhof",
    "osm_haltestellen": 18,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 6,
+   "fahrplan_kurse": 28,
    "fahrplan_von": "Münsingen, Brückreuti",
    "fahrplan_nach": "Münsingen, Bahnhof",
    "fehlt_in_osm": [],
@@ -4974,7 +4420,7 @@
    "name": "Bus 163: Münsingen, Brückreuti => Zelgweg => Bahnhof",
    "osm_haltestellen": 8,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 21,
+   "fahrplan_kurse": 23,
    "fahrplan_von": "Münsingen, Brückreuti",
    "fahrplan_nach": "Münsingen, Bahnhof",
    "fehlt_in_osm": [],
@@ -4990,7 +4436,7 @@
    "name": "Bus 163: Münsingen, Brückreuti => Lindenweg => Bahnhof",
    "osm_haltestellen": 9,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 22,
+   "fahrplan_kurse": 28,
    "fahrplan_von": "Münsingen, Brückreuti",
    "fahrplan_nach": "Münsingen, Bahnhof",
    "fehlt_in_osm": [],
@@ -5006,7 +4452,7 @@
    "name": "Bus 163: Münsingen, Bahnhof => Lindenweg => Brückreuti",
    "osm_haltestellen": 9,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 24,
+   "fahrplan_kurse": 34,
    "fahrplan_von": "Münsingen, Bahnhof",
    "fahrplan_nach": "Münsingen, Brückreuti",
    "fehlt_in_osm": [],
@@ -5022,7 +4468,7 @@
    "name": "Bus 163: Münsingen, Bahnhof => Zelgweg => Brückreuti",
    "osm_haltestellen": 8,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 23,
+   "fahrplan_kurse": 20,
    "fahrplan_von": "Münsingen, Bahnhof",
    "fahrplan_nach": "Münsingen, Brückreuti",
    "fehlt_in_osm": [],
@@ -5038,7 +4484,7 @@
    "name": "Bus 163: Münsingen, Bahnhof => Badi => Brückreuti",
    "osm_haltestellen": 10,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 23,
+   "fahrplan_kurse": 20,
    "fahrplan_von": "Münsingen, Bahnhof",
    "fahrplan_nach": "Münsingen, Brückreuti",
    "fehlt_in_osm": [],
@@ -5088,7 +4534,7 @@
    "name": "Bus 631: Riggisberg → Köniz",
    "osm_haltestellen": 21,
    "fahrplan_betreiber": "PostAuto AG",
-   "fahrplan_kurse": 35,
+   "fahrplan_kurse": 36,
    "fahrplan_von": "Niedermuhlern, Baumgärtli",
    "fahrplan_nach": "Köniz, Bahnhof",
    "fehlt_in_osm": [
@@ -5144,7 +4590,7 @@
    "name": "RE2: Broc-Chocolaterie => Bern",
    "osm_haltestellen": 2,
    "fahrplan_betreiber": "tpf",
-   "fahrplan_kurse": 24,
+   "fahrplan_kurse": 17,
    "fahrplan_von": "Flamatt",
    "fahrplan_nach": "Bern",
    "fehlt_in_osm": [],
@@ -5256,7 +4702,7 @@
    "name": "Bus 33: Bremgarten BE, Seftau → Ittigen, Talgut-Zentrum",
    "osm_haltestellen": 38,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 15,
+   "fahrplan_kurse": 32,
    "fahrplan_von": "Bremgarten BE, Seftau",
    "fahrplan_nach": "Ittigen, Talgut-Zentrum",
    "fehlt_in_osm": [],
@@ -5272,7 +4718,7 @@
    "name": "Bus 33: Ittigen, Talgut-Zentrum → Bremgarten BE, Seftau",
    "osm_haltestellen": 40,
    "fahrplan_betreiber": "Autobusbetrieb RBS",
-   "fahrplan_kurse": 15,
+   "fahrplan_kurse": 32,
    "fahrplan_von": "Ittigen, Talgut-Zentrum",
    "fahrplan_nach": "Bremgarten BE, Seftau",
    "fehlt_in_osm": [],
@@ -5395,11 +4841,17 @@
    "fahrplan_kurse": 3,
    "fahrplan_von": "Bern, Guisanplatz Expo",
    "fahrplan_nach": "Bern, Bahnhof",
-   "fehlt_in_osm": [],
-   "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (I)"
+   "fehlt_in_osm": [
+    {
+     "name": "Bern, Bundesplatz",
+     "nach": "Bern, Zytglogge",
+     "lat": 46.94680124,
+     "lon": 7.44343146,
+     "anteil_kurse": 0.5
+    }
    ],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -5413,21 +4865,10 @@
    "fahrplan_kurse": 3,
    "fahrplan_von": "Bern, Bahnhof",
    "fahrplan_nach": "Bern, Guisanplatz Expo",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Zytglogge",
-     "nach": "Bern, Bärenplatz",
-     "lat": 46.94691163,
-     "lon": 7.44791405,
-     "anteil_kurse": 1.0
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (B)",
-    "Zytglogge"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 20378963,
@@ -5474,13 +4915,6 @@
    "fahrplan_nach": "Bern, Bahnhof",
    "fehlt_in_osm": [
     {
-     "name": "Bremgarten BE, Zentrum",
-     "nach": "Bremgarten BE, Kunoweg",
-     "lat": 46.97567183,
-     "lon": 7.43675698,
-     "anteil_kurse": 1.0
-    },
-    {
      "name": "Bern, Henkerbrünnli",
      "nach": "Bern, Bierhübeli",
      "lat": 46.95419051,
@@ -5491,9 +4925,7 @@
    "nicht_im_fahrplan": [
     "Bern, Bollwerk"
    ],
-   "ohne_zuordnung": [
-    "Bremgarten Zentrum"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -5533,9 +4965,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (K1)"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -5551,10 +4981,8 @@
    "fahrplan_nach": "Bern, Saali",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (B)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 20392557,
@@ -5567,11 +4995,17 @@
    "fahrplan_kurse": 4,
    "fahrplan_von": "Ostermundigen, Rüti",
    "fahrplan_nach": "Bern, Bahnhof",
-   "fehlt_in_osm": [],
-   "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (I)"
+   "fehlt_in_osm": [
+    {
+     "name": "Bern, Bundesplatz",
+     "nach": "Bern, Zytglogge",
+     "lat": 46.94680124,
+     "lon": 7.44343146,
+     "anteil_kurse": 1.0
+    }
    ],
+   "nicht_im_fahrplan": [],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -5587,20 +5021,6 @@
    "fahrplan_nach": "Ostermundigen, Rüti",
    "fehlt_in_osm": [
     {
-     "name": "Bern, Zytglogge",
-     "nach": "Bern, Bundesplatz",
-     "lat": 46.94691163,
-     "lon": 7.44791405,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Ostermundigen, Bahnhof",
-     "nach": "Ostermundigen, Waldeck",
-     "lat": 46.95641015,
-     "lon": 7.48270581,
-     "anteil_kurse": 1.0
-    },
-    {
      "name": "Ostermundigen, Oberdorf",
      "nach": "Ostermundigen, Bahnhof",
      "lat": 46.95419051,
@@ -5623,11 +5043,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (L)",
-    "Ostermundigen Bahnhof",
-    "Zytglogge"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -5643,20 +5059,6 @@
    "fahrplan_nach": "Ostermundigen, Rüti",
    "fehlt_in_osm": [
     {
-     "name": "Bern, Zytglogge",
-     "nach": "Bern, Bundesplatz",
-     "lat": 46.94691163,
-     "lon": 7.44791405,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Ostermundigen, Bahnhof",
-     "nach": "Ostermundigen, Waldeck",
-     "lat": 46.95641015,
-     "lon": 7.48270581,
-     "anteil_kurse": 1.0
-    },
-    {
      "name": "Ostermundigen, Oberdorf",
      "nach": "Ostermundigen, Bahnhof",
      "lat": 46.95419051,
@@ -5679,11 +5081,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (L)",
-    "Ostermundigen Bahnhof",
-    "Zytglogge"
-   ],
+   "ohne_zuordnung": [],
    "status": "abweichung"
   },
   {
@@ -5697,29 +5095,10 @@
    "fahrplan_kurse": 3,
    "fahrplan_von": "Bern, Bahnhof",
    "fahrplan_nach": "Ostermundigen, Rüti",
-   "fehlt_in_osm": [
-    {
-     "name": "Bern, Zytglogge",
-     "nach": "Bern, Bundesplatz",
-     "lat": 46.94691163,
-     "lon": 7.44791405,
-     "anteil_kurse": 1.0
-    },
-    {
-     "name": "Ostermundigen, Bahnhof",
-     "nach": "Ostermundigen, Waldeck",
-     "lat": 46.95641015,
-     "lon": 7.48270581,
-     "anteil_kurse": 1.0
-    }
-   ],
+   "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (L)",
-    "Ostermundigen Bahnhof",
-    "Zytglogge"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 20407689,
@@ -5758,10 +5137,8 @@
    "fahrplan_nach": "Bern, Elfenau",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (M)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 20414192,
@@ -5776,10 +5153,8 @@
    "fahrplan_nach": "Bern, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (B)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 20414193,
@@ -5794,10 +5169,8 @@
    "fahrplan_nach": "Spiegel, Blinzern",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (K1)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 20424893,
@@ -5812,10 +5185,8 @@
    "fahrplan_nach": "Bern, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (B)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 20704338,
@@ -5846,10 +5217,8 @@
    "fahrplan_nach": "Köniz, Weiermatt",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (M)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 20979484,
@@ -5864,10 +5233,8 @@
    "fahrplan_nach": "Bern, Bahnhof",
    "fehlt_in_osm": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "Bern Bahnhof (L)"
-   ],
-   "status": "abweichung"
+   "ohne_zuordnung": [],
+   "status": "ok"
   },
   {
    "relation": 20979485,
@@ -5957,17 +5324,13 @@
    "name": "Bus 331: Belp, Riedli → Belp, Aemmenmatt → Bahnhof",
    "osm_haltestellen": 18,
    "fahrplan_betreiber": "Bernmobil",
-   "fahrplan_kurse": 14,
+   "fahrplan_kurse": 5,
    "fahrplan_von": "Belp, Riedli",
    "fahrplan_nach": "Belp, Bahnhof",
    "fehlt_in_osm": [],
-   "nicht_im_fahrplan": [
-    "Belp, Aemmenmatt",
-    "Belp, Eissel",
-    "Belp, Käsereistrasse"
-   ],
+   "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
-   "status": "abweichung"
+   "status": "ok"
   }
  ],
  "osm_ohne_fahrplan": [
@@ -5980,26 +5343,6 @@
    "osm_haltestellen": 3,
    "status": "ohne_fahrplan",
    "grund": "Liniennummer im Fahrplan nicht gefunden"
-  },
-  {
-   "relation": 5625493,
-   "linie": "RE5",
-   "mode": "train",
-   "betreiber": "RBS",
-   "name": "RE5: Bern → Fraubrunnen → Solothurn",
-   "osm_haltestellen": 2,
-   "status": "ohne_fahrplan",
-   "grund": "Linie im Fahrplan vorhanden, aber keine passende Haltefolge (Richtung/Variante)"
-  },
-  {
-   "relation": 5625494,
-   "linie": "RE5",
-   "mode": "train",
-   "betreiber": "RBS",
-   "name": "RE5: Solothurn → Fraubrunnen → Bern",
-   "osm_haltestellen": 2,
-   "status": "ohne_fahrplan",
-   "grund": "Linie im Fahrplan vorhanden, aber keine passende Haltefolge (Richtung/Variante)"
   },
   {
    "relation": 9584649,
@@ -6032,26 +5375,6 @@
    "grund": "Liniennummer im Fahrplan nicht gefunden"
   },
   {
-   "relation": 12249569,
-   "linie": "RE5",
-   "mode": "train",
-   "betreiber": "RBS",
-   "name": "RE5: Bern → Solothurn",
-   "osm_haltestellen": 2,
-   "status": "ohne_fahrplan",
-   "grund": "Linie im Fahrplan vorhanden, aber keine passende Haltefolge (Richtung/Variante)"
-  },
-  {
-   "relation": 12249570,
-   "linie": "RE5",
-   "mode": "train",
-   "betreiber": "RBS",
-   "name": "RE5: Solothurn → Bern",
-   "osm_haltestellen": 2,
-   "status": "ohne_fahrplan",
-   "grund": "Linie im Fahrplan vorhanden, aber keine passende Haltefolge (Richtung/Variante)"
-  },
-  {
    "relation": 12360202,
    "linie": "321",
    "mode": "bus",
@@ -6067,13 +5390,13 @@
    "linie": "IR66",
    "mode": "train",
    "betreiber": "BLS",
-   "kurse": 45
+   "kurse": 46
   },
   {
    "linie": "RE1",
    "mode": "train",
    "betreiber": "BLS",
-   "kurse": 31
+   "kurse": 30
   },
   {
    "linie": "166",
@@ -6148,7 +5471,13 @@
    "kurse": 5
   },
   {
-   "linie": "RE12",
+   "linie": "IC",
+   "mode": "train",
+   "betreiber": "Schweizerische Bundesbahnen SBB",
+   "kurse": 4
+  },
+  {
+   "linie": "EXT",
    "mode": "train",
    "betreiber": "BLS",
    "kurse": 4
@@ -6202,6 +5531,12 @@
    "kurse": 2
   },
   {
+   "linie": "RE12",
+   "mode": "train",
+   "betreiber": "BLS",
+   "kurse": 2
+  },
+  {
    "linie": "IC81",
    "mode": "train",
    "betreiber": "Schweizerische Bundesbahnen SBB",
@@ -6215,6 +5550,12 @@
   },
   {
    "linie": "IR65",
+   "mode": "train",
+   "betreiber": "BLS",
+   "kurse": 1
+  },
+  {
+   "linie": "RE7",
    "mode": "train",
    "betreiber": "BLS",
    "kurse": 1

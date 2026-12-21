@@ -1,6 +1,6 @@
 # Prüfliste Engadin: OSM-Linien gegen Fahrplan
 
-Stand: 2026-12-21. Fahrplan: Kurse an einem Mittwoch und einem Samstag. 141 OSM-Linienvarianten zugeordnet, davon 110 ohne Abweichung, 31 mit Abweichung; 58 ohne Fahrplan-Gegenstück; 29 Fahrplan-Linien ohne OSM-Relation.
+Stand: 2026-12-21. Fahrplan: Kurse an einem Mittwoch und einem Samstag. 141 OSM-Linienvarianten zugeordnet, davon 119 ohne Abweichung, 22 mit Abweichung; 58 ohne Fahrplan-Gegenstück; 28 Fahrplan-Linien ohne OSM-Relation.
 
 Hinweis: «fehlt in OSM» heisst, der Fahrplan bedient die Haltestelle zwischen den OSM-Haltestellen dieser Variante, die Relation führt sie aber nicht. Anteil = Anteil der Kurse dieser Linie, die dort halten.
 
@@ -13,15 +13,11 @@ Hinweis: «fehlt in OSM» heisst, der Fahrplan bedient die Haltestelle zwischen 
 | 223 | PostAuto AG | Bus 223: Tälfsch => Conters | Küblis, Fryegg (nach Küblis, Dorfplatz), 53 % |  |  | [12230963](https://www.openstreetmap.org/relation/12230963) |
 | 223 | PostAuto AG | Bus 223: Conters => Küblis | Küblis, Fryegg (nach Küblis, Dorfplatz), 53 % |  |  | [12230976](https://www.openstreetmap.org/relation/12230976) |
 | 223 | PostAuto AG | Bus 223: Conters => Tälfsch | Küblis, Fryegg (nach Küblis, Dorfplatz), 53 % |  |  | [12230977](https://www.openstreetmap.org/relation/12230977) |
-| 231 | PostAuto AG | Bus 231: Klosters => Küblis | Küblis, Dorfplatz (nach Küblis, Prada), 83 % |  |  | [12232308](https://www.openstreetmap.org/relation/12232308) |
-| 301 | VBD | Bus 301: Davos Laret Landhaus => Davos Glaris Ortolfi | Davos Wolfgang (Bus) (nach Davos Laret, Unter Laret), 73 % | Davos Wolfgang |  | [2897694](https://www.openstreetmap.org/relation/2897694) |
-| 301 | VBD | Bus 301: Davos Glaris Ortolfi => Davos Wolfgang |  | Davos Wolfgang |  | [12236123](https://www.openstreetmap.org/relation/12236123) |
-| 301 | VBD | Bus 301: Davos Glaris Ortolfi => Davos Laret Landhaus | Davos Wolfgang (Bus) (nach Davos Wolfgang, Hochgebirgskl.), 73 % | Davos Wolfgang |  | [12236124](https://www.openstreetmap.org/relation/12236124) |
-| 301 | VBD | Bus 301: Davos Wolfgang => Davos Glaris Ortolfi |  | Davos Wolfgang |  | [12236126](https://www.openstreetmap.org/relation/12236126) |
+| 231 | PostAuto AG | Bus 231: Klosters => Küblis | Küblis, Dorfplatz (nach Küblis, Prada), 84 % |  |  | [12232308](https://www.openstreetmap.org/relation/12232308) |
 | 303 | VBD | Bus 303: Davos Platz => Davos Dorf | Davos Platz, Skistrasse (nach Davos Platz, Bahnhof), 45 % |  |  | [12236200](https://www.openstreetmap.org/relation/12236200) |
-| 304 | VBD | Bus 304: Davos Dorf => Davos Platz | Davos Platz, Skistrasse (nach Davos Platz, Tobelmühlestrasse), 46 % |  |  | [12236269](https://www.openstreetmap.org/relation/12236269) |
-| 313 | VBD | Bus 313: Davos Dischma Teufi => Davos Dorf | Davos Dischma, In den Stücken (nach Davos Dischma, Hof), 52 % |  |  | [12236551](https://www.openstreetmap.org/relation/12236551) |
-| 313 | VBD | Bus 313: Davos Dorf => Davos Dischma Teufi | Davos Dischma, In den Stücken (nach Davos Dischma, Chaiseren), 52 % |  |  | [12236552](https://www.openstreetmap.org/relation/12236552) |
+| 304 | VBD | Bus 304: Davos Dorf => Davos Platz | Davos Platz, Skistrasse (nach Davos Platz, Tobelmühlestrasse), 44 % |  |  | [12236269](https://www.openstreetmap.org/relation/12236269) |
+| 313 | VBD | Bus 313: Davos Dischma Teufi => Davos Dorf | Davos Dischma, In den Stücken (nach Davos Dischma, Hof), 54 % |  |  | [12236551](https://www.openstreetmap.org/relation/12236551) |
+| 313 | VBD | Bus 313: Davos Dorf => Davos Dischma Teufi | Davos Dischma, In den Stücken (nach Davos Dischma, Chaiseren), 54 % |  |  | [12236552](https://www.openstreetmap.org/relation/12236552) |
 | 572 | PostAuto AG | Bus 572: Filisur => Tiefencastel | Filisur, Dorf (nach Filisur, Schöntal); Filisur, Valleglia (nach Filisur, Dorf); Alvaneu Bad, Landwasserviadukt (nach Filisur, Valleglia) |  |  | [8370995](https://www.openstreetmap.org/relation/8370995) |
 | 572 | PostAuto AG | Bus 572: Tiefencastel => Filisur | Alvaneu Bad, Landwasserviadukt (nach Alvaneu Bad, Solas); Filisur, Valleglia (nach Alvaneu Bad, Landwasserviadukt); Filisur, Dorf (nach Filisur, Valleglia) |  |  | [12270154](https://www.openstreetmap.org/relation/12270154) |
 | 601 | BuS/eb | Bus 601: Surlej → St. Moritz | Surlej, Corvatschbahn (nach Surlej, Foppas), 63 % |  |  | [12173387](https://www.openstreetmap.org/relation/12173387) |
@@ -33,11 +29,6 @@ Hinweis: «fehlt in OSM» heisst, der Fahrplan bedient die Haltestelle zwischen 
 | 608 | BuS/eb | Bus 608: Chamues-ch → S-chanf, Parc Naziunal |  | S-chanf, Parc Naziunal |  | [12273412](https://www.openstreetmap.org/relation/12273412) |
 | 631 | PostAuto AG | Bus 631: St. Moritz → Lugano |  | Sils/Segl Baselgia, Biblioteca |  | [1126984](https://www.openstreetmap.org/relation/1126984) |
 | 631 | PostAuto AG | Bus 631: Lugano → St. Moritz |  | Sils/Segl Baselgia, Biblioteca |  | [12278732](https://www.openstreetmap.org/relation/12278732) |
-| 701 | PostAuto AG | Bus 701: Samedan → Le Prese |  |  | Pozzulasc | [2257824](https://www.openstreetmap.org/relation/2257824) |
-| 701 | PostAuto AG | Bus 701: Le Prese → Samedan |  |  | Pozzulasc | [12285472](https://www.openstreetmap.org/relation/12285472) |
-| 811 | PostAuto AG | Bus 811: Zernez → Mals/Malles |  |  | Taufers, Grenze - Tubre, Confine | [2458019](https://www.openstreetmap.org/relation/2458019) |
-| 815 | ASL | Bus 815: Zernez → Livigno |  |  | Punt dal Gall | [2458020](https://www.openstreetmap.org/relation/2458020) |
-| 815 | ASL | Bus 815: Livigno → Zernez |  |  | Punt dal Gall | [12289515](https://www.openstreetmap.org/relation/12289515) |
 | 922 | PostAuto AG | Bus 922: Ardez → Guarda | Guarda, Pitschen (nach Guarda, staziun), 10 %; Guarda, cumün (nach Guarda, Pitschen), 11 % |  |  | [21070829](https://www.openstreetmap.org/relation/21070829) |
 
 ## OSM-Linien ohne Fahrplan-Gegenstück
@@ -112,27 +103,26 @@ Hinweis: «fehlt in OSM» heisst, der Fahrplan bedient die Haltestelle zwischen 
 | 061 | bus | Aroser Verkehrsbetriebe | 74 |
 | 610 | bus | Bus und Service AG | 62 |
 | RE1 | train | RhB | 59 |
-| RE2 | train | RhB | 44 |
+| RE2 | train | RhB | 46 |
 | N34 | bus | Verkehrsbetrieb der Landschaft Davos | 42 |
 | R16 | train | RhB | 39 |
 | RE4 | train | RhB | 37 |
 | 305 | bus | Verkehrsbetrieb der Landschaft Davos | 36 |
 | RE3 | train | RhB | 31 |
-| 613 | bus | Autoverkehr RhB | 30 |
 | RE13 | train | RhB | 28 |
 | RE24 | train | RhB | 27 |
+| 613 | bus | Autoverkehr RhB | 20 |
 | 615 | bus | Gemeinde Celerina/Schlarigna | 20 |
 | 850 | bus | Autoverkehr RhB | 16 |
 | 614 | bus | Gemeinde Celerina/Schlarigna | 15 |
-| 38 | train | RhB | 11 |
 | R18 | train | RhB | 10 |
-| EXT | train | RhB | 9 |
-| BEX | train | RhB | 8 |
 | 611 | bus | Bus und Service AG | 8 |
 | RE6 | train | RhB | 6 |
-| GEX | train | RhB | 5 |
+| BEX | train | RhB | 6 |
 | 40 | bus | Autoverkehr RhB | 5 |
 | N31 | bus | Verkehrsbetrieb der Landschaft Davos | 4 |
+| GEX | train | RhB | 2 |
 | 33 | bus | Autoverkehr RhB | 2 |
 | N33 | bus | Bus und Service AG | 2 |
 | R | train | RhB | 1 |
+| EXT | train | RhB | 1 |
