@@ -400,7 +400,9 @@ def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_day
             inside = max((sum(1 for x in pat if x in by_key) for pat in cnt), default=0)
             if inside >= 2:
                 kn = sum(cnt.values())
+                top = max(cnt.items(), key=lambda x: x[1])[0]
                 gtfs_only.append({"linie": k[0], "mode": k[1], "betreiber": k[2], "kurse": kn,
+                                  "von": st_station.get(top[0], {}).get("name"), "nach": st_station.get(top[-1], {}).get("name"),
                                   "prioritaet": "niedrig" if low_priority(k[0], k[2], "", kn) else "normal"})
     gtfs_only.sort(key=lambda x: (-x["kurse"]))
     return rows, unmatched_osm, gtfs_only
@@ -465,9 +467,11 @@ def write_md(path, reg, rows, unmatched, gtfs_only, stand, ref_dates=()):
                      f"{r.get('prioritaet', '')} | {osm(r['relation'])} |")
         L.append("")
     if gtfs_only:
-        L += ["## Fahrplan-Linien ohne OSM-Relation in der Region", "", "| Linie | Verkehrsmittel | Betreiber | Kurse | Priorität |", "|---|---|---|---|---|"]
+        L += ["## Fahrplan-Linien ohne OSM-Relation in der Region", "", "Häufigste Haltefolge; Kurse = an den Bezugstagen zusammen.", "",
+              "| Linie | Verkehrsmittel | Betreiber | Von – nach | Kurse | Priorität |", "|---|---|---|---|---|---|"]
         for r in sorted(gtfs_only, key=lambda r: (r.get("prioritaet") == "niedrig", -r["kurse"]))[:120]:
-            L.append(f"| {r['linie']} | {r['mode']} | {r['betreiber']} | {r['kurse']} | {r.get('prioritaet', '')} |")
+            L.append(f"| {r['linie']} | {r['mode']} | {r['betreiber']} | {r.get('von') or ''} – {r.get('nach') or ''} | "
+                     f"{r['kurse']} | {r.get('prioritaet', '')} |")
         L.append("")
     path.write_text("\n".join(L), encoding="utf-8")
 
