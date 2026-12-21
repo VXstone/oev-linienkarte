@@ -1,0 +1,2001 @@
+{
+ "stand": "2026-12-21",
+ "bezugstage": [
+  "2026-12-23",
+  "2026-12-26"
+ ],
+ "linien": [],
+ "osm_ohne_fahrplan": [
+  {
+   "relation": 89789,
+   "linie": "R 16",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R 16: Chur => Arosa",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 89792,
+   "linie": "RE24;RE4",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE4/RE24: Scuol-Tarasp => Klosters Platz => Landquart",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 89799,
+   "linie": "IR38",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "IR38: Chur => St. Moritz",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 89802,
+   "linie": "RE24;RE2",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE24/RE2: Landquart => Klosters Platz => Davos Platz",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 89815,
+   "linie": "RE13;RE1;R1",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE13/RE1/R1: Landquart => Klosters Platz => Filisur",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 89834,
+   "linie": "915",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R1/R11: Davos Platz => Filisur",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 89839,
+   "linie": "R15",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R15: Scuol-Tarasp => Pontresina",
+   "osm_haltestellen": 17,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 407724,
+   "linie": "923",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 923: Sur En → Tarasp",
+   "osm_haltestellen": 36,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1126984,
+   "linie": "631",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 631: St. Moritz → Lugano",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1389951,
+   "linie": "606",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 606: Chamues-ch → St. Moritz",
+   "osm_haltestellen": 33,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1749747,
+   "linie": "592",
+   "mode": "bus",
+   "betreiber": "BGB",
+   "name": "Bus 592: Bergün/Bravuogn => Val Tuors",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1752173,
+   "linie": "591",
+   "mode": "bus",
+   "betreiber": "BGB",
+   "name": "Bus 591: Bergün/Bravuogn => Stugl/Stuls",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2257824,
+   "linie": "701",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 701: Samedan → Le Prese",
+   "osm_haltestellen": 29,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2423958,
+   "linie": "851",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 851: Guarda, Staziun → Guarda, Cumün",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2458019,
+   "linie": "811",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 811: Zernez → Mals/Malles",
+   "osm_haltestellen": 54,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2458020,
+   "linie": "815",
+   "mode": "bus",
+   "betreiber": "ASL",
+   "name": "Bus 815: Zernez → Livigno",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2458041,
+   "linie": "832",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 832: Fuldera → Lü",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2458042,
+   "linie": "831",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 831: Fuldera → Pra da Vau",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2459154,
+   "linie": "921",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 921: Ftan → Samnaun-Dorf",
+   "osm_haltestellen": 31,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2462307,
+   "linie": "821",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 821: Müstair → Tirano",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2660653,
+   "linie": "621",
+   "mode": "bus",
+   "betreiber": "Ming Bus AG",
+   "name": "Bus 621: Furtschellasbahn => Baselgia => Maria => Furtschellasbahn",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2682945,
+   "linie": "183",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 183: Davos Platz => Lenzerheide/Lai",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2695617,
+   "linie": "913",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 913: Scuol-Tarasp → S-charl",
+   "osm_haltestellen": 26,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2897694,
+   "linie": "301",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 301: Davos Laret Landhaus => Davos Glaris Ortolfi",
+   "osm_haltestellen": 26,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 3258125,
+   "linie": "901",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 901: Scuol-Tarasp → Scuol, Plaz → Scuol-Tarasp",
+   "osm_haltestellen": 30,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4162673,
+   "linie": "608",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 608: Chamues-ch → Cinuos-chel-Brail",
+   "osm_haltestellen": 24,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4165078,
+   "linie": "331",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 331: Davos Platz => Susch (Flüelapass-Linie)",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5510571,
+   "linie": "222",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 222: Küblis => St. Antönien",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5670036,
+   "linie": "601",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 601: St. Moritz → Surlej",
+   "osm_haltestellen": 34,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6034434,
+   "linie": "609",
+   "mode": "bus",
+   "betreiber": "OBSM",
+   "name": "Bus 609: St. Moritz, Bahnhof → Youth Hostel",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6787868,
+   "linie": "182",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 182 (Julierpass-Linie): Chur => St. Moritz",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6949381,
+   "linie": "604",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 604: Pontresina => Chiavenna",
+   "osm_haltestellen": 28,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 7933483,
+   "linie": "902",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 902: Scuol-Tarasp → Scuol, Ospidal/Spital → Scuol-Tarasp",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 8009425,
+   "linie": "RE9",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE9: St. Moritz => Tirano",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 8370995,
+   "linie": "572",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 572: Filisur => Tiefencastel",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10739914,
+   "linie": "620",
+   "mode": "bus",
+   "betreiber": "OGS",
+   "name": "Bus 620: Corvatschbahn → Mandra",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12173387,
+   "linie": "601",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 601: Surlej → St. Moritz",
+   "osm_haltestellen": 32,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12173963,
+   "linie": "605",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 605: St. Moritz → Sils/Segl Maria",
+   "osm_haltestellen": 17,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12174198,
+   "linie": "605",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 605: Sils/Segl Maria → St. Moritz",
+   "osm_haltestellen": 17,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12175242,
+   "linie": "609",
+   "mode": "bus",
+   "betreiber": "OBSM",
+   "name": "Bus 609: Youth Hostel → St. Moritz, Bahnhof",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12182196,
+   "linie": "606",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 606: St. Moritz → Chamues-ch",
+   "osm_haltestellen": 35,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12182493,
+   "linie": "812",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 812: Cinuos-chel-Brail → Zernez",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12182591,
+   "linie": "812",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 812: Zernez → Cinuos-chel-Brail",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12183190,
+   "linie": "608",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 608: Cinuos-chel-Brail → Chamues-ch",
+   "osm_haltestellen": 24,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12205512,
+   "linie": "41",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 41: Peist => Chur",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12205515,
+   "linie": "41",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 41: Chur => Peist",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12206036,
+   "linie": "62",
+   "mode": "bus",
+   "betreiber": "AVB",
+   "name": "Bus 62: Hörnli => Prätschli",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12208377,
+   "linie": "61",
+   "mode": "bus",
+   "betreiber": "AVB",
+   "name": "Bus 61: Untersee => Hörnli",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12208378,
+   "linie": "61",
+   "mode": "bus",
+   "betreiber": "AVB",
+   "name": "Bus 61: Hörnli => Untersee",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12208379,
+   "linie": "62",
+   "mode": "bus",
+   "betreiber": "AVB",
+   "name": "Bus 62: Prätschli => Hörnli",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12214206,
+   "linie": "182",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 182 (Julierpass-Linie): St. Moritz => Chur",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12216688,
+   "linie": "183",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 183: Lenzerheide/Lai => Davos Platz",
+   "osm_haltestellen": 21,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12220346,
+   "linie": "221",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 221: Küblis => Schiers",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12220347,
+   "linie": "221",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 221: Küblis => Schiers",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12220348,
+   "linie": "221",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 221: Strahlegg => Schiers",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12220349,
+   "linie": "221",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 221: Schiers => Küblis",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12220350,
+   "linie": "221",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 221: Schiers => Strahlegg",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12220351,
+   "linie": "221",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 221: Schiers => Küblis",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12220999,
+   "linie": "222",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 222: St. Antönien => Küblis",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12221000,
+   "linie": "222",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 222: St. Antönien, Garstett P6 => Küblis",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12221001,
+   "linie": "222",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 222: Küblis => St. Antönien, Garstett P6",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12221565,
+   "linie": "223",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 223: Tälfsch => Küblis",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12221566,
+   "linie": "223",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 223: Küblis => Tälfsch",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12230963,
+   "linie": "223",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 223: Tälfsch => Conters",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12230974,
+   "linie": "223",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 223: Küblis => Conters",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12230976,
+   "linie": "223",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 223: Conters => Küblis",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12230977,
+   "linie": "223",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 223: Conters => Tälfsch",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12231001,
+   "linie": "225",
+   "mode": "bus",
+   "betreiber": "Heuberge AG",
+   "name": "Bus 225: Küblis => Fideris Heuberg",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12231003,
+   "linie": "225",
+   "mode": "bus",
+   "betreiber": "Heuberge AG",
+   "name": "Bus 225: Fideris Heuberg => Küblis",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12232221,
+   "linie": "231",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 231: Küblis => Klosters",
+   "osm_haltestellen": 30,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12232308,
+   "linie": "231",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 231: Klosters => Küblis",
+   "osm_haltestellen": 30,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12232921,
+   "linie": "232",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 232: Monbiel => Klosters",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12232922,
+   "linie": "232",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 232: Monbiel => Klosters",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12232923,
+   "linie": "232",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 232: Klosters => Monbiel",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12232924,
+   "linie": "232",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 232: Klosters => Monbiel",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12232967,
+   "linie": "234",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 234: Oberselfranga => Klosters",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12232968,
+   "linie": "234",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 234: Klosters => Oberselfranga",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12233099,
+   "linie": "235",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 235: Madrisabahn => Klosters",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12233100,
+   "linie": "235",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 235: Klosters => Madrisabahn",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12235614,
+   "linie": "237",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 237: Russna => Klosters",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12235615,
+   "linie": "237",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 237: Klosters => Russna",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236122,
+   "linie": "301",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 301: Davos Platz Spital => Davos Dorf",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236123,
+   "linie": "301",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 301: Davos Glaris Ortolfi => Davos Wolfgang",
+   "osm_haltestellen": 27,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236124,
+   "linie": "301",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 301: Davos Glaris Ortolfi => Davos Laret Landhaus",
+   "osm_haltestellen": 29,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236125,
+   "linie": "301",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 301: Davos Dorf => Davos Platz Spital",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236126,
+   "linie": "301",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 301: Davos Wolfgang => Davos Glaris Ortolfi",
+   "osm_haltestellen": 25,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236200,
+   "linie": "303",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 303: Davos Platz => Davos Dorf",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236201,
+   "linie": "303",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 303: Davos Dorf Stilli => Davos Platz",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236268,
+   "linie": "304",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 304: Davos Platz => Davos Dorf Stilli",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236269,
+   "linie": "304",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 304: Davos Dorf => Davos Platz",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236334,
+   "linie": "308",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 308: Sertig => Davos Platz",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236335,
+   "linie": "308",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 308: Davos Clavadel Klinik => Davos Platz",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236336,
+   "linie": "308",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 308: Davos Platz => Davos Clavadel Klinik",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236337,
+   "linie": "308",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 308: Davos Platz => Sertig",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236383,
+   "linie": "310",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 310: Davos Monstein => Davos Glaris",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236384,
+   "linie": "310",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 310: Davos Glaris => Davos Monstein",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236524,
+   "linie": "312",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 312: Dürrboden => Davos Dorf",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236525,
+   "linie": "312",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 312: Davos Dorf => Dürrboden",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236549,
+   "linie": "313",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 313: Davos Dorf Duchli => Davos Dorf",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236550,
+   "linie": "313",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 313: Davos Dorf => Davos Dorf Duchli",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236551,
+   "linie": "313",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 313: Davos Dischma Teufi => Davos Dorf",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236552,
+   "linie": "313",
+   "mode": "bus",
+   "betreiber": "VBD",
+   "name": "Bus 313: Davos Dorf => Davos Dischma Teufi",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12236740,
+   "linie": "331",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 331: Susch => Davos Platz (Flüelapass-Linie)",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12270154,
+   "linie": "572",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 572: Tiefencastel => Filisur",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12270476,
+   "linie": "591",
+   "mode": "bus",
+   "betreiber": "BGB",
+   "name": "Bus 591: Stugl/Stuls => Bergün/Bravuogn",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12270491,
+   "linie": "592",
+   "mode": "bus",
+   "betreiber": "BGB",
+   "name": "Bus 592: Val Tuors => Bergün/Bravuogn",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12270538,
+   "linie": "593",
+   "mode": "bus",
+   "betreiber": "LPF",
+   "name": "Bus 593: Chamues-ch => Preda",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12270539,
+   "linie": "593",
+   "mode": "bus",
+   "betreiber": "LPF",
+   "name": "Bus 593: Preda => Chamues-ch",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12271290,
+   "linie": "602",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 602: Surlej → Bernina",
+   "osm_haltestellen": 55,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12271291,
+   "linie": "602",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 602: Bernina → Surlej",
+   "osm_haltestellen": 57,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12271310,
+   "linie": "602",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 602: Silvaplana → Pontresina",
+   "osm_haltestellen": 39,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12271311,
+   "linie": "607",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 607: Samedan → Pontresina",
+   "osm_haltestellen": 23,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12271312,
+   "linie": "602",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 602: Pontresina → Silvaplana",
+   "osm_haltestellen": 41,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12271313,
+   "linie": "607",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 607: Pontresina → Samedan",
+   "osm_haltestellen": 19,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12271498,
+   "linie": "604",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 604: Pontresina → Maloja",
+   "osm_haltestellen": 25,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12271585,
+   "linie": "604",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 604: Chiavenna => Pontresina",
+   "osm_haltestellen": 27,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12271637,
+   "linie": "604",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 604: Maloja → Pontresina",
+   "osm_haltestellen": 23,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12273375,
+   "linie": "601",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 601: Sils/Segl Maria → St. Moritz",
+   "osm_haltestellen": 43,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12273376,
+   "linie": "601",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 601: St. Moritz → Sils/Segl Maria",
+   "osm_haltestellen": 45,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12273411,
+   "linie": "608",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 608: S-chanf, Parc Naziunal → Chamues-ch",
+   "osm_haltestellen": 22,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12273412,
+   "linie": "608",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 608: Chamues-ch → S-chanf, Parc Naziunal",
+   "osm_haltestellen": 22,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12278107,
+   "linie": "621",
+   "mode": "bus",
+   "betreiber": "Ming Bus AG",
+   "name": "Bus 621: Furtschellasbahn => Maria => Baselgia => Furtschellasbahn",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12278732,
+   "linie": "631",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 631: Lugano → St. Moritz",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12285472,
+   "linie": "701",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 701: Le Prese → Samedan",
+   "osm_haltestellen": 29,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12285832,
+   "linie": "702",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 702: Campocologno → Percosta",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12285916,
+   "linie": "702",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 702: Percosta → Campocologno",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12285936,
+   "linie": "703",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 703: Alp Camp → Sfazù",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12285937,
+   "linie": "703",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 703: Sfazú → Alp Camp",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12286033,
+   "linie": "705",
+   "mode": "bus",
+   "betreiber": "ASL",
+   "name": "Bus 705: St. Moritz → Livigno",
+   "osm_haltestellen": 22,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12286056,
+   "linie": "705",
+   "mode": "bus",
+   "betreiber": "ASL",
+   "name": "Bus 705: Livigno → St. Moritz",
+   "osm_haltestellen": 22,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12286083,
+   "linie": "707",
+   "mode": "bus",
+   "betreiber": "ASL",
+   "name": "Bus 707: Tirano → Livigno",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12286084,
+   "linie": "707",
+   "mode": "bus",
+   "betreiber": "ASL",
+   "name": "Bus 707: Livigno → Tirano",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12289360,
+   "linie": "811",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 811: Mals/Malles → Zernez",
+   "osm_haltestellen": 54,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12289515,
+   "linie": "815",
+   "mode": "bus",
+   "betreiber": "ASL",
+   "name": "Bus 815: Livigno → Zernez",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12289916,
+   "linie": "821",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 821: Tirano → Müstair",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12290049,
+   "linie": "822",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 822: Sportbus Val Müstair: Minschuns => Müstair",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12290050,
+   "linie": "822",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 822: Sportbus Val Müstair: Müstair => Minschuns",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12290066,
+   "linie": "831",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 831: Pra da Vau → Fuldera",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12290070,
+   "linie": "832",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 832: Lü → Fuldera",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12290083,
+   "linie": "851",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 851: Guarda, Cumün → Guarda, Staziun",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12290177,
+   "linie": "900",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 900: Scuol-Tarasp → Scuol, Ospidal/Spital → Scuol, Plaz → Scuol-Tarasp",
+   "osm_haltestellen": 43,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12290212,
+   "linie": "913",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 913: S-charl → Scuol-Tarasp",
+   "osm_haltestellen": 26,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293087,
+   "linie": "921",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 921: Ftan → Scuol-Tarasp",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293088,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Scuol-Tarasp → Martina",
+   "osm_haltestellen": 37,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293158,
+   "linie": "921",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 921: Scuol-Tarasp → Sent → Samnaun-Dorf",
+   "osm_haltestellen": 35,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293159,
+   "linie": "921",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 921: Scuol-Tarasp → Martina",
+   "osm_haltestellen": 25,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293173,
+   "linie": "921",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 921: Samnaun-Dorf → Sent → Scuol-Tarasp",
+   "osm_haltestellen": 35,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293174,
+   "linie": "921",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 921: Scuol-Tarasp → Ftan",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293175,
+   "linie": "921",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 921: Martina → Scuol-Tarasp",
+   "osm_haltestellen": 25,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293176,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Martina → Scuol-Tarasp",
+   "osm_haltestellen": 25,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293263,
+   "linie": "923",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 923: Scuol-Tarasp → Sent",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293264,
+   "linie": "923",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 923: Tarasp → Scuol-Tarasp",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293265,
+   "linie": "923",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 923: Tarasp → Sur En",
+   "osm_haltestellen": 36,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293266,
+   "linie": "923",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 923: Sent → Scuol-Tarasp",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293267,
+   "linie": "923",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 923: Scuol-Tarasp → Tarasp",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293293,
+   "linie": "925",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 925: Val Sinestra → Scuol → Scuol-Tarasp",
+   "osm_haltestellen": 24,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293294,
+   "linie": "925",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 925: Scuol-Tarasp → Val Sinestra",
+   "osm_haltestellen": 24,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293307,
+   "linie": "931",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 931: Vnà → Ramosch",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293308,
+   "linie": "931",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 931: Ramosch → Vnà",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293317,
+   "linie": "941",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 941: Tschlin → Strada i. E.",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293318,
+   "linie": "941",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 941: Strada i. E. → Tschlin",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12293418,
+   "linie": "921",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 921: Samnaun-Dorf → Ftan",
+   "osm_haltestellen": 31,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 14616806,
+   "linie": "PE",
+   "mode": "train",
+   "betreiber": "MGB",
+   "name": "Glacier Express: St. Moritz => Zermatt",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 14616807,
+   "linie": "PE",
+   "mode": "train",
+   "betreiber": "MGB",
+   "name": "Glacier Express: Zermatt => St. Moritz",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 19184852,
+   "linie": "R28",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "Viaduktshuttle: Alvaneu => Filisur",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 19184853,
+   "linie": "R28",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "Viaduktshuttle: Filisur => Alvaneu",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 19391746,
+   "linie": "R15",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R15: Pontresina => Scuol-Tarasp",
+   "osm_haltestellen": 17,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 19392474,
+   "linie": "R 16",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R 16: Arosa => Chur",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 19392623,
+   "linie": "RE13;RE3",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE13/RE3: Landquart => Klosters Platz => St. Moritz",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 19392909,
+   "linie": "IR38",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "IR38: St. Moritz => Chur",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 19392910,
+   "linie": "915",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R1/R11: Filisur => Davos Platz",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20688956,
+   "linie": "RE 6",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE 6: Chur => Arosa",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20688957,
+   "linie": "RE 6",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE 6: Arosa => Chur",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20698413,
+   "linie": "R19",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R19: St. Moritz => Tirano",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20698414,
+   "linie": "PE BEX",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "Bernina Express: St. Moritz => Tirano",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20698416,
+   "linie": "PE BEX",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "Bernina Express: Tirano => St. Moritz",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20698417,
+   "linie": "RE9",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE9: Tirano => St. Moritz",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20698420,
+   "linie": "R19",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R19: Tirano => St. Moritz",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20786088,
+   "linie": "RE24;RE2",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE2/RE24: Davos Platz => Klosters Platz => Landquart",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20786089,
+   "linie": "RE24;RE4",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE24/RE4: Landquart => Klosters Platz => Scuol-Tarasp",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20786090,
+   "linie": "RE13;RE3",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "RE3/RE13: St. Moritz => Klosters Platz => Landquart",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20786091,
+   "linie": "RE13;RE1;R1",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "R1/RE1/RE13: Filisur => Klosters Platz => Landquart",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20796925,
+   "linie": "PE BEX",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "Bernina Express: Tirano => Chur",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20796926,
+   "linie": "PE BEX",
+   "mode": "train",
+   "betreiber": "RhB",
+   "name": "Bernina Express: Chur => Tirano",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21014187,
+   "linie": "603",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 603: St. Moritz Bad → Samedan",
+   "osm_haltestellen": 37,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21014188,
+   "linie": "603",
+   "mode": "bus",
+   "betreiber": "BuS/eb",
+   "name": "Bus 603: Samedan → St. Moritz Bad",
+   "osm_haltestellen": 37,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21014191,
+   "linie": "620",
+   "mode": "bus",
+   "betreiber": "OGS",
+   "name": "Bus 620: Mandra → Corvatschbahn",
+   "osm_haltestellen": 23,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21069829,
+   "linie": "925",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 925: Val Sinestra → Scuol-Tarasp",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21069830,
+   "linie": "925",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 925: Scuol → Val Sinestra",
+   "osm_haltestellen": 24,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21070829,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Ardez → Guarda",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21070830,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Guarda → Scuol-Tarasp",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21070831,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Guarda → Scuol",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21070832,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Scuol → Guarda",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21070836,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Sur En → Scuol-Tarasp",
+   "osm_haltestellen": 26,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21070837,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Scuol-Tarasp → Sur En",
+   "osm_haltestellen": 26,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21070838,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Scuol → Tarasp",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21070839,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Tarasp → Scuol",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21070840,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Scuol → Ftan",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21070841,
+   "linie": "922",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 922: Ftan → Scuol",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  }
+ ],
+ "fahrplan_ohne_osm": []
+}

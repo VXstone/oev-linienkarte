@@ -1,0 +1,2911 @@
+{
+ "stand": "2026-12-21",
+ "bezugstage": [
+  "2026-12-23",
+  "2026-12-26"
+ ],
+ "linien": [],
+ "osm_ohne_fahrplan": [
+  {
+   "relation": 26970,
+   "linie": "321",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 321: Toffen → Riggisberg",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 26989,
+   "linie": "S2",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S2: Langnau i.E. => Laupen",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 27108,
+   "linie": "S44",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S44: Solothurn => Thun",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 32754,
+   "linie": "100",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 100: Bern → Aarberg",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 32756,
+   "linie": "365",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 365: Aarberg → Seedorf BE",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 67302,
+   "linie": "S8",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "S8: Jegenstorf → Bern",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 160945,
+   "linie": "S1",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S1: Thun => Fribourg",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 324916,
+   "linie": "38",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 38: Mattstetten → Bäriswil BE → Schönbühl RBS",
+   "osm_haltestellen": 17,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 371334,
+   "linie": "S6",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S6: Schwarzenburg → Bern",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 371335,
+   "linie": "S5",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S5: Neuchâtel => Bern",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 371336,
+   "linie": "S51",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S51: Bern Brünnen Westside → Bern",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 371337,
+   "linie": "S52",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S52: Murten => Bern",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 371365,
+   "linie": "S7",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "S7: Bern → Worb Dorf",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 371366,
+   "linie": "S9",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "S9: Unterzollikofen → Bern",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1358500,
+   "linie": "7",
+   "mode": "tram",
+   "betreiber": "Bernmobil",
+   "name": "Tram 7: Bümpliz → Bahnhof → Ostring",
+   "osm_haltestellen": 24,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1358501,
+   "linie": "3",
+   "mode": "tram",
+   "betreiber": "Bernmobil",
+   "name": "Tram 3: Weissenbühl → Bahnhof",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1358503,
+   "linie": "6",
+   "mode": "tram",
+   "betreiber": "Bernmobil",
+   "name": "Tram 6: Fischermätteli → Bahnhof → Worb Dorf",
+   "osm_haltestellen": 26,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1358504,
+   "linie": "9",
+   "mode": "tram",
+   "betreiber": "Bernmobil",
+   "name": "Tram 9: Wankdorf Bahnhof → Bahnhof → Wabern",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1358972,
+   "linie": "15",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 15: Ostermundigen, Rüti → Bern, Bahnhof",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1359101,
+   "linie": "16",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 16: Spiegel, Gurten-Gartenstadt → Köniz, Zentrum",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1359131,
+   "linie": "17",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 17: Bern, Bahnhof → Köniz, Weiermatt",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1359172,
+   "linie": "19",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 19: Bern, Elfenau → Bahnhof → Spiegel, Blinzern",
+   "osm_haltestellen": 29,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1365023,
+   "linie": "26",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 26: Bern, Breitenrain → Wylergut",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1368148,
+   "linie": "28",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 28: Bern, Wankdorf Bahnhof → Weissenbühl Bahnhof",
+   "osm_haltestellen": 36,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1368209,
+   "linie": "30",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 30: Bern, Bahnhof → Marzilistrasse",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 1480103,
+   "linie": "M78",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus M78: Belp => Bern Bahnhof",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2145307,
+   "linie": "101",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 101: Bern → Hinterkappelen",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2552314,
+   "linie": "36",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 36: Bern, Breitenrain → Münchenbuchsee, Hüslimoos",
+   "osm_haltestellen": 37,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2566543,
+   "linie": "36",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 36: Münchenbuchsee, Hüslimoos → Bern, Breitenrain",
+   "osm_haltestellen": 38,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2578897,
+   "linie": "130",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 130: Thörishaus Dorf, Bahnhof → Neuenegg, Louelemoos",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 2655108,
+   "linie": "104",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 104: Bern → Wahlendorf",
+   "osm_haltestellen": 26,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 3313512,
+   "linie": "41",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 41: Zollikofen, Bahnhof → Bern, Breitenrain",
+   "osm_haltestellen": 19,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 3317086,
+   "linie": "28",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 28: Bern, Weissenbühl Bahnhof → Wankdorf Bahnhof",
+   "osm_haltestellen": 39,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4006930,
+   "linie": "S7",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "S7: Worb Dorf → Bern",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4089341,
+   "linie": "3",
+   "mode": "tram",
+   "betreiber": "Bernmobil",
+   "name": "Tram 3: Bahnhof → Weissenbühl",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4089818,
+   "linie": "6",
+   "mode": "tram",
+   "betreiber": "Bernmobil",
+   "name": "Tram 6: Worb Dorf → Bahnhof → Fischermätteli",
+   "osm_haltestellen": 25,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4113571,
+   "linie": "10",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 10: Schliern → Bern, Bahnhof",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4113619,
+   "linie": "15",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 15: Bern, Bahnhof → Ostermundigen, Rüti",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4113620,
+   "linie": "10",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 10: Bern, Bahnhof → Schliern",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4119093,
+   "linie": "102",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 102: Bern → Säriswil",
+   "osm_haltestellen": 22,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4119094,
+   "linie": "106",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 106: Bern → Zollikofen",
+   "osm_haltestellen": 25,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4119137,
+   "linie": "107",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 107: Bern → Uettligen",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4119243,
+   "linie": "40",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 40: Allmendingen bei Bern → Ittigen, Kappelisacker",
+   "osm_haltestellen": 29,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4152199,
+   "linie": "7",
+   "mode": "tram",
+   "betreiber": "Bernmobil",
+   "name": "Tram 7: Ostring → Bahnhof → Bümpliz",
+   "osm_haltestellen": 24,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4152298,
+   "linie": "41",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 41: Bern, Breitenrain → Zollikofen, Bahnhof",
+   "osm_haltestellen": 19,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4152315,
+   "linie": "16",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 16: Köniz, Zentrum → Spiegel, Gurten-Gartenstadt",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4152318,
+   "linie": "26",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 26: Bern, Wylergut → Breitenrain",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4152516,
+   "linie": "17",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 17: Köniz, Weiermatt → Bern, Bahnhof",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4152687,
+   "linie": "29",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 29: Niederwangen, Bahnhof → Wabern, Lindenweg",
+   "osm_haltestellen": 28,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4152731,
+   "linie": "31",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 31: Niederwangen, Erle → Bern, Brunnadernstrasse",
+   "osm_haltestellen": 33,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4152785,
+   "linie": "160",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 160: Konolfingen => Bern Flughafen",
+   "osm_haltestellen": 45,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4153064,
+   "linie": "31",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 31: Bern, Brunnadernstrasse → Niederwangen, Erle",
+   "osm_haltestellen": 28,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4153542,
+   "linie": "29",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 29: Wabern, Lindenweg → Niederwangen, Bahnhof",
+   "osm_haltestellen": 23,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4163642,
+   "linie": "27",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 27: Niederwangen, Bahnhof → Bern, Weyermannshaus Bad",
+   "osm_haltestellen": 17,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4163695,
+   "linie": "27",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 27: Bern, Weyermannshaus Bad → Niederwangen, Bahnhof",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4163805,
+   "linie": "32",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 32: Riedbach, Bahnhof → Bümpliz, Bachmätteli",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4163861,
+   "linie": "32",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 32: Bümpliz, Bachmätteli → Riedbach, Bahnhof",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4163942,
+   "linie": "21",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 21: Bern, Bahnhof → Bremgarten BE, Stuckishaus",
+   "osm_haltestellen": 23,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4163943,
+   "linie": "21",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 21: Bremgarten BE, Stuckishaus → Bern, Bahnhof",
+   "osm_haltestellen": 22,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4164261,
+   "linie": "40",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 40: Ittigen, Kappelisacker → Allmendingen bei Bern",
+   "osm_haltestellen": 29,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4175808,
+   "linie": "34",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 34: Unterzollikofen, Bahnhof → Zollikofen, Hirzenfeld",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4175859,
+   "linie": "43",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 43: Ittigen, Bahnhof → Kappelisacker",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4175944,
+   "linie": "46",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 46: Bolligen, Bahnhof → Habstetten, Rössli",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4175945,
+   "linie": "47",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 47: Ittigen, Mannenberg → Bolligen, Bahnhof",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4177684,
+   "linie": "44",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 44: Bolligen, Bahnhof → Gümligen, Sonnenfeld",
+   "osm_haltestellen": 32,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4177728,
+   "linie": "44",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 44: Gümligen, Sonnenfeld → Bolligen, Bahnhof",
+   "osm_haltestellen": 29,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4177735,
+   "linie": "44",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 44: Bolligen → Ostermundigen",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4178266,
+   "linie": "48",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 48: Papiermühle → Ittigen → Habstetten, Rössli",
+   "osm_haltestellen": 27,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4208149,
+   "linie": "332",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 332: Belp, Bahnhof → Aemmenmatt",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4211651,
+   "linie": "332",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 332: Belp, Aemmenmatt → Bahnhof",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4211964,
+   "linie": "331",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 331: Belp, Bahnhof → Riedli",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4211965,
+   "linie": "331",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 331: Belp, Riedli → Bahnhof",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4212393,
+   "linie": "160",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 160: Bern Flughafen => Konolfingen",
+   "osm_haltestellen": 48,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4215379,
+   "linie": "M81",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus M81: Bern Bahnhof → Bern, Monbijou → Liebefeld, Liebefeld Park → Köniz, Schloss → Schliern, Bus-Endstation",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4235650,
+   "linie": "47",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 47: Bolligen, Bahnhof → Ittigen, Mannenberg",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4235793,
+   "linie": "340",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 340: Niedermuhlern → Kühlewil → Wabern",
+   "osm_haltestellen": 30,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4279966,
+   "linie": "44",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 44: Bolligen → Gümligen",
+   "osm_haltestellen": 30,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4279967,
+   "linie": "44",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 44: Ostermundigen → Bolligen",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4279993,
+   "linie": "44",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 44: Gümligen → Bolligen",
+   "osm_haltestellen": 27,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4280033,
+   "linie": "40",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 40: Ittigen, Kappelisacker → Gümligen, Sonnenfeld",
+   "osm_haltestellen": 31,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4280034,
+   "linie": "40",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 40: Gümligen, Sonnenfeld → Ittigen, Kappelisacker",
+   "osm_haltestellen": 31,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4284806,
+   "linie": "38",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 38: Schönbühl RBS → Mattstetten",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4284864,
+   "linie": "38",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 38: Mattstetten → Schönbühl RBS",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4284865,
+   "linie": "38",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 38: Schönbühl RBS → Bäriswil BE",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4521004,
+   "linie": "M78",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus M78: Bern Bahnhof => Wabern => Belp",
+   "osm_haltestellen": 29,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4600402,
+   "linie": "871",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 871: Jegenstorf → Balm bei Messen",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4645274,
+   "linie": "791",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 791: Worb Dorf → Walkringen",
+   "osm_haltestellen": 27,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 4845245,
+   "linie": "871",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 871: Balm bei Messen → Jegenstorf",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5507193,
+   "linie": "9",
+   "mode": "tram",
+   "betreiber": "Bernmobil",
+   "name": "Tram 9: Wabern → Bahnhof → Wankdorf Bahnhof",
+   "osm_haltestellen": 22,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5625356,
+   "linie": "S8",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "S8: Bern → Jegenstorf",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5625481,
+   "linie": "S9",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "S9: Bern → Unterzollikofen",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5625493,
+   "linie": "RE5",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "RE5: Bern → Fraubrunnen → Solothurn",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5625494,
+   "linie": "RE5",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "RE5: Solothurn → Fraubrunnen → Bern",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5660973,
+   "linie": "S3",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S3: Biel/Bienne => Belp",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5660974,
+   "linie": "S3",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S3: Belp => Biel/Bienne",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5661040,
+   "linie": "S6",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S6: Bern → Schwarzenburg",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5661082,
+   "linie": "S5",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S5: Bern => Avenches",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5661083,
+   "linie": "S5",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S5: Avenches => Bern",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5661084,
+   "linie": "S5",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S5: Bern => Neuchâtel",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5661649,
+   "linie": "S44",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S44: Thun => Solothurn",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5661655,
+   "linie": "S44",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S44: Thun => Sumiswald-Grünen",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5661669,
+   "linie": "S44",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S44: Sumiswald-Grünen => Thun",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5661696,
+   "linie": "S4",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S4: Thun => Langnau i.E.",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5661725,
+   "linie": "S4",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S4: Langnau i.E. => Thun",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5662965,
+   "linie": "S1",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S1: Fribourg => Thun",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5663075,
+   "linie": "S2",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S2: Laupen => Langnau i.E.",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5665396,
+   "linie": "570",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 570: Mühleberg → Oberei bei Mühleberg → Bern Brünnen Westside",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5665397,
+   "linie": "570",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 570: Bern Brünnen Westside → Oberei bei Mühleberg → Mühleberg",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5665720,
+   "linie": "560",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 560: Mühleberg → Gümmenen → Bern Brünnen Westside",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 5665721,
+   "linie": "560",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 560: Bern Brünnen Westside → Gümmenen → Mühleberg",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6295872,
+   "linie": "631",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 631: Köniz → Riggisberg",
+   "osm_haltestellen": 21,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6434667,
+   "linie": "451",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 451: Hindelbank => Bolligen",
+   "osm_haltestellen": 19,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6434692,
+   "linie": "451",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 451: Bolligen => Hindelbank",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6434709,
+   "linie": "781",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 781: Boll-Utzigen → Utzigen",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6434714,
+   "linie": "781",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 781: Utzigen → Boll-Utzigen",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6434717,
+   "linie": "782",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 782: Boll-Utzigen → Boll → Boll-Utzigen",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6434775,
+   "linie": "792",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 792: Worb Dorf → Biglen",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6434785,
+   "linie": "792",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 792: Biglen → Worb Dorf",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6434788,
+   "linie": "791",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 791: Walkringen → Worb Dorf",
+   "osm_haltestellen": 27,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6434801,
+   "linie": "793",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 793: Worb Dorf → Schlosswil → Grosshöchstetten",
+   "osm_haltestellen": 21,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6434812,
+   "linie": "793",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 793: Grosshöchstetten → Schlosswil → Worb Dorf",
+   "osm_haltestellen": 21,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6634844,
+   "linie": "105",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 105: Bern → Lyss",
+   "osm_haltestellen": 32,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6636954,
+   "linie": "101",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 101: Bern → Kappelenring",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6636955,
+   "linie": "101",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 101: Hinterkappelen → Bern",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 6636956,
+   "linie": "101",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 101: Kappelenring → Bern",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 7070322,
+   "linie": "131",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 131: Flamatt → Niedermettlen → Albligen",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 7509304,
+   "linie": "103",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 103: Bern, Hauptbahnhof → Neufeld P+R",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 7778122,
+   "linie": "898",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 898: Büren an der Aare → Schnottwil → Münchenbuchsee",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 7778142,
+   "linie": "898",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 898: Münchenbuchsee → Schnottwil → Büren an der Aare",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 7778252,
+   "linie": "871",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 871: Waltwil → Jegenstorf",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 7778255,
+   "linie": "871",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 871: Jegenstorf → Waltwil",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 8468175,
+   "linie": "8",
+   "mode": "tram",
+   "betreiber": "Bernmobil",
+   "name": "Tram 8: Saali → Bahnhof → Brünnen Westside Bahnhof",
+   "osm_haltestellen": 26,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 8468176,
+   "linie": "8",
+   "mode": "tram",
+   "betreiber": "Bernmobil",
+   "name": "Tram 8: Brünnen Westside Bahnhof → Bahnhof → Saali",
+   "osm_haltestellen": 27,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 8468182,
+   "linie": "19",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 19: Spiegel, Blinzern → Gurten-Gartenstadt → Bahnhof → Bern, Elfenau",
+   "osm_haltestellen": 40,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 8468183,
+   "linie": "19",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 19: Spiegel, Blinzern → Bahnhof → Bern, Elfenau",
+   "osm_haltestellen": 22,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9097957,
+   "linie": "22",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 22: Wabern, Kleinwabern → Bern, Brünnen Westside Bahnhof",
+   "osm_haltestellen": 23,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9184870,
+   "linie": "168",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 168: Worb Dorf => Trimstein => Münsingen",
+   "osm_haltestellen": 22,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9184871,
+   "linie": "168",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 168: Münsingen => Trimstein => Worb Dorf",
+   "osm_haltestellen": 22,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9184872,
+   "linie": "168",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 168: Worb Dorf => Münsingen",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9184873,
+   "linie": "168",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 168: Münsingen => Worb Dorf",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9248195,
+   "linie": "M19",
+   "mode": "bus",
+   "betreiber": "Moonliner",
+   "name": "Bus M19: Moonliner Belp -> Riggisberg",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9440396,
+   "linie": "34",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 34: Zollikofen, Hirzenfeld → Unterzollikofen → Bern, Bahnhof",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9440397,
+   "linie": "34",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 34: Bern, Bahnhof → Unterzollikofen → Zollikofen, Hirzenfeld",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9440398,
+   "linie": "34",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 34: Zollikofen, Hirzenfeld → Unterzollikofen, Bahnhof",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9440399,
+   "linie": "34",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 34: Unterzollikofen, Bahnhof → Betagtenheim → Zollikofen, Hirzenfeld",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9441939,
+   "linie": "S8",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "S8: Bätterkinden → Bern",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9441940,
+   "linie": "S8",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "S8: Bern → Bätterkinden",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9442534,
+   "linie": "40",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 40: Ittigen, Kappelisacker → Gümligen, Sonnenfeld → Allmendingen bei Bern",
+   "osm_haltestellen": 30,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9442575,
+   "linie": "44",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 44: Gümligen, Moosstrasse → Bahnhof",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9442576,
+   "linie": "44",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 44: Gümligen, Bahnhof → Moosstrasse",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9584649,
+   "linie": "S51",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S51: Bern → Bern Brünnen Westside",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9584650,
+   "linie": "S52",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S52: Bern => Murten",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9981185,
+   "linie": "25",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 25: Bern, Gäbelbach → Bümpliz",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 9981186,
+   "linie": "25",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 25: Bern, Bümpliz → Gäbelbach",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10018510,
+   "linie": "160",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 160: Belp => Bern Flughafen",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10018511,
+   "linie": "160",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 160: Bern Flughafen => Belp",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10394509,
+   "linie": "12",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 12: Bern, Zentrum Paul Klee → Bahnhof → Holligen",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10394510,
+   "linie": "12",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 12: Bern, Holligen → Bahnhof → Zentrum Paul Klee",
+   "osm_haltestellen": 21,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10394513,
+   "linie": "20",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 20: Bern, Wankdorf Bahnhof → Bahnhof → Länggasse",
+   "osm_haltestellen": 23,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10394514,
+   "linie": "20",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 20: Bern, Länggasse → Bahnhof → Wankdorf Bahnhof",
+   "osm_haltestellen": 23,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10394515,
+   "linie": "11",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 11: Bern, Neufeld P+R → Bahnhof",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10394516,
+   "linie": "11",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 11: Bern, Bahnhof → Neufeld P+R",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10402971,
+   "linie": "167",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 167: Oberdiessbach => Münsingen",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10402972,
+   "linie": "167",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 167: Münsingen => Oberdiessbach",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10402973,
+   "linie": "165",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 165: Kirchdorf BE => Münsingen",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10402974,
+   "linie": "165",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 165: Münsingen => Kirchdorf BE",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10402975,
+   "linie": "162",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 162: Münsingen, Bahnhof => Sonnhalde",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10402976,
+   "linie": "162",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 162: Münsingen, Sonnhalde => Bahnhof",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10402979,
+   "linie": "161",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 161: Münsingen, Spital => Bahnhof",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10402980,
+   "linie": "161",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 161: Münsingen, Bahnhof => Spital",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10411477,
+   "linie": "163",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 163: Münsingen, Brückreuti => Schlossmatt => Bahnhof",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10411478,
+   "linie": "163",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 163: Münsingen, Bahnhof => Schlossmatt => Brückreuti",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10411479,
+   "linie": "163",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 163: Münsingen, Bahnhof => PZM => Brückreuti",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10483552,
+   "linie": "101",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 101: Bern, Güterbahnhof → Hauptbahnhof",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10483553,
+   "linie": "101",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 101: Bern, Hauptbahnhof → Güterbahnhof",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10488766,
+   "linie": "106",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 106: Zollikofen → Bern",
+   "osm_haltestellen": 25,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10488813,
+   "linie": "103",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 103: Bern, Neufeld P+R → Hauptbahnhof",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10489040,
+   "linie": "107",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 107: Uettligen → Bern",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10490644,
+   "linie": "107",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 107: Zollikofen → Uettligen → Bern",
+   "osm_haltestellen": 32,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10490645,
+   "linie": "107",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 107: Bern → Uettligen → Zollikofen",
+   "osm_haltestellen": 31,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10496341,
+   "linie": "102",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 102: Säriswil → Bern",
+   "osm_haltestellen": 21,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10508129,
+   "linie": "104",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 104: Wahlendorf → Bern",
+   "osm_haltestellen": 26,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10515047,
+   "linie": "100",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 100: Aarberg → Bern",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10521708,
+   "linie": "105",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 105: Seedorf → Bern",
+   "osm_haltestellen": 27,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10521709,
+   "linie": "105",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 105: Bern → Seedorf",
+   "osm_haltestellen": 26,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 10521710,
+   "linie": "105",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 105: Lyss → Bern",
+   "osm_haltestellen": 34,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 11264551,
+   "linie": "365",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 365: Seedorf BE → Aarberg",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 11642464,
+   "linie": "22",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 22: Bern, Brünnen Westside Bahnhof → Wabern, Kleinwabern",
+   "osm_haltestellen": 24,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 11987718,
+   "linie": "30",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 30: Bern, Marzilistrasse → Bahnhof",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 11987719,
+   "linie": "28",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 28: Bern, Brunnadernstrasse → Wankdorf Bahnhof",
+   "osm_haltestellen": 23,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 11987720,
+   "linie": "28",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 28: Bern, Wankdorf Bahnhof → Brunnadernstrasse",
+   "osm_haltestellen": 24,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 11987721,
+   "linie": "19",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 19: Spiegel, Blinzern → Bern, Bahnhof",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 11987722,
+   "linie": "19",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 19: Bern, Bahnhof → Spiegel, Blinzern",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 11987725,
+   "linie": "31",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 31: Bern, Brunnadernstrasse → Bern, Europaplatz Bahnhof",
+   "osm_haltestellen": 20,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 11987726,
+   "linie": "31",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 31: Niederwangen, Erle → Bern, Europaplatz Bahnhof",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 11987727,
+   "linie": "31",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 31: Bern, Europaplatz Bahnhof → Niederwangen, Erle",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 11987728,
+   "linie": "31",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 31: Bern, Europaplatz Bahnhof → Bern, Brunnadernstrasse",
+   "osm_haltestellen": 21,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12114289,
+   "linie": "365",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 365: Seedorf BE → Lobsigen → Aarberg",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12117379,
+   "linie": "898",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 898: Zollikofen → Schnottwil → Büren an der Aare",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12117380,
+   "linie": "898",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 898: Büren an der Aare → Schnottwil → Zollikofen",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12120377,
+   "linie": "871",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 871: Messen → Jegenstorf",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12120378,
+   "linie": "871",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 871: Jegenstorf → Messen",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12120763,
+   "linie": "46",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 46: Habstetten, Rössli → Bolligen, Bahnhof",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12120764,
+   "linie": "48",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 48: Papiermühle → Ittigen → Habstetten → Bolligen, Altes Schulhaus",
+   "osm_haltestellen": 27,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12120765,
+   "linie": "48",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 48: Habstetten, Rössli → Boilligen → Papiermühle",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12120766,
+   "linie": "43",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 43: Ittigen, Kappelisacker → Bahnhof",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12120767,
+   "linie": "33",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 33: Bremgarten BE, Seftau → Worblaufen, Bahnhof",
+   "osm_haltestellen": 26,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12120768,
+   "linie": "33",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 33: Worblaufen, Bahnhof → Bremgarten BE, Seftau",
+   "osm_haltestellen": 28,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12122022,
+   "linie": "41",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 41: Papiermühle, Bahnhof → Zollikofen, Bahnhof",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12122023,
+   "linie": "41",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 41: Bern, Breitenrain → Papiermühle, Bahnhof",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12122189,
+   "linie": "38",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 38: Bäriswil BE → Schönbühl RBS",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12208526,
+   "linie": "36",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 36: Zollikofen → Münchenbuchsee, Hüslimoos",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12208527,
+   "linie": "36",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 36: Münchenbuchsee, Hüslimoos → Zollikofen",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12249569,
+   "linie": "RE5",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "RE5: Bern → Solothurn",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12249570,
+   "linie": "RE5",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "RE5: Solothurn → Bern",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12249571,
+   "linie": "S7",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "S7: Bolligen → Bern",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12249572,
+   "linie": "S7",
+   "mode": "train",
+   "betreiber": "RBS",
+   "name": "S7: Bern → Bolligen",
+   "osm_haltestellen": 5,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12345839,
+   "linie": "340",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 340: Wabern → Kühlewil → Niedermuhlern",
+   "osm_haltestellen": 29,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12345851,
+   "linie": "340",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 340: Wabern → Niedermuhlern",
+   "osm_haltestellen": 29,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12345852,
+   "linie": "340",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 340: Niedermuhlern → Wabern",
+   "osm_haltestellen": 30,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12360201,
+   "linie": "321",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 321: Toffen → Riggisberg → Rüeggisberg → Riggisberg",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12360202,
+   "linie": "321",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 321: Riggisberg → Toffen",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12382203,
+   "linie": "131",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 131: Albligen → Niedermettlen → Flamatt",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12382204,
+   "linie": "131",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 131: Flamatt → Albligen",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12382205,
+   "linie": "131",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 131: Albligen → Flamatt",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12382206,
+   "linie": "130",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 130: Neuenegg, Louelemoos → Thörishaus Dorf, Bahnhof",
+   "osm_haltestellen": 7,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12425696,
+   "linie": "793",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 793: Grosshöchstetten, Talacker → Worb Dorf",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12425697,
+   "linie": "793",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 793: Worb Dorf → Schlosswil → Grosshöchstetten, Talacker",
+   "osm_haltestellen": 21,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12425698,
+   "linie": "795",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 795: Rubigen → Worb Dorf",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12425699,
+   "linie": "795",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 795: Worb Dorf → Rubigen",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12425700,
+   "linie": "794",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 794: Rüfenacht, Sperlisacher → Worb Dorf",
+   "osm_haltestellen": 17,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12425701,
+   "linie": "794",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 794: Worb Dorf → Rüfenacht, Sperlisacher",
+   "osm_haltestellen": 17,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12425702,
+   "linie": "793",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 793: Grosshöchstetten → Worb Dorf",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12427369,
+   "linie": "160",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 160: Rubigen => Bern Flughafen",
+   "osm_haltestellen": 27,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12427370,
+   "linie": "160",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 160: Bern Flughafen => Rubigen",
+   "osm_haltestellen": 27,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12427371,
+   "linie": "160",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 160: Konolfingen => Münsingen",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12427372,
+   "linie": "160",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 160: Münsingen => Konolfingen",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12427373,
+   "linie": "163",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 163: Münsingen, Brückreuti => Badi => Bahnhof",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12427374,
+   "linie": "163",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 163: Münsingen, Brückreuti => PZM => Bahnhof",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12427375,
+   "linie": "163",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 163: Münsingen, Brückreuti => Zelgweg => Bahnhof",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12427376,
+   "linie": "163",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 163: Münsingen, Brückreuti => Lindenweg => Bahnhof",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12427377,
+   "linie": "163",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 163: Münsingen, Bahnhof => Lindenweg => Brückreuti",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12427378,
+   "linie": "163",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 163: Münsingen, Bahnhof => Zelgweg => Brückreuti",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12427379,
+   "linie": "163",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 163: Münsingen, Bahnhof => Badi => Brückreuti",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12441489,
+   "linie": "560",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 560: Bern Brünnen Westside → Allenlüften → Mühleberg",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12441490,
+   "linie": "560",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 560: Mühleberg → Allenlüften → Bern Brünnen Westside",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12444874,
+   "linie": "631",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 631: Riggisberg → Köniz",
+   "osm_haltestellen": 21,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12468639,
+   "linie": "621",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 621: Oberbalm → Niederscherli",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 12468640,
+   "linie": "621",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 621: Niederscherli → Oberbalm",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 15417818,
+   "linie": "RE2",
+   "mode": "train",
+   "betreiber": "tpf",
+   "name": "RE2: Broc-Chocolaterie => Bern",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 15418771,
+   "linie": "S31",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S31: Belp => Biel/Bienne",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 15418851,
+   "linie": "S31",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S31: Biel/Bienne => Belp",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 17732995,
+   "linie": "S46",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S46: Solothurn => Ostermundigen",
+   "osm_haltestellen": 4,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 17733316,
+   "linie": "S11",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S11: Thun => Bern",
+   "osm_haltestellen": 6,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 17744673,
+   "linie": "S22",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S22: Langnau i.E. => Bern",
+   "osm_haltestellen": 3,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 17744780,
+   "linie": "S22",
+   "mode": "train",
+   "betreiber": "BLS",
+   "name": "S22: Bern => Langnau i.E.",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 18479782,
+   "linie": "33",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 33: Bremgarten BE, Seftau → Ittigen, Talgut-Zentrum",
+   "osm_haltestellen": 38,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 18479903,
+   "linie": "33",
+   "mode": "bus",
+   "betreiber": "RBS",
+   "name": "Bus 33: Ittigen, Talgut-Zentrum → Bremgarten BE, Seftau",
+   "osm_haltestellen": 40,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20367818,
+   "linie": "M10",
+   "mode": "bus",
+   "betreiber": "Verkehrsbetriebe Biel",
+   "name": "Moonliner M10: Biel/Bienne, Bahnhof/Gare → Brügg → Studen → Lyss → Schüpfen → Bern, Bahnhof",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20367819,
+   "linie": "M10",
+   "mode": "bus",
+   "betreiber": "Verkehrsbetriebe Biel",
+   "name": "Moonliner M10: Bern, Bahnhof → Schüpfen → Lyss → Studen → Brügg → Biel/Bienne, Bahnhof/Gare → Biel/Bienne, Orpundplatz",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20367821,
+   "linie": "M10",
+   "mode": "bus",
+   "betreiber": "Verkehrsbetriebe Biel",
+   "name": "Moonliner M10: Bern, Bahnhof → Schüpfen → Lyss → Studen → Brügg → Biel/Bienne, Bahnhof/Gare",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20375867,
+   "linie": "M74",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M74: Bern, Ostring → Sonnenhof",
+   "osm_haltestellen": 2,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20375869,
+   "linie": "M74",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M74: Bern, Ostring → Bärenpark → Bahnhof",
+   "osm_haltestellen": 9,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20375871,
+   "linie": "M74",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M74: Bern, Bahnhof → Bärenpark → Schosshalde → Ostring",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20376454,
+   "linie": "M71",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M71: Bern, Guisanplatz Expo → Breitenrain → Bahnhof",
+   "osm_haltestellen": 8,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20376455,
+   "linie": "M71",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M71: Bern, Bahnhof → Breitenrain → Guisanplatz Expo",
+   "osm_haltestellen": 10,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20378963,
+   "linie": "M88",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M88: Bern, Länggasse → Bahnhof",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20378964,
+   "linie": "M88",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M88: Bern, Bahnhof → Länggasse",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20379341,
+   "linie": "M89",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M89: Bremgarten BE, Stuckishaus → Bern, Rossfeld → Bern, Bierhübeli → Bern, Bahnhof",
+   "osm_haltestellen": 23,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20379342,
+   "linie": "M89",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M89: Bern, Bahnhof → Bern, Bierhübeli → Bern, Rossfeld → Bremgarten BE, Stuckishaus",
+   "osm_haltestellen": 24,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20382700,
+   "linie": "M76",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M76: Bern, Saali → Thunplatz → Bahnhof",
+   "osm_haltestellen": 12,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20382701,
+   "linie": "M76",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M76: Bern, Bahnhof → Thunplatz → Saali",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20392557,
+   "linie": "M73",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M73: Ostermundigen, Rüti → Bern, Rosengarteni → Bern, Bahnhof",
+   "osm_haltestellen": 17,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20392558,
+   "linie": "M73",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M73: Bern, Bahnhof → Bern, Rosengarteni → Ostermundigen, Wegmühlegässli",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20392559,
+   "linie": "M73",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M73: Bern, Bahnhof → Bern, Rosengarteni → Ostermundigen, Rüti",
+   "osm_haltestellen": 19,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20392560,
+   "linie": "M73",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M73: Bern, Bahnhof → Bern, Rosengarten → Ostermundigen, Tiefenmösli → Ostermundigen, Rüti",
+   "osm_haltestellen": 25,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20407689,
+   "linie": "M77",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M77: Bern, Elfenau → Tierpark → Bahnhof",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20407690,
+   "linie": "M77",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M77: Bern, Bahnhof → Tierpark → Elfenau",
+   "osm_haltestellen": 17,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20414192,
+   "linie": "M82",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M82: Spiegel, Blinzern → Köniz → Bern, Bahnhof",
+   "osm_haltestellen": 17,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20414193,
+   "linie": "M82",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M82: Bern, Bahnhof → Bern, Wander → Spiegel, Blinzern",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20424893,
+   "linie": "M81",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus M81: Schliern, Bus-Endstation → Köniz, Schloss → Liebefeld, Liebefeld Park → Bern, Monbijou → Bern Bahnhof",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20704338,
+   "linie": "M80",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M80: Köniz, Weiermatt → Bern, Fischermätteli → Bern, Brunnhof → Bern Bahnhof",
+   "osm_haltestellen": 14,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20704343,
+   "linie": "M80",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M80: Bern Bahnhof → Bern, Brunnhof → Bern, Fischermätteli → Köniz, Weiermatt",
+   "osm_haltestellen": 16,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20979484,
+   "linie": "M79",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M79: Wabern, Kleinwabern → Wabern, Tram-Endstation → Bern, Sandrain → Bern, Sulgenau → Bern Bahnhof",
+   "osm_haltestellen": 15,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 20979485,
+   "linie": "M79",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Moonliner M79: Bern Bahnhof → Bern, Sulgenau → Bern, Sandrain → Wabern, Tram-Endstation → Wabern, Kleinwabern",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21143885,
+   "linie": "560",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 560: Bern Brünnen Westside → Mühleberg",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 21143886,
+   "linie": "560",
+   "mode": "bus",
+   "betreiber": "PostAuto AG",
+   "name": "Bus 560: Mühleberg → Bern Brünnen Westside",
+   "osm_haltestellen": 11,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 23098181,
+   "linie": "333",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 333: Belp, Bahnhof → Hühnerhubel",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 23098182,
+   "linie": "333",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 333: Hühnerhubel → Belp, Bahnhof",
+   "osm_haltestellen": 13,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  },
+  {
+   "relation": 23134842,
+   "linie": "331",
+   "mode": "bus",
+   "betreiber": "Bernmobil",
+   "name": "Bus 331: Belp, Riedli → Belp, Aemmenmatt → Bahnhof",
+   "osm_haltestellen": 18,
+   "status": "ohne_fahrplan",
+   "grund": "Liniennummer im Fahrplan nicht gefunden"
+  }
+ ],
+ "fahrplan_ohne_osm": []
+}

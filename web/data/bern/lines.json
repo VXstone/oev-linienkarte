@@ -1689,11 +1689,13 @@
   ],
   "namen": [
    "Bus 331: Belp, Bahnhof → Riedli",
-   "Bus 331: Belp, Riedli → Bahnhof"
+   "Bus 331: Belp, Riedli → Bahnhof",
+   "Bus 331: Belp, Riedli → Belp, Aemmenmatt → Bahnhof"
   ],
   "relationen": [
    4211964,
-   4211965
+   4211965,
+   23134842
   ]
  },
  "bus_Bernmobil_M81": {
@@ -2190,7 +2192,7 @@
    "Moonliner"
   ],
   "namen": [
-   "Bus M19: Moonliner Belp -> Gurzelen"
+   "Bus M19: Moonliner Belp -> Riggisberg"
   ],
   "relationen": [
    9248195
@@ -2844,7 +2846,7 @@
    "Bernmobil"
   ],
   "namen": [
-   "Moonliner M82: Spiegel, Blinzern → Bern, Wander → Bern, Bahnhof",
+   "Moonliner M82: Spiegel, Blinzern → Köniz → Bern, Bahnhof",
    "Moonliner M82: Bern, Bahnhof → Bern, Wander → Spiegel, Blinzern"
   ],
   "relationen": [
