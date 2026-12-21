@@ -222,8 +222,12 @@ def ref_variants(ref, name):
         part = part.strip()
         if part:
             out.add(nref(part))
-            if not re.search(r"\d", part):      # «PE BEX» -> PE; «RE 6» bleibt RE6
-                out.add(nref(part.split()[0]))
+            if not re.search(r"\d", part):      # «PE BEX» -> PE, BEX; «RE 6» bleibt RE6
+                out.update(nref(t) for t in part.split())
+    nm = (name or "").lower()
+    for key, short in (("glacier express", "GEX"), ("bernina express", "BEX")):
+        if key in nm:
+            out.add(short)
     head = (name or "").split(":")[0]
     if ":" in (name or ""):
         for m in re.finditer(r"\b([A-Z]{1,3}\s?\d{1,3})\b", head):
