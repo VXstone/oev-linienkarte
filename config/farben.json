@@ -1,5 +1,5 @@
 {
- "_info": "Feste Linienfarben, die vor dem OSM-Tag colour gelten. Eine Regel greift, wenn route, betreiber (Regex auf operator+network) und ref passen und die Linienmitte in bbox [S,W,N,E] liegt. Ortslinien (Nr. < 100) gelten nur in der Agglomeration Bern, weil Biel, Solothurn und Fribourg dieselben Nummern haben.",
+ "_info": "Feste Linienfarben, die vor dem OSM-Tag colour gelten. Eine Regel greift, wenn route, betreiber (Regex auf operator+network) und ref passen und die Linienmitte in bbox [S,W,N,E] liegt. Ortslinien (Nr. < 100) gelten nur in der Agglomeration Bern, weil Biel, Solothurn und Fribourg dieselben Nummern haben. Regionale Libero-Pläne und engadin mobil (Dez. 2026): Farben automatisch aus den Nummern-Kästchen der PDF-Pläne gelesen (skripte/farben_aus_plan.py), gültig im Gebiet des Plans; Bernmobil-Regeln gehen vor. Reihenfolge: Bernmobil-Ortslinien, dann Regionalpläne (zeigen die Regionallinien im Detail), dann Zonenplan Bern für übrige Regionallinien, dann Bahn.",
  "regeln": [
   {
    "name": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027) – Ortslinien",
@@ -47,6 +47,284 @@
     "44": "665f0d",
     "46": "b0a907",
     "47": "e54f53"
+   }
+  },
+  {
+   "name": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+   "_plan": "Liniennetz_Libero_Thun_und_Umgebung_27.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.6,
+    7.48,
+    46.86,
+    7.95
+   ],
+   "farben": {
+    "1": "ee302f",
+    "2": "3a3982",
+    "3": "9d654d",
+    "4": "00a650",
+    "5": "00a99d",
+    "6": "d60080",
+    "7": "74489d",
+    "21": "00aeef",
+    "22": "fcbc7e",
+    "24": "f391bc",
+    "25": "601f21",
+    "31": "a154a1",
+    "32": "a5cf4c",
+    "33": "f69788",
+    "41": "529dba",
+    "42": "9a9b39",
+    "43": "ffcb20",
+    "44": "7b096b",
+    "50": "9b95c9",
+    "51": "f7941d",
+    "53": "5fc3ad",
+    "55": "4fb848",
+    "56": "d60080",
+    "57": "f69788",
+    "58": "529dba",
+    "60": "da471f",
+    "61": "7b096b",
+    "62": "9b95c9",
+    "63": "f7941d",
+    "65": "601f21",
+    "66": "a5cf4c",
+    "101": "ea5a5b",
+    "102": "4bc0ad",
+    "103": "800041",
+    "104": "5ba3bc",
+    "105": "5e5913",
+    "106": "f99d28",
+    "108": "729331",
+    "167": "a5cf4c",
+    "210": "529dba",
+    "252": "800041"
+   }
+  },
+  {
+   "name": "Libero Liniennetz Worb (Fahrplan 2027)",
+   "_plan": "liniennetz_libero_worb_27.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.86,
+    7.48,
+    47.06,
+    7.72
+   ],
+   "farben": {
+    "6": "0089cf",
+    "40": "4bc0ad",
+    "44": "5e5913",
+    "46": "a5a322",
+    "47": "ea5a5b",
+    "160": "5e5913",
+    "168": "f99d28",
+    "451": "800041",
+    "472": "5e5913",
+    "781": "4bc0ad",
+    "782": "4a1404",
+    "791": "ea5a5b",
+    "792": "800041",
+    "793": "a5a322",
+    "794": "9ab3bf",
+    "795": "4bc0ad"
+   }
+  },
+  {
+   "name": "Libero Liniennetz Längenberg/Schwarzenburg (Fahrplan 2027)",
+   "_plan": "liniennetz_laengenberg_schwarzenburg_27.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.65,
+    7.25,
+    46.93,
+    7.56
+   ],
+   "farben": {
+    "9": "ffc20d",
+    "10": "00a650",
+    "16": "4bc0ad",
+    "22": "9ab3bf",
+    "29": "da471f",
+    "51": "f99d28",
+    "53": "4bc0ad",
+    "56": "5e5913",
+    "123": "a5a322",
+    "125": "5e5913",
+    "127": "800041",
+    "129": "da471f",
+    "160": "a5a322",
+    "166": "9ab3bf",
+    "181": "4bc0ad",
+    "320": "4bc0ad",
+    "321": "a5a322",
+    "322": "da471f",
+    "323": "9ab3bf",
+    "331": "800041",
+    "332": "4bc0ad",
+    "333": "5e5913",
+    "340": "5e5913",
+    "611": "f99d28",
+    "612": "800041",
+    "614": "5e5913",
+    "615": "da471f",
+    "616": "a5a322",
+    "621": "9ab3bf",
+    "631": "800041"
+   }
+  },
+  {
+   "name": "Libero Liniennetz Lyss (Stand Dez. 2024)",
+   "_plan": "liniennetz_libero_lyss_27.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.98,
+    7.26,
+    47.12,
+    7.5
+   ],
+   "farben": {
+    "36": "51bbab",
+    "41": "0c6f8d",
+    "74": "84003f",
+    "86": "e54f53",
+    "105": "b0a907",
+    "106": "d53c0a",
+    "107": "a9bdc8",
+    "361": "f59c0e",
+    "362": "51bbab",
+    "363": "0c6f8d",
+    "365": "665f0d",
+    "367": "665f0d",
+    "368": "d53c0a",
+    "369": "f59c0e",
+    "882": "d53c0a",
+    "885": "f59c0e",
+    "886": "b0a907",
+    "898": "4e1b07"
+   },
+   "_hinweis": "100 nicht übernommen: Plan Lyss ist von Dez. 2024, Zonenplan Bern Dez. 2026 zeigt 100 türkis"
+  },
+  {
+   "name": "Libero Liniennetz Bielersee (Fahrplan 2027)",
+   "_plan": "liniennetz_libero_bielersee_27.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.95,
+    6.95,
+    47.16,
+    7.3
+   ],
+   "farben": {
+    "121": "5e5913",
+    "131": "4bc0ad",
+    "132": "800041",
+    "133": "da471f",
+    "134": "f99d28",
+    "135": "a5a322",
+    "521": "9ab3bf",
+    "522": "ea5a5b",
+    "524": "800041",
+    "525": "f99d28",
+    "526": "5e5913",
+    "527": "a5a322",
+    "535": "ef559f"
+   }
+  },
+  {
+   "name": "Libero Liniennetz Bern West (Fahrplan 2027)",
+   "_plan": "liniennetz_libero_bern_west_27.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.82,
+    7.05,
+    46.99,
+    7.4
+   ],
+   "farben": {
+    "8": "f172ac",
+    "22": "9ab3bf",
+    "32": "4bc0ad",
+    "120": "5e5913",
+    "121": "f99d28",
+    "122": "da471f",
+    "124": "800041",
+    "125": "5e5913",
+    "126": "eace0b",
+    "130": "4bc0ad",
+    "131": "ea5a5b",
+    "182": "4a1404",
+    "520": "4bc0ad",
+    "546": "f99d28",
+    "547": "a5a322",
+    "548": "5e5913",
+    "549": "4a1404",
+    "550": "800041",
+    "551": "f99d28",
+    "560": "5e5913",
+    "570": "a5a322"
+   }
+  },
+  {
+   "name": "engadin mobil Linien- und Zonenplan (Fahrplan 2027)",
+   "_plan": "3131-linien-zonenplan-engadinmobil-hoch-a4-26-web.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.35,
+    9.55,
+    46.8,
+    10.2
+   ],
+   "farben": {
+    "601": "f39ac0",
+    "602": "e70023",
+    "603": "2c95d1",
+    "604": "ffdb00",
+    "605": "005ba8",
+    "606": "b57900",
+    "607": "00a231",
+    "608": "a87e9a",
+    "609": "b57900",
+    "610": "ffed00",
+    "611": "ffed00",
+    "620": "f9ac00"
    }
   },
   {
