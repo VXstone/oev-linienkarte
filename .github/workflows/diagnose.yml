@@ -14,16 +14,13 @@ jobs:
       - run: |
           mkdir -p diag; cd diag
           h(){ curl -sL -m 40 -A "Mozilla/5.0 (oev-linienkarte; github.com/VXstone/oev-linienkarte)" -w "%{http_code} %{url_effective} %{size_download}\n" "$1" -o "$2" >> status.txt; sleep 3; }
-          B=https://www.oev-info.ch
-          h $B/robots.txt robots.txt
-          h $B/de/fahrplan-aktuell/fahrplan-abfragen/fahrplanabfrage-streckenfahrplan-und-abfahrtsplakate plakat.html
-          h $B/de/fahrplan-aktuell/fahrplanfelder-abfragen felder.html
-          h $B/de/timetable-archive/field/2026/80.940 f2026.html
-          h $B/de/timetable-archive/field/2027/80.940 f2027.html
-          h $B/de/timetable-archive/field/2027/30.044 f2027b.html
-          h "https://data.opentransportdata.swiss/api/3/action/package_show?id=line-v2" line.json
-          h "https://data.opentransportdata.swiss/api/3/action/package_search?q=timetable+field+number&rows=20" ttfn.json
-          h "https://data.opentransportdata.swiss/api/3/action/package_search?q=fahrplanfeld&rows=20" ttfn2.json
+          h https://widgets.oev-info.ch/widgets/abfahrtsplakat-V02/main.js plakat.js
+          h https://widgets.oev-info.ch/widgets/fahrplanabfrage-V02/main.js abfrage.js
+          h "https://opendata.swiss/api/3/action/package_show?id=line-v2" line.json
+          h "https://ckan.opendata.swiss/api/3/action/package_search?q=timetable+field&rows=20" ttfn.json
+          h "https://ckan.opendata.swiss/api/3/action/package_search?q=Fahrplanfeld&rows=20" ttfn2.json
+          h "https://ckan.opendata.swiss/api/3/action/package_show?id=line-v2" line2.json
+          h https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/d3854f4d-19a7-4dd4-85ab-a7563505dcb3/download/timetable-years-line.csv line.csv
           cat status.txt
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
           git add -f . && git commit -qm "Diagnose: Linkmuster" && git push

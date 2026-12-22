@@ -1,9 +1,0 @@
-200 https://www.oev-info.ch/robots.txt 1593
-200 https://www.oev-info.ch/de/fahrplan-aktuell/fahrplan-abfragen/fahrplanabfrage-streckenfahrplan-und-abfahrtsplakate 97186
-200 https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen 91758
-403 https://www.oev-info.ch/de/timetable-archive/field/2026/80.940 239
-403 https://www.oev-info.ch/de/timetable-archive/field/2027/80.940 239
-403 https://www.oev-info.ch/de/timetable-archive/field/2027/30.044 239
-403 https://data.opentransportdata.swiss/api/3/action/package_show?id=line-v2 146
-403 https://data.opentransportdata.swiss/api/3/action/package_search?q=timetable+field+number&rows=20 146
-403 https://data.opentransportdata.swiss/api/3/action/package_search?q=fahrplanfeld&rows=20 146
