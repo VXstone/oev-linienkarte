@@ -24,7 +24,10 @@ import sys
 
 from shapely.geometry import LineString, MultiLineString, Point, box
 from shapely.ops import substring, unary_union
-from transitforge import TransitRouteNetwork
+try:
+    from transitforge import TransitRouteNetwork
+except ImportError:   # nur Farben neu verteilen (farben_neu.py) geht auch ohne
+    TransitRouteNetwork = None
 
 MODES = {
     "train": "train",
