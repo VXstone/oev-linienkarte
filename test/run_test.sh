@@ -12,6 +12,7 @@ $RUN pipeline/run_regions.py --network test/out/test.pkl --pbf test/out/test.osm
      --loom-bin "$LOOM_BIN" --config test/regionen_test.json --out test/out/web --work test/out/work --teile-config /dev/null/keine
 python3 test/check.py test/out/web/test/loom.json || exit 1
 python3 test/check_namen.py || exit 1
+$RUN test/check_halte.py || exit 1
 # Abgleich mit dem Fahrplan
 $RUN test/make_test_gtfs.py test/out/test.gtfs.zip
 $RUN pipeline/gtfs_check.py --gtfs test/out/test.gtfs.zip --network test/out/test.pkl \

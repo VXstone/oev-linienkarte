@@ -35,7 +35,7 @@ from tf2loom import slug, stop_cuts  # noqa: E402
 ROUTE_TYPES = ["train", "light_rail", "subway", "monorail", "tram", "bus", "trolleybus", "ferry"]
 
 PLATTFORMEN = {}      # Weg-ID -> (Name, LineString) aller Haltekanten, die als Weg gezeichnet sind
-HALTE = []            # (Name, Point, ist_bahn) aller Haltestellen-Punkte und -Kanten
+HALTE = []            # (Name, Geometrie, ist_bahn, von einer Linie bedient) aller Haltestellen-Punkte und -Kanten
 NAH_M = 200           # Haltekante und Haltepunkt gleichen Namens gelten bis hier als dieselbe Haltestelle
 ENDE_AB_M, ENDE_NAME_M, ENDE_MAX_M = 50, 150, 1500
 
@@ -97,17 +97,19 @@ def halte_lesen(pbf):
         bahn = t.get("railway") in ("platform", "halt", "station") or t.get("train") == "yes"
         if o.is_node():
             if name:
-                HALTE.append((name, Point(o.location.lon, o.location.lat), bahn))
+                HALTE.append((name, Point(o.location.lon, o.location.lat), bahn, ("n", o.id)))
         elif t.get("public_transport") == "platform" or "platform" in (t.get("highway"), t.get("railway")):
             cs = [(n.lon, n.lat) for n in o.nodes if n.location.valid()]
             if len(cs) >= 2:
                 PLATTFORMEN[o.id] = (name, LineString(cs))
                 if name:
-                    HALTE.append((name, LineString(cs), bahn))
+                    HALTE.append((name, LineString(cs), bahn, ("w", o.id)))
     glieder = {}
     for r in osmium.FileProcessor(pbf, osmium.osm.RELATION):
         if r.tags.get("type") == "route" and r.tags.get("route") in ROUTE_TYPES:
             glieder[r.id] = [(m.type, m.ref) for m in r.members if m.type == "n" or m.ref in PLATTFORMEN and m.type == "w"]
+    bedient = {g for gl in glieder.values() for g in gl}
+    HALTE[:] = [(*h[:3], h[3] in bedient) for h in HALTE]
     return glieder
 
 
@@ -123,14 +125,16 @@ def kanten_einfuegen(route, glieder):
                 continue
         else:
             name, geo = PLATTFORMEN[ref]
+            if not name:
+                continue
             pt = nearest_points(geo, route.geometry)[0]
             nahe = [(_m((x.lon, x.lat), (pt.x, pt.y)), k) for k, x in enumerate(folge)
-                    if not name or not x.name or slug(x.name) == slug(name)]
-            nahe = [x for x in nahe if x[0] < (NAH_M if name and folge[x[1]].name else 60)]
+                    if not x.name or slug(x.name) == slug(name)]
+            nahe = [x for x in nahe if x[0] < (NAH_M if folge[x[1]].name else 60)]
             if nahe:
                 s = folge[min(nahe)[1]]
             else:
-                s = TransitStop(osm_id=-ref, lat=pt.y, lon=pt.x, name=name or None, role="platform")
+                s = TransitStop(osm_id=-ref, lat=pt.y, lon=pt.x, name=name, role="platform")
                 neu += 1
                 if anker is None:
                     offen.append(s)
@@ -162,10 +166,11 @@ def enden_setzen(route, baum, rid):
         x, y = g.coords[0 if vorne else -1][:2]
         if rest.distance(Point(x, y)) < 30 / 90000:   # Bus wendet und fährt zurück: Stück ist schon gezeichnet
             continue
-        name, best = "", ENDE_NAME_M
+        name, best = "", 2 * ENDE_NAME_M
         for k in baum.query(Point(x, y).buffer(ENDE_NAME_M / 70000)):
             q = nearest_points(HALTE[k][1], Point(x, y))[0]
             d = _m((x, y), (q.x, q.y))
+            d += 0 if HALTE[k][3] else ENDE_NAME_M      # bediente Haltestellen vor aufgehobenen
             if HALTE[k][2] == bahn and d < best:
                 name, best = HALTE[k][0], d
         if slug(name) == nachbar[1]:

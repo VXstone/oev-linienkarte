@@ -119,7 +119,7 @@ gezeichneten Linie liegt (`web/data/teile/vollstaendig.txt`).
 ```bash
 # einmalig
 git clone --recurse-submodules https://github.com/ad-freiburg/loom.git tools/loom
-git -C tools/loom apply ../../patches/loom-kurze-stummel.patch
+git -C tools/loom apply ../../patches/loom-topo.patch
 cmake -S tools/loom -B tools/loom/build -DCMAKE_BUILD_TYPE=Release
 make -C tools/loom/build -j4 topo loom transitmap
 git clone https://github.com/EPFL-LASUR/transitforge.git tools/transitforge
@@ -158,8 +158,9 @@ Direkt per Doppelklick geöffnet kann der Browser `data/` nicht laden; dann
 - **TransitForge liest nur Haltestellen, die in OSM ein Punkt sind.** Als Linie oder Fläche
   gezeichnete Haltekanten ergänzt `build_network.py` (`kanten_einfuegen`). Führt der Weg über
   den letzten Halt der Relation hinaus, setzt `enden_setzen` dort einen Endpunkt.
-- **topo löscht ganze Endabschnitte**, wenn der Endhalt ein paar Meter daneben eingesetzt
-  wird: `patches/loom-kurze-stummel.patch` beschränkt das Löschen auf Stummel bis 150 m.
+- **topo verliert Strecke** (behoben mit `patches/loom-topo.patch`): ganze Endabschnitte, wenn der
+  Endhalt ein paar Meter daneben eingesetzt
+  wird, und Rundfahrten, die zweimal am selben Knoten vorbeikommen.
 - **topo braucht gemeinsame Knoten:** Haben aneinanderstossende Abschnitte eigene
   Endknoten, zerfällt der Graph in tausende Teile und topo rechnet quadratisch
   (Bern: über 30 Min. statt 29 s). `tf2loom.py` legt deshalb gleiche Haltestellen

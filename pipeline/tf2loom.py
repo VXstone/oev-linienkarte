@@ -22,6 +22,7 @@ import math
 import re
 import sys
 
+import numpy as np
 from shapely.geometry import LineString, MultiLineString, Point, box
 from shapely.ops import substring, unary_union
 try:
@@ -37,6 +38,7 @@ MODES = {
     "ferry": "ferry",
 }
 GREY = "8f8f8a"
+NAMENLOS_NAH = 0.0005   # ca. 45 m
 
 
 def read_colours(pbf):
@@ -257,29 +259,56 @@ def einfach(seg):
     return out
 
 
+def durchfahrten(line, xy, kum, pt):
+    """Alle Stellen, an denen die Linie an der Haltestelle vorbeifährt: [(distanz entlang, abstand)]"""
+    a, d = xy[:-1], xy[1:] - xy[:-1]
+    n2 = (d * d).sum(1)
+    t = np.clip(((pt - a) * d).sum(1) / np.where(n2 > 0, n2, 1), 0, 1)
+    ab = np.hypot(*(a + t[:, None] * d - pt).T)
+    nah = np.flatnonzero(ab <= MAX_STOP_DIST)
+    out = []
+    for lauf in np.split(nah, np.flatnonzero(np.diff(nah) > 1) + 1) if len(nah) else []:
+        # innerhalb eines Laufs jedes örtliche Minimum (Wende: hin und zurück liegen im selben Lauf)
+        for j, i in enumerate(lauf):
+            if (j == 0 or ab[i] <= ab[lauf[j - 1]]) and (j == len(lauf) - 1 or ab[i] < ab[lauf[j + 1]]):
+                out.append((float(kum[i] + t[i] * np.sqrt(n2[i])), float(ab[i])))
+    best = min((x[1] for x in out), default=0)
+    return [x for x in out if x[1] <= best + 0.0003]   # Umwege nebenan (> ca. 30 m weiter weg) zählen nicht
+
+
 def stop_cuts(line, stops):
-    """Haltestellen auf die Linie projizieren -> [(distanz, station_id, name)],
-    in Fahrtrichtung, ohne Rückwärtssprünge. station_id = Name, damit beide
-    Richtungen und alle Kanten derselben Haltestelle zusammenfallen."""
-    out, last = [], -1.0
+    """Haltestellen auf die Linie legen -> [(distanz, station_id, name)] in Fahrtrichtung. station_id = Name,
+    damit beide Richtungen und alle Kanten derselben Haltestelle zusammenfallen.
+
+    Fährt die Linie mehrmals an einer Haltestelle vorbei (Rundfahrt, Stichfahrt, Wende), ist die nächstgelegene
+    Stelle nicht unbedingt die richtige. Darum die Zuordnung, die in der Reihenfolge der Relation am meisten
+    Haltestellen trifft, bei Gleichstand mit dem kleinsten Abstand (Postauto 321 Riggisberg–Rüeggisberg)."""
+    xy = np.asarray(line.coords, dtype=float)[:, :2]
+    kum = np.concatenate([[0.0], np.cumsum(np.hypot(*np.diff(xy, axis=0).T))])
+    kand = []       # (distanz, abstand, stop)
+    pos, wert, vor = np.empty(0), np.empty(0), []
     for s in stops or []:
-        pt = Point(s.lon, s.lat)
-        if line.distance(pt) > MAX_STOP_DIST:
-            continue
-        d = line.project(pt)
-        if d <= last:   # Linie kommt mehrmals vorbei (Stichfahrt, Schlaufe): im restlichen Verlauf suchen
-            if last >= line.length - 1e-9:
-                continue
-            rest = substring(line, max(last, 0.0) + 1e-9, line.length)
-            if not isinstance(rest, LineString) or rest.distance(pt) > MAX_STOP_DIST:
-                continue
-            d = max(last, 0.0) + 1e-9 + rest.project(pt)
-            if d <= last + 1e-6:
-                continue
+        neu = []
+        for d, ab in durchfahrten(line, xy, kum, np.array([s.lon, s.lat])):
+            w, v = 1 - ab * 10, -1        # 1 Punkt je Halt, höchstens 0,012 Abzug für den Abstand
+            erlaubt = np.flatnonzero(pos < d - 1e-6)
+            if len(erlaubt):
+                k = int(erlaubt[np.argmax(wert[erlaubt])])
+                if wert[k] > 0:
+                    w, v = w + wert[k], k
+            neu.append((d, w, v, s))
+        for d, w, v, s in neu:
+            kand.append((d, s))
+            vor.append(v)
+        if neu:
+            pos, wert = np.concatenate([pos, [x[0] for x in neu]]), np.concatenate([wert, [x[1] for x in neu]])
+    out, k = [], int(np.argmax(wert)) if len(wert) else -1
+    while k >= 0:
+        d, s = kand[k]
         name = (s.name or "").strip()
-        out.append((d, slug(name) if name else f"stop{s.osm_id}", name))
-        last = d
-    return out
+        out.append((min(d, line.length), slug(name) if name else f"stop{s.osm_id}", name))
+        k = vor[k]
+    return out[::-1]
 
 
 def station(nid, coord, sid, label):
@@ -507,6 +536,12 @@ def main():
                 p, moved = snap_through_stations(p, r.stops, stations)
                 stops = [_Stop(st, moved.get((st.name or "").strip())) for st in (r.stops or [])]
             cuts = stop_cuts(p, stops)
+            # Namenlose Halte nur am Linienende: unterwegs verdrängen sie den Namen des Bahnhofs auf demselben Knoten
+            cuts = [c for k, c in enumerate(cuts) if c[2] or k in (0, len(cuts) - 1)]
+            while len(cuts) > 2 and not cuts[0][2] and cuts[1][2] and cuts[1][0] - cuts[0][0] < NAMENLOS_NAH:
+                cuts.pop(0)
+            while len(cuts) > 2 and not cuts[-1][2] and cuts[-2][2] and cuts[-1][0] - cuts[-2][0] < NAMENLOS_NAH:
+                cuts.pop()
             if len(cuts) < 2:
                 # ohne brauchbare Haltestellen: Endpunkte als Haltestellen
                 # Name leer lassen: der Start-/Zielname der Linie stimmt am zugeschnittenen Ende nicht

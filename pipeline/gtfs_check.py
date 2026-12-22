@@ -308,7 +308,7 @@ def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_day
         mode = MODES_OSM.get(r.route_type)
         if mode not in modes:
             continue
-        ost = [st for st in (r.stops or []) if inb(st.lat, st.lon)]
+        ost = [st for st in (r.stops or []) if inb(st.lat, st.lon) and st.role != "ende"]   # «ende»: von uns ergänzt, nicht in der Relation
         if len(ost) < 2:
             continue
         ref = (r.ref or "").strip()
@@ -393,7 +393,8 @@ def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_day
                 g = by_key.get(kk, {"name": kk, "lat": None, "lon": None})
                 item = {"name": g["name"], "nach": by_key.get(prev[kk], {}).get("name"),
                         "lat": g["lat"], "lon": g["lon"], "anteil_kurse": round(share, 2) if share is not None else None,
-                        "kurse": cnt[kk], "tage": days_label(days_of(with_k[kk]))}
+                        "kurse": cnt[kk], "tage": days_label(days_of(with_k[kk])),
+                        **({"_ende": kk} if a is None or b is None else {})}
                 (fehlt if share is None or share >= TEILWEISE else teilweise).append(item)
         nicht, ohne = [], []
         for st, kk in zip(ost, keys):
@@ -409,7 +410,20 @@ def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_day
                       "kurse_linie": line_trips, "variante_tage": days_label(days_of([pat])),
                       "prioritaet": "niedrig" if low_priority(ref, who, r.name, line_trips) else "normal",
                       "status": "abweichung" if (fehlt or nicht or ohne) else ("teilweise" if teilweise else "ok")})
+        entry["_k"], entry["_keys"] = k, osm_keys
         rows.append(entry)
+
+    # Fehlende Halte am Linienende nur melden, wenn sie in keiner Relation der Linie stehen:
+    # Kurzkurse haben oft eine eigene Relation, die richtigerweise früher endet
+    je_linie = defaultdict(set)
+    for e in rows:
+        je_linie[e["_k"]] |= e["_keys"]
+    for e in rows:
+        k = e.pop("_k")
+        e.pop("_keys")
+        for f in ("fehlt_in_osm", "teilweise"):
+            e[f] = [x for x in e[f] if x.pop("_ende", None) not in je_linie[k]]
+        e["status"] = "abweichung" if (e["fehlt_in_osm"] or e["nicht_im_fahrplan"] or e["ohne_zuordnung"]) else ("teilweise" if e["teilweise"] else "ok")
 
     # Fahrplan-Linien mit vielen Kursen in der Region, die in OSM fehlen
     osm_lines = {(v, e["mode"]) for e in rows + unmatched_osm for v in e.pop("_rv", [nref(e["linie"])])}
