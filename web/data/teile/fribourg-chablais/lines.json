@@ -1,0 +1,2512 @@
+{
+ "bus_TPF_Auto_233": {
+  "id": "bus_TPF_Auto_233",
+  "label": "233",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 233: Fribourg => Treyvaux",
+   "Bus 233: Treyvaux, Le Pratzey => Fribourg",
+   "Bus 233: Treyvaux => Fribourg",
+   "Bus 233: Fribourg => Treyvaux, Le Pratzey"
+  ],
+  "relationen": [
+   29180,
+   12628505,
+   12628506,
+   12628507
+  ]
+ },
+ "bus_TPF_Auto_5": {
+  "id": "bus_TPF_Auto_5",
+  "label": "5",
+  "color": "008ac9",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 5: Fribourg, Torry → Villars-sur-Glâne, gare",
+   "Bus 5: Villars-sur-Glâne, gare → Fribourg, Torry"
+  ],
+  "relationen": [
+   32221,
+   12589730
+  ]
+ },
+ "bus_TPF_Auto_129": {
+  "id": "bus_TPF_Auto_129",
+  "label": "129",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 129: Fribourg => Plaffeien",
+   "Bus 129: Plaffeien => Fribourg"
+  ],
+  "relationen": [
+   37024,
+   12624628
+  ]
+ },
+ "bus_TPF_Auto_130": {
+  "id": "bus_TPF_Auto_130",
+  "label": "130",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [],
+  "relationen": [
+   37028,
+   12624627
+  ]
+ },
+ "bus_TPC_162": {
+  "id": "bus_TPC_162",
+  "label": "162",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPC"
+  ],
+  "namen": [
+   "Bus 162: Villars-sur-Ollon, gare => Les Diablerets, gare"
+  ],
+  "relationen": [
+   189499
+  ]
+ },
+ "bus_TPC_161": {
+  "id": "bus_TPC_161",
+  "label": "161",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC",
+  "network": null,
+  "betreiber_osm": [
+   "TPC"
+  ],
+  "namen": [],
+  "relationen": [
+   189501,
+   20827360
+  ]
+ },
+ "bus_TPC_164": {
+  "id": "bus_TPC_164",
+  "label": "164",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC",
+  "network": null,
+  "betreiber_osm": [
+   "TPC"
+  ],
+  "namen": [],
+  "relationen": [
+   189502,
+   20827364
+  ]
+ },
+ "bus_PostAuto_AG_12_180": {
+  "id": "bus_PostAuto_AG_12_180",
+  "label": "12.180",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 180: Col-du-Pillon → Les Diablerets",
+   "Bus 180: Saanen → Les Diablerets",
+   "Bus 180: Les Diablerets → Col-du-Pillon",
+   "Bus 180: Gsteig bei Gstaad → Saanen",
+   "Bus 180: Saanen → Gsteig bei Gstaad",
+   "Bus 180: Gstaad → Saanen",
+   "Bus 180: Saanen → Gstaad",
+   "Bus 180: Les Diablerets → Saanen"
+  ],
+  "relationen": [
+   189503,
+   296352,
+   17998117,
+   17998118,
+   17998119,
+   17998120,
+   17998121,
+   17998122
+  ]
+ },
+ "bus_TPF_Auto_123": {
+  "id": "bus_TPF_Auto_123",
+  "label": "123",
+  "color": "a5a322",
+  "farbquelle": "Libero Liniennetz Längenberg/Schwarzenburg (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 123: Fribourg/Freiburg, gare rout. => Schwarzsee, Campus",
+   "Bus 123: Schwarzsee, Campus => Fribourg"
+  ],
+  "relationen": [
+   416720,
+   12620953
+  ]
+ },
+ "bus_TPF_Auto_127": {
+  "id": "bus_TPF_Auto_127",
+  "label": "127",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 127: Fribourg => Plaffeien",
+   "Bus 127: Plaffeien => Fribourg"
+  ],
+  "relationen": [
+   416759,
+   12624629
+  ]
+ },
+ "bus_TPF_Auto_124": {
+  "id": "bus_TPF_Auto_124",
+  "label": "124",
+  "color": "800041",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 124: Fribourg => Düdingen",
+   "Bus 124: Düdingen => Tafers, Spital",
+   "Bus 124: Tafers, Spital => Düdingen",
+   "Bus 124: Düdingen => Fribourg"
+  ],
+  "relationen": [
+   416771,
+   12620950,
+   12620951,
+   12620952
+  ]
+ },
+ "bus_TPF_Auto_120": {
+  "id": "bus_TPF_Auto_120",
+  "label": "120",
+  "color": "5e5913",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 120: Tafers, Dorf => Schmitten FR, Bahnhof",
+   "Bus 120: Schmitten FR, Bahnhof => Tafers, Dorf",
+   "Bus 120: Tafers, Am Kreuz => Tafers, Dorf",
+   "Bus 120: Tafers, Dorf => Tafers, Am Kreuz"
+  ],
+  "relationen": [
+   416781,
+   12620954,
+   17154634,
+   17202972
+  ]
+ },
+ "bus_TPF_Auto_182": {
+  "id": "bus_TPF_Auto_182",
+  "label": "182",
+  "color": "4a1404",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 182: Fribourg => Wünnewil",
+   "Bus 182: Schmitten FR => Fribourg",
+   "Bus 182: Wünnewil => Fribourg",
+   "Bus 182: Fribourg => Schmitten FR",
+   "Bus 182: Heitenried => Fribourg",
+   "Bus 182: Fribourg => Heitenried"
+  ],
+  "relationen": [
+   416782,
+   12628240,
+   12628241,
+   12628242,
+   12628243,
+   12628244
+  ]
+ },
+ "bus_TPF_Auto_181": {
+  "id": "bus_TPF_Auto_181",
+  "label": "181",
+  "color": "4bc0ad",
+  "farbquelle": "Libero Liniennetz Längenberg/Schwarzenburg (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 181: Fribourg => Schwarzenburg",
+   "Bus 181: Schwarzenburg => Fribourg"
+  ],
+  "relationen": [
+   416786,
+   12624721
+  ]
+ },
+ "bus_TPF_Auto_231": {
+  "id": "bus_TPF_Auto_231",
+  "label": "231",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 231: Fribourg => Bonnefontaine",
+   "Bus 231: Bonnefontaine => Fribourg"
+  ],
+  "relationen": [
+   416815,
+   12628509
+  ]
+ },
+ "bus_TPC_Auto_172": {
+  "id": "bus_TPC_Auto_172",
+  "label": "172",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPC Auto"
+  ],
+  "namen": [
+   "Bus 172: Le Sépey → La Forclaz VD",
+   "Bus 172: La Forclaz VD → Le Sépey"
+  ],
+  "relationen": [
+   905446,
+   17646700
+  ]
+ },
+ "bus_TPC_Auto_143": {
+  "id": "bus_TPC_Auto_143",
+  "label": "143",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPC Auto"
+  ],
+  "namen": [
+   "Bus 143: Aigle => Corbeyrier",
+   "Bus 143: Corbeyrier => Aigle"
+  ],
+  "relationen": [
+   907286,
+   17996307
+  ]
+ },
+ "bus_TPC_Auto_145": {
+  "id": "bus_TPC_Auto_145",
+  "label": "145",
+  "color": "ffec00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPC Auto"
+  ],
+  "namen": [
+   "Bus 145: Ollon VD => Plambuit, Hameau"
+  ],
+  "relationen": [
+   920023
+  ]
+ },
+ "bus_TPC_Auto_144": {
+  "id": "bus_TPC_Auto_144",
+  "label": "144",
+  "color": "007d3a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPC Auto"
+  ],
+  "namen": [
+   "Bus 144: Aigle => Villars-sur-Ollon",
+   "Bus 144: Villars-sur-Ollon => Aigle"
+  ],
+  "relationen": [
+   934296,
+   12119968
+  ]
+ },
+ "bus_TPC_Auto_111": {
+  "id": "bus_TPC_Auto_111",
+  "label": "111",
+  "color": "1a005a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPC Auto"
+  ],
+  "namen": [
+   "Bus 111: Aigle => Villeneuve VD",
+   "Bus 111: Villeneuve VD => Aigle"
+  ],
+  "relationen": [
+   934325,
+   12518295
+  ]
+ },
+ "bus_PostAuto_AG_142~46.31_6.90": {
+  "id": "bus_PostAuto_AG_142~46.31_6.90",
+  "label": "142",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 142: Aigle => Torgon",
+   "Bus 142: Torgon => Aigle"
+  ],
+  "relationen": [
+   936909,
+   7872721
+  ]
+ },
+ "bus_TPF_Auto_542": {
+  "id": "bus_TPF_Auto_542",
+  "label": "542",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 542: La Corbaz => Chésopelloz",
+   "Bus 542: Chésopelloz => La Corbaz"
+  ],
+  "relationen": [
+   1224329,
+   12706415
+  ]
+ },
+ "bus_TPF_Auto_3": {
+  "id": "bus_TPF_Auto_3",
+  "label": "3",
+  "color": "ffdd00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 3: Givisiez, Mont Carmel → Fribourg, Charmettes",
+   "Bus 3: Fribourg, Charmettes → Givisiez, Mont Carmel",
+   "Bus 3: Givisiez, Mont Carmel → Fribourg, Place de la Gare",
+   "Bus 3: Fribourg, Place de la Gare → Givisiez, Mont Carmel"
+  ],
+  "relationen": [
+   1224330,
+   2464722,
+   12589724,
+   12589725
+  ]
+ },
+ "bus_tpf_544": {
+  "id": "bus_tpf_544",
+  "label": "544",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF"
+  ],
+  "namen": [
+   "Bus 544: Fribourg/Freiburg => Gletterens",
+   "Bus 544: Domdidier - St-Aubin - Gletterens",
+   "Bus 544: Gletterens => Fribourg/Freiburg"
+  ],
+  "relationen": [
+   1224428,
+   6880902,
+   10242708
+  ]
+ },
+ "bus_PostAuto_AG_192": {
+  "id": "bus_PostAuto_AG_192",
+  "label": "192",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 192: Lavey-les-Bains => St-Maurice VS",
+   "Bus 192: St-Maurice VS => Lavey-les-Bains"
+  ],
+  "relationen": [
+   1976629,
+   14639816
+  ]
+ },
+ "bus_TPF_Auto_4": {
+  "id": "bus_TPF_Auto_4",
+  "label": "4",
+  "color": "f7b322",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 4: Fribourg, Gare routière → Auge Sous-Pont",
+   "Bus 4: Fribourg, Auge Sous-Pont → Gare routière"
+  ],
+  "relationen": [
+   2438020,
+   12589728
+  ]
+ },
+ "bus_TPF_Auto_2": {
+  "id": "bus_TPF_Auto_2",
+  "label": "2",
+  "color": "e2004c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 2: Villars-sur-Glâne, Les Dailles → Fribourg, Schönberg Dunant",
+   "Bus 2: Fribourg, Schönberg Dunant → Villars-sur-Glâne, Les Dailles"
+  ],
+  "relationen": [
+   2442868,
+   12589727
+  ]
+ },
+ "bus_TPF_Auto_234": {
+  "id": "bus_TPF_Auto_234",
+  "label": "234",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 234: Fribourg => Bulle",
+   "Bus 234: Bulle => Fribourg"
+  ],
+  "relationen": [
+   2464720,
+   12631881
+  ]
+ },
+ "bus_TPF_Auto_1": {
+  "id": "bus_TPF_Auto_1",
+  "label": "1",
+  "color": "81a700",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 1: Marly, Gérine → Granges-Paccot, Portes-de-Fribourg",
+   "Bus 1: Granges-Paccot, Portes-de-Fribourg → Marly, Gérine"
+  ],
+  "relationen": [
+   2464723,
+   12589726
+  ]
+ },
+ "bus_TPF_Auto_336": {
+  "id": "bus_TPF_Auto_336",
+  "label": "336",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 336: Fribourg => Rossens FR => Bulle",
+   "Bus 336: Bulle => Fribourg",
+   "Bus 336: Bulle => Rossens FR => Fribourg",
+   "Bus 336: Fribourg => Bulle"
+  ],
+  "relationen": [
+   2464724,
+   12631877,
+   12631878,
+   12631879
+  ]
+ },
+ "bus_TPF_Auto_361": {
+  "id": "bus_TPF_Auto_361",
+  "label": "361",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 361: Fribourg => Rosé => Corserey => Grolley => Fribourg",
+   "Bus 361: Fribourg => Rosé => Corserey => Rosé => Grolley => Fribourg"
+  ],
+  "relationen": [
+   2465032,
+   12663414
+  ]
+ },
+ "bus_TPF_Auto_245": {
+  "id": "bus_TPF_Auto_245",
+  "label": "245",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 245: Fribourg => Jaun",
+   "Bus 245: Jaun => Fribourg"
+  ],
+  "relationen": [
+   2465033,
+   12636488
+  ]
+ },
+ "bus_TPF_Auto_6": {
+  "id": "bus_TPF_Auto_6",
+  "label": "6",
+  "color": "57378a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 6: Fribourg, Musy 4 → Guintzet",
+   "Bus 6: Fribourg, Guintzet → Musy 4"
+  ],
+  "relationen": [
+   2505482,
+   12589733
+  ]
+ },
+ "bus_TPF_Auto_339": {
+  "id": "bus_TPF_Auto_339",
+  "label": "339",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 339: Avry-sur-Matran, CO => Lovens => Chénens",
+   "Bus 339: Chénens => Avry-sur-Matran, CO",
+   "Bus 339: Chénens => Lovens => Avry-sur-Matran, CO",
+   "Bus 339: Avry-sur-Matran, CO => Chénens",
+   "Bus 339: Chénens => Rosé",
+   "Bus 339: Chénens => Lovens => Rosé",
+   "Bus 339: Rosé => Chénens",
+   "Bus 339: Rosé => Lovens => Chénens"
+  ],
+  "relationen": [
+   2507420,
+   12663592,
+   12663593,
+   12663594,
+   12663595,
+   12663596,
+   12663597,
+   12663598
+  ]
+ },
+ "bus_Transdev_10": {
+  "id": "bus_Transdev_10",
+  "label": "10",
+  "color": "f07f00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Transdev",
+  "network": "EVA'D",
+  "betreiber_osm": [
+   "Transdev"
+  ],
+  "namen": [
+   "Bus 10 : Publier → Saint-Gingolph",
+   "Bus 10 : Saint-Gingolph → Publier",
+   "Bus 10 : Saint-Gingolph → Évian-les-Bains",
+   "Bus 10 : Évian-les-Bains → Saint-Gingolph"
+  ],
+  "relationen": [
+   2622543,
+   11891779,
+   19896471,
+   19896472
+  ]
+ },
+ "bus_VMCV_212": {
+  "id": "bus_VMCV_212",
+  "label": "212",
+  "color": "608fa0",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 212: Chailly-Montreux, Chailly P+R → Vevey → Fenil-sur-Corsier",
+   "Bus 212: Fenil-sur-Corsier → Vevey → Chailly-Montreux, Chailly P+R"
+  ],
+  "relationen": [
+   3119453,
+   12483495
+  ]
+ },
+ "bus_VMCV_213": {
+  "id": "bus_VMCV_213",
+  "label": "213",
+  "color": "e02080",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 213: Vevey, Gare → Châtel-St-Denis, Gare",
+   "Bus 213: Châtel-St-Denis, Gare→ Vevey, Gare"
+  ],
+  "relationen": [
+   3119454,
+   8291117
+  ]
+ },
+ "bus_TPC_152": {
+  "id": "bus_TPC_152",
+  "label": "152",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC",
+  "network": null,
+  "betreiber_osm": [
+   "TPC"
+  ],
+  "namen": [],
+  "relationen": [
+   4649546,
+   20827477,
+   20827478,
+   20827479
+  ]
+ },
+ "bus_VMCV_211": {
+  "id": "bus_VMCV_211",
+  "label": "211",
+  "color": "5abfc0",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 211: Corseaux, Gonelles → Vevey → Blonay",
+   "Bus 211: Blonay → Vevey → Corseaux, Gonelles"
+  ],
+  "relationen": [
+   5416590,
+   12483503
+  ]
+ },
+ "bus_TMR_Navette": {
+  "id": "bus_TMR_Navette",
+  "label": "Navette",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "Emosson",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Navette : Emosson => Vieux",
+   "Navette : Vieux => Emosson"
+  ],
+  "relationen": [
+   5475183,
+   5475185
+  ]
+ },
+ "bus_TMR_230": {
+  "id": "bus_TMR_230",
+  "label": "230",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 230: Lac d'Emosson => Finhaut, gare",
+   "Bus 230: Finhaut, gare => Lac d'Emosson"
+  ],
+  "relationen": [
+   5477305,
+   5477306
+  ]
+ },
+ "bus_tpf_556": {
+  "id": "bus_tpf_556",
+  "label": "556",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF"
+  ],
+  "namen": [
+   "Bus 556: Domdidier – Missy – Grandcour"
+  ],
+  "relationen": [
+   6893841
+  ]
+ },
+ "bus_PostAuto_AG_131~46.34_6.87": {
+  "id": "bus_PostAuto_AG_131~46.34_6.87",
+  "label": "131",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 131: Vouvry → Miex",
+   "Bus 131: Miex → Vouvry"
+  ],
+  "relationen": [
+   7463610,
+   15031182
+  ]
+ },
+ "bus_VMCV_216": {
+  "id": "bus_VMCV_216",
+  "label": "216",
+  "color": "9f9f9f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 216: Vevey, Gare → Bossonnens, Gare",
+   "Bus 216: Bossonnens, Gare → Vevey, Gare"
+  ],
+  "relationen": [
+   8291115,
+   8291116
+  ]
+ },
+ "bus_PostAuto_AG_382": {
+  "id": "bus_PostAuto_AG_382",
+  "label": "382",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 382: Palézieux => Cully",
+   "Bus 382: Cully => Palézieux",
+   "Bus 382: Puidoux => Palézieux",
+   "Bus 382: Cully => Puidoux",
+   "Bus 382: Palézieux => Puidoux",
+   "Bus 382: Puidoux => Cully"
+  ],
+  "relationen": [
+   8293579,
+   8293580,
+   12600461,
+   12600462,
+   12600558,
+   12600559
+  ]
+ },
+ "bus_TPF_Auto_201": {
+  "id": "bus_TPF_Auto_201",
+  "label": "201",
+  "color": "ff0f00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 201: Riaz, Hôpital => La Tour-de-Trême, Le Closalet",
+   "Bus 201: La Tour-de-Trême, Le Closalet => Riaz, Hôpital"
+  ],
+  "relationen": [
+   8472432,
+   12631873
+  ]
+ },
+ "bus_VMCV_201": {
+  "id": "bus_VMCV_201",
+  "label": "201",
+  "color": "2e73b3",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 201: Rennaz, Village → Vevey, Funiculaire",
+   "Bus 201: Vevey, Funiculaire → Rennaz, Village"
+  ],
+  "relationen": [
+   9040057,
+   9041031
+  ]
+ },
+ "bus_VMCV_202": {
+  "id": "bus_VMCV_202",
+  "label": "202",
+  "color": "644583",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 202: Vevey, Pra → Charmontey",
+   "Bus 202: Vevey, Charmontey → Pra"
+  ],
+  "relationen": [
+   9445569,
+   12481800
+  ]
+ },
+ "bus_VMCV_210": {
+  "id": "bus_VMCV_210",
+  "label": "210",
+  "color": "d0302a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 210: Villeneuve VD, Gare → Centres commerciaux",
+   "Bus 210: Villeneuve VD, Centres commerciaux → Gare"
+  ],
+  "relationen": [
+   9527426,
+   12483502
+  ]
+ },
+ "bus_VMCV_206": {
+  "id": "bus_VMCV_206",
+  "label": "206",
+  "color": "215f35",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 206: Montreux, Casino → Les Planches → Casino",
+   "Bus 206: Montreux, Rue de la Gare → Les Planches"
+  ],
+  "relationen": [
+   9531103,
+   12483500
+  ]
+ },
+ "bus_VMCV_204": {
+  "id": "bus_VMCV_204",
+  "label": "204",
+  "color": "db9154",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 204: Blonay, Gare → Montreux, Casino",
+   "Bus 204: Montreux, Casino → Blonay, Gare",
+   "Bus 204: Montreux, Casino → Chailly-Montreux, P+R",
+   "Bus 204: Chailly-Montreux, P+R → Montreux, Casino"
+  ],
+  "relationen": [
+   9534590,
+   9534591,
+   20281212,
+   20281213
+  ]
+ },
+ "bus_TPF_Auto_202": {
+  "id": "bus_TPF_Auto_202",
+  "label": "202",
+  "color": "33ff1a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 202: Morlon, Eglise => Vuadens, Le Maupas",
+   "Bus 202: Vuadens, Le Maupas => Morlon, Eglise"
+  ],
+  "relationen": [
+   9857050,
+   12631872
+  ]
+ },
+ "bus_TPF_Auto_203": {
+  "id": "bus_TPF_Auto_203",
+  "label": "203",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 203: Bulle, Bouleyres => Bulle, Industrie",
+   "Bus 203: Bulle, Industrie => Bulle, Bouleyres"
+  ],
+  "relationen": [
+   9889471,
+   12631874
+  ]
+ },
+ "bus_TPC_116": {
+  "id": "bus_TPC_116",
+  "label": "116",
+  "color": "4dcdee",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPC"
+  ],
+  "namen": [
+   "Bus 116: Aigle -> Ollon",
+   "Bus 116: Ollon -> Aigle"
+  ],
+  "relationen": [
+   12100077,
+   20831425
+  ]
+ },
+ "bus_TPC_118": {
+  "id": "bus_TPC_118",
+  "label": "118",
+  "color": "ff9ca4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPC"
+  ],
+  "namen": [
+   "Bus 118: Aigle-> St-Triphon",
+   "Bus 118: St. Triphone -> Aigle"
+  ],
+  "relationen": [
+   12100455,
+   12103475
+  ]
+ },
+ "bus_TPC_115": {
+  "id": "bus_TPC_115",
+  "label": "115",
+  "color": "0061b4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPC"
+  ],
+  "namen": [
+   "Bus 115: Ollon -> Antagnes -> Salaz"
+  ],
+  "relationen": [
+   12126292
+  ]
+ },
+ "bus_PostAuto_AG_550": {
+  "id": "bus_PostAuto_AG_550",
+  "label": "550",
+  "color": "800041",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 550: Laupen BE → Gümmenen",
+   "Bus 550: Gümmenen → Laupen BE"
+  ],
+  "relationen": [
+   12442182,
+   12442183
+  ]
+ },
+ "bus_PostAuto_AG_551": {
+  "id": "bus_PostAuto_AG_551",
+  "label": "551",
+  "color": "f99d28",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 551: Gümmenen → Ferenbalm → Gurbrü → Wileroltigen → Kerzers",
+   "Bus 551: Kerzers → Wilteroltigen → Gurbrü → Ferenbalm → Gümmenen"
+  ],
+  "relationen": [
+   12442186,
+   12442187
+  ]
+ },
+ "bus_TPF_Auto_12": {
+  "id": "bus_TPF_Auto_12",
+  "label": "12",
+  "color": "017dbd",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 12: Düdingen, Gantrischweg → Düdingen, Warpel",
+   "Bus 12: Düdingen, Warpel → Düdingen, Gantrischweg"
+  ],
+  "relationen": [
+   12454374,
+   15017396
+  ]
+ },
+ "bus_TPF_Auto_11": {
+  "id": "bus_TPF_Auto_11",
+  "label": "11",
+  "color": "01a487",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 11: Rosé, gare → Fribourg, gare routière",
+   "Bus 11: Fribourg, gare routière → Rosé, gare"
+  ],
+  "relationen": [
+   12458412,
+   12458413
+  ]
+ },
+ "bus_TPF_Auto_8": {
+  "id": "bus_TPF_Auto_8",
+  "label": "8",
+  "color": "e43789",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 8: Marly, piscine → Givisiez, gare → Corminboeuf, anc. poste",
+   "Bus 8: Corminboeuf, anc. poste → Givisiez, gare → Marly, piscine",
+   "Bus 8: Corminboeuf, anc. poste → Givisiez, Place d'Affry → Marly, piscine",
+   "Bus 8: Marly, Piscine → Givisiez, Place d'Affry → Corminboeuf, anc. poste"
+  ],
+  "relationen": [
+   12458590,
+   12458591,
+   12458593,
+   13565928
+  ]
+ },
+ "bus_VMCV_205": {
+  "id": "bus_VMCV_205",
+  "label": "205",
+  "color": "4da354",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 205: Montreux, Le Taux → Rue de la Gare",
+   "Bus 205: Montreux, Le Taux → Casino",
+   "Bus 205: Montreux, Casino → Le Taux"
+  ],
+  "relationen": [
+   12462629,
+   12462630,
+   12462631
+  ]
+ },
+ "bus_VMCV_215": {
+  "id": "bus_VMCV_215",
+  "label": "215",
+  "color": "ea601a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 215: St-Légier, Collège La Chiésaz → Vevey, Corseaux Plage",
+   "Bus 215: Vevey, Corseaux Plage → St-Légier, Collège La Chiésaz"
+  ],
+  "relationen": [
+   12462632,
+   12462633
+  ]
+ },
+ "bus_VMCV_208": {
+  "id": "bus_VMCV_208",
+  "label": "208",
+  "color": "302f8a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 208: Blonay, Gare → Vevey, Entre-Deux-Villes",
+   "Bus 208: Vevey, Entre-Deux-Villes → Blonay, Gare"
+  ],
+  "relationen": [
+   12483498,
+   12483499
+  ]
+ },
+ "bus_VMCV_203": {
+  "id": "bus_VMCV_203",
+  "label": "203",
+  "color": "608fa0",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 203: Nant → Vevey",
+   "Bus 203: Vevey → Nant"
+  ],
+  "relationen": [
+   12491650,
+   12491651
+  ]
+ },
+ "bus_PostAuto_AG_220~46.46_6.92": {
+  "id": "bus_PostAuto_AG_220~46.46_6.92",
+  "label": "220",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 220: Bains-de-l'Alliaz → Chernex",
+   "Bus 220: Chernex → Bains-de-l'Alliaz"
+  ],
+  "relationen": [
+   12494588,
+   12494589,
+   12589196,
+   12589203
+  ]
+ },
+ "bus_VMCV_217": {
+  "id": "bus_VMCV_217",
+  "label": "217",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 217: Palézieux → Vevey",
+   "Bus 217: Vevey → Palézieux"
+  ],
+  "relationen": [
+   12495927,
+   12495928
+  ]
+ },
+ "bus_VMCV_291": {
+  "id": "bus_VMCV_291",
+  "label": "291",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 291: Montreux, Casino → Vevey, Gare",
+   "Bus 291: Vevey, Gare → Montreux, Casino"
+  ],
+  "relationen": [
+   12496125,
+   12496226
+  ]
+ },
+ "bus_TPF_Auto_9": {
+  "id": "bus_TPF_Auto_9",
+  "label": "9",
+  "color": "a9398b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 9: Fribourg, Pisciculture → Corminboeuf, Jo-Siffert",
+   "Bus 9: Corminboeuf, Jo-Siffert → Villars-sur-Glâne, Petit-Moncor"
+  ],
+  "relationen": [
+   12589736,
+   12589737
+  ]
+ },
+ "bus_PostAuto_AG_381": {
+  "id": "bus_PostAuto_AG_381",
+  "label": "381",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 381: Palézieux => Cully",
+   "Bus 381: Oron-la-Ville => Les Tavernes, Collège",
+   "Bus 381: Palézieux => Les Tavernes, Collège",
+   "Bus 381: Palézieux => Grandvaux, Pra Grana",
+   "Bus 381: Les Tavernes, Collège => Oron-la-Ville",
+   "Bus 381: Grandvaux, Pra Grana => Palézieux",
+   "Bus 381: Les Tavernes, Collège => Palézieux",
+   "Bus 381: Cully => Palézieux",
+   "Bus 381: Cully, Gare => Hôpital de Lavaux => Gare",
+   "Bus 381: Grandvaux => Cully",
+   "Bus 381: Cully => Grandvaux"
+  ],
+  "relationen": [
+   12599926,
+   12600005,
+   12600006,
+   12600007,
+   12600065,
+   12600066,
+   12600067,
+   12600068,
+   15512711,
+   17972389,
+   17972390
+  ]
+ },
+ "bus_PostAuto_AG_385": {
+  "id": "bus_PostAuto_AG_385",
+  "label": "385",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 385: Servion, Zoo-Tropiquarium => La Rogivue",
+   "Bus 385: Palézieux => La Rogivue",
+   "Bus 385: Servion, Zoo-Tropiquarium => Palézieux",
+   "Bus 385: Palézieux => Servion, Zoo-Tropiquarium",
+   "Bus 385: La Rogivue => Palézieux",
+   "Bus 385: La Rogivue => Servion, Zoo-Tropiquarium"
+  ],
+  "relationen": [
+   12604539,
+   12604558,
+   12604559,
+   12604672,
+   12604673,
+   12604674
+  ]
+ },
+ "bus_TPF_Auto_235": {
+  "id": "bus_TPF_Auto_235",
+  "label": "235",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 235"
+  ],
+  "relationen": [
+   12628504,
+   20736439
+  ]
+ },
+ "bus_TPF_Auto_337": {
+  "id": "bus_TPF_Auto_337",
+  "label": "337",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 337: Farvagny-le-Grand => Fribourg",
+   "Bus 337: Fribourg => Farvagny-le-Grand"
+  ],
+  "relationen": [
+   12631875,
+   12631876
+  ]
+ },
+ "bus_TPF_Auto_260": {
+  "id": "bus_TPF_Auto_260",
+  "label": "260",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 260: Boltigen => Jaun",
+   "Bus 260: Jaun => Boltigen",
+   "Bus 260: Jaun => Bulle",
+   "Bus 260: Bulle => Jaun"
+  ],
+  "relationen": [
+   12636484,
+   12636485,
+   12636486,
+   12636487
+  ]
+ },
+ "bus_TPF_Auto_256": {
+  "id": "bus_TPF_Auto_256",
+  "label": "256",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 256: Broc-Fabrique => Bulle",
+   "Bus 256: Bulle => Broc-Fabrique"
+  ],
+  "relationen": [
+   12636814,
+   12636815
+  ]
+ },
+ "bus_TPF_Auto_263": {
+  "id": "bus_TPF_Auto_263",
+  "label": "263",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 263: Epagny → Moléson-sur-Gruyères",
+   "Bus 263: Moléson-sur-Gruyères → Epagny",
+   "Bus 263: Gruyères → Moléson-sur-Gruyères",
+   "Bus 263: Moléson-sur-Gruyères → Gruyères"
+  ],
+  "relationen": [
+   12637057,
+   12637058,
+   12637059,
+   12637060
+  ]
+ },
+ "bus_TPF_Auto_266": {
+  "id": "bus_TPF_Auto_266",
+  "label": "266",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 266: Montbovon => Bulle",
+   "Bus 266: Bulle => Montbovon"
+  ],
+  "relationen": [
+   12641974,
+   12641975
+  ]
+ },
+ "bus_TPF_Auto_264": {
+  "id": "bus_TPF_Auto_264",
+  "label": "264",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 264: Grandvillard => Bulle",
+   "Bus 264: Bulle => Grandvillard"
+  ],
+  "relationen": [
+   12642047,
+   12642048
+  ]
+ },
+ "bus_tpf_262": {
+  "id": "bus_tpf_262",
+  "label": "262",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF"
+  ],
+  "namen": [
+   "Bus 262: Broc-Village → Bulle",
+   "Bus 262: Bulle → Broc-Village"
+  ],
+  "relationen": [
+   12651746,
+   12651747
+  ]
+ },
+ "bus_VMCV_290": {
+  "id": "bus_VMCV_290",
+  "label": "290",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 290: Montreux, Casino → Vevey, Gare",
+   "Bus 290: Vevey, Gare → Montreux, Casino",
+   "Bus 290: Villeneuve VD, Gare → Vevey, Gare",
+   "Bus 290: Vevey, Funiculaire → Villeneuve VD, Gare"
+  ],
+  "relationen": [
+   12659336,
+   12659337,
+   12659338,
+   12659339
+  ]
+ },
+ "bus_TPF_Auto_340": {
+  "id": "bus_TPF_Auto_340",
+  "label": "340",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 340: Rosé => Ponthaux => Grolley",
+   "Bus 340: Grolley => Ponthaux => Rosé",
+   "Bus 340: Rosé => Grolley",
+   "Bus 340: Grolley => Rosé"
+  ],
+  "relationen": [
+   12663415,
+   12663416,
+   12663417,
+   12663418
+  ]
+ },
+ "bus_PostAuto_AG_290": {
+  "id": "bus_PostAuto_AG_290",
+  "label": "290",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 290: Charmey (Gruyère), Télécabine => La Valsainte, Couvent",
+   "Bus 290: La Valsainte, Couvent => Charmey (Gruyère), Télécabine"
+  ],
+  "relationen": [
+   12663668,
+   12663669
+  ]
+ },
+ "bus_TPF_Auto_481": {
+  "id": "bus_TPF_Auto_481",
+  "label": "481",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 481: Attalens → Palézieux",
+   "Bus 481: Palézieux → Attalens",
+   "Bus 481: Palézieux → Bossonnens",
+   "Bus 481: Bossonnens → Palézieux",
+   "Bus 481: Bossonnens → Attalens",
+   "Bus 481: Attalens → Bossonnens"
+  ],
+  "relationen": [
+   12665080,
+   12665081,
+   18002532,
+   18002533,
+   18002534,
+   18002535
+  ]
+ },
+ "bus_TPF_Auto_473": {
+  "id": "bus_TPF_Auto_473",
+  "label": "473",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil;Mobilis",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 473: Vauderens => Palézieux",
+   "Bus 473: Palézieux => Vauderens",
+   "Bus 473: Palézieux => Romont FR",
+   "Bus 473: Romont FR => Palézieux"
+  ],
+  "relationen": [
+   12665083,
+   12665084,
+   12665087,
+   12665088
+  ]
+ },
+ "bus_TPF_Auto_472": {
+  "id": "bus_TPF_Auto_472",
+  "label": "472",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil;Mobilis",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 472: Palézieux => Romont FR",
+   "Bus 472: Romont FR => Palézieux"
+  ],
+  "relationen": [
+   12665085,
+   12665086
+  ]
+ },
+ "bus_TPF_Auto_474": {
+  "id": "bus_TPF_Auto_474",
+  "label": "474",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil;Mobilis",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 474: Moudon => Romont FR",
+   "Bus 474: Romont FR => Moudon"
+  ],
+  "relationen": [
+   12665089,
+   12665090
+  ]
+ },
+ "bus_TPF_Auto_471": {
+  "id": "bus_TPF_Auto_471",
+  "label": "471",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 471: Romont FR => Bulle",
+   "Bus 471: Bulle => Romont FR"
+  ],
+  "relationen": [
+   12665091,
+   12665092
+  ]
+ },
+ "bus_TPF_Auto_476": {
+  "id": "bus_TPF_Auto_476",
+  "label": "476",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 476: Romont FR => Villaraboud => Prez-vers-Siviriez => Romont FR",
+   "Bus 476: Romont FR => Prez-vers-Siviriez => Villaraboud => Romont FR"
+  ],
+  "relationen": [
+   12665093,
+   12665094
+  ]
+ },
+ "bus_TPF_Auto_479": {
+  "id": "bus_TPF_Auto_479",
+  "label": "479",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 479: Romont FR, Poste => Romont FR, Gare",
+   "Bus 479: Romont FR, Gare => Romont FR, Poste"
+  ],
+  "relationen": [
+   12665099,
+   12665100
+  ]
+ },
+ "bus_TPF_Auto_470": {
+  "id": "bus_TPF_Auto_470",
+  "label": "470",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 470: Farvagny-le-Grand => Romont FR",
+   "Bus 470: Romont FR => Farvagny-le-Grand",
+   "Bus 470: Fribourg => Romont FR",
+   "Bus 470: Romont FR => Fribourg"
+  ],
+  "relationen": [
+   12665230,
+   12665231,
+   12665259,
+   12665260
+  ]
+ },
+ "bus_TPF_Auto_258": {
+  "id": "bus_TPF_Auto_258",
+  "label": "258",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 258: Vuisternens-dt-Romont => Bulle",
+   "Bus 258: Bulle => Vuisternens-dt-Romont"
+  ],
+  "relationen": [
+   12667369,
+   12667370
+  ]
+ },
+ "bus_TPF_Auto_455": {
+  "id": "bus_TPF_Auto_455",
+  "label": "455",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 455: La Verrerie => Romont FR",
+   "Bus 455: Romont FR => La Verrerie"
+  ],
+  "relationen": [
+   12667371,
+   12667372
+  ]
+ },
+ "bus_TPF_Auto_454": {
+  "id": "bus_TPF_Auto_454",
+  "label": "454",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 454: Romont FR => Vuisternens-dt-Romont",
+   "Bus 454: Vuisternens-dt-Romont => Romont FR",
+   "Bus 454: Romont FR => Bulle",
+   "Bus 454: Bulle => Romont FR"
+  ],
+  "relationen": [
+   12667373,
+   12667374,
+   12667375,
+   12667376
+  ]
+ },
+ "bus_TPF_Auto_549": {
+  "id": "bus_TPF_Auto_549",
+  "label": "549",
+  "color": "4a1404",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 549: Courtepin => Gurmels",
+   "Bus 549: Gurmels => Courtepin"
+  ],
+  "relationen": [
+   12706409,
+   12706410
+  ]
+ },
+ "bus_TPF_Auto_546": {
+  "id": "bus_TPF_Auto_546",
+  "label": "546",
+  "color": "f99d28",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 546: Murten/Morat => Courtepin",
+   "Bus 546: Courtepin => Murten/Morat"
+  ],
+  "relationen": [
+   12706411,
+   12706412
+  ]
+ },
+ "bus_TPF_Auto_545": {
+  "id": "bus_TPF_Auto_545",
+  "label": "545",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 545: Courtepin => Fribourg",
+   "Bus 545: Fribourg => Courtepin"
+  ],
+  "relationen": [
+   12706413,
+   12706414
+  ]
+ },
+ "bus_TPC_Auto_175": {
+  "id": "bus_TPC_Auto_175",
+  "label": "175",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPC Auto"
+  ],
+  "namen": [
+   "Bus 175: Château-d'Oex → Leysin-Feydey",
+   "Bus 175: Leysin-Feydey → Château-d'Oex",
+   "Bus 175: Le Sépey → Leysin-Feydey",
+   "Bus 175: Leysin-Feydey → Le Sépey"
+  ],
+  "relationen": [
+   13801500,
+   17646701,
+   17998123,
+   17998124
+  ]
+ },
+ "bus_TPC_Auto_61": {
+  "id": "bus_TPC_Auto_61",
+  "label": "61",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC Auto",
+  "network": "Mobilis;CH-VS",
+  "betreiber_osm": [
+   "TPC Auto"
+  ],
+  "namen": [
+   "Bus 61: Morgins => Troistorrents",
+   "Bus 61: Morgins => Troistorrents => Collombey",
+   "Bus 61: Troistorrents => Morgins",
+   "Bus 61: Collombey => Troistorrents => Morgins"
+  ],
+  "relationen": [
+   14618065,
+   14618066,
+   14618067,
+   14618068
+  ]
+ },
+ "bus_TPC_Auto_63": {
+  "id": "bus_TPC_Auto_63",
+  "label": "63",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC Auto",
+  "network": "Mobilis;CH-VS",
+  "betreiber_osm": [
+   "TPC Auto"
+  ],
+  "namen": [
+   "Bus 63: Monthey => Les Cerniers",
+   "Bus 63: Les Cerniers => Monthey"
+  ],
+  "relationen": [
+   14618635,
+   14618636
+  ]
+ },
+ "bus_TPC_Auto_82": {
+  "id": "bus_TPC_Auto_82",
+  "label": "82",
+  "color": "20a050",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC Auto",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TPC Auto"
+  ],
+  "namen": [
+   "Bus 82: Champoussin => Val-d'Illiez",
+   "Bus 82: Val-d'Illiez => Champoussin"
+  ],
+  "relationen": [
+   14619657,
+   14619658
+  ]
+ },
+ "bus_TPC_Auto_81": {
+  "id": "bus_TPC_Auto_81",
+  "label": "81",
+  "color": "20a050",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPC Auto",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TPC Auto"
+  ],
+  "namen": [
+   "Bus 81: Les Crosets => Val-d'Illiez, gare",
+   "Bus 81: Val-d'Illiez => Les Crosets"
+  ],
+  "relationen": [
+   14619659,
+   14619660
+  ]
+ },
+ "bus_TMR_225": {
+  "id": "bus_TMR_225",
+  "label": "225",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 225: Salvan, Le Carre => Van-d'en-Haut, camping",
+   "Bus 225: Van-d'en-Haut, camping => Salvan, Le Carre"
+  ],
+  "relationen": [
+   14619753,
+   14619754
+  ]
+ },
+ "bus_PostAuto_AG_191~46.23_6.99": {
+  "id": "bus_PostAuto_AG_191~46.23_6.99",
+  "label": "191",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 191: St-Maurice VS => Vérossaz",
+   "Bus 191: Vérossaz => St-Maurice VS"
+  ],
+  "relationen": [
+   14622509,
+   14622510
+  ]
+ },
+ "bus_PostAuto_AG_193": {
+  "id": "bus_PostAuto_AG_193",
+  "label": "193",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 193: St-Maurice VS => Mex VS",
+   "Bus 193: Mex VS => St-Maurice VS, gare",
+   "Bus 193: Les Emonnets => St-Maurice VS",
+   "Bus 193: St-Maurice VS => Les Emonnets"
+  ],
+  "relationen": [
+   14622512,
+   14622514,
+   18055565,
+   18055566
+  ]
+ },
+ "bus_PostAuto_AG_64": {
+  "id": "bus_PostAuto_AG_64",
+  "label": "64",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis;CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 64: Collombey, Les Neyres Chapelle => Collombey, Les Perraires",
+   "Bus 64: Collombey, Les Perraires => Collombey, Les Neyres Chapelle",
+   "Bus 64: Collombey, Les Neyres Chapelle => Monthey, Gare CFF",
+   "Bus 64: Monthey, Gare CFF => Collombey, Les Neyres Chapelle"
+  ],
+  "relationen": [
+   14639813,
+   14639814,
+   17941341,
+   17941342
+  ]
+ },
+ "bus_RegionAlps_130": {
+  "id": "bus_RegionAlps_130",
+  "label": "130",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RegionAlps",
+  "network": null,
+  "betreiber_osm": [
+   "RegionAlps"
+  ],
+  "namen": [
+   "Bus 130: St-Gingolph (Suisse), gare => Vouvry, gare",
+   "Bus 130: Vouvry, gare => St-Gingolph (Suisse), gare"
+  ],
+  "relationen": [
+   15031183,
+   15031184
+  ]
+ },
+ "bus_PostAuto_AG_69~46.33_6.89": {
+  "id": "bus_PostAuto_AG_69~46.33_6.89",
+  "label": "69",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 69: Monthey => St-Gingolph (Suisse)",
+   "Bus 69: Martigny => Monthey-Ville",
+   "Bus 69: St-Gingolph (Suisse) => Monthey => Martigny"
+  ],
+  "relationen": [
+   15031185,
+   15031186,
+   15031187
+  ]
+ },
+ "bus_TPF_Auto_13": {
+  "id": "bus_TPF_Auto_13",
+  "label": "13",
+  "color": "e1212e",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 13: Düdingen, Bahnhof → Düdingen, Leimacker",
+   "Bus 13: Düdingen, Leimacker → Düdingen, Bahnhof"
+  ],
+  "relationen": [
+   15062023,
+   15062025
+  ]
+ },
+ "bus_PostAuto_AG_121~46.34_6.91": {
+  "id": "bus_PostAuto_AG_121~46.34_6.91",
+  "label": "121",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 121: Aigle => Villeneuve VD",
+   "Bus 121: Villeneuve VD => Aigle"
+  ],
+  "relationen": [
+   16248820,
+   16264147
+  ]
+ },
+ "bus_tpf_9": {
+  "id": "bus_tpf_9",
+  "label": "9",
+  "color": "a9398b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF"
+  ],
+  "namen": [
+   "Bus 9: Villars-sur-Glâne, Petit-Moncor → Givisiez, La Faye",
+   "Bus 9: Givisiez, La Faye → Villars-sur-Glâne, Petit-Moncor"
+  ],
+  "relationen": [
+   17135248,
+   17138656
+  ]
+ },
+ "bus_TPF_Auto_548": {
+  "id": "bus_TPF_Auto_548",
+  "label": "548",
+  "color": "5e5913",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 548: Murten/Morat => Gümmenen"
+  ],
+  "relationen": [
+   18561882
+  ]
+ },
+ "bus_tpc_110": {
+  "id": "bus_tpc_110",
+  "label": "110",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpc",
+  "network": "tpc",
+  "betreiber_osm": [
+   "tpc"
+  ],
+  "namen": [
+   "Bus 110: Bex, Sous-gare → Monthey, Gare CFF",
+   "Bus 110: Monthey, Gare CFF → Bex, Sous-gare"
+  ],
+  "relationen": [
+   18721381,
+   18721382
+  ]
+ },
+ "bus_VMCV_218": {
+  "id": "bus_VMCV_218",
+  "label": "218",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 218: Chexbres-Village → Vevey",
+   "Bus 218: Vevey → Chexbres-Village"
+  ],
+  "relationen": [
+   20281506,
+   20281507
+  ]
+ }
+}

@@ -1,0 +1,918 @@
+{
+ "bus_Flixbus_N76": {
+  "id": "bus_Flixbus_N76",
+  "label": "N76",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N76: Torino, Vittorio Emanuele => München, ZOB",
+   "Flixbus N76: München ZOB => Torino, Vittorio Emanuele"
+  ],
+  "relationen": [
+   6083371,
+   8910680
+  ]
+ },
+ "bus_Flixbus_076": {
+  "id": "bus_Flixbus_076",
+  "label": "076",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 076: Torino, Vittorio Emanuele => München, ZOB",
+   "Flixbus 076: München, ZOB => Torino, Vittorio Emanuele"
+  ],
+  "relationen": [
+   6083372,
+   8975531
+  ]
+ },
+ "bus_Flixbus_N831": {
+  "id": "bus_Flixbus_N831",
+  "label": "N831",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N831: Zürich HB, Carpark Sihlquai => Amsterdam Sloterdijk",
+   "Flixbus N831: Amsterdam Sloterdijk => Zürich HB, Carpark Sihlquai"
+  ],
+  "relationen": [
+   7190393,
+   7190394
+  ]
+ },
+ "bus_Albus_M_nchen_Dr_Richard_X06": {
+  "id": "bus_Albus_M_nchen_Dr_Richard_X06",
+  "label": "X06",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Albus München/Dr. Richard",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Albus München/Dr. Richard"
+  ],
+  "namen": [
+   "Flixbus X06: München ZOB => Zürich HB (Carpark Sihlquai)",
+   "Flixbus X06: Zürich HB (Carpark Sihlquai) => München ZOB"
+  ],
+  "relationen": [
+   8941190,
+   8956387
+  ]
+ },
+ "bus_Gr_ner_Omnibusse_GmbH_076": {
+  "id": "bus_Gr_ner_Omnibusse_GmbH_076",
+  "label": "076",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Grüner Omnibusse GmbH",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Grüner Omnibusse GmbH"
+  ],
+  "namen": [
+   "Flixbus 076: München, ZOB => Milano, Lampugnano",
+   "Flixbus 076: Milano, Lampugnano => München, ZOB"
+  ],
+  "relationen": [
+   8997270,
+   9027505
+  ]
+ },
+ "bus_Josy_Transport_108": {
+  "id": "bus_Josy_Transport_108",
+  "label": "108",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Josy Transport",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Josy Transport"
+  ],
+  "namen": [
+   "Flixbus 108: Frankfurt (Main) Hbf => Zürich HB (Carpark Sihlquai)",
+   "Flixbus 108: Zürich HB (Carpark Sihlquai) => Frankfurt (Main) Hbf"
+  ],
+  "relationen": [
+   9086715,
+   9520099
+  ]
+ },
+ "bus_Stiefvater_Fernreisen_GmbH_206": {
+  "id": "bus_Stiefvater_Fernreisen_GmbH_206",
+  "label": "206",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Stiefvater Fernreisen GmbH",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Stiefvater Fernreisen GmbH"
+  ],
+  "namen": [
+   "Flixbus 206: München ZOB => Lörrach, Hbf. (Busbahnhof)",
+   "Flixbus 206: Lörrach, Hbf. (Busbf.) => München ZOB"
+  ],
+  "relationen": [
+   9118907,
+   9123074
+  ]
+ },
+ "bus_Flixbus_N106": {
+  "id": "bus_Flixbus_N106",
+  "label": "N106",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N106: München ZOB => Lyon, Gerland",
+   "Flixbus N106: Lyon, Gerland => München ZOB"
+  ],
+  "relationen": [
+   9128937,
+   9135716
+  ]
+ },
+ "bus_Flixbus_106": {
+  "id": "bus_Flixbus_106",
+  "label": "106",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 106: München ZOB => Lyon, Gerland",
+   "Flixbus 106: Lyon, Gerland => München ZOB"
+  ],
+  "relationen": [
+   9137219,
+   9137553
+  ]
+ },
+ "bus_Umbrella_Coach_Buses_N391": {
+  "id": "bus_Umbrella_Coach_Buses_N391",
+  "label": "N391",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Umbrella Coach & Buses",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Umbrella Coach & Buses"
+  ],
+  "namen": [
+   "Flixbus N391: Budapest, Népliget => Freiburg im Breisgau, Hbf./ZOB",
+   "Flixbus N391: Freiburg im Breisgau, Hbf./ZOB => Budapest, Népliget"
+  ],
+  "relationen": [
+   9191779,
+   9208722
+  ]
+ },
+ "bus_Dibiasi_Bus_N507": {
+  "id": "bus_Dibiasi_Bus_N507",
+  "label": "N507",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Dibiasi Bus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Dibiasi Bus"
+  ],
+  "namen": [
+   "Flixbus N507: Nice, Aéroport Terminal 2 => Stuttgart Airport Busterminal (SAB)"
+  ],
+  "relationen": [
+   9369542
+  ]
+ },
+ "bus_Flixbus_401": {
+  "id": "bus_Flixbus_401",
+  "label": "401",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 401: Venezia, Tronchetto => Zürich HB, Carpark Sihlquai",
+   "Flixbus 401: Zürich HB, Carpark Sihlquai => Venezia, Tronchetto"
+  ],
+  "relationen": [
+   9369768,
+   9369769
+  ]
+ },
+ "bus_Flixbus_N401": {
+  "id": "bus_Flixbus_N401",
+  "label": "N401",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N401: Venezia, Tronchetto => Strasbourg, Gare routière",
+   "Flixbus N401: Strasbourg, Gare routière => Venezia, Tronchetto"
+  ],
+  "relationen": [
+   9370318,
+   9370320
+  ]
+ },
+ "bus_Flixbus_417": {
+  "id": "bus_Flixbus_417",
+  "label": "417",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 417: Udine, Autostazione => Fribourg, BCF Arena",
+   "Flixbus 417: Fribourg, BCF Arena => Udine, Autostazione"
+  ],
+  "relationen": [
+   9382088,
+   9382089
+  ]
+ },
+ "bus_Flixbus_437": {
+  "id": "bus_Flixbus_437",
+  "label": "437",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 437: Fribourg, BCF Arena => Milano, Lampugnano",
+   "Flixbus 437: Milano, Lampugnano => Fribourg, BCF Arena"
+  ],
+  "relationen": [
+   9382135,
+   9382136
+  ]
+ },
+ "bus_Flixbus_306": {
+  "id": "bus_Flixbus_306",
+  "label": "306",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 306: Ulm, Eberhard-Finckh-Straße => Lyon, Gerland",
+   "Flixbus 306: Lyon, Gerland => Ulm, Eberhard-Finckh-Straße"
+  ],
+  "relationen": [
+   9524659,
+   9524660
+  ]
+ },
+ "bus_Gruppo_STAT_Turismo_492": {
+  "id": "bus_Gruppo_STAT_Turismo_492",
+  "label": "492",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Gruppo STAT Turismo",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Gruppo STAT Turismo"
+  ],
+  "namen": [
+   "Flixbus 492: Cannes, Le Cannet => München, ZOB",
+   "Flixbus 492: München, ZOB => Cannes, Le Cannet"
+  ],
+  "relationen": [
+   9716793,
+   9716794
+  ]
+ },
+ "bus_Flixbus_477": {
+  "id": "bus_Flixbus_477",
+  "label": "477",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 477: Milano, Lampugnano => Bern, Car-Terminal Neufeld",
+   "Flixbus 477: Bern, Car-Terminal Neufeld => Milano, Lampugnano"
+  ],
+  "relationen": [
+   9759073,
+   9759074
+  ]
+ },
+ "bus_Flixbus_497": {
+  "id": "bus_Flixbus_497",
+  "label": "497",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 497: Milano, Lampugnano => Strasbourg, Gare routière",
+   "Flixbus 497: Strasbourg, Gare routière => Milano, Lampugnano"
+  ],
+  "relationen": [
+   9820035,
+   9820036
+  ]
+ },
+ "bus_Eurobus_K188_E03": {
+  "id": "bus_Eurobus_K188_E03",
+  "label": "K188/E03",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Eurobus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Eurobus"
+  ],
+  "namen": [
+   "Flixbus K188/E03: Zürich, Flughafen => Basel, Bahnhof SBB",
+   "Flixbus K188/E03: Basel, Bahnhof SBB => Zürich, Flughafen"
+  ],
+  "relationen": [
+   9820155,
+   9820156
+  ]
+ },
+ "bus_Eurobus_K188": {
+  "id": "bus_Eurobus_K188",
+  "label": "K188",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Eurobus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Eurobus"
+  ],
+  "namen": [
+   "Flixbus K188: Lugano, Via Ciani => EuroAirport Basel",
+   "Flixbus K188: EuroAirport Basel => Lugano, Via Ciani"
+  ],
+  "relationen": [
+   9820214,
+   9820215
+  ]
+ },
+ "bus_Morandi_Tour_470": {
+  "id": "bus_Morandi_Tour_470",
+  "label": "470",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Morandi Tour",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Morandi Tour"
+  ],
+  "namen": [
+   "Flixbus 470: Torino, Vittorio Emanuele => Zürich HB (Carpark Sihlquai)",
+   "Flixbus 470: Zürich HB (Carpark Sihlquai) => Torino, Vittorio Emanuele"
+  ],
+  "relationen": [
+   9823714,
+   9823715
+  ]
+ },
+ "bus_Flixbus_506": {
+  "id": "bus_Flixbus_506",
+  "label": "506",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 506: Bologna, Autostazione => Zürich HB (Carpark Sihlquai)",
+   "Flixbus 506: Zürich HB (Carpark Sihlquai) => Bologna, Autostazione"
+  ],
+  "relationen": [
+   9846870,
+   9846871
+  ]
+ },
+ "bus_STAV_Vigevano_SPA_421": {
+  "id": "bus_STAV_Vigevano_SPA_421",
+  "label": "421",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STAV Vigevano SPA",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "STAV Vigevano SPA"
+  ],
+  "namen": [
+   "Flixbus 421: Pescara, Terminal Bus => Zürich HB (Carpark Sihlquai)",
+   "Flixbus 421: Zürich HB (Carpark Sihlquai) => Pescara, Terminal Bus"
+  ],
+  "relationen": [
+   9847197,
+   9847198
+  ]
+ },
+ "bus_Stiefvater_Fernreisen_GmbH_107": {
+  "id": "bus_Stiefvater_Fernreisen_GmbH_107",
+  "label": "107",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Stiefvater Fernreisen GmbH",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Stiefvater Fernreisen GmbH"
+  ],
+  "namen": [
+   "Flixbus 107: Milano, Lampugnano => Frankfurt (Main) Hauptbahnhof",
+   "Flixbus 107: Frankfurt (Main) Hauptbahnhof => Milano, Lampugnano"
+  ],
+  "relationen": [
+   9847694,
+   9847695
+  ]
+ },
+ "bus_Gruppo_STAT_Turismo_N728": {
+  "id": "bus_Gruppo_STAT_Turismo_N728",
+  "label": "N728",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Gruppo STAT Turismo",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Gruppo STAT Turismo"
+  ],
+  "namen": [
+   "Flixbus N728: Barcelona Nord, Estació d'autobusos => München, ZOB"
+  ],
+  "relationen": [
+   9850347
+  ]
+ },
+ "bus_Flixbus_495": {
+  "id": "bus_Flixbus_495",
+  "label": "495",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 495: Savona, Piazza, Aldo Moro => Zürich HB, Carpark Sihlquai",
+   "Flixbus 495: Zürich HB, Carpark Sihlquai => Savona, Piazza Aldo Moro"
+  ],
+  "relationen": [
+   9881564,
+   9881565
+  ]
+ },
+ "bus_Flixbus_474": {
+  "id": "bus_Flixbus_474",
+  "label": "474",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 474: Genova, Fanti d'Italia/Principe => Lugano, Via Ciani",
+   "Flixbus 474: Lugano, Via Ciani => Genova, Fanti d'Italia / Principe"
+  ],
+  "relationen": [
+   9881636,
+   9881637
+  ]
+ },
+ "bus_STAV_Vigevano_SPA_N177": {
+  "id": "bus_STAV_Vigevano_SPA_N177",
+  "label": "N177",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STAV Vigevano SPA",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "STAV Vigevano SPA"
+  ],
+  "namen": [
+   "Flixbus N177: Genua, Fanti d'Italia/Principe => Düsseldorf ZOB",
+   "Flixbus N177: Düsseldorf ZOB => Genua, Fanti d'Italia/Principe"
+  ],
+  "relationen": [
+   10041157,
+   10041158
+  ]
+ },
+ "bus_Flixbus_N33": {
+  "id": "bus_Flixbus_N33",
+  "label": "N33",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N33: Hamburg ZOB => Luzern, Landenberg",
+   "Flixbus N33: Luzern, Inseli => Hamburg ZOB"
+  ],
+  "relationen": [
+   10329506,
+   10330274
+  ]
+ },
+ "bus_Flixbus_N24": {
+  "id": "bus_Flixbus_N24",
+  "label": "N24",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N24: Milano, Lampugnano => Hamburg ZOB",
+   "Flixbus N24: Hamburg ZOB => Milano, Lampugnano"
+  ],
+  "relationen": [
+   10331155,
+   10331156
+  ]
+ },
+ "bus_Flixbus_775": {
+  "id": "bus_Flixbus_775",
+  "label": "775",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 775: Zürich HB, Carpark Sihlquai => Metz, Busbahnhof",
+   "Flixbus 775: Metz, Busbahnhof => Zürich HB, Carpark Sihlquai"
+  ],
+  "relationen": [
+   10495273,
+   10495274
+  ]
+ },
+ "bus_Sit_s_r_l_519": {
+  "id": "bus_Sit_s_r_l_519",
+  "label": "519",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Sit s.r.l.",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Sit s.r.l."
+  ],
+  "namen": [
+   "Flixbus 519: Zürich HB (Carpark Sihlquai) => Roma, Tiburtina",
+   "Flixbus 519: Roma, Tiburtina => Zürich HB (Carpark Sihlquai)"
+  ],
+  "relationen": [
+   10621172,
+   10621173
+  ]
+ },
+ "bus_Autoservizi_Troiani_s_r_l_N524": {
+  "id": "bus_Autoservizi_Troiani_s_r_l_N524",
+  "label": "N524",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autoservizi Troiani s.r.l.",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Autoservizi Troiani s.r.l."
+  ],
+  "namen": [
+   "Flixbus N524: Roma, Tiburtina => Basel, Bahnhof SBB",
+   "Flixbus N524: Basel, Bahnhof SBB => Roma, Tiburtina"
+  ],
+  "relationen": [
+   10624686,
+   10624687
+  ]
+ },
+ "bus_Flixbus_1524": {
+  "id": "bus_Flixbus_1524",
+  "label": "1524",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1524: Basel, Bahnhof SBB => Roma, Anagnina",
+   "Flixbus 1524: Roma, Anagnina => Basel, Bahnhof SBB"
+  ],
+  "relationen": [
+   10684058,
+   10684059
+  ]
+ },
+ "bus_Flixbus_N99": {
+  "id": "bus_Flixbus_N99",
+  "label": "N99",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N99: Zürich HB (Carpark Sihlquai) => Paris, Bercy Seine",
+   "Flixbus N99: Paris, Bercy Seine => Zürich HB (Carpark Sihlquai)"
+  ],
+  "relationen": [
+   10966796,
+   10966797
+  ]
+ },
+ "bus_Flixbus_476": {
+  "id": "bus_Flixbus_476",
+  "label": "476",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 476: Milano, Lampugnano => Koblenz, Hbf.",
+   "Flixbus 476: Koblenz, Hbf. => Milano, Lampugnano"
+  ],
+  "relationen": [
+   11536003,
+   11536004
+  ]
+ },
+ "bus_Flixbus_N07": {
+  "id": "bus_Flixbus_N07",
+  "label": "N07",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N07: Essen, Hbf. => Milano, Lampugnano",
+   "Flixbus N07: Milano, Lampugnano => Essen, Hbf."
+  ],
+  "relationen": [
+   11558430,
+   11558731
+  ]
+ },
+ "bus_Flixbus_N474": {
+  "id": "bus_Flixbus_N474",
+  "label": "N474",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N474: Torino, Vittorio Emanuele => Frankfurt (Main) Hauptbahnhof",
+   "Flixbus N474: Frankfurt (Main) Hauptbahnhof => Torino, Vittorio Emanuele"
+  ],
+  "relationen": [
+   11560985,
+   11560986
+  ]
+ },
+ "bus_Flixbus_122": {
+  "id": "bus_Flixbus_122",
+  "label": "122",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 122: Frankfurt (Main) Hauptbahnhof => Lyon, Gerland",
+   "Flixbus 122: Lyon, Gerland => Frankfurt (Main) Hauptbahnhof"
+  ],
+  "relationen": [
+   11733930,
+   11733931
+  ]
+ },
+ "bus_Flixbus_N122": {
+  "id": "bus_Flixbus_N122",
+  "label": "N122",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N122: Frankfurt (Main) Hauptbahnhof => Lyon, Gerland",
+   "Flixbus N122: Lyon, Gerland => Frankfurt (Main) Hauptbahnhof"
+  ],
+  "relationen": [
+   11734148,
+   11734149
+  ]
+ },
+ "bus_Flixbus_N1156": {
+  "id": "bus_Flixbus_N1156",
+  "label": "N1156",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1156: Zürich HB, Carpark Sihlquai → Lisboa, Sete Rios (Jardim Zoológico) (IC)"
+  ],
+  "relationen": [
+   11896858
+  ]
+ },
+ "bus_Flixbus_N728": {
+  "id": "bus_Flixbus_N728",
+  "label": "N728",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N728: München → Milano"
+  ],
+  "relationen": [
+   21057134
+  ]
+ },
+ "bus_Flixbus_N507": {
+  "id": "bus_Flixbus_N507",
+  "label": "N507",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N507: Zürich → Milano",
+   "Flixbus N507: Schwenningen → Zürich"
+  ],
+  "relationen": [
+   21057145,
+   21057146
+  ]
+ }
+}

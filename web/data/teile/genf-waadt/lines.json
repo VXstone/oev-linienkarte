@@ -1,0 +1,5851 @@
+{
+ "bus_TL_1": {
+  "id": "bus_TL_1",
+  "label": "1",
+  "color": "f2665e",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 1: Blécherette => Maladière",
+   "Bus 1: Maladière => Blécherette",
+   "Bus 1: EPFL/Colladon => Blécherette",
+   "Bus 1: Blécherette => EPFL/Colladon"
+  ],
+  "relationen": [
+   15785,
+   12388759,
+   17556417,
+   17721883
+  ]
+ },
+ "bus_TL_2": {
+  "id": "bus_TL_2",
+  "label": "2",
+  "color": "fffd00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 2: Maladière-Lac => Désert",
+   "Bus 2: Désert => Maladière-Lac"
+  ],
+  "relationen": [
+   33553,
+   12390792
+  ]
+ },
+ "bus_TL_3": {
+  "id": "bus_TL_3",
+  "label": "3",
+  "color": "9b9b9b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 3: Lausanne-Gare => Le Mont-sur-Lausanne, Maillefer",
+   "Bus 3: Le Mont-sur-Lausanne, Maillefer => Lausanne-Gare"
+  ],
+  "relationen": [
+   33556,
+   12390946
+  ]
+ },
+ "bus_TL_4": {
+  "id": "bus_TL_4",
+  "label": "4",
+  "color": "00a651",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 4: Faverges => Coudraie",
+   "Bus 4: Coudraie => Faverges"
+  ],
+  "relationen": [
+   33557,
+   12392643
+  ]
+ },
+ "bus_TL_6": {
+  "id": "bus_TL_6",
+  "label": "6",
+  "color": "2475dc",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 6: Maladière => Praz-Séchaud",
+   "Bus 6: Praz-Séchaud => Maladière"
+  ],
+  "relationen": [
+   33559,
+   12394702
+  ]
+ },
+ "bus_TL_7": {
+  "id": "bus_TL_7",
+  "label": "7",
+  "color": "2e3192",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 7: Pully, Val-Vert => Prilly-Malley, gare/aréna",
+   "Bus 7: Prilly-Malley, gare/aréna => Pully, Val-Vert"
+  ],
+  "relationen": [
+   33560,
+   3210862
+  ]
+ },
+ "bus_TL_8": {
+  "id": "bus_TL_8",
+  "label": "8",
+  "color": "913690",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 8: Pully, Gare => Grand-Mont",
+   "Bus 8: Grand-Mont => Pully, Gare"
+  ],
+  "relationen": [
+   33562,
+   12376380
+  ]
+ },
+ "bus_TL_47": {
+  "id": "bus_TL_47",
+  "label": "47",
+  "color": "cf9c50",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 47: Lutry, Landar => Pully, Port",
+   "Bus 47: Pully, Port => Lutry, Landar",
+   "Bus 47: Pully, Port => Grandvaux, Pra Grana",
+   "Bus 47: Grandvaux, Pra Grana => Pully, Port"
+  ],
+  "relationen": [
+   33563,
+   4086525,
+   6293272,
+   12466595
+  ]
+ },
+ "bus_TL_48": {
+  "id": "bus_TL_48",
+  "label": "48",
+  "color": "8c52ff",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 48: Pully-Gare => Daillettes",
+   "Bus 48: Daillettes => Pully-Gare"
+  ],
+  "relationen": [
+   33565,
+   12435011
+  ]
+ },
+ "bus_TL_68": {
+  "id": "bus_TL_68",
+  "label": "68",
+  "color": "8f36c8",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 68: Lutry, Gare => Croix/Lutry",
+   "Bus 68: Croix/Lutry => Lutry, Gare"
+  ],
+  "relationen": [
+   33567,
+   12466307
+  ]
+ },
+ "bus_TL_69": {
+  "id": "bus_TL_69",
+  "label": "69",
+  "color": "a29bc7",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 69: Lutry, Port => Lutry, Landar",
+   "Bus 69: Lutry, Landar => Lutry, Port"
+  ],
+  "relationen": [
+   33568,
+   12466549
+  ]
+ },
+ "bus_TL_25": {
+  "id": "bus_TL_25",
+  "label": "25",
+  "color": "657881",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 25: Pully, Gare => Glycines",
+   "Bus 25: Glycines => Pully, Gare"
+  ],
+  "relationen": [
+   34331,
+   12416717
+  ]
+ },
+ "bus_TL_33": {
+  "id": "bus_TL_33",
+  "label": "33",
+  "color": "378e2e",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 33: Venoge nord => Mont-Goulin",
+   "Bus 33: Mont-Goulin => Venoge nord"
+  ],
+  "relationen": [
+   34345,
+   12421037
+  ]
+ },
+ "bus_TL_21": {
+  "id": "bus_TL_21",
+  "label": "21",
+  "color": "c95789",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 21: Paudex, Verrière => Blécherette",
+   "Bus 21: Blécherette => Paudex, Verrière"
+  ],
+  "relationen": [
+   34351,
+   12394816
+  ]
+ },
+ "bus_TL_18": {
+  "id": "bus_TL_18",
+  "label": "18",
+  "color": "44c8f5",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 18: Clochatte => Crissier, Timonet",
+   "Bus 18: Crissier, Timonet => Clochatte"
+  ],
+  "relationen": [
+   34357,
+   12383493
+  ]
+ },
+ "bus_TL_32": {
+  "id": "bus_TL_32",
+  "label": "32",
+  "color": "ac6fb8",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 32: Prilly-Malley, gare => Mex VD, Faraz",
+   "Bus 32: Villars-Ste-Croix, En Coulaye => Prilly-Malley, gare",
+   "Bus 32: Mex VD, Faraz => Prilly-Malley, gare",
+   "Bus 32: Prilly-Malley, gare => Villars-Ste-Croix, En Coulaye"
+  ],
+  "relationen": [
+   34360,
+   12419142,
+   12419143,
+   12419145
+  ]
+ },
+ "bus_TL_13": {
+  "id": "bus_TL_13",
+  "label": "13",
+  "color": "fcb814",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 13: Verdeil => Montbenon",
+   "Bus 13: Montbenon => Verdeil"
+  ],
+  "relationen": [
+   34363,
+   12387615
+  ]
+ },
+ "bus_TL_36": {
+  "id": "bus_TL_36",
+  "label": "36",
+  "color": "7f99a5",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 36: Renens-Gare nord => Closalet",
+   "Bus 36: Closalet => Renens-Gare nord"
+  ],
+  "relationen": [
+   34367,
+   12423820
+  ]
+ },
+ "bus_TL_41": {
+  "id": "bus_TL_41",
+  "label": "41",
+  "color": "940043",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 41: Montolieu => Praz-Séchaud",
+   "Bus 41: Montolieu => Sallaz",
+   "Bus 41: Sallaz => Montolieu",
+   "Bus 41: Praz-Séchaud => Montolieu"
+  ],
+  "relationen": [
+   34597,
+   12426684,
+   12429131,
+   12429254
+  ]
+ },
+ "bus_TL_42": {
+  "id": "bus_TL_42",
+  "label": "42",
+  "color": "fdff02",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 42: Sallaz => Foyer",
+   "Bus 42: Foyer => Sallaz"
+  ],
+  "relationen": [
+   34599,
+   12430736
+  ]
+ },
+ "bus_TL_46": {
+  "id": "bus_TL_46",
+  "label": "46",
+  "color": "859200",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 46: Bois-Murat => Ballègue",
+   "Bus 46: Ballègue => Bois-Murat"
+  ],
+  "relationen": [
+   34601,
+   12431755
+  ]
+ },
+ "bus_TL_45": {
+  "id": "bus_TL_45",
+  "label": "45",
+  "color": "007a55",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 45: Bois-Murat => Chalet-à-Gobet",
+   "Bus 45: Chalet-à-Gobet => Bois-Murat"
+  ],
+  "relationen": [
+   34602,
+   12431568
+  ]
+ },
+ "bus_PostAuto_AG_362~46.60_6.74": {
+  "id": "bus_PostAuto_AG_362~46.60_6.74",
+  "label": "362",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 362: Croisettes => Moudon",
+   "Bus 362: Moudon => Croisettes"
+  ],
+  "relationen": [
+   34603,
+   12460402
+  ]
+ },
+ "bus_TL_64": {
+  "id": "bus_TL_64",
+  "label": "64",
+  "color": "a93906",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 64: Croisettes => Vulliette",
+   "Bus 64: Chalet-à-Gobet => Croisettes",
+   "Bus 64: Vulliette => Croisettes",
+   "Bus 64: Croisettes => Chalet-à-Gobet"
+  ],
+  "relationen": [
+   34605,
+   12461264,
+   12461265,
+   12461266
+  ]
+ },
+ "bus_TL_60": {
+  "id": "bus_TL_60",
+  "label": "60",
+  "color": "8dc63f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 60: Riponne-M. Béjart => Froideville, Laiterie",
+   "Bus 60: Froideville, Laiterie => Riponne-M. Béjart"
+  ],
+  "relationen": [
+   34609,
+   12451442
+  ]
+ },
+ "bus_PostAuto_AG_365": {
+  "id": "bus_PostAuto_AG_365",
+  "label": "365",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 365: Sallaz => Mézières",
+   "Bus 365: Mézières => Sallaz",
+   "Bus 365: Moudon => Mézières => Sallaz",
+   "Bus 365: Sallaz => Mézières => Moudon"
+  ],
+  "relationen": [
+   34612,
+   12465128,
+   12465129,
+   12465130,
+   17961075,
+   17961076
+  ]
+ },
+ "bus_TPG_Gen_ve_Tours_44": {
+  "id": "bus_TPG_Gen_ve_Tours_44",
+  "label": "44",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Genève-Tours",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Genève-Tours"
+  ],
+  "namen": [
+   "Bus 44: Carouge-Tours → Croix-de-Rozon-Douane",
+   "Bus 44: Croix-de-Rozon-Douane → Carouge-Tours"
+  ],
+  "relationen": [
+   106635,
+   9481002
+  ]
+ },
+ "bus_TPG_46": {
+  "id": "bus_TPG_46",
+  "label": "46",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 46: Bardonnex → Stade de Genève",
+   "Bus 46: Stade de Genève → Bardonnex"
+  ],
+  "relationen": [
+   139081,
+   408138
+  ]
+ },
+ "bus_TPG_57": {
+  "id": "bus_TPG_57",
+  "label": "57",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 57: Genève-Aéroport-Terminal → ZIMEYSA-Gare"
+  ],
+  "relationen": [
+   152128
+  ]
+ },
+ "bus_TPG_Gen_ve_Tours_41": {
+  "id": "bus_TPG_Gen_ve_Tours_41",
+  "label": "41",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Genève-Tours",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Genève-Tours"
+  ],
+  "namen": [
+   "Bus 41: Carouge-Tours → Petit-Veyrier",
+   "Bus 41: Petit-Veyrier → Carouge-Tours"
+  ],
+  "relationen": [
+   192218,
+   9504898
+  ]
+ },
+ "bus_TPG_GEM_Bus_80": {
+  "id": "bus_TPG_GEM_Bus_80",
+  "label": "80",
+  "color": "f5b5d2",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: GEM Bus",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: GEM Bus"
+  ],
+  "namen": [
+   "Bus 80 : Bel-Air → Saint-Julien SNCF",
+   "Bus 80 : Saint-Julien SNCF → Bel-Air"
+  ],
+  "relationen": [
+   225734,
+   225735
+  ]
+ },
+ "bus_SNCF_Voyageurs_TER_13": {
+  "id": "bus_SNCF_Voyageurs_TER_13",
+  "label": "TER 13",
+  "color": "e00018",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Franche-Comté",
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "TER 13 : Frasne – Vallorbe",
+   "TER 13 : Vallorbe – Frasne"
+  ],
+  "relationen": [
+   226467,
+   21395809
+  ]
+ },
+ "bus_TL_17": {
+  "id": "bus_TL_17",
+  "label": "17",
+  "color": "aecc8b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 17: Croix-Péage→ Vigie",
+   "Bus 17: Vigie → Croix-Péage"
+  ],
+  "relationen": [
+   380614,
+   12378796
+  ]
+ },
+ "bus_TPG_Gen_ve_Tours_45": {
+  "id": "bus_TPG_Gen_ve_Tours_45",
+  "label": "45",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Genève-Tours",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Genève-Tours"
+  ],
+  "namen": [
+   "Bus 45: Troinex-Ville → Carouge-Tours",
+   "Bus 45: Carouge-Tours → Troinex-Ville"
+  ],
+  "relationen": [
+   403170,
+   403172
+  ]
+ },
+ "bus_TPG_RATP_Dev_L": {
+  "id": "bus_TPG_RATP_Dev_L",
+  "label": "L",
+  "color": "ff7e00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: RATP Dev",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: RATP Dev"
+  ],
+  "namen": [
+   "Bus L: Confignon-Croisée → Athenaz-Ecole",
+   "Bus L: Athenaz-Ecole → Confignon-Croisée"
+  ],
+  "relationen": [
+   408132,
+   408133
+  ]
+ },
+ "bus_TPG_40": {
+  "id": "bus_TPG_40",
+  "label": "40",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 40: Stade de Genève → Pougny-Gare",
+   "Bus 40: Chancy-Douane → Stade de Genève",
+   "Bus 40: Stade de Genève → Chancy-Douane",
+   "Bus 40: Pougny-Gare → Stade de Genève"
+  ],
+  "relationen": [
+   410859,
+   9892753,
+   9892754,
+   9892755
+  ]
+ },
+ "bus_MBC_Auto_705": {
+  "id": "bus_MBC_Auto_705",
+  "label": "705",
+  "color": "624020",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 705: Lonay, Parc→ Ecublens, EPFL Piccard",
+   "Bus 705: Ecublens, EPFL Piccard → Lonay, Parc",
+   "Bus 705: Ecublens, EPFL Piccard → Echandens, Centre",
+   "Bus 705: Echandens, Centre → Ecublens, EPFL Piccard"
+  ],
+  "relationen": [
+   453822,
+   12645078,
+   21041467,
+   21041468
+  ]
+ },
+ "bus_TPG_1": {
+  "id": "bus_TPG_1",
+  "label": "1",
+  "color": "5a1e82",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 1: Hôpital Trois-Chêne → Belle-Idée-Centre → Jardin Botanique",
+   "Bus 1: Jardin Botanique → Belle-Idée-Centre → Hôpital Trois-Chêne",
+   "Bus 1: Jardin Botanique → Belle-Terre-Ecole → Hôpital Trois-Chêne",
+   "Bus 1: Hôpital Trois-Chêne → Belle-Terre-Ecole → Jardin Botanique"
+  ],
+  "relationen": [
+   1167471,
+   1167472,
+   9433771,
+   9433772
+  ]
+ },
+ "bus_TPG_2": {
+  "id": "bus_TPG_2",
+  "label": "2",
+  "color": "d2db4a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Trolleybus 2: Cressy → Genève-Plage",
+   "Trolleybus 2: Genève-Plage → Cressy"
+  ],
+  "relationen": [
+   1168953,
+   1168957
+  ]
+ },
+ "ferry_SMGN_M4": {
+  "id": "ferry_SMGN_M4",
+  "label": "M4",
+  "color": "1e90ff",
+  "farbquelle": "OSM",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "SMGN",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "SMGN"
+  ],
+  "namen": [
+   "Mouette M4: De-Chateaubriand → Genève-Plage (Port-Noir)",
+   "Mouette M4: Genève-Plage (Port-Noir) → De-Chateaubriand"
+  ],
+  "relationen": [
+   1168955,
+   4489118
+  ]
+ },
+ "ferry_SMGN_M3": {
+  "id": "ferry_SMGN_M3",
+  "label": "M3",
+  "color": "1e90ff",
+  "farbquelle": "OSM",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "SMGN",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "SMGN"
+  ],
+  "namen": [
+   "Mouette M3: Pâquis → Genève-Plage (Port-Noir)",
+   "Mouette M3: Genève-Plage (Port-Noir) → Pâquis"
+  ],
+  "relationen": [
+   1168956,
+   4489117
+  ]
+ },
+ "bus_TPG_3": {
+  "id": "bus_TPG_3",
+  "label": "3",
+  "color": "b82f89",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Trolleybus 3: Gardiol → Crêts-de-Champel",
+   "Trolleybus 3: Crêts-de-Champel → Gardiol"
+  ],
+  "relationen": [
+   1170574,
+   8210647
+  ]
+ },
+ "bus_MBC_Auto_702": {
+  "id": "bus_MBC_Auto_702",
+  "label": "702",
+  "color": "f68714",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 702: Tolochenaz → Bussigny",
+   "Bus 702: Bussigny → Tolochenaz",
+   "Bus 702: Tolochenaz → Casino → Bussigny"
+  ],
+  "relationen": [
+   1174288,
+   12566410,
+   12587551
+  ]
+ },
+ "bus_TPG_Globe_Limo_92": {
+  "id": "bus_TPG_Globe_Limo_92",
+  "label": "92",
+  "color": "7d7d7d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 92: Place de Neuve → Cathédrale → Place de Neuve"
+  ],
+  "relationen": [
+   1178421
+  ]
+ },
+ "bus_TPG_5": {
+  "id": "bus_TPG_5",
+  "label": "5",
+  "color": "00ace7",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 5: Thônex-Vallard → Genève-Aéroport-Terminal",
+   "Bus 5: Genève-Aéroport-Terminal → Thônex-Vallard"
+  ],
+  "relationen": [
+   1181049,
+   8209662
+  ]
+ },
+ "ferry_SMGN_M2": {
+  "id": "ferry_SMGN_M2",
+  "label": "M2",
+  "color": "1e90ff",
+  "farbquelle": "OSM",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "SMGN",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "SMGN"
+  ],
+  "namen": [
+   "Mouette M2: Pâquis → Eaux-Vives",
+   "Mouette M2: Eaux-Vives → Pâquis"
+  ],
+  "relationen": [
+   1181050,
+   4489116
+  ]
+ },
+ "ferry_SMGN_M1": {
+  "id": "ferry_SMGN_M1",
+  "label": "M1",
+  "color": "1e90ff",
+  "farbquelle": "OSM",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "SMGN",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "SMGN"
+  ],
+  "namen": [
+   "Mouette M1: Pâquis → Molard",
+   "Mouette M1: Molard → Pâquis"
+  ],
+  "relationen": [
+   1181051,
+   4489062
+  ]
+ },
+ "bus_TPG_6": {
+  "id": "bus_TPG_6",
+  "label": "6",
+  "color": "008cbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Trolleybus 6: Vernier-Village → Genève-Plage",
+   "Trolleybus 6: Genève-Plage → Vernier-Village"
+  ],
+  "relationen": [
+   1181706,
+   9425793
+  ]
+ },
+ "bus_MBC_Auto_703": {
+  "id": "bus_MBC_Auto_703",
+  "label": "703",
+  "color": "5e2590",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 703: Lussy-sur-Morges → Morges, Marcelin",
+   "Bus 703: Morges, Marcelin → Lussy-sur-Morges"
+  ],
+  "relationen": [
+   1182189,
+   12600488
+  ]
+ },
+ "bus_TPG_8": {
+  "id": "bus_TPG_8",
+  "label": "8",
+  "color": "84471c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 8: Veyrier-Douane → Palexpo",
+   "Bus 8: Palexpo → Veyrier-Douane"
+  ],
+  "relationen": [
+   1189426,
+   5230814
+  ]
+ },
+ "bus_TPG_9": {
+  "id": "bus_TPG_9",
+  "label": "9",
+  "color": "e2001d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 9: Lignon-Tours → Belle-Terre-Place-de-l'Araire",
+   "Bus 9: Belle-Terre-Place-de-l'Araire → Lignon-Tours"
+  ],
+  "relationen": [
+   1189787,
+   9434507
+  ]
+ },
+ "bus_TPG_10": {
+  "id": "bus_TPG_10",
+  "label": "10",
+  "color": "006e3d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Trolleybus 10: Genève-Aéroport-Terminal → Rive",
+   "Trolleybus 10: Rive → Genève-Aéroport-Terminal"
+  ],
+  "relationen": [
+   1189812,
+   9425536
+  ]
+ },
+ "bus_TPG_11": {
+  "id": "bus_TPG_11",
+  "label": "11",
+  "color": "82419e",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 11: Jardin Botanique → Genève-Eaux-Vives-Gare",
+   "Bus 11: Genève-Eaux-Vives-Gare → Jardin Botanique"
+  ],
+  "relationen": [
+   1191134,
+   9455950
+  ]
+ },
+ "bus_TPG_53": {
+  "id": "bus_TPG_53",
+  "label": "53",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 53: Vernier-Parfumerie → Valavran",
+   "Bus 53: Grand-Saconnex-Place → Vernier-Parfumerie",
+   "Bus 53: Vernier-Parfumerie → Grand-Saconnex-Place",
+   "Bus 53: Valavran → Vernier-Parfumerie"
+  ],
+  "relationen": [
+   1198497,
+   9413027,
+   9413028,
+   9413029
+  ]
+ },
+ "bus_TPG_19": {
+  "id": "bus_TPG_19",
+  "label": "19",
+  "color": "ffdc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Trolleybus 19: Vernier-Village → Onex-Cité",
+   "Trolleybus 19: Onex-Cité → Vernier-Village"
+  ],
+  "relationen": [
+   1200094,
+   9423086
+  ]
+ },
+ "bus_TPN_811": {
+  "id": "bus_TPN_811",
+  "label": "811",
+  "color": "96358c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPN",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPN"
+  ],
+  "namen": [
+   "Bus 811: Nyon → Coppet",
+   "Bus 811: Nyon → Gland",
+   "Bus 811: Gland → Nyon",
+   "Bus 811: Coppet → Nyon"
+  ],
+  "relationen": [
+   1200416,
+   4800796,
+   4801060,
+   4819725
+  ]
+ },
+ "bus_TPG_21": {
+  "id": "bus_TPG_21",
+  "label": "21",
+  "color": "78003c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 21: Onex-Cité → Carouge-Rondeau",
+   "Bus 21: Carouge-Rondeau → Onex-Cité"
+  ],
+  "relationen": [
+   1203362,
+   9465687
+  ]
+ },
+ "bus_TPG_22": {
+  "id": "bus_TPG_22",
+  "label": "22",
+  "color": "5a1e82",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 22: Carouge, Rondeau → Jardin Botanique",
+   "Bus 22: Jardin Botanique → Carouge, Rondeau"
+  ],
+  "relationen": [
+   1203558,
+   9385191
+  ]
+ },
+ "bus_TPG_23": {
+  "id": "bus_TPG_23",
+  "label": "23",
+  "color": "b82f89",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 23 (TOSA): Genève-Aéroport-Terminal → Carouge-Tours",
+   "Bus 23 (TOSA): Carouge-Tours → Genève-Aéroport-Terminal"
+  ],
+  "relationen": [
+   1204316,
+   8907802
+  ]
+ },
+ "bus_TPG_31": {
+  "id": "bus_TPG_31",
+  "label": "31",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 31: Sous-Moulin → Puplinge-Marquis",
+   "Bus 31: Puplinge-Marquis → Sous-Moulin"
+  ],
+  "relationen": [
+   1205245,
+   9521476
+  ]
+ },
+ "bus_TPG_33": {
+  "id": "bus_TPG_33",
+  "label": "33",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 33: Rive → Puplinge-Marquis",
+   "Bus 33: Puplinge-Marquis → Rive"
+  ],
+  "relationen": [
+   1211888,
+   9517673
+  ]
+ },
+ "bus_TPG_RATP_Dev_34": {
+  "id": "bus_TPG_RATP_Dev_34",
+  "label": "34",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: RATP Dev",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: RATP Dev"
+  ],
+  "namen": [
+   "Bus 34: Veyrier-Tournettes → Champ-Dollon → Chevrier",
+   "Bus 34: Chevrier → Champ-Dollon → Veyrier-Tournettes",
+   "Bus 34: Chevrier → Veyrier-Tournettes",
+   "Bus 34: Veyrier-Tournettes → Chevrier"
+  ],
+  "relationen": [
+   1211958,
+   9505031,
+   11801795,
+   11806209
+  ]
+ },
+ "bus_TPG_Globe_Limo_91": {
+  "id": "bus_TPG_Globe_Limo_91",
+  "label": "91",
+  "color": "7d7d7d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 91: Pointe de la Jonction → Beau-Séjour",
+   "Bus 91: Beau-Séjour → Pointe de la Jonction"
+  ],
+  "relationen": [
+   1212047,
+   9712418
+  ]
+ },
+ "bus_TPG_RATP_Dev_43": {
+  "id": "bus_TPG_RATP_Dev_43",
+  "label": "43",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: RATP Dev",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: RATP Dev"
+  ],
+  "namen": [
+   "Bus 43: Bellins → Loëx-Hôpital",
+   "Bus 43: Loëx-Hôpital → Bellins",
+   "Bus 43: Bellins → Vallet",
+   "Bus 43: Vallet → Bellins"
+  ],
+  "relationen": [
+   1243557,
+   9473445,
+   11888784,
+   11889701
+  ]
+ },
+ "bus_TPG_Globe_Limo_51": {
+  "id": "bus_TPG_Globe_Limo_51",
+  "label": "51",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 51: Appia → Lignon-Tours → CO Renard",
+   "Bus 51: CO Renard → Lignon-Tours → Appia"
+  ],
+  "relationen": [
+   1257480,
+   9454528
+  ]
+ },
+ "bus_TPG_Globe_Limo_73": {
+  "id": "bus_TPG_Globe_Limo_73",
+  "label": "73",
+  "color": "005f61",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 73: Satigny-Gare → ZIMEYSA-Gare",
+   "Bus 73: ZIMEYSA-Gare → Satigny-Gare",
+   "Bus 73: Vernier-Village → Satigny-Gare",
+   "Bus 73: Satigny-Gare → Vernier-Village",
+   "Bus 73: Vernier-Village → Bois-de-Bay",
+   "Bus 73: Bois-de-Bay → Vernier-Village"
+  ],
+  "relationen": [
+   1258068,
+   9207030,
+   12038141,
+   12038155,
+   12038170,
+   12038175
+  ]
+ },
+ "bus_TPG_A": {
+  "id": "bus_TPG_A",
+  "label": "A",
+  "color": "ff7e00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus A: Rive → Gy-Temple",
+   "Bus A: Gy-Temple → Vandoeuvres-Village",
+   "Bus A: Gy-Temple → Rive"
+  ],
+  "relationen": [
+   1274860,
+   9516496,
+   9516497
+  ]
+ },
+ "bus_TPG_Gen_ve_Tours_38": {
+  "id": "bus_TPG_Gen_ve_Tours_38",
+  "label": "38",
+  "color": "005f61",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Genève-Tours",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Genève-Tours"
+  ],
+  "namen": [
+   "Bus 38: Place Favre → Chens-sur-Léman",
+   "Bus 38: Chens-sur-Léman → Place Favre",
+   "Bus 38: Place Favre → Hermance-Village",
+   "Bus 38: Hermance-Village → Place Favre"
+  ],
+  "relationen": [
+   1279039,
+   11268807,
+   11272334,
+   11272335
+  ]
+ },
+ "bus_TPG_RATP_Dev_32": {
+  "id": "bus_TPG_RATP_Dev_32",
+  "label": "32",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: RATP Dev",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: RATP Dev"
+  ],
+  "namen": [
+   "Bus 32: Sous-Moulin → Jussy-Meurets",
+   "Bus 32: Jussy-Meurets → Sous-Moulin",
+   "Bus 32: Monniaz-Hameau → Sous-Moulin",
+   "Bus 32: Sous-Moulin → Monniaz-Hameau",
+   "Bus 32: Jussy-Meurets → Presinge-Village → Sous-Moulin",
+   "Bus 32: Sous-Moulin → Presinge-Village → Jussy-Meurets"
+  ],
+  "relationen": [
+   1279182,
+   9521186,
+   9521188,
+   9521189,
+   11283809,
+   11283810
+  ]
+ },
+ "bus_TPG_E": {
+  "id": "bus_TPG_E",
+  "label": "E",
+  "color": "ff7e00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus E: Rive → Hermance-Village",
+   "Bus E: Hermance-Village → Rive",
+   "Bus E+: Gare Cornavin → Hermance-Village",
+   "Bus E+: Hermance-Village → Gare Cornavin"
+  ],
+  "relationen": [
+   1287398,
+   9516615,
+   11544254,
+   11544450
+  ]
+ },
+ "bus_TPG_60": {
+  "id": "bus_TPG_60",
+  "label": "60",
+  "color": "ec619f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 60: Gare Cornavin → Ferney-Mairie → Gex-L'Aiglette",
+   "Bus 60: Gare Cornavin → Ferney-Mairie",
+   "Bus 60: Ferney-Mairie → Gare Cornavin",
+   "Bus 60: Gex-L'Aiglette → Ferney-Mairie → Gare Cornavin"
+  ],
+  "relationen": [
+   1287595,
+   12116584,
+   12131776,
+   16817281
+  ]
+ },
+ "bus_TPG_Globe_Limo_75": {
+  "id": "bus_TPG_Globe_Limo_75",
+  "label": "75",
+  "color": "005f61",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 75: La Plaine-Gare → Russin-Village → Dardagny-Château",
+   "Bus 75: Dardagny-Château → Russin-Village → La Plaine-Gare",
+   "Bus 75: La Plaine-Gare → Dardagny-Château",
+   "Bus 75: Dardagny-Château → La Plaine-Gare",
+   "Bus 75: Russin-Village → La Plaine-Gare",
+   "Bus 75: La Plaine-Gare → Russin-Village"
+  ],
+  "relationen": [
+   1288078,
+   9890386,
+   11505512,
+   11505513,
+   13766258,
+   13766259
+  ]
+ },
+ "bus_TPG_G": {
+  "id": "bus_TPG_G",
+  "label": "G",
+  "color": "ff9baa",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus G: Rive → Corsier-Village → Veigy-Douane",
+   "Bus G: Veigy-Village → Corsier-Village → Rive",
+   "Bus G: Rive → Corsier-Village → Veigy-Village",
+   "Bus G: Veigy-Douane → Corsier-Village → Rive",
+   "Bus G+: Gare Cornavin → Veigy-Douane",
+   "Bus G+: Veigy-Douane → Gare Cornavin",
+   "Bus G: Rive → Veigy-Douane",
+   "Bus G: Veigy-Douane → Rive"
+  ],
+  "relationen": [
+   1289582,
+   9517437,
+   9517438,
+   9517439,
+   11501943,
+   11503256,
+   12201768,
+   12202079
+  ]
+ },
+ "bus_TPG_RATP_Dev_70": {
+  "id": "bus_TPG_RATP_Dev_70",
+  "label": "70",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: RATP Dev",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: RATP Dev"
+  ],
+  "namen": [
+   "Bus 70: Confignon-Croisée → Satigny-Gare",
+   "Bus 70: Satigny-Gare → Confignon-Croisée"
+  ],
+  "relationen": [
+   1299904,
+   9483627
+  ]
+ },
+ "bus_TPG_50": {
+  "id": "bus_TPG_50",
+  "label": "50",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 50: Genève-Aéroport-Terminal → Versoix-Centre sportif",
+   "Bus 50: Versoix-Centre sportif → Genève-Aéroport-Terminal"
+  ],
+  "relationen": [
+   1314770,
+   11218321
+  ]
+ },
+ "bus_TPG_Globe_Limo_72": {
+  "id": "bus_TPG_Globe_Limo_72",
+  "label": "72",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 72: Satigny-Gare → Choully → Satigny-Gare"
+  ],
+  "relationen": [
+   1314931
+  ]
+ },
+ "bus_TPG_Odier_Excursions_52": {
+  "id": "bus_TPG_Odier_Excursions_52",
+  "label": "52",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Odier Excursions",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Odier Excursions"
+  ],
+  "namen": [
+   "Bus 52: Versonnex, village → Genthod, Les Hauts",
+   "Bus 52: Genthod, Les-Hauts → Versonnex, village",
+   "Bus 52: Genthod, Les Hauts → Versonnex, village"
+  ],
+  "relationen": [
+   1314941,
+   5230602,
+   11931937,
+   11938406
+  ]
+ },
+ "bus_TP2A_8": {
+  "id": "bus_TP2A_8",
+  "label": "8",
+  "color": "e5007b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TP2A",
+  "network": "TAC",
+  "betreiber_osm": [
+   "TP2A"
+  ],
+  "namen": [
+   "Bus 8 : Vétraz-Monthoux Chef-Lieu → Collège Jacques Prévert",
+   "Bus 8 : Collège Jacques Prévert → Vétraz-Monthoux Chef-Lieu",
+   "Bus 8 : Vétraz-Monthoux Chef-Lieu → Gaillard-Fossard",
+   "Bus 8 : Gaillard-Fossard → Vétraz-Monthoux Chef-Lieu"
+  ],
+  "relationen": [
+   1321877,
+   5874310,
+   10416213,
+   10416486
+  ]
+ },
+ "bus_TP2A_4": {
+  "id": "bus_TP2A_4",
+  "label": "4",
+  "color": "f39600",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TP2A",
+  "network": "TAC",
+  "betreiber_osm": [
+   "TP2A"
+  ],
+  "namen": [
+   "Bus 4 : Ville-la-Grand Église → Étrembières Mairie",
+   "Bus 4 : Téléphérique du Salève → Ville-la-Grand Église",
+   "Bus 4 : Annemasse Gare → Téléphérique du Salève",
+   "Bus 4 : Annemasse Gare → Lycée Mme De Stael"
+  ],
+  "relationen": [
+   1329908,
+   1329909,
+   10440735,
+   10440736
+  ]
+ },
+ "bus_TP2A_T2": {
+  "id": "bus_TP2A_T2",
+  "label": "T2",
+  "color": "ffe400",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TP2A",
+  "network": "TAC",
+  "betreiber_osm": [
+   "TP2A"
+  ],
+  "namen": [
+   "Bus T2 : Prés des Plans → Gaillard-Fossard",
+   "Bus T2 : Gaillard-Fossard → Prés des Plans"
+  ],
+  "relationen": [
+   1335844,
+   1335845
+  ]
+ },
+ "ferry_Compagnie_g_n_rale_de_navigation_sur_le_lac_L_man_CGN_": {
+  "id": "ferry_Compagnie_g_n_rale_de_navigation_sur_le_lac_L_man_CGN_",
+  "label": "N2",
+  "color": "25b155",
+  "farbquelle": "OSM",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "Compagnie générale de navigation sur le lac Léman (CGN)",
+  "network": "CGN",
+  "betreiber_osm": [
+   "Compagnie générale de navigation sur le lac Léman (CGN)"
+  ],
+  "namen": [
+   "Navibus N2 : Lausanne-Ouchy → Thonon-les-Bains",
+   "Navibus N1 : Lausanne-Ouchy → Evian-les-Bains",
+   "Navibus N3 : Nyon → Yvoire",
+   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Nyon (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => Saint-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Céligny (lac) => Nyon (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => Saint-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => Saint-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nyon(lac) => Céligny (lac) => Coppet (lac) => Versoix (lac) => Genève-Eaux-Vives (lac) => Genève-Mt-Blanc (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => Saint-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nyon(lac) => Coppet (lac) => Versoix (lac) => Genève-Mt-Blanc (lac)",
+   "CGN 3150: Genève-Jardin-Anglais (lac) => Corsier (lac) => Anières (lac) => Hermance (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Genève-Jardin-Anglais (lac) => Genève-Pâquis (lac) => Hermance (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Yvoire (F) (lac) => Nyon (lac) => Hermance (lac) => Anières (lac) => Corsier (lac) => Genève-Jardin-Anglais (lac)",
+   "CGN 3150: Genève-Jardin-Anglais (lac) => Genève-Pâquis (lac) => Versoix (lac) => Coppet (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Genève-Jardin-Anglais (lac) => Versoix (lac) => Coppet (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Yvoire (F) (lac) => Coppet (lac) => Versoix (lac) => Genève-Pâquis (lac) => Genève-Jardin-Anglais (lac)",
+   "CGN 3150: Yvoire (F) (lac) => Nyon (lac) => Coppet (lac) => Versoix (lac) => Genève-Pâquis (lac) => Genève-Jardin-Anglais (lac)",
+   "CGN 3150: Genève-Jardin-Anglais (lac) => Genève-Pâquis (lac) => Versoix (lac)",
+   "Bateau 3154: Versoix → Genève-Jardin-Anglais",
+   "Bateau 3154 : Genève-Jardin-Anglais → Genève-Pâquis → Versoix → Hermance → Genève-Pâquis → Genève-Jardin-Anglais",
+   "Bateau 3154 : Genève-Jardin-Anglais → Corsier → Hermance → Genève-Jardin-Anglais",
+   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac) => Rivaz-St-Saphorin (lac) => Vevey-Marché (lac) => Vevey-La Tour (lac) => Clarens (lac) => Montreux (lac) => Territet (lac) => Château-de-Chillon (lac) => Villeneuve (lac) => Bou",
+   "CGN 3100: St-Gingolph (Suisse) (lac) => Bouveret (lac) => Villeneuve (lac) => Château-de-Chillon (lac) => Montreux (lac) => Vevey-Marché (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac) => Vevey-Marché (lac) => Vevey-La Tour (lac) => Clarens (lac) => Montreux (lac) => Territet (lac) => Château-de-Chillon (lac)",
+   "CGN 3100: Château-de-Chillon (lac) => Territet (lac) => Montreux (lac) => Clarens (lac) => Vevey-La Tour (lac) => Vevey-Marché (lac) => Cully (lac) => Lutry (lac) => Pully (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac) => Rivaz-St-Saphorin (lac) => Vevey-Marché (lac) => Montreux (lac) => Château-de-Chillon (lac)",
+   "CGN 3100: Château-de-Chillon (lac) => Montreux (lac) => Vevey-Marché (lac) => Rivaz-St-Saphorin (lac) => Cully (lac) => Lutry (lac) => Pully (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac) => Rivaz-St-Saphorin (lac) => Vevey-Marché (lac) => Vevey-La Tour (lac) => Clarens (lac) => Montreux (lac) => Château-de-Chillon (lac)",
+   "CGN 3100: Château-de-Chillon → Lausanne-Ouchy",
+   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac) => Vevey-Marché (lac) => Château-de-Chillon (lac)",
+   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac)",
+   "CGN 3100: Cully (lac) => Lutry (lac) => Pully (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3100: Lausanne-Ouchy (lac) => Vevey-Marché (lac) => Montreux (lac)",
+   "CGN 3100: Montreux (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3100: Lausanne-Ouchy (lac) => St-Gingolph (Suisse) (lac)",
+   "CGN 3100: St-Gingolph (Suisse) (lac) => Montreux (lac) => Vevey-Marché (lac) => Rivaz-St-Saphorin (lac) => Cully (lac) => Lutry (lac) => Pully (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3100: Vevey-Marché (lac) => Vevey-La Tour (lac) => Clarens (lac) => Montreux (lac) => Territet (lac) => Château-de-Chillon (lac) => Villeneuve (lac) => Bouveret (lac) => St-Gingolph (Suisse) (lac)",
+   "CGN 3100: St-Gingolph (Suisse) (lac) => Villeneuve (lac) => Château-de-Chillon (lac) => Montreux (lac) => Vevey-Marché (lac)",
+   "CGN 3100: Vevey-Marché (lac) => Bouveret (lac)",
+   "CGN 3100: Bouveret → Lausanne-Ouchy",
+   "CGN 3100: Vevey-Marché (lac) => Vevey-La Tour (lac) => Clarens (lac) => Montreux (lac) => Territet (lac) => Château-de-Chillon (lac) => Villeneuve (lac) => Bouveret (lac)",
+   "CGN 3100: Bouveret → St-Gingolph",
+   "CGN 3100: St-Gingolph (Suisse) (lac) => Vevey-Marché (lac)",
+   "CGN 3100: Bouveret → Vevey-Marché",
+   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Nyon (lac) => Nernier (F) (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => St-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => St-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nernier (F) (lac) => Nyon (lac) => Coppet (lac) => Versoix (lac) => Genève-Eaux-Vives (lac) => Genève-Mt-Blanc (lac)",
+   "Bateau 3154 : Genève-Mt-Blanc → Nyon",
+   "Bateau 3154 : Nyon → Genève-Mt-Blanc",
+   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Nyon (lac) => Nernier (F) (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Yvoire (F) (lac) => Genève-Mt-Blanc (lac)",
+   "CGN 3150: Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => St-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Nyon (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => St-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => Morges (lac)",
+   "CGN 3150: Morges (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => St-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => St-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nernier (F) (lac) => Nyon (lac)",
+   "Bateau 3154 : Genève-Mt-Blanc → Genève-Jardin-Anglais → La Belotte → Bellevue → Genève-Mt-Blanc → Genève-Jardin-Anglais",
+   "Navibus N1 : Evian-les-Bains → Lausanne-Ouchy",
+   "Navibus N2 : Thonon-les-Bains → Lausanne-Ouchy",
+   "Navibus N1 : Lausanne-Ouchy → Evian-les-Bains → Thonon-les-Bains",
+   "Navibus N2 : Evian-les-Bains → Thonon-les-Bains → Lausanne-Ouchy",
+   "Navibus N3 : Yvoire → Nyon",
+   "Navibus N4 : Corsier → Bellevue",
+   "Navibus N4 : Bellevue → Corsier",
+   "Navibus N3 : Nyon → Nernier → Yvoire",
+   "Navibus N3 : Yvoire →Nernier → Nyon"
+  ],
+  "relationen": [
+   1347473,
+   1347474,
+   1347475,
+   12936075,
+   12936336,
+   12936337,
+   12936338,
+   12947004,
+   12947079,
+   12947142,
+   12948555,
+   12948556,
+   12948557,
+   12948558,
+   12948625,
+   12948626,
+   12967766,
+   12991567,
+   12991730,
+   12999519,
+   12999585,
+   13008266,
+   13008277,
+   13008303,
+   13008833,
+   13008868,
+   13009329,
+   13011636,
+   13013922,
+   13013923,
+   13013940,
+   13013941,
+   13013942,
+   13013943,
+   13013984,
+   13013985,
+   13014019,
+   13014020,
+   13014021,
+   13014022,
+   13014043,
+   13014044,
+   13014368,
+   13014477,
+   13014480,
+   13014494,
+   13026201,
+   13026202,
+   13026203,
+   13026229,
+   13027140,
+   13027141,
+   13027155,
+   13042652,
+   13042678,
+   13260063,
+   13320657,
+   13333825,
+   13333826,
+   14379177,
+   19608070,
+   19608071,
+   19873144,
+   19873145
+  ]
+ },
+ "bus_MBC_Auto_726": {
+  "id": "bus_MBC_Auto_726",
+  "label": "726",
+  "color": "00adef",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 726: Morges → Lavigny",
+   "Bus 726: Lavigny → Morges"
+  ],
+  "relationen": [
+   1359975,
+   12764125
+  ]
+ },
+ "bus_SAT_Annemasse_Y11": {
+  "id": "bus_SAT_Annemasse_Y11",
+  "label": "Y11",
+  "color": "ed6a41",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SAT Annemasse",
+  "network": "Cars Région Haute-Savoie",
+  "betreiber_osm": [
+   "SAT Annemasse"
+  ],
+  "namen": [
+   "Bus Y11 : Saint-Julien-en-Genevois → Annemasse",
+   "Bus Y11 : Annemasse → Saint-Julien-en-Genevois"
+  ],
+  "relationen": [
+   1362652,
+   11577501
+  ]
+ },
+ "bus_BNP_803": {
+  "id": "bus_BNP_803",
+  "label": "803",
+  "color": "e63023",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BNP",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "BNP"
+  ],
+  "namen": [
+   "Bus 803: Colovray → Gare → Petite Prairie",
+   "Bus 803: Petite Prairie → Gare → Colovray"
+  ],
+  "relationen": [
+   1376024,
+   4790823
+  ]
+ },
+ "bus_BNP_805": {
+  "id": "bus_BNP_805",
+  "label": "805",
+  "color": "f07d00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BNP",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "BNP"
+  ],
+  "namen": [
+   "Bus 805: Prangins → Nyon",
+   "Bus 805: Nyon → Prangins"
+  ],
+  "relationen": [
+   1376189,
+   4784185
+  ]
+ },
+ "bus_BNP_804": {
+  "id": "bus_BNP_804",
+  "label": "804",
+  "color": "009640",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BNP",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "BNP"
+  ],
+  "namen": [
+   "Bus 804: Chantemerle → Gare → Terre-Bonne",
+   "Bus 804: Terre-Bonne → Gare → Chantemerle"
+  ],
+  "relationen": [
+   1382232,
+   4784103
+  ]
+ },
+ "bus_PostAuto_AG_831~46.42_6.27": {
+  "id": "bus_PostAuto_AG_831~46.42_6.27",
+  "label": "831",
+  "color": "dd011c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 831: Grand-Champ → Riant-Coteau",
+   "Bus 831: Riant-Coteau → Grand-Champ"
+  ],
+  "relationen": [
+   1430511,
+   17979651
+  ]
+ },
+ "bus_PostAuto_AG_820": {
+  "id": "bus_PostAuto_AG_820",
+  "label": "820",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 820: Nyon → Begnins",
+   "Bus 820: Nyon → Burtigny",
+   "Bus 820: Burtigny → Nyon",
+   "Bus 820: Begnins → Nyon"
+  ],
+  "relationen": [
+   1432315,
+   4801346,
+   4814200,
+   17979403
+  ]
+ },
+ "bus_Cars_R_gion_Express_X33": {
+  "id": "bus_Cars_R_gion_Express_X33",
+  "label": "X33",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Cars Région Express",
+  "network": "Cars Région Express",
+  "betreiber_osm": [
+   "Cars Région Express"
+  ],
+  "namen": [
+   "Ligne X33 : Bellegarde - Gare Routère → Divonne-les-Bains - Ancinne gare",
+   "Ligne X33 : Divonne-les-Bains - Ancienne gare → Farges → Bellegarde - Gare Routière",
+   "Ligne X33 : Divonne-les-Bains - Ancienne gare → Bellegarde - Gare Routière",
+   "Ligne X33 : Bellegarde - Gare Routière → Farges → Divonne-les-Bains - Ancienne gare",
+   "Ligne X33 : Bellegarde - Gare Routière → Ferney - Lycée",
+   "Ligne X33 : Ferney - Lycée → Bellegarde - Gare Routière"
+  ],
+  "relationen": [
+   1435925,
+   1437189,
+   11950838,
+   11950839,
+   15479426,
+   15479427
+  ]
+ },
+ "bus_PostAuto_AG_835": {
+  "id": "bus_PostAuto_AG_835",
+  "label": "835",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 835: Gland → Rolle",
+   "Bus 835: Rolle → Gland"
+  ],
+  "relationen": [
+   1443704,
+   17977184
+  ]
+ },
+ "bus_TPG_Globe_Limo_69": {
+  "id": "bus_TPG_Globe_Limo_69",
+  "label": "69",
+  "color": "ff9baa",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 69: La Plaine-Gare → Challex-La Halle",
+   "Bus 69: Challex-La Halle → La Plaine-Gare"
+  ],
+  "relationen": [
+   1446472,
+   11092655
+  ]
+ },
+ "bus_PostAuto_AG_841": {
+  "id": "bus_PostAuto_AG_841",
+  "label": "841",
+  "color": "19a83d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 841: Gare nord → Uttins-Maupas → Gare nord"
+  ],
+  "relationen": [
+   1454786
+  ]
+ },
+ "bus_PostAuto_AG_836~46.44_6.31": {
+  "id": "bus_PostAuto_AG_836~46.44_6.31",
+  "label": "836",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 836: Gland → Rolle",
+   "Bus 836: Rolle → Gland"
+  ],
+  "relationen": [
+   1473128,
+   17977185
+  ]
+ },
+ "bus_PostAuto_AG_840": {
+  "id": "bus_PostAuto_AG_840",
+  "label": "840",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 840: Rolle → Gimel → St-George",
+   "Bus 840: St-George → Gimel → Rolle",
+   "Bus 840: Le Sentier → Gimel → Rolle",
+   "Bus 840: Rolle → Gimel → Le Sentier"
+  ],
+  "relationen": [
+   1484114,
+   17969253,
+   18478868,
+   18478869
+  ]
+ },
+ "bus_PostAuto_AG_846": {
+  "id": "bus_PostAuto_AG_846",
+  "label": "846",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 846: Rolle → Hôpital → Allaman",
+   "Bus 846: Rolle → Allaman",
+   "Bus 846: Allaman → Hôpital → Rolle",
+   "Bus 846: Allaman → Rolle"
+  ],
+  "relationen": [
+   1507094,
+   17969254,
+   17969255,
+   21077334
+  ]
+ },
+ "bus_Alpbus_271": {
+  "id": "bus_Alpbus_271",
+  "label": "271",
+  "color": "ffc034",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Alpbus",
+  "network": "Thonon Agglomération;Unireso",
+  "betreiber_osm": [
+   "Alpbus"
+  ],
+  "namen": [
+   "Bus 271 : Genève → Thonon-les-Bains",
+   "Bus 271 : Thonon-les-Bains → Genève",
+   "Bus 271 : Excenevex → Genève",
+   "Bus 271: Genève → Excenevex"
+  ],
+  "relationen": [
+   1523017,
+   11556843,
+   13857301,
+   13864135
+  ]
+ },
+ "bus_PostAuto_AG_721": {
+  "id": "bus_PostAuto_AG_721",
+  "label": "721",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 721: Rolle → Aubonne → Allaman",
+   "Bus 721: Allaman → Aubonne → Rolle"
+  ],
+  "relationen": [
+   1524021,
+   17969258
+  ]
+ },
+ "bus_PostAuto_AG_722~46.49_6.41": {
+  "id": "bus_PostAuto_AG_722~46.49_6.41",
+  "label": "722",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 722: Etoy → St-Livres",
+   "Bus 722: Aubonne → St-Livres",
+   "Bus 722: St-Livres → Aubonne",
+   "Bus 722: St-Livres → Etoy"
+  ],
+  "relationen": [
+   1576540,
+   17971554,
+   17971555,
+   17971556
+  ]
+ },
+ "bus_MBC_Auto_742": {
+  "id": "bus_MBC_Auto_742",
+  "label": "742",
+  "color": "bf1931",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 742: Bière → Montricher",
+   "Bus 742: Montricher → L'Isle",
+   "Bus 742: L'Isle → Montricher",
+   "Bus 742: Montricher → Bière"
+  ],
+  "relationen": [
+   1620779,
+   17969600,
+   17969601,
+   17969602
+  ]
+ },
+ "bus_MBC_Auto_750": {
+  "id": "bus_MBC_Auto_750",
+  "label": "750",
+  "color": "293d9b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 750: Mont-la-Ville → Cossonay-Penthalaz",
+   "Bus 750: Cossonay-Penthalaz → Mont-la-Ville",
+   "Bus 750: Cossonay-Penthalaz → Le Pont",
+   "Bus 750: Le Pont → Cossonay-Penthalaz",
+   "Bus 750: L'Isle → Cossonay-Ville",
+   "Bus 750: Cossonay-Ville → L'Isle"
+  ],
+  "relationen": [
+   1620895,
+   2797689,
+   12904526,
+   12909496,
+   17992415,
+   17992416
+  ]
+ },
+ "bus_MBC_Auto_730": {
+  "id": "bus_MBC_Auto_730",
+  "label": "730",
+  "color": "7b7979",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 730: Morges => Cossonay-Ville",
+   "Bus 730: Marcelin → Morges",
+   "Bus 730: Morges → Marcelin",
+   "Bus 730: Cossonay-Ville => Morges",
+   "Bus 730: Vullierens => Morges",
+   "Bus 730: Morges => Vullierens",
+   "Bus 730: Colombier VD => Morges",
+   "Bus 730: Morges => Colombier VD"
+  ],
+  "relationen": [
+   1620896,
+   12719913,
+   12719914,
+   13005704,
+   18041619,
+   18041620,
+   18041621,
+   18041622
+  ]
+ },
+ "bus_MBC_Auto_740": {
+  "id": "bus_MBC_Auto_740",
+  "label": "740",
+  "color": "f14624",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 740: Morges => Apples => Pampigny",
+   "Bus 740: Pampigny => Apples => Morges"
+  ],
+  "relationen": [
+   1620897,
+   12798002
+  ]
+ },
+ "bus_PostAuto_AG_682": {
+  "id": "bus_PostAuto_AG_682",
+  "label": "682",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 682: Yverdon-les-Bains => Valeyres-sous-Rances => Arnex",
+   "Bus 682: Arnex => Valeyres-sous-Rances => Yverdon-les-Bains"
+  ],
+  "relationen": [
+   1634261,
+   12683448
+  ]
+ },
+ "bus_TPG_Globe_Limo_48": {
+  "id": "bus_TPG_Globe_Limo_48",
+  "label": "48",
+  "color": "005f61",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 48: ZIPLO → Lully-Croisée → Confignon-Croisée",
+   "Bus 48: Confignon-Croisée → Lully, Croisée → ZIPLO"
+  ],
+  "relationen": [
+   1902194,
+   9483617
+  ]
+ },
+ "bus_PostAuto_AG_440": {
+  "id": "bus_PostAuto_AG_440",
+  "label": "440",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 440: Echallens => Moudon",
+   "Bus 440: Moudon => Echallens"
+  ],
+  "relationen": [
+   1957278,
+   12631616,
+   12631617,
+   12631618
+  ]
+ },
+ "bus_PostAuto_AG_613": {
+  "id": "bus_PostAuto_AG_613",
+  "label": "613",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Onde Verte",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 613: Boudry → Praz → Cortaillod",
+   "Bus 613: Cortaillod → Câbles → Boudry",
+   "Bus 613: Boudry → Praz → Câbles → Cortaillod",
+   "Bus 613: Cortaillod → Areuse Littorail",
+   "Bus 613: Areuse Littorail → Cortaillod",
+   "Bus 613: Cortaillod → Câbles → Praz → Boudry",
+   "Bus 613: Cortaillod → Praz → Boudry",
+   "Bus 613: Boudry → Cortaillod",
+   "Bus 613: Cortaillod → Boudry",
+   "Bus 613: Boudry → Câbles → Cortaillod"
+  ],
+  "relationen": [
+   2099014,
+   18021757,
+   18021758,
+   18021759,
+   18021760,
+   18021761,
+   18022795,
+   18022796,
+   18022797,
+   18022798
+  ]
+ },
+ "bus_PostAuto_AG_612": {
+  "id": "bus_PostAuto_AG_612",
+  "label": "612",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Onde Verte",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 612: Areuse Littorail → Gorgier-St-Aubin",
+   "Bus 612: Bevaix, Les Jonchères → Cortaillod",
+   "Bus 612: Cortaillod → Bevaix, Les Jonchères",
+   "Bus 612: Gorgier-St-Aubin → Areuse Littorail",
+   "Bus 612: Areuse Littorail → Boudry",
+   "Bus 612: Boudry → Areuse Littorail"
+  ],
+  "relationen": [
+   2256138,
+   18022799,
+   18022800,
+   18022801,
+   18022804,
+   18022805
+  ]
+ },
+ "bus_PostAuto_AG_630~46.84_6.70": {
+  "id": "bus_PostAuto_AG_630~46.84_6.70",
+  "label": "630",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 630: Yverdon-les-Bains => Gorgier-St-Aubin",
+   "Bus 630: Gorgier-St-Aubin => Yverdon-les-Bains"
+  ],
+  "relationen": [
+   2260917,
+   12665350
+  ]
+ },
+ "bus_TL_31": {
+  "id": "bus_TL_31",
+  "label": "31",
+  "color": "5c8ca2",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 31: Renens-Gare sud => Venoge sud",
+   "Bus 31: Venoge sud => Renens-Gare sud"
+  ],
+  "relationen": [
+   2440422,
+   12418829
+  ]
+ },
+ "bus_MBC_Auto_701": {
+  "id": "bus_MBC_Auto_701",
+  "label": "701",
+  "color": "154b26",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 701: Tolochenaz, La Plantaz → Lausanne, Bourdonnette",
+   "Bus 701: Lausanne, Bourdonnette → Tolochenaz, La Plantaz"
+  ],
+  "relationen": [
+   2461243,
+   12552473
+  ]
+ },
+ "bus_PostAuto_AG_670": {
+  "id": "bus_PostAuto_AG_670",
+  "label": "670",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 670: Yverdon-les-Bains => Echallens",
+   "Bus 670: Echallens => Yverdon-les-Bains",
+   "Bus 670: Echallens, Collège/parc => Yverdon-les-Bains",
+   "Bus 670: Yverdon-les-Bains => Echallens, Collège/parc"
+  ],
+  "relationen": [
+   2569217,
+   12675312,
+   17991618,
+   17991619
+  ]
+ },
+ "bus_ASF_Autolinee_N6": {
+  "id": "bus_ASF_Autolinee_N6",
+  "label": "N6",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": "Rete urbana di Como",
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus N6: Como - Nuovo Ospedale S. Anna => Maslianico - Municipio"
+  ],
+  "relationen": [
+   2602477
+  ]
+ },
+ "tram_TPG_18": {
+  "id": "tram_TPG_18",
+  "label": "18",
+  "color": "b82f89",
+  "farbquelle": "OSM",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Tram 18: Palettes → CERN",
+   "Tram 18: CERN → Palettes"
+  ],
+  "relationen": [
+   2633135,
+   2633136
+  ]
+ },
+ "bus_TPG_25": {
+  "id": "bus_TPG_25",
+  "label": "25",
+  "color": "a05909",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 25: Thônex-Vallard → Jardin Botanique",
+   "Bus 25: Jardin Botanique → Thônex-Vallard"
+  ],
+  "relationen": [
+   2634419,
+   2634420
+  ]
+ },
+ "bus_TPN_813": {
+  "id": "bus_TPN_813",
+  "label": "813",
+  "color": "f39da9",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPN",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPN"
+  ],
+  "namen": [
+   "Bus 813: Coppet → Crassier",
+   "Bus 813: Crassier → Coppet",
+   "Bus 813: Coppet → Chavannes-des-Bois",
+   "Bus 813: Chavannes-des-Bois → Coppet",
+   "Bus 813: Chavannes-des-Bois → Centre commercial → Coppet",
+   "Bus 813: Coppet → Centre commercial → Chavannes-des-Bois"
+  ],
+  "relationen": [
+   2654098,
+   2654099,
+   11376955,
+   11376956,
+   21074441,
+   21074442
+  ]
+ },
+ "bus_ASF_Autolinee_N7": {
+  "id": "bus_ASF_Autolinee_N7",
+  "label": "N7",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": "Rete urbana di Como",
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus N7: Como - Don Bosco (Lora Capolinea) => Como - Sagnino Capolinea"
+  ],
+  "relationen": [
+   2656632
+  ]
+ },
+ "bus_ASF_Autolinee_N11": {
+  "id": "bus_ASF_Autolinee_N11",
+  "label": "N11",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": "Rete urbana di Como",
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus N11: Como - Sagnino Capolinea => Como - Carcere (Bassone Capolinea)",
+   "Bus N11: Como - Carcere (Bassone Capolinea) => Como - Sagnino Capolinea"
+  ],
+  "relationen": [
+   2661531,
+   6387674
+  ]
+ },
+ "bus_TPG_GEM_Bus_M": {
+  "id": "bus_TPG_GEM_Bus_M",
+  "label": "M",
+  "color": "9ac31c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: GEM Bus",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: GEM Bus"
+  ],
+  "namen": [
+   "Bus M: Collonges-Bourg d'en Haut → Beaumont le Châble",
+   "Bus M: Beaumont Le Châble → Collonges-Bourg d'en Haut"
+  ],
+  "relationen": [
+   2750011,
+   2750012
+  ]
+ },
+ "bus_PostAuto_AG_420": {
+  "id": "bus_PostAuto_AG_420",
+  "label": "420",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 420: Echallens => Champ-de-Vaud => Chavornay",
+   "Bus 420: Chavornay => Echallens",
+   "Bus 420: Chavornay => Champ-de-Vaud => Echallens",
+   "Bus 420: Echallens => Chavornay"
+  ],
+  "relationen": [
+   2756229,
+   12611991,
+   12611992,
+   12611993
+  ]
+ },
+ "bus_PostAuto_AG_414": {
+  "id": "bus_PostAuto_AG_414",
+  "label": "414",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 414: Echallens => Cossonay-Penthalaz",
+   "Bus 414: Cossonay-Penthalaz => Echallens"
+  ],
+  "relationen": [
+   2756278,
+   12611491
+  ]
+ },
+ "bus_PostAuto_AG_660": {
+  "id": "bus_PostAuto_AG_660",
+  "label": "660",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 660: Yverdon-les-Bains => Moudon",
+   "Bus 660: Yverdon-les-Bains => Thierrens",
+   "Bus 660: Thierrens => Yverdon-les-Bains",
+   "Bus 660: Moudon => Yverdon-les-Bains"
+  ],
+  "relationen": [
+   2756309,
+   12666684,
+   12666728,
+   12666729
+  ]
+ },
+ "bus_PostAuto_AG_665": {
+  "id": "bus_PostAuto_AG_665",
+  "label": "665",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 665: Yverdon-les-Bains => Bercher",
+   "Bus 665: Bercher => Yverdon-les-Bains"
+  ],
+  "relationen": [
+   2756995,
+   12670630
+  ]
+ },
+ "bus_TRAVYS_601": {
+  "id": "bus_TRAVYS_601",
+  "label": "601",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 601: Gare => Gymnase d'Yverdon",
+   "Bus 601: Gymnase d'Yverdon => Gare",
+   "Bus 601 (direct): Gymnase d'Yverdon => Yverdon-les-Bains",
+   "Bus 601 (direct): Yverdon-les-Bains => Gymnase d'Yverdon"
+  ],
+  "relationen": [
+   2757846,
+   12128056,
+   12136785,
+   12136786
+  ]
+ },
+ "bus_TRAVYS_602": {
+  "id": "bus_TRAVYS_602",
+  "label": "602",
+  "color": "006fff",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 602: Montagny-près-Yverdon => Chemin de la Chèvre",
+   "Bus 602: Gare => Chemin de la Chèvre",
+   "Bus 602: Chemin de la Chèvre => Montagny-près-Yverdon",
+   "Bus 602: Chemin de la Chèvre => Gare"
+  ],
+  "relationen": [
+   2757880,
+   12634875,
+   12635645,
+   12635716
+  ]
+ },
+ "bus_PostAuto_AG_410": {
+  "id": "bus_PostAuto_AG_410",
+  "label": "410",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 410: Cossonay-Penthalaz => Cheseaux-sur-Lausanne",
+   "Bus 410: Cheseaux-sur-Lausanne => Cossonay-Penthalaz"
+  ],
+  "relationen": [
+   2768745,
+   12605819
+  ]
+ },
+ "bus_PostAuto_AG_445": {
+  "id": "bus_PostAuto_AG_445",
+  "label": "445",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 445: Moudon => Lucens",
+   "Bus 445: Lucens => Moudon"
+  ],
+  "relationen": [
+   2789816,
+   12634395,
+   12634396,
+   12634397
+  ]
+ },
+ "bus_PostAuto_AG_425": {
+  "id": "bus_PostAuto_AG_425",
+  "label": "425",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 425: Echallens => Cheseaux-sur-Lausanne",
+   "Bus 425: Cheseaux-sur-Lausanne => Echallens"
+  ],
+  "relationen": [
+   2790082,
+   12617159
+  ]
+ },
+ "bus_PostAuto_AG_428": {
+  "id": "bus_PostAuto_AG_428",
+  "label": "428",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 428: Echallens => Thierrens",
+   "Bus 428: Thierrens => Echallens"
+  ],
+  "relationen": [
+   2790117,
+   12617510,
+   12617511,
+   12617512
+  ]
+ },
+ "bus_TRAVYS_686": {
+  "id": "bus_TRAVYS_686",
+  "label": "686",
+  "color": "e97b3a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 686: Orbe => Baulmes",
+   "Bus 686: Baulmes => Orbe"
+  ],
+  "relationen": [
+   2790131,
+   12702957
+  ]
+ },
+ "bus_TRAVYS_685": {
+  "id": "bus_TRAVYS_685",
+  "label": "685",
+  "color": "c14594",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 685: Orbe => Vallorbe",
+   "Bus 685: Vallorbe => Orbe"
+  ],
+  "relationen": [
+   2790149,
+   12702763,
+   12702855,
+   12702856
+  ]
+ },
+ "bus_TRAVYS_604": {
+  "id": "bus_TRAVYS_604",
+  "label": "604",
+  "color": "f29d38",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 604: Les Moulins => Maison Blanche",
+   "Bus 604: Maison Blanche => Les Moulins"
+  ],
+  "relationen": [
+   2797637,
+   12636444
+  ]
+ },
+ "bus_PostAuto_AG_435": {
+  "id": "bus_PostAuto_AG_435",
+  "label": "435",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 435: Epalinges, Croisettes => Thierrens",
+   "Bus 435: Thierrens => Epalinges, Croisettes"
+  ],
+  "relationen": [
+   2800170,
+   12630923
+  ]
+ },
+ "bus_PostAuto_AG_625": {
+  "id": "bus_PostAuto_AG_625",
+  "label": "625",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 625: Yverdon-les-Bains => Borné Nau => Mauborget",
+   "Bus 625: Yverdon-les-Bains => Mauborget",
+   "Bus 625: Yverdon-les-Bains => Fontanezier => Mauborget",
+   "Bus 625: Mauborget => Couvet",
+   "Bus 625: Mauborget => Yverdon-les-Bains",
+   "Bus 625: Mauborget => Fontanezier => Yverdon-les-Bains",
+   "Bus 625: Mauborget => Borné Nau => Yverdon-les-Bains",
+   "Bus 625: Couvet => Mauborget"
+  ],
+  "relationen": [
+   2815323,
+   12664115,
+   12664116,
+   12664155,
+   12664219,
+   12664220,
+   12664221,
+   12664222
+  ]
+ },
+ "bus_PostAuto_AG_620": {
+  "id": "bus_PostAuto_AG_620",
+  "label": "620",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 620: Yverdon-les-Bains => Borné Nau => Vuiteboeuf",
+   "Bus 620: Yverdon-les-Bains => Vuiteboeuf",
+   "Bus 620: Vuiteboeuf => Yverdon-les-Bains",
+   "Bus 620: Vuiteboeuf => Borné Nau => Yverdon-les-Bains"
+  ],
+  "relationen": [
+   2815336,
+   12651127,
+   12651202,
+   12651203
+  ]
+ },
+ "bus_PostAuto_AG_675": {
+  "id": "bus_PostAuto_AG_675",
+  "label": "675",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 675: Yverdon-les-Bains => Chavornay",
+   "Bus 675: Chavornay => Yverdon-les-Bains"
+  ],
+  "relationen": [
+   2846548,
+   12675498
+  ]
+ },
+ "bus_MBC_Auto_760": {
+  "id": "bus_MBC_Auto_760",
+  "label": "760",
+  "color": "1c9894",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 760: La Sarraz → Cossonay-Ville",
+   "Bus 760: Cossonay-Ville → La Sarraz"
+  ],
+  "relationen": [
+   2846565,
+   17984262
+  ]
+ },
+ "bus_TL_54": {
+  "id": "bus_TL_54",
+  "label": "54",
+  "color": "cc6600",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 54: Renens VD, gare => Epalinges, Croisettes",
+   "Bus 54: Epalinges, Croisettes => Renens VD, gare",
+   "Bus 54: Cheseaux-sur-L., gare => Renens VD, gare",
+   "Bus 54: Renens VD, gare => Cheseaux-sur-L., gare"
+  ],
+  "relationen": [
+   2947217,
+   12430785,
+   19989554,
+   19989555
+  ]
+ },
+ "bus_TRAVYS_605": {
+  "id": "bus_TRAVYS_605",
+  "label": "605",
+  "color": "9a2cde",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 605: Prés-du-Lac => Y-Parc/Découvertes",
+   "Bus 605: Gare => Y-Parc/Découvertes",
+   "Bus 605: Prés-du-Lac => Gare",
+   "Bus 605: Gare => Prés-du-Lac",
+   "Bus 605: Y-Parc/Découvertes => Gare",
+   "Bus 605: Y-Parc/Découvertes => Prés-du-Lac"
+  ],
+  "relationen": [
+   2947224,
+   12636834,
+   12636835,
+   12636981,
+   12636982,
+   12636983
+  ]
+ },
+ "bus_PostAuto_AG_475": {
+  "id": "bus_PostAuto_AG_475",
+  "label": "475",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 475: Moudon => Lucens",
+   "Bus 475: Lucens, Gare => Lucens, Pré au Loup",
+   "Bus 475: Moudon, L'Ochette => Moudon, Gare",
+   "Bus 475: Lucens => Moudon",
+   "Bus 475: Moudon, Gare => Moudon, L'Ochette",
+   "Bus 475: Lucens, Pré au Loup => Lucens, Gare"
+  ],
+  "relationen": [
+   2947247,
+   12634589,
+   12634591,
+   12634655,
+   12634657,
+   12634658
+  ]
+ },
+ "bus_PostAuto_AG_684": {
+  "id": "bus_PostAuto_AG_684",
+  "label": "684",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 684: Croy-Romainmôtier => La Praz",
+   "Bus 684: La Praz => Croy-Romainmôtier"
+  ],
+  "relationen": [
+   3437009,
+   12702673
+  ]
+ },
+ "bus_VFD_73": {
+  "id": "bus_VFD_73",
+  "label": "73",
+  "color": "ee0064",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VFD",
+  "network": "BlaBlaCar Bus",
+  "betreiber_osm": [
+   "VFD"
+  ],
+  "namen": [
+   "Ouibus 73 : Genève - Aéroport -> Grenoble - Gare Routière",
+   "Ouibus 73 : Grenoble - Gare Routière -> Genève - Aéroport"
+  ],
+  "relationen": [
+   3500514,
+   3500515
+  ]
+ },
+ "tram_TPG_14": {
+  "id": "tram_TPG_14",
+  "label": "14",
+  "color": "5a1e82",
+  "farbquelle": "OSM",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Tram 14: Meyrin-Gravière → Bernex-Vailly",
+   "Tram 14: Bernex-Vailly → Meyrin-Gravière"
+  ],
+  "relationen": [
+   3907310,
+   3907311
+  ]
+ },
+ "bus_TPG_61": {
+  "id": "bus_TPG_61",
+  "label": "61",
+  "color": "f5b5d2",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 61: Gex-L'Aiglette → Ferney-Mairie → Gare Cornavin",
+   "Bus 61: Gare Cornavin → Ferney-Avenue du Jura → Gex-L'Aiglette"
+  ],
+  "relationen": [
+   3908125,
+   12189833
+  ]
+ },
+ "tram_TPG_15": {
+  "id": "tram_TPG_15",
+  "label": "15",
+  "color": "84471c",
+  "farbquelle": "OSM",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Tram 15: Nations → ZIPLO",
+   "Tram 15: ZIPLO → Nations"
+  ],
+  "relationen": [
+   3908572,
+   3908573
+  ]
+ },
+ "bus_TL_38": {
+  "id": "bus_TL_38",
+  "label": "38",
+  "color": "b48535",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 38: Renens VD, Avenir => Renens VD, Temple de Broye",
+   "Bus 38: Renens VD, Temple de Broye => Renens VD, Avenir"
+  ],
+  "relationen": [
+   4076072,
+   12426596
+  ]
+ },
+ "bus_PostAuto_AG_650": {
+  "id": "bus_PostAuto_AG_650",
+  "label": "650",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 650: Yverdon-les-Bains => Démoret => Granges-près-Marnand",
+   "Bus 650: Combremont-le-Petit => Granges-près-Marnand",
+   "Bus 650: Yvonand => Démoret",
+   "Bus 650: Yverdon-les-Bains => Yvonand",
+   "Bus 650: Yverdon-les-Bains => Démoret",
+   "Bus 650: Yverdon-les-Bains => Arrissoules => Démoret",
+   "Bus 650: Yverdon-les-Bains => Granges-près-Marnand",
+   "Bus 650: Démoret => Yverdon-les-Bains",
+   "Bus 650: Démoret => Arrissoules => Yverdon-les-Bains",
+   "Bus 650: Yvonand => Yverdon-les-Bains",
+   "Bus 650: Granges-près-Marnand => Combremont-le-Petit",
+   "Bus 650: Granges-près-Marnand => Démoret => Yverdon-les-Bains",
+   "Bus 650: Granges-près-Marnand => Arrissoules => Yverdon-les-Bains"
+  ],
+  "relationen": [
+   4080012,
+   12666306,
+   12666307,
+   12666308,
+   12666309,
+   12666310,
+   12666311,
+   12666395,
+   12666396,
+   12666397,
+   12666398,
+   12666399,
+   12666400
+  ]
+ },
+ "bus_TL_49": {
+  "id": "bus_TL_49",
+  "label": "49",
+  "color": "c39dc3",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 49: Grands Champs => Pully-Clergère",
+   "Bus 49: Pully-Clergère => Grands Champs"
+  ],
+  "relationen": [
+   4086618,
+   4086619
+  ]
+ },
+ "bus_Cars_R_gion_Ain_A60": {
+  "id": "bus_Cars_R_gion_Ain_A60",
+  "label": "A60",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Cars Région Ain",
+  "network": "Cars Région Ain",
+  "betreiber_osm": [
+   "Cars Région Ain"
+  ],
+  "namen": [
+   "Ligne A60 : Gex -> Bourg-En-Bresse"
+  ],
+  "relationen": [
+   4487770
+  ]
+ },
+ "bus_TRN_Auto_rvt_590": {
+  "id": "bus_TRN_Auto_rvt_590",
+  "label": "590",
+  "color": "ea1829",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRN Auto/rvt",
+  "network": "Onde Verte",
+  "betreiber_osm": [
+   "TRN Auto/rvt"
+  ],
+  "namen": [
+   "Bus 590: Les Verrières → Fleurier",
+   "Bus 590: Couvet → Pontarlier",
+   "Bus 590: Pontarlier → Couvet",
+   "Bus 590: Les Verrières → Couvet",
+   "Bus 590: Couvet → Les Verrières",
+   "Bus 590: Fleurier → Les Verrières"
+  ],
+  "relationen": [
+   4629278,
+   18015038,
+   18015042,
+   18015043,
+   18015044,
+   18015045
+  ]
+ },
+ "bus_TPN_815": {
+  "id": "bus_TPN_815",
+  "label": "815",
+  "color": "ad222b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPN",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPN"
+  ],
+  "namen": [
+   "Bus 815: Gingins → Nyon",
+   "Bus 815: Nyon → Gingins",
+   "Bus 815: Nyon → Signy",
+   "Bus 815: Signy → Nyon"
+  ],
+  "relationen": [
+   4805848,
+   4805849,
+   16867785,
+   16867786
+  ]
+ },
+ "bus_TPN_810": {
+  "id": "bus_TPN_810",
+  "label": "810",
+  "color": "c693c2",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPN",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPN"
+  ],
+  "namen": [
+   "Bus 810: La Rippe → Nyon",
+   "Bus 810: Nyon → La Rippe",
+   "Bus 810: Nyon → Chéserex",
+   "Bus 810: Chéserex → Nyon"
+  ],
+  "relationen": [
+   4815337,
+   4815338,
+   12460565,
+   21074443
+  ]
+ },
+ "bus_PostAuto_AG_383": {
+  "id": "bus_PostAuto_AG_383",
+  "label": "383",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Onde Verte",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 383: Fleurier → Couvet → La Brévine",
+   "Bus 383: La Brévine → Boveresse → Fleurier",
+   "Bus 383: Fleurier → Boveresse → La Brévine",
+   "Bus 383: La Brévine → Couvet → Fleurier"
+  ],
+  "relationen": [
+   5813281,
+   20699487,
+   20699488,
+   20699489
+  ]
+ },
+ "bus_TRN_Auto_rvt_591": {
+  "id": "bus_TRN_Auto_rvt_591",
+  "label": "591",
+  "color": "0f9259",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRN Auto/rvt",
+  "network": "Onde Verte",
+  "betreiber_osm": [
+   "TRN Auto/rvt"
+  ],
+  "namen": [
+   "Bus 591: Fleurier → Les Ponts-de-Martel",
+   "Bus 591: Les Ponts-de-Martel → Fleurier"
+  ],
+  "relationen": [
+   5815081,
+   18015046
+  ]
+ },
+ "bus_SAT_Mont_Blanc_Borini_82": {
+  "id": "bus_SAT_Mont_Blanc_Borini_82",
+  "label": "82",
+  "color": "ee0064",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SAT - Mont Blanc / Borini",
+  "network": "BlaBlaCar Bus",
+  "betreiber_osm": [
+   "SAT - Mont Blanc / Borini"
+  ],
+  "namen": [
+   "Ouibus 82 : Chamonix → Genève",
+   "Ouibus 82 : Genève → Chamonix"
+  ],
+  "relationen": [
+   5817882,
+   5817883
+  ]
+ },
+ "bus_Alpbus_274": {
+  "id": "bus_Alpbus_274",
+  "label": "274",
+  "color": "ed6da6",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Alpbus",
+  "network": "Cars Région Haute-Savoie;Unireso",
+  "betreiber_osm": [
+   "Alpbus"
+  ],
+  "namen": [
+   "Bus 274 : Sallanches → Genève Aéroport",
+   "Bus 274 : Genève Aéroport → Sallanches"
+  ],
+  "relationen": [
+   5817884,
+   5817892
+  ]
+ },
+ "bus_MBC_Auto_735": {
+  "id": "bus_MBC_Auto_735",
+  "label": "735",
+  "color": "ec008c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 735: Morges → Cossonay-Ville → Orny",
+   "Bus 735: Orny → Cossonay-Ville → Morges"
+  ],
+  "relationen": [
+   5925064,
+   12886645
+  ]
+ },
+ "bus_TPG_Odier_Excursions_55": {
+  "id": "bus_TPG_Odier_Excursions_55",
+  "label": "55",
+  "color": "005f61",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Odier Excursions",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Odier Excursions"
+  ],
+  "namen": [
+   "Bus 55: Bossy → Vireloup → Chavannes-des-Bois",
+   "Bus 55: Chavannes-des-Bois → Bossy",
+   "Bus 55: Bossy → Chavannes-des-Bois",
+   "Bus 55: Chavannes-des-Bois → Vireloup → Bossy"
+  ],
+  "relationen": [
+   6065920,
+   11373872,
+   11373873,
+   11373874
+  ]
+ },
+ "bus_TL_16": {
+  "id": "bus_TL_16",
+  "label": "16",
+  "color": "bdb202",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 16: Grand Vennes => Provence nord",
+   "Bus 16: Provence nord => Grand Vennes"
+  ],
+  "relationen": [
+   6295544,
+   7222988
+  ]
+ },
+ "bus_TPG_Globe_Limo_74": {
+  "id": "bus_TPG_Globe_Limo_74",
+  "label": "74",
+  "color": "7bccc0",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 74: La Plaine-Gare → Russin-Village",
+   "Bus 74: Russin-Village → La Plaine-Gare",
+   "Bus 74: Satigny-Gare → Malval-Centre Nature"
+  ],
+  "relationen": [
+   6728470,
+   9889507,
+   12209363
+  ]
+ },
+ "bus_TPG_42": {
+  "id": "bus_TPG_42",
+  "label": "42",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 42: Stade de Genève → Avusy",
+   "Bus 42: Avusy → Stade de Genève"
+  ],
+  "relationen": [
+   7234169,
+   9722719
+  ]
+ },
+ "bus_MBC_Auto_704": {
+  "id": "bus_MBC_Auto_704",
+  "label": "704",
+  "color": "90ca45",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 704: Morges, Grassey → Echichens",
+   "Bus 704: Echichens → Morges, Grassey"
+  ],
+  "relationen": [
+   7824325,
+   12614109
+  ]
+ },
+ "bus_TL_9": {
+  "id": "bus_TL_9",
+  "label": "9",
+  "color": "d8003f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 9: Lutry, Corniche → Renens VD, Temple de Broye",
+   "Bus 9: Renens VD, Temple de Broye => Lutry, Corniche"
+  ],
+  "relationen": [
+   7903938,
+   7903939
+  ]
+ },
+ "bus_METROCARS_14": {
+  "id": "bus_METROCARS_14",
+  "label": "14",
+  "color": "96dc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "METROCARS",
+  "network": "Distribus",
+  "betreiber_osm": [
+   "METROCARS"
+  ],
+  "namen": [
+   "14 : Liebenswiller Aubépines → Saint-Louis Gare",
+   "14 : Saint-Louis Gare → Liebenswiller Aubépines"
+  ],
+  "relationen": [
+   8834973,
+   10408786
+  ]
+ },
+ "bus_TPG_Globe_Limo_57": {
+  "id": "bus_TPG_Globe_Limo_57",
+  "label": "57",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 57: ZIMEYSA-Gare → Genève-Aéroport-Terminal"
+  ],
+  "relationen": [
+   8902348
+  ]
+ },
+ "bus_TPG_56": {
+  "id": "bus_TPG_56",
+  "label": "56",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 56: Hôpital de La Tour → Genève-Aéroport-Terminal",
+   "Bus 56: Genève-Aéroport-Terminal → Hôpital de La Tour"
+  ],
+  "relationen": [
+   9130748,
+   9130749
+  ]
+ },
+ "bus_TPG_RDTA_68": {
+  "id": "bus_TPG_RDTA_68",
+  "label": "68",
+  "color": "ec619f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: RDTA",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: RDTA"
+  ],
+  "namen": [
+   "Bus 68: Thoiry-Centre commercial → Blandonnet",
+   "Bus 68: Blandonnet → Thoiry-Centre commercial",
+   "Bus 68: CERN → Thoiry-Centre commercial",
+   "Bus 68: Thoiry-Centre commercial → CERN",
+   "Bus 68: Blandonnet → Saint-Genis-Jean Monnet",
+   "Bus 68: Saint-Genis-Jean Monnet → Blandonnet",
+   "Bus 68: CERN → Saint-Genis-Jean Monnet",
+   "Bus 68: Saint-Genis-Jean Monnet → CERN"
+  ],
+  "relationen": [
+   9130750,
+   9130751,
+   11687620,
+   11695791,
+   11700435,
+   11700436,
+   11703345,
+   11703346
+  ]
+ },
+ "bus_TPG_RATP_Dev_64": {
+  "id": "bus_TPG_RATP_Dev_64",
+  "label": "64",
+  "color": "ec619f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: RATP Dev",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: RATP Dev"
+  ],
+  "namen": [
+   "Bus 64: Ferney-Mairie → Meyrin-Gravière",
+   "Bus 64: Meyrin-Gravière → Ferney-Mairie"
+  ],
+  "relationen": [
+   9131204,
+   9131205
+  ]
+ },
+ "bus_TPG_RDTA_66": {
+  "id": "bus_TPG_RDTA_66",
+  "label": "66",
+  "color": "ff9baa",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: RDTA",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: RDTA"
+  ],
+  "namen": [
+   "Bus 66: Thoiry-Centre commercial → Genève-Aéroport-Terminal",
+   "Bus 66: Genève-Aéroport-Terminal → Thoiry-Centre commercial",
+   "Bus 66: Ferney-Mairie → Genève-Aéroport-Terminal",
+   "Bus 66: Genève-Aéroport-Terminal → Ferney-Mairie"
+  ],
+  "relationen": [
+   9133499,
+   9133500,
+   12002118,
+   12003174
+  ]
+ },
+ "bus_Flixbus_1725": {
+  "id": "bus_Flixbus_1725",
+  "label": "1725",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1725: Genève, gare routière internationale => Torino, Vittorio Emanuele",
+   "Flixbus 1725: Torino, Vittorio Emanuele => Genève, gare routière internationale"
+  ],
+  "relationen": [
+   9363046,
+   9363047
+  ]
+ },
+ "bus_Flixbus_1739": {
+  "id": "bus_Flixbus_1739",
+  "label": "1739",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1739: Grenoble, Gare routière => Lausanne P+R Vélodrome",
+   "Flixbus 1739: Lausanne P+R Vélodrome => Grenoble, Gare routière"
+  ],
+  "relationen": [
+   9363241,
+   9363242
+  ]
+ },
+ "bus_Flixbus_405": {
+  "id": "bus_Flixbus_405",
+  "label": "405",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 405: Ljubljana, Avtobusna postaja => Genève, Gare routière internationale",
+   "Flixbus 405: Genève, Gare routière internationale => Ljubljana, avtobusna postaja"
+  ],
+  "relationen": [
+   9367465,
+   9367466
+  ]
+ },
+ "bus_Flixbus_N405": {
+  "id": "bus_Flixbus_N405",
+  "label": "N405",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N405: Venezia, Tronchetto => Lausanne P+R Vélodrome",
+   "Flixbus N405: Lausanne P+R Vélodrome => Venezia, Tronchetto",
+   "Flixbus N405: Pula, autobusna stanica => Lausanne, P+R Vélodrome",
+   "Flixbus N405: Lausanne, P+R Vélodrome => Pula, autobusni kolodvor"
+  ],
+  "relationen": [
+   9367626,
+   9367627,
+   9881464,
+   9881465
+  ]
+ },
+ "bus_Tourismo_Baranzelli_472": {
+  "id": "bus_Tourismo_Baranzelli_472",
+  "label": "472",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Tourismo Baranzelli",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Tourismo Baranzelli"
+  ],
+  "namen": [
+   "Flixbus 472: Verona, Porta Nuova => Genève, Gare routière internationale",
+   "Flixbus 472: Genève, Gare routière internationale => Verona, Porta Nuova"
+  ],
+  "relationen": [
+   9367870,
+   9367871
+  ]
+ },
+ "bus_TPG_20": {
+  "id": "bus_TPG_20",
+  "label": "20",
+  "color": "00a828",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 20: Valavran → Tournettes",
+   "Bus 20: Tournettes → Valavran"
+  ],
+  "relationen": [
+   9415248,
+   9415250
+  ]
+ },
+ "bus_TPG_82": {
+  "id": "bus_TPG_82",
+  "label": "82",
+  "color": "ec619f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 82: Collonges-Marché → Lancy-Bachet-Gare",
+   "Bus 82: Lancy-Bachet-Gare → Collonges-Marché",
+   "Bus 82: Lancy-Bachet-Gare → Croix-de-Rozon-Douane",
+   "Bus 82: Croix-de-Rozon-Douane → Lancy-Bachet-Gare",
+   "Bus 82: ZIPLO → Croix-de-Rozon-Douane",
+   "Bus 82: ZIPLO → Collonges-Marché",
+   "Bus 82: Croix-de-Rozon-Douane → ZIPLO",
+   "Bus 82: Collonges-Marché → ZIPLO"
+  ],
+  "relationen": [
+   9480949,
+   9480950,
+   12002063,
+   12002064,
+   13761919,
+   13761920,
+   13761921,
+   13761922
+  ]
+ },
+ "bus_TPG_Globe_Limo_47": {
+  "id": "bus_TPG_Globe_Limo_47",
+  "label": "47",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 47: Lully-Croisée → Confignon-Croisée",
+   "Bus 47: Confignon-Croisée → Lully croisée"
+  ],
+  "relationen": [
+   9483613,
+   9483616
+  ]
+ },
+ "bus_TPG_RATP_Dev_37": {
+  "id": "bus_TPG_RATP_Dev_37",
+  "label": "37",
+  "color": "005f61",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: RATP Dev",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: RATP Dev"
+  ],
+  "namen": [
+   "Bus 37: Sous-Moulin → Lullier",
+   "Bus 37: Lullier → Sous-Moulin"
+  ],
+  "relationen": [
+   9521187,
+   11255627
+  ]
+ },
+ "bus_Eurobus_475": {
+  "id": "bus_Eurobus_475",
+  "label": "475",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Eurobus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Eurobus"
+  ],
+  "namen": [
+   "Flixbus 475: Brescia, Autostazione => Yverdon-les-Bains, Avenue de la Gare",
+   "Flixbus 475: Yverdon-les-Bains, Avenue de la Gare => Brescia, Autostazione"
+  ],
+  "relationen": [
+   9880675,
+   9880676
+  ]
+ },
+ "bus_Flixbus_479": {
+  "id": "bus_Flixbus_479",
+  "label": "479",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 479: Paris, Bercy Seine => Milano, Lampugnano",
+   "Flixbus 479: Milano, Lampugnano => Paris, Bercy Seine"
+  ],
+  "relationen": [
+   9881177,
+   9881178
+  ]
+ },
+ "bus_Garbellini_s_r_l_507": {
+  "id": "bus_Garbellini_s_r_l_507",
+  "label": "507",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Garbellini s.r.l.",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Garbellini s.r.l."
+  ],
+  "namen": [
+   "Flixbus 507: Rimini, Centro Studi => Genève, gare routière internationale",
+   "Flixbus 507: Genève, gare routière internationale => Rimini, Centro Studi"
+  ],
+  "relationen": [
+   9882802,
+   9882803
+  ]
+ },
+ "bus_TPG_Globe_Limo_78": {
+  "id": "bus_TPG_Globe_Limo_78",
+  "label": "78",
+  "color": "005f61",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 78: La Plaine-Gare → Chancy-Douane",
+   "Bus 78: Chancy-Douane → La Plaine-Gare"
+  ],
+  "relationen": [
+   9890384,
+   9890385
+  ]
+ },
+ "bus_Flixbus_N788": {
+  "id": "bus_Flixbus_N788",
+  "label": "N788",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N788: Genève, Gare routière internationale => Barcelona, ​​Aeropuerto Terminal 2",
+   "Flixbus N788: Barcelona, ​​Aeropuerto Terminal 2 => Genève, gare routière Internationale"
+  ],
+  "relationen": [
+   9924674,
+   9924675
+  ]
+ },
+ "tram_TPG_17": {
+  "id": "tram_TPG_17",
+  "label": "17",
+  "color": "00ace7",
+  "farbquelle": "OSM",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Tram 17: Lancy-Pont-Rouge-Gare → Annemasse-Perrier-Aubrac",
+   "Tram 17: Annemasse-Perrier-Aubrac → Lancy-Pont-Rouge-Gare"
+  ],
+  "relationen": [
+   10460911,
+   10486181
+  ]
+ },
+ "bus_Flixbus_N706": {
+  "id": "bus_Flixbus_N706",
+  "label": "N706",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N706: Bordeaux, Terres de Borde => Genève, gare routière internationale",
+   "Flixbus N706: Genève, gare routière internationale => Bordeaux, Terres de Borde"
+  ],
+  "relationen": [
+   10507674,
+   10507675
+  ]
+ },
+ "bus_Flixbus_1789": {
+  "id": "bus_Flixbus_1789",
+  "label": "1789",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": "Flixbus",
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1789: Genève, gare routière internationale => Montpellier, gare routière Sabines",
+   "Flixbus 1789: Montpellier, gare routière Sabines => Genève, gare routière internationale"
+  ],
+  "relationen": [
+   10524721,
+   10524722
+  ]
+ },
+ "bus_TPG_Globe_Limo_71": {
+  "id": "bus_TPG_Globe_Limo_71",
+  "label": "71",
+  "color": "005f61",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 71: Satigny-Gare → Hôpital de La Tour",
+   "Bus 71: Hôpital de La Tour → Satigny-Gare"
+  ],
+  "relationen": [
+   10790495,
+   10790496
+  ]
+ },
+ "bus_TPG_83": {
+  "id": "bus_TPG_83",
+  "label": "83",
+  "color": "ff9baa",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 83: Viry-Église → Satigny-Nant-d'Avril",
+   "Bus 83: Satigny-Nant-d'Avril → Viry-Église"
+  ],
+  "relationen": [
+   10818376,
+   10818377
+  ]
+ },
+ "bus_TPG_Globe_Limo_76": {
+  "id": "bus_TPG_Globe_Limo_76",
+  "label": "76",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 76: La Plaine-Gare → Viry-Église",
+   "Bus 76: Viry-Église → La Plaine-Gare"
+  ],
+  "relationen": [
+   10818378,
+   10818379
+  ]
+ },
+ "bus_TPG_59": {
+  "id": "bus_TPG_59",
+  "label": "59",
+  "color": "005f61",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 59: Genève-Aéroport-Terminal → Plage du Vengeron",
+   "Bus 59: Plage du Vengeron → Genève-Aéroport-Terminal"
+  ],
+  "relationen": [
+   10830963,
+   10830964
+  ]
+ },
+ "bus_TPG_Gen_ve_Tours_39": {
+  "id": "bus_TPG_Gen_ve_Tours_39",
+  "label": "39",
+  "color": "00b0a4",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Genève Tours",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Genève Tours"
+  ],
+  "namen": [
+   "Bus 39: Presinge → Pointe à la Bise",
+   "Bus 39: Pointe à la Bise → Presinge"
+  ],
+  "relationen": [
+   11283999,
+   11284000
+  ]
+ },
+ "bus_TPG_7": {
+  "id": "bus_TPG_7",
+  "label": "7",
+  "color": "00a828",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Trolleybus 7: Lignon Tours → Grands-Esserts",
+   "Trolleybus 7: Grands-Esserts → Lignon Tours"
+  ],
+  "relationen": [
+   11478680,
+   11494142
+  ]
+ },
+ "bus_Mobigo_LR_306": {
+  "id": "bus_Mobigo_LR_306",
+  "label": "LR 306",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobigo",
+  "network": "Mobigo",
+  "betreiber_osm": [
+   "Mobigo"
+  ],
+  "namen": [
+   "Morez <> Bois d'Amont"
+  ],
+  "relationen": [
+   11482432
+  ]
+ },
+ "tram_TPG_12": {
+  "id": "tram_TPG_12",
+  "label": "12",
+  "color": "f5a300",
+  "farbquelle": "OSM",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Tram 12: Lancy-Bachet-Gare → Moillesulaz",
+   "Tram 12: Moillesulaz → Lancy-Bachet-Gare"
+  ],
+  "relationen": [
+   11726240,
+   11726241
+  ]
+ },
+ "bus_TPG_Globe_Limo_28": {
+  "id": "bus_TPG_Globe_Limo_28",
+  "label": "28",
+  "color": "ffdc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG: Globe Limo",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG: Globe Limo"
+  ],
+  "namen": [
+   "Bus 28: Les Esserts → Grand-Saconnex, Tunnel Routier",
+   "Bus 28: Grand-Saconnex, Tunnel Routier → Les Esserts"
+  ],
+  "relationen": [
+   11773078,
+   11773945
+  ]
+ },
+ "bus_TL_19": {
+  "id": "bus_TL_19",
+  "label": "19",
+  "color": "3d64a7",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 19: Renens-14 Avril => Chauderon",
+   "Bus 19: Chauderon => Renens-14 Avril"
+  ],
+  "relationen": [
+   12382096,
+   12382097
+  ]
+ },
+ "bus_TL_24": {
+  "id": "bus_TL_24",
+  "label": "24",
+  "color": "95a873",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 24: Tour Haldimand-Lac => Bourdonnette",
+   "Bus 24: Bourdonnette => Tour Haldimand-Lac"
+  ],
+  "relationen": [
+   12415642,
+   12415643
+  ]
+ },
+ "bus_TL_56": {
+  "id": "bus_TL_56",
+  "label": "56",
+  "color": "0054a6",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 56: Bussigny => Vufflens-la-Ville",
+   "Bus 56: Vufflens-la-Ville => Bussigny"
+  ],
+  "relationen": [
+   12451257,
+   12451258
+  ]
+ },
+ "bus_TPN_814": {
+  "id": "bus_TPN_814",
+  "label": "814",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPN",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPN"
+  ],
+  "namen": [
+   "Bus 814: Coppet → Divonne-les-Bains",
+   "Bus 814: Divonne-les-Bains → Coppet"
+  ],
+  "relationen": [
+   12460309,
+   12460310
+  ]
+ },
+ "bus_PostAuto_AG_360": {
+  "id": "bus_PostAuto_AG_360",
+  "label": "360",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 360: Mézières => Sallaz",
+   "Bus 360: Sallaz => Mézières"
+  ],
+  "relationen": [
+   12472969,
+   12472970
+  ]
+ },
+ "bus_TL_35": {
+  "id": "bus_TL_35",
+  "label": "35",
+  "color": "faa22a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 35: Bussigny, Riettaz => Bussigny, Gare",
+   "Bus 35: Bussigny, Gare => Bussigny, Riettaz"
+  ],
+  "relationen": [
+   12475989,
+   12475990
+  ]
+ },
+ "bus_PostAuto_AG_366": {
+  "id": "bus_PostAuto_AG_366",
+  "label": "366",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 366: Montpreveyres, Village => Moudon, Gare",
+   "Bus 366: Montpreveyres, Village => Syens, Clos du Château",
+   "Bus 366: Montpreveyres, Village => Syens, Champ-du-Chêne",
+   "Bus 366: Montpreveyres, Village => Vulliens, Village",
+   "Bus 366: Syens, Champ-du-Chêne => Montpreveyres, Village",
+   "Bus 366: Vulliens, Village => Montpreveyres, Village",
+   "Bus 366: Syens, Clos du Château => Montpreveyres, Village",
+   "Bus 366: Moudon, Gare => Montpreveyres, Village"
+  ],
+  "relationen": [
+   12600910,
+   12600968,
+   12600969,
+   12600970,
+   12601137,
+   12601138,
+   12601139,
+   12601140
+  ]
+ },
+ "bus_PostAuto_AG_430": {
+  "id": "bus_PostAuto_AG_430",
+  "label": "430",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 430: Thierrens => Bioley-Magnoux => Bercher",
+   "Bus 430: Thierrens => Ogens => Bercher",
+   "Bus 430: Bercher => Bioley-Magnoux => Thierrens",
+   "Bus 430: Bercher, 7 Fontaines => Ogens => Thierrens",
+   "Bus 430: Bercher => Ogens => Thierrens",
+   "Bus 430: Bercher => Mézery-près-Donneloye",
+   "Bus 430: Bercher => Mézery => Thierrens",
+   "Bus 430: Mézery-près-Donneloye => Bercher",
+   "Bus 430: Thierrens => Mézery => Bercher",
+   "Bus 430: Thierrens => Bercher"
+  ],
+  "relationen": [
+   12619281,
+   12619282,
+   12619283,
+   12619330,
+   12619331,
+   12619332,
+   12619371,
+   12619372,
+   12619392,
+   12619703,
+   12619704
+  ]
+ },
+ "bus_PostAuto_AG_434": {
+  "id": "bus_PostAuto_AG_434",
+  "label": "434",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 434: Echallens => Dommartin => Poliez-Pittet",
+   "Bus 434: Echallens => Poliez-Pittet",
+   "Bus 434: Poliez-Pittet => Dommartin => Echallens",
+   "Bus 434: Poliez-Pittet => Echallens"
+  ],
+  "relationen": [
+   12620137,
+   12620150,
+   12620172,
+   12620173
+  ]
+ },
+ "bus_TRAVYS_603": {
+  "id": "bus_TRAVYS_603",
+  "label": "603",
+  "color": "8afa4d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 603: Blancherie => Bellevue",
+   "Bus 603: Blancherie => Gare",
+   "Bus 603: Gare => Bellevue",
+   "Bus 603: Bellevue => Gare",
+   "Bus 603: Gare => Blancherie",
+   "Bus 603: Bellevue => Blancherie",
+   "Bus 603: Gare => Gymnase d'Yverdon => Bellevue"
+  ],
+  "relationen": [
+   12635944,
+   12635967,
+   12635968,
+   12636025,
+   12636026,
+   12636027,
+   17989658,
+   17989659
+  ]
+ },
+ "bus_TRAVYS_611": {
+  "id": "bus_TRAVYS_611",
+  "label": "611",
+  "color": "f6c8fb",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 611: Chamblon => Yverdon-les-Bains",
+   "Bus 611: Champvent => Yverdon-les-Bains",
+   "Bus 611: Yverdon-les-Bains => Chamblon",
+   "Bus 611: Yverdon-les-Bains => Champvent"
+  ],
+  "relationen": [
+   12639807,
+   12639808,
+   12639809,
+   12639810
+  ]
+ },
+ "bus_TRAVYS_613": {
+  "id": "bus_TRAVYS_613",
+  "label": "613",
+  "color": "3eacda",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 613: Yverdon-les-Bains => Gymnase d'Yverdon => Vallorbe",
+   "Bus 613: Yverdon-les-Bains => Vallorbe",
+   "Bus 613: Vallorbe => Yverdon-les-Bains",
+   "Bus 613: Vallorbe => Gymnase d'Yverdon => Yverdon-les-Bains",
+   "Bus 613: Vallorbe, Le Creux => Vallorbe, Grottes",
+   "Bus 613: Vallorbe, Grottes => Vallorbe, Le Creux"
+  ],
+  "relationen": [
+   12640907,
+   12641245,
+   12641792,
+   12641794,
+   17993161,
+   17993162
+  ]
+ },
+ "bus_TRAVYS_615": {
+  "id": "bus_TRAVYS_615",
+  "label": "615",
+  "color": "93c546",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 615: L'Auberson => La Chaux-de-Ste-Croix => Bullet",
+   "Bus 615: L'Auberson => Ste-Croix",
+   "Bus 615: Bullet => Mauborget",
+   "Bus 615: Ste-Croix => Bullet",
+   "Bus 615: L'Auberson => Bullet",
+   "Bus 615: L'Auberson => Bullet, Les Cluds",
+   "Bus 615: Ste-Croix => L'Auberson",
+   "Bus 615: Bullet => Ste-Croix",
+   "Bus 615: Bullet => L'Auberson",
+   "Bus 615: Bullet => La Chaux-de-Ste-Croix => L'Auberson",
+   "Bus 615: Bullet, Les Cluds => L'Auberson",
+   "Bus 615: Mauborget => Bullet"
+  ],
+  "relationen": [
+   12647145,
+   12650770,
+   12650824,
+   12650826,
+   12650827,
+   12650828,
+   12650880,
+   12650881,
+   12650882,
+   12650883,
+   12650884,
+   12650885
+  ]
+ },
+ "bus_TPF_Auto_478": {
+  "id": "bus_TPF_Auto_478",
+  "label": "478",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil;Mobilis",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 478: Billens, Hôpital => Romont FR",
+   "Bus 478: Romont FR => Billens, Hôpital",
+   "Bus 478: Lucens, Pré au Loup => Romont FR",
+   "Bus 478: Romont FR => Lucens, Pré au Loup"
+  ],
+  "relationen": [
+   12665095,
+   12665096,
+   12665097,
+   12665098
+  ]
+ },
+ "bus_PostAuto_AG_635": {
+  "id": "bus_PostAuto_AG_635",
+  "label": "635",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 635: Yverdon-les-Bains => Provence",
+   "Bus 635: Yverdon-les-Bains => Borné Nau => Provence",
+   "Bus 635: Provence => Yverdon-les-Bains",
+   "Bus 635: Provence => Borné Nau => Yverdon-les-Bains"
+  ],
+  "relationen": [
+   12665481,
+   12665482,
+   12665533,
+   12665534
+  ]
+ },
+ "bus_PostAuto_AG_640": {
+  "id": "bus_PostAuto_AG_640",
+  "label": "640",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis;Onde Verte",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 640: Gorgier-St-Aubin => Sauges => Provence",
+   "Bus 640: Gorgier-St-Aubin => Montalchez",
+   "Bus 640: Gorgier-St-Aubin => Sauges => Montalchez",
+   "Bus 640: Gorgier-St-Aubin => Provence",
+   "Bus 640: Montalchez => Gorgier-St-Aubin",
+   "Bus 640: Montalchez => Sauges => Gorgier-St-Aubin",
+   "Bus 640: Provence => Gorgier-St-Aubin",
+   "Bus 640: Provence => Sauges => Gorgier-St-Aubin"
+  ],
+  "relationen": [
+   12665686,
+   12665791,
+   12665792,
+   12665793,
+   12665848,
+   12665849,
+   12665850,
+   12665851
+  ]
+ },
+ "bus_PostAuto_AG_661": {
+  "id": "bus_PostAuto_AG_661",
+  "label": "661",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 661: Yverdon-les-Bains => Thierrens",
+   "Bus 661: Thierrens => Yverdon-les-Bains"
+  ],
+  "relationen": [
+   12666755,
+   12666785
+  ]
+ },
+ "bus_PostAuto_AG_662": {
+  "id": "bus_PostAuto_AG_662",
+  "label": "662",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 662: Bercher => Bioley-Magnoux => Cronay",
+   "Bus 662: Cronay => Bioley-Magnoux => Bercher",
+   "Bus 662: Cronay => Pailly => Bercher",
+   "Bus 662: Bercher => Pailly => Cronay"
+  ],
+  "relationen": [
+   12666874,
+   12666938,
+   12666939,
+   12666940
+  ]
+ },
+ "bus_MBC_Auto_724": {
+  "id": "bus_MBC_Auto_724",
+  "label": "724",
+  "color": "a945a9",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 724: Morges → Allaman",
+   "Bus 724: Allaman → Morges",
+   "Bus 724: St-Prex → Allaman",
+   "Bus 724: Allaman → St-Prex"
+  ],
+  "relationen": [
+   12673988,
+   12680145,
+   12710469,
+   12714614
+  ]
+ },
+ "bus_PostAuto_AG_681~46.75_6.57": {
+  "id": "bus_PostAuto_AG_681~46.75_6.57",
+  "label": "681",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 681: Yverdon-les-Bains => Arnex",
+   "Bus 681: Arnex => Yverdon-les-Bains"
+  ],
+  "relationen": [
+   12683385,
+   12683449
+  ]
+ },
+ "bus_PostAuto_AG_680": {
+  "id": "bus_PostAuto_AG_680",
+  "label": "680",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 680: Yverdon-les-Bains => Orbe",
+   "Bus 680: Orbe => Yverdon-les-Bains",
+   "Bus 680: Yverdon-les-Bains => Orbe, Gruvatiez",
+   "Bus 680: Orbe, Gruvatiez => Yverdon-les-Bains"
+  ],
+  "relationen": [
+   12683386,
+   12683447,
+   17991620,
+   17991621
+  ]
+ },
+ "bus_PostAuto_AG_683": {
+  "id": "bus_PostAuto_AG_683",
+  "label": "683",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 683: Bofflens, Laiterie => Vaulion",
+   "Bus 683: Vaulion => Croy-Romainmôtier => Orbe",
+   "Bus 683: Vaulion => Bofflens, Laiterie",
+   "Bus 683: Orbe => Croy-Romainmôtier => Vaulion",
+   "Bus 683: Orbe => Vaulion => Mont d'Orzeires",
+   "Bus 683: Mont d'Orzeires => Vaulion => Orbe"
+  ],
+  "relationen": [
+   12698993,
+   12699730,
+   12699731,
+   12699732,
+   17992420,
+   17992421
+  ]
+ },
+ "bus_MBC_Auto_736": {
+  "id": "bus_MBC_Auto_736",
+  "label": "736",
+  "color": "9390c0",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 736: Morges → Bussigny",
+   "Bus 736: Bussigny → Morges",
+   "Bus 736: Aclens → Bussigny",
+   "Bus 736: Bussigny → Aclens"
+  ],
+  "relationen": [
+   12888618,
+   12888644,
+   18041623,
+   18041624
+  ]
+ },
+ "ferry_CGN_3150": {
+  "id": "ferry_CGN_3150",
+  "label": "3150",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "CGN",
+  "network": "CGN",
+  "betreiber_osm": [
+   "CGN"
+  ],
+  "namen": [
+   "CGN 3150: Genève-Jardin-Anglais (lac) => Genève-Pâquis (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Yvoire (F) (lac) => Genève-Pâquis (lac) => Genève-Jardin-Anglais (lac)"
+  ],
+  "relationen": [
+   12941539,
+   12941540
+  ]
+ },
+ "bus_TPG_54": {
+  "id": "bus_TPG_54",
+  "label": "54",
+  "color": "89cbbe",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 54: Genève-Aéroport-Terminal → Versoix-Centre sportif",
+   "Bus 54: Versoix-Centre sportif → Genève-Aéroport-Terminal"
+  ],
+  "relationen": [
+   12980928,
+   12981220
+  ]
+ },
+ "bus_Alpbus_272": {
+  "id": "bus_Alpbus_272",
+  "label": "272",
+  "color": "009c98",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Alpbus",
+  "network": "Cars Région Haute-Savoie;Unireso",
+  "betreiber_osm": [
+   "Alpbus"
+  ],
+  "namen": [
+   "Bus 272 : Annecy → Cruseilles → Lancy-Pont-Rouge",
+   "Bus 272 : Lancy-Pont-Rouge → Cruseilles → Annecy",
+   "Bus 272 : Annecy → Genève-Aéroport (autoroute)",
+   "Bus 272 : Genève-Aéroport → Annecy (autoroute)"
+  ],
+  "relationen": [
+   13113289,
+   13898864,
+   13917597,
+   13969476
+  ]
+ },
+ "bus_TPF_Auto_553": {
+  "id": "bus_TPF_Auto_553",
+  "label": "553",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPF Auto",
+  "network": "Frimobil",
+  "betreiber_osm": [
+   "TPF Auto"
+  ],
+  "namen": [
+   "Bus 553: Cheyres, école => Estavayer-le-Lac, CO",
+   "Bus 553: Cheyres, école => Châbles FR, école",
+   "Bus 553: Cheyres, école => Estavayer-le-Lac, gare",
+   "Bus 553: Cheyres, école => Estavayer-le-Lac, gare 2",
+   "Bus 553: Estavayer-le-Lac, gare => Cheyres, école",
+   "Bus 553: Estavayer-le-Lac, CO => Cheyres, école"
+  ],
+  "relationen": [
+   13285651,
+   13285681,
+   13286068,
+   13286163,
+   13286361,
+   13286413
+  ]
+ },
+ "bus_TPG_86": {
+  "id": "bus_TPG_86",
+  "label": "86",
+  "color": "ff9baa",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 86: Annemasse-Gare Rotonde → Presinge-Village",
+   "Bus 86: Presinge-Village → Annemasse-Gare Rotonde"
+  ],
+  "relationen": [
+   13766601,
+   13766602
+  ]
+ },
+ "bus_TPN_818": {
+  "id": "bus_TPN_818",
+  "label": "818",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPN",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPN"
+  ],
+  "namen": [
+   "Bus 818: Gex → Nyon",
+   "Bus 818: Nyon → Gex",
+   "Bus 818: Divonne-les-Bains → Nyon",
+   "Bus 818: Nyon → Divonne-les-Bains"
+  ],
+  "relationen": [
+   14316851,
+   14316852,
+   18543661,
+   18543662
+  ]
+ },
+ "bus_TP2A_A": {
+  "id": "bus_TP2A_A",
+  "label": "A",
+  "color": "ff2f6e",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TP2A",
+  "network": "TAC",
+  "betreiber_osm": [
+   "TP2A"
+  ],
+  "namen": [
+   "Bus TAD A : Grande Pièce → Pas-de-l'Échelle Gare",
+   "Bus TAD A : Pas-de-l'Échelle Gare → Grande Pièce",
+   "Bus TAD A : Pas-de-l'Échelle Gare → Châtelaine",
+   "Bus TAD A : Châtelaine → Pas-de-l'Échelle Gare"
+  ],
+  "relationen": [
+   15001159,
+   15001160,
+   15001161,
+   15001162
+  ]
+ },
+ "bus_TL_58": {
+  "id": "bus_TL_58",
+  "label": "58",
+  "color": "00bbd1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 58: Renens-Gare nord => Cossonay-Penthalaz",
+   "Bus 58: Cossonay-Penthalaz => Renens-Gare nord"
+  ],
+  "relationen": [
+   16619022,
+   16619025
+  ]
+ },
+ "bus_TL_20": {
+  "id": "bus_TL_20",
+  "label": "20",
+  "color": "de761c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 20: Lausanne-Gare => Blécherette",
+   "Bus 20: Blécherette => Lausanne-Gare"
+  ],
+  "relationen": [
+   17955046,
+   17955047
+  ]
+ },
+ "bus_TL_44": {
+  "id": "bus_TL_44",
+  "label": "44",
+  "color": "f397b1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TL",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TL"
+  ],
+  "namen": [
+   "Bus 44: Epalinges, Croisettes => Epalinges, Ballègue",
+   "Bus 44: Epalinges, Ballègue => Epalinges, Croisettes"
+  ],
+  "relationen": [
+   17964870,
+   17964871
+  ]
+ },
+ "bus_AVJ_690": {
+  "id": "bus_AVJ_690",
+  "label": "690",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AVJ",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "AVJ"
+  ],
+  "namen": [
+   "Bus 690: Le Sentier-L'Orient → Le Pont",
+   "Bus 690: Le Pont → Le Sentier-L'Orient",
+   "Bus 690: Le Pont → Le Brassus",
+   "Bus 690: Le Brassus → Le Pont"
+  ],
+  "relationen": [
+   17965866,
+   17965867,
+   17965868,
+   17965869
+  ]
+ },
+ "bus_PostAuto_AG_842": {
+  "id": "bus_PostAuto_AG_842",
+  "label": "842",
+  "color": "19a83d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 842: Rolle → Dully → Luins → Rolle",
+   "Bus 842: Rolle → Luins → Dully → Rolle"
+  ],
+  "relationen": [
+   17969252,
+   19948844
+  ]
+ },
+ "bus_PostAuto_AG_723": {
+  "id": "bus_PostAuto_AG_723",
+  "label": "723",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 723: Gimel → Signal-de-Bougy → Allaman",
+   "Bus 723: Allaman → Signal-de-Bougy → Gimel"
+  ],
+  "relationen": [
+   17969256,
+   17969257
+  ]
+ },
+ "bus_PostAuto_AG_720": {
+  "id": "bus_PostAuto_AG_720",
+  "label": "720",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 720: Gimel → Allaman",
+   "Bus 720: Allaman → Gimel"
+  ],
+  "relationen": [
+   17969261,
+   17969262
+  ]
+ },
+ "bus_PostAuto_AG_765": {
+  "id": "bus_PostAuto_AG_765",
+  "label": "765",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 765: St-Loup → Eclépens",
+   "Bus 765: St-Loup → Orny → Eclépens",
+   "Bus 765: Eclépens → St-Loup",
+   "Bus 765: Eclépens → Orny → St-Loup"
+  ],
+  "relationen": [
+   17971764,
+   17971765,
+   17971766,
+   17971767
+  ]
+ },
+ "bus_TPN_891": {
+  "id": "bus_TPN_891",
+  "label": "891",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPN",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TPN"
+  ],
+  "namen": [
+   "Bus 891: Coppet → Chavannes-de-Bogis → Céligny → Coppet"
+  ],
+  "relationen": [
+   17976489
+  ]
+ },
+ "bus_PostAuto_AG_830": {
+  "id": "bus_PostAuto_AG_830",
+  "label": "830",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 830: St-George → Gland",
+   "Bus 830: Gland → St-George"
+  ],
+  "relationen": [
+   17979401,
+   17979402
+  ]
+ },
+ "bus_PostAuto_AG_832~46.42_6.27": {
+  "id": "bus_PostAuto_AG_832~46.42_6.27",
+  "label": "832",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 832: La Bichette → Lignière",
+   "Bus 832: Lignière → La Bichette"
+  ],
+  "relationen": [
+   17979649,
+   17979650
+  ]
+ },
+ "bus_TRAVYS_693": {
+  "id": "bus_TRAVYS_693",
+  "label": "693",
+  "color": "32ab3c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 693: Les Granges (Orbe) → Poste",
+   "Bus 693: Poste → Les Granges (Orbe)"
+  ],
+  "relationen": [
+   17983796,
+   17983797
+  ]
+ },
+ "bus_TRAVYS_692": {
+  "id": "bus_TRAVYS_692",
+  "label": "692",
+  "color": "3550a1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 692: Taborneires → Poste",
+   "Bus 692: Poste → Taborneires"
+  ],
+  "relationen": [
+   17983798,
+   17983799
+  ]
+ },
+ "bus_TRAVYS_691": {
+  "id": "bus_TRAVYS_691",
+  "label": "691",
+  "color": "e02125",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus 691: Plamont → Poste",
+   "Bus 691: Poste → Plamont"
+  ],
+  "relationen": [
+   17983800,
+   17983801
+  ]
+ },
+ "bus_PostAuto_AG_392~46.88_6.52": {
+  "id": "bus_PostAuto_AG_392~46.88_6.52",
+  "label": "392",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Onde Verte",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 392: La Côte-aux-Fées → Buttes",
+   "Bus 392: Buttes → La Côte-aux-Fées",
+   "Bus 392: Buttes → Ste-Croix",
+   "Bus 392: Ste-Croix → Buttes"
+  ],
+  "relationen": [
+   17995844,
+   17995845,
+   17995846,
+   17995847
+  ]
+ },
+ "bus_SBB_EV_EV21": {
+  "id": "bus_SBB_EV_EV21",
+  "label": "EV21",
+  "color": "ee7f1a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SBB-EV",
+  "network": null,
+  "betreiber_osm": [
+   "SBB-EV"
+  ],
+  "namen": [
+   "Bus EV21: Travers → Buttes",
+   "Bus EV21: Buttes → Travers"
+  ],
+  "relationen": [
+   18015048,
+   18015049
+  ]
+ },
+ "bus_PostAuto_AG_727~46.49_6.41": {
+  "id": "bus_PostAuto_AG_727~46.49_6.41",
+  "label": "727",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 727: Lavigny → Allaman → Yens",
+   "Bus 727: Yens → Allaman → Lavigny"
+  ],
+  "relationen": [
+   18475272,
+   18475273
+  ]
+ },
+ "bus_MBC_Auto_752": {
+  "id": "bus_MBC_Auto_752",
+  "label": "752",
+  "color": "d781b5",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MBC Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "MBC Auto"
+  ],
+  "namen": [
+   "Bus 752: Montricher, Fondation Michalski → Cossonay-Ville",
+   "Bus 752: Cossonay-Ville → Montricher, Fondation Michalski"
+  ],
+  "relationen": [
+   19361107,
+   19361108
+  ]
+ },
+ "bus_TPG_67": {
+  "id": "bus_TPG_67",
+  "label": "67",
+  "color": "f5b5d2",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [],
+  "relationen": [
+   19443266,
+   19443267
+  ]
+ },
+ "bus_PostAuto_AG_382~46.95_6.55": {
+  "id": "bus_PostAuto_AG_382~46.95_6.55",
+  "label": "382",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Onde Verte",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 382: Les Bayards → La Brévine",
+   "Bus 382: La Brévine → Les Bayards"
+  ],
+  "relationen": [
+   19895868,
+   19895869
+  ]
+ },
+ "bus_TRAVYS_B11": {
+  "id": "bus_TRAVYS_B11",
+  "label": "B11",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS"
+  ],
+  "namen": [
+   "Bus B11: Chavornay → Orbe",
+   "Bus B11: Orbe → Chavornay"
+  ],
+  "relationen": [
+   19981974,
+   19981975
+  ]
+ },
+ "bus_TPG_58": {
+  "id": "bus_TPG_58",
+  "label": "58",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 58: Grand-Saconnex, Palexpo => Grand-Saconnex, Tunnel Routier",
+   "Bus 58: Grand-Saconnex, Tunnel Routier => Grand-Saconnex, Palexpo"
+  ],
+  "relationen": [
+   20380312,
+   20380313
+  ]
+ },
+ "bus_TER_Auvergne_Rh_ne_Alpes_RE02": {
+  "id": "bus_TER_Auvergne_Rh_ne_Alpes_RE02",
+  "label": "RE02",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TER Auvergne-Rhône-Alpes",
+  "network": "TER Auvergne-Rhône-Alpes",
+  "betreiber_osm": [
+   "TER Auvergne-Rhône-Alpes"
+  ],
+  "namen": [
+   "RE02 : 34030 Annemasse -> Grenoble",
+   "RE02 : 34010 Évian -> Grenoble",
+   "RE02 : 34067 Grenoble -> Annemasse",
+   "RE02 : 34048 Grenoble -> Thonon",
+   "RE02 : 34085 Grenoble -> Évian"
+  ],
+  "relationen": [
+   20392564,
+   20392565,
+   20392566,
+   20392567,
+   20392568
+  ]
+ },
+ "bus_TRAVYS_Auto_B12": {
+  "id": "bus_TRAVYS_Auto_B12",
+  "label": "B12",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TRAVYS Auto",
+  "network": "Mobilis",
+  "betreiber_osm": [
+   "TRAVYS Auto"
+  ],
+  "namen": [
+   "Bus B12: Yverdon-les-Bains → Valeyres-sur-Montagny",
+   "Bus B12: Valeyres-sur-Montagny → Yverdon-les-Bains"
+  ],
+  "relationen": [
+   21077626,
+   21077627
+  ]
+ },
+ "bus_TPG_29": {
+  "id": "bus_TPG_29",
+  "label": "29",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TPG",
+  "network": "Unireso",
+  "betreiber_osm": [
+   "TPG"
+  ],
+  "namen": [
+   "Bus 29: Versoix -> Collonge-Bellerive"
+  ],
+  "relationen": [
+   21364580,
+   21366586
+  ]
+ },
+ "tram_ohne_Betreiber_5": {
+  "id": "tram_ohne_Betreiber_5",
+  "label": "5",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [],
+  "relationen": [
+   23109399,
+   23109400
+  ]
+ }
+}

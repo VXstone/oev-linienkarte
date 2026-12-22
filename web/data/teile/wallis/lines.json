@@ -1,0 +1,3471 @@
+{
+ "bus_E_Bus_Zermatt_571": {
+  "id": "bus_E_Bus_Zermatt_571",
+  "label": "571",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "E-Bus Zermatt",
+  "network": "E-Bus Zermatt",
+  "betreiber_osm": [
+   "E-Bus Zermatt"
+  ],
+  "namen": [
+   "Grüne Linie (Skibus)"
+  ],
+  "relationen": [
+   549060,
+   20823805
+  ]
+ },
+ "bus_PostAuto_AG_633~46.18_8.13": {
+  "id": "bus_PostAuto_AG_633~46.18_8.13",
+  "label": "633",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 633: Gondo, Kirche => Zwischbergen, Bord",
+   "Bus 633: Zwischbergen, Bord => Gondo, Kirche"
+  ],
+  "relationen": [
+   1066779,
+   11547604
+  ]
+ },
+ "bus_PostAuto_AG_551~46.19_7.82": {
+  "id": "bus_PostAuto_AG_551~46.19_7.82",
+  "label": "551",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 551: St. Niklaus VS => Grächen",
+   "Bus 551: Grächen => St. Niklaus VS"
+  ],
+  "relationen": [
+   1149525,
+   1149590
+  ]
+ },
+ "bus_TMR_252": {
+  "id": "bus_TMR_252",
+  "label": "252",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 252: Le Châble VS, gare => Bruson, Valbord",
+   "Bus 252: Bruson, Valbord => Le Châble VS, gare"
+  ],
+  "relationen": [
+   1325788,
+   14639830
+  ]
+ },
+ "bus_TMR_251": {
+  "id": "bus_TMR_251",
+  "label": "251",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 251: Le Châble VS, gare => Verbier, station poste",
+   "Bus 251: Verbier, station poste => Le Châble VS, gare"
+  ],
+  "relationen": [
+   1325789,
+   14639827
+  ]
+ },
+ "bus_TMR_242": {
+  "id": "bus_TMR_242",
+  "label": "242",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 242: Sembrancher, gare => Levron",
+   "Bus 242: Levron => Sembrancher, gare"
+  ],
+  "relationen": [
+   1525744,
+   14639826
+  ]
+ },
+ "bus_TMR_272": {
+  "id": "bus_TMR_272",
+  "label": "272",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 272: Orsières, gare => Ferret",
+   "Bus 272: Ferret => Orsières, gare"
+  ],
+  "relationen": [
+   1528749,
+   14646151
+  ]
+ },
+ "bus_TMR_253": {
+  "id": "bus_TMR_253",
+  "label": "253",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 253: Le Châble VS, gare => Versegères => Lourtier => Mauvoisin",
+   "Bus 253: Mauvoisin => Lourtier => Versegères => Le Châble VS, gare"
+  ],
+  "relationen": [
+   1555815,
+   14639831
+  ]
+ },
+ "bus_TMR_241": {
+  "id": "bus_TMR_241",
+  "label": "241",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 241: Sembrancher, gare => Vens, Centre",
+   "Bus 241: Vens, Centre => Sembrancher, gare"
+  ],
+  "relationen": [
+   1561341,
+   14639824
+  ]
+ },
+ "bus_PostAuto_AG_215": {
+  "id": "bus_PostAuto_AG_215",
+  "label": "215",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 215: Martigny, gare => Col-des-Planches",
+   "Bus 215: Martigny, gare => Chemin, sommet village",
+   "Bus 215: Chemin, sommet village => Martigny, gare",
+   "Bus 215: Col-des-Planches => Martigny, gare"
+  ],
+  "relationen": [
+   1561355,
+   14646153,
+   14646154,
+   14646155
+  ]
+ },
+ "bus_PostAuto_AG_651": {
+  "id": "bus_PostAuto_AG_651",
+  "label": "651",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 651: Fiesch, Bahnhof => Fieschertal, Dorfplatz",
+   "Bus 651: Fieschertal, Dorfplatz => Fiesch, Bahnhof"
+  ],
+  "relationen": [
+   1585988,
+   11623351
+  ]
+ },
+ "bus_PAG_CarPostal_451": {
+  "id": "bus_PAG_CarPostal_451",
+  "label": "451",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG CarPostal",
+  "network": null,
+  "betreiber_osm": [
+   "PAG CarPostal"
+  ],
+  "namen": [
+   "Bus 451: Sierre->Vissoie",
+   "Bus 451: Vissoie->Sierre"
+  ],
+  "relationen": [
+   1996317,
+   18975931
+  ]
+ },
+ "bus_PostAuto_AG_453~46.17_7.61": {
+  "id": "bus_PostAuto_AG_453~46.17_7.61",
+  "label": "453",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 453: Vissoie->Zinal",
+   "Bus 453: Zinal->Vissoie"
+  ],
+  "relationen": [
+   1996467,
+   18975448
+  ]
+ },
+ "bus_TMR_1": {
+  "id": "bus_TMR_1",
+  "label": "1",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "TVB",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Ligne Rouge"
+  ],
+  "relationen": [
+   2165537
+  ]
+ },
+ "bus_PostAuto_AG_624": {
+  "id": "bus_PostAuto_AG_624",
+  "label": "624",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 624: Brig, Bahnhof => Blatten b. Naters, Luftseilbahn",
+   "Bus 624: Blatten b. Naters, Luftseilbahn => Brig, Bahnhof"
+  ],
+  "relationen": [
+   2361546,
+   2361610
+  ]
+ },
+ "bus_PostAuto_AG_623": {
+  "id": "bus_PostAuto_AG_623",
+  "label": "623",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 623: Brig, Bahnhof => Mund, Dorf",
+   "Bus 623: Mund, Dorf => Brig, Bahnhof"
+  ],
+  "relationen": [
+   2379898,
+   2379942
+  ]
+ },
+ "bus_SMC_431": {
+  "id": "bus_SMC_431",
+  "label": "431",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SMC",
+  "network": null,
+  "betreiber_osm": [
+   "SMC"
+  ],
+  "namen": [
+   "Bus 431: Crans-Forest -> Aminona",
+   "Bus 431: Aminona -> Crans Forest"
+  ],
+  "relationen": [
+   2652909,
+   20784967
+  ]
+ },
+ "bus_SMC_432": {
+  "id": "bus_SMC_432",
+  "label": "432",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SMC",
+  "network": null,
+  "betreiber_osm": [
+   "SMC"
+  ],
+  "namen": [
+   "Bus 432: Crans-sur-Sierre, Les Ehripis => Montana, Vermala Cervin",
+   "Bus 432: Montana, Vermala Cervin => Crans-sur-Sierre, Les Ehripis"
+  ],
+  "relationen": [
+   2669588,
+   20736351
+  ]
+ },
+ "bus_SMC_434": {
+  "id": "bus_SMC_434",
+  "label": "434",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SMC",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "SMC"
+  ],
+  "namen": [
+   "Bus 434: Montana, Ycoor => Crans-sur-Sierre, Plans Mayens",
+   "Bus 434: Crans-sur-Sierre, Plans Mayens => Montana, Ycoor"
+  ],
+  "relationen": [
+   2681625,
+   20736458
+  ]
+ },
+ "bus_SMC_421": {
+  "id": "bus_SMC_421",
+  "label": "421",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SMC",
+  "network": "SMC",
+  "betreiber_osm": [
+   "SMC"
+  ],
+  "namen": [
+   "Bus 421: Sierre -> Chermignon -> Crans-Montana -> Aminona",
+   "Bus 421: Amiona -> Crans-Montana -> Chermignon -> Sierre"
+  ],
+  "relationen": [
+   2696214,
+   20796553
+  ]
+ },
+ "bus_E_Bus_Zermatt_572": {
+  "id": "bus_E_Bus_Zermatt_572",
+  "label": "572",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "E-Bus Zermatt",
+  "network": "E-Bus Zermatt",
+  "betreiber_osm": [
+   "E-Bus Zermatt"
+  ],
+  "namen": [
+   "Rote Linie (Winkelmatten)"
+  ],
+  "relationen": [
+   2703237,
+   20823807
+  ]
+ },
+ "bus_Leukerbad_Busbetriebe_471": {
+  "id": "bus_Leukerbad_Busbetriebe_471",
+  "label": "471",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Leukerbad Busbetriebe",
+  "network": "LLB",
+  "betreiber_osm": [
+   "Leukerbad Busbetriebe"
+  ],
+  "namen": [
+   "Bus 471 Leuk -> Leukerbad"
+  ],
+  "relationen": [
+   2790089
+  ]
+ },
+ "bus_PostAuto_AG_383~46.08_7.53": {
+  "id": "bus_PostAuto_AG_383~46.08_7.53",
+  "label": "383",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 383: Les Haudères -> La Forclaz -> Ferpècle",
+   "Bus 383: Ferpècle -> La Forclaz -> Les Haudères"
+  ],
+  "relationen": [
+   3288039,
+   20730574
+  ]
+ },
+ "bus_PostAuto_AG_452~46.18_7.58": {
+  "id": "bus_PostAuto_AG_452~46.18_7.58",
+  "label": "452",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 452: Vissoie->Grimentz->Moiry",
+   "Bus 452: Moiry->Grimentz->Vissoie"
+  ],
+  "relationen": [
+   3293113,
+   18975349
+  ]
+ },
+ "bus_TMR_211": {
+  "id": "bus_TMR_211",
+  "label": "211",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 211: Martigny, gare => Aosta, Autostazione",
+   "Bus 211: Aosta, Autostazione => Martigny, gare"
+  ],
+  "relationen": [
+   3361513,
+   14639820
+  ]
+ },
+ "bus_Bus_navettes_1": {
+  "id": "bus_Bus_navettes_1",
+  "label": "1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bus navettes",
+  "network": "Bus navettes",
+  "betreiber_osm": [
+   "Bus navettes"
+  ],
+  "namen": [
+   "NAV 1: Chaédo - Télécabine",
+   "NAV 1: Télécabine - Chaédo"
+  ],
+  "relationen": [
+   3609683,
+   18901000
+  ]
+ },
+ "bus_Bus_navettes_6": {
+  "id": "bus_Bus_navettes_6",
+  "label": "6",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bus navettes",
+  "network": "Bus navettes",
+  "betreiber_osm": [
+   "Bus navettes"
+  ],
+  "namen": [
+   "NAV 6: Télécabine - Siviez",
+   "NAV 6: Siviez - Télécabine"
+  ],
+  "relationen": [
+   3613237,
+   18899249
+  ]
+ },
+ "bus_Bus_navettes_2": {
+  "id": "bus_Bus_navettes_2",
+  "label": "2",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bus navettes",
+  "network": "Bus navettes",
+  "betreiber_osm": [
+   "Bus navettes"
+  ],
+  "namen": [
+   "NAV 2: Péroua - Tsamandon"
+  ],
+  "relationen": [
+   3613275
+  ]
+ },
+ "bus_Bus_navettes_5": {
+  "id": "bus_Bus_navettes_5",
+  "label": "5",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bus navettes",
+  "network": "Bus navettes",
+  "betreiber_osm": [
+   "Bus navettes"
+  ],
+  "namen": [
+   "NAV 5: Nendaz Tourisme - Pracondou",
+   "NAV 5: Pracondou - Nendaz Tourisme"
+  ],
+  "relationen": [
+   3613277,
+   18900999
+  ]
+ },
+ "bus_Bus_navettes_3": {
+  "id": "bus_Bus_navettes_3",
+  "label": "3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Bus navettes",
+  "network": "Bus navettes",
+  "betreiber_osm": [
+   "Bus navettes"
+  ],
+  "namen": [
+   "NAV 3: Bernoud - Antenne"
+  ],
+  "relationen": [
+   3613309
+  ]
+ },
+ "bus_PostAuto_AG_362": {
+  "id": "bus_PostAuto_AG_362",
+  "label": "362",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 362: Sion -> Saclentz -> Haute-Nendaz, télécabine -> Siviez",
+   "Bus 362: Siviez -> Haute-Nendaz, télécabine ->Saclentz -> Sion"
+  ],
+  "relationen": [
+   3615263,
+   20733578
+  ]
+ },
+ "bus_PAG_BCS_11": {
+  "id": "bus_PAG_BCS_11",
+  "label": "11",
+  "color": "ffc0cb",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAG/BCS",
+  "network": "Bus Sédunois",
+  "betreiber_osm": [
+   "PAG/BCS"
+  ],
+  "namen": [
+   "Bus 11: Sion, Garenne => Sion, Gare Bus Sédunois => Sion, SUVA"
+  ],
+  "relationen": [
+   4296847
+  ]
+ },
+ "bus_PostAuto_AG_361~46.20_7.31": {
+  "id": "bus_PostAuto_AG_361~46.20_7.31",
+  "label": "361",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 361: Sion - Aproz - Basse-Nendaz",
+   "Bus 361: Basse-Nendaz -> Sion"
+  ],
+  "relationen": [
+   4297209,
+   15054970
+  ]
+ },
+ "bus_PostAuto_AG_364": {
+  "id": "bus_PostAuto_AG_364",
+  "label": "364",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 364: Sion -> Veysonnaz",
+   "Bus 364: Veysonnaz -> Sion"
+  ],
+  "relationen": [
+   4297947,
+   20734278
+  ]
+ },
+ "bus_BCS_12": {
+  "id": "bus_BCS_12",
+  "label": "12",
+  "color": "0080ff",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BCS",
+  "network": "Bus Sédunois",
+  "betreiber_osm": [
+   "BCS"
+  ],
+  "namen": [
+   "Bus 12: Sion, gare sud => Aproz, village",
+   "Bus 12: Aproz, village => Sion, gare sud"
+  ],
+  "relationen": [
+   4307906,
+   14091919
+  ]
+ },
+ "bus_BCS_14": {
+  "id": "bus_BCS_14",
+  "label": "14",
+  "color": "008000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BCS",
+  "network": "Bus Sédunois",
+  "betreiber_osm": [
+   "BCS"
+  ],
+  "namen": [
+   "Bus 14: Bramois, Pont de Bramois => Sion, Gare Bus Sédunois => Sion, Centre Funéraire",
+   "Bus 14: Sion, Centre Funéraire => Sion, Gare Bus Sédunois => Bramois, Pont de Bramois"
+  ],
+  "relationen": [
+   4308000,
+   14094816
+  ]
+ },
+ "bus_PostAuto_AG_341~46.24_7.35": {
+  "id": "bus_PostAuto_AG_341~46.24_7.35",
+  "label": "341",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 341: Sion -> Savièse -> Drône -> Sion"
+  ],
+  "relationen": [
+   4308817
+  ]
+ },
+ "bus_PostAuto_AG_363": {
+  "id": "bus_PostAuto_AG_363",
+  "label": "363",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 363: Sion -> Veysonnaz",
+   "Bus 363: Sion -> Les Agettes -> Veysonnaz",
+   "Bus 363: Veysonnaz -> Sion",
+   "Bus 363: Veysonnaz -> Les Agettes -> Sion"
+  ],
+  "relationen": [
+   4368577,
+   4374655,
+   20734424,
+   20734724
+  ]
+ },
+ "bus_PostAuto_AG_331": {
+  "id": "bus_PostAuto_AG_331",
+  "label": "331",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 331: Sion -> Erde -> Daillon",
+   "Bus 331: Aven -> Erde",
+   "Bus 331: Erde -> Aven",
+   "Bus 331: Daillon -> Erde",
+   "Bus 331: Erde -> Daillon",
+   "Bus 331: Aven -> Erde -> Sion",
+   "Bus 331: Sion -> Erde -> Aven",
+   "Bus 311: Daillon -> Erde -> Sion"
+  ],
+  "relationen": [
+   4456332,
+   20826938,
+   20826939,
+   20826940,
+   20826941,
+   20826942,
+   20826943,
+   20826944
+  ]
+ },
+ "bus_PostAuto_AG_343~46.26_7.35": {
+  "id": "bus_PostAuto_AG_343~46.26_7.35",
+  "label": "343",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 343: Savièse centre -> Mayens-de la-Zour",
+   "Bus 343: Mayens-de la-Zour -> Savièse centre"
+  ],
+  "relationen": [
+   4456425,
+   20810672
+  ]
+ },
+ "bus_PostAuto_AG_342": {
+  "id": "bus_PostAuto_AG_342",
+  "label": "342",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 342: Sion -> Anzère",
+   "Bus 342: Anzère -> Sion"
+  ],
+  "relationen": [
+   4460479,
+   20810609
+  ]
+ },
+ "bus_PostAuto_AG_428~46.27_7.45": {
+  "id": "bus_PostAuto_AG_428~46.27_7.45",
+  "label": "428",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "Postauto"
+  ],
+  "namen": [],
+  "relationen": [
+   4461274,
+   20826927
+  ]
+ },
+ "bus_PostAuto_AG_392": {
+  "id": "bus_PostAuto_AG_392",
+  "label": "392",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 392: Riddes, gare -> La Tzoumaz (direct)",
+   "Bus 392: Ridez, gare -> Isérable -> La Tzoumaz",
+   "Bus 392: La Tzoumaz -> Riddes, gare (direct)",
+   "Bus 392: Maison Forêt -> Télécabine",
+   "Bus 392: Télécabine -> Maison Forêt",
+   "Bus 392: La Tzoumaz -> Isérable -> Ridez, gare"
+  ],
+  "relationen": [
+   4461527,
+   18897523,
+   18897524,
+   18897525,
+   18897526,
+   18897527
+  ]
+ },
+ "bus_PostAuto_AG_386": {
+  "id": "bus_PostAuto_AG_386",
+  "label": "386",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 386: St. Martin poste -> Praz-Jean Stand Mourti",
+   "Bus 386: St-Martin VS, centre => Fontany",
+   "Bus 386: St-Martin VS, centre => Sion, poste/gare",
+   "Bus 386: Eison, La Crettaz => Sion, poste/gare",
+   "Bus 386: Sion, poste/gare => Eison, La Crettaz",
+   "Bus 386: St. Martin poste -> Praz-Jean village",
+   "Bus 386: Praz-Jean Stand Mourti -> St. Martin poste",
+   "Bus 386: Praz-Jean village -> St. Martin poste"
+  ],
+  "relationen": [
+   4461978,
+   14135461,
+   14135462,
+   14135463,
+   14135464,
+   20731079,
+   20731080,
+   20731081
+  ]
+ },
+ "bus_BUM_201": {
+  "id": "bus_BUM_201",
+  "label": "201",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BUM",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "BUM"
+  ],
+  "namen": [
+   "Bus 201: Martigny-Croix, Croisée => Martigny, Le Guercet",
+   "Bus 201: Martigny, Gare => Martigny-Croix, Croisée",
+   "Bus 201: Martigny-Croix, Croisée => Martigny, Gare",
+   "Bus 201: Martigny, Le Guercet => Martigny-Croix, Croisée"
+  ],
+  "relationen": [
+   4462061,
+   4653649,
+   11669184,
+   13894080
+  ]
+ },
+ "bus_ohne_Betreiber_NAV_TL": {
+  "id": "bus_ohne_Betreiber_NAV_TL",
+  "label": "NAV-TL",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [
+   "NAV: Télécabine - Les Liches",
+   "NAV: Télécabine - Lavioz"
+  ],
+  "relationen": [
+   4624662,
+   18887305
+  ]
+ },
+ "bus_ohne_Betreiber_NAV_LMT": {
+  "id": "bus_ohne_Betreiber_NAV_LMT",
+  "label": "NAV-LMT",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [
+   "NAV: Le Mont - Télécabine"
+  ],
+  "relationen": [
+   4629648
+  ]
+ },
+ "bus_ohne_Betreiber_NAV_TT": {
+  "id": "bus_ohne_Betreiber_NAV_TT",
+  "label": "NAV-TT",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [
+   "NAV: Téléphérique - Télécabine",
+   "NAV: Télécabine - Téléphérique"
+  ],
+  "relationen": [
+   4629667,
+   18886347
+  ]
+ },
+ "bus_PostAuto_AG_214~46.09_7.05": {
+  "id": "bus_PostAuto_AG_214~46.09_7.05",
+  "label": "214",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 214: Martigny, gare => Ravoire, Le Feylet",
+   "Bus 214: Ravoire, Le Feylet => Martigny, gare"
+  ],
+  "relationen": [
+   4648275,
+   14639821
+  ]
+ },
+ "bus_PostAuto_AG_220~46.14_7.05": {
+  "id": "bus_PostAuto_AG_220~46.14_7.05",
+  "label": "220",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 220: Martigny, gare => Evionnaz, grande salle",
+   "Bus 220: Evionnaz, grande salle => Martigny, gare"
+  ],
+  "relationen": [
+   4648498,
+   14646157
+  ]
+ },
+ "bus_PostAuto_AG_213": {
+  "id": "bus_PostAuto_AG_213",
+  "label": "213",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 213: Le Châtelard VS, Frontière => Trient => Martigny, gare",
+   "Bus 213: Martigny, gare => Trient => Le Châtelard VS, Frontière",
+   "Bus 213: Martigny, gare => Trient, Betty",
+   "Bus 213: Trient, Betty => Martigny, gare"
+  ],
+  "relationen": [
+   5479281,
+   5479282,
+   5479283,
+   5479284
+  ]
+ },
+ "bus_SMC_422": {
+  "id": "bus_SMC_422",
+  "label": "422",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SMC",
+  "network": "SMC",
+  "betreiber_osm": [
+   "SMC"
+  ],
+  "namen": [
+   "Bus 422: Sierre -> Mollens -> Crans-Montana",
+   "Bus 422: Crans-Montana -> Mollens -> Sierre"
+  ],
+  "relationen": [
+   5823981,
+   20785406
+  ]
+ },
+ "bus_PostAuto_AG_455": {
+  "id": "bus_PostAuto_AG_455",
+  "label": "455",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 455: Moiry->Grimentz->Zinal",
+   "Bus 455: Zinal->Grimentz->Moiry"
+  ],
+  "relationen": [
+   5824378,
+   18973828
+  ]
+ },
+ "bus_LLB_476": {
+  "id": "bus_LLB_476",
+  "label": "476",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "LLB",
+  "network": "LLB",
+  "betreiber_osm": [
+   "LLB"
+  ],
+  "namen": [
+   "BUS 476 Leukerbad->Albinen",
+   "BUS 476 Albinen -> Leukerbad"
+  ],
+  "relationen": [
+   5978279,
+   18869593
+  ]
+ },
+ "bus_SMC_435": {
+  "id": "bus_SMC_435",
+  "label": "435",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SMC",
+  "network": null,
+  "betreiber_osm": [
+   "SMC"
+  ],
+  "namen": [],
+  "relationen": [
+   6798621
+  ]
+ },
+ "bus_SMC_433": {
+  "id": "bus_SMC_433",
+  "label": "433",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SMC",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "SMC"
+  ],
+  "namen": [
+   "Bus 433: Crans-sur-Sierre, Les Ehripis => Montana, Centre Valaisan",
+   "Bus 433: Montana, Centre Valaisan => Crans-sur-Sierre, Les Ehripis"
+  ],
+  "relationen": [
+   6799161,
+   20736427
+  ]
+ },
+ "bus_PostAuto_AG_591": {
+  "id": "bus_PostAuto_AG_591",
+  "label": "591",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 591: Gampel-Steg, Bahnhof => Wiler (Lötschen)",
+   "Bus 591: Wiler (Lötschen) => Gampel-Steg, Bahnhof"
+  ],
+  "relationen": [
+   7011153,
+   7011219
+  ]
+ },
+ "bus_OSF_2": {
+  "id": "bus_OSF_2",
+  "label": "2",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "OSF",
+  "network": null,
+  "betreiber_osm": [
+   "OSF"
+  ],
+  "namen": [
+   "Ortsbus Saas-Fee Linie 2 - Gletscherbrücke - Alfa",
+   "Ortsbus Saas-Fee Linie 2 - Alfa - Gletscherbrücke"
+  ],
+  "relationen": [
+   8064874,
+   8064914
+  ]
+ },
+ "bus_OSF_4": {
+  "id": "bus_OSF_4",
+  "label": "4",
+  "color": "0000ff",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "OSF",
+  "network": null,
+  "betreiber_osm": [
+   "OSF"
+  ],
+  "namen": [
+   "Ortsbus Saas-Fee Linie 4 - All-In - Gletscherbrücke",
+   "Ortsbus Saas-Fee Linie 4 - Gletscherbrücke - Alphitta"
+  ],
+  "relationen": [
+   8065012,
+   8065853
+  ]
+ },
+ "bus_OSF_3": {
+  "id": "bus_OSF_3",
+  "label": "3",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "OSF",
+  "network": null,
+  "betreiber_osm": [
+   "OSF"
+  ],
+  "namen": [
+   "Ortsbus Saas-Fee Linie 3 - Gletscherbrücke - Alphitta"
+  ],
+  "relationen": [
+   8065013
+  ]
+ },
+ "bus_OSF_1": {
+  "id": "bus_OSF_1",
+  "label": "1",
+  "color": "008000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "OSF",
+  "network": null,
+  "betreiber_osm": [
+   "OSF"
+  ],
+  "namen": [
+   "Ortsbus Saas-Fee Linie 1 - Royal - Gletscherbrücke",
+   "Ortsbus Saas-Fee Linie 1 - Gletscherbrücke - Royal"
+  ],
+  "relationen": [
+   8065705,
+   8065706
+  ]
+ },
+ "bus_OSF_5": {
+  "id": "bus_OSF_5",
+  "label": "5",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "OSF",
+  "network": null,
+  "betreiber_osm": [
+   "OSF"
+  ],
+  "namen": [
+   "Ortsbus Saas-Fee Linie 5 - AlpinExpress - Kantonsstrasse",
+   "Ortsbus Saas-Fee Linie 5 - Kantonsstrasse - AlpinExpress"
+  ],
+  "relationen": [
+   8065807,
+   8065808
+  ]
+ },
+ "bus_PostAuto_AG_332~46.26_7.25": {
+  "id": "bus_PostAuto_AG_332~46.26_7.25",
+  "label": "332",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 332: Aven village -> Godey -> Derborence",
+   "Bus 332: Derborence -> Godey -> Aven village"
+  ],
+  "relationen": [
+   9675839,
+   20798502
+  ]
+ },
+ "bus_PostAuto_AG_344~46.30_7.32": {
+  "id": "bus_PostAuto_AG_344~46.30_7.32",
+  "label": "344",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 344: St. Germain, centre -> Sanetsch, barrage",
+   "Bus 344: Sanetsch, barrage -> Savièse, St-Germain centre"
+  ],
+  "relationen": [
+   9677261,
+   20798383
+  ]
+ },
+ "bus_PostAuto_AG_312": {
+  "id": "bus_PostAuto_AG_312",
+  "label": "312",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 312: Riddez - Leytron - Ovronnaz (sans télésiège)",
+   "Bus 312: Riddez - Leytron - Ovronnaz",
+   "Bus 312: Ovronnaz - Leytron - Riddez (sans télésiège)",
+   "Bus 312: Ovronnaz - Leytron - Riddez"
+  ],
+  "relationen": [
+   9684533,
+   18898999,
+   18899000,
+   18899001
+  ]
+ },
+ "bus_PostAuto_AG_314": {
+  "id": "bus_PostAuto_AG_314",
+  "label": "314",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 314: Chamoson-St-Pierre-de-C.,gare - Ovronnaz, Centre therm. Melley",
+   "Bus 314: Centre therm. Melley - Chamoson-St-Pierre-de-C.,gare"
+  ],
+  "relationen": [
+   9684556,
+   18899171
+  ]
+ },
+ "bus_BCS_13": {
+  "id": "bus_BCS_13",
+  "label": "13",
+  "color": "808040",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BCS",
+  "network": "Bus Sédunois",
+  "betreiber_osm": [
+   "BCS"
+  ],
+  "namen": [
+   "Bus 13: Sion, Gare Bus Sédunois => Sion, Gravelone",
+   "Bus 13: Sion, EMS Gravelone => Sion, Gare Bus Sédunois"
+  ],
+  "relationen": [
+   9752325,
+   14093394
+  ]
+ },
+ "bus_PostAuto_AG_1~46.33_8.00": {
+  "id": "bus_PostAuto_AG_1~46.33_8.00",
+  "label": "1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "SwissPass",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 1: Brig, Bahnhof => Bitsch",
+   "Bus 1: Bitsch => Brig, Bahnhof"
+  ],
+  "relationen": [
+   9771004,
+   11611902
+  ]
+ },
+ "bus_PostAuto_AG_3~46.32_7.99": {
+  "id": "bus_PostAuto_AG_3~46.32_7.99",
+  "label": "3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "SwissPass",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 3: Brig, Bahnhof => Brig, Biela",
+   "Bus 3: Brig, Biela => Brig, Bahnhof"
+  ],
+  "relationen": [
+   9771005,
+   11611960
+  ]
+ },
+ "bus_PostAuto_AG_2~46.31_7.98": {
+  "id": "bus_PostAuto_AG_2~46.31_7.98",
+  "label": "2",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "SwissPass",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 2: Brig, Bahnhof => Glis, Holzji",
+   "Bus 2: Glis, Holzji => Brig, Bahnhof"
+  ],
+  "relationen": [
+   9771006,
+   11612004
+  ]
+ },
+ "bus_PostAuto_AG_4": {
+  "id": "bus_PostAuto_AG_4",
+  "label": "4",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "SwissPass",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 4: Brig, Bahnhof => Glis, Holowistutz",
+   "Bus 4: Glis, Holowistutz => Brig, Bahnhof"
+  ],
+  "relationen": [
+   9771007,
+   11611795
+  ]
+ },
+ "bus_PostAuto_AG_621": {
+  "id": "bus_PostAuto_AG_621",
+  "label": "621",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 621: Brig, Bahnhof => Visp, Bahnhof Süd",
+   "Bus 621: Visp, Bahnhof Süd => Brig, Bahnhof"
+  ],
+  "relationen": [
+   9771009,
+   9773169
+  ]
+ },
+ "bus_PostAuto_AG_631~46.25_8.05": {
+  "id": "bus_PostAuto_AG_631~46.25_8.05",
+  "label": "631",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 631: Brig, Bahnhof => Domodossola, Stazione",
+   "Bus 631: Domodossola, Stazione => Brig, Bahnhof"
+  ],
+  "relationen": [
+   9771010,
+   9771011
+  ]
+ },
+ "bus_PostAuto_AG_632~46.31_8.00": {
+  "id": "bus_PostAuto_AG_632~46.31_8.00",
+  "label": "632",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 632: Brig, Bahnhof => Ried-Brig, Talstation LRR"
+  ],
+  "relationen": [
+   9771012,
+   11612061
+  ]
+ },
+ "bus_PostAuto_AG_522~46.31_7.86": {
+  "id": "bus_PostAuto_AG_522~46.31_7.86",
+  "label": "522",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 522: Visp, Spital => Ausserberg, Dorf",
+   "Bus 522: Baltschieder, Hofmatte => Visp, Bahnhof Süd",
+   "Bus 522: Ausserberg, Dorf => Visp, Spital",
+   "Bus 522: Visp, Bahnhof Süd => Baltschieder, Hofmatte"
+  ],
+  "relationen": [
+   9771223,
+   9771227,
+   9773171,
+   9773178
+  ]
+ },
+ "bus_PostAuto_AG_523": {
+  "id": "bus_PostAuto_AG_523",
+  "label": "523",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 523: Visp, Bahnhof Süd => Eggerberg, Finnen",
+   "Bus 523: Eggerberg, Finnen => Visp, Spital",
+   "Bus 523: Visp, Bahnhof Süd => Eggerberg, Eggen",
+   "Bus 523: Eggerberg, Finnen => Visp, Bahnhof Süd",
+   "Bus 523: Eggerberg, Eggen => Visp, Bahnhof Süd",
+   "Bus 523: Visp, Spital => Eggerberg, Finnen"
+  ],
+  "relationen": [
+   9771224,
+   9771225,
+   9773177,
+   11628361,
+   11628377,
+   11645382
+  ]
+ },
+ "bus_PostAuto_AG_511": {
+  "id": "bus_PostAuto_AG_511",
+  "label": "511",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 511: Brig, Bahnhof => Saas-Fee, Busterminal",
+   "Bus 511: Saas-Fee, Busterminal => Brig, Bahnhof"
+  ],
+  "relationen": [
+   9773167,
+   10764618,
+   11578765,
+   11578766
+  ]
+ },
+ "bus_PostAuto_AG_524~46.27_7.89": {
+  "id": "bus_PostAuto_AG_524~46.27_7.89",
+  "label": "524",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 524: Visp, Bahnhof Süd => Visperterminen, Busterminal",
+   "Bus 524: Visperterminen, Busterminal => Visp, Bahnhof Süd"
+  ],
+  "relationen": [
+   9773170,
+   11627828
+  ]
+ },
+ "bus_PostAuto_AG_528": {
+  "id": "bus_PostAuto_AG_528",
+  "label": "528",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 528: Visp, Bahnhof Süd => Moosalp",
+   "Bus 528: Visp, Bahnhof Süd => Bürchen, Station",
+   "Bus 528: Moosalp => Visp, Bahnhof Süd",
+   "Bus 528: Bürchen, Station => Visp, Bahnhof Süd"
+  ],
+  "relationen": [
+   9773173,
+   9773174,
+   11627724,
+   11627749
+  ]
+ },
+ "bus_PostAuto_AG_527": {
+  "id": "bus_PostAuto_AG_527",
+  "label": "527",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 527: Visp, Bahnhof Süd => Bürchen, Egga",
+   "Bus 527: Visp, Bahnhof Süd => Zeneggen, Gstei",
+   "Bus 527: Bürchen, Egga => Visp, Bahnhof Süd",
+   "Bus 527: Zeneggen, Gstei => Visp, Bahnhof Süd"
+  ],
+  "relationen": [
+   9773175,
+   9773176,
+   11645278,
+   11645316
+  ]
+ },
+ "bus_PostAuto_AG_552": {
+  "id": "bus_PostAuto_AG_552",
+  "label": "552",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 552: Visp, Lonzawerke => Stalden-Saas, Bahnhof",
+   "Bus 552: Visp, Bahnhof Süd => Grächen, Post",
+   "Bus 552: Stalden-Saas, Bahnhof => Visp, Lonzawerke",
+   "Bus 552: Grächen => Visp, Bahnhof Süd"
+  ],
+  "relationen": [
+   9773430,
+   9773433,
+   11670467,
+   11670546
+  ]
+ },
+ "bus_PostAuto_AG_513~46.08_7.95": {
+  "id": "bus_PostAuto_AG_513~46.08_7.95",
+  "label": "513",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 513: Saas-Grund, Parkplatz Bergbahn => Mattmark",
+   "Bus 513: Mattmark => Saas-Grund, Parkplatz Bergbahn"
+  ],
+  "relationen": [
+   10765294,
+   10765398
+  ]
+ },
+ "bus_PostAuto_AG_652": {
+  "id": "bus_PostAuto_AG_652",
+  "label": "652",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 652: Fiesch, Bahnhof => Binn, Dorf",
+   "Bus 652: Binn, Dorf => Fiesch, Bahnhof"
+  ],
+  "relationen": [
+   11623380,
+   11623398
+  ]
+ },
+ "bus_PostAuto_AG_518": {
+  "id": "bus_PostAuto_AG_518",
+  "label": "518",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 518: Stalden-Saas, Bahnhof => Moosalp",
+   "Bus 518: Moosalp => Stalden-Saas, Bahnhof"
+  ],
+  "relationen": [
+   11623838,
+   11623856
+  ]
+ },
+ "bus_PostAuto_AG_611~46.34_8.01": {
+  "id": "bus_PostAuto_AG_611~46.34_8.01",
+  "label": "611",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 611: Bitsch, Eiche => Bitsch, Bahnhof",
+   "Bus 611: Bitsch, Bahnhof => Bitsch, Eiche"
+  ],
+  "relationen": [
+   11684037,
+   11684038
+  ]
+ },
+ "bus_PostAuto_AG_653": {
+  "id": "bus_PostAuto_AG_653",
+  "label": "653",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 653: Binn, Brunnebiel => Binn, Dorf",
+   "Bus 653: Binn, Dorf => Binn, Brunnebiel"
+  ],
+  "relationen": [
+   11687887,
+   11687888
+  ]
+ },
+ "bus_PostAuto_AG_655": {
+  "id": "bus_PostAuto_AG_655",
+  "label": "655",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 655: Steinhaus, Dorfplatz => Ernen, Dorfplatz",
+   "Bus 655: Ernen, Dorfplatz => Steinhaus, Dorfplatz"
+  ],
+  "relationen": [
+   11687909,
+   11687910
+  ]
+ },
+ "bus_PostAuto_AG_553": {
+  "id": "bus_PostAuto_AG_553",
+  "label": "553",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 553: St. Niklaus VS => Gasenried",
+   "Bus 553: Gasenried => St. Niklaus VS",
+   "Bus 553: Gasenried => Niedergrächen",
+   "Bus 553: Niedergrächen => Gasenried"
+  ],
+  "relationen": [
+   11741095,
+   11741096,
+   20796866,
+   20796867
+  ]
+ },
+ "bus_PostAuto_AG_554~46.15_7.80": {
+  "id": "bus_PostAuto_AG_554~46.15_7.80",
+  "label": "554",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 554: St. Niklaus VS => Herbriggen",
+   "Bus 554: Herbriggen => St. Niklaus VS"
+  ],
+  "relationen": [
+   11741161,
+   11741201
+  ]
+ },
+ "bus_TMR_2": {
+  "id": "bus_TMR_2",
+  "label": "2",
+  "color": "008000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "TVB",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Ligne Verte"
+  ],
+  "relationen": [
+   12121058
+  ]
+ },
+ "bus_TMR_3": {
+  "id": "bus_TMR_3",
+  "label": "3",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "TVB",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Ligne Jaune"
+  ],
+  "relationen": [
+   12159694
+  ]
+ },
+ "bus_TMR_4": {
+  "id": "bus_TMR_4",
+  "label": "4",
+  "color": "0000ff",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "TVB",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Ligne Bleu Foncée"
+  ],
+  "relationen": [
+   12159770,
+   20827103
+  ]
+ },
+ "bus_TMR_6": {
+  "id": "bus_TMR_6",
+  "label": "6",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "TVB",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Ligne bleu claire"
+  ],
+  "relationen": [
+   12159771,
+   20827149
+  ]
+ },
+ "bus_TMR_5": {
+  "id": "bus_TMR_5",
+  "label": "5",
+  "color": "ffa500",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "TVB",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Ligne orange"
+  ],
+  "relationen": [
+   12159772,
+   20827140
+  ]
+ },
+ "bus_TMR_7": {
+  "id": "bus_TMR_7",
+  "label": "7",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "TVB",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Ligne Rose"
+  ],
+  "relationen": [
+   12160060,
+   20827154
+  ]
+ },
+ "bus_Buchard_1": {
+  "id": "bus_Buchard_1",
+  "label": "1",
+  "color": "c9252c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Buchard",
+  "network": "Bus navette Ovronnaz",
+  "betreiber_osm": [
+   "Buchard"
+  ],
+  "namen": [
+   "Ligne 1 Ovronnaz"
+  ],
+  "relationen": [
+   12471480
+  ]
+ },
+ "bus_Buchard_2": {
+  "id": "bus_Buchard_2",
+  "label": "2",
+  "color": "1193ca",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Buchard",
+  "network": "Bus navette Ovronnaz",
+  "betreiber_osm": [
+   "Buchard"
+  ],
+  "namen": [
+   "Ligne 2: Télésiège → Temps de Vivre",
+   "Ligne 2: Temps de Vivre → Télésiège"
+  ],
+  "relationen": [
+   12477718,
+   12477719
+  ]
+ },
+ "bus_Buchard_3": {
+  "id": "bus_Buchard_3",
+  "label": "3",
+  "color": "a9d063",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Buchard",
+  "network": "Bus navette Ovronnaz",
+  "betreiber_osm": [
+   "Buchard"
+  ],
+  "namen": [
+   "Ligne 3: Télésiège → Mayen-Blanc",
+   "Ligne 3: Mayen-Blanc → Télésiège"
+  ],
+  "relationen": [
+   12477854,
+   12478305
+  ]
+ },
+ "bus_BCS_11": {
+  "id": "bus_BCS_11",
+  "label": "11",
+  "color": "ffc0cb",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BCS",
+  "network": "Bus Sédunois",
+  "betreiber_osm": [
+   "BCS"
+  ],
+  "namen": [
+   "Bus 11: Sion, SUVA => Sion, Gare Bus Sédunois => Sion, Garenne"
+  ],
+  "relationen": [
+   13187625
+  ]
+ },
+ "bus_PostAuto_AG_454~46.23_7.59": {
+  "id": "bus_PostAuto_AG_454~46.23_7.59",
+  "label": "454",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 454: Vissoie->St. Luc->Chandolin",
+   "Bus 454: Chandolin->St. Luc->Vissoie"
+  ],
+  "relationen": [
+   13799664,
+   18975688
+  ]
+ },
+ "bus_PostAuto_AG_311~46.18_7.21": {
+  "id": "bus_PostAuto_AG_311~46.18_7.21",
+  "label": "311",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 311: Martigny → Saxon → Sion",
+   "Bus 311: Martigny → Sion",
+   "Bus 311: Sion → Saxon → Martigny",
+   "Bus 311: Sion → Martigny",
+   "Bus 311: Riddes, gare → Babioux → Ridez, gare"
+  ],
+  "relationen": [
+   13890777,
+   13890778,
+   13890779,
+   13890781,
+   18897653
+  ]
+ },
+ "bus_BUM_203": {
+  "id": "bus_BUM_203",
+  "label": "203",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BUM",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "BUM"
+  ],
+  "namen": [
+   "Bus 203: Martigny, Bassin du Manoir => Martigny, Grandes Maresches",
+   "Bus 203: Martigny, Grandes Maresches => Martigny, Bassin du Manoir"
+  ],
+  "relationen": [
+   13894079,
+   18077492
+  ]
+ },
+ "bus_TSD_asdt_372": {
+  "id": "bus_TSD_asdt_372",
+  "label": "372",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TSD-asdt",
+  "network": "Theytaz Excursions Sion",
+  "betreiber_osm": [
+   "TSD-asdt"
+  ],
+  "namen": [
+   "Bus 372: Sion, Les Cèdres => Vex => Hérémence => Dixence, Le Chargeur",
+   "Bus 372: Dixence, Le Chargeur => Hérémence => Vex => Sion, Les Cèdres",
+   "Bus 372: Mâche => Hérémence => Vex => Sion, poste/gare",
+   "Bus 372: Sion, poste/gare => Vex => Hérémence => Mâche"
+  ],
+  "relationen": [
+   14115776,
+   14115982,
+   14116003,
+   14116004
+  ]
+ },
+ "bus_TSD_asdt_371": {
+  "id": "bus_TSD_asdt_371",
+  "label": "371",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TSD-asdt",
+  "network": "Theytaz Excursions Sion",
+  "betreiber_osm": [
+   "TSD-asdt"
+  ],
+  "namen": [
+   "Bus 371: Thyon 2000 => Les Collons => Les Masses => Les Mayens de Sion => Vex => Sion, Les Cèdres",
+   "Bus 371: Sion, Les Cèdres => Vex => Les Mayens de Sion => Les Masses => Les Collons => Thyon 2000"
+  ],
+  "relationen": [
+   14116280,
+   14116281
+  ]
+ },
+ "bus_PostAuto_AG_351": {
+  "id": "bus_PostAuto_AG_351",
+  "label": "351",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 351: Sion, poste/gare => Grimisuat => Ayent => Anzère, télécabine",
+   "Bus 351: Anzère, télécabine => Ayent => Grimisuat => Sion, poste/gare"
+  ],
+  "relationen": [
+   14117095,
+   14117214
+  ]
+ },
+ "bus_PostAuto_AG_353~46.27_7.41": {
+  "id": "bus_PostAuto_AG_353~46.27_7.41",
+  "label": "353",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 353: Crans-s.-S., poste => Lens => Icogne => Grimisuat => Sion, poste/gare",
+   "Bus 353: Sion, poste/gare => Grimisuat => Icogne => Lens => Crans-s.-S., poste"
+  ],
+  "relationen": [
+   14117296,
+   14117297
+  ]
+ },
+ "bus_PostAuto_AG_352~46.31_7.43": {
+  "id": "bus_PostAuto_AG_352~46.31_7.43",
+  "label": "352",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 352: St-Romain (Ayent), centre => Anzère, Barrage de Tseuzier",
+   "Bus 352: Anzère, Barrage de Tseuzier => Botyre (Ayent), Le Creux",
+   "Bus 352: Anzère, Barrage de Tseuzier => Botyre (Ayent), centre",
+   "Bus 352: Botyre (Ayent), centre => Anzère, Barrage de Tseuzier"
+  ],
+  "relationen": [
+   14118418,
+   14118419,
+   14118420,
+   14118421
+  ]
+ },
+ "bus_PostAuto_AG_354~46.25_7.39": {
+  "id": "bus_PostAuto_AG_354~46.25_7.39",
+  "label": "354",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 354: Sion, poste/gare => Signèse => Argnou => St-Romain (Ayent), centre",
+   "Bus 354: St-Romain (Ayent), centre => La Place => Argnou => Signèse => Sion, poste/gare",
+   "Bus 354: Sion, poste/gare => Signèse => Argnou => La Place => St-Romain (Ayent), centre"
+  ],
+  "relationen": [
+   14118577,
+   14118578,
+   14118579
+  ]
+ },
+ "bus_TSD_asdt_373": {
+  "id": "bus_TSD_asdt_373",
+  "label": "373",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TSD-asdt",
+  "network": "Skibus Theytaz",
+  "betreiber_osm": [
+   "TSD-asdt"
+  ],
+  "namen": [
+   "Bus 373: Les Collons, Les Plans Verneys => Thyon 2000",
+   "Bus 373: Thyon 2000 => Les Collons, Les Plans Verneys",
+   "Bus 373: Les Collons, Sporting => Les Collons, Les Plans Verneys",
+   "Bus 373: Les Collons, Les Plans Verneys => Les Collons, Sporting",
+   "Bus 373: Thyon 2000 => Les Collons => Hérémence",
+   "Bus 373: Hérémence => Les Collons => Thyon 2000"
+  ],
+  "relationen": [
+   14121659,
+   14121660,
+   14121661,
+   14121662,
+   14121663,
+   14121664,
+   14121665
+  ]
+ },
+ "bus_TSD_asdt_374": {
+  "id": "bus_TSD_asdt_374",
+  "label": "374",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TSD-asdt",
+  "network": "Skibus Theytaz",
+  "betreiber_osm": [
+   "TSD-asdt"
+  ],
+  "namen": [
+   "Bus 374: Pralong, (Val d'Hérémence) => Les Masses, télésiège",
+   "Bus 374: Pralong, (Val d'Hérémence) => Les Collons, Office Tourisme",
+   "Bus 374: Les Collons, Office Tourisme => Pralong, (Val d'Hérémence)",
+   "Bus 374: Les Collons, Office Tourisme => Hérémence",
+   "Bus 374: Hérémence => Les Collons, Office Tourisme"
+  ],
+  "relationen": [
+   14122159,
+   14122160,
+   14122161,
+   14122162,
+   14122163
+  ]
+ },
+ "bus_PostAuto_AG_388": {
+  "id": "bus_PostAuto_AG_388",
+  "label": "388",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 388: Nax centre => Vernamiège => Sion, poste/gare",
+   "Bus 388: Sion, poste/gare => Vernamiège => Nax centre"
+  ],
+  "relationen": [
+   14136887,
+   14136888
+  ]
+ },
+ "bus_PostAuto_AG_382~46.06_7.49": {
+  "id": "bus_PostAuto_AG_382~46.06_7.49",
+  "label": "382",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 382: Arolla, poste => Les Haudères, centre",
+   "Bus 382: Les Haudères, centre => Arolla, poste"
+  ],
+  "relationen": [
+   14141141,
+   14141142
+  ]
+ },
+ "bus_PostAuto_AG_381~46.17_7.43": {
+  "id": "bus_PostAuto_AG_381~46.17_7.43",
+  "label": "381",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 381: Les Haudères, centre => Sion, poste/gare",
+   "Bus 381: Sion, poste/gare => Les Haudères, centre"
+  ],
+  "relationen": [
+   14141304,
+   14141305
+  ]
+ },
+ "bus_Leukerbad_Busbetriebe_481": {
+  "id": "bus_Leukerbad_Busbetriebe_481",
+  "label": "481",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Leukerbad Busbetriebe",
+  "network": null,
+  "betreiber_osm": [
+   "Leukerbad Busbetriebe"
+  ],
+  "namen": [
+   "Ortsbus 481: Ring-Jet Leukerbad"
+  ],
+  "relationen": [
+   14551379
+  ]
+ },
+ "bus_TMR_273": {
+  "id": "bus_TMR_273",
+  "label": "273",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 273: Orsières, gare => Commeire",
+   "Bus 273: Commeire => Orsières, gare"
+  ],
+  "relationen": [
+   14619756,
+   14619758
+  ]
+ },
+ "bus_TMR_271": {
+  "id": "bus_TMR_271",
+  "label": "271",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 271: Champex, télé => Orsières, gare",
+   "Bus 271: Orsières, gare => Champex, télé"
+  ],
+  "relationen": [
+   14646149,
+   20803002
+  ]
+ },
+ "bus_TMR_243": {
+  "id": "bus_TMR_243",
+  "label": "243",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 243: La Garde (Sembrancher) => Sembrancher, gare",
+   "Bus 243: Sembrancher, gare => Chamoille (Sembrancher)"
+  ],
+  "relationen": [
+   15031178,
+   15031179
+  ]
+ },
+ "bus_TMR_210": {
+  "id": "bus_TMR_210",
+  "label": "210",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 210: Le Grand-St-Bernard, Hospice => Orsières, gare",
+   "Bus 210: Orsières, gare => Le Grand-St-Bernard, Hospice"
+  ],
+  "relationen": [
+   15031180,
+   15031181
+  ]
+ },
+ "bus_PostAuto_AG_642": {
+  "id": "bus_PostAuto_AG_642",
+  "label": "642",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Saastal",
+  "betreiber_osm": [
+   "Postauto"
+  ],
+  "namen": [],
+  "relationen": [
+   17062076,
+   20823763
+  ]
+ },
+ "bus_LLB_475": {
+  "id": "bus_LLB_475",
+  "label": "475",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "LLB",
+  "network": "LLB",
+  "betreiber_osm": [
+   "LLB"
+  ],
+  "namen": [
+   "Bus 475 Agarn -> Varen",
+   "Bus 475 Varen -> Agarn"
+  ],
+  "relationen": [
+   18209829,
+   18870859
+  ]
+ },
+ "bus_LLB_472": {
+  "id": "bus_LLB_472",
+  "label": "472",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "LLB",
+  "network": "LLB",
+  "betreiber_osm": [
+   "LLB"
+  ],
+  "namen": [
+   "Bus 472 Leuk -> Albinen",
+   "Bus 472 Albinen -> Leuk"
+  ],
+  "relationen": [
+   18209982,
+   18870696
+  ]
+ },
+ "bus_LLB_474": {
+  "id": "bus_LLB_474",
+  "label": "474",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "LLB",
+  "network": "LLB",
+  "betreiber_osm": [
+   "LLB"
+  ],
+  "namen": [
+   "Bus 474 Leuk-> Erschmatt",
+   "Bus 474: Erschmatt->Leuk"
+  ],
+  "relationen": [
+   18211960,
+   18869800
+  ]
+ },
+ "bus_LLB_461": {
+  "id": "bus_LLB_461",
+  "label": "461",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "LLB",
+  "network": "LLB",
+  "betreiber_osm": [
+   "LLB"
+  ],
+  "namen": [
+   "Bus 461 Varen -> Sierre",
+   "Bus 461 Sierre -> Varen"
+  ],
+  "relationen": [
+   18213034,
+   18867574
+  ]
+ },
+ "bus_BS_3": {
+  "id": "bus_BS_3",
+  "label": "3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BS",
+  "network": "BS",
+  "betreiber_osm": [
+   "BS"
+  ],
+  "namen": [
+   "Bus 403: Bus sierrois Ligne 3 longue: Hôtel de Ville-Gare routière",
+   "Bus 403: Bus sierrois Ligne 3 longue: Gare Routière-Hôtel de Ville",
+   "Bus 403: Bus Sierrois Ligne 3 courte: Résidence Beaulieu->Gare Routière",
+   "Bus 403: Bus Sierrois Ligne 3 courte: Gare Routière->Résidence Beaulieu"
+  ],
+  "relationen": [
+   18216932,
+   18882403,
+   18882404,
+   18882405
+  ]
+ },
+ "bus_BS_1": {
+  "id": "bus_BS_1",
+  "label": "1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BS",
+  "network": "BS",
+  "betreiber_osm": [
+   "BS"
+  ],
+  "namen": [
+   "Bus 401: Bus sierrois Ligne 1: Ile Falcon->Chalais",
+   "Bus 401: Bus sierrois Ligne 1: Chalais->Ile Falcon",
+   "Bus 401: Bus sierrois Ligne 1:Ecoparc de Daval->Chalais",
+   "Bus 401: Bus sierrois Ligne 1: Chalais->Ecoparc de Daval"
+  ],
+  "relationen": [
+   18219877,
+   18873928,
+   18873989,
+   18873990
+  ]
+ },
+ "bus_BS_2": {
+  "id": "bus_BS_2",
+  "label": "2",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BS",
+  "network": "BS",
+  "betreiber_osm": [
+   "BS"
+  ],
+  "namen": [
+   "Bus 402: Bus sierrois Ligne 2: Hotel de Ville --> Piscine Guillamo",
+   "Bus 402: Bus sierrois Ligne 2 Piscine Guillamo -> Hôtel de Ville"
+  ],
+  "relationen": [
+   18220391,
+   18873467
+  ]
+ },
+ "bus_Region_Alps_492": {
+  "id": "bus_Region_Alps_492",
+  "label": "492",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Region Alps",
+  "network": "Region Alps",
+  "betreiber_osm": [
+   "Region Alps"
+  ],
+  "namen": [
+   "Bus 492 Leuk --> Gample Steg"
+  ],
+  "relationen": [
+   18386679
+  ]
+ },
+ "bus_RA_bus_492": {
+  "id": "bus_RA_bus_492",
+  "label": "492",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RA/bus",
+  "network": "RA/bus",
+  "betreiber_osm": [
+   "RA/bus"
+  ],
+  "namen": [
+   "Bus 492: Gampel-Steg --> Leuk"
+  ],
+  "relationen": [
+   18387055
+  ]
+ },
+ "bus_PA_bus_491": {
+  "id": "bus_PA_bus_491",
+  "label": "491",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PA/bus",
+  "network": "PA/bus",
+  "betreiber_osm": [
+   "PA/bus"
+  ],
+  "namen": [
+   "Bus 491: Leuk --> Visp"
+  ],
+  "relationen": [
+   18390924
+  ]
+ },
+ "bus_RA_bus_483": {
+  "id": "bus_RA_bus_483",
+  "label": "483",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RA/bus",
+  "network": "RA/bus",
+  "betreiber_osm": [
+   "RA/bus"
+  ],
+  "namen": [
+   "Bus 483 Turtmann --> Ergisch",
+   "Bus 483: Ergisch --> Turtmann"
+  ],
+  "relationen": [
+   18391771,
+   18392025
+  ]
+ },
+ "bus_RA_bus_494": {
+  "id": "bus_RA_bus_494",
+  "label": "494",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RA/bus",
+  "network": "Ra/bus",
+  "betreiber_osm": [
+   "RA/bus"
+  ],
+  "namen": [
+   "Bus 494: Gampel --> Raron"
+  ],
+  "relationen": [
+   18392202
+  ]
+ },
+ "bus_PA_bus_494": {
+  "id": "bus_PA_bus_494",
+  "label": "494",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PA/bus",
+  "network": "PA/bus",
+  "betreiber_osm": [
+   "PA/bus"
+  ],
+  "namen": [
+   "Bus 494: Raron --> Gampel"
+  ],
+  "relationen": [
+   18404765
+  ]
+ },
+ "bus_RA_bus_491": {
+  "id": "bus_RA_bus_491",
+  "label": "491",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RA/bus",
+  "network": "RA/bus",
+  "betreiber_osm": [
+   "RA/bus"
+  ],
+  "namen": [
+   "Bus 491: Visp --> Leuk"
+  ],
+  "relationen": [
+   18409895
+  ]
+ },
+ "bus_PA_bus_493": {
+  "id": "bus_PA_bus_493",
+  "label": "493",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PA/bus",
+  "network": "PA/bus",
+  "betreiber_osm": [
+   "PA/bus"
+  ],
+  "namen": [
+   "Bus 493: Gampel --> Visp"
+  ],
+  "relationen": [
+   18418882
+  ]
+ },
+ "bus_RA_bus_493": {
+  "id": "bus_RA_bus_493",
+  "label": "493",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RA/bus",
+  "network": "Ra/bus",
+  "betreiber_osm": [
+   "RA/bus"
+  ],
+  "namen": [
+   "Bus 493: Visp --> Gampel"
+  ],
+  "relationen": [
+   18419018
+  ]
+ },
+ "bus_PostAuto_AG_412": {
+  "id": "bus_PostAuto_AG_412",
+  "label": "412",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 412: Sion -> Uvrier le Pont",
+   "Bus 412: Sierre/Siders -> Sion",
+   "Bus 412: Sion -> Sierre/Siders"
+  ],
+  "relationen": [
+   18756813,
+   18760609,
+   18884746
+  ]
+ },
+ "bus_LLB_473": {
+  "id": "bus_LLB_473",
+  "label": "473",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "LLB",
+  "network": "LLB",
+  "betreiber_osm": [
+   "LLB"
+  ],
+  "namen": [
+   "Bus 473 Guttet - Feschel - Leuk",
+   "Bus 473 Leuk - Feschel - Guttet"
+  ],
+  "relationen": [
+   18859709,
+   18859710
+  ]
+ },
+ "bus_Leukerbad_Busbetriebe_LLB_471": {
+  "id": "bus_Leukerbad_Busbetriebe_LLB_471",
+  "label": "471",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Leukerbad Busbetriebe LLB",
+  "network": "LLB",
+  "betreiber_osm": [
+   "Leukerbad Busbetriebe LLB"
+  ],
+  "namen": [
+   "Bus 471 Leukerbad -> Leuk"
+  ],
+  "relationen": [
+   18869720
+  ]
+ },
+ "bus_PostAuto_AG_441~46.27_7.53": {
+  "id": "bus_PostAuto_AG_441~46.27_7.53",
+  "label": "441",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 441: Vercorin->Sierre/Siders",
+   "Bus 441: Sierre/Siders->Vercorin"
+  ],
+  "relationen": [
+   18874256,
+   18874257
+  ]
+ },
+ "bus_CH_VS_Bus_S_dunois_411": {
+  "id": "bus_CH_VS_Bus_S_dunois_411",
+  "label": "411",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "CH-VS (Bus Sédunois)",
+  "network": "CH-VS (Bus Sédunois)",
+  "betreiber_osm": [
+   "CH-VS (Bus Sédunois)"
+  ],
+  "namen": [
+   "Bus 411: Sierre->Sion",
+   "Bus 411: Sion->Sierre"
+  ],
+  "relationen": [
+   18874461,
+   18877027
+  ]
+ },
+ "bus_BS_4": {
+  "id": "bus_BS_4",
+  "label": "4",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BS",
+  "network": "BS",
+  "betreiber_osm": [
+   "BS"
+  ],
+  "namen": [
+   "Bus 404: Bus Sierrois Ligne 4 longue: Sous-Geronde->Gare routière",
+   "Bus 404: Bus Sierrois Ligne 4 courte: Sous-Géronde->Gare routière",
+   "Bus 404: Bus Sierrois Ligne 4 longue: Gare routière->Sous-Géronde",
+   "Bus 404: Bus Sierrois Ligne 4 courte: Gare routière->Sous Géronde"
+  ],
+  "relationen": [
+   18882210,
+   18882211,
+   18882212,
+   18882213
+  ]
+ },
+ "bus_ohne_Betreiber_NAV_TLM": {
+  "id": "bus_ohne_Betreiber_NAV_TLM",
+  "label": "NAV-TLM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [
+   "NAV: Télécabine - Le Mont"
+  ],
+  "relationen": [
+   18886346
+  ]
+ },
+ "bus_ohne_Betreiber_NAV_LT": {
+  "id": "bus_ohne_Betreiber_NAV_LT",
+  "label": "NAV-LT",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [
+   "NAV: Les Liches - Télécabine",
+   "NAV: Lavioz - Télécabine",
+   "NAV: Lavioz - Téléphérique"
+  ],
+  "relationen": [
+   18886472,
+   18887306,
+   18887309
+  ]
+ },
+ "bus_ohne_Betreiber_NAV_JTLT": {
+  "id": "bus_ohne_Betreiber_NAV_JTLT",
+  "label": "NAV-JTLT",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [
+   "NAV: Jardins - Télécabine - Lavioz - Téléphérique"
+  ],
+  "relationen": [
+   18887307
+  ]
+ },
+ "bus_ohne_Betreiber_NAV_TLTJ": {
+  "id": "bus_ohne_Betreiber_NAV_TLTJ",
+  "label": "NAV-TLTJ",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [
+   "NAV: Téléphérique - Lavioz - Télécabine - Jardins"
+  ],
+  "relationen": [
+   18887308
+  ]
+ },
+ "bus_CH_VS_413": {
+  "id": "bus_CH_VS_413",
+  "label": "413",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "CH-VS",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "CH-VS"
+  ],
+  "namen": [
+   "Bus 413: Grôme, ecolés -> Grôme Daillet directe sans Itravers",
+   "Bus 413: Grôme Daillet -> Grôme, ecolés directe",
+   "Bus 413: Grôme, ecolés -> Grôme Daillet directe",
+   "Bus 413: Grôme Daillet -> Grôme, ecolés",
+   "Bus 413: Grôme, ecolés -> Grôme Daillet"
+  ],
+  "relationen": [
+   18889086,
+   18889087,
+   18889088,
+   18889089,
+   18889090
+  ]
+ },
+ "bus_Commune_de_riddes_394": {
+  "id": "bus_Commune_de_riddes_394",
+  "label": "394",
+  "color": "ffffff",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Commune de riddes",
+  "network": null,
+  "betreiber_osm": [
+   "Commune de riddes"
+  ],
+  "namen": [
+   "Bus 394:(Skibus) La Tzoumaz Baby Lift -> La Tzoumaz télécabine",
+   "Bus 394:(Skibus) La Tzoumaz Télécabine -> La Tzoumaz babylift"
+  ],
+  "relationen": [
+   18894413,
+   18894414
+  ]
+ },
+ "bus_Commune_de_riddes_BCR_393": {
+  "id": "bus_Commune_de_riddes_BCR_393",
+  "label": "393",
+  "color": "ffffff",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Commune de riddes BCR",
+  "network": null,
+  "betreiber_osm": [
+   "Commune de riddes BCR"
+  ],
+  "namen": [
+   "Bus 393:(Skibus) La Tzoumaz télécabine -> La Tzoumaz télécabine (counterclockwise)",
+   "Bus 393:(Skibus) Télécabine -> La Tzoumaz télécabine (clockwise)"
+  ],
+  "relationen": [
+   18895868,
+   18895869
+  ]
+ },
+ "bus_Commune_d_Anniviers_PBP": {
+  "id": "bus_Commune_d_Anniviers_PBP",
+  "label": "PBP",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Commune d'Anniviers",
+  "network": null,
+  "betreiber_osm": [
+   "Commune d'Anniviers"
+  ],
+  "namen": [
+   "NAV: Beauregard -> Poste",
+   "NAV: Poste -> Beauregard"
+  ],
+  "relationen": [
+   18906351,
+   18906352
+  ]
+ },
+ "bus_Commune_d_Anniviers_DFD": {
+  "id": "bus_Commune_d_Anniviers_DFD",
+  "label": "DFD",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Commune d'Anniviers",
+  "network": null,
+  "betreiber_osm": [
+   "Commune d'Anniviers"
+  ],
+  "namen": [
+   "NAV: Les Flives -> La Duit",
+   "NAV: La Duit -> Les Flives"
+  ],
+  "relationen": [
+   18906353,
+   18906354
+  ]
+ },
+ "bus_belalp_blatten_SbBl": {
+  "id": "bus_belalp_blatten_SbBl",
+  "label": "SbBl",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "belalp blatten",
+  "network": null,
+  "betreiber_osm": [
+   "belalp blatten"
+  ],
+  "namen": [
+   "SbBl: Sportbus Blatten: Stalden->Soll",
+   "SbBl: Sportbus Blatten: Soll->Stalden"
+  ],
+  "relationen": [
+   18906555,
+   18906556
+  ]
+ },
+ "bus_maxexcursions_NAV": {
+  "id": "bus_maxexcursions_NAV",
+  "label": "NAV",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "maxexcursions",
+  "network": null,
+  "betreiber_osm": [
+   "maxexcursions"
+  ],
+  "namen": [
+   "NAV: Navette Nax Telemont noble- St.Martin",
+   "NAV: Navette Nax St.Martin-Nax Telemont noble"
+  ],
+  "relationen": [
+   18909746,
+   18909747
+  ]
+ },
+ "bus_MGB_142": {
+  "id": "bus_MGB_142",
+  "label": "142",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MGB",
+  "network": null,
+  "betreiber_osm": [
+   "MGB"
+  ],
+  "namen": [
+   "Bus 142: Fiesch->Brig",
+   "Bus 142: Brig->Fiesch",
+   "Bus 142: Oberwald->Fiesch",
+   "Bus 142: Fiesch->Oberwald"
+  ],
+  "relationen": [
+   18918620,
+   18918621,
+   18918622,
+   18918623
+  ]
+ },
+ "bus_LTUO_LTUO": {
+  "id": "bus_LTUO_LTUO",
+  "label": "LTUO",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "LTUO",
+  "network": null,
+  "betreiber_osm": [
+   "LTUO"
+  ],
+  "namen": [
+   "BUS: Gruben->Ergisch",
+   "BUS: Ergisch->Gruben"
+  ],
+  "relationen": [
+   18950126,
+   18950127
+  ]
+ },
+ "bus_Funiculaire_St_Luc_Chandolin_NAV_A": {
+  "id": "bus_Funiculaire_St_Luc_Chandolin_NAV_A",
+  "label": "NAV_A",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Funiculaire St.Luc Chandolin",
+  "network": null,
+  "betreiber_osm": [
+   "Funiculaire St.Luc Chandolin"
+  ],
+  "namen": [
+   "NAV: St.Luc Après-midi"
+  ],
+  "relationen": [
+   18950280
+  ]
+ },
+ "bus_Funiculaire_St_Luc_Chandolin_NAV_M": {
+  "id": "bus_Funiculaire_St_Luc_Chandolin_NAV_M",
+  "label": "NAV_M",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Funiculaire St.Luc Chandolin",
+  "network": null,
+  "betreiber_osm": [
+   "Funiculaire St.Luc Chandolin"
+  ],
+  "namen": [
+   "NAV: St.Luc Matin"
+  ],
+  "relationen": [
+   18950281
+  ]
+ },
+ "bus_PostAuto_AG_456~46.16_7.61": {
+  "id": "bus_PostAuto_AG_456~46.16_7.61",
+  "label": "456",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 456: Grimentz->Zinal",
+   "Bus 456: Zinal->Grimentz"
+  ],
+  "relationen": [
+   18973826,
+   18973827
+  ]
+ },
+ "bus_PostAuto_AG_457": {
+  "id": "bus_PostAuto_AG_457",
+  "label": "457",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 457: Vercorin->Vissoie",
+   "Bus 457: Vissoie->Vercorin"
+  ],
+  "relationen": [
+   18975254,
+   18975255
+  ]
+ },
+ "bus_SMC_436": {
+  "id": "bus_SMC_436",
+  "label": "436",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SMC",
+  "network": "SMC",
+  "betreiber_osm": [
+   "SMC"
+  ],
+  "namen": [
+   "Bus 436: Gare -> Ycoor -> Moubra -> Marigny",
+   "Bus 436: Marigny -> Gare"
+  ],
+  "relationen": [
+   19437390,
+   20784675
+  ]
+ },
+ "tram_ohne_Betreiber_Riffelalptram": {
+  "id": "tram_ohne_Betreiber_Riffelalptram",
+  "label": "Riffelalptram",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "tram",
+  "route": "tram",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [
+   "Riffelalptram"
+  ],
+  "relationen": [
+   20355768,
+   20823879
+  ]
+ },
+ "bus_CH_VS_591": {
+  "id": "bus_CH_VS_591",
+  "label": "591",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "CH-VS",
+  "network": "CH-VS",
+  "betreiber_osm": [
+   "CH-VS"
+  ],
+  "namen": [
+   "Bus 591: Fafleralp => Wiler (Lötschen), Lauchernalp",
+   "Bus 591: Wiler (Lötschen), Lauchernalp => Fafleralp"
+  ],
+  "relationen": [
+   21040802,
+   21040803
+  ]
+ },
+ "bus_Aletsch_Express_Riederalp_Bettmeralp_641": {
+  "id": "bus_Aletsch_Express_Riederalp_Bettmeralp_641",
+  "label": "641",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Aletsch-Express Riederalp-Bettmeralp",
+  "network": null,
+  "betreiber_osm": [
+   "Aletsch-Express Riederalp-Bettmeralp"
+  ],
+  "namen": [
+   "Bus 641: Riederalp West => Bettmeralp",
+   "Bus 641: Bettmeralp => Riederalp West"
+  ],
+  "relationen": [
+   21297796,
+   21297797
+  ]
+ }
+}

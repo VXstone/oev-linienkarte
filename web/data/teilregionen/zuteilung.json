@@ -1,0 +1,155 @@
+{
+ "stand": "2026-12-22",
+ "regionen": [
+  {
+   "id": "genf-waadt",
+   "name": "Genf – Waadt",
+   "linien": 226,
+   "selten": 24,
+   "fern": false
+  },
+  {
+   "id": "fribourg-chablais",
+   "name": "Fribourg – Chablais",
+   "linien": 111,
+   "selten": 2,
+   "fern": false
+  },
+  {
+   "id": "bern-jura",
+   "name": "Bern – Biel – Jura",
+   "linien": 245,
+   "selten": 28,
+   "fern": false
+  },
+  {
+   "id": "wallis",
+   "name": "Wallis",
+   "linien": 151,
+   "selten": 11,
+   "fern": false
+  },
+  {
+   "id": "basel",
+   "name": "Basel – Nordwestschweiz",
+   "linien": 132,
+   "selten": 15,
+   "fern": false
+  },
+  {
+   "id": "zentralschweiz",
+   "name": "Zentralschweiz – Berner Oberland",
+   "linien": 274,
+   "selten": 29,
+   "fern": false
+  },
+  {
+   "id": "zuerich-aargau",
+   "name": "Zürich – Aargau",
+   "linien": 438,
+   "selten": 120,
+   "fern": false
+  },
+  {
+   "id": "ostschweiz",
+   "name": "Ostschweiz",
+   "linien": 254,
+   "selten": 19,
+   "fern": false
+  },
+  {
+   "id": "graubuenden-tessin",
+   "name": "Graubünden – Tessin",
+   "linien": 306,
+   "selten": 10,
+   "fern": false
+  },
+  {
+   "id": "fernbus",
+   "name": "Fernbusse",
+   "linien": 0,
+   "selten": 44,
+   "fern": true
+  }
+ ],
+ "schnitt_promille": 2.4,
+ "grenzwerte": {
+  "max_linien": 450,
+  "max_schnitt_promille": 5
+ },
+ "schnitte": [
+  {
+   "zwischen": [
+    "fribourg-chablais",
+    "genf-waadt"
+   ],
+   "zellen": 64
+  },
+  {
+   "zwischen": [
+    "bern-jura",
+    "fribourg-chablais"
+   ],
+   "zellen": 51
+  },
+  {
+   "zwischen": [
+    "ostschweiz",
+    "zuerich-aargau"
+   ],
+   "zellen": 41
+  },
+  {
+   "zwischen": [
+    "basel",
+    "zuerich-aargau"
+   ],
+   "zellen": 19
+  },
+  {
+   "zwischen": [
+    "zentralschweiz",
+    "zuerich-aargau"
+   ],
+   "zellen": 15
+  },
+  {
+   "zwischen": [
+    "graubuenden-tessin",
+    "zentralschweiz"
+   ],
+   "zellen": 12
+  },
+  {
+   "zwischen": [
+    "bern-jura",
+    "zentralschweiz"
+   ],
+   "zellen": 4
+  },
+  {
+   "zwischen": [
+    "bern-jura",
+    "genf-waadt"
+   ],
+   "zellen": 3
+  },
+  {
+   "zwischen": [
+    "basel",
+    "zentralschweiz"
+   ],
+   "zellen": 2
+  },
+  {
+   "zwischen": [
+    "basel",
+    "bern-jura"
+   ],
+   "zellen": 2
+  }
+ ],
+ "warnungen": [],
+ "neu": [],
+ "verschwunden": []
+}

@@ -1,0 +1,6916 @@
+{
+ "bus_VBL_16": {
+  "id": "bus_VBL_16",
+  "label": "16",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 16: Horw, Spitz → Kriens, Busschleife",
+   "Bus 16: Kriens, Busschleife → Horw, Spitz"
+  ],
+  "relationen": [
+   11247,
+   1402552
+  ]
+ },
+ "bus_VBL_12": {
+  "id": "bus_VBL_12",
+  "label": "12",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 12: Luzern, Bahnhof → Littau, Gasshof",
+   "Bus 12: Littau, Gasshof → Luzern, Bahnhof"
+  ],
+  "relationen": [
+   51077,
+   1372437
+  ]
+ },
+ "bus_VBL_15": {
+  "id": "bus_VBL_15",
+  "label": "15",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 15: Kriens, Busschleife → Zumhof → Busschleife",
+   "Bus 15: Kriens, Busschleife → Sidhalde",
+   "Bus 15: Kriens, Busschleife → Pilatus-Bahnen",
+   "Bus 15: Kriens, Busschleife → Obere Weinhalde → Busschleife",
+   "Bus 15: Kriens, Sidhalde → Busschleife",
+   "Bus 15: Kriens, Pilatus-Bahnen → Busschleife"
+  ],
+  "relationen": [
+   67101,
+   67116,
+   167766,
+   1372291,
+   1372340,
+   1372341
+  ]
+ },
+ "bus_ARAG_61": {
+  "id": "bus_ARAG_61",
+  "label": "61",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ARAG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "ARAG"
+  ],
+  "namen": [
+   "Bus 61: Luzern → Ettiswil",
+   "Bus 61: Ettiswil → Luzern"
+  ],
+  "relationen": [
+   79347,
+   1375637
+  ]
+ },
+ "bus_STI_5": {
+  "id": "bus_STI_5",
+  "label": "5",
+  "color": "00a99d",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 5: Thun, Bahnhof → Schorenfriedhof",
+   "Bus 5: Thun, Schorenfriedhof → Bahnhof"
+  ],
+  "relationen": [
+   160936,
+   7548153
+  ]
+ },
+ "bus_STI_1": {
+  "id": "bus_STI_1",
+  "label": "1",
+  "color": "ee302f",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 1: Spiez → Thun → Steffisburg, Flühli",
+   "Bus 1: Steffisburg, Flühli → Thun → Spiez"
+  ],
+  "relationen": [
+   161912,
+   11699991
+  ]
+ },
+ "bus_VBL_21": {
+  "id": "bus_VBL_21",
+  "label": "21",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 21: Luzern, Bahnhof → Kriens, Busschleife",
+   "Bus 21: Kriens, Busschleife → Luzern, Bahnhof",
+   "Bus 21: Horw, Zentrum → Luzern, Bahnhof",
+   "Bus 21: Luzern, Bahnhof → Horw, Zentrum"
+  ],
+  "relationen": [
+   215034,
+   1371307,
+   11820569,
+   11820570
+  ]
+ },
+ "bus_ZVB_648": {
+  "id": "bus_ZVB_648",
+  "label": "648",
+  "color": "cf0020",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 648: Cham, Bahnhof → Hünenberg, Bösch → Rotkreuz, Bahnhof Nord",
+   "Bus 648: Rotkreuz, Bahnhof Nord → Hünenberg, Bösch → Cham, Bahnhof",
+   "Bus 648: Rotkreuz, Bahnhof Nord → Cham",
+   "Bus 648: Cham → Rotkreuz, Bahnhof Nord"
+  ],
+  "relationen": [
+   223530,
+   6268875,
+   9726288,
+   9730946
+  ]
+ },
+ "bus_STI_32": {
+  "id": "bus_STI_32",
+  "label": "32",
+  "color": "a5cf4c",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 32: Thun → Heiligenschwendi",
+   "Bus 32: Heiligenschwendi → Thun"
+  ],
+  "relationen": [
+   276656,
+   12271208
+  ]
+ },
+ "bus_VBL_1": {
+  "id": "bus_VBL_1",
+  "label": "1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 1: Ebikon, Fildern → Obernau, Dorf",
+   "Bus 1: Obernau, Dorf → Ebikon, Fildern",
+   "Bus 1: Luzern, Bahnhof → Luzern, Maihof",
+   "Bus 1: Luzern, Maihof → Luzern, Bahnhof"
+  ],
+  "relationen": [
+   368227,
+   1372289,
+   12083981,
+   12083982
+  ]
+ },
+ "bus_AUT_421": {
+  "id": "bus_AUT_421",
+  "label": "421",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AUT",
+  "network": "CH-UR",
+  "betreiber_osm": [
+   "AUT"
+  ],
+  "namen": [
+   "Bus 421: Bahnhof → Gemsstockbahn",
+   "Bus 421: Gemsstockbahn → Bahnhof"
+  ],
+  "relationen": [
+   380755,
+   20690350
+  ]
+ },
+ "bus_STI_21": {
+  "id": "bus_STI_21",
+  "label": "21",
+  "color": "00aeef",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 21: Thun, Bahnhof => Interlaken Ost, Bahnhof",
+   "Bus 21: Interlaken Ost, Bahnhof=> Thun, Bahnhof"
+  ],
+  "relationen": [
+   447322,
+   3087244
+  ]
+ },
+ "bus_STI_3": {
+  "id": "bus_STI_3",
+  "label": "3",
+  "color": "9d654d",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 3: Blumenstein → Thun → Steffisburg, Alte Bernstrasse",
+   "Bus 3: Steffisburg, Alte Bernstrasse → Thun → Blumenstein",
+   "Bus 3: Steffisburg, Alte Bernstrasse → Thun → Allmendingen bei Thun",
+   "Bus 3: Allmendingen bei Thun → Thun → Steffisburg, Alte Bernstrasse",
+   "Bus 3: Allmendingen bei Thun → Thun → Heimberg, Dornhalde",
+   "Bus 3: Heimberg, Dornhalde → Thun → Allmendingen bei Thun"
+  ],
+  "relationen": [
+   447377,
+   7527396,
+   11699992,
+   11699993,
+   12266870,
+   12266871
+  ]
+ },
+ "bus_VBL_2": {
+  "id": "bus_VBL_2",
+  "label": "2",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 2: Emmenbrücke, Sprengi → Luzern, Bahnhof",
+   "Bus 2: Luzern, Bahnhof → Emmenbrücke, Sprengi"
+  ],
+  "relationen": [
+   1101075,
+   1372369
+  ]
+ },
+ "bus_VBL_4": {
+  "id": "bus_VBL_4",
+  "label": "4",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 4: Luzern, Bahnhof → Hubelmatt",
+   "Bus 4: Luzern, Hubelmatt → Bahnhof"
+  ],
+  "relationen": [
+   1128779,
+   1370685
+  ]
+ },
+ "bus_VBL_6": {
+  "id": "bus_VBL_6",
+  "label": "6",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 6: Luzern, Büttenenhalde → Matthof",
+   "Bus 6: Luzern, Matthof → Büttenenhalde"
+  ],
+  "relationen": [
+   1128782,
+   1370467
+  ]
+ },
+ "bus_ZVB_653": {
+  "id": "bus_ZVB_653",
+  "label": "653",
+  "color": "92b1c1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "TVSZ;TVZG",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 653: Rotkreuz → Küssnacht am Rigi, Rotenhofstrasse",
+   "Bus 653: Küssnacht am Rigi, Rotenhofstrasse → Rotkreuz",
+   "Bus 653: Rotkreuz → Küssnacht am Rigi, Bahnhof",
+   "Bus 653: Küssnacht am Rigi, Bahnhof → Rotkreuz",
+   "Bus 653: Rotkreuz → Küssnacht am Rigi → Weggis",
+   "Bus 653: Weggis → Küssnacht am Rigi → Rotkreuz"
+  ],
+  "relationen": [
+   1136764,
+   6619535,
+   10718015,
+   10718016,
+   10718780,
+   10718781
+  ]
+ },
+ "bus_PostAuto_AG_73": {
+  "id": "bus_PostAuto_AG_73",
+  "label": "73",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 73: Rotkreuz → Luzern",
+   "Bus 73: Luzern → Rotkreuz",
+   "Bus 73: Udligenswil → Luzern",
+   "Bus 73: Luzern → Udligenswil",
+   "Bus 73: Adligenswil → Luzern",
+   "Bus 73: Luzern → Adligenswil"
+  ],
+  "relationen": [
+   1136823,
+   1401499,
+   10791684,
+   10791685,
+   12083983,
+   12083984
+  ]
+ },
+ "bus_PostAuto_AG_72": {
+  "id": "bus_PostAuto_AG_72",
+  "label": "72",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 72: Luzern → Neuenkirch",
+   "Bus 72: Neuenkirch → Luzern"
+  ],
+  "relationen": [
+   1144939,
+   1370390
+  ]
+ },
+ "bus_ZVB_610": {
+  "id": "bus_ZVB_610",
+  "label": "610",
+  "color": "cc90c0",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 610: Alosen, Raten → Oberägeri, Station",
+   "Bus 610: Oberägeri, Station → Alosen, Raten",
+   "Bus 610: Alosen, Giregg → Oberägeri, Station",
+   "Bus 610: Oberägeri, Station → Alosen, Giregg"
+  ],
+  "relationen": [
+   1272171,
+   1272172,
+   11757101,
+   11757102
+  ]
+ },
+ "bus_ZVB_612": {
+  "id": "bus_ZVB_612",
+  "label": "612",
+  "color": "c69e6b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 612: Zug, Bahnhofplatz → Allenwinden, Dorf → Oberägeri, Station",
+   "Bus 612: Oberägeri, Station → Allenwinden, Dorf → Zug, Bahnhofplatz"
+  ],
+  "relationen": [
+   1272307,
+   1272310
+  ]
+ },
+ "bus_VBL_19": {
+  "id": "bus_VBL_19",
+  "label": "19",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 19: Luzern, Friedental → Bahnhof",
+   "Bus 19: Luzern, Bahnhof → Friedental"
+  ],
+  "relationen": [
+   1361391,
+   1362777
+  ]
+ },
+ "bus_VBL_8": {
+  "id": "bus_VBL_8",
+  "label": "8",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 8: Luzern, Hirtenhof → Würzenbach",
+   "Bus 8: Luzern, Würzenbach → Hirtenhof"
+  ],
+  "relationen": [
+   1370636,
+   1370637
+  ]
+ },
+ "bus_VBL_7": {
+  "id": "bus_VBL_7",
+  "label": "7",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 7: Horw, Biregghof → Luzern, Unterlöchli",
+   "Bus 7: Luzern, Unterlöchli → Horw, Biregghof"
+  ],
+  "relationen": [
+   1370683,
+   1370684
+  ]
+ },
+ "bus_VBL_17": {
+  "id": "bus_VBL_17",
+  "label": "17",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 17: Luzern, Bahnhof → Obergütsch",
+   "Bus 17: Luzern, Obergütsch → Bahnhof",
+   "Bus 17: Luzern, Bahnhof → Obergütsch → Kriens, Dattenberg"
+  ],
+  "relationen": [
+   1375759,
+   1375760,
+   11820579
+  ]
+ },
+ "bus_VBL_30": {
+  "id": "bus_VBL_30",
+  "label": "30",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 30: Luzern, Brüelstrasse → Horw, Zentrum",
+   "Bus 30: Horw, Zentrum → Luzern, Brüelstrasse",
+   "Bus 30: Littau, Bahnhof → Ebikon, Bahnhof",
+   "Bus 30: Ebikon, Bahnhof → Littau, Bahnhof",
+   "Bus 30: Luzern, Brüelstrasse → Bahnhof",
+   "Bus 30: Luzern, Bahnhof → Brüelstrasse"
+  ],
+  "relationen": [
+   1375761,
+   1375762,
+   10615201,
+   10757967,
+   11820577,
+   11820578
+  ]
+ },
+ "bus_PostAuto_AG_71": {
+  "id": "bus_PostAuto_AG_71",
+  "label": "71",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 71: Eigenthal → Luzern",
+   "Bus 71: Luzern → Eigenthal",
+   "Bus 71: Luzern, Bahnhof → Kriens, Zentrum Pilatus",
+   "Bus 71: Kriens, Busschleife → Luzern, Bahnhof"
+  ],
+  "relationen": [
+   1375797,
+   1375798,
+   11835885,
+   11835886
+  ]
+ },
+ "bus_AAGR_40": {
+  "id": "bus_AAGR_40",
+  "label": "40",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 40: Luzern Littau → Emmen → Waldibrücke",
+   "Bus 40: Waldibrücke → Emmen → Luzern Littau",
+   "Bus 40: Emmen, Flugzeugwerke → Luzern Littau",
+   "Bus 40: Luzern Littau → Emmen, Flugzeugwerke"
+  ],
+  "relationen": [
+   1391873,
+   10792661,
+   11822275,
+   11822276
+  ]
+ },
+ "bus_VBL_20": {
+  "id": "bus_VBL_20",
+  "label": "20",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 20: Ennethorw → Luzern, Bahnhof",
+   "Bus 20: Luzern, Bahnhof → Ennethorw",
+   "Bus 20: Luzern, Bahnhof → Horw, Technikumstrasse",
+   "Bus 20: Horw, Technikumstrasse → Luzern, Bahnhof"
+  ],
+  "relationen": [
+   1402538,
+   1402539,
+   11820573,
+   11820574
+  ]
+ },
+ "bus_VBL_26": {
+  "id": "bus_VBL_26",
+  "label": "26",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 26: Luzern, Brüelstrasse → Luzern, Unterlöchli",
+   "Bus 26: Luzern, Unterlöchli → Luzern, Brüelstrasse",
+   "Bus 26: Luzern, Brüelstrasse → Unterlöchli → Ebikon, Ottigenbühl",
+   "Bus 26: Ebikon, Ottigenbühl → Unterlöchli → Luzern, Brüelstrasse"
+  ],
+  "relationen": [
+   1403904,
+   1403906,
+   1405154,
+   1405155
+  ]
+ },
+ "bus_VBL_23": {
+  "id": "bus_VBL_23",
+  "label": "23",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 23: Gisikon, Weitblick → Ebikon, Bahnhof",
+   "Bus 23: Ebikon, Bahnhof → Gisikon, Weitblick",
+   "Bus 23: Hünenberg, Rothus → Ebikon, Bahnhof",
+   "Bus 23: Ebikon, Bahnhof → Hünenberg, Rothus"
+  ],
+  "relationen": [
+   1403977,
+   1403978,
+   20608665,
+   20608666
+  ]
+ },
+ "bus_VBL_22": {
+  "id": "bus_VBL_22",
+  "label": "22",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 22: Perlen, Fabrik → Ebikon, Bahnhof",
+   "Bus 22: Ebikon, Bahnhof → Perlen, Fabrik",
+   "Bus 22: Gisikon-Root, Bahnhof → Ebikon, Bahnhof",
+   "Bus 22: Ebikon, Bahnhof → Gisikon-Root, Bahnhof"
+  ],
+  "relationen": [
+   1404357,
+   1404358,
+   11820567,
+   11820568
+  ]
+ },
+ "bus_AAGR_51": {
+  "id": "bus_AAGR_51",
+  "label": "51",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 51: Rain → Emmenbrücke Kapf, Bahnhof",
+   "Bus 51: Emmenbrücke Kapf, Bahnhof → Rain",
+   "Bus 51: Rain → Luzern",
+   "Bus 51: Luzern → Rain"
+  ],
+  "relationen": [
+   1407239,
+   1407242,
+   11821846,
+   11821847
+  ]
+ },
+ "bus_AAGR_50": {
+  "id": "bus_AAGR_50",
+  "label": "50",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 50: Menziken → Luzern",
+   "Bus 50: Luzern → Menziken"
+  ],
+  "relationen": [
+   1407240,
+   1407241
+  ]
+ },
+ "bus_VBL_24": {
+  "id": "bus_VBL_24",
+  "label": "24",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 24: Luzern, Bahnhof → Meggen, Tschädigen",
+   "Bus 24: Meggen, Tschädigen → Luzern, Bahnhof",
+   "Bus 24: Luzern, Bahnhof → Gottlieben → Meggen, Tschädigen"
+  ],
+  "relationen": [
+   1414003,
+   1414004,
+   1414006
+  ]
+ },
+ "bus_AAGR_46": {
+  "id": "bus_AAGR_46",
+  "label": "46",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 46: Rothenburg, Bahnhof West → Luzern, Ruopigen Zentrum",
+   "Bus 46: Rothenburg, Wahligen Nord → Emmenbrücke, Bahnhof",
+   "Bus 46: Emmenbrücke, Bahnhof Süd → Rothenburg, Wahligen Nord",
+   "Bus 46: Rothenburg, Wahligen Nord → Rothenburg, Bahnhof Ost",
+   "Bus 46: Rothenburg, Bahnhof Ost → Rothenburg, Wahligen Nord"
+  ],
+  "relationen": [
+   1418324,
+   1418325,
+   1418326,
+   17179080,
+   17179081
+  ]
+ },
+ "bus_AAGU_411": {
+  "id": "bus_AAGU_411",
+  "label": "411",
+  "color": "65c28a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGU",
+  "network": "CH-UR",
+  "betreiber_osm": [
+   "AAGU"
+  ],
+  "namen": [
+   "Bus 411: Göschenen → Göscheneralp",
+   "Bus 411: Göscheneralp → Göschenen"
+  ],
+  "relationen": [
+   1552355,
+   12292027
+  ]
+ },
+ "bus_PostAuto_AG_162": {
+  "id": "bus_PostAuto_AG_162",
+  "label": "162",
+  "color": "e49e00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 162: Meiringen => Andermatt",
+   "Bus 162: Andermatt => Meiringen",
+   "Bus 162: Meiringen => Steingletscher",
+   "Bus 162: Steingletscher => Meiringen"
+  ],
+  "relationen": [
+   1552373,
+   4482138,
+   4482140,
+   4482142
+  ]
+ },
+ "bus_AAGU_401": {
+  "id": "bus_AAGU_401",
+  "label": "401",
+  "color": "ea1a2a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGU",
+  "network": "CH-UR",
+  "betreiber_osm": [
+   "AAGU"
+  ],
+  "namen": [
+   "Bus 401: Göschenen, Bahnhof → Flüelen, Gruonbach",
+   "Bus 401: Schattdorf, Rossgiesen → Flüelen, Gruonbach",
+   "Bus 401: Flüelen, Gruonbach → Schattdorf, Rossgiessen",
+   "Bus 401: Flüelen, Gruonbach → Göschenen, Bahnhof",
+   "Bus 401: Amsteg, Dorf → Flüelen, Gruonbach",
+   "Bus 401: Flüelen, Gruonbach → Amsteg, Dorf",
+   "Bus 401: Erstfeld, Bahnhof → Flüelen, Gruonbach",
+   "Bus 401: Flüelen, Gruonbach → Erstfeld, Bahnhof"
+  ],
+  "relationen": [
+   1559793,
+   11331346,
+   11331347,
+   11331364,
+   12292014,
+   12292015,
+   15347344,
+   15347345
+  ]
+ },
+ "bus_ARAG_63": {
+  "id": "bus_ARAG_63",
+  "label": "63",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ARAG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "ARAG"
+  ],
+  "namen": [
+   "Bus 63: Sursee → Käppelimatt bei Willisau",
+   "Bus 63: Käppelimatt bei Willisau → Sursee",
+   "Bus 63: Willisau → Sursee",
+   "Bus 63: Sursee → Willisau"
+  ],
+  "relationen": [
+   1611969,
+   1636831,
+   11833207,
+   11833208
+  ]
+ },
+ "bus_STI_2": {
+  "id": "bus_STI_2",
+  "label": "2",
+  "color": "3a3982",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 2: Thun, Bahnhof → Schorenfriedhof",
+   "Bus 2: Thun, Schorenfriedhof → Bahnhof"
+  ],
+  "relationen": [
+   1726182,
+   7548115
+  ]
+ },
+ "bus_PostAuto_AG_31_061": {
+  "id": "bus_PostAuto_AG_31_061",
+  "label": "31.061",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [],
+  "relationen": [
+   1738714,
+   1738715
+  ]
+ },
+ "bus_PostAuto_AG_681": {
+  "id": "bus_PostAuto_AG_681",
+  "label": "681",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 681: Andermatt => Oberwald",
+   "Bus 681: Oberwald => Andermatt"
+  ],
+  "relationen": [
+   1744494,
+   20134831
+  ]
+ },
+ "bus_AAGR_41": {
+  "id": "bus_AAGR_41",
+  "label": "41",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 41: Emmenbrücke, Schönbühl → Luzern Littau, Bahnhof",
+   "Bus 41: Luzern Littau, Bahnhof → Emmenbrücke, Schönbühl",
+   "Bus 41: Emmenbrücke, Bahnhof Süd → Emmenbrücke, Schönbühl",
+   "Bus 41: Emmenbrücke, Schönbühl → Emmenbrücke, Bahnhof Süd"
+  ],
+  "relationen": [
+   1752868,
+   1752869,
+   11822273,
+   11822274
+  ]
+ },
+ "bus_AAGR_42": {
+  "id": "bus_AAGR_42",
+  "label": "42",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 42: Luzern, Waldstrasse → Emmenbrücke, Schönbühl",
+   "Bus 42: Emmenbrücke, Schönbühl → Luzern, Waldstrasse"
+  ],
+  "relationen": [
+   1752870,
+   1752871
+  ]
+ },
+ "bus_AAGR_43": {
+  "id": "bus_AAGR_43",
+  "label": "43",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 43: Emmenbrücke, Bösfeld → Luzern, Waldstrasse",
+   "Bus 43: Luzern, Waldstrasse → Emmenbrücke, Bösfeld"
+  ],
+  "relationen": [
+   1752872,
+   1752873
+  ]
+ },
+ "bus_AAGR_44": {
+  "id": "bus_AAGR_44",
+  "label": "44",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 44: Emmen, Flugzeugwerke → Emmenbrücke, Bösfeld",
+   "Bus 44: Emmenbrücke, Bösfeld → Emmen, Flugzeugwerke"
+  ],
+  "relationen": [
+   1752874,
+   1752875
+  ]
+ },
+ "bus_AAGR_45": {
+  "id": "bus_AAGR_45",
+  "label": "45",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 45: Emmenbrücke, Bösfeld → Chörbli",
+   "Bus 45: Emmenbrücke, Chörbli → Bösfeld"
+  ],
+  "relationen": [
+   1752877,
+   11822277
+  ]
+ },
+ "bus_PostAuto_AG_398": {
+  "id": "bus_PostAuto_AG_398",
+  "label": "398",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "A-Welle;Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 398: Beinwil am See → Beromünster",
+   "Bus 398: Beromünster → Beinwil am See"
+  ],
+  "relationen": [
+   1868421,
+   10807919
+  ]
+ },
+ "bus_PostAuto_AG_311": {
+  "id": "bus_PostAuto_AG_311",
+  "label": "311",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-UR;Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 311: Stans → Ennetbürgen → Seelisberg",
+   "Bus 311: Seelisberg → Stans",
+   "Bus 311: Seelisberg → Ennetbürgen → Stans",
+   "Bus 311: Stans → Seelisberg",
+   "Bus 311: Stans, Länderpark → Bahnhof",
+   "Bus 311: Stans, Bahnhof → Länderpark",
+   "Bus 311: Beckenried → Ennetbürgen → Stans",
+   "Bus 311: Stans → Ennetbürgen → Beckenried",
+   "Bus 311: Ennetbürgen → Stans",
+   "Bus 311: Stans → Ennetbürgen",
+   "Bus 311: Stans → Buochs → Ennetbürgen",
+   "Bus 311: Ennetbürgen → Buochs → Stans"
+  ],
+  "relationen": [
+   1873803,
+   4135303,
+   4135304,
+   4135305,
+   12274742,
+   12274743,
+   17538328,
+   17538329,
+   20616234,
+   20616235,
+   20616236,
+   20616237
+  ]
+ },
+ "bus_PostAuto_AG_661~47.17_8.61": {
+  "id": "bus_PostAuto_AG_661~47.17_8.61",
+  "label": "661",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 661: Finstersee, Bostadel => Menzingen, Post",
+   "Bus 661: Menzingen, Post => Finstersee, Bostadel"
+  ],
+  "relationen": [
+   2016170,
+   2016171
+  ]
+ },
+ "bus_PostAuto_AG_551~47.14_8.73": {
+  "id": "bus_PostAuto_AG_551~47.14_8.73",
+  "label": "551",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 551: Einsiedeln → Biberbrugg",
+   "Bus 551: Biberbrugg → Einsiedeln"
+  ],
+  "relationen": [
+   2030644,
+   2030645
+  ]
+ },
+ "bus_PostAuto_AG_554": {
+  "id": "bus_PostAuto_AG_554",
+  "label": "554",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 554: Einsiedeln → Brunni SZ",
+   "Bus 554: Brunni SZ → Einsiedeln"
+  ],
+  "relationen": [
+   2031372,
+   2031373
+  ]
+ },
+ "bus_PostAuto_AG_555": {
+  "id": "bus_PostAuto_AG_555",
+  "label": "555",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 555: Einsiedeln → Hoch-Ybrig, Talstation Laucheren",
+   "Bus 555: Hoch-Ybrig, Talstation Laucheren → Einsiedeln"
+  ],
+  "relationen": [
+   2035652,
+   2035653
+  ]
+ },
+ "bus_AAGS_505": {
+  "id": "bus_AAGS_505",
+  "label": "505",
+  "color": "f9a64a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 505: Schwyz, Bahnhof → Hoch-Ybrig",
+   "Bus 505: Hoch-Ybrig → Schwyz, Bahnhof"
+  ],
+  "relationen": [
+   2035706,
+   2035707
+  ]
+ },
+ "bus_PostAuto_AG_556": {
+  "id": "bus_PostAuto_AG_556",
+  "label": "556",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 556: Einsiedeln → Hoch-Ybrig, Talstation Weglosen",
+   "Bus 556: Hoch-Ybrig, Talstation Weglosen → Einsiedeln"
+  ],
+  "relationen": [
+   2036197,
+   2036198
+  ]
+ },
+ "bus_PostAuto_AG_553~47.11_8.80": {
+  "id": "bus_PostAuto_AG_553~47.11_8.80",
+  "label": "553",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 553: Einsiedeln → Studen SZ",
+   "Bus 553: Studen SZ → Einsiedeln"
+  ],
+  "relationen": [
+   2054736,
+   2054737
+  ]
+ },
+ "bus_PostAuto_AG_552~47.14_8.77": {
+  "id": "bus_PostAuto_AG_552~47.14_8.77",
+  "label": "552",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 552: Einsiedeln → Egg SZ",
+   "Bus 552: Egg SZ → Einsiedeln"
+  ],
+  "relationen": [
+   2060576,
+   15571332
+  ]
+ },
+ "bus_PostAuto_AG_31_105": {
+  "id": "bus_PostAuto_AG_31_105",
+  "label": "31.105",
+  "color": "ffed71",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 105: Unterseen => Gsteigwiler",
+   "Bus 105: Gsteigwiler => Unterseen"
+  ],
+  "relationen": [
+   2061849,
+   2061874
+  ]
+ },
+ "bus_PostAuto_AG_31_102": {
+  "id": "bus_PostAuto_AG_31_102",
+  "label": "31.102",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 102: Interlaken West => Ringgenberg",
+   "Bus 102: Ringgenberg => Interlaken West",
+   "Bus 102: Interlaken West => Niederried bei Interlaken",
+   "Bus 102: Niederried bei Interlaken => Interlaken West"
+  ],
+  "relationen": [
+   2062201,
+   2062541,
+   4276343,
+   4276344
+  ]
+ },
+ "bus_PostAuto_AG_31_101": {
+  "id": "bus_PostAuto_AG_31_101",
+  "label": "31.101",
+  "color": "808080",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 101: Beatenberg => Interlaken West",
+   "Bus 101: Interlaken West => Beatenberg"
+  ],
+  "relationen": [
+   2070605,
+   2070716
+  ]
+ },
+ "bus_AAGS_503": {
+  "id": "bus_AAGS_503",
+  "label": "503",
+  "color": "006137",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 503: Rickenbach SZ, Stalden → Seewen SZ, Seewen Markt",
+   "Bus 503: Seewen SZ, Seewen Markt → Schwyz, Zentrum → Rickenbach SZ, Stalden",
+   "Bus 503: Rickenbach SZ, Stalden → Schwyz, Bahnhof",
+   "Bus 503: Schwyz, Bahnhof → Rickenbach SZ, Stalden"
+  ],
+  "relationen": [
+   2082830,
+   2082831,
+   11770395,
+   11770396
+  ]
+ },
+ "bus_AAGS_507": {
+  "id": "bus_AAGS_507",
+  "label": "507",
+  "color": "6f3f00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 507: Biberbrugg, Bahnhof → Schwyz, Zentrum",
+   "Bus 507: Schwyz, Zentrum → Biberbrugg, Bahnhof",
+   "Bus 507: Schwyz, Zentrum → Sattel, Krone",
+   "Bus 507: Sattel, Krone → Schwyz, Zentrum",
+   "Bus 507: Schwyz, Zentrum → Schindellegi, Chaltenboden",
+   "Bus 507: Schindellegi, Chaltenboden → Schwyz, Zentrum"
+  ],
+  "relationen": [
+   2084198,
+   2084199,
+   10717374,
+   10717375,
+   12017145,
+   12017146
+  ]
+ },
+ "bus_ZVB_602": {
+  "id": "bus_ZVB_602",
+  "label": "602",
+  "color": "66c9f0",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 602: Zug, Bahnhofplatz → Menzingen, Kreuzegg",
+   "Bus 602: Menzingen, Kreuzegg → Zug, Bahnhofplatz"
+  ],
+  "relationen": [
+   2096458,
+   2096459
+  ]
+ },
+ "bus_ZVB_603": {
+  "id": "bus_ZVB_603",
+  "label": "603",
+  "color": "a0d15f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 603: Zug, Schönegg → Zug, Metalli/Bahnhof → Baar, Lättich",
+   "Bus 603: Baar, Lättich → Zug, Metalli/Bahnhof → Zug, Schönegg"
+  ],
+  "relationen": [
+   2096479,
+   2096480
+  ]
+ },
+ "bus_ZVB_604": {
+  "id": "bus_ZVB_604",
+  "label": "604",
+  "color": "ee901f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 604: Zug, Bahnhofplatz → Inwil bei Baar → Blickensdorf, Dorf",
+   "Bus 604: Blickensdorf, Dorf → Inwil bei Baar → Zug, Bahnhofplatz",
+   "Bus 604: Baar, Bahnhof → Inwil bei Baar → Zug, Bahnhofplatz",
+   "Bus 604: Zug, Bahnhofplatz → Inwil bei Baar → Baar, Bahnhof"
+  ],
+  "relationen": [
+   2098892,
+   6260163,
+   12044343,
+   12044344
+  ]
+ },
+ "bus_ZVB_609": {
+  "id": "bus_ZVB_609",
+  "label": "609",
+  "color": "77201f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 609: Oberägeri, Station → Sattel, Gondelbahn",
+   "Bus 609: Sattel, Gondelbahn → Oberägeri, Station",
+   "Bus 609: Morgarten, Hotel → Oberägeri, Station",
+   "Bus 609: Oberägeri, Station → Morgarten, Hotel"
+  ],
+  "relationen": [
+   2115142,
+   2115143,
+   11757099,
+   11757100
+  ]
+ },
+ "bus_ZVB_605": {
+  "id": "bus_ZVB_605",
+  "label": "605",
+  "color": "0a8a3a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 605: Walchwil, Bahnhof → Zug, Bahnhofplatz",
+   "Bus 605: Zug, Bahnhofplatz → St. Adrian → Walchwil, Bahnhof"
+  ],
+  "relationen": [
+   2117048,
+   2117050
+  ]
+ },
+ "bus_ZVB_606": {
+  "id": "bus_ZVB_606",
+  "label": "606",
+  "color": "2f2a7f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 606: Zug, Steinhof → Steinhausen → Cham, Bahnhof",
+   "Bus 606: Cham, Bahnhof → Steinhausen → Zug, Postplatz",
+   "Bus 606: Steinhausen, Birkenhalde → Zug, Steinhof",
+   "Bus 606: Zug, Steinhof → Steinhausen, Birkenhalde"
+  ],
+  "relationen": [
+   2117174,
+   6260682,
+   11757094,
+   11757095
+  ]
+ },
+ "bus_ZVB_611": {
+  "id": "bus_ZVB_611",
+  "label": "611",
+  "color": "8a3a80",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 611: Oberwil bei Zug, Klinik Zugersee → Zug, Metalli/Bahnhof → Zug, St. Johannes",
+   "Bus 611: Zug, St. Johannes → Zug, Metalli/Bahnhof → Oberwil bei Zug, Klinik Zugersee",
+   "Bus 611: Oberwil bei Zug, Klinik Zugersee → Tellenmatt → Zug, Metalli/Bahnhof → Zug, St. Johannes"
+  ],
+  "relationen": [
+   2118175,
+   2118176,
+   9726289
+  ]
+ },
+ "bus_ZVB_613": {
+  "id": "bus_ZVB_613",
+  "label": "613",
+  "color": "2a7ac0",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 613: Zug, Obersack → Zug, Bahnhofplatz",
+   "Bus 613: Zug, Bahnhofplatz → Zug, Obersack"
+  ],
+  "relationen": [
+   2120188,
+   2120189
+  ]
+ },
+ "bus_STI_4": {
+  "id": "bus_STI_4",
+  "label": "4",
+  "color": "00a650",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 4: Thun, Bahnhof → Lerchenfeld",
+   "Bus 4: Thun, Lerchenfeld → Bahnhof",
+   "Bus 4: Thun, Bahnhof → Forstweg"
+  ],
+  "relationen": [
+   2129051,
+   6972822,
+   20805469
+  ]
+ },
+ "bus_STI_6": {
+  "id": "bus_STI_6",
+  "label": "6",
+  "color": "d60080",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 6: Thun, Bahnhof → Westquartier",
+   "Bus 6: Thun, Westquartier → Bahnhof",
+   "Bus 6: Thun, Bahnhof → Allmendhof"
+  ],
+  "relationen": [
+   2129052,
+   7548190,
+   12266993
+  ]
+ },
+ "bus_BSF_347": {
+  "id": "bus_BSF_347",
+  "label": "347",
+  "color": "2a8fca",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BSF",
+  "network": "A-Welle",
+  "betreiber_osm": [
+   "BSF"
+  ],
+  "namen": [
+   "Bus 347: Sins → Fenkrieden",
+   "Bus 347: Aettenschwil → Auw → Sins",
+   "Bus 347: Sins → Aettenschwil",
+   "Bus 347: Fenkrieden → Sins",
+   "Bus 347: Fenkrieden → Aettenschwil → Sins",
+   "Bus 347: Sins → Auw → Aettenschwil"
+  ],
+  "relationen": [
+   2243016,
+   10732606,
+   10732607,
+   10732608,
+   10908452,
+   15447758
+  ]
+ },
+ "bus_PostAuto_AG_321~46.99_8.36": {
+  "id": "bus_PostAuto_AG_321~46.99_8.36",
+  "label": "321",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 321: Stansstad → Obbürgen, Moos → Bürgenstock",
+   "Bus 321: Stansstad → Obbürgen → Bürgenstock",
+   "Bus 321: Bürgenstock → Stansstad"
+  ],
+  "relationen": [
+   2245511,
+   12273976,
+   12273977
+  ]
+ },
+ "bus_PostAuto_AG_31_103": {
+  "id": "bus_PostAuto_AG_31_103",
+  "label": "31.103",
+  "color": "000000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 103: Interlaken West => Bönigen",
+   "Bus 103: Bönigen => Interlaken Ost",
+   "Bus 103: Interlaken West => Iseltwald",
+   "Bus 103: Iseltwald => Interlaken West"
+  ],
+  "relationen": [
+   2278851,
+   2278863,
+   2279036,
+   2279352
+  ]
+ },
+ "bus_AAGS_523": {
+  "id": "bus_AAGS_523",
+  "label": "523",
+  "color": "009570",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 523: Arth-Goldau, Bahnhof → Sattel, Krone",
+   "Bus 523: Sattel, Krone → Arth-Goldau, Bahnhof"
+  ],
+  "relationen": [
+   2279902,
+   2279903
+  ]
+ },
+ "bus_PostAuto_AG_31_104": {
+  "id": "bus_PostAuto_AG_31_104",
+  "label": "31.104",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 104: Interlaken Ost => Stadtfeld",
+   "Bus 104: Stadtfeld => Interlaken Ost"
+  ],
+  "relationen": [
+   2282882,
+   3378284
+  ]
+ },
+ "bus_PostAuto_AG_31_106": {
+  "id": "bus_PostAuto_AG_31_106",
+  "label": "31.106",
+  "color": "f67c13",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 106: Habkern => Interlaken West",
+   "Bus 106: Interlaken West => Habkern"
+  ],
+  "relationen": [
+   2283563,
+   2442649
+  ]
+ },
+ "bus_ZVB_642": {
+  "id": "bus_ZVB_642",
+  "label": "642",
+  "color": "601070",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 642: Cham, Bahnhof → Cham, Langacker → Cham, Niederwil",
+   "Bus 642: Cham, Niederwil → Cham, Langacker → Cham, Bahnhof",
+   "Bus 642: Hagendorn, Rumentikon → Cham, Langacker",
+   "Bus 642: Cham, Langacker → Cham, Bahnhof",
+   "Bus 642: Cham, Bahnhof → Cham, Langacker"
+  ],
+  "relationen": [
+   2344599,
+   2344600,
+   10543015,
+   11757092,
+   11757093
+  ]
+ },
+ "bus_ZVB_643": {
+  "id": "bus_ZVB_643",
+  "label": "643",
+  "color": "c0aa7a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 643: Hagendorn, Rumentikon → Cham, Bahnhof",
+   "Bus 643: Cham, Bahnhof → Hagendorn, Rumentikon",
+   "Bus 643: Cham, Oberwil → Cham, Bahnhof",
+   "Bus 643: Cham, Bahnhof → Cham, Oberwil"
+  ],
+  "relationen": [
+   2344712,
+   6619130,
+   15861287,
+   15861288
+  ]
+ },
+ "bus_ARAG_65": {
+  "id": "bus_ARAG_65",
+  "label": "65",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ARAG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "ARAG"
+  ],
+  "namen": [
+   "Bus 65: Sursee, Bahnhof → Nottwil, Wysshüsli",
+   "Bus 65: Nottwil, Wysshüsli → Sursee, Bahnhof"
+  ],
+  "relationen": [
+   2413118,
+   2413137
+  ]
+ },
+ "bus_PostAuto_AG_111~46.65_7.85": {
+  "id": "bus_PostAuto_AG_111~46.65_7.85",
+  "label": "111",
+  "color": "f24caf",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Ortsbus Interlaken",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 111: Saxeten => Wilderswil, Bahnhof",
+   "Bus 111: Wilderswil, Bahnhof => Saxeten"
+  ],
+  "relationen": [
+   2443856,
+   2443857
+  ]
+ },
+ "bus_ARAG_62": {
+  "id": "bus_ARAG_62",
+  "label": "62",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ARAG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "ARAG"
+  ],
+  "namen": [
+   "Bus 62: Sursee → Ruswil",
+   "Bus 62: Ruswil → Sursee",
+   "Bus 62: Buttisholz → Sursee",
+   "Bus 62: Sursee → Buttisholz"
+  ],
+  "relationen": [
+   2474671,
+   2474721,
+   20342462,
+   20342463
+  ]
+ },
+ "bus_AS_544": {
+  "id": "bus_AS_544",
+  "label": "544",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AS",
+  "network": "Ostwind",
+  "betreiber_osm": [
+   "AS"
+  ],
+  "namen": [
+   "Bus 544: Kies (Niederental) → Schwanden GL",
+   "Bus 544: Schwanden GL → Kies (Niederental)"
+  ],
+  "relationen": [
+   2783461,
+   2783462
+  ]
+ },
+ "bus_PAZ_230": {
+  "id": "bus_PAZ_230",
+  "label": "230",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PAZ",
+  "network": "ZVV",
+  "betreiber_osm": [
+   "PAZ"
+  ],
+  "namen": [
+   "Bus 230: Maschwanden, Dorf → Mettmenstetten, Bahnhof",
+   "Bus 230: Mettmenstetten, Bahnhof → Maschwanden, Dorf"
+  ],
+  "relationen": [
+   2805961,
+   2806054
+  ]
+ },
+ "ferry_BLS_brs_3470": {
+  "id": "ferry_BLS_brs_3470",
+  "label": "3470",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "BLS-brs",
+  "network": "Brienzersee",
+  "betreiber_osm": [
+   "BLS-brs"
+  ],
+  "namen": [
+   "Schiff 3470: Brienz => Interlaken Ost",
+   "Schiff 3470: Interlaken Ost => Brienz"
+  ],
+  "relationen": [
+   3088447,
+   3088448,
+   3088449,
+   3088450,
+   3088451,
+   3088452
+  ]
+ },
+ "ferry_BLS_ths_3310": {
+  "id": "ferry_BLS_ths_3310",
+  "label": "3310",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "BLS-ths",
+  "network": "Thunersee",
+  "betreiber_osm": [
+   "BLS-ths"
+  ],
+  "namen": [
+   "Schiff 3310: Kaffe/Kuchenfahrt",
+   "BAT 3310: Beatenbucht => Thun Kurs 126",
+   "BAT 3310: Interlaken West => Thun Kurs 16",
+   "BAT 3310: Interlaken West => Thun Kurs 8,10,14",
+   "Schiff 3310: Niederhornexpress",
+   "Schiff 3310: OaSee",
+   "BAT 3310: Thun => Beatenbucht Kurs 125",
+   "BAT 3310: Thun => Interlaken West Kurs 15",
+   "BAT 3310: Thun->Interlaken Kurs 7"
+  ],
+  "relationen": [
+   3088611,
+   3088722,
+   3088723,
+   3088724,
+   3088725,
+   3088726,
+   3088727,
+   3088728,
+   18630434
+  ]
+ },
+ "ferry_ohne_Betreiber_3310": {
+  "id": "ferry_ohne_Betreiber_3310",
+  "label": "3310",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [
+   "BAT 3310: Thun => Interlaken West Kurs 9,13,19,21"
+  ],
+  "relationen": [
+   3088731
+  ]
+ },
+ "bus_PostAuto_AG_31_141": {
+  "id": "bus_PostAuto_AG_31_141",
+  "label": "31.141",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 141: Stechelberg => Lauterbrunnen Bahnhof",
+   "Bus 141: Lauterbrunnen Bahnhof => Stechelberg"
+  ],
+  "relationen": [
+   3091575,
+   3091576
+  ]
+ },
+ "bus_Postauto_Berner_Oberland_31_142": {
+  "id": "bus_Postauto_Berner_Oberland_31_142",
+  "label": "31.142",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Postauto Berner Oberland",
+  "network": "Libero",
+  "betreiber_osm": [
+   "Postauto Berner Oberland"
+  ],
+  "namen": [
+   "Bus 142: Isenfluh => Lauterbrunnen Bahnhof"
+  ],
+  "relationen": [
+   3091577
+  ]
+ },
+ "bus_PostAuto_AG_31_142": {
+  "id": "bus_PostAuto_AG_31_142",
+  "label": "31.142",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 142: Lauterbrunnen Bahnhof => Isenfluh"
+  ],
+  "relationen": [
+   3091932
+  ]
+ },
+ "bus_PostAuto_AG_85": {
+  "id": "bus_PostAuto_AG_85",
+  "label": "85",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 85: Triengen → Münchrüti → Sursee",
+   "Bus 85: Sursee → Münchrüti → Triengen",
+   "Bus 85: Schöftland → Rothüsli → Sursee",
+   "Bus 85: Sursee → Rothüsli → Schöftland",
+   "Bus 85: Schöftland → Sursee",
+   "Bus 85: Sursee → Schöftland",
+   "Bus 85: Schöftland → Münchrüti → Sursee",
+   "Bus 85: Sursee → Münchrüti → Schöftland",
+   "Bus 85: Triengen → Schöftland",
+   "Bus 85: Schöftland → Triengen"
+  ],
+  "relationen": [
+   3286252,
+   10926085,
+   10926086,
+   10926087,
+   11656945,
+   11656946,
+   11659035,
+   11659036,
+   11659037,
+   11659038
+  ]
+ },
+ "bus_PostAuto_AG_31_155": {
+  "id": "bus_PostAuto_AG_31_155",
+  "label": "31.155",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 155: Axalp => Brienz BE",
+   "Bus 155: Brienz BE => Axalp"
+  ],
+  "relationen": [
+   3378859,
+   12337857
+  ]
+ },
+ "bus_STI_126": {
+  "id": "bus_STI_126",
+  "label": "126",
+  "color": "f788ce",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 126: Bussalp => Grindelwald",
+   "Bus 126: Grindelwald => Bussalp"
+  ],
+  "relationen": [
+   3379122,
+   4401284
+  ]
+ },
+ "bus_STI_127": {
+  "id": "bus_STI_127",
+  "label": "127",
+  "color": "810bc1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 127: Waldspitz => Grindelwald (Sommer)",
+   "Bus 127: Grindelwald => Waldspitz (Sommer)"
+  ],
+  "relationen": [
+   3379750,
+   19580204
+  ]
+ },
+ "bus_STI_128": {
+  "id": "bus_STI_128",
+  "label": "128",
+  "color": "008000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 128: Grindelwald => Schwarzwaldalp (Sommer)",
+   "Bus 128: Schwarzwaldalp => Grindelwald (Sommer)"
+  ],
+  "relationen": [
+   3379886,
+   3380721
+  ]
+ },
+ "bus_STI_122": {
+  "id": "bus_STI_122",
+  "label": "122",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 122: Bodmi => Gletscherschlucht (Winter)",
+   "Bus 122: Gletscherschlucht => Klusi (Sommer)",
+   "Bus 122: Klusi => Gletscherschlucht (Sommer)"
+  ],
+  "relationen": [
+   3380722,
+   3380724,
+   4344151
+  ]
+ },
+ "bus_AVG_122": {
+  "id": "bus_AVG_122",
+  "label": "122",
+  "color": "ff0000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AVG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "AVG"
+  ],
+  "namen": [
+   "Bus 122: Gletscherschlucht->Bodmi (Winter)"
+  ],
+  "relationen": [
+   3380723
+  ]
+ },
+ "bus_AVG_123": {
+  "id": "bus_AVG_123",
+  "label": "123",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AVG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "AVG"
+  ],
+  "namen": [
+   "Bus 123: Itramen => Kirche"
+  ],
+  "relationen": [
+   3382615
+  ]
+ },
+ "bus_STI_123": {
+  "id": "bus_STI_123",
+  "label": "123",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 123: Kirche => Itramen"
+  ],
+  "relationen": [
+   3382616
+  ]
+ },
+ "bus_BALA_107": {
+  "id": "bus_BALA_107",
+  "label": "107",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BALA",
+  "network": "BusAlpin",
+  "betreiber_osm": [
+   "BALA"
+  ],
+  "namen": [],
+  "relationen": [
+   3391086,
+   3391087
+  ]
+ },
+ "bus_PostAuto_AG_31_151": {
+  "id": "bus_PostAuto_AG_31_151",
+  "label": "31.151",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 151: Brienz BE, Rössliplatz => Brienzwiler, Bahnhof",
+   "Bus 151: Brienz BE => Brienzwiler, Banholzfluh",
+   "Bus 151: Brienz BE => Brünig-Hasliberg",
+   "Bus 151: Brienz BE => Brienzwiler",
+   "Bus 151: Brienzwiler, Banholzfluh => Brienz BE",
+   "Bus 151: Brienzwiler => Brienz BE",
+   "Bus 151: Brienzwiler, Bahnhof => Brienz BE, Rössliplatz",
+   "Bus 151: Brünig-Hasliberg => Brienz BE",
+   "Bus 151: Hasliberg Reuti => Brienz BE",
+   "Bus 151: Brienz BE, Bahnhof => Wisplatz => Bahnhof"
+  ],
+  "relationen": [
+   3391088,
+   3391727,
+   4430507,
+   4430508,
+   4431326,
+   4431693,
+   4431694,
+   4431695,
+   4435212,
+   12337855
+  ]
+ },
+ "bus_STI_41": {
+  "id": "bus_STI_41",
+  "label": "41",
+  "color": "529dba",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 41: Innereriz => Thun",
+   "Bus 41: Thun => Innereriz"
+  ],
+  "relationen": [
+   3411887,
+   3411888
+  ]
+ },
+ "bus_STI_25": {
+  "id": "bus_STI_25",
+  "label": "25",
+  "color": "601f21",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 25: Sigriswil → Thun",
+   "Bus 25: Thun → Sigriswil",
+   "Bus 25: Sigriswil → Gunten",
+   "Bus 25: Gunten → Sigriswil"
+  ],
+  "relationen": [
+   3422189,
+   3422447,
+   11702929,
+   11702930
+  ]
+ },
+ "bus_STI_24": {
+  "id": "bus_STI_24",
+  "label": "24",
+  "color": "f391bc",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 24: Oberhofen am Thunersee => Sigriswil",
+   "Bus 24: Sigriswil => Oberhofen am Thunersee"
+  ],
+  "relationen": [
+   3422206,
+   3422497
+  ]
+ },
+ "bus_PostAuto_AG_70": {
+  "id": "bus_PostAuto_AG_70",
+  "label": "70",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 70: Rothenburg → Sempach Station",
+   "Bus 70: Sempach Station → Rothenburg"
+  ],
+  "relationen": [
+   3431685,
+   3431686
+  ]
+ },
+ "bus_PostAuto_AG_342~46.92_8.26": {
+  "id": "bus_PostAuto_AG_342~46.92_8.26",
+  "label": "342",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 342: Sarnen → Alpnach Dorf",
+   "Bus 342: Alpnach Dorf → Sarnen"
+  ],
+  "relationen": [
+   3511842,
+   12285827
+  ]
+ },
+ "bus_AAGR_382": {
+  "id": "bus_AAGR_382",
+  "label": "382",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 382: Hergiswil NW, Bahnhof → Obermatt → Bahnhof"
+  ],
+  "relationen": [
+   3531478
+  ]
+ },
+ "bus_PostAuto_AG_261": {
+  "id": "bus_PostAuto_AG_261",
+  "label": "261",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 261: Menznau → Menzberg",
+   "Bus 261: Menzberg → Menznau"
+  ],
+  "relationen": [
+   3566566,
+   3566570
+  ]
+ },
+ "bus_PostAuto_AG_89~47.15_8.18": {
+  "id": "bus_PostAuto_AG_89~47.15_8.18",
+  "label": "89",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 89: Gunzwil, Bäch → Sempach Station",
+   "Bus 89: Sempach Station → Gunzwil, Bäch"
+  ],
+  "relationen": [
+   3567156,
+   11660768
+  ]
+ },
+ "bus_PostAuto_AG_324~46.95_8.38": {
+  "id": "bus_PostAuto_AG_324~46.95_8.38",
+  "label": "324",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 324: Büren NW → Stans",
+   "Bus 324: Stans → Büren NW"
+  ],
+  "relationen": [
+   3580688,
+   3580689
+  ]
+ },
+ "bus_AFA_271": {
+  "id": "bus_AFA_271",
+  "label": "271",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": null,
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 271: Sparenmoos->Zweisimmen",
+   "Bus 271: Zweisimmen->Sparenmoos"
+  ],
+  "relationen": [
+   3613959,
+   3613969
+  ]
+ },
+ "bus_EAB_301": {
+  "id": "bus_EAB_301",
+  "label": "301",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "EAB",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "EAB"
+  ],
+  "namen": [
+   "Bus 301: Engelberg, Titlisbahn → Kurpark → Titlisbahn"
+  ],
+  "relationen": [
+   3635745
+  ]
+ },
+ "bus_EAB_302": {
+  "id": "bus_EAB_302",
+  "label": "302",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "EAB",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "EAB"
+  ],
+  "namen": [
+   "Bus 302: Engelberg, Titlisbahn → Fürenalpbahn",
+   "Bus 302: Engelberg, Fürenalpbahn → Titlisbahn",
+   "Bus 302: Engelberg, Titlisbahn → Brunnibahn → Fürenalpbahn",
+   "Bus 302: Engelberg, Eienwäldli → Titlisbahn",
+   "Bus 302: Engelberg, Titlisbahn → Eienwäldli"
+  ],
+  "relationen": [
+   3635746,
+   3635747,
+   3635752,
+   12289427,
+   12289428
+  ]
+ },
+ "bus_EAB_303": {
+  "id": "bus_EAB_303",
+  "label": "303",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "EAB",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "EAB"
+  ],
+  "namen": [
+   "Bus 303: Engelberg, Titlisbahn → Neuschwändi",
+   "Bus 303: Engelberg, Neuschwändi → Titlisbahn"
+  ],
+  "relationen": [
+   3635748,
+   3635749
+  ]
+ },
+ "bus_EAB_304": {
+  "id": "bus_EAB_304",
+  "label": "304",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "EAB",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "EAB"
+  ],
+  "namen": [
+   "Bus 304: Engelberg, Titlisbahn → Fellenrüti",
+   "Bus 304: Engelberg, Fellenrüti → Titlisbahn",
+   "Bus 304: Engelberg, Titlisbahn → Waldegg",
+   "Bus 304: Engelberg, Waldegg → Titlisbahn"
+  ],
+  "relationen": [
+   3635750,
+   3635751,
+   12289425,
+   12289426
+  ]
+ },
+ "bus_EAB_306": {
+  "id": "bus_EAB_306",
+  "label": "306",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "EAB",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "EAB"
+  ],
+  "namen": [
+   "Bus 306: Engelberg, Titlisbahn → Tellenstein",
+   "Bus 306: Engelberg, Tellenstein → Titlisbahn"
+  ],
+  "relationen": [
+   3635754,
+   3635755
+  ]
+ },
+ "bus_EAB_307": {
+  "id": "bus_EAB_307",
+  "label": "307",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "EAB",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "EAB"
+  ],
+  "namen": [
+   "Bus 307: Engelberg, Titlisbahn → Belmont → Titlisbahn"
+  ],
+  "relationen": [
+   3635757
+  ]
+ },
+ "bus_BSF_101": {
+  "id": "bus_BSF_101",
+  "label": "101",
+  "color": "afcf4f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BSF",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "BSF"
+  ],
+  "namen": [
+   "Bus 101: Hochdorf → Hohenrain → Kleinwangen → Hochdorf",
+   "Bus 101: Hochdorf → Kleinwangen → Hohenrain → Hochdorf"
+  ],
+  "relationen": [
+   3729419,
+   12222239
+  ]
+ },
+ "bus_AVG_M41": {
+  "id": "bus_AVG_M41",
+  "label": "M41",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AVG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "AVG"
+  ],
+  "namen": [
+   "Bus M41: Grindelwald => Interlaken-West"
+  ],
+  "relationen": [
+   3833532
+  ]
+ },
+ "bus_GWB_M41": {
+  "id": "bus_GWB_M41",
+  "label": "M41",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "GWB",
+  "network": "Libero",
+  "betreiber_osm": [
+   "GWB"
+  ],
+  "namen": [
+   "Bus M41: Interlaken West => Grindelwald"
+  ],
+  "relationen": [
+   3833533
+  ]
+ },
+ "bus_LEE_231": {
+  "id": "bus_LEE_231",
+  "label": "231",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "LEE",
+  "network": null,
+  "betreiber_osm": [
+   "LEE"
+  ],
+  "namen": [
+   "Bus 231: Achseten => Elsigbach",
+   "Bus 231: Elsigbach => Achseten",
+   "Bus 231: Elsigbach Achseten Skilift => Frutigen",
+   "Bus 231: Frutigen => Elsigbach Achseten Skilift"
+  ],
+  "relationen": [
+   3913759,
+   20711987,
+   20728732,
+   20728733
+  ]
+ },
+ "bus_STI_125": {
+  "id": "bus_STI_125",
+  "label": "125",
+  "color": "78adf2",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 125: Oberäll => Bahnhof (Winter)",
+   "Bus 125: Bahnhof => Oberäll (Winter)"
+  ],
+  "relationen": [
+   4401265,
+   4401280
+  ]
+ },
+ "bus_STI_121": {
+  "id": "bus_STI_121",
+  "label": "121",
+  "color": "231494",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 121: Terminal => Oberer Gletscher (Winter)",
+   "Bus 121: Oberer Gletscher - Terminal (Winter)",
+   "Bus 121: Terminal => Oberer Gletscher (Sommer)",
+   "Bus 121: Oberer Gletscher - Terminal (Sommer)"
+  ],
+  "relationen": [
+   4401266,
+   4401271,
+   20283070,
+   20283071
+  ]
+ },
+ "bus_STI_124": {
+  "id": "bus_STI_124",
+  "label": "124",
+  "color": "008000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 124: Bodmi => Stutz (Winter)",
+   "Bus 124: Stutz => Bodmi (Winter)"
+  ],
+  "relationen": [
+   4401274,
+   4401275
+  ]
+ },
+ "bus_PostAuto_AG_31_158": {
+  "id": "bus_PostAuto_AG_31_158",
+  "label": "31.158",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 158: Brünig-Hasliberg => Hasliberg Reuti",
+   "Bus 158: Hasliberg Reuti => Brünig-Hasliberg"
+  ],
+  "relationen": [
+   4432724,
+   4432725
+  ]
+ },
+ "bus_PostAuto_AG_151": {
+  "id": "bus_PostAuto_AG_151",
+  "label": "151",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 151: Brienz => Hasliberg (Skibus)"
+  ],
+  "relationen": [
+   4435211
+  ]
+ },
+ "bus_PostAuto_AG_31_174": {
+  "id": "bus_PostAuto_AG_31_174",
+  "label": "31.174",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 174: Geissholz => Meiringen",
+   "Bus 174: Meiringen => Geissholz",
+   "Bus 174: Meiringen, Bahnhof => Geissholz",
+   "Bus 174: Unterbach => Meiringen",
+   "Bus 174: Meiringen => Unterbach"
+  ],
+  "relationen": [
+   4441442,
+   4441443,
+   4441444,
+   4441445,
+   4454888,
+   4454889,
+   4455106
+  ]
+ },
+ "bus_PostAuto_AG_343": {
+  "id": "bus_PostAuto_AG_343",
+  "label": "343",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 343: Sarnen → Stöckalp",
+   "Bus 343: Melchtal → Sarnen",
+   "Bus 343: Sarnen → Melchtal",
+   "Bus 343: Stöckalp → Sarnen",
+   "Bus 343: Melchtal → Stöckalp",
+   "Bus 343: Stöckalp → Melchtal"
+  ],
+  "relationen": [
+   4448796,
+   12286135,
+   12286136,
+   12286137,
+   20617890,
+   20617891
+  ]
+ },
+ "bus_PostAuto_AG_351~46.88_8.25": {
+  "id": "bus_PostAuto_AG_351~46.88_8.25",
+  "label": "351",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 351: Sarnen → Flüeli-Ranft",
+   "Bus 351: Flüeli-Ranft → Sarnen"
+  ],
+  "relationen": [
+   4449441,
+   12267271
+  ]
+ },
+ "bus_PostAuto_AG_313": {
+  "id": "bus_PostAuto_AG_313",
+  "label": "313",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 313: St. Jakob (Ennetmoos) → Ennetmoos, Mueterschwandenberg",
+   "Bus 313: Ennetmoos, Mueterschwandenberg → St. Jakob (Ennetmoos)"
+  ],
+  "relationen": [
+   4451517,
+   12267848
+  ]
+ },
+ "bus_PostAuto_AG_31_164": {
+  "id": "bus_PostAuto_AG_31_164",
+  "label": "31.164",
+  "color": "e49e00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 164: Meiringen => Schwarzwaldalp",
+   "Bus 164: Schwarzwaldalp => Meiringen"
+  ],
+  "relationen": [
+   4455307,
+   4455308
+  ]
+ },
+ "bus_BMH_31_163": {
+  "id": "bus_BMH_31_163",
+  "label": "31.163",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BMH",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "BMH"
+  ],
+  "namen": [
+   "Bus 163: Engstlenalp => Meiringen",
+   "Bus 163: Meiringen => Engstlenalp"
+  ],
+  "relationen": [
+   4456951,
+   4456952
+  ]
+ },
+ "bus_PostAuto_AG_172": {
+  "id": "bus_PostAuto_AG_172",
+  "label": "172",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 172: Gadmen => Innertkirchen",
+   "Bus 172: Innertkirchen => Gadmen"
+  ],
+  "relationen": [
+   4458860,
+   4458861
+  ]
+ },
+ "bus_PostAuto_AG_31_171": {
+  "id": "bus_PostAuto_AG_31_171",
+  "label": "31.171",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 171: Guttannen => Innertkirchen",
+   "Bus 171: Handegg => Innertkirchen",
+   "Bus 171: Innertkirchen => Guttannen",
+   "Bus 171: Innertkirchen => Handegg"
+  ],
+  "relationen": [
+   4464241,
+   4464242,
+   4464243,
+   4464244
+  ]
+ },
+ "bus_PostAuto_AG_31_162": {
+  "id": "bus_PostAuto_AG_31_162",
+  "label": "31.162",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 162"
+  ],
+  "relationen": [
+   4482139,
+   4482141
+  ]
+ },
+ "bus_PostAuto_AG_161": {
+  "id": "bus_PostAuto_AG_161",
+  "label": "161",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 161: Meiringen => Grimsel => Oberwald",
+   "Bus 161: Oberwald => Grimsel => Meiringen"
+  ],
+  "relationen": [
+   4518651,
+   4519594
+  ]
+ },
+ "bus_PostAuto_AG_86": {
+  "id": "bus_PostAuto_AG_86",
+  "label": "86",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 86: Sursee, Bahnhof → Oberkirch LU, Campus Sursee",
+   "Bus 86: Sursee, Spital → Oberkirch LU, Campus Sursee",
+   "Bus 86: Oberkirch LU, Campus Sursee → Sursee, Spital",
+   "Bus 86: Oberkirch LU, Campus Sursee → Sursee, Bahnhof"
+  ],
+  "relationen": [
+   4564016,
+   11821982,
+   11821983,
+   11821984
+  ]
+ },
+ "bus_AAGU_407": {
+  "id": "bus_AAGU_407",
+  "label": "407",
+  "color": "5c2790",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGU",
+  "network": "CH-UR",
+  "betreiber_osm": [
+   "AAGU"
+  ],
+  "namen": [
+   "Bus 407: Amsteg → Bristen → Golzern",
+   "Bus 407: Golzern→ Bristen → Amsteg"
+  ],
+  "relationen": [
+   5663510,
+   11331525
+  ]
+ },
+ "bus_VBL_25": {
+  "id": "bus_VBL_25",
+  "label": "25",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 25: Luzern, Brüelstrasse → Meggen, Gottlieben",
+   "Bus 25: Meggen, Gottlieben → Luzern, Brüelstrasse",
+   "Bus 25: Meggen, Piuskirche → Luzern, Brüelstrasse",
+   "Bus 25: Luzern, Brüelstrasse → Meggen, Piuskirche"
+  ],
+  "relationen": [
+   5804215,
+   5804216,
+   11820565,
+   11820566
+  ]
+ },
+ "bus_PostAuto_AG_31_065": {
+  "id": "bus_PostAuto_AG_31_065",
+  "label": "31.065",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 65: Spiez - Schachen - Bürgstrasse - Spiez (Linie 65)"
+  ],
+  "relationen": [
+   5991373
+  ]
+ },
+ "bus_PostAuto_AG_233": {
+  "id": "bus_PostAuto_AG_233",
+  "label": "233",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 233: Hasle LU → Heiligkreuz Kirche → Schüpfheim",
+   "Bus 233: Schüpfheim → Heiligkreuz Kirche",
+   "Bus 233: Heiligkreuz Kirche → Schüpfheim",
+   "Bus 233: Schüpfheim → Heiligkreuz Kirche → Hasle LU",
+   "Bus 233: Heiligkreuz Kirche → Entlebuch",
+   "Bus 233: Entlebuch → Heiligkreuz Kirche"
+  ],
+  "relationen": [
+   6054053,
+   12230844,
+   12230845,
+   12230846,
+   12230847,
+   12230848
+  ]
+ },
+ "bus_AFA_282": {
+  "id": "bus_AFA_282",
+  "label": "282",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": "Libero",
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 282: Lenk im Simmental, Bahnhof => Lenk, Iffigenalp",
+   "Bus 282: Lenk, Iffigenalp => Lenk im Simmental, Bahnhof"
+  ],
+  "relationen": [
+   6188252,
+   9428932
+  ]
+ },
+ "bus_PostAuto_AG_110~47.14_8.36": {
+  "id": "bus_PostAuto_AG_110~47.14_8.36",
+  "label": "110",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 110: Hochdorf → Rotkreuz",
+   "Bus 110: Rotkreuz → Hochdorf"
+  ],
+  "relationen": [
+   6233397,
+   10792219
+  ]
+ },
+ "bus_ZVB_636": {
+  "id": "bus_ZVB_636",
+  "label": "636",
+  "color": "66c0f0",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 636: Baar, Bahnhof → Steinhausen, Sennweid",
+   "Bus 636: Steinhausen, Sennweid → Baar, Bahnhof"
+  ],
+  "relationen": [
+   6268885,
+   6268886
+  ]
+ },
+ "bus_ZVB_607": {
+  "id": "bus_ZVB_607",
+  "label": "607",
+  "color": "5f8f60",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 607: Cham, Gewerbestrasse → Zug, Steinhof",
+   "Bus 607: Zug, Postplatz → Cham, Gewerbestrasse"
+  ],
+  "relationen": [
+   6269074,
+   6269075
+  ]
+ },
+ "bus_STI_31": {
+  "id": "bus_STI_31",
+  "label": "31",
+  "color": "a154a1",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 31: Thun → Heiligenschwendi",
+   "Bus 31: Heiligenschwendi → Thun"
+  ],
+  "relationen": [
+   6316749,
+   12271207
+  ]
+ },
+ "bus_STI_33": {
+  "id": "bus_STI_33",
+  "label": "33",
+  "color": "f69788",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 33: Thun → Teuffenthal bei Thun",
+   "Bus 33: Teuffenthal bei Thun → Thun"
+  ],
+  "relationen": [
+   6321790,
+   7528231
+  ]
+ },
+ "bus_STI_43": {
+  "id": "bus_STI_43",
+  "label": "43",
+  "color": "ffcb20",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 43: Thun → Heimenschwand",
+   "Bus 43: Heimenschwand → Thun",
+   "Bus 43: Wangelen → Heimenschwand",
+   "Bus 43: Heimenschwand → Wangelen"
+  ],
+  "relationen": [
+   6322417,
+   7527777,
+   11704981,
+   11704982
+  ]
+ },
+ "bus_ZVB_614": {
+  "id": "bus_ZVB_614",
+  "label": "614",
+  "color": "aa1150",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 614: Inwil bei Baar, Rigistrasse → Zug, Metalli/Bahnhof → Zug, Gimenen",
+   "Bus 614: Zug, Gimenen → Zug, Metalli/Bahnhof → Inwil bei Baar, Rigistrasse"
+  ],
+  "relationen": [
+   6615180,
+   6615181
+  ]
+ },
+ "bus_ZVB_616": {
+  "id": "bus_ZVB_616",
+  "label": "616",
+  "color": "e9693f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 616: Zug, Dammstrasse/Bahnhof → Steinhausen, Zugerland EKZ",
+   "Bus 616: Steinhausen, Zugerland EKZ → Zug, Dammstrasse/Bahnhof"
+  ],
+  "relationen": [
+   6615411,
+   6615416
+  ]
+ },
+ "bus_PostAuto_AG_234": {
+  "id": "bus_PostAuto_AG_234",
+  "label": "234",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 234: Bramboden → Schüpfheim",
+   "Bus 234: Schüpfheim → Bramboden"
+  ],
+  "relationen": [
+   6616298,
+   6616310
+  ]
+ },
+ "bus_ZVB_622": {
+  "id": "bus_ZVB_622",
+  "label": "622",
+  "color": "6c7f99",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 622: Immensee, Sunnehof → Küssnacht am Rigi → Meggen",
+   "Bus 622: Meggen → Küssnacht am Rigi → Immensee, Sunnehof",
+   "Bus 622: Meggen → Küssnacht am Rigi → Immensee, Dorf",
+   "Bus 622: Immensee, Dorf → Küssnacht am Rigi → Meggen"
+  ],
+  "relationen": [
+   6617213,
+   6617218,
+   10723237,
+   10723238
+  ]
+ },
+ "bus_ZVB_632": {
+  "id": "bus_ZVB_632",
+  "label": "632",
+  "color": "1a5f8a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 632: Baar, Bahnhof → Neuheim, Dorf",
+   "Bus 632: Neuheim, Dorf → Baar, Bahnhof",
+   "Bus 632: Baar, Bahnhof → Sihlbrugg, Dorf",
+   "Bus 632: Sihlbrugg, Dorf → Baar, Bahnhof",
+   "Bus 632: Menzingen, Moosstrasse → Baar, Bahnhof",
+   "Bus 632: Baar, Bahnhof → Menzingen, Moosstrasse"
+  ],
+  "relationen": [
+   6617269,
+   6617286,
+   6617431,
+   6617438,
+   12011595,
+   12011596
+  ]
+ },
+ "bus_ZVB_634": {
+  "id": "bus_ZVB_634",
+  "label": "634",
+  "color": "006030",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 634: Baar, Bahnhof → Oberägeri, Station",
+   "Bus 634: Oberägeri, Station → Baar, Bahnhof"
+  ],
+  "relationen": [
+   6617523,
+   6617526
+  ]
+ },
+ "bus_ZVB_641": {
+  "id": "bus_ZVB_641",
+  "label": "641",
+  "color": "2a99d0",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 641: Cham, Bahnhof → Hünenberg, Ehret",
+   "Bus 641: Hünenberg, Ehret → Cham, Bahnhof"
+  ],
+  "relationen": [
+   6617546,
+   6617551
+  ]
+ },
+ "bus_ZVB_626": {
+  "id": "bus_ZVB_626",
+  "label": "626",
+  "color": "ffdf2f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 626: Walchwil, Bahnhof → Aesch → Oberdorf → Bahnhof"
+  ],
+  "relationen": [
+   6699783
+  ]
+ },
+ "bus_VBL_5": {
+  "id": "bus_VBL_5",
+  "label": "5",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 5: Kriens, Busschleife → Emmenbrücke, Bahnhof Süd",
+   "Bus 5: Emmenbrücke, Bahnhof Süd → Kriens, Busschleife"
+  ],
+  "relationen": [
+   6820373,
+   10799090
+  ]
+ },
+ "bus_STI_50": {
+  "id": "bus_STI_50",
+  "label": "50",
+  "color": "9b95c9",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 50: Thun => Blumenstein",
+   "Bus 50: Blumenstein => Thun"
+  ],
+  "relationen": [
+   6909128,
+   7528328
+  ]
+ },
+ "bus_AFA_230": {
+  "id": "bus_AFA_230",
+  "label": "230",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": null,
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 230: Adelboden, Post => Kandersteg, Bahnhof",
+   "Bus 230: Kandersteg, Bahnhof => Adelboden, Post"
+  ],
+  "relationen": [
+   7016978,
+   7016997
+  ]
+ },
+ "bus_AAGU_405": {
+  "id": "bus_AAGU_405",
+  "label": "405",
+  "color": "5e0045",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGU",
+  "network": "CH-UR",
+  "betreiber_osm": [
+   "AAGU"
+  ],
+  "namen": [
+   "Bus 405: Schattdorf, Rossgiessen → Isenthal, Seilbahn St. Jakob",
+   "Bus 405: Schattdorf, Rossgiessen → Altdorf UR, Bahnhof Ost",
+   "Bus 405: Altdorf UR, Bahnhof Ost → Schattdorf, Rossgiessen",
+   "Bus 405: Isenthal, Seilbahn St. Jakob → Schattdorf, Rossgiessen",
+   "Bus 405: Altdorf UR, Bahnhof Ost → Isenthal, Seilbahn St. Jakob",
+   "Bus 405: Isenthal, Seilbahn St. Jakob → Altdorf UR, Bahnhof Ost"
+  ],
+  "relationen": [
+   7161731,
+   7274605,
+   7275006,
+   7281106,
+   15347346,
+   15347347
+  ]
+ },
+ "bus_STI_55": {
+  "id": "bus_STI_55",
+  "label": "55",
+  "color": "4fb848",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 55: Thun → Wimmis",
+   "Bus 55: Wimmis → Thun"
+  ],
+  "relationen": [
+   7170773,
+   11704621
+  ]
+ },
+ "bus_AAGU_402": {
+  "id": "bus_AAGU_402",
+  "label": "402",
+  "color": "15437f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGU",
+  "network": "CH-UR",
+  "betreiber_osm": [
+   "AAGU"
+  ],
+  "namen": [
+   "Bus 402: Brügg (Bürglen UR) → Attinghausen, Seilbahn",
+   "Bus 402: Attinghausen, Seilbahn → Brügg (Bürglen UR)"
+  ],
+  "relationen": [
+   7275054,
+   11330638
+  ]
+ },
+ "bus_PostAuto_AG_83": {
+  "id": "bus_PostAuto_AG_83",
+  "label": "83",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 83: Etzelwil → Geuensee → Sursee",
+   "Bus 83: Etzelwil → Knutwil → Sursee",
+   "Bus 83: Sursee → Knutwil → Etzelwil",
+   "Bus 83: Sursee → Geuensee → Etzelwil",
+   "Bus 83: Etzelwil → Büron",
+   "Bus 83: Büron → Etzelwil"
+  ],
+  "relationen": [
+   7330093,
+   11656949,
+   11656950,
+   11656951,
+   15456499,
+   15456500,
+   20342465,
+   20342466
+  ]
+ },
+ "bus_STI_53": {
+  "id": "bus_STI_53",
+  "label": "53",
+  "color": "5fc3ad",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 53: Blumenstein, Dorf → Seftigen",
+   "Bus 53: Seftigen → Blumenstein, Dorf"
+  ],
+  "relationen": [
+   7361635,
+   12266869
+  ]
+ },
+ "bus_PostAuto_AG_616": {
+  "id": "bus_PostAuto_AG_616",
+  "label": "616",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "A-Welle",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 616: Schiltwald → Schöftland",
+   "Bus 616: Schöftland → Schiltwald"
+  ],
+  "relationen": [
+   7497753,
+   10807798
+  ]
+ },
+ "bus_STI_42": {
+  "id": "bus_STI_42",
+  "label": "42",
+  "color": "9a9b39",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 42: Thun → Schwarzenegg → Heimenschwand",
+   "Bus 42: Heimenschwand → Schwarzenegg → Thun"
+  ],
+  "relationen": [
+   7527898,
+   7527924
+  ]
+ },
+ "bus_STI_51": {
+  "id": "bus_STI_51",
+  "label": "51",
+  "color": "f7941d",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 51: Thun => Blumenstein",
+   "Bus 51: Blumenstein => Thun"
+  ],
+  "relationen": [
+   7528380,
+   7528465
+  ]
+ },
+ "bus_STI_22": {
+  "id": "bus_STI_22",
+  "label": "22",
+  "color": "fcbc7e",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 22: Thun, Untere Wart => Oberhofen a. T., Tannackerstrasse",
+   "Bus 22: Oberhofen a. T., Tannackerstrasse => Thun, Untere Wart"
+  ],
+  "relationen": [
+   7533441,
+   7533478
+  ]
+ },
+ "ferry_SGV_3604": {
+  "id": "ferry_SGV_3604",
+  "label": "3604",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "SGV",
+  "network": null,
+  "betreiber_osm": [
+   "SGV"
+  ],
+  "namen": [
+   "3604: Spazier- und Stadtschiff Luzern-Meggenhorn",
+   "3604: Meggenhorn-Luzern"
+  ],
+  "relationen": [
+   8054856,
+   18624697
+  ]
+ },
+ "bus_AAGU_408": {
+  "id": "bus_AAGU_408",
+  "label": "408",
+  "color": "48c4f2",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGU",
+  "network": "CH-UR;Ostwind",
+  "betreiber_osm": [
+   "AAGU"
+  ],
+  "namen": [
+   "Bus 408: Attinghausen → Linthal",
+   "Bus 408: Linthal → Attinghausen",
+   "Bus 408: Unterschächen → Attinghausen",
+   "Bus 408: Attinghausen → Unterschächen",
+   "Bus 408: Urigen → Attinghausen",
+   "Bus 408: Attinghausen → Urigen"
+  ],
+  "relationen": [
+   8366084,
+   8366085,
+   12295755,
+   12295756,
+   12295757,
+   12295758
+  ]
+ },
+ "bus_AS_542": {
+  "id": "bus_AS_542",
+  "label": "542",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AS",
+  "network": "Ostwind",
+  "betreiber_osm": [
+   "AS"
+  ],
+  "namen": [
+   "Bus 542: Lassigen → Schwanden GL",
+   "Bus 542: Schwanden GL → Lassigen",
+   "Bus 542: Schwändi bei Schwanden → Schwanden GL",
+   "Bus 542: Schwanden GL → Schwändi bei Schwanden"
+  ],
+  "relationen": [
+   8376311,
+   8376312,
+   15761924,
+   15761925
+  ]
+ },
+ "bus_AS_543": {
+  "id": "bus_AS_543",
+  "label": "543",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AS",
+  "network": "Ostwind",
+  "betreiber_osm": [
+   "AS"
+  ],
+  "namen": [
+   "Bus 543: Sool, Schulhaus → Schwanden GL",
+   "Bus 543: Schwanden GL → Sool, Schulhaus",
+   "Bus 543: Mitlödi, Schulhaus → Schwanden GL",
+   "Bus 543: Schwanden GL → Mitlödi, Schulhaus"
+  ],
+  "relationen": [
+   8397604,
+   8397605,
+   15761979,
+   15761980
+  ]
+ },
+ "bus_PostAuto_AG_211": {
+  "id": "bus_PostAuto_AG_211",
+  "label": "211",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 211: Malters → Eigenthal",
+   "Bus 211: Eigenthal → Malters",
+   "Bus 211: Malters → Lifelen",
+   "Bus 211: Lifelen → Malters"
+  ],
+  "relationen": [
+   8399979,
+   8399980,
+   11835883,
+   11835884
+  ]
+ },
+ "bus_ARAG_111": {
+  "id": "bus_ARAG_111",
+  "label": "111",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ARAG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "ARAG"
+  ],
+  "namen": [
+   "Bus 111: Waldibrücke → Ebikon",
+   "Bus 111: Ebikon → Waldibrücke"
+  ],
+  "relationen": [
+   8499753,
+   10792218
+  ]
+ },
+ "bus_PostAuto_AG_113~46.52_8.61": {
+  "id": "bus_PostAuto_AG_113~46.52_8.61",
+  "label": "113",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Arcobaleno",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 113: Airolo → Nante",
+   "Bus 113: Nante → Airolo"
+  ],
+  "relationen": [
+   8972024,
+   8972033
+  ]
+ },
+ "bus_PostAuto_AG_110": {
+  "id": "bus_PostAuto_AG_110",
+  "label": "110",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 110: Andermatt => Airolo",
+   "Bus 110: Airolo => Andermatt"
+  ],
+  "relationen": [
+   8972038,
+   8972054
+  ]
+ },
+ "bus_PostAuto_AG_111~46.50_8.43": {
+  "id": "bus_PostAuto_AG_111~46.50_8.43",
+  "label": "111",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 111: Airolo → Nufenen Passhöhe → Oberwald",
+   "Bus 111: Oberwald → Nufenen Passhöhe → Airolo"
+  ],
+  "relationen": [
+   8972280,
+   8972314
+  ]
+ },
+ "bus_PostAuto_AG_112~46.51_8.54": {
+  "id": "bus_PostAuto_AG_112~46.51_8.54",
+  "label": "112",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Arcobaleno",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 112: All'Acqua → Airolo",
+   "Bus 112: Airolo → All'Acqua"
+  ],
+  "relationen": [
+   8972364,
+   8972365
+  ]
+ },
+ "bus_PostAuto_AG_31_062": {
+  "id": "bus_PostAuto_AG_31_062",
+  "label": "31.062",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [],
+  "relationen": [
+   9329141,
+   9329202
+  ]
+ },
+ "bus_AFA_281": {
+  "id": "bus_AFA_281",
+  "label": "281",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": "Libero",
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 281: Lenk, Bühlberg => Lenk im Simmental, Bahnhof",
+   "Bus 281: Lenk im Simmental, Bahnhof => Lenk, Bühlberg"
+  ],
+  "relationen": [
+   9383866,
+   9383869
+  ]
+ },
+ "bus_AFA_283": {
+  "id": "bus_AFA_283",
+  "label": "283",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": "Libero",
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 283: Lenk im Simmental, Bahnhof => Lenk, Simmenfälle",
+   "Bus 283: Lenk, Simmenfälle => Lenk im Simmental, Bahnhof"
+  ],
+  "relationen": [
+   9421376,
+   9421413
+  ]
+ },
+ "bus_AFA_284": {
+  "id": "bus_AFA_284",
+  "label": "284",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": "Libero",
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 284: Lenk, Metschbahnen => Lenk, Talstation Betelberg",
+   "Bus 284: Lenk, Talstation Betelberg => Lenk, Metschbahnen"
+  ],
+  "relationen": [
+   9428912,
+   9428915
+  ]
+ },
+ "bus_AFA_280": {
+  "id": "bus_AFA_280",
+  "label": "280",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": "Libero",
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 280: Lenk im Simmental => Aegerten => Lenk im Simmental",
+   "Bus 280: Lenk im Simmental => Stein => Lenk im Simmental"
+  ],
+  "relationen": [
+   9428939,
+   9428988
+  ]
+ },
+ "bus_AFA_289": {
+  "id": "bus_AFA_289",
+  "label": "289",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": "Libero",
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 289: Lenk im Simmental, Bahnhof => Lenk, Laubbärgli",
+   "Bus 289: Lenk, Laubbärgli => Lenk im Simmental, Bahnhof"
+  ],
+  "relationen": [
+   9429034,
+   9429038
+  ]
+ },
+ "bus_AAGU_TEL": {
+  "id": "bus_AAGU_TEL",
+  "label": "TEL",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGU",
+  "network": "CH-UR;Passepartout",
+  "betreiber_osm": [
+   "AAGU"
+  ],
+  "namen": [
+   "Tellbus 493: Luzern, Bahnhof → Altdorf UR, Bahnhof West",
+   "Tellbus 493: Altdorf UR, Bahnhof West → Luzern, Bahnhof"
+  ],
+  "relationen": [
+   9491462,
+   9491463
+  ]
+ },
+ "bus_ZVB_631": {
+  "id": "bus_ZVB_631",
+  "label": "631",
+  "color": "ea3a8f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 631: Baar, Bahnhof → Sihlbrugg, Dorf",
+   "Bus 631: Sihlbrugg, Dorf → Baar, Bahnhof",
+   "Bus 631: Neuheim, Dorf → Sihlbrugg, Dorf → Baar, Bahnhof",
+   "Bus 631: Baar, Bahnhof → Sihlbrugg, Dorf → Neuheim, Dorf"
+  ],
+  "relationen": [
+   9726291,
+   11757091,
+   20040156,
+   20040157,
+   20040158
+  ]
+ },
+ "bus_AAGS_501": {
+  "id": "bus_AAGS_501",
+  "label": "501",
+  "color": "002f5e",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 501: Schwyz, Zentrum → Schwyz, Bahnhof",
+   "Bus 501: Schwyz, Bahnhof → Schwyz, Zentrum",
+   "Bus 501: Arth → Lauerz → Schwyz → Muotathal",
+   "Bus 501: Muotathal → Schwyz → Lauerz → Arth",
+   "Bus 501: Arth, Tafelstatt → Arth-Goldau, Bahnhof",
+   "Bus 501: Arth-Goldau, Bahnhof → Arth, Tafelstatt",
+   "Bus 501: Schwyz, Bahnhof → Muotathal",
+   "Bus 501: Muotathal → Schwyz, Bahnhof",
+   "Bus 501: Lauerz → Schwyz → Muotathal",
+   "Bus 501: Muotathal → Schwyz → Lauerz"
+  ],
+  "relationen": [
+   10715572,
+   10715573,
+   10717376,
+   10717377,
+   11770153,
+   11770154,
+   12076845,
+   12076846,
+   12076847,
+   12076848
+  ]
+ },
+ "bus_AAGS_530": {
+  "id": "bus_AAGS_530",
+  "label": "530",
+  "color": "59bc68",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 530: Schwyz, Zentrum → Mangelegg → Zentrum"
+  ],
+  "relationen": [
+   10717364
+  ]
+ },
+ "bus_AAGS_532": {
+  "id": "bus_AAGS_532",
+  "label": "532",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 532: Schwyz, Zentrum → Spital Haupteingang → Zentrum"
+  ],
+  "relationen": [
+   10717365
+  ]
+ },
+ "bus_AAGS_502": {
+  "id": "bus_AAGS_502",
+  "label": "502",
+  "color": "d1232a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 502: Steinen → Schwyz → Brunnen → Küssnacht am Rigi",
+   "Bus 502: Küssnacht am Rigi → Brunnen → Schwyz → Steinen",
+   "Bus 502: Küssnacht am Rigi → Brunnen → Schwyz",
+   "Bus 502: Schwyz → Brunnen → Küssnacht am Rigi",
+   "Bus 502: Küssnacht am Rigi → Brunnen → Schwyz → Steinen → Arth",
+   "Bus 502: Arth → Steinen → Schwyz → Brunnen → Küssnacht am Rigi",
+   "Bus 502: Arth, Tafelstatt → Arth-Goldau",
+   "Bus 502: Arth-Goldau → Arth, Tafelstatt"
+  ],
+  "relationen": [
+   10717366,
+   10717367,
+   10717836,
+   10717837,
+   12049494,
+   12049495,
+   12049496,
+   12049497
+  ]
+ },
+ "bus_AAGS_506": {
+  "id": "bus_AAGS_506",
+  "label": "506",
+  "color": "0089cf",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 506: Muotathal, Post → Bisisthal, Sahli Seilbahnstation",
+   "Bus 506: Bisisthal, Sahli Seilbahnstation → Muotathal, Schulhaus"
+  ],
+  "relationen": [
+   10717468,
+   12523358
+  ]
+ },
+ "bus_AAGS_504": {
+  "id": "bus_AAGS_504",
+  "label": "504",
+  "color": "006991",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 504: Morschach, Luftseilbahn → Brunnen, Bahnhof",
+   "Bus 504: Brunnen, Bahnhof → Morschach, Luftseilbahn"
+  ],
+  "relationen": [
+   10717669,
+   10717670
+  ]
+ },
+ "bus_AAGS_541": {
+  "id": "bus_AAGS_541",
+  "label": "541",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": null,
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 541: Riemenstalden, Chäppeliberg → Sisikon, Bahnhof",
+   "Bus 541: Sisikon, Bahnhof → Riemenstalden, Chäppeliberg"
+  ],
+  "relationen": [
+   10718076,
+   10718077
+  ]
+ },
+ "bus_AAGS_508": {
+  "id": "bus_AAGS_508",
+  "label": "508",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 508: Brunnen, Schiller → Schwyz → Seewen SZ, Seewen Markt",
+   "Bus 508: Seewen SZ, Seewen Markt → Schwyz → Brunnen, Schiller",
+   "Bus 508: Schwyz, Zentrum → Bahnhof",
+   "Bus 508: Schwyz, Bahnhof → Zentrum",
+   "Bus 508: Schwyz, Zentrum → Gersau, Wehri",
+   "Bus 508: Gersau, Wehri → Schwyz, Zentrum",
+   "Bus 508: Seewen SZ, Seewen Markt → Schwyz → Gersau, Wehri",
+   "Bus 508: Gersau, Wehri → Schwyz → Seewen SZ, Seewen Markt"
+  ],
+  "relationen": [
+   10721035,
+   10721036,
+   12049488,
+   12049489,
+   12049490,
+   12049491,
+   12049492,
+   12049493
+  ]
+ },
+ "bus_AAGS_529": {
+  "id": "bus_AAGS_529",
+  "label": "529",
+  "color": "feca0a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "TVSZ;TVLU",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 529: Root D4, Bahnhof → Küssnacht am Rigi, Rotenhofstrasse",
+   "Bus 529: Küssnacht am Rigi, Rotenhofstrasse → Root D4, Bahnhof"
+  ],
+  "relationen": [
+   10721505,
+   10721506
+  ]
+ },
+ "bus_AAGS_531": {
+  "id": "bus_AAGS_531",
+  "label": "531",
+  "color": "b2b3b7",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 531: Schwyz, Zentrum → Studenmatt→ Ibach, Oberschönenbuch",
+   "Bus 531: Schwyz, Kollegi → Schwyz, Zentrum",
+   "Bus 531: Schwyz, Kollegi → Studenmatt → Ibach, Oberschönenbuch",
+   "Bus 531: Ibach, Oberschönenbuch → Studenmatt → Schwyz, Kollegi",
+   "Bus 531: Ibach, Oberschönenbuch → Schwyz, Zentrum"
+  ],
+  "relationen": [
+   10723437,
+   10723438,
+   10723439,
+   10723440,
+   11770280
+  ]
+ },
+ "bus_BSF_107": {
+  "id": "bus_BSF_107",
+  "label": "107",
+  "color": "292980",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BSF",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "BSF"
+  ],
+  "namen": [
+   "Bus 107: Hitzkirch → Oberschongau",
+   "Bus 107: Hitzkirch → Schongau, Landi",
+   "Bus 107: Schongau, Landi → Hitzkirch",
+   "Bus 107: Oberschongau → Hitzkirch",
+   "Bus 107: Hitzkirch, Dorf → Bahnhof",
+   "Bus 107: Hitzkirch, Bahnhof → Dorf"
+  ],
+  "relationen": [
+   10730106,
+   12222233,
+   12222234,
+   12222235,
+   12222236,
+   12222237
+  ]
+ },
+ "bus_BSF_106": {
+  "id": "bus_BSF_106",
+  "label": "106",
+  "color": "e93990",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BSF",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "BSF"
+  ],
+  "namen": [
+   "Bus 106: Hitzkirch → Hämikon, Berg",
+   "Bus 106: Hämikon, Berg → Hitzkirch"
+  ],
+  "relationen": [
+   10730107,
+   12222238
+  ]
+ },
+ "bus_BSF_105": {
+  "id": "bus_BSF_105",
+  "label": "105",
+  "color": "8a3a8a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BSF",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "BSF"
+  ],
+  "namen": [
+   "Bus 105: Hochdorf → Beromünster",
+   "Bus 105: Römerswil LU → Hochdorf",
+   "Bus 105: Hochdorf → Römerswil LU",
+   "Bus 105: Beromünster → Hochdorf"
+  ],
+  "relationen": [
+   10730355,
+   12222396,
+   12222397,
+   12222398
+  ]
+ },
+ "bus_BSF_109": {
+  "id": "bus_BSF_109",
+  "label": "109",
+  "color": "109970",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BSF",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "BSF"
+  ],
+  "namen": [
+   "Bus 109: Schongau, Landi → Hitzkirch → Hämikon, Berg",
+   "Bus 109: Hochdorf → Hitzkirch → Schongau, Landi"
+  ],
+  "relationen": [
+   10732488,
+   10732489
+  ]
+ },
+ "bus_BSF_348": {
+  "id": "bus_BSF_348",
+  "label": "348",
+  "color": "9a001a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BSF",
+  "network": "A-Welle;Passepartout",
+  "betreiber_osm": [
+   "BSF"
+  ],
+  "namen": [
+   "Bus 348: Sins, Schulstrasse → Gisikon-Root",
+   "Bus 348: Sins → Dietwil → Gisikon-Root",
+   "Bus 348: Dietwil → Gisikon-Root",
+   "Bus 348: Gisikon-Root → Dietwil",
+   "Bus 348: Gisikon-Root → Dietwil → Sins",
+   "Bus 348: Gisikon-Root → Sins, Schulstrasse"
+  ],
+  "relationen": [
+   10732609,
+   10732610,
+   10732611,
+   10732612,
+   10732613,
+   12036511
+  ]
+ },
+ "bus_AS_541": {
+  "id": "bus_AS_541",
+  "label": "541",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AS",
+  "network": "Ostwind",
+  "betreiber_osm": [
+   "AS"
+  ],
+  "namen": [
+   "Bus 541: Elm, Sportbahnen → Schwanden GL",
+   "Bus 541: Schwanden GL → Elm, Sportbahnen",
+   "Bus 541: Elm, Station → Schwanden GL",
+   "Bus 541: Schwanden GL → Elm, Station"
+  ],
+  "relationen": [
+   10743619,
+   10743620,
+   15761926,
+   15761927
+  ]
+ },
+ "bus_AS_545": {
+  "id": "bus_AS_545",
+  "label": "545",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AS",
+  "network": "Ostwind",
+  "betreiber_osm": [
+   "AS"
+  ],
+  "namen": [
+   "Bus 545: Elm, Steinibach → Sportbahnen",
+   "Bus 545: Elm, Sportbahnen → Steinibach",
+   "Bus 545: Elm, Obererbs Skihütte → Sportbahnen",
+   "Bus 545: Elm, Sportbahnen → Obererbs Skihütte"
+  ],
+  "relationen": [
+   10743630,
+   10743631,
+   10743632,
+   10743633
+  ]
+ },
+ "bus_PostAuto_AG_399": {
+  "id": "bus_PostAuto_AG_399",
+  "label": "399",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "A-Welle;Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 399: Sursee → Beinwil am See",
+   "Bus 399: Beinwil am See → Sursee"
+  ],
+  "relationen": [
+   10807917,
+   10807918
+  ]
+ },
+ "bus_AAGS_509": {
+  "id": "bus_AAGS_509",
+  "label": "509",
+  "color": "61b9e9",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 509: Weggis, Schiffstation → Bodenberg → Dorfplatz",
+   "Bus 509: Weggis, Seilbahn → Schiffstation",
+   "Bus 509: Weggis, Schiffstation → Seilbahn",
+   "Bus 509: Weggis, Dorfplatz → Bodenberg → Schiffstation"
+  ],
+  "relationen": [
+   11627227,
+   16901389,
+   16901390,
+   16901391
+  ]
+ },
+ "bus_PostAuto_AG_82": {
+  "id": "bus_PostAuto_AG_82",
+  "label": "82",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 82: Dagmersellen → Knutwil → Sursee",
+   "Bus 82: Sursee → Knutwil → Dagmersellen"
+  ],
+  "relationen": [
+   11656947,
+   11656948,
+   15458365,
+   15458366
+  ]
+ },
+ "bus_PostAuto_AG_81~47.19_8.14": {
+  "id": "bus_PostAuto_AG_81~47.19_8.14",
+  "label": "81",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 81: Sursee → Beromünster",
+   "Bus 81: Beromünster → Sursee",
+   "Bus 81: Beromünster → Rickenbach LU"
+  ],
+  "relationen": [
+   11660111,
+   11660112,
+   20342464
+  ]
+ },
+ "bus_PostAuto_AG_87": {
+  "id": "bus_PostAuto_AG_87",
+  "label": "87",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 87: Sursee → Beromünster",
+   "Bus 87: Beromünster → Sursee"
+  ],
+  "relationen": [
+   11660161,
+   11660162
+  ]
+ },
+ "bus_PostAuto_AG_84": {
+  "id": "bus_PostAuto_AG_84",
+  "label": "84",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 84: Sempach Station → Sursee",
+   "Bus 84: Sursee → Sempach Station",
+   "Bus 84: Eich → Sursee",
+   "Bus 84: Sursee → Eich",
+   "Bus 84: Sempach Stadt → Sempach Station",
+   "Bus 84: Sempach Station → Sempach Stadt"
+  ],
+  "relationen": [
+   11660764,
+   11660765,
+   11660766,
+   11660767,
+   12043168,
+   12043169
+  ]
+ },
+ "bus_ZVB_651": {
+  "id": "bus_ZVB_651",
+  "label": "651",
+  "color": "ffdd00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 651: Rotkreuz, Bahnhof Nord → Hünenberg, Rony",
+   "Bus 651: Hünenberg, Rony → Rotkreuz, Bahnhof Nord"
+  ],
+  "relationen": [
+   11770070,
+   11770071
+  ]
+ },
+ "bus_ZVB_644": {
+  "id": "bus_ZVB_644",
+  "label": "644",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 644: Knonau → Cham",
+   "Bus 644: Cham → Knonau"
+  ],
+  "relationen": [
+   11770072,
+   11770073
+  ]
+ },
+ "bus_VBL_10": {
+  "id": "bus_VBL_10",
+  "label": "10",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 10: Kriens, Dattenberg → Luzern, Bahnhof"
+  ],
+  "relationen": [
+   11820580
+  ]
+ },
+ "bus_AAGR_52": {
+  "id": "bus_AAGR_52",
+  "label": "52",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 52: Luzern → Rain → Rickenbach LU",
+   "Bus 52: Rickenbach LU → Rain → Luzern",
+   "Bus 52: Luzern → Rickenbach LU, Bohler",
+   "Bus 52: Rickenbach LU, Bohler → Luzern",
+   "Bus 52: Rickenbach LU → Luzern",
+   "Bus 52: Luzern → Rickenbach LU"
+  ],
+  "relationen": [
+   11821842,
+   11821843,
+   11821844,
+   11821845,
+   12084782,
+   12084783
+  ]
+ },
+ "bus_PostAuto_AG_88": {
+  "id": "bus_PostAuto_AG_88",
+  "label": "88",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 88: Hochdorf → Sempach Station",
+   "Bus 88: Sempach Station → Hochdorf"
+  ],
+  "relationen": [
+   11821886,
+   11821887
+  ]
+ },
+ "bus_ARAG_66": {
+  "id": "bus_ARAG_66",
+  "label": "66",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ARAG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "ARAG"
+  ],
+  "namen": [
+   "Bus 66: Willisau, Bahnhof → Sursee, Surentalstrasse",
+   "Bus 66: Sursee, Surentalstrasse → Willisau, Bahnhof"
+  ],
+  "relationen": [
+   11833209,
+   11833210
+  ]
+ },
+ "bus_ARAG_64": {
+  "id": "bus_ARAG_64",
+  "label": "64",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ARAG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "ARAG"
+  ],
+  "namen": [
+   "Bus 64: Wolhusen, Spital → Ruswil, Rottalcenter",
+   "Bus 64: Ruswil, Rottalcenter → Wolhusen, Spital"
+  ],
+  "relationen": [
+   11835241,
+   11835242
+  ]
+ },
+ "bus_ARAG_60": {
+  "id": "bus_ARAG_60",
+  "label": "60",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ARAG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "ARAG"
+  ],
+  "namen": [
+   "Bus 60: Rothenburg → Buttisholz",
+   "Bus 60: Buttisholz → Rothenburg"
+  ],
+  "relationen": [
+   11835243,
+   11835244
+  ]
+ },
+ "bus_ARAG_212": {
+  "id": "bus_ARAG_212",
+  "label": "212",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ARAG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "ARAG"
+  ],
+  "namen": [
+   "Bus 212: Wolhusen → Malters",
+   "Bus 212: Malters → Wolhusen"
+  ],
+  "relationen": [
+   11836009,
+   11836010
+  ]
+ },
+ "bus_PostAuto_AG_231~47.01_8.07": {
+  "id": "bus_PostAuto_AG_231~47.01_8.07",
+  "label": "231",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 231: Entlebuch → Ebnet (Entlebuch)",
+   "Bus 231: Ebnet (Entlebuch) → Entlebuch",
+   "Bus 231: Wolhusen → Entlebuch",
+   "Bus 231: Entlebuch → Wolhusen"
+  ],
+  "relationen": [
+   11839118,
+   11839119,
+   11839120,
+   11839121
+  ]
+ },
+ "bus_PostAuto_AG_272": {
+  "id": "bus_PostAuto_AG_272",
+  "label": "272",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 272: Willisau → Hübeli LU",
+   "Bus 272: Hübeli LU → Willisau"
+  ],
+  "relationen": [
+   11839318,
+   11839319
+  ]
+ },
+ "bus_PostAuto_AG_271": {
+  "id": "bus_PostAuto_AG_271",
+  "label": "271",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 271: Dagmersellen → Willisau",
+   "Bus 271: Willisau → Dagmersellen"
+  ],
+  "relationen": [
+   11840051,
+   11840052,
+   11840053,
+   11840054
+  ]
+ },
+ "bus_PostAuto_AG_277": {
+  "id": "bus_PostAuto_AG_277",
+  "label": "277",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 277: Dagmersellen, Industriepark → Willisau, Bahnhof",
+   "Bus 277: Willisau, Bahnhof → Dagmersellen, Industriepark"
+  ],
+  "relationen": [
+   11840158,
+   11840159
+  ]
+ },
+ "bus_PostAuto_AG_275": {
+  "id": "bus_PostAuto_AG_275",
+  "label": "275",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 275: Ebersecken → Ettiswil",
+   "Bus 275: Ettiswil → Ebersecken",
+   "Bus 275: Ebersecken → Nebikon",
+   "Bus 275: Nebikon → Ebersecken",
+   "Bus 275: Ettiswil → Nebikon",
+   "Bus 275: Nebikon → Ettiswil"
+  ],
+  "relationen": [
+   11840679,
+   11840680,
+   11840681,
+   11840682,
+   11840683,
+   11840684
+  ]
+ },
+ "bus_ZVB_526": {
+  "id": "bus_ZVB_526",
+  "label": "526",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "TVSZ;TVZG",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 526: Arth-Goldau, Bahnhof → Rotkreuz, Bahnhof Nord",
+   "Bus 526: Rotkreuz, Bahnhof Nord → Arth-Goldau, Bahnhof"
+  ],
+  "relationen": [
+   12011649,
+   12011650
+  ]
+ },
+ "bus_ZVB_525": {
+  "id": "bus_ZVB_525",
+  "label": "525",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "TVSZ;TVZG",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 525: Rotkreuz, Bahnhof Nord → Immensee, Bahnhof",
+   "Bus 525: Immensee, Bahnhof → Rotkreuz, Bahnhof Nord"
+  ],
+  "relationen": [
+   12011651,
+   12011652
+  ]
+ },
+ "bus_AFA_232": {
+  "id": "bus_AFA_232",
+  "label": "232",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": null,
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 232: Adelboden, Ausserschwand => Adelboden, Unter dem Birg",
+   "Bus 232: Adelboden, Unter dem Birg => Adelboden, Ausserschwand"
+  ],
+  "relationen": [
+   12183721,
+   12183795
+  ]
+ },
+ "bus_AFA_235": {
+  "id": "bus_AFA_235",
+  "label": "235",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": null,
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 235: Adelboden, Ausserschwand => Adelboden, Hotel Alpina",
+   "Bus 235: Adelboden, Hotel Alpina => Adelboden, Ausserschwand"
+  ],
+  "relationen": [
+   12183855,
+   12183869
+  ]
+ },
+ "bus_AFA_236": {
+  "id": "bus_AFA_236",
+  "label": "236",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": null,
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 236: Adelboden, Post => Adelboden, Schermtanne",
+   "Bus 236: Adelboden, Schermtanne => Adelboden, Post"
+  ],
+  "relationen": [
+   12184993,
+   12184994
+  ]
+ },
+ "bus_AFA_237": {
+  "id": "bus_AFA_237",
+  "label": "237",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": null,
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 237: Adelboden, Post => Gilbach, Des Alpes",
+   "Bus 237: Gilbach, Des Alpes => Adelboden, Post"
+  ],
+  "relationen": [
+   12185074,
+   12185075
+  ]
+ },
+ "bus_AFA_233": {
+  "id": "bus_AFA_233",
+  "label": "233",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": null,
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 233: Adelboden, Geils => Adelboden, Post",
+   "Bus 233: Adelboden, Post => Adelboden, Geils"
+  ],
+  "relationen": [
+   12185115,
+   12185116
+  ]
+ },
+ "bus_AFA_234": {
+  "id": "bus_AFA_234",
+  "label": "234",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AFA",
+  "network": null,
+  "betreiber_osm": [
+   "AFA"
+  ],
+  "namen": [
+   "Bus 234: Adelboden, Geils => Gilbach, Des Alpes",
+   "Bus 234: Gilbach, Des Alpes => Adelboden, Geils"
+  ],
+  "relationen": [
+   12185139,
+   12185140
+  ]
+ },
+ "bus_PostAuto_AG_221~47.03_8.06": {
+  "id": "bus_PostAuto_AG_221~47.03_8.06",
+  "label": "221",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 221: Romoos → Wolhusen",
+   "Bus 221: Wolhusen → Romoos",
+   "Bus 221: Romoos, Holzwäge → Wolhusen",
+   "Bus 221: Wolhusen → Romoos, Holzwäge"
+  ],
+  "relationen": [
+   12224492,
+   12224493,
+   12224494,
+   12224495
+  ]
+ },
+ "bus_PostAuto_AG_232": {
+  "id": "bus_PostAuto_AG_232",
+  "label": "232",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 232: Gfellen → Entlebuch",
+   "Bus 232: Langis → Entlebuch",
+   "Bus 232: Entlebuch → Gfellen",
+   "Bus 232: Entlebuch → Langis"
+  ],
+  "relationen": [
+   12225231,
+   12225232,
+   12225233,
+   12225234
+  ]
+ },
+ "bus_PostAuto_AG_331~46.90_8.41": {
+  "id": "bus_PostAuto_AG_331~46.90_8.41",
+  "label": "331",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 331: Oberrickenbach → Wolfenschiessen",
+   "Bus 331: Wolfenschiessen → Oberrickenbach"
+  ],
+  "relationen": [
+   12231181,
+   12231182
+  ]
+ },
+ "bus_PostAuto_AG_251": {
+  "id": "bus_PostAuto_AG_251",
+  "label": "251",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 251: Escholzmatt → Kemmeriboden",
+   "Bus 251: Kemmeriboden → Escholzmatt"
+  ],
+  "relationen": [
+   12233089,
+   12233090
+  ]
+ },
+ "bus_PostAuto_AG_241": {
+  "id": "bus_PostAuto_AG_241",
+  "label": "241",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 241: Sörenberg, Rothornbahn → Schüpfheim",
+   "Bus 241: Schüpfheim → Sörenberg, Rothornbahn",
+   "Bus 241: Sörenberg, Rothornbahn → Sörenberg, Südelhöchi",
+   "Bus 241: Sörenberg, Südelhöchi → Sörenberg, Rothornbahn",
+   "Bus 241: Sörenberg, Post → Schüpfheim",
+   "Bus 241: Schüpfheim → Sörenberg, Post",
+   "Bus 241: Glaubenbielen → Sörenberg",
+   "Bus 241: Sörenberg → Glaubenbielen"
+  ],
+  "relationen": [
+   12233154,
+   12233155,
+   12649712,
+   12649713,
+   12649714,
+   12649715,
+   12649716,
+   12649717
+  ]
+ },
+ "bus_PostAuto_AG_363~46.83_8.14": {
+  "id": "bus_PostAuto_AG_363~46.83_8.14",
+  "label": "363",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 363: Giswil → Glaubenbielen",
+   "Bus 363: Glaubenbielen → Giswil"
+  ],
+  "relationen": [
+   12233248,
+   12233249
+  ]
+ },
+ "bus_PostAuto_AG_362~46.83_8.15": {
+  "id": "bus_PostAuto_AG_362~46.83_8.15",
+  "label": "362",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 362: Mörlialp → Giswil",
+   "Bus 362: Giswil → Mörlialp"
+  ],
+  "relationen": [
+   12233250,
+   12233251
+  ]
+ },
+ "bus_PostAuto_AG_341~46.90_8.26": {
+  "id": "bus_PostAuto_AG_341~46.90_8.26",
+  "label": "341",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 341: Kerns, Post → Sarnen",
+   "Bus 341: Kerns, Sand → Sarnen",
+   "Bus 341: Sarnen → Kerns, Sand",
+   "Bus 341: Sarnen → Kerns, Post"
+  ],
+  "relationen": [
+   12237711,
+   12237712,
+   12237713,
+   17765703
+  ]
+ },
+ "bus_PostAuto_AG_344~46.89_8.23": {
+  "id": "bus_PostAuto_AG_344~46.89_8.23",
+  "label": "344",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 344: Stalden (Sarnen), Sportplatz → Sarnen",
+   "Bus 344: Sarnen → Stalden (Sarnen), Sportplatz",
+   "Bus 344: Sarnen → Langis",
+   "Bus 344: Langis → Sarnen"
+  ],
+  "relationen": [
+   12267794,
+   12267795,
+   12267796,
+   12267797
+  ]
+ },
+ "bus_PostAuto_AG_346~46.90_8.24": {
+  "id": "bus_PostAuto_AG_346~46.90_8.24",
+  "label": "346",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 346: Ramersberg → Sarnen",
+   "Bus 346: Sarnen → Ramersberg"
+  ],
+  "relationen": [
+   12267798,
+   12267799
+  ]
+ },
+ "bus_PostAuto_AG_323~46.97_8.35": {
+  "id": "bus_PostAuto_AG_323~46.97_8.35",
+  "label": "323",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 323: Stansstad → Stans",
+   "Bus 323: Stans → Stansstad"
+  ],
+  "relationen": [
+   12273979,
+   12273980
+  ]
+ },
+ "bus_PostAuto_AG_312~46.95_8.34": {
+  "id": "bus_PostAuto_AG_312~46.95_8.34",
+  "label": "312",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 312: St. Jakob (Ennetmoos) → Stans",
+   "Bus 312: Stans → St. Jakob (Ennetmoos)",
+   "Bus 312: Sarnen → Stans",
+   "Bus 312: Stans → Sarnen"
+  ],
+  "relationen": [
+   12274280,
+   12274281,
+   12274282,
+   12274283
+  ]
+ },
+ "bus_PostAuto_AG_310": {
+  "id": "bus_PostAuto_AG_310",
+  "label": "310",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-UR;Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 310: Altdorf UR, Bahnhof West → Stans",
+   "Bus 310: Stans → Altdorf UR, Bahnhof West"
+  ],
+  "relationen": [
+   12275256,
+   12275257
+  ]
+ },
+ "bus_PostAuto_AG_361": {
+  "id": "bus_PostAuto_AG_361",
+  "label": "361",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 361: Giswil → Grossteil, Schulhaus",
+   "Bus 361: Kleinteil → Giswil",
+   "Bus 361: Kleinteil → Grossteil → Giswil",
+   "Bus 361: Giswil → Grossteil → Kleinteil"
+  ],
+  "relationen": [
+   12286662,
+   12286663,
+   12286664,
+   12286665
+  ]
+ },
+ "bus_PostAuto_AG_345~46.88_8.22": {
+  "id": "bus_PostAuto_AG_345~46.88_8.22",
+  "label": "345",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 345: Oberwilen → Sarnen",
+   "Bus 345: Sarnen → Oberwilen"
+  ],
+  "relationen": [
+   12286793,
+   12286794
+  ]
+ },
+ "bus_AAGR_381": {
+  "id": "bus_AAGR_381",
+  "label": "381",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 381: Hergiswil NW, Bahnhof → Zwyden → Bahnhof"
+  ],
+  "relationen": [
+   12288983
+  ]
+ },
+ "bus_EAB_300": {
+  "id": "bus_EAB_300",
+  "label": "300",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "EAB",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "EAB"
+  ],
+  "namen": [
+   "Bus 300: Engelberg, Titlisbahn → Kurpark → Titlisbahn",
+   "Bus 300: Engelberg, Brunnibahn → Titlisbahn",
+   "Bus 300: Engelberg, Fürenalpbahn → Titlisbahn",
+   "Bus 300: Engelberg, Titlisbahn → Fürenalpbahn",
+   "Bus 300: Engelberg, Titlisbahn → Brunnibahn",
+   "Bus 300: Engelberg, Bahnhof → Titlisbahn"
+  ],
+  "relationen": [
+   12289506,
+   12289507,
+   12289508,
+   12289509,
+   12289510,
+   17717417
+  ]
+ },
+ "bus_BSF_PE": {
+  "id": "bus_BSF_PE",
+  "label": "PE",
+  "color": "0a8f40",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BSF",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "BSF"
+  ],
+  "namen": [
+   "Bus N9: Hochdorf → Luzern",
+   "Bus N9: Luzern → Hochdorf → Reinach AG",
+   "Bus N9: Beinwil am See → Hochdorf → Luzern",
+   "Bus N9: Reinach AG → Hochdorf"
+  ],
+  "relationen": [
+   12359776,
+   12359777,
+   17747657,
+   17747658
+  ]
+ },
+ "bus_AAGS_535": {
+  "id": "bus_AAGS_535",
+  "label": "535",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 535: Gersau, Schiffstation → Ober Gschwend",
+   "Bus 535: Gersau, Ober Gschwend → Altes Rathaus"
+  ],
+  "relationen": [
+   15066302,
+   15066303
+  ]
+ },
+ "bus_AAGU_413": {
+  "id": "bus_AAGU_413",
+  "label": "413",
+  "color": "a1168d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGU",
+  "network": "CH-UR",
+  "betreiber_osm": [
+   "AAGU"
+  ],
+  "namen": [
+   "Bus 413: Flüelen, Gruonbach → Bürglen, Brügg",
+   "Bus 413: Bürglen, Brügg → Flüelen, Gruonbach"
+  ],
+  "relationen": [
+   15347340,
+   15347341
+  ]
+ },
+ "bus_AAGU_412": {
+  "id": "bus_AAGU_412",
+  "label": "412",
+  "color": "e3962d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGU",
+  "network": "CH-UR",
+  "betreiber_osm": [
+   "AAGU"
+  ],
+  "namen": [
+   "Bus 412: Seedorf, Schloss A Pro → Altdorf UR → Amsteg",
+   "Bus 412: Amsteg → Altdorf UR → Seedorf, Schloss A Pro",
+   "Bus 412: Schattdorf, Rüttigarten → Altdorf UR → Seedorf, Schloss A Pro",
+   "Bus 412: Seedorf, Schloss A Pro → Altdorf UR → Schattdorf, Rüttigarten"
+  ],
+  "relationen": [
+   15347342,
+   15347343,
+   20689400,
+   20689401
+  ]
+ },
+ "bus_PostAuto_AG_N81": {
+  "id": "bus_PostAuto_AG_N81",
+  "label": "N81",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus N81: Sursee → Rickenbach LU → Menziken"
+  ],
+  "relationen": [
+   15456501
+  ]
+ },
+ "bus_WSU_551": {
+  "id": "bus_WSU_551",
+  "label": "551",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "WSU",
+  "network": "Ostwind",
+  "betreiber_osm": [
+   "WSU"
+  ],
+  "namen": [
+   "Bus 551: Linthal → Urnerboden",
+   "Bus 551: Urnerboden → Linthal"
+  ],
+  "relationen": [
+   15761989,
+   15761990
+  ]
+ },
+ "bus_ZVB_N1": {
+  "id": "bus_ZVB_N1",
+  "label": "N1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus N1: Oberägeri, Station → Zug, Bahnhofplatz",
+   "Bus N1: Zug, Bahnhofplatz → Allenwinden, Dorf → Oberägeri, Station"
+  ],
+  "relationen": [
+   15861280,
+   15861281
+  ]
+ },
+ "bus_ZVB_N4": {
+  "id": "bus_ZVB_N4",
+  "label": "N4",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus N4: Zug, Bahnhofplatz → Steinhausen → Cham, Langacker",
+   "Bus N4: Cham, Langacker → Steinhausen → Zug, Bahnhofplatz"
+  ],
+  "relationen": [
+   15861282,
+   20040153
+  ]
+ },
+ "bus_ZVB_N3": {
+  "id": "bus_ZVB_N3",
+  "label": "N3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus N3: Zug, Bahnhofplatz → Neuheim, Dorf",
+   "Bus N3: Neuheim, Dorf → Zug, Bahnhofplatz"
+  ],
+  "relationen": [
+   15861283,
+   20040155
+  ]
+ },
+ "bus_ZVB_N2": {
+  "id": "bus_ZVB_N2",
+  "label": "N2",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus N2: Zug, Bahnhofplatz → Menzingen, Kreuzegg",
+   "Bus N2: Menzingen, Kreuzegg → Zug, Bahnhofplatz"
+  ],
+  "relationen": [
+   15861284,
+   20040154
+  ]
+ },
+ "bus_SMF_lsm_349": {
+  "id": "bus_SMF_lsm_349",
+  "label": "349",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SMF-lsm",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "SMF-lsm"
+  ],
+  "namen": [
+   "Bus 349: Melchsee-Frutt, Alte Bergstation → Tannalp",
+   "Bus 349: Melchsee-Frutt, Tannalp → Alte Bergstation"
+  ],
+  "relationen": [
+   15994571,
+   17717418
+  ]
+ },
+ "ferry_SGV_3601": {
+  "id": "ferry_SGV_3601",
+  "label": "3601",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "SGV",
+  "network": null,
+  "betreiber_osm": [
+   "SGV"
+  ],
+  "namen": [
+   "3601: Luzern-Stansstad-Alpnachstad Kurs 65",
+   "3601: Alpnachstaad-Stansstaad-Luzern",
+   "3601: Alpnachstaad-Luzern Kurs 70",
+   "3601: Alpnachstaad-Luzern Kurs 66",
+   "3601: Alpnachstaad-Luzern Kurs 54",
+   "3601: Alpnachstaad-Luzern Kurs 58",
+   "3601: Alpnachstaad-Luzern Kurs 56,62",
+   "3601: Luzern-Alpnachstaad Kurs 57",
+   "3601: Luzern-Alpnachstaad Kurs 55,59,61",
+   "3601: Alpnachstaad-Luzern Kurs 52",
+   "3601: Luzern-Alpnachstaad Kurs 51 Kurs 69",
+   "3601: Alpnachstaad-Luzern",
+   "3601: Luzern-Alpnachstaad Kurs 51"
+  ],
+  "relationen": [
+   16236463,
+   18624667,
+   18629124,
+   18629125,
+   18629126,
+   18629127,
+   18629128,
+   18629129,
+   18629130,
+   18629131,
+   18629132,
+   18629133,
+   18629134,
+   18629135
+  ]
+ },
+ "ferry_SGV_Luzern_Kehrsiten_Burgenstock": {
+  "id": "ferry_SGV_Luzern_Kehrsiten_Burgenstock",
+  "label": "Luzern-Kehrsiten Burgenstock",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "SGV",
+  "network": null,
+  "betreiber_osm": [
+   "SGV"
+  ],
+  "namen": [
+   "Luzern-Kehrsiten Burgenstock"
+  ],
+  "relationen": [
+   16236676
+  ]
+ },
+ "bus_ASTRA_VELOBUS": {
+  "id": "bus_ASTRA_VELOBUS",
+  "label": "VELOBUS",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASTRA",
+  "network": null,
+  "betreiber_osm": [
+   "ASTRA"
+  ],
+  "namen": [],
+  "relationen": [
+   16380318
+  ]
+ },
+ "bus_ohne_Betreiber_VELOBUS": {
+  "id": "bus_ohne_Betreiber_VELOBUS",
+  "label": "VELOBUS",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [],
+  "relationen": [
+   16380319
+  ]
+ },
+ "bus_ZVB_601": {
+  "id": "bus_ZVB_601",
+  "label": "601",
+  "color": "ee2915",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 601: Zug, Bahnhofplatz → Oberägeri, Station",
+   "Bus 601: Oberägeri, Station → Zug, Bahnhofplatz"
+  ],
+  "relationen": [
+   16879462,
+   16886469
+  ]
+ },
+ "bus_AAGS_510": {
+  "id": "bus_AAGS_510",
+  "label": "510",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 510: Weggis, Hertenstein → Dorfplatz",
+   "Bus 510: Weggis, Dorfplatz → Hertenstein"
+  ],
+  "relationen": [
+   16901387,
+   16901388
+  ]
+ },
+ "bus_PostAuto_AG_252": {
+  "id": "bus_PostAuto_AG_252",
+  "label": "252",
+  "color": "800041",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 252: Thun → Schallenberg Passhöhe → Escholzmatt",
+   "Bus 252: Escholzmatt → Schallenberg Passhöhe → Thun"
+  ],
+  "relationen": [
+   17936108,
+   17936109
+  ]
+ },
+ "bus_ZVB_652": {
+  "id": "bus_ZVB_652",
+  "label": "652",
+  "color": "0b328f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 652: Rotkreuz, Bahnhof Süd → Rotkreuz, Küntwil",
+   "Bus 652: Rotkreuz, Küntwil → Rotkreuz, Bahnhof Süd"
+  ],
+  "relationen": [
+   18381451,
+   18381452
+  ]
+ },
+ "bus_AAGS_508~47.04_8.44": {
+  "id": "bus_AAGS_508~47.04_8.44",
+  "label": "508",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGS",
+  "network": "Tarifverbund Schwyz",
+  "betreiber_osm": [
+   "AAGS"
+  ],
+  "namen": [
+   "Bus 508: Küssnacht am Rigi → Vitznau",
+   "Bus 508: Vitznau → Küssnacht am Rigi"
+  ],
+  "relationen": [
+   18460790,
+   18460791
+  ]
+ },
+ "ferry_AeS_3661": {
+  "id": "ferry_AeS_3661",
+  "label": "3661",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "AeS",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "AeS"
+  ],
+  "namen": [
+   "BAT 3661: Unterägeri → Oberägeri → Morgarten → Unterägeri",
+   "BAT 3661: Unterägeri → Oberägeri → Morgarten → Oberägeri"
+  ],
+  "relationen": [
+   18594576,
+   20610445
+  ]
+ },
+ "ferry_SGZ_3660": {
+  "id": "ferry_SGZ_3660",
+  "label": "3660",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "SGZ",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "SGZ"
+  ],
+  "namen": [
+   "BAT 3660: Arth am See → Immensee → Oberwil bei Zug → Zug Bahnhofsteg",
+   "BAT 3660: Arth am See → Immensee → Buonas → Cham → Zug Bahnhofsteg",
+   "BAT 3660: Arth am See → Walchwil → Immensee → Risch → Zug Bahnhofsteg",
+   "BAT 3660: Arth am See → Immensee → Cham → Zug Bahnhofsteg",
+   "BAT 3660: Arth am See → Immensee → Zug Bahnhofsteg",
+   "BAT 3660: Zug Bahnhofsteg → Buonas → Walchwil → Arth am See",
+   "BAT 3660: Zug Bahnhofsteg → Walchwil → Arth am See",
+   "BAT 3660: Zug Bahnhofsteg → Buonas → Immensee → Arth am See"
+  ],
+  "relationen": [
+   18609132,
+   18609133,
+   18609134,
+   18609135,
+   18609136,
+   18609137,
+   18609138,
+   18609139
+  ]
+ },
+ "ferry_SGV_3600": {
+  "id": "ferry_SGV_3600",
+  "label": "3600",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "SGV",
+  "network": null,
+  "betreiber_osm": [
+   "SGV"
+  ],
+  "namen": [
+   "3600: Brunnen-Fluelen Kurs 405",
+   "3600: Brunnen-Fluelen Kurs 13,23",
+   "3600: Flüelen-Brunnen Kurs 18,26",
+   "3600: Brunnen-Fluelen Kurs 7,17,21",
+   "3600: Brunnen-Fluelen Kurs 25",
+   "3600: Flülen-Brunnen Kurs 12",
+   "3600: Brunnen-Treib Kurs 404,410,434",
+   "3600: Treib-Brunnen Kurs 403,405",
+   "3600: Brunnen-Vitznau Kurs 8",
+   "3600: Vitznau-Brunnen Kurs 27",
+   "3600: Brunnen-Vitznau Kurs 12,14,18,20,24,26,30,32",
+   "3600: Vitznau-Brunnen Kurs 7,11,13,17,21,23,25,29",
+   "3600: Vitznau-Luzern Kurs 44",
+   "3600: Luzern-Vitznau Kurs 45",
+   "3600: Vitznau-Luzern Kurs 8,46",
+   "3600: Luzern-Vitznau Kurs 9,43",
+   "3600: Luzern-Vitznau Kurs 5,7,11,13,17,21,23,25,27,29,33"
+  ],
+  "relationen": [
+   18615629,
+   18615630,
+   18615631,
+   18615632,
+   18615634,
+   18615635,
+   18623146,
+   18623147,
+   18623148,
+   18623149,
+   18623150,
+   18623151,
+   18623430,
+   18623431,
+   18623432,
+   18623433,
+   18623435
+  ]
+ },
+ "ferry_ohne_Betreiber_3600": {
+  "id": "ferry_ohne_Betreiber_3600",
+  "label": "3600",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [
+   "3600: Flüelen-Brunnen Kurs 14,20,24"
+  ],
+  "relationen": [
+   18615633
+  ]
+ },
+ "ferry_Verkehrshaus_3600_Vitznau_Luzern_Kurs_6_12_14_18_20_24": {
+  "id": "ferry_Verkehrshaus_3600_Vitznau_Luzern_Kurs_6_12_14_18_20_24",
+  "label": "3600: Vitznau Luzern Kurs 6,12,14,18,20,24,26,30,32",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "Verkehrshaus",
+  "network": null,
+  "betreiber_osm": [
+   "Verkehrshaus"
+  ],
+  "namen": [
+   "3600: Vitznau Luzern Kurs 6,12,14,18,20,24,26,30,32"
+  ],
+  "relationen": [
+   18623434
+  ]
+ },
+ "ferry_SGV_3603": {
+  "id": "ferry_SGV_3603",
+  "label": "3603",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "SGV",
+  "network": null,
+  "betreiber_osm": [
+   "SGV"
+  ],
+  "namen": [
+   "3603: Küssnacht-Luzern Kurs 156",
+   "3603: Küssnacht-Luzern Kurs 152",
+   "3603: Küssnacht-Luzern Kurs 154",
+   "3603: Luzern-Küssnacht Kurs 151,155",
+   "3603: Luzern-Küssnacht Kurs 153"
+  ],
+  "relationen": [
+   18628404,
+   18628405,
+   18628407,
+   18628408,
+   18628409
+  ]
+ },
+ "ferry_SGV_3602": {
+  "id": "ferry_SGV_3602",
+  "label": "3602",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "SGV",
+  "network": null,
+  "betreiber_osm": [
+   "SGV"
+  ],
+  "namen": [
+   "3602: Kehrsiten-Luzern",
+   "3602: Luzern-Kehrsiten"
+  ],
+  "relationen": [
+   18628442,
+   18628443
+  ]
+ },
+ "ferry_MS_Seestern_BAT": {
+  "id": "ferry_MS_Seestern_BAT",
+  "label": "BAT",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "MS Seestern",
+  "network": null,
+  "betreiber_osm": [
+   "MS Seestern"
+  ],
+  "namen": [
+   "BAT: MS Seestern grosse Rundfahrt",
+   "BAT: MS Seestern kleine Rundfahrt"
+  ],
+  "relationen": [
+   18629254,
+   18629374
+  ]
+ },
+ "ferry_BLS_3310": {
+  "id": "ferry_BLS_3310",
+  "label": "3310",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "BLS",
+  "network": null,
+  "betreiber_osm": [
+   "BLS"
+  ],
+  "namen": [
+   "BAT 3310: Interlaken -> Thun Kurs 20",
+   "BAT 3310: Interlaken => Thun Kurs 22"
+  ],
+  "relationen": [
+   18630432,
+   18630433
+  ]
+ },
+ "ferry_FBG_3610": {
+  "id": "ferry_FBG_3610",
+  "label": "3610",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "FBG",
+  "network": null,
+  "betreiber_osm": [
+   "FBG"
+  ],
+  "namen": [
+   "FAE 3610: Gersau Förstli → Beckenried Niederdorf",
+   "FAE 3610: Beckenried Niederdorf → Gersau Förstli"
+  ],
+  "relationen": [
+   18636659,
+   18636660
+  ]
+ },
+ "bus_AUT_422": {
+  "id": "bus_AUT_422",
+  "label": "422",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AUT",
+  "network": "CH-UR",
+  "betreiber_osm": [
+   "AUT"
+  ],
+  "namen": [
+   "Bus 422: Hospental → Andermatt",
+   "Bus 422: Andermatt → Hospental"
+  ],
+  "relationen": [
+   18760829,
+   18760889
+  ]
+ },
+ "bus_AUT_423": {
+  "id": "bus_AUT_423",
+  "label": "423",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AUT",
+  "network": "CH-UR",
+  "betreiber_osm": [
+   "AUT"
+  ],
+  "namen": [
+   "Bus 423: Bahnhofplatz → The Nordic House",
+   "Bus 423: The Nordic House → Bahnhofplatz"
+  ],
+  "relationen": [
+   18761684,
+   18761685
+  ]
+ },
+ "bus_PostAuto_AG_31_063": {
+  "id": "bus_PostAuto_AG_31_063",
+  "label": "31.063",
+  "color": "e49e00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 63: Spiez => Aeschi",
+   "Bus 63 Aeschi => Spiez"
+  ],
+  "relationen": [
+   19606193,
+   19606194
+  ]
+ },
+ "bus_PostAuto_AG_31_060": {
+  "id": "bus_PostAuto_AG_31_060",
+  "label": "31.060",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 60: Interlaken Ost => Spiez",
+   "Bus 60: Spiez => Interlaken Ost"
+  ],
+  "relationen": [
+   19606246,
+   20739563
+  ]
+ },
+ "bus_PostAuto_AG_31_066": {
+  "id": "bus_PostAuto_AG_31_066",
+  "label": "31.066",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 66: Spiez => Emdthal => Aeschi",
+   "Bus 66: Aeschi => Emdthal => Spiez"
+  ],
+  "relationen": [
+   19653563,
+   19653565
+  ]
+ },
+ "bus_PostAuto_AG_210~46.64_7.67": {
+  "id": "bus_PostAuto_AG_210~46.64_7.67",
+  "label": "210",
+  "color": "529dba",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 210: Spiez => Frutigen",
+   "Bus 210: Frutigen => Spiez",
+   "Bus 210: Reichenbach i. K. => Frutigen",
+   "Bus 210: Frutigen => Reichenbach i. K."
+  ],
+  "relationen": [
+   19653564,
+   19653566,
+   20981290,
+   20981291
+  ]
+ },
+ "bus_PostAuto_AG_31_067": {
+  "id": "bus_PostAuto_AG_31_067",
+  "label": "31.067",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [],
+  "relationen": [
+   19679571,
+   20739617
+  ]
+ },
+ "bus_STI_7": {
+  "id": "bus_STI_7",
+  "label": "7",
+  "color": "74489d",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 7: Steffisburg, Kirche → Steffisburg, Bahnhof → Thun, Zentrum Oberland",
+   "Bus 7: Thun, Zentrum Oberland → Steffisburg, Bahnhof → Steffisburg, Kirche"
+  ],
+  "relationen": [
+   19827369,
+   19964585
+  ]
+ },
+ "bus_PostAuto_AG_108": {
+  "id": "bus_PostAuto_AG_108",
+  "label": "108",
+  "color": "729331",
+  "farbquelle": "Libero Liniennetz Thun und Umgebung (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;TVBeo",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 108: Interlaken West => Matten b. I.",
+   "Bus 108: Matten b. I. => Interlaken West"
+  ],
+  "relationen": [
+   19985011,
+   19985012
+  ]
+ },
+ "bus_PostAuto_AG_80": {
+  "id": "bus_PostAuto_AG_80",
+  "label": "80",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 80: Sursee → Altishofen, Kreisel",
+   "Bus 80: Altishofen, Kreisel → Sursee"
+  ],
+  "relationen": [
+   19985067,
+   19985068
+  ]
+ },
+ "bus_ZVB_627": {
+  "id": "bus_ZVB_627",
+  "label": "627",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 627: Oberägeri, Station → Oberhaltenbühl → Station"
+  ],
+  "relationen": [
+   20040159
+  ]
+ },
+ "bus_PostAuto_AG_220~46.58_7.72": {
+  "id": "bus_PostAuto_AG_220~46.58_7.72",
+  "label": "220",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 220: Reichenbach i. K. => Griesalp",
+   "Bus 220: Griesalp => Reichenbach i. K.",
+   "Bus 220: Reichenbach i. K. => Kiental",
+   "Bus 220: Kiental => Reichenbach i. K."
+  ],
+  "relationen": [
+   20296540,
+   20296541,
+   20981288,
+   20981289
+  ]
+ },
+ "bus_PostAuto_AG_214~47.04_8.23": {
+  "id": "bus_PostAuto_AG_214~47.04_8.23",
+  "label": "214",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 214: Malters → Kriens",
+   "Bus 214: Kriens → Malters"
+  ],
+  "relationen": [
+   20367439,
+   20367440
+  ]
+ },
+ "bus_AS_554": {
+  "id": "bus_AS_554",
+  "label": "554",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AS",
+  "network": "Ostwind",
+  "betreiber_osm": [
+   "AS"
+  ],
+  "namen": [
+   "Bus 554: Kies (Niederental) → Schwanden GL",
+   "Bus 554: Schwanden GL → Kies (Niederental)"
+  ],
+  "relationen": [
+   20399550,
+   20399551
+  ]
+ },
+ "bus_AS_546": {
+  "id": "bus_AS_546",
+  "label": "546",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AS",
+  "network": "Ostwind",
+  "betreiber_osm": [
+   "AS"
+  ],
+  "namen": [
+   "Bus 546: Linthal → Schwanden GL",
+   "Bus 546: Schwanden GL → Linthal"
+  ],
+  "relationen": [
+   20402444,
+   20402445
+  ]
+ },
+ "bus_AAGR_318": {
+  "id": "bus_AAGR_318",
+  "label": "318",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AAGR",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "AAGR"
+  ],
+  "namen": [
+   "Bus 318: Ennetbürgen, Schule/MZA → Ennetbürgen, Parkplatz Honegg",
+   "Bus 318: Ennetbürgen, Parkplatz Honegg → Ennetbürgen, Schule/MZA"
+  ],
+  "relationen": [
+   20613155,
+   20613156
+  ]
+ },
+ "bus_STI_120": {
+  "id": "bus_STI_120",
+  "label": "120",
+  "color": "ffa500",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STI",
+  "network": "Libero",
+  "betreiber_osm": [
+   "STI"
+  ],
+  "namen": [
+   "Bus 120: Terminal - Pfingsteggbahn - Bahnhof - Terminal (Sommer)",
+   "Bus 120: Terminal - Bahnhof - Pfingsteggbahn - Terminal (Sommer)"
+  ],
+  "relationen": [
+   20666234,
+   20666235
+  ]
+ },
+ "bus_VBL_18": {
+  "id": "bus_VBL_18",
+  "label": "18",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 18: Luzern, Bramberg → Pilatusplatz",
+   "Bus 18: Luzern, Bramberg → St. Karli → Pilatusplatz",
+   "Bus 18: Luzern, Pilatusplatz → St. Karli → Bramberg",
+   "Bus 18: Luzern, Pilatusplatz → Bramberg"
+  ],
+  "relationen": [
+   20683910,
+   20683911,
+   20683912,
+   20683913
+  ]
+ },
+ "bus_VBL_11": {
+  "id": "bus_VBL_11",
+  "label": "11",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 11: Kriens, Dattenberg → Luzern, Pilatusplatz",
+   "Bus 11: Luzern, Pilatusplatz → Kriens, Dattenberg"
+  ],
+  "relationen": [
+   20683914,
+   20683915
+  ]
+ },
+ "bus_PostAuto_AG_250": {
+  "id": "bus_PostAuto_AG_250",
+  "label": "250",
+  "color": "e49e00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bzs 250: Oey Diemtigen -> Grimmialp",
+   "Bus 250: Grimmialp -> Oey-Diemtigen",
+   "Bus 250: Oey-Diemtigen -> Grimmialp"
+  ],
+  "relationen": [
+   20703440,
+   20740161,
+   20740162,
+   20740163,
+   20740164,
+   20740165
+  ]
+ },
+ "bus_ohne_Betreiber_Ballenberg_Bahn": {
+  "id": "bus_ohne_Betreiber_Ballenberg_Bahn",
+  "label": "Ballenberg-Bahn",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ohne Betreiber",
+  "network": null,
+  "betreiber_osm": [
+   "ohne Betreiber"
+  ],
+  "namen": [
+   "Ballenberg-Bahn"
+  ],
+  "relationen": [
+   21157399,
+   21210508
+  ]
+ },
+ "bus_VBL_3": {
+  "id": "bus_VBL_3",
+  "label": "3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "trolleybus",
+  "betreiber": "VBL",
+  "network": "Passepartout",
+  "betreiber_osm": [
+   "VBL"
+  ],
+  "namen": [
+   "Bus 3: Luzern,Büttenenhalde > Luzern, Gasshof"
+  ],
+  "relationen": [
+   23096926
+  ]
+ },
+ "bus_ZVB_633": {
+  "id": "bus_ZVB_633",
+  "label": "633",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ZVB",
+  "network": "Tarifverbund Zug",
+  "betreiber_osm": [
+   "ZVB"
+  ],
+  "namen": [
+   "Bus 633: Baar, Aberenrain → Deinikon",
+   "Bus 633: Baar, Deinikon → Aberenrain"
+  ],
+  "relationen": [
+   23137698,
+   23137699
+  ]
+ }
+}
