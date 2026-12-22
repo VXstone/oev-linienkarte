@@ -23,6 +23,7 @@ import re
 import sys
 
 import numpy as np
+from shapely import STRtree
 from shapely.geometry import LineString, MultiLineString, Point, box
 from shapely.ops import substring, unary_union
 try:
@@ -316,6 +317,22 @@ def station(nid, coord, sid, label):
             "properties": {"id": nid, "station_id": sid, "station_label": label}}
 
 
+def namen_uebernehmen(feats, radius_m=30):
+    """Namenloser Endpunkt auf einer Haltestelle: Name übernehmen, sonst verdrängt er ihn (Genève-Cornavin)."""
+    st = [f for f in feats if f["geometry"]["type"] == "Point" and "station_id" in f["properties"]]
+    mit = [f for f in st if f["properties"].get("station_label")]
+    if not mit:
+        return
+    baum = STRtree([Point(f["geometry"]["coordinates"]) for f in mit])
+    for f in st:
+        if not f["properties"].get("station_label"):
+            x, y = f["geometry"]["coordinates"]
+            h = mit[baum.nearest(Point(x, y))]
+            a, b = h["geometry"]["coordinates"]
+            if math.hypot((a - x) * 111320 * math.cos(math.radians(y)), (b - y) * 110540) < radius_m:
+                f["properties"].update(station_id=h["properties"]["station_id"], station_label=h["properties"]["station_label"])
+
+
 def merge_nodes(feats, radius_m=10):
     """Gleiche Haltestelle (gleiche station_id, näher als radius_m) -> ein Knoten.
 
@@ -578,6 +595,7 @@ def main():
         for ln in f["properties"].get("lines", []):
             ln["color"] = lines[ln["id"]]["color"]
 
+    namen_uebernehmen(feats)
     feats = merge_nodes(feats, a.halt_radius)
     # topo fasst beim Wiedereinfügen alle Haltestellen mit gleichem Namen im ganzen Graphen
     # zu einer Gruppe zusammen und fügt je Gruppe höchstens 3 wieder ein (StatInserter,
