@@ -71,10 +71,12 @@ def felder_lesen(pfad):
         if not art or r["status"] != "VALIDATED":
             continue
         text = " ".join(r[f"descriptionOutwardLine{i}"].strip() for i in (1, 2, 3)).strip()
-        f = {"number": r["number"], "org": r["businessOrganisation"], "text": re.sub(r"\s+", " ", text), "art": art}
+        f = {"number": r["number"], "org": r["businessOrganisation"], "text": re.sub(r"\s+", " ", text), "art": art, "haupt": worte(r["descriptionOutwardLine1"])}
         f["orte"], f["nr"], f["region"] = orte(f["text"]), nummern(f), r["number"].split(".")[0] if "." in r["number"] else None
         out.append(f)
-    return out
+    # «250.1» mit gleicher Strecke wie «250» ist ein Doppel; das PDF dazu ist teils veraltet
+    haupt = {f["number"]: f["haupt"] for f in out}
+    return [f for f in out if not ("." in f["number"] and haupt.get(f["number"].rsplit(".", 1)[0]) == f["haupt"])]
 
 
 def linien_lesen(teile):
