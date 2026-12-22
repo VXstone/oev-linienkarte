@@ -5,24 +5,25 @@ on:
 permissions:
   contents: write
 jobs:
-  ausschnitt:
+  probe:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Wochen-Schlüssel
-        id: woche
-        run: echo "w=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
-      - uses: actions/cache/restore@v4
-        with:
-          path: data/raw/switzerland.osm.pbf
-          key: pbf-ch-${{ steps.woche.outputs.w }}
-          restore-keys: pbf-ch-
       - run: |
-          sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
-          mkdir -p diag
-          osmium extract -b 7.40,46.66,7.80,46.90 -s smart -S types=any data/raw/switzerland.osm.pbf -o /tmp/a.osm.pbf
-          osmium tags-filter /tmp/a.osm.pbf r/route=bus,trolleybus -o diag/thun.osm.pbf
-          ls -l diag
+          mkdir -p diag; cd diag
+          h(){ curl -sL -m 40 -A "Mozilla/5.0 (oev-linienkarte; github.com/VXstone/oev-linienkarte)" -w "%{http_code} %{url_effective} %{size_download}\n" "$1" -o "$2" >> status.txt; sleep 3; }
+          B=https://www.oev-info.ch
+          h $B/robots.txt robots.txt
+          h $B/de/fahrplan-aktuell/fahrplan-abfragen/fahrplanabfrage-streckenfahrplan-und-abfahrtsplakate plakat.html
+          h $B/de/fahrplan-aktuell/fahrplanfelder-abfragen felder.html
+          h $B/de/timetable-archive/field/2026/80.940 f2026.html
+          h $B/de/timetable-archive/field/2027/80.940 f2027.html
+          h $B/de/timetable-archive/field/2027/30.044 f2027b.html
+          h "https://data.opentransportdata.swiss/api/3/action/package_show?id=line-v2" line.json
+          h "https://data.opentransportdata.swiss/api/3/action/package_search?q=timetable+field+number&rows=20" ttfn.json
+          h "https://data.opentransportdata.swiss/api/3/action/package_search?q=fahrplanfeld&rows=20" ttfn2.json
+          cat status.txt
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f diag && git commit -qm "Diagnose: Ausschnitt Thun" && git push
+          git add -f . && git commit -qm "Diagnose: Linkmuster" && git push
