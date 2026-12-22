@@ -48,8 +48,8 @@
  "train_DBZ_25": {
   "id": "train_DBZ_25",
   "label": "25",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "train",
   "route": "train",
   "betreiber": "DBZ",
@@ -2915,8 +2915,8 @@
  "train_DB_Regio_AG_Baden_W_rttemberg_RE_7": {
   "id": "train_DB_Regio_AG_Baden_W_rttemberg_RE_7",
   "label": "RE 7",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "train",
   "route": "train",
   "betreiber": "DB Regio AG Baden-Württemberg",
@@ -4561,8 +4561,8 @@
  "train_DB_Regio_AG_Baden_W_rttemberg_RB_37": {
   "id": "train_DB_Regio_AG_Baden_W_rttemberg_RB_37",
   "label": "RB 37",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "train",
   "route": "train",
   "betreiber": "DB Regio AG Baden-Württemberg",

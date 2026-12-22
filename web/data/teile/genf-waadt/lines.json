@@ -3963,115 +3963,6 @@
    12003174
   ]
  },
- "bus_Flixbus_1725": {
-  "id": "bus_Flixbus_1725",
-  "label": "1725",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus 1725: Genève, gare routière internationale => Torino, Vittorio Emanuele",
-   "Flixbus 1725: Torino, Vittorio Emanuele => Genève, gare routière internationale"
-  ],
-  "relationen": [
-   9363046,
-   9363047
-  ]
- },
- "bus_Flixbus_1739": {
-  "id": "bus_Flixbus_1739",
-  "label": "1739",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus 1739: Grenoble, Gare routière => Lausanne P+R Vélodrome",
-   "Flixbus 1739: Lausanne P+R Vélodrome => Grenoble, Gare routière"
-  ],
-  "relationen": [
-   9363241,
-   9363242
-  ]
- },
- "bus_Flixbus_405": {
-  "id": "bus_Flixbus_405",
-  "label": "405",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus 405: Ljubljana, Avtobusna postaja => Genève, Gare routière internationale",
-   "Flixbus 405: Genève, Gare routière internationale => Ljubljana, avtobusna postaja"
-  ],
-  "relationen": [
-   9367465,
-   9367466
-  ]
- },
- "bus_Flixbus_N405": {
-  "id": "bus_Flixbus_N405",
-  "label": "N405",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus N405: Venezia, Tronchetto => Lausanne P+R Vélodrome",
-   "Flixbus N405: Lausanne P+R Vélodrome => Venezia, Tronchetto",
-   "Flixbus N405: Pula, autobusna stanica => Lausanne, P+R Vélodrome",
-   "Flixbus N405: Lausanne, P+R Vélodrome => Pula, autobusni kolodvor"
-  ],
-  "relationen": [
-   9367626,
-   9367627,
-   9881464,
-   9881465
-  ]
- },
- "bus_Tourismo_Baranzelli_472": {
-  "id": "bus_Tourismo_Baranzelli_472",
-  "label": "472",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Tourismo Baranzelli",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Tourismo Baranzelli"
-  ],
-  "namen": [
-   "Flixbus 472: Verona, Porta Nuova => Genève, Gare routière internationale",
-   "Flixbus 472: Genève, Gare routière internationale => Verona, Porta Nuova"
-  ],
-  "relationen": [
-   9367870,
-   9367871
-  ]
- },
  "bus_TPG_20": {
   "id": "bus_TPG_20",
   "label": "20",
@@ -4168,69 +4059,6 @@
    11255627
   ]
  },
- "bus_Eurobus_475": {
-  "id": "bus_Eurobus_475",
-  "label": "475",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Eurobus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Eurobus"
-  ],
-  "namen": [
-   "Flixbus 475: Brescia, Autostazione => Yverdon-les-Bains, Avenue de la Gare",
-   "Flixbus 475: Yverdon-les-Bains, Avenue de la Gare => Brescia, Autostazione"
-  ],
-  "relationen": [
-   9880675,
-   9880676
-  ]
- },
- "bus_Flixbus_479": {
-  "id": "bus_Flixbus_479",
-  "label": "479",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus 479: Paris, Bercy Seine => Milano, Lampugnano",
-   "Flixbus 479: Milano, Lampugnano => Paris, Bercy Seine"
-  ],
-  "relationen": [
-   9881177,
-   9881178
-  ]
- },
- "bus_Garbellini_s_r_l_507": {
-  "id": "bus_Garbellini_s_r_l_507",
-  "label": "507",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Garbellini s.r.l.",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Garbellini s.r.l."
-  ],
-  "namen": [
-   "Flixbus 507: Rimini, Centro Studi => Genève, gare routière internationale",
-   "Flixbus 507: Genève, gare routière internationale => Rimini, Centro Studi"
-  ],
-  "relationen": [
-   9882802,
-   9882803
-  ]
- },
  "bus_TPG_Globe_Limo_78": {
   "id": "bus_TPG_Globe_Limo_78",
   "label": "78",
@@ -4252,27 +4080,6 @@
    9890385
   ]
  },
- "bus_Flixbus_N788": {
-  "id": "bus_Flixbus_N788",
-  "label": "N788",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus N788: Genève, Gare routière internationale => Barcelona, ​​Aeropuerto Terminal 2",
-   "Flixbus N788: Barcelona, ​​Aeropuerto Terminal 2 => Genève, gare routière Internationale"
-  ],
-  "relationen": [
-   9924674,
-   9924675
-  ]
- },
  "tram_TPG_17": {
   "id": "tram_TPG_17",
   "label": "17",
@@ -4292,48 +4099,6 @@
   "relationen": [
    10460911,
    10486181
-  ]
- },
- "bus_Flixbus_N706": {
-  "id": "bus_Flixbus_N706",
-  "label": "N706",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus N706: Bordeaux, Terres de Borde => Genève, gare routière internationale",
-   "Flixbus N706: Genève, gare routière internationale => Bordeaux, Terres de Borde"
-  ],
-  "relationen": [
-   10507674,
-   10507675
-  ]
- },
- "bus_Flixbus_1789": {
-  "id": "bus_Flixbus_1789",
-  "label": "1789",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus 1789: Genève, gare routière internationale => Montpellier, gare routière Sabines",
-   "Flixbus 1789: Montpellier, gare routière Sabines => Genève, gare routière internationale"
-  ],
-  "relationen": [
-   10524721,
-   10524722
   ]
  },
  "bus_TPG_Globe_Limo_71": {

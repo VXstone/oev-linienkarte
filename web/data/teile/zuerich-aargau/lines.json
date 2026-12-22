@@ -2,8 +2,8 @@
  "tram_VBZ_8": {
   "id": "tram_VBZ_8",
   "label": "8",
-  "color": "8bc036",
-  "farbquelle": "OSM",
+  "color": "a6c700",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -27,8 +27,8 @@
  "bus_VBZ_37": {
   "id": "bus_VBZ_37",
   "label": "37",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -48,8 +48,8 @@
  "bus_VBZ_46": {
   "id": "bus_VBZ_46",
   "label": "46",
-  "color": "c1d59f",
-  "farbquelle": "OSM",
+  "color": "c5dfa5",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Bus",
   "mode": "bus",
   "route": "trolleybus",
   "betreiber": "VBZ",
@@ -69,8 +69,8 @@
  "bus_VBZ_89": {
   "id": "bus_VBZ_89",
   "label": "89",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "d7ccbc",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Bus",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -90,8 +90,8 @@
  "bus_VBZ_80": {
   "id": "bus_VBZ_80",
   "label": "80",
-  "color": "cbcfb3",
-  "farbquelle": "OSM",
+  "color": "d5ddbe",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Bus",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -111,8 +111,8 @@
  "bus_VBZ_69": {
   "id": "bus_VBZ_69",
   "label": "69",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "trolleybus",
   "betreiber": "VBZ",
@@ -136,8 +136,8 @@
  "tram_VBZ_13": {
   "id": "tram_VBZ_13",
   "label": "13",
-  "color": "f6c828",
-  "farbquelle": "OSM",
+  "color": "ffd200",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -157,8 +157,8 @@
  "tram_VBZ_9": {
   "id": "tram_VBZ_9",
   "label": "9",
-  "color": "322e71",
-  "farbquelle": "OSM",
+  "color": "46398e",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -182,8 +182,8 @@
  "tram_VBZ_4": {
   "id": "tram_VBZ_4",
   "label": "4",
-  "color": "322e71",
-  "farbquelle": "OSM",
+  "color": "46398e",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -203,8 +203,8 @@
  "tram_VBZ_15": {
   "id": "tram_VBZ_15",
   "label": "15",
-  "color": "cb0a25",
-  "farbquelle": "OSM",
+  "color": "e7000e",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -224,8 +224,8 @@
  "tram_VBZ_3": {
   "id": "tram_VBZ_3",
   "label": "3",
-  "color": "00923c",
-  "farbquelle": "OSM",
+  "color": "009a38",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -246,7 +246,7 @@
   "id": "tram_VBZ_7",
   "label": "7",
   "color": "000000",
-  "farbquelle": "OSM",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -266,8 +266,8 @@
  "tram_VBZ_11": {
   "id": "tram_VBZ_11",
   "label": "11",
-  "color": "00923c",
-  "farbquelle": "OSM",
+  "color": "009a38",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -287,8 +287,8 @@
  "bus_VBZ_72": {
   "id": "bus_VBZ_72",
   "label": "72",
-  "color": "c6a693",
-  "farbquelle": "OSM",
+  "color": "d8aa99",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Bus",
   "mode": "bus",
   "route": "trolleybus",
   "betreiber": "VBZ",
@@ -308,8 +308,8 @@
  "tram_VBZ_14": {
   "id": "tram_VBZ_14",
   "label": "14",
-  "color": "0093d0",
-  "farbquelle": "OSM",
+  "color": "00a1e5",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -373,8 +373,8 @@
  "tram_VBZ_10": {
   "id": "tram_VBZ_10",
   "label": "10",
-  "color": "ce1f75",
-  "farbquelle": "OSM",
+  "color": "e82788",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -398,8 +398,8 @@
  "bus_VBZ_64": {
   "id": "bus_VBZ_64",
   "label": "64",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -417,8 +417,8 @@
  "bus_VBZ_75": {
   "id": "bus_VBZ_75",
   "label": "75",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -442,8 +442,8 @@
  "bus_VBG_768": {
   "id": "bus_VBG_768",
   "label": "768",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -463,8 +463,8 @@
  "tram_VBZ_2": {
   "id": "tram_VBZ_2",
   "label": "2",
-  "color": "cb0a25",
-  "farbquelle": "OSM",
+  "color": "e7000e",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -484,8 +484,8 @@
  "bus_VBZ_77": {
   "id": "bus_VBZ_77",
   "label": "77",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -505,8 +505,8 @@
  "bus_VBZ_38": {
   "id": "bus_VBZ_38",
   "label": "38",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -526,8 +526,8 @@
  "bus_VBZ_62": {
   "id": "bus_VBZ_62",
   "label": "62",
-  "color": "cac0b6",
-  "farbquelle": "OSM",
+  "color": "d7ccbc",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Bus",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -573,8 +573,8 @@
  "bus_VBG_727": {
   "id": "bus_VBG_727",
   "label": "727",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -594,8 +594,8 @@
  "bus_VBG_760": {
   "id": "bus_VBG_760",
   "label": "760",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -893,8 +893,8 @@
  "bus_VBZ_67": {
   "id": "bus_VBZ_67",
   "label": "67",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -914,8 +914,8 @@
  "bus_VBZ_78": {
   "id": "bus_VBZ_78",
   "label": "78",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -960,8 +960,8 @@
  "bus_VBG_742": {
   "id": "bus_VBG_742",
   "label": "742",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -981,8 +981,8 @@
  "bus_VBZ_165": {
   "id": "bus_VBZ_165",
   "label": "165",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -1006,8 +1006,8 @@
  "bus_VBZ_161": {
   "id": "bus_VBZ_161",
   "label": "161",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -1027,8 +1027,8 @@
  "bus_VBZ_66": {
   "id": "bus_VBZ_66",
   "label": "66",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -1148,8 +1148,8 @@
  "bus_VBG_485": {
   "id": "bus_VBG_485",
   "label": "485",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -1299,8 +1299,8 @@
  "bus_VBG_725": {
   "id": "bus_VBG_725",
   "label": "725",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -1408,8 +1408,8 @@
  "bus_S_dbadenbus_GmbH_7338": {
   "id": "bus_S_dbadenbus_GmbH_7338",
   "label": "7338",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -1506,8 +1506,8 @@
  "bus_VBZ_91": {
   "id": "bus_VBZ_91",
   "label": "91",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -1549,8 +1549,8 @@
  "bus_VBZ_39": {
   "id": "bus_VBZ_39",
   "label": "39",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -1570,8 +1570,8 @@
  "bus_VBG_781": {
   "id": "bus_VBG_781",
   "label": "781",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -1591,8 +1591,8 @@
  "bus_VBZ_184": {
   "id": "bus_VBZ_184",
   "label": "184",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -1612,8 +1612,8 @@
  "bus_VBZ_76": {
   "id": "bus_VBZ_76",
   "label": "76",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -1633,8 +1633,8 @@
  "bus_VBG_787": {
   "id": "bus_VBG_787",
   "label": "787",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -1732,8 +1732,8 @@
  "bus_VBG_759": {
   "id": "bus_VBG_759",
   "label": "759",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -1979,8 +1979,8 @@
  "bus_VBG_752": {
   "id": "bus_VBG_752",
   "label": "752",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -2495,8 +2495,8 @@
  "bus_VBZ_919": {
   "id": "bus_VBZ_919",
   "label": "919",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -2516,8 +2516,8 @@
  "bus_VBZ_918": {
   "id": "bus_VBZ_918",
   "label": "918",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -2635,8 +2635,8 @@
  "bus_VBG_720": {
   "id": "bus_VBG_720",
   "label": "720",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -2660,8 +2660,8 @@
  "bus_VBG_726": {
   "id": "bus_VBG_726",
   "label": "726",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -2809,8 +2809,8 @@
  "bus_S_dbadenbus_GmbH_7334": {
   "id": "bus_S_dbadenbus_GmbH_7334",
   "label": "7334",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -2828,8 +2828,8 @@
  "bus_S_dbadenbus_GmbH_7325_2": {
   "id": "bus_S_dbadenbus_GmbH_7325_2",
   "label": "7325.2",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -2887,8 +2887,8 @@
  "bus_VBZ_33": {
   "id": "bus_VBZ_33",
   "label": "33",
-  "color": "dad69c",
-  "farbquelle": "OSM",
+  "color": "e9e6a5",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Bus",
   "mode": "bus",
   "route": "trolleybus",
   "betreiber": "VBZ",
@@ -2908,8 +2908,8 @@
  "bus_VBZ_910": {
   "id": "bus_VBZ_910",
   "label": "910",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -2933,8 +2933,8 @@
  "bus_VBZ_912": {
   "id": "bus_VBZ_912",
   "label": "912",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -2954,8 +2954,8 @@
  "bus_VBZ_916": {
   "id": "bus_VBZ_916",
   "label": "916",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -2975,8 +2975,8 @@
  "bus_VBZ_31": {
   "id": "bus_VBZ_31",
   "label": "31",
-  "color": "a5a2c6",
-  "farbquelle": "OSM",
+  "color": "9fa3cd",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Bus",
   "mode": "bus",
   "route": "trolleybus",
   "betreiber": "VBZ",
@@ -2996,8 +2996,8 @@
  "bus_VBG_721": {
   "id": "bus_VBG_721",
   "label": "721",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -3086,8 +3086,8 @@
  "bus_VBZ_40": {
   "id": "bus_VBZ_40",
   "label": "40",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -3107,8 +3107,8 @@
  "bus_VBZ_32": {
   "id": "bus_VBZ_32",
   "label": "32",
-  "color": "ccb2d1",
-  "farbquelle": "OSM",
+  "color": "dab2d2",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Bus",
   "mode": "bus",
   "route": "trolleybus",
   "betreiber": "VBZ",
@@ -3228,8 +3228,8 @@
  "bus_VBZ_45": {
   "id": "bus_VBZ_45",
   "label": "45",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -3366,8 +3366,8 @@
  "tram_VBZ_12": {
   "id": "tram_VBZ_12",
   "label": "12",
-  "color": "92d6e3",
-  "farbquelle": "OSM",
+  "color": "85cfe0",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -3408,8 +3408,8 @@
  "bus_VBZ_61": {
   "id": "bus_VBZ_61",
   "label": "61",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "a29a91",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Bus",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -3450,8 +3450,8 @@
  "bus_VBG_754": {
   "id": "bus_VBG_754",
   "label": "754",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -3668,8 +3668,8 @@
  "bus_VBZ_70": {
   "id": "bus_VBZ_70",
   "label": "70",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -4193,8 +4193,8 @@
  "tram_VBZ_17": {
   "id": "tram_VBZ_17",
   "label": "17",
-  "color": "8d1d2c",
-  "farbquelle": "OSM",
+  "color": "9e1762",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -4239,8 +4239,8 @@
  "bus_SZU_Auto_127": {
   "id": "bus_SZU_Auto_127",
   "label": "127",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SZU Auto",
@@ -4258,8 +4258,8 @@
  "bus_SZU_Auto_126": {
   "id": "bus_SZU_Auto_126",
   "label": "126",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SZU Auto",
@@ -4279,8 +4279,8 @@
  "bus_SZU_Auto_122": {
   "id": "bus_SZU_Auto_122",
   "label": "122",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SZU Auto",
@@ -4325,8 +4325,8 @@
  "bus_SZU_Auto_121": {
   "id": "bus_SZU_Auto_121",
   "label": "121",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SZU Auto",
@@ -4354,8 +4354,8 @@
  "bus_SZU_Auto_125": {
   "id": "bus_SZU_Auto_125",
   "label": "125",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SZU Auto",
@@ -4440,8 +4440,8 @@
  "bus_SZU_Auto_123": {
   "id": "bus_SZU_Auto_123",
   "label": "123",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SZU Auto",
@@ -4765,8 +4765,8 @@
  "bus_SZU_Auto_131": {
   "id": "bus_SZU_Auto_131",
   "label": "131",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SZU Auto",
@@ -4794,8 +4794,8 @@
  "bus_SZU_Auto_132": {
   "id": "bus_SZU_Auto_132",
   "label": "132",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SZU Auto",
@@ -4878,8 +4878,8 @@
  "bus_VBZ_163": {
   "id": "bus_VBZ_163",
   "label": "163",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -4899,8 +4899,8 @@
  "bus_VBZ_162": {
   "id": "bus_VBZ_162",
   "label": "162",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -4920,8 +4920,8 @@
  "bus_VBZ_185": {
   "id": "bus_VBZ_185",
   "label": "185",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -4941,8 +4941,8 @@
  "bus_SZU_Auto_151": {
   "id": "bus_SZU_Auto_151",
   "label": "151",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SZU Auto",
@@ -5062,8 +5062,8 @@
  "bus_SZU_Auto_129": {
   "id": "bus_SZU_Auto_129",
   "label": "129",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SZU Auto",
@@ -6167,8 +6167,8 @@
  "tram_VBZ_5": {
   "id": "tram_VBZ_5",
   "label": "5",
-  "color": "70492c",
-  "farbquelle": "OSM",
+  "color": "905722",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -6387,8 +6387,8 @@
  "bus_VBG_658": {
   "id": "bus_VBG_658",
   "label": "658",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -6617,8 +6617,8 @@
  "bus_SBW_610": {
   "id": "bus_SBW_610",
   "label": "610",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SBW",
@@ -6638,8 +6638,8 @@
  "bus_SBW_611": {
   "id": "bus_SBW_611",
   "label": "611",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SBW",
@@ -6792,8 +6792,8 @@
  "bus_VBG_650": {
   "id": "bus_VBG_650",
   "label": "650",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -6817,8 +6817,8 @@
  "bus_VBG_652": {
   "id": "bus_VBG_652",
   "label": "652",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -6848,8 +6848,8 @@
  "bus_SBW_660": {
   "id": "bus_SBW_660",
   "label": "660",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SBW",
@@ -6877,8 +6877,8 @@
  "bus_VBG_662": {
   "id": "bus_VBG_662",
   "label": "662",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -6940,8 +6940,8 @@
  "bus_SBW_674": {
   "id": "bus_SBW_674",
   "label": "674",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SBW",
@@ -7119,8 +7119,8 @@
  "bus_VBG_761": {
   "id": "bus_VBG_761",
   "label": "761",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -7140,8 +7140,8 @@
  "bus_VBG_762": {
   "id": "bus_VBG_762",
   "label": "762",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -7184,8 +7184,8 @@
  "bus_VBG_769": {
   "id": "bus_VBG_769",
   "label": "769",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -7399,27 +7399,6 @@
    3048438
   ]
  },
- "bus_Stiefvater_Fernreisen_GmbH_007_033": {
-  "id": "bus_Stiefvater_Fernreisen_GmbH_007_033",
-  "label": "007/033",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Stiefvater Fernreisen GmbH",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Stiefvater Fernreisen GmbH"
-  ],
-  "namen": [
-   "Flixbus 007/033: Hamburg ZOB => Zürich HB",
-   "Flixbus 007/033: Zürich HB => Hamburg ZOB"
-  ],
-  "relationen": [
-   3018847,
-   10329224
-  ]
- },
  "bus_VZO_875": {
   "id": "bus_VZO_875",
   "label": "875",
@@ -7490,8 +7469,8 @@
  "bus_S_dbadenbus_GmbH_7342": {
   "id": "bus_S_dbadenbus_GmbH_7342",
   "label": "7342",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -7744,8 +7723,8 @@
  "tram_VBZ_6": {
   "id": "tram_VBZ_6",
   "label": "6",
-  "color": "be8543",
-  "farbquelle": "OSM",
+  "color": "d89d3e",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "VBZ",
@@ -7916,8 +7895,8 @@
  "bus_VBZ_83": {
   "id": "bus_VBZ_83",
   "label": "83",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -8012,8 +7991,8 @@
  "bus_VBG_655": {
   "id": "bus_VBG_655",
   "label": "655",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -8140,8 +8119,8 @@
  "bus_VBZ_43": {
   "id": "bus_VBZ_43",
   "label": "43",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -8226,8 +8205,8 @@
  "bus_VBZ_745": {
   "id": "bus_VBZ_745",
   "label": "745",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -8458,27 +8437,6 @@
   "relationen": [
    8601535,
    8601536
-  ]
- },
- "bus_Flixbus_283": {
-  "id": "bus_Flixbus_283",
-  "label": "283",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus 283: Zürich, HB (Carpark Sihlquai) => Praha, ÙAN Florenc",
-   "Flixbus 283: Praha, ÚAN Florenc => Zürich, HB (Carpark Sihlquai)"
-  ],
-  "relationen": [
-   8758566,
-   8768571
   ]
  },
  "bus_VZO_N81": {
@@ -8905,8 +8863,8 @@
  "bus_VBG_654": {
   "id": "bus_VBG_654",
   "label": "654",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -9019,27 +8977,6 @@
    10843420,
    10843421,
    10843422
-  ]
- },
- "bus_Flixbus_024": {
-  "id": "bus_Flixbus_024",
-  "label": "024",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus 024: Zürich HB => Hamburg ZOB",
-   "Flixbus 024: Hamburg ZOB => Zürich HB"
-  ],
-  "relationen": [
-   10354543,
-   10354544
   ]
  },
  "bus_PAZ_N53": {
@@ -9836,27 +9773,6 @@
    11683609
   ]
  },
- "bus_Schr_der_Reisen_124": {
-  "id": "bus_Schr_der_Reisen_124",
-  "label": "124",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Schröder Reisen",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Schröder Reisen"
-  ],
-  "namen": [
-   "Flixbus 124: Zürich HB (Carpark Sihlquai) => Stuttgart Airport Busterminal (SAB)",
-   "Flixbus 124: Stuttgart Airport Busterminal (SAB) => Zürich HB (Carpark Sihlquai)"
-  ],
-  "relationen": [
-   10663523,
-   10663524
-  ]
- },
  "bus_PostAuto_AG_636": {
   "id": "bus_PostAuto_AG_636",
   "label": "636",
@@ -9918,48 +9834,6 @@
   "relationen": [
    10745035,
    10745036
-  ]
- },
- "bus_Dr_Richard_006": {
-  "id": "bus_Dr_Richard_006",
-  "label": "006",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Dr. Richard",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Dr. Richard"
-  ],
-  "namen": [
-   "Flixbus 006(Südteil): Zürich HB, Carpark Sihlquai => Konstanz, Fährhafen",
-   "Flixbus 006(Südteil): Konstanz, Fährhafen => Zürich HB, Carpark Sihlquai"
-  ],
-  "relationen": [
-   10745247,
-   10745248
-  ]
- },
- "bus_Lubina_Bus_K997": {
-  "id": "bus_Lubina_Bus_K997",
-  "label": "K997",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Lubina Bus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Lubina Bus"
-  ],
-  "namen": [
-   "Flixbus K997(part BaWü): Konstanz, Fährhafen => Freiburg im Breisgau, Hbf./ZOB",
-   "Flixbus K997(part BaWü): Freiburg im Breisgau, Hbf./ZOB => Konstanz, Fährhafen"
-  ],
-  "relationen": [
-   10745321,
-   10745324
   ]
  },
  "bus_RVBW_N37": {
@@ -10028,8 +9902,8 @@
  "bus_S_dbadenbus_GmbH_7324": {
   "id": "bus_S_dbadenbus_GmbH_7324",
   "label": "7324",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -10047,8 +9921,8 @@
  "bus_S_dbadenbus_GmbH_7340_1": {
   "id": "bus_S_dbadenbus_GmbH_7340_1",
   "label": "7340.1",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -11038,8 +10912,8 @@
  "bus_VBG_722": {
   "id": "bus_VBG_722",
   "label": "722",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -11185,8 +11059,8 @@
  "bus_S_dbadenbus_GmbH_7342_3": {
   "id": "bus_S_dbadenbus_GmbH_7342_3",
   "label": "7342.3",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -11251,8 +11125,8 @@
  "bus_VBG_657": {
   "id": "bus_VBG_657",
   "label": "657",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -11297,8 +11171,8 @@
  "tram_AVA_20": {
   "id": "tram_AVA_20",
   "label": "20",
-  "color": "a0216e",
-  "farbquelle": "OSM",
+  "color": "9e1762",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "AVA",
@@ -11337,8 +11211,8 @@
  "bus_VBZ_99": {
   "id": "bus_VBZ_99",
   "label": "99",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -11743,8 +11617,8 @@
  "bus_VBZ_23E": {
   "id": "bus_VBZ_23E",
   "label": "23E",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -11867,8 +11741,8 @@
  "bus_VBZ_42": {
   "id": "bus_VBZ_42",
   "label": "42",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -11932,8 +11806,8 @@
  "bus_VBG_492": {
   "id": "bus_VBG_492",
   "label": "492",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -11953,8 +11827,8 @@
  "bus_VBG_653": {
   "id": "bus_VBG_653",
   "label": "653",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBG",
@@ -12157,8 +12031,8 @@
  "bus_VBZ_44": {
   "id": "bus_VBZ_44",
   "label": "44",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "82bfe7",
+  "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBZ",
@@ -12385,27 +12259,6 @@
    20354308
   ]
  },
- "bus_Flixbus_027": {
-  "id": "bus_Flixbus_027",
-  "label": "027",
-  "color": "73d700",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus 027: Karlsruhe Hauptbahnhof => Zürich HB (Carpark Sihlquai)",
-   "Flixbus 027: Zürich HB (Carpark Sihlquai) => Karlsruhe Hauptbahnhof"
-  ],
-  "relationen": [
-   20997470,
-   20997471
-  ]
- },
  "bus_VBG_430": {
   "id": "bus_VBG_430",
   "label": "430",
@@ -12434,8 +12287,8 @@
  "bus_SZU_Auto_120": {
   "id": "bus_SZU_Auto_120",
   "label": "120",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "SZU Auto",
@@ -12476,8 +12329,8 @@
  "bus_VZO_878": {
   "id": "bus_VZO_878",
   "label": "878",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VZO",

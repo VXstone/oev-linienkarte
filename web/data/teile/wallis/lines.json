@@ -3136,8 +3136,8 @@
  "bus_Commune_de_riddes_394": {
   "id": "bus_Commune_de_riddes_394",
   "label": "394",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Commune de riddes",
@@ -3157,8 +3157,8 @@
  "bus_Commune_de_riddes_BCR_393": {
   "id": "bus_Commune_de_riddes_BCR_393",
   "label": "393",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Commune de riddes BCR",

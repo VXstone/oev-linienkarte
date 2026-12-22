@@ -2966,27 +2966,6 @@
    9040650
   ]
  },
- "bus_Weiherer_Reisen_141": {
-  "id": "bus_Weiherer_Reisen_141",
-  "label": "141",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Weiherer Reisen",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Weiherer Reisen"
-  ],
-  "namen": [
-   "Flixbus 141: Berlin ZOB => Chur, Bf. (Postautostation)",
-   "Flixbus 141: Chur, Bf. (Postautostation) => Berlin ZOB"
-  ],
-  "relationen": [
-   9113555,
-   9113556
-  ]
- },
  "bus_BuS_9": {
   "id": "bus_BuS_9",
   "label": "9",
@@ -4306,8 +4285,8 @@
  "bus_VBD_312": {
   "id": "bus_VBD_312",
   "label": "312",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBD",

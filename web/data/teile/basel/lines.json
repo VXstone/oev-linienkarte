@@ -2,8 +2,8 @@
  "tram_BVB_1": {
   "id": "tram_BVB_1",
   "label": "1",
-  "color": "835237",
-  "farbquelle": "OSM",
+  "color": "7c4425",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BVB",
@@ -27,8 +27,8 @@
  "tram_BVB_2": {
   "id": "tram_BVB_2",
   "label": "2",
-  "color": "a68351",
-  "farbquelle": "OSM",
+  "color": "a47e42",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BVB",
@@ -56,8 +56,8 @@
  "tram_BVB_6": {
   "id": "tram_BVB_6",
   "label": "6",
-  "color": "0069b4",
-  "farbquelle": "OSM",
+  "color": "0068b2",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BVB",
@@ -81,8 +81,8 @@
  "tram_BVB_3": {
   "id": "tram_BVB_3",
   "label": "3",
-  "color": "324ea1",
-  "farbquelle": "OSM",
+  "color": "364093",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BVB",
@@ -106,8 +106,8 @@
  "tram_BLT_11": {
   "id": "tram_BLT_11",
   "label": "11",
-  "color": "e30613",
-  "farbquelle": "OSM",
+  "color": "e7000e",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BLT",
@@ -127,8 +127,8 @@
  "tram_BLT_10": {
   "id": "tram_BLT_10",
   "label": "10",
-  "color": "feca0a",
-  "farbquelle": "OSM",
+  "color": "fec800",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BLT",
@@ -156,8 +156,8 @@
  "tram_BVB_14": {
   "id": "tram_BVB_14",
   "label": "14",
-  "color": "f58220",
-  "farbquelle": "OSM",
+  "color": "f17900",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BVB",
@@ -177,8 +177,8 @@
  "tram_BVB_16": {
   "id": "tram_BVB_16",
   "label": "16",
-  "color": "afca0b",
-  "farbquelle": "OSM",
+  "color": "a6c700",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BVB",
@@ -198,8 +198,8 @@
  "tram_BVB_15": {
   "id": "tram_BVB_15",
   "label": "15",
-  "color": "009640",
-  "farbquelle": "OSM",
+  "color": "00943d",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BVB",
@@ -219,8 +219,8 @@
  "tram_BLT_17": {
   "id": "tram_BLT_17",
   "label": "17",
-  "color": "00aeef",
-  "farbquelle": "OSM",
+  "color": "00a1e5",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BLT",
@@ -269,8 +269,8 @@
  "bus_S_dbadenbus_GmbH_7311": {
   "id": "bus_S_dbadenbus_GmbH_7311",
   "label": "7311",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -288,8 +288,8 @@
  "bus_S_dbadenbus_GmbH_7312_2~47.55_7.77": {
   "id": "bus_S_dbadenbus_GmbH_7312_2~47.55_7.77",
   "label": "7312.2",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -307,8 +307,8 @@
  "bus_S_dbadenbus_GmbH_7312_3": {
   "id": "bus_S_dbadenbus_GmbH_7312_3",
   "label": "7312.3",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -326,8 +326,8 @@
  "bus_S_dbadenbus_GmbH_7335": {
   "id": "bus_S_dbadenbus_GmbH_7335",
   "label": "7335",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -679,8 +679,8 @@
  "bus_S_dwestdeutsche_Landesverkehrs_AG_Weil_am_Rhein_L_rrach_": {
   "id": "bus_S_dwestdeutsche_Landesverkehrs_AG_Weil_am_Rhein_L_rrach_",
   "label": "3",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südwestdeutsche Landesverkehrs-AG Weil am Rhein Lörrach",
@@ -1230,8 +1230,8 @@
  "tram_BVB_8": {
   "id": "tram_BVB_8",
   "label": "8",
-  "color": "ed6ea7",
-  "farbquelle": "OSM",
+  "color": "ed6aa4",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BVB",
@@ -1687,8 +1687,8 @@
  "bus_S_dbadenbus_GmbH_7312_2": {
   "id": "bus_S_dbadenbus_GmbH_7312_2",
   "label": "7312.2",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -1708,8 +1708,8 @@
  "bus_S_dbadenbus_GmbH_7312": {
   "id": "bus_S_dbadenbus_GmbH_7312",
   "label": "7312",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -1794,8 +1794,8 @@
  "tram_BVB_21": {
   "id": "tram_BVB_21",
   "label": "21",
-  "color": "00a295",
-  "farbquelle": "OSM",
+  "color": "00a192",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BVB",
@@ -1973,27 +1973,6 @@
    11794673,
    11794674,
    11794675
-  ]
- },
- "bus_Flixbus_N887": {
-  "id": "bus_Flixbus_N887",
-  "label": "N887",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Flixbus",
-  "network": "Flixbus",
-  "betreiber_osm": [
-   "Flixbus"
-  ],
-  "namen": [
-   "Flixbus N887: Zagreb, Autobusni kolodvor => EuroAirport Basel",
-   "Flixbus N887: EuroAirport Basel => Zagreb, Autobusni kolodvor"
-  ],
-  "relationen": [
-   9708569,
-   9708570
   ]
  },
  "bus_BLT_Auto_59": {
@@ -3096,8 +3075,8 @@
  "tram_BLT_12": {
   "id": "tram_BLT_12",
   "label": "12",
-  "color": "9471ad",
-  "farbquelle": "OSM",
+  "color": "8f6da8",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
   "mode": "tram",
   "route": "tram",
   "betreiber": "BLT",
@@ -3300,8 +3279,8 @@
  "bus_S_dbadenbus_GmbH_7301": {
   "id": "bus_S_dbadenbus_GmbH_7301",
   "label": "7301",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -3329,8 +3308,8 @@
  "bus_S_dbadenbus_GmbH_7301~47.59_7.82": {
   "id": "bus_S_dbadenbus_GmbH_7301~47.59_7.82",
   "label": "7301",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "Südbadenbus GmbH",
@@ -3480,8 +3459,8 @@
  "bus_BLT_Auto_63": {
   "id": "bus_BLT_Auto_63",
   "label": "63",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "cfd0d0",
+  "farbquelle": "TNW Liniennetz Basel und Umgebung – Bus (grau, ohne eigene Farbe)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "BLT Auto",

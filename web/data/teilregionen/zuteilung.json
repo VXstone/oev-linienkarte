@@ -5,7 +5,7 @@
    "id": "genf-waadt",
    "name": "Genf – Waadt",
    "linien": 226,
-   "selten": 24,
+   "selten": 13,
    "fern": false
   },
   {
@@ -33,7 +33,7 @@
    "id": "basel",
    "name": "Basel – Nordwestschweiz",
    "linien": 132,
-   "selten": 15,
+   "selten": 14,
    "fern": false
   },
   {
@@ -47,7 +47,7 @@
    "id": "zuerich-aargau",
    "name": "Zürich – Aargau",
    "linien": 438,
-   "selten": 120,
+   "selten": 113,
    "fern": false
   },
   {
@@ -61,14 +61,14 @@
    "id": "graubuenden-tessin",
    "name": "Graubünden – Tessin",
    "linien": 306,
-   "selten": 10,
+   "selten": 9,
    "fern": false
   },
   {
    "id": "fernbus",
    "name": "Fernbusse",
    "linien": 0,
-   "selten": 44,
+   "selten": 64,
    "fern": true
   }
  ],
