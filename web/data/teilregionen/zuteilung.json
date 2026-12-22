@@ -4,7 +4,7 @@
   {
    "id": "genf-waadt",
    "name": "Genf – Waadt",
-   "linien": 226,
+   "linien": 227,
    "selten": 13,
    "fern": false
   },
@@ -25,14 +25,14 @@
   {
    "id": "wallis",
    "name": "Wallis",
-   "linien": 151,
+   "linien": 153,
    "selten": 11,
    "fern": false
   },
   {
    "id": "basel",
    "name": "Basel – Nordwestschweiz",
-   "linien": 132,
+   "linien": 133,
    "selten": 14,
    "fern": false
   },
@@ -60,7 +60,7 @@
   {
    "id": "graubuenden-tessin",
    "name": "Graubünden – Tessin",
-   "linien": 306,
+   "linien": 307,
    "selten": 9,
    "fern": false
   },
@@ -83,7 +83,7 @@
     "fribourg-chablais",
     "genf-waadt"
    ],
-   "zellen": 64
+   "zellen": 70
   },
   {
    "zwischen": [
@@ -97,14 +97,14 @@
     "ostschweiz",
     "zuerich-aargau"
    ],
-   "zellen": 41
+   "zellen": 42
   },
   {
    "zwischen": [
     "basel",
     "zuerich-aargau"
    ],
-   "zellen": 19
+   "zellen": 21
   },
   {
    "zwischen": [
@@ -125,7 +125,7 @@
     "bern-jura",
     "zentralschweiz"
    ],
-   "zellen": 4
+   "zellen": 7
   },
   {
    "zwischen": [
@@ -150,6 +150,47 @@
   }
  ],
  "warnungen": [],
- "neu": [],
+ "neu": [
+  {
+   "linie": "DFBD",
+   "betreiber": "Commune d'Anniviers",
+   "name": [
+    "NAV: La Duit -> Les Flives -> Beauregard -> La Duite"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "NAV",
+   "betreiber": "Office du Tourisme de Chandolin",
+   "name": [
+    "Bus Navette hivernale"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "448",
+   "betreiber": "PAG Ticino",
+   "name": [
+    "Bus 448: Maglio di Colla --> Tesseret"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "3211",
+   "betreiber": "LNM",
+   "name": [
+    "3211: Yverdon-Yverdon Course 511"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "3700",
+   "betreiber": "ohne Betreiber",
+   "name": [
+    "Schleusenfahrt"
+   ],
+   "teilregion": "basel"
+  }
+ ],
  "verschwunden": []
 }
