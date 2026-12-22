@@ -1,0 +1,28 @@
+name: Diagnose
+on:
+  push:
+    branches: [diagnose]
+permissions:
+  contents: write
+jobs:
+  ausschnitt:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wochen-Schlüssel
+        id: woche
+        run: echo "w=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/raw/switzerland.osm.pbf
+          key: pbf-ch-${{ steps.woche.outputs.w }}
+          restore-keys: pbf-ch-
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
+          mkdir -p diag
+          osmium extract -b 7.40,46.66,7.80,46.90 -s smart -S types=any data/raw/switzerland.osm.pbf -o /tmp/a.osm.pbf
+          osmium tags-filter /tmp/a.osm.pbf r/route=bus,trolleybus -o diag/thun.osm.pbf
+          ls -l diag
+          git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -f diag && git commit -qm "Diagnose: Ausschnitt Thun" && git push
