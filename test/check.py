@@ -26,4 +26,16 @@ need(any(any(l["label"] == "S1" for l in e["lines"]) for e in E), "S-Bahn S1 ist
 both = [e for e in E if {"S1", "S2"} <= {l["label"] for l in e["lines"]}
         and "Bern Fischermätteli" in (nm.get(e["from"]), nm.get(e["to"]))]
 need(bool(both), "S1 und S2 (verschiedene Perrongleise) teilen sich den Fahrweg ab dem Bahnhof (logischer Fahrweg)")
+# Linie 88 kreuzt sich selbst: ein zusammenhängendes Stück von Haltestelle zu Haltestelle, volle Länge
+import math
+e88 = [f for f in fs if f["geometry"]["type"] == "LineString" and any(l["label"] == "88" for l in f["properties"]["lines"])]
+par = {}
+def wurzel(a):
+    while par.setdefault(a, a) != a: a = par[a]
+    return a
+for f in e88: par[wurzel(f["properties"]["from"])] = wurzel(f["properties"]["to"])
+lang = sum(math.hypot((b[0]-a[0])*76, (b[1]-a[1])*111) for f in e88 for a, b in zip(f["geometry"]["coordinates"], f["geometry"]["coordinates"][1:]))
+need(e88 and len({wurzel(a) for a in par}) == 1 and {"Schlaufe West", "Schlaufe Ost"} <= {nm.get(a) for a in par},
+     "Linie 88 (kreuzt sich selbst) ist ein zusammenhängendes Stück")
+need(0.8 < lang < 1.15, f"Linie 88 in voller Länge ({lang:.2f} km, Soll 1,05)")
 sys.exit(0 if ok else 1)

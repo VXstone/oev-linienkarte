@@ -23,7 +23,7 @@ import re
 import sys
 
 from shapely.geometry import LineString, MultiLineString, Point, box
-from shapely.ops import substring
+from shapely.ops import substring, unary_union
 from transitforge import TransitRouteNetwork
 
 MODES = {
@@ -166,6 +166,60 @@ def rule_colour(rules, route, center, who_canon="", ersatz=False):
 MAX_STOP_DIST = 0.0012  # Grad, ca. 100 m: weiter entfernte Haltestellen gehören nicht zu diesem Teilstück
 
 
+def zuschneiden(line, S, W, N, E):
+    """Linie auf das Rechteck zuschneiden, Reihenfolge und Zusammenhang bleiben erhalten -> [LineString].
+    Nicht shapely.intersection: das zerlegt jede Linie, die sich selbst kreuzt (Schlaufen, Unterführungen,
+    Stichfahrten), an der Kreuzung in Einzelteile; die Enden ohne Haltestelle gingen dann verloren
+    (Lücke bei Bus 73 zwischen Les Moissons und Paléo Jura)."""
+    cs = list(line.coords)
+    if all(W <= c[0] <= E and S <= c[1] <= N for c in cs):
+        return [line]
+    out, akt = [], []
+    for (x0, y0), (x1, y1) in zip([c[:2] for c in cs], [c[:2] for c in cs[1:]]):
+        t0, t1, dx, dy = 0.0, 1.0, x1 - x0, y1 - y0     # Liang-Barsky je Teilstrecke
+        for p, q in ((-dx, x0 - W), (dx, E - x0), (-dy, y0 - S), (dy, N - y0)):
+            if p == 0:
+                if q < 0:
+                    t0, t1 = 1.0, 0.0
+            elif p < 0:
+                t0 = max(t0, q / p)
+            else:
+                t1 = min(t1, q / p)
+        if t0 > t1:
+            continue
+        a, b = (x0 + t0 * dx, y0 + t0 * dy), (x0 + t1 * dx, y0 + t1 * dy)
+        if t0 > 0 or not akt:
+            if len(akt) >= 2:
+                out.append(LineString(akt))
+            akt = [a]
+        if b != akt[-1]:
+            akt.append(b)
+        if t1 < 1:
+            if len(akt) >= 2:
+                out.append(LineString(akt))
+            akt = []
+    if len(akt) >= 2:
+        out.append(LineString(akt))
+    return out
+
+
+def einfach(seg):
+    """Abschnitt, der sich selbst kreuzt oder zweimal über dieselbe Strasse führt -> einfache Teilstücke,
+    jedes nur einmal. An den Kreuzungen hängen sie zusammen."""
+    if seg.is_simple:
+        return [seg]
+    out = []
+    for g in getattr(unary_union(seg), "geoms", [seg]):
+        if len(g.coords) < 2:
+            continue
+        if g.is_ring:   # Schlaufe: dritteln, Abschnitte mit gleichem Anfang und Ende verwerfen topo/clean_graph
+            t = g.length / 3
+            out += [substring(g, k * t, (k + 1) * t) for k in range(3)]
+        else:
+            out.append(g)
+    return out
+
+
 def stop_cuts(line, stops):
     """Haltestellen auf die Linie projizieren -> [(distanz, station_id, name)],
     in Fahrtrichtung, ohne Rückwärtssprünge. station_id = Name, damit beide
@@ -176,8 +230,15 @@ def stop_cuts(line, stops):
         if line.distance(pt) > MAX_STOP_DIST:
             continue
         d = line.project(pt)
-        if d <= last:
-            continue
+        if d <= last:   # Linie kommt mehrmals vorbei (Stichfahrt, Schlaufe): im restlichen Verlauf suchen
+            if last >= line.length - 1e-9:
+                continue
+            rest = substring(line, max(last, 0.0) + 1e-9, line.length)
+            if not isinstance(rest, LineString) or rest.distance(pt) > MAX_STOP_DIST:
+                continue
+            d = max(last, 0.0) + 1e-9 + rest.project(pt)
+            if d <= last + 1e-6:
+                continue
         name = (s.name or "").strip()
         out.append((d, slug(name) if name else f"stop{s.osm_id}", name or str(s.osm_id)))
         last = d
@@ -374,7 +435,7 @@ def main():
         if clip is not None:
             if not g.intersects(clip):
                 continue
-            g = g.intersection(clip)
+            g = MultiLineString([p for q in ([g] if isinstance(g, LineString) else g.geoms) for p in zuschneiden(q, s, w, n, e)])
         parts = [g] if isinstance(g, LineString) else list(getattr(g, "geoms", []))
         parts = [p for p in parts if isinstance(p, LineString) and len(p.coords) >= 2]
         if not parts:
@@ -425,13 +486,24 @@ def main():
                 seg = substring(p, d0, d1)
                 if not isinstance(seg, LineString) or len(seg.coords) < 2:
                     continue
-                cs = [[round(x, 7), round(y, 7)] for x, y in seg.coords]
+                rund = lambda x, y: (round(x, 7), round(y, 7))
                 a_id, b_id = f"n{rid}_{i}_{k}a", f"n{rid}_{i}_{k}b"
-                feats.append(station(a_id, cs[0], s0, n0))
-                feats.append(station(b_id, cs[-1], s1, n1))
-                feats.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": cs},
-                              "properties": {"id": f"e{rid}_{i}_{k}", "from": a_id, "to": b_id,
-                                             "lines": [{"id": lid, "label": ref, "color": L["color"]}]}})
+                ka, kb = rund(*seg.coords[0]), rund(*seg.coords[-1])
+                feats.append(station(a_id, list(ka), s0, n0))
+                knoten = {ka: a_id}
+                if kb not in knoten:
+                    feats.append(station(b_id, list(kb), s1, n1))
+                    knoten[kb] = b_id
+                for j, st in enumerate(einfach(seg)):
+                    cs = [rund(x, y) for x, y in st.coords]
+                    for c in (cs[0], cs[-1]):
+                        if c not in knoten:   # Kreuzung der Linie mit sich selbst: Knoten ohne Haltestelle
+                            knoten[c] = f"x{rid}_{i}_{k}_{len(knoten)}"
+                            feats.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": list(c)},
+                                          "properties": {"id": knoten[c]}})
+                    feats.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": [list(c) for c in cs]},
+                                  "properties": {"id": f"e{rid}_{i}_{k}_{j}", "from": knoten[cs[0]], "to": knoten[cs[-1]],
+                                                 "lines": [{"id": lid, "label": ref, "color": L["color"]}]}})
 
     # Farbe einer Linie überall gleich (erste bekannte gewinnt)
     for f in feats:

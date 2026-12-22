@@ -26,6 +26,9 @@ P = {
     "TB": (7.4400, 46.9500),
     "TC": (7.4435, 46.9494),
     "TB2": (7.4400, 46.94946),  # zweites Perrongleis desselben Bahnhofs, 60 m südlich
+    # Linie, die sich selbst kreuzt (wie Bus 73 Porrentruy, Route de Fahy)
+    "X1": (7.4270, 46.9425), "L1": (7.4300, 46.9425), "L2": (7.4300, 46.9440), "L3": (7.4285, 46.9440),
+    "L4": (7.4285, 46.9415), "X2": (7.4320, 46.9415),
 }
 nid = {k: i + 1 for i, k in enumerate(P)}
 
@@ -43,6 +46,8 @@ W = {
     202: ["TB", "TC"],
     203: ["TA", "TB2"],
     204: ["TB2", "TC"],
+    301: ["X1", "L1", "L2", "L3"],
+    302: ["L3", "L4", "X2"],
 }
 
 # Linien: (rel_id, route, ref, operator, colour, wege in Fahrtrichtung)
@@ -54,12 +59,13 @@ R = [
     (1005, "bus", "12", "BERNMOBIL", "#f39100", [105, 101, 102, 103]),
     (1006, "tram", "9", "BERNMOBIL", "#fdc300", [106, 101, 102, 104]),
     (1007, "bus", "77", "Testbus AG", None, [105, 101]),              # ohne Farbe
+    (1010, "bus", "88", "Testbus AG", None, [301, 302]),              # Schlaufe über die eigene Strecke
     (1008, "train", "S1", "BLS AG", "#4fb848", [201, 202]),           # S-Bahn kreuzt den Busstamm
     (1009, "train", "S2", "BLS AG", "#00abe6", [203, 204]),           # andere S-Bahn, anderes Perrongleis
 ]
 
 # Haltestellen auf A, B, C
-STOP = {"A": "Bahnhof", "B": "Bärenplatz", "C": "Zytglogge", "W1": "Bierhübeli", "W2": "Inselspital", "S": "Monbijou", "N": "Lorraine", "E1": "Wankdorf", "E2": "Ostring", "TA": "Bern Wankdorf Nord", "TB": "Bern Fischermätteli", "TB2": "Bern Fischermätteli", "TC": "Bern Weissenbühl"}
+STOP = {"A": "Bahnhof", "B": "Bärenplatz", "C": "Zytglogge", "W1": "Bierhübeli", "W2": "Inselspital", "S": "Monbijou", "N": "Lorraine", "X1": "Schlaufe West", "X2": "Schlaufe Ost", "E1": "Wankdorf", "E2": "Ostring", "TA": "Bern Wankdorf Nord", "TB": "Bern Fischermätteli", "TB2": "Bern Fischermätteli", "TC": "Bern Weissenbühl"}
 
 w = osmium.SimpleWriter(out)
 for k, (lon, lat) in P.items():
