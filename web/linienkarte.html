@@ -198,7 +198,7 @@ const say=(t,err)=>{status.className=err?"err":"";status.textContent=t;$("hstat"
 function sayCount(){
   if(teile&&loading.size){say("Lade "+[...loading.keys()].map(id=>teile.byId.get(id)?.name||id).join(", ")+" …");return}
   const n=inViewIds().size;
-  say(teile&&map.getZoom()<ROADZ?`${n} Linien · Bus/Tram: näher zoomen`:`${n} Linien im Ausschnitt`);
+  say(teile&&map.getZoom()<ROADZ?`${n} Linien · Bus/Tram: näher zoomen`:`${n} ${n===1?"Linie":"Linien"} im Ausschnitt`);
 }
 function needed(){
   const need=new Set(["bahn"]);if(keepT)need.add(keepT);
@@ -321,6 +321,12 @@ function draw(){
     for(let i=0;i<arr.length;i++)for(let j=i+1;j<arr.length;j++)pairs.push([arr[i].t.x*arr[j].t.x+arr[i].t.y*arr[j].t.y,i,j]);
     pairs.sort((a,b)=>a[0]-b[0]);
     for(const [dot,i,j] of pairs){if(used.has(i)||used.has(j)||dot>0.5)continue;used.add(i);used.add(j);push(id,bezier(arr[i].p,arr[i].t,arr[j].p,arr[j].t))}
+    // Verzweigung derselben Linie (drittes Ende) oder enge Kehre: übrige Enden mit dem passendsten anderen verbinden
+    for(let i=0;i<arr.length;i++){
+      if(used.has(i))continue;used.add(i);
+      const best=pairs.find(q=>q[1]===i||q[2]===i),j=best[1]===i?best[2]:best[1];
+      if(best[0]>0.5)push(id,[arr[i].p,arr[j].p]);else push(id,bezier(arr[i].p,arr[i].t,arr[j].p,arr[j].t));
+    }
   }
   // eine Leaflet-Linie je ÖV-Linie, Reihenfolge der Verkehrsmittel: Bahn obenauf
   const rank={ferry:0,coach:.5,night:.8,bus:1,tram:2,metro:3,train:4};
