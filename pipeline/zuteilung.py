@@ -47,7 +47,9 @@ def abstand(a, b):
 
 def nach_regel(L, regeln):
     for r in regeln:
-        if not re.search(r["betreiber"], L["betreiber"], re.I):
+        if r.get("betreiber") and not re.search(r["betreiber"], L["betreiber"], re.I):
+            continue
+        if r.get("linienname") and not any(re.search(r["linienname"], x, re.I) for x in L["namen"]):
             continue
         if r.get("nummern") and L["ref"] not in r["nummern"]:
             continue

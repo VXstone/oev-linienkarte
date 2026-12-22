@@ -133,7 +133,7 @@ if(typeof L==="undefined"){status.textContent="Leaflet konnte nicht geladen werd
 let REGIONS=[{id:"bern",name:"Bern",center:[46.948,7.44],zoom:14}];
 function fillRegions(){$("region").innerHTML=REGIONS.map(r=>`<option value="${esc(r.id)}">${esc(r.name)}${r.stand?" · Stand "+esc(r.stand):""}</option>`).join("")}
 
-const MODES=[{id:"train",name:"Zug / S-Bahn",w:1.15},{id:"metro",name:"U-Bahn / Stadtbahn",w:1.1},{id:"tram",name:"Tram",w:1},{id:"bus",name:"Bus / Trolleybus",w:.8},{id:"ferry",name:"Schiff / Fähre",w:.8}];
+const MODES=[{id:"train",name:"Zug / S-Bahn",w:1.15},{id:"metro",name:"U-Bahn / Stadtbahn",w:1.1},{id:"tram",name:"Tram",w:1},{id:"bus",name:"Bus (Linienverkehr)",w:.8},{id:"coach",name:"Fernbus (Flixbus, Eurobus …)",w:.7},{id:"ferry",name:"Schiff / Fähre",w:.8}];
 const MW=Object.fromEntries(MODES.map(m=>[m.id,m.w]));
 
 const map=L.map("map",{zoomSnap:.5}).setView([46.948,7.44],13);
@@ -174,6 +174,7 @@ function parse(graph,meta,px){
     const ll=g.coordinates.map(c=>{s=Math.min(s,c[1]);n=Math.max(n,c[1]);w=Math.min(w,c[0]);e=Math.max(e,c[0]);return[c[1],c[0]]});
     E.push({id:px+p.id,from:px+p.from,to:px+p.to,ll,order,bb:[s,w,n,e]});
   }
+  for(const l of Object.values(LN))if(l.mode==="bus"&&(px==="fernbus:"||isFern(l)))l.mode="coach";
   for(const l of Object.values(LN))l.css="#"+String(l.color||"8f8f8a").replace(/^#/,"");
   return{edges:E,nodes:N,lines:LN};
 }
@@ -230,6 +231,9 @@ const visible=id=>{const l=lines[id];return l&&!modeOff.has(l.mode)&&!netOff.has
 // Nachtlinien: Nummer beginnt mit M (Moonliner Bern) oder N, oder Name nennt Nacht/Moonliner.
 // Hat ein Betreiber Tag- und Nachtlinien, wird er in «… Tag» und «… Nacht» geteilt.
 const isNight=l=>/^(M\s?\d{1,3}|N\s?\d{1,2})$/i.test(String(l.label).trim())||/\b(moonliner|nachtbus|nachtnetz|night ?bus)\b/i.test((l.namen||[]).join(" "));
+// Fernbusse: eigene Gruppe. Gefahren werden sie von vielen Subunternehmen (Autoservizi …), darum nach Marke statt Betreiber.
+const FERN=/\b(flixbus|blablacar|eurolines)\b/i,isFern=l=>FERN.test((l.namen||[]).join(" ")+" "+l.betreiber+" "+(l.network||""));
+const marke=l=>{const t=(l.namen||[]).join(" ")+" "+l.betreiber;return/flixbus/i.test(t)?"Flixbus":l.betreiber};
 // Fusszeile: welche OSM-Betreibernamen in dieser Region zusammengelegt wurden (config/betreiber.json)
 function showMapping(){
   const m=new Map();
@@ -240,6 +244,7 @@ function assignNets(){
   const night=new Set(),day=new Set();
   for(const l of Object.values(lines))(isNight(l)?night:day).add(l.mode+"|"+l.betreiber);
   for(const l of Object.values(lines)){
+    if(l.mode==="coach"){l.net=marke(l);continue}
     const k=l.mode+"|"+l.betreiber,both=night.has(k)&&day.has(k);
     l.net=both?l.betreiber+(isNight(l)?" Nacht":" Tag"):l.betreiber;
   }
@@ -323,7 +328,7 @@ function draw(){
     for(const [dot,i,j] of pairs){if(used.has(i)||used.has(j)||dot>0.5)continue;used.add(i);used.add(j);push(id,bezier(arr[i].p,arr[i].t,arr[j].p,arr[j].t))}
   }
   // eine Leaflet-Linie je ÖV-Linie, Reihenfolge der Verkehrsmittel: Bahn obenauf
-  const rank={ferry:0,bus:1,tram:2,metro:3,train:4};
+  const rank={ferry:0,coach:.5,bus:1,tram:2,metro:3,train:4};
   const ids=[...parts.keys()].sort((a,b)=>(rank[lines[a].mode]??1)-(rank[lines[b].mode]??1));
   if(hl&&parts.has(hl)){   // hervorgehobene Linie zuoberst, mit hellem Rand
     ids.splice(ids.indexOf(hl),1);ids.push(hl);
@@ -355,7 +360,7 @@ $("inview").addEventListener("change",()=>render());
 // Haltestelle auf verschiedenen Strassen bleiben getrennt; beschriftet wird der Name nur einmal.
 // Sichtbar ist eine Haltestelle, wenn eine eingeblendete Linie dort hält.
 let stations=[];
-R.addTo(map);const SR=L.canvas({padding:.4}).addTo(map);   // Reihenfolge: Haltestellen über den Linien
+const SR=R;   // gleiche Zeichenfläche wie die Linien: eine zweite darüber würde deren Mouseover abfangen
 function buildStations(){
   const serve=new Map();  // Knoten -> Linien, die dort halten
   for(const e of edges)for(const nid of [e.from,e.to]){const n=nodes.get(nid);if(!n||!n.name)continue;if(!serve.has(nid))serve.set(nid,new Set());for(const id of e.order)if(!n.ns.has(id))serve.get(nid).add(id)}

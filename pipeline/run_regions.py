@@ -125,6 +125,7 @@ def teile_rechnen(a, out, work, binp, nur):
     eintraege = {t["id"]: t for t in alt["teile"]}
     alle = [{"id": "bahn", "name": "Bahn (ganze Schweiz)", "art": "bahn"}] + \
            [{"id": r["id"], "name": r["name"], "art": "strasse"} for r in conf["regionen"]]
+    methode = {r["id"]: r["loom_methode"] for r in conf["regionen"] if "loom_methode" in r}
     std = {"bbox": conf["bbox"], "topo_d": 30, "topo_smooth": 5}
     for t in alle:
         if nur is not None and t["id"] not in nur:
@@ -134,6 +135,8 @@ def teile_rechnen(a, out, work, binp, nur):
         d.mkdir(parents=True, exist_ok=True)
         strasse = t["art"] == "strasse"
         r = {**std, "id": "teil_" + t["id"], "modes": "tram,bus,ferry" if strasse else "train,metro"}
+        if t["id"] in methode:
+            r["loom_methode"] = methode[t["id"]]
         liste = work / "teile" / f"{t['id']}.json" if strasse else None
         n_l, n_ab, feats, lines = rechne(r, d, a, work, binp, liste)
         kacheln, bb = set(), {}
