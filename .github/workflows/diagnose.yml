@@ -14,13 +14,12 @@ jobs:
       - run: |
           mkdir -p diag; cd diag
           h(){ curl -sL -m 40 -A "Mozilla/5.0 (oev-linienkarte; github.com/VXstone/oev-linienkarte)" -w "%{http_code} %{url_effective} %{size_download}\n" "$1" -o "$2" >> status.txt; sleep 3; }
-          h https://widgets.oev-info.ch/widgets/abfahrtsplakat-V02/main.js plakat.js
-          h https://widgets.oev-info.ch/widgets/fahrplanabfrage-V02/main.js abfrage.js
-          h "https://opendata.swiss/api/3/action/package_show?id=line-v2" line.json
-          h "https://ckan.opendata.swiss/api/3/action/package_search?q=timetable+field&rows=20" ttfn.json
-          h "https://ckan.opendata.swiss/api/3/action/package_search?q=Fahrplanfeld&rows=20" ttfn2.json
-          h "https://ckan.opendata.swiss/api/3/action/package_show?id=line-v2" line2.json
-          h https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/d3854f4d-19a7-4dd4-85ab-a7563505dcb3/download/timetable-years-line.csv line.csv
+          h https://data.opentransportdata.swiss/dataset/15775155-6ccb-4dd6-9cc4-01b8b98f6bd1/resource/1bd73a68-eb0e-4ef0-85b3-1d19e2accc7e/download/actual-date-timetable-field-number.csv ttfn.csv
+          h "https://www.oev-info.ch/themes/custom/tailwinded/dist/script.js" script.js
+          curl -sL -m 40 https://www.oev-info.ch/de/fahrplan-aktuell/fahrplan-abfragen/fahrplanabfrage-streckenfahrplan-und-abfahrtsplakate | grep -o 'src="/sites[^"]*"' | cut -d'"' -f2 | sed 's/&amp;/\&/g' > js.txt || true
+          curl -sL -m 40 https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen | grep -o 'src="[^"]*"' | cut -d'"' -f2 | sed 's/&amp;/\&/g' > js2.txt || true
+          sleep 3
+          n=0; sort -u js.txt js2.txt | grep -v "/core/\|tailwinded" | while read u; do n=$((n+1)); case "$u" in /*) u="https://www.oev-info.ch$u";; esac; h "$u" "s$n.js"; done
           cat status.txt
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
           git add -f . && git commit -qm "Diagnose: Linkmuster" && git push

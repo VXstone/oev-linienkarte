@@ -1,7 +1,0 @@
-200 https://widgets.oev-info.ch/widgets/abfahrtsplakat-V02/main.js 1513327
-200 https://widgets.oev-info.ch/widgets/fahrplanabfrage-V02/main.js 1604128
-200 https://ckan.opendata.swiss/api/3/action/package_show?id=line-v2 17238
-200 https://ckan.opendata.swiss/api/3/action/package_search?q=timetable+field&rows=20 1940448
-200 https://ckan.opendata.swiss/api/3/action/package_search?q=Fahrplanfeld&rows=20 14870
-200 https://ckan.opendata.swiss/api/3/action/package_show?id=line-v2 17238
-404 https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/d3854f4d-19a7-4dd4-85ab-a7563505dcb3/download/timetable-years-line.csv 12490
