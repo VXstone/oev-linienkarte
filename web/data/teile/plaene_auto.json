@@ -1,0 +1,1288 @@
+[
+ {
+  "von": "tpf",
+  "name": "Agglo Fribourg",
+  "url": "https://www.tpf.ch/Portals/0/Images/Fichiers/Horaires et plans/Plans du réseau/2026/Plan Agglo (Fribourg).pdf",
+  "stand": "01.04.2026",
+  "nummern_im_plan": 21,
+  "zugeordnet": 18
+ },
+ {
+  "von": "BLS",
+  "name": "Oberaargau/Emmental",
+  "url": "https://www.bls.ch/-/media/bls/pdf/fahrplaene/bus/netzplaene/netzplan-bus-oberaargau.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 13,
+  "zugeordnet": 13
+ },
+ {
+  "von": "ZVB",
+  "name": "Freiamt/Seetal",
+  "url": "https://www.zvb.ch/fileadmin/Files/Fahrplan/Seetal/2026/Liniennetzplan.pdf",
+  "stand": "14.12.2025",
+  "nummern_im_plan": 33,
+  "zugeordnet": 33
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz libero biel und umgebung 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/bern/liniennetz-libero-biel-und-umgebung-27.pdf?vs=5",
+  "stand": null,
+  "nummern_im_plan": 26,
+  "zugeordnet": 26
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz libero frienisberg 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/bern/liniennetz-libero-frienisberg-27.pdf?vs=6",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 29,
+  "zugeordnet": 29
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz brienz meiringen hasliberg 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-brienz-meiringen-hasliberg-27.pdf?vs=5",
+  "stand": "14.12.2025",
+  "nummern_im_plan": 9,
+  "zugeordnet": 4
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz libero interlaken und umgebung 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-libero-interlaken-und-umgebung-27.pdf?vs=5",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 18,
+  "zugeordnet": 9
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz lauterbrunnental 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-lauterbrunnental-27.pdf?vs=5",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 3,
+  "zugeordnet": 0
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz lenk simmental 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-lenk-simmental-27.pdf?vs=5",
+  "stand": "14.12.2025",
+  "nummern_im_plan": 10,
+  "zugeordnet": 7
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz paessefahrten zentralalpen 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-paessefahrten-zentralalpen-27.pdf?vs=5",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 16,
+  "zugeordnet": 11
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz gstaad saanen 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-gstaad-saanen-27.pdf?vs=6",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 5,
+  "zugeordnet": 0
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz libero spiez und umgebung 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-libero-spiez-und-umgebung-27.pdf?vs=5",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 13,
+  "zugeordnet": 6
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz berner oberland 25",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-berner-oberland-25.pdf?vs=1",
+  "stand": "15. Dezember 2024",
+  "nummern_im_plan": 38,
+  "zugeordnet": 9
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz freiburg romand",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/freiburg/liniennetz-freiburg-romand.pdf?vs=4",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 11,
+  "zugeordnet": 1
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz charmey 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/freiburg/liniennetz-charmey-2026-27.pdf?vs=4",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 1,
+  "zugeordnet": 1
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan canton de neuchatel",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-canton-de-neuchatel.pdf?vs=5",
+  "stand": null,
+  "nummern_im_plan": 43,
+  "zugeordnet": 41
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan chaux de fonds 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-chaux-de-fonds-2026-27.pdf?vs=5",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 1,
+  "zugeordnet": 1
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan gorgier st aubin boudry cortaillod 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-gorgier-st-aubin-boudry-cortaillod-2026-27.pdf?vs=8",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 5,
+  "zugeordnet": 5
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan le landeron 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-le-landeron-2026-27.pdf?vs=6",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 12,
+  "zugeordnet": 11
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan le locle 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-le-locle-2026-27.pdf?vs=5",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 6,
+  "zugeordnet": 6
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan val de ruz 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-val-de-ruz-2026-27.pdf?vs=6",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 2,
+  "zugeordnet": 2
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan bielersee und neuenburgersee 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-bielersee-und-neuenburgersee-2026-27.pdf?vs=2",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 6,
+  "zugeordnet": 6
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan buttes ste croix 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-buttes-ste-croix-2026-27.pdf?vs=1",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 3,
+  "zugeordnet": 3
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan ajoie 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-ajoie-26-27.pdf?vs=5",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 9,
+  "zugeordnet": 9
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan moutier 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-moutier-26-27.pdf?vs=8",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 5,
+  "zugeordnet": 5
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan delemont 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-delemont-26-27.pdf?vs=6",
+  "fehler": "<urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan franches montagnes clos du doubs 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-franches-montagnes-clos-du-doubs-26-27.pdf?vs=5",
+  "fehler": "<urlopen error timed out>"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan haute sorne 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-haute-sorne-26-27.pdf?vs=4",
+  "fehler": "<urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan porrentruy city ticket 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-porrentruy-city-ticket-26-27.pdf?vs=6",
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 9,
+  "zugeordnet": 9
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz aarau 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-aarau-2026-27.pdf?vs=3",
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 19,
+  "zugeordnet": 19
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz lenzburg 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-lenzburg-2026-27.pdf?vs=4",
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 18,
+  "zugeordnet": 18
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz freiamt 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-freiamt-2026-27.pdf?vs=4",
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 29,
+  "zugeordnet": 29
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz baden 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-baden-2026-27.pdf?vs=4",
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 30,
+  "zugeordnet": 29
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz baden nord 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-baden-nord-2026-27.pdf?vs=4",
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 27,
+  "zugeordnet": 27
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz baden sued 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-baden-sued-2026-27.pdf?vs=4",
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 29,
+  "zugeordnet": 29
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz brugg 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-brugg-2026-27.pdf?vs=4",
+  "fehler": "<urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz oberes baselbiet unteres fricktal 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-oberes-baselbiet-unteres-fricktal-2026-27.pdf?vs=6",
+  "fehler": "<urlopen error timed out>"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz oberes fricktal 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-oberes-fricktal-2026-27.pdf?vs=4",
+  "fehler": "<urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz rheinfelden kaiseraugst 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-rheinfelden-kaiseraugst-2026-27.pdf?vs=5",
+  "fehler": "<urlopen error timed out>"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz laufental thierstein 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-laufental-thierstein-2026-27.pdf?vs=5",
+  "fehler": "<urlopen error timed out>"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz oristal dorneckberg 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-oristal-dorneckberg-2026-27.pdf?vs=6",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz limpachtal bucheggberg 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-limpachtal-bucheggberg-2026-27.pdf?vs=4",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz thal 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-thal-2026-27.pdf?vs=4",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz olten 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-olten-2026-27.pdf?vs=4",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan appenzell 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-appenzell-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan appenzeller vorderland rorschach 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-appenzeller-vorderland-rorschach-27.pdf?vs=8",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan unteres toggenburg 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-unteres-toggenburg-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan st gallen ost 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-st-gallen-ost-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan st gallen west 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-st-gallen-west-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan saentis 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-saentis-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan fuerstenland 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-fuerstenland-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan glarnerland 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-glarnerland-27.pdf?vs=13",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan gaster 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-gaster-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan obersee 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-obersee-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan bad ragaz taminatal 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-bad-ragaz-taminatal-27.pdf?vs=11",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan sarganserland 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-sarganserland-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz einsiedeln ybrig alpthal 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetz-einsiedeln-ybrig-alpthal-27.pdf?vs=9",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region hoefe 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetz-region-hoefe-27.pdf?vs=9",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan st gallen nord 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-st-gallen-nord-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan frauenfeld ost 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-frauenfeld-ost-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan frauenfeld west 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-frauenfeld-west-27.pdf?vs=8",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan kreuzlingen ost 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-kreuzlingen-ost-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan kreuzlingen west 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-kreuzlingen-west-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan werdenberg 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-werdenberg-27.pdf?vs=8",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz chablais 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-chablais-26-27.pdf?vs=5",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz aubonne rolle marchairuz 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-aubonne-rolle-marchairuz-2026-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz echallens yverdon thierrens 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-echallens-yverdon-thierrens-2026-27.pdf?vs=6",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz estavayer payerne avenches 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-estavayer-payerne-avenches-2026-27.pdf?vs=3",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz grandson gorgier 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-grandson-gorgier-2026-27.pdf?vs=6",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz jorat 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-jorat-2026-27.pdf?vs=6",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz chamby 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-chamby-26-27.pdf?vs=5",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz nyon gland 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-nyon-gland-2026-27.pdf?vs=12",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz palezieux lavaux oron 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-palezieux-lavaux-oron-2026-27.pdf?vs=8",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz bus urbain payerne 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-bus-urbain-payerne-2026-27.pdf?vs=6",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz rolle gland 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-rolle-gland-2026-27.pdf?vs=9",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz thierrens moudon echallens 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-thierrens-moudon-echallens-2026-27.pdf?vs=8",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz yverdon orbe 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-yverdon-orbe-2026-27.pdf?vs=8",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz wallis",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-wallis.pdf?vs=1",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz mex st maurice verossaz 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-mex-st-maurice-verossaz-26-27.pdf?vs=5",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz sion",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-sion.pdf?vs=5",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz saviese und region",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-saviese-und-region.pdf?vs=3",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz sierre et val d anniviers 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-sierre-et-val-d-anniviers-26-27.pdf?vs=6",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz nendaz veysonnaz 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-nendaz-veysonnaz-26-27.pdf?vs=3",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz sion martigny 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-sion-martigny-26-27.pdf?vs=3",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz martigny vallee du trient 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-martigny-vallee-du-trient-26-27.pdf?vs=6",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz anzere",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-anzere.pdf?vs=5",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz conthey",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-conthey.pdf?vs=4",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz la tzoumaz 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-la-tzoumaz-26-27.pdf?vs=3",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz les hauderes 26 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-les-hauderes-26-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz ovronnaz",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-ovronnaz.pdf?vs=2",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz sembrancher",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-sembrancher.pdf?vs=2",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz sion sierre",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-sion-sierre.pdf?vs=5",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz oberwallis 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-oberwallis-2026-27.pdf?vs=6",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz brig 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-brig-2026-27.pdf?vs=8",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz fiesch und umgebung 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-fiesch-und-umgebung-2026-27.pdf?vs=2",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz gampel loetschental 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-gampel-loetschental-2026-27.pdf?vs=2",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz graechen st niklaus 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-graechen-st-niklaus-2026-27.pdf?vs=4",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz saastal 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-saastal-2026-27.pdf?vs=2",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz visp 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-visp-2026-27.pdf?vs=4",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetzplan bus sedunois sion",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetzplan-bus-sedunois-sion.pdf?vs=1",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz ortsbus brig glis naters bitsch",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-ortsbus-brig-glis-naters-bitsch.pdf?vs=2",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region entlebuch 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-entlebuch-2026-27.pdf?vs=1",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region entlebuch escholzmatt 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-entlebuch-escholzmatt-2026-27.pdf?vs=10",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region hinterland 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-hinterland-2026-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region hochdorf 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-hochdorf-2026-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region luzern agglomeration 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-luzern-agglomeration-2026-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region luzern ost 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-luzern-ost-2026-27.pdf?vs=8",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region luzern west 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-luzern-west-2026-27.pdf?vs=1",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region nidwalden uri 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-nidwalden-uri-2026-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region obwalden 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-obwalden-2026-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region obwalden nidwalden 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-obwalden-nidwalden-2026-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region sarnen 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-sarnen-2026-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region sursee 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-sursee-2026-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region willisau 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-willisau-2026-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "Postauto",
+  "name": "liniennetz region wolhusen entlebuch 2026 27",
+  "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-wolhusen-entlebuch-2026-27.pdf?vs=7",
+  "fehler": "Server antwortet nicht mehr, für diesen Lauf übersprungen"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 01",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/01-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 54,
+  "zugeordnet": 53
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 02",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/02-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 65,
+  "zugeordnet": 63
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 03",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/03-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 52,
+  "zugeordnet": 50
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 04",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/04-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 05",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/05-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 06",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/06-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 07",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/07-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 08",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/08-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 09",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/09-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 10",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/10-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 11",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/11-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 12",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/12-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 13",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/13-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 14",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/14-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 15",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/15-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 16",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/16-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 17",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/17-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 18",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/18-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 19",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/19-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 20",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/20-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 49,
+  "zugeordnet": 48
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 21",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/21-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 27,
+  "zugeordnet": 27
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 22",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/22-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 34,
+  "zugeordnet": 34
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 23",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/23-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 27,
+  "zugeordnet": 27
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 24",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/24-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 18,
+  "zugeordnet": 18
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 25",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/25-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 27,
+  "zugeordnet": 27
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 26",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/26-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 13,
+  "zugeordnet": 13
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 27",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/27-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 15,
+  "zugeordnet": 15
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 28",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/28-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 22,
+  "zugeordnet": 22
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 29",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/29-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 21,
+  "zugeordnet": 21
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 30",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/30-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 25,
+  "zugeordnet": 23
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 31",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/31-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 43,
+  "zugeordnet": 40
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 32",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/32-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 25,
+  "zugeordnet": 24
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 33",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/33-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 34",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/34-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 35",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/35-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 36",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/36-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 37",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/37-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 38",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/38-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 39",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/39-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 40",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/40-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 69,
+  "zugeordnet": 64
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 41",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/41-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 43,
+  "zugeordnet": 43
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 42",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/42-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 33,
+  "zugeordnet": 33
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 43",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/43-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 39,
+  "zugeordnet": 39
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 44",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/44-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 45",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/45-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 46",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/46-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 47",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/47-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 48",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/48-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 49",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/49-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 50",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/50-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 51",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/51-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 48,
+  "zugeordnet": 46
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 52",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/52-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 41,
+  "zugeordnet": 41
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 53",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/53-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 54",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/54-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 55",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/55-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 56",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/56-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 57",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/57-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 58",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/58-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 59",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/59-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 60",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/60-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 43,
+  "zugeordnet": 43
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 61",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/61-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 30,
+  "zugeordnet": 30
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 62",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/62-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 50,
+  "zugeordnet": 50
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 63",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/63-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 36,
+  "zugeordnet": 36
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 64",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/64-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 28,
+  "zugeordnet": 28
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 65",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/65-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 66",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/66-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 67",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/67-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 68",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/68-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 69",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/69-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 70",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/70-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 30,
+  "zugeordnet": 30
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 71",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/71-regionalnetz.pdf",
+  "stand": "13.12.2026",
+  "nummern_im_plan": 32,
+  "zugeordnet": 32
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 72",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/72-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 73",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/73-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 74",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/74-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 75",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/75-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 76",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/76-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 77",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/77-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 78",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/78-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ },
+ {
+  "von": "ZVV",
+  "name": "Regionalnetz 79",
+  "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/79-regionalnetz.pdf",
+  "fehler": "HTTP Error 500: Internal Server Error"
+ }
+]

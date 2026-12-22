@@ -1,0 +1,4125 @@
+{
+ "_info": "Automatisch erzeugt von pipeline/plaene_holen.py – nicht von Hand ändern. Regeln in farben.json gehen vor.",
+ "regeln": [
+  {
+   "name": "Postauto – liniennetzplan val de ruz 2026 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-val-de-ruz-2026-27.pdf?vs=6",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.009,
+    6.808,
+    47.029,
+    6.866
+   ],
+   "farben": {
+    "424": "ffd500"
+   },
+   "linien": [
+    "bus_PostAuto_AG_424"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan val de ruz 2026 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-val-de-ruz-2026-27.pdf?vs=6",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.009,
+    6.808,
+    47.029,
+    6.866
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "380": "ffd500"
+   },
+   "linien": [
+    "bus_PostAuto_AG_380"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan moutier 26 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-moutier-26-27.pdf?vs=8",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.262,
+    7.263,
+    47.332,
+    7.403
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "20": "0086e0",
+    "21": "fcd500",
+    "22": "fcd500",
+    "25": "ff030c",
+    "8": "fcd500"
+   },
+   "linien": [
+    "bus_PostAuto_AG_20",
+    "bus_PostAuto_AG_21",
+    "bus_PostAuto_AG_22",
+    "bus_PostAuto_AG_25",
+    "bus_PostAuto_AG_8"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan bielersee und neuenburgersee 2026 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-bielersee-und-neuenburgersee-2026-27.pdf?vs=2",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.029,
+    7.015,
+    47.112,
+    7.148
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "131": "ffd500",
+    "132": "ffd500",
+    "133": "ffd500",
+    "134": "ffd500",
+    "135": "ffd500",
+    "526": "ffd500"
+   },
+   "linien": [
+    "bus_PostAuto_AG_131~47.08_7.07",
+    "bus_PostAuto_AG_132",
+    "bus_PostAuto_AG_133",
+    "bus_PostAuto_AG_134",
+    "bus_PostAuto_AG_135~47.10_7.14",
+    "bus_PostAuto_AG_526"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan le landeron 2026 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-le-landeron-2026-27.pdf?vs=6",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.011,
+    7.015,
+    47.112,
+    7.148
+   ],
+   "farben": {
+    "131": "ffd500",
+    "132": "ffd500",
+    "133": "ffd500",
+    "135": "ffd500",
+    "526": "ffd500"
+   },
+   "linien": [
+    "bus_PostAuto_AG_131~47.08_7.07",
+    "bus_PostAuto_AG_132",
+    "bus_PostAuto_AG_133",
+    "bus_PostAuto_AG_135~47.10_7.14",
+    "bus_PostAuto_AG_526"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan le landeron 2026 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-le-landeron-2026-27.pdf?vs=6",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.011,
+    7.015,
+    47.112,
+    7.148
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "134": "ffd500",
+    "521": "ffd500",
+    "522": "ffd500",
+    "524": "ffd500",
+    "525": "ffd500",
+    "527": "ffd500"
+   },
+   "linien": [
+    "bus_PostAuto_AG_134",
+    "bus_PostAuto_AG_521~47.02_7.09",
+    "bus_PostAuto_AG_522~47.02_7.10",
+    "bus_PostAuto_AG_524~47.02_7.09",
+    "bus_PostAuto_AG_525~47.04_7.14",
+    "bus_PostAuto_AG_527~47.02_7.07"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan porrentruy city ticket 26 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-porrentruy-city-ticket-26-27.pdf?vs=6",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.387,
+    6.978,
+    47.466,
+    7.16
+   ],
+   "farben": {
+    "70": "0076bb"
+   },
+   "linien": [
+    "bus_PostAuto_AG_70~47.42_7.08"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan porrentruy city ticket 26 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-porrentruy-city-ticket-26-27.pdf?vs=6",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.387,
+    6.978,
+    47.466,
+    7.16
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "71": "ec333b",
+    "72": "08a14b",
+    "73": "ed7f3c",
+    "74": "81357c",
+    "75": "fcd316",
+    "76": "ec7ca7",
+    "77": "5ebee8",
+    "79": "646aa5"
+   },
+   "linien": [
+    "bus_PostAuto_AG_71~47.43_7.01",
+    "bus_PostAuto_AG_72~47.46_7.10",
+    "bus_PostAuto_AG_73~47.40_7.01",
+    "bus_PostAuto_AG_74",
+    "bus_PostAuto_AG_75",
+    "bus_PostAuto_AG_76",
+    "bus_PostAuto_AG_77",
+    "bus_PostAuto_AG_79"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan buttes ste croix 2026 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-buttes-ste-croix-2026-27.pdf?vs=1",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.842,
+    6.5,
+    46.953,
+    6.639
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "383": "ffd500",
+    "392": "ffd500",
+    "625": "ffd500"
+   },
+   "linien": [
+    "bus_PostAuto_AG_383",
+    "bus_PostAuto_AG_392~46.88_6.52",
+    "bus_PostAuto_AG_625"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan ajoie 26 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-ajoie-26-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.387,
+    6.978,
+    47.481,
+    7.16
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "70": "0064ee",
+    "71": "ff2828",
+    "72": "01b100",
+    "73": "ff8107",
+    "74": "a100a9",
+    "76": "ff7ff1",
+    "77": "8fe8ff",
+    "79": "8678ff",
+    "81": "c73600"
+   },
+   "linien": [
+    "bus_PostAuto_AG_70~47.42_7.08",
+    "bus_PostAuto_AG_71~47.43_7.01",
+    "bus_PostAuto_AG_72~47.46_7.10",
+    "bus_PostAuto_AG_73~47.40_7.01",
+    "bus_PostAuto_AG_74",
+    "bus_PostAuto_AG_76",
+    "bus_PostAuto_AG_77",
+    "bus_PostAuto_AG_79",
+    "bus_PostAuto_AG_81~47.47_7.05"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz lenk simmental 27 (14.12.2025)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-lenk-simmental-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.418,
+    7.347,
+    46.574,
+    7.47
+   ],
+   "farben": {
+    "271": "d53c0a",
+    "284": "b0a907"
+   },
+   "linien": [
+    "bus_AFA_271",
+    "bus_AFA_284"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz lenk simmental 27 (14.12.2025)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-lenk-simmental-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.418,
+    7.347,
+    46.574,
+    7.47
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "280": "f59c0e",
+    "281": "84003f",
+    "282": "665f0d",
+    "283": "a9bdc8",
+    "289": "d53c0a"
+   },
+   "linien": [
+    "bus_AFA_280",
+    "bus_AFA_281",
+    "bus_AFA_282",
+    "bus_AFA_283",
+    "bus_AFA_289"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan gorgier st aubin boudry cortaillod 2026 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-gorgier-st-aubin-boudry-cortaillod-2026-27.pdf?vs=8",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.826,
+    6.67,
+    46.959,
+    6.847
+   ],
+   "farben": {
+    "612": "ffd500",
+    "613": "ffd500",
+    "640": "ffd500"
+   },
+   "linien": [
+    "bus_PostAuto_AG_612",
+    "bus_PostAuto_AG_613",
+    "bus_PostAuto_AG_640"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan gorgier st aubin boudry cortaillod 2026 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-gorgier-st-aubin-boudry-cortaillod-2026-27.pdf?vs=8",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.826,
+    6.67,
+    46.959,
+    6.847
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "630": "ffd500",
+    "635": "ffd500"
+   },
+   "linien": [
+    "bus_PostAuto_AG_630~46.84_6.70",
+    "bus_PostAuto_AG_635"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 24 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/24-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.304,
+    8.74,
+    47.496,
+    8.915
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "806": "85c2eb",
+    "809": "85c2eb",
+    "825": "85c2eb",
+    "826": "85c2eb",
+    "833": "85c2eb",
+    "835": "85c2eb",
+    "837": "85c2eb",
+    "850": "85c2eb",
+    "851": "85c2eb",
+    "854": "85c2eb",
+    "858": "85c2eb",
+    "859": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_806",
+    "bus_PAZ_809",
+    "bus_PAZ_825",
+    "bus_PAZ_826",
+    "bus_PAZ_833",
+    "bus_PAZ_835",
+    "bus_PAZ_837",
+    "bus_PAZ_859",
+    "bus_VZO_850",
+    "bus_VZO_851",
+    "bus_VZO_854",
+    "bus_VZO_858"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz lenzburg 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-lenzburg-2026-27.pdf?vs=4",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.208,
+    8.135,
+    47.454,
+    8.276
+   ],
+   "farben": {
+    "346": "fdb913",
+    "381": "d4ba62",
+    "382": "ed1c24",
+    "389": "f47920",
+    "390": "f8aba6",
+    "391": "0bb14b",
+    "392": "d58785",
+    "393": "00aeef",
+    "394": "ffd12a",
+    "395": "005aaa",
+    "396": "f7932d"
+   },
+   "linien": [
+    "bus_PostAuto_AG_346",
+    "bus_RBL_381",
+    "bus_RBL_382",
+    "bus_RBL_389",
+    "bus_RBL_390",
+    "bus_RBL_391",
+    "bus_RBL_392",
+    "bus_RBL_393",
+    "bus_RBL_394",
+    "bus_RBL_395",
+    "bus_RBL_396"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz lenzburg 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-lenzburg-2026-27.pdf?vs=4",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.208,
+    8.135,
+    47.454,
+    8.276
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "334": "fdb913",
+    "340": "b8282f",
+    "345": "fdb913",
+    "379": "fdb913",
+    "380": "a3238e",
+    "398": "fdb913",
+    "399": "fdb913"
+   },
+   "linien": [
+    "bus_AVA_340",
+    "bus_PostAuto_AG_334",
+    "bus_PostAuto_AG_345",
+    "bus_PostAuto_AG_379",
+    "bus_PostAuto_AG_398",
+    "bus_PostAuto_AG_399",
+    "bus_RBL_380"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz baden 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-baden-2026-27.pdf?vs=4",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.372,
+    8.218,
+    47.551,
+    8.431
+   ],
+   "farben": {
+    "1": "ed1c24",
+    "12": "79cbbf",
+    "2": "0097d8",
+    "20": "a2276f",
+    "3": "ffd12a",
+    "320": "fdb913",
+    "321": "fdb913",
+    "322": "fdb913",
+    "331": "fdb913",
+    "332": "fdb913",
+    "334": "fdb913",
+    "335": "fdb913",
+    "352": "fdb913",
+    "353": "fdb913",
+    "354": "fdb913",
+    "362": "fdb913",
+    "4": "0dab51",
+    "5": "df3688",
+    "7": "26479e",
+    "8": "7d4f2e",
+    "9": "ea9f66"
+   },
+   "linien": [
+    "bus_PostAuto_AG_320",
+    "bus_PostAuto_AG_321~47.43_8.31",
+    "bus_PostAuto_AG_322",
+    "bus_PostAuto_AG_331~47.41_8.32",
+    "bus_PostAuto_AG_332",
+    "bus_PostAuto_AG_334",
+    "bus_PostAuto_AG_335",
+    "bus_PostAuto_AG_352~47.50_8.32",
+    "bus_PostAuto_AG_353",
+    "bus_PostAuto_AG_354",
+    "bus_PostAuto_AG_362~47.46_8.25",
+    "bus_RVBW_1",
+    "bus_RVBW_12",
+    "bus_RVBW_2",
+    "bus_RVBW_3",
+    "bus_RVBW_4",
+    "bus_RVBW_5",
+    "bus_RVBW_7",
+    "bus_RVBW_8",
+    "bus_RVBW_9",
+    "tram_AVA_20"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz baden 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-baden-2026-27.pdf?vs=4",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.372,
+    8.218,
+    47.551,
+    8.431
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "10": "6c2889",
+    "11": "aac12c",
+    "13": "f28650",
+    "336": "fdb913",
+    "355": "fdb913",
+    "357": "fdb913",
+    "363": "fdb913",
+    "445": "ed1c24"
+   },
+   "linien": [
+    "bus_AVA_445",
+    "bus_PostAuto_AG_336",
+    "bus_PostAuto_AG_355",
+    "bus_PostAuto_AG_357",
+    "bus_PostAuto_AG_363~47.45_8.24",
+    "bus_RVBW_10",
+    "bus_RVBW_11",
+    "bus_RVBW_13"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 52 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/52-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.337,
+    8.58,
+    47.496,
+    8.825
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "640": "85c2eb",
+    "650": "85c2eb",
+    "652": "85c2eb",
+    "653": "85c2eb",
+    "655": "85c2eb",
+    "657": "85c2eb",
+    "658": "85c2eb",
+    "660": "85c2eb",
+    "662": "85c2eb",
+    "704": "a21a64",
+    "705": "009d3a",
+    "706": "e82d89",
+    "720": "85c2eb",
+    "721": "85c2eb",
+    "722": "85c2eb",
+    "725": "85c2eb",
+    "726": "85c2eb",
+    "727": "85c2eb",
+    "743": "e3000b",
+    "765": "85c2eb",
+    "769": "85c2eb",
+    "796": "85c2eb",
+    "812": "85c2eb",
+    "816": "85c2eb",
+    "817": "85c2eb",
+    "818": "85c2eb",
+    "825": "85c2eb",
+    "826": "85c2eb",
+    "827": "85c2eb",
+    "830": "85c2eb",
+    "831": "85c2eb",
+    "832": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_825",
+    "bus_PAZ_826",
+    "bus_PAZ_827",
+    "bus_PAZ_830",
+    "bus_PAZ_831",
+    "bus_PAZ_832",
+    "bus_SBW_660",
+    "bus_VBG_640",
+    "bus_VBG_650",
+    "bus_VBG_652",
+    "bus_VBG_653",
+    "bus_VBG_655",
+    "bus_VBG_657",
+    "bus_VBG_658",
+    "bus_VBG_662",
+    "bus_VBG_720",
+    "bus_VBG_721",
+    "bus_VBG_722",
+    "bus_VBG_725",
+    "bus_VBG_726",
+    "bus_VBG_727",
+    "bus_VBG_765",
+    "bus_VBG_769",
+    "bus_VBG_796",
+    "bus_VBZ_704",
+    "bus_VBZ_705",
+    "bus_VBZ_706",
+    "bus_VBZ_743",
+    "bus_VZO_812",
+    "bus_VZO_816",
+    "bus_VZO_817",
+    "bus_VZO_818"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 71 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/71-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.412,
+    8.593,
+    47.595,
+    8.812
+   ],
+   "farben": {
+    "2": "e3000b",
+    "3": "05a535",
+    "5": "0068b4",
+    "7": "e82d89"
+   },
+   "linien": [
+    "bus_SBW_2",
+    "bus_SBW_3",
+    "bus_SBW_5",
+    "bus_SBW_7"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 71 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/71-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.412,
+    8.593,
+    47.595,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "1": "afca00",
+    "10": "103d8f",
+    "12": "835f36",
+    "22": "e3000b",
+    "4": "fbb900",
+    "650": "85c2eb",
+    "655": "85c2eb",
+    "658": "85c2eb",
+    "660": "85c2eb",
+    "670": "85c2eb",
+    "671": "85c2eb",
+    "674": "85c2eb",
+    "675": "85c2eb",
+    "676": "85c2eb",
+    "677": "85c2eb",
+    "680": "85c2eb",
+    "769": "85c2eb",
+    "9": "e77a00"
+   },
+   "linien": [
+    "bus_PAZ_670",
+    "bus_PAZ_671",
+    "bus_PAZ_675",
+    "bus_PAZ_676",
+    "bus_PAZ_677",
+    "bus_PAZ_680",
+    "bus_SBW_1",
+    "bus_SBW_10",
+    "bus_SBW_12",
+    "bus_SBW_22",
+    "bus_SBW_4",
+    "bus_SBW_660",
+    "bus_SBW_674",
+    "bus_SBW_9",
+    "bus_VBG_650",
+    "bus_VBG_655",
+    "bus_VBG_658",
+    "bus_VBG_769"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 32 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/32-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.412,
+    8.652,
+    47.575,
+    8.907
+   ],
+   "farben": {
+    "1": "afca00",
+    "10": "103d8f",
+    "2": "e3000b",
+    "3": "05a535",
+    "4": "fbb900",
+    "5": "0068b4",
+    "7": "e82d89"
+   },
+   "linien": [
+    "bus_SBW_1",
+    "bus_SBW_10",
+    "bus_SBW_2",
+    "bus_SBW_3",
+    "bus_SBW_4",
+    "bus_SBW_5",
+    "bus_SBW_7"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 32 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/32-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.412,
+    8.652,
+    47.575,
+    8.907
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "610": "85c2eb",
+    "611": "85c2eb",
+    "612": "85c2eb",
+    "615": "85c2eb",
+    "674": "85c2eb",
+    "676": "85c2eb",
+    "680": "85c2eb",
+    "681": "85c2eb",
+    "682": "85c2eb",
+    "9": "e77a00"
+   },
+   "linien": [
+    "bus_PAZ_612",
+    "bus_PAZ_615",
+    "bus_PAZ_676",
+    "bus_PAZ_680",
+    "bus_PAZ_681",
+    "bus_PAZ_682",
+    "bus_SBW_610",
+    "bus_SBW_611",
+    "bus_SBW_674",
+    "bus_SBW_9"
+   ]
+  },
+  {
+   "name": "tpf – Agglo Fribourg (01.04.2026)",
+   "url": "https://www.tpf.ch/Portals/0/Images/Fichiers/Horaires et plans/Plans du réseau/2026/Plan Agglo (Fribourg).pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.691,
+    7.022,
+    46.871,
+    7.256
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "123": "94163e",
+    "124": "94163e",
+    "127": "94163e",
+    "129": "94163e",
+    "181": "94163e",
+    "182": "94163e",
+    "231": "94163e",
+    "233": "94163e",
+    "234": "94163e",
+    "245": "94163e",
+    "336": "94163e",
+    "337": "94163e",
+    "339": "94163e",
+    "340": "94163e",
+    "361": "94163e",
+    "470": "94163e",
+    "544": "94163e",
+    "545": "94163e"
+   },
+   "linien": [
+    "bus_TPF_Auto_123",
+    "bus_TPF_Auto_124",
+    "bus_TPF_Auto_127",
+    "bus_TPF_Auto_129",
+    "bus_TPF_Auto_181",
+    "bus_TPF_Auto_182",
+    "bus_TPF_Auto_231",
+    "bus_TPF_Auto_233",
+    "bus_TPF_Auto_234",
+    "bus_TPF_Auto_245",
+    "bus_TPF_Auto_336",
+    "bus_TPF_Auto_337",
+    "bus_TPF_Auto_339",
+    "bus_TPF_Auto_340",
+    "bus_TPF_Auto_361",
+    "bus_TPF_Auto_470",
+    "bus_TPF_Auto_545",
+    "bus_tpf_544"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 70 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/70-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.412,
+    8.646,
+    47.578,
+    8.907
+   ],
+   "farben": {
+    "2": "e3000b",
+    "3": "05a535",
+    "5": "0068b4",
+    "7": "e82d89"
+   },
+   "linien": [
+    "bus_SBW_2",
+    "bus_SBW_3",
+    "bus_SBW_5",
+    "bus_SBW_7"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 70 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/70-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.412,
+    8.646,
+    47.578,
+    8.907
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "1": "afca00",
+    "10": "103d8f",
+    "12": "835f36",
+    "22": "e3000b",
+    "4": "fbb900",
+    "610": "85c2eb",
+    "612": "85c2eb",
+    "615": "85c2eb",
+    "650": "85c2eb",
+    "670": "85c2eb",
+    "671": "85c2eb",
+    "674": "85c2eb",
+    "676": "85c2eb",
+    "680": "85c2eb",
+    "681": "85c2eb",
+    "682": "85c2eb",
+    "9": "e77a00"
+   },
+   "linien": [
+    "bus_PAZ_612",
+    "bus_PAZ_615",
+    "bus_PAZ_670",
+    "bus_PAZ_671",
+    "bus_PAZ_676",
+    "bus_PAZ_680",
+    "bus_PAZ_681",
+    "bus_PAZ_682",
+    "bus_SBW_1",
+    "bus_SBW_10",
+    "bus_SBW_12",
+    "bus_SBW_22",
+    "bus_SBW_4",
+    "bus_SBW_610",
+    "bus_SBW_674",
+    "bus_SBW_9",
+    "bus_VBG_650"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 25 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/25-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.27,
+    8.723,
+    47.496,
+    8.915
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "825": "85c2eb",
+    "826": "85c2eb",
+    "827": "85c2eb",
+    "831": "85c2eb",
+    "832": "85c2eb",
+    "833": "85c2eb",
+    "835": "85c2eb",
+    "837": "85c2eb",
+    "845": "85c2eb",
+    "850": "85c2eb",
+    "851": "85c2eb",
+    "852": "85c2eb",
+    "856": "85c2eb",
+    "857": "85c2eb",
+    "858": "85c2eb",
+    "859": "85c2eb",
+    "862": "85c2eb",
+    "867": "85c2eb",
+    "869": "85c2eb",
+    "875": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_825",
+    "bus_PAZ_826",
+    "bus_PAZ_827",
+    "bus_PAZ_831",
+    "bus_PAZ_832",
+    "bus_PAZ_833",
+    "bus_PAZ_835",
+    "bus_PAZ_837",
+    "bus_PAZ_859",
+    "bus_VZO_845",
+    "bus_VZO_850",
+    "bus_VZO_851",
+    "bus_VZO_852",
+    "bus_VZO_856",
+    "bus_VZO_857",
+    "bus_VZO_858",
+    "bus_VZO_862",
+    "bus_VZO_867",
+    "bus_VZO_869",
+    "bus_VZO_875"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 29 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/29-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.475,
+    8.469,
+    47.606,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "501": "85c2eb",
+    "505": "85c2eb",
+    "510": "85c2eb",
+    "515": "85c2eb",
+    "521": "85c2eb",
+    "522": "85c2eb",
+    "525": "85c2eb",
+    "530": "85c2eb",
+    "531": "85c2eb",
+    "535": "85c2eb",
+    "540": "85c2eb",
+    "543": "85c2eb",
+    "545": "85c2eb",
+    "546": "85c2eb",
+    "675": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_501",
+    "bus_PAZ_505",
+    "bus_PAZ_510",
+    "bus_PAZ_515",
+    "bus_PAZ_521",
+    "bus_PAZ_522",
+    "bus_PAZ_525",
+    "bus_PAZ_530",
+    "bus_PAZ_531",
+    "bus_PAZ_535",
+    "bus_PAZ_540",
+    "bus_PAZ_543",
+    "bus_PAZ_545",
+    "bus_PAZ_546",
+    "bus_PAZ_675"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz brienz meiringen hasliberg 27 (14.12.2025)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-brienz-meiringen-hasliberg-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.619,
+    8.074,
+    46.756,
+    8.403
+   ],
+   "farben": {
+    "151": "51bbab"
+   },
+   "linien": [
+    "bus_PostAuto_AG_151"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz brienz meiringen hasliberg 27 (14.12.2025)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-brienz-meiringen-hasliberg-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.619,
+    8.074,
+    46.756,
+    8.403
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "128": "e54f53",
+    "161": "e54f53",
+    "162": "84003f"
+   },
+   "linien": [
+    "bus_PostAuto_AG_161",
+    "bus_PostAuto_AG_162",
+    "bus_STI_128"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz libero spiez und umgebung 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-libero-spiez-und-umgebung-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.531,
+    7.521,
+    46.746,
+    7.736
+   ],
+   "farben": {
+    "220": "ea5a5b",
+    "230": "eace0b"
+   },
+   "linien": [
+    "bus_AFA_230",
+    "bus_PostAuto_AG_220~46.58_7.72"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz libero spiez und umgebung 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-libero-spiez-und-umgebung-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.531,
+    7.521,
+    46.746,
+    7.736
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "1": "ee302f",
+    "210": "4bc0ad",
+    "250": "a5a322",
+    "55": "4fb848"
+   },
+   "linien": [
+    "bus_PostAuto_AG_210~46.64_7.67",
+    "bus_PostAuto_AG_250",
+    "bus_STI_1",
+    "bus_STI_55"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 27 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/27-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.476,
+    8.604,
+    47.669,
+    8.844
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "605": "85c2eb",
+    "612": "85c2eb",
+    "615": "85c2eb",
+    "621": "85c2eb",
+    "623": "85c2eb",
+    "671": "85c2eb",
+    "676": "85c2eb",
+    "677": "85c2eb",
+    "679": "85c2eb",
+    "823": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_605",
+    "bus_PAZ_612",
+    "bus_PAZ_615",
+    "bus_PAZ_621",
+    "bus_PAZ_623",
+    "bus_PAZ_671",
+    "bus_PAZ_676",
+    "bus_PAZ_677",
+    "bus_PAZ_679",
+    "bus_PostAuto_AG_823"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 23 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/23-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.298,
+    8.679,
+    47.496,
+    8.913
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "640": "85c2eb",
+    "655": "85c2eb",
+    "722": "85c2eb",
+    "725": "85c2eb",
+    "812": "85c2eb",
+    "818": "85c2eb",
+    "825": "85c2eb",
+    "826": "85c2eb",
+    "827": "85c2eb",
+    "830": "85c2eb",
+    "831": "85c2eb",
+    "832": "85c2eb",
+    "833": "85c2eb",
+    "835": "85c2eb",
+    "837": "85c2eb",
+    "846": "85c2eb",
+    "850": "85c2eb",
+    "851": "85c2eb",
+    "858": "85c2eb",
+    "859": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_825",
+    "bus_PAZ_826",
+    "bus_PAZ_827",
+    "bus_PAZ_830",
+    "bus_PAZ_831",
+    "bus_PAZ_832",
+    "bus_PAZ_833",
+    "bus_PAZ_835",
+    "bus_PAZ_837",
+    "bus_PAZ_859",
+    "bus_VBG_640",
+    "bus_VBG_655",
+    "bus_VBG_722",
+    "bus_VBG_725",
+    "bus_VZO_812",
+    "bus_VZO_818",
+    "bus_VZO_846",
+    "bus_VZO_850",
+    "bus_VZO_851",
+    "bus_VZO_858"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 01 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/01-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.29,
+    8.291,
+    47.476,
+    8.543
+   ],
+   "farben": {
+    "14": "00aeef",
+    "20": "a2276f",
+    "302": "00ab4e",
+    "309": "00aeef",
+    "314": "f37b72",
+    "317": "49479d",
+    "80": "ced6ba",
+    "89": "d0c4b6"
+   },
+   "linien": [
+    "bus_VBZ_302",
+    "bus_VBZ_309",
+    "bus_VBZ_314",
+    "bus_VBZ_317",
+    "bus_VBZ_80",
+    "bus_VBZ_89",
+    "tram_AVA_20",
+    "tram_VBZ_14"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 01 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/01-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.29,
+    8.291,
+    47.476,
+    8.543
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "1": "ed1d24",
+    "10": "6c2888",
+    "11": "abc02c",
+    "13": "f58345",
+    "17": "a2276f",
+    "2": "0097d8",
+    "200": "75bee9",
+    "201": "75bee9",
+    "210": "75bee9",
+    "215": "75bee9",
+    "220": "75bee9",
+    "221": "75bee9",
+    "227": "75bee9",
+    "235": "75bee9",
+    "236": "75bee9",
+    "245": "75bee9",
+    "301": "a6ce39",
+    "305": "956338",
+    "306": "ffd400",
+    "307": "d99e4f",
+    "31": "959ecd",
+    "325": "ee3d96",
+    "350": "75bee9",
+    "4": "00aa51",
+    "430": "75bee9",
+    "444": "75bee9",
+    "445": "75bee9",
+    "45": "75bee9",
+    "453": "75bee9",
+    "454": "75bee9",
+    "455": "75bee9",
+    "456": "75bee9",
+    "46": "c1dfa8",
+    "485": "75bee9",
+    "491": "75bee9",
+    "492": "75bee9",
+    "78": "75bee9",
+    "83": "75bee9"
+   },
+   "linien": [
+    "bus_AVA_444",
+    "bus_AVA_445",
+    "bus_PAZ_200",
+    "bus_PAZ_201",
+    "bus_PAZ_210",
+    "bus_PAZ_215",
+    "bus_PAZ_220",
+    "bus_PAZ_221",
+    "bus_PAZ_227",
+    "bus_PAZ_235",
+    "bus_PAZ_236",
+    "bus_PAZ_245",
+    "bus_PostAuto_AG_350",
+    "bus_RVBW_1",
+    "bus_RVBW_10",
+    "bus_RVBW_11",
+    "bus_RVBW_13",
+    "bus_RVBW_4",
+    "bus_VBG_430",
+    "bus_VBG_453",
+    "bus_VBG_454",
+    "bus_VBG_455",
+    "bus_VBG_456",
+    "bus_VBG_485",
+    "bus_VBG_491",
+    "bus_VBG_492",
+    "bus_VBZ_301",
+    "bus_VBZ_305",
+    "bus_VBZ_306",
+    "bus_VBZ_307",
+    "bus_VBZ_31",
+    "bus_VBZ_325",
+    "bus_VBZ_45",
+    "bus_VBZ_46",
+    "bus_VBZ_78",
+    "bus_VBZ_83",
+    "tram_VBZ_17",
+    "tram_VBZ_2"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 26 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/26-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.476,
+    8.618,
+    47.703,
+    8.833
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "605": "85c2eb",
+    "612": "85c2eb",
+    "620": "85c2eb",
+    "621": "85c2eb",
+    "623": "85c2eb",
+    "630": "85c2eb",
+    "632": "85c2eb",
+    "634": "85c2eb",
+    "847": "85c2eb",
+    "848": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_605",
+    "bus_PAZ_612",
+    "bus_PAZ_620",
+    "bus_PAZ_621",
+    "bus_PAZ_623",
+    "bus_PAZ_630",
+    "bus_PAZ_632",
+    "bus_PAZ_634",
+    "bus_PostAuto_AG_847",
+    "bus_PostAuto_AG_848"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz libero frienisberg 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/bern/liniennetz-libero-frienisberg-27.pdf?vs=6",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.927,
+    7.249,
+    47.147,
+    7.477
+   ],
+   "farben": {
+    "105": "a5a322",
+    "36": "4bc0ad"
+   },
+   "linien": [
+    "bus_PostAuto_AG_105",
+    "bus_RBS_36"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz libero frienisberg 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/bern/liniennetz-libero-frienisberg-27.pdf?vs=6",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.927,
+    7.249,
+    47.147,
+    7.477
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "100": "800041",
+    "101": "4a1404",
+    "102": "5e5913",
+    "103": "f99d28",
+    "104": "800041",
+    "106": "da471f",
+    "107": "9ab3bf",
+    "11": "00c0f3",
+    "20": "f7941d",
+    "21": "eace0b",
+    "27": "5e5913",
+    "34": "4a1404",
+    "361": "f99d28",
+    "362": "4bc0ad",
+    "363": "0f6e89",
+    "365": "5e5913",
+    "367": "5e5913",
+    "368": "da471f",
+    "369": "f99d28",
+    "41": "0f6e89",
+    "74": "800041",
+    "8": "f172ac",
+    "86": "ea5a5b",
+    "882": "da471f",
+    "885": "f99d28",
+    "886": "a5a322",
+    "898": "4a1404"
+   },
+   "linien": [
+    "bus_ASM_Auto_74",
+    "bus_Bernmobil_11",
+    "bus_Bernmobil_20",
+    "bus_Bernmobil_21",
+    "bus_Bernmobil_27",
+    "bus_PostAuto_AG_100~46.98_7.33",
+    "bus_PostAuto_AG_101~46.96_7.40",
+    "bus_PostAuto_AG_102~46.98_7.39",
+    "bus_PostAuto_AG_103~46.96_7.43",
+    "bus_PostAuto_AG_104",
+    "bus_PostAuto_AG_106",
+    "bus_PostAuto_AG_107",
+    "bus_PostAuto_AG_361~47.06_7.29",
+    "bus_PostAuto_AG_365~47.04_7.30",
+    "bus_PostAuto_AG_369",
+    "bus_PostAuto_AG_86~47.08_7.25",
+    "bus_PostAuto_AG_882",
+    "bus_PostAuto_AG_885",
+    "bus_PostAuto_AG_886",
+    "bus_RBS_34",
+    "bus_RBS_362",
+    "bus_RBS_363",
+    "bus_RBS_367",
+    "bus_RBS_368",
+    "bus_RBS_41",
+    "bus_RBS_898",
+    "tram_Bernmobil_8"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz libero interlaken und umgebung 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-libero-interlaken-und-umgebung-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.946,
+    7.362,
+    47.205,
+    7.56
+   ],
+   "farben": {
+    "103": "800041",
+    "105": "5e5913",
+    "21": "00aeef"
+   },
+   "linien": [
+    "bus_Bernmobil_21",
+    "bus_PostAuto_AG_103~46.96_7.43",
+    "bus_PostAuto_AG_105"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz libero interlaken und umgebung 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-libero-interlaken-und-umgebung-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.946,
+    7.362,
+    47.205,
+    7.56
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "1": "ee302f",
+    "101": "ea5a5b",
+    "102": "4bc0ad",
+    "104": "5ba3bc",
+    "106": "f99d28",
+    "107": "4bc0ad"
+   },
+   "linien": [
+    "bus_BSGU_1",
+    "bus_PostAuto_AG_101~46.96_7.40",
+    "bus_PostAuto_AG_102~46.98_7.39",
+    "bus_PostAuto_AG_104",
+    "bus_PostAuto_AG_106",
+    "bus_PostAuto_AG_107"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 28 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/28-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.414,
+    8.57,
+    47.632,
+    8.812
+   ],
+   "farben": {
+    "1": "afca00",
+    "2": "e3000b",
+    "3": "05a535",
+    "5": "0068b4",
+    "7": "e82d89"
+   },
+   "linien": [
+    "bus_SBW_1",
+    "bus_SBW_2",
+    "bus_SBW_3",
+    "bus_SBW_5",
+    "bus_SBW_7"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 28 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/28-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.414,
+    8.57,
+    47.632,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "10": "103d8f",
+    "12": "8c501b",
+    "4": "fbb900",
+    "529": "85c2eb",
+    "605": "85c2eb",
+    "612": "85c2eb",
+    "623": "85c2eb",
+    "670": "85c2eb",
+    "671": "85c2eb",
+    "674": "85c2eb",
+    "675": "85c2eb",
+    "676": "85c2eb",
+    "677": "85c2eb",
+    "679": "85c2eb",
+    "680": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_529",
+    "bus_PAZ_605",
+    "bus_PAZ_612",
+    "bus_PAZ_623",
+    "bus_PAZ_670",
+    "bus_PAZ_671",
+    "bus_PAZ_675",
+    "bus_PAZ_676",
+    "bus_PAZ_677",
+    "bus_PAZ_679",
+    "bus_PAZ_680",
+    "bus_SBW_10",
+    "bus_SBW_4",
+    "bus_SBW_674",
+    "tram_VBZ_12"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 60 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/60-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.276,
+    8.592,
+    47.496,
+    8.843
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "701": "009ee3",
+    "704": "a21a64",
+    "705": "009d3a",
+    "706": "e82d89",
+    "720": "85c2eb",
+    "721": "85c2eb",
+    "722": "85c2eb",
+    "725": "85c2eb",
+    "726": "85c2eb",
+    "727": "85c2eb",
+    "743": "e3000b",
+    "812": "85c2eb",
+    "816": "85c2eb",
+    "817": "85c2eb",
+    "818": "85c2eb",
+    "825": "85c2eb",
+    "826": "85c2eb",
+    "827": "85c2eb",
+    "830": "85c2eb",
+    "831": "85c2eb",
+    "832": "85c2eb",
+    "842": "85c2eb",
+    "845": "85c2eb",
+    "846": "85c2eb",
+    "862": "85c2eb",
+    "867": "85c2eb",
+    "910": "4a3a90",
+    "973": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_825",
+    "bus_PAZ_826",
+    "bus_PAZ_827",
+    "bus_PAZ_830",
+    "bus_PAZ_831",
+    "bus_PAZ_832",
+    "bus_VBG_720",
+    "bus_VBG_721",
+    "bus_VBG_722",
+    "bus_VBG_725",
+    "bus_VBG_726",
+    "bus_VBG_727",
+    "bus_VBZ_701",
+    "bus_VBZ_704",
+    "bus_VBZ_705",
+    "bus_VBZ_706",
+    "bus_VBZ_743",
+    "bus_VBZ_910",
+    "bus_VZO_812",
+    "bus_VZO_816",
+    "bus_VZO_817",
+    "bus_VZO_818",
+    "bus_VZO_842",
+    "bus_VZO_845",
+    "bus_VZO_846",
+    "bus_VZO_862",
+    "bus_VZO_867",
+    "bus_VZO_973"
+   ]
+  },
+  {
+   "name": "BLS – Oberaargau/Emmental (13.12.2026)",
+   "url": "https://www.bls.ch/-/media/bls/pdf/fahrplaene/bus/netzplaene/netzplan-bus-oberaargau.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.825,
+    7.659,
+    47.104,
+    7.86
+   ],
+   "farben": {
+    "271": "007191",
+    "281": "bab219",
+    "284": "ec4a4f",
+    "285": "84004b",
+    "286": "a1bac8",
+    "471": "500209",
+    "481": "48c0b1",
+    "482": "007191",
+    "483": "ec4a4f",
+    "491": "bab219",
+    "493": "84004b"
+   },
+   "linien": [
+    "bus_BLAG_271",
+    "bus_BLAG_281",
+    "bus_BLAG_284",
+    "bus_BLAG_285",
+    "bus_BLAG_286",
+    "bus_BLAG_471",
+    "bus_BLAG_481",
+    "bus_BLAG_482",
+    "bus_BLAG_483",
+    "bus_BLAG_491",
+    "bus_BLAG_493"
+   ]
+  },
+  {
+   "name": "BLS – Oberaargau/Emmental (13.12.2026)",
+   "url": "https://www.bls.ch/-/media/bls/pdf/fahrplaene/bus/netzplaene/netzplan-bus-oberaargau.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.825,
+    7.659,
+    47.104,
+    7.86
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "252": "ec4a4f",
+    "472": "7c51a1"
+   },
+   "linien": [
+    "bus_PostAuto_AG_252",
+    "bus_PostAuto_AG_472"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 02 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/02-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.317,
+    8.495,
+    47.496,
+    8.812
+   ],
+   "farben": {
+    "12": "8ad0e4",
+    "31": "a3a7d3",
+    "701": "009ee3",
+    "702": "afca00",
+    "703": "ffd400",
+    "704": "a21a64",
+    "705": "009d3a",
+    "706": "e82d89",
+    "743": "e3000b",
+    "910": "4a3a90"
+   },
+   "linien": [
+    "bus_VBZ_31",
+    "bus_VBZ_701",
+    "bus_VBZ_702",
+    "bus_VBZ_703",
+    "bus_VBZ_704",
+    "bus_VBZ_705",
+    "bus_VBZ_706",
+    "bus_VBZ_743",
+    "bus_VBZ_910",
+    "tram_VBZ_12"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 02 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/02-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.317,
+    8.495,
+    47.496,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "2": "e3000b",
+    "3": "009d3a",
+    "4": "4a3a90",
+    "62": "d9cec1",
+    "650": "85c2eb",
+    "655": "85c2eb",
+    "720": "85c2eb",
+    "721": "85c2eb",
+    "722": "85c2eb",
+    "725": "85c2eb",
+    "726": "85c2eb",
+    "727": "85c2eb",
+    "745": "85c2eb",
+    "748": "85c2eb",
+    "749": "85c2eb",
+    "751": "4a3a90",
+    "752": "85c2eb",
+    "754": "85c2eb",
+    "759": "85c2eb",
+    "760": "85c2eb",
+    "761": "85c2eb",
+    "765": "85c2eb",
+    "77": "85c2eb",
+    "787": "85c2eb",
+    "796": "85c2eb",
+    "8": "afca00",
+    "816": "85c2eb",
+    "91": "85c2eb",
+    "912": "85c2eb",
+    "916": "85c2eb",
+    "919": "85c2eb",
+    "99": "85c2eb"
+   },
+   "linien": [
+    "bus_VBG_650",
+    "bus_VBG_655",
+    "bus_VBG_720",
+    "bus_VBG_721",
+    "bus_VBG_722",
+    "bus_VBG_725",
+    "bus_VBG_726",
+    "bus_VBG_727",
+    "bus_VBG_748",
+    "bus_VBG_749",
+    "bus_VBG_752",
+    "bus_VBG_754",
+    "bus_VBG_759",
+    "bus_VBG_760",
+    "bus_VBG_761",
+    "bus_VBG_765",
+    "bus_VBG_787",
+    "bus_VBG_796",
+    "bus_VBZ_62",
+    "bus_VBZ_745",
+    "bus_VBZ_751",
+    "bus_VBZ_77",
+    "bus_VBZ_91",
+    "bus_VBZ_912",
+    "bus_VBZ_916",
+    "bus_VBZ_919",
+    "bus_VBZ_99",
+    "bus_VZO_816",
+    "tram_VBZ_2",
+    "tram_VBZ_3",
+    "tram_VBZ_4",
+    "tram_VBZ_8"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz baden sued 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-baden-sued-2026-27.pdf?vs=4",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.313,
+    8.193,
+    47.533,
+    8.455
+   ],
+   "farben": {
+    "1": "ed1c24",
+    "2": "0097d8",
+    "3": "ffd12a",
+    "320": "fdb913",
+    "321": "fdb913",
+    "322": "fdb913",
+    "331": "fdb913",
+    "332": "fdb913",
+    "334": "fdb913",
+    "335": "fdb913",
+    "336": "fdb913",
+    "339": "fdb913",
+    "362": "fdb913",
+    "363": "fdb913",
+    "4": "0dab51",
+    "444": "ed1c24",
+    "445": "ed1c24",
+    "5": "df3688",
+    "7": "26479e",
+    "9": "ea9f66"
+   },
+   "linien": [
+    "bus_AVA_444",
+    "bus_AVA_445",
+    "bus_PostAuto_AG_320",
+    "bus_PostAuto_AG_321~47.43_8.31",
+    "bus_PostAuto_AG_322",
+    "bus_PostAuto_AG_331~47.41_8.32",
+    "bus_PostAuto_AG_332",
+    "bus_PostAuto_AG_334",
+    "bus_PostAuto_AG_335",
+    "bus_PostAuto_AG_336",
+    "bus_PostAuto_AG_339",
+    "bus_PostAuto_AG_362~47.46_8.25",
+    "bus_PostAuto_AG_363~47.45_8.24",
+    "bus_RVBW_1",
+    "bus_RVBW_2",
+    "bus_RVBW_3",
+    "bus_RVBW_4",
+    "bus_RVBW_5",
+    "bus_RVBW_7",
+    "bus_RVBW_9"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz baden sued 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-baden-sued-2026-27.pdf?vs=4",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.313,
+    8.193,
+    47.533,
+    8.455
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "12": "79cbbf",
+    "231": "fdb913",
+    "338": "fdb913",
+    "350": "fdb913",
+    "352": "fdb913",
+    "353": "fdb913",
+    "354": "fdb913",
+    "382": "ed1c24",
+    "393": "00aeef"
+   },
+   "linien": [
+    "bus_PostAuto_AG_231",
+    "bus_PostAuto_AG_338",
+    "bus_PostAuto_AG_350",
+    "bus_PostAuto_AG_352~47.50_8.32",
+    "bus_PostAuto_AG_353",
+    "bus_PostAuto_AG_354",
+    "bus_RBL_382",
+    "bus_RBL_393",
+    "bus_RVBW_12"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz libero biel und umgebung 27",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/bern/liniennetz-libero-biel-und-umgebung-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.938,
+    7.208,
+    47.173,
+    7.454
+   ],
+   "farben": {
+    "1": "ee3532",
+    "2": "204889",
+    "3": "ee579f",
+    "5": "0a6737",
+    "6": "9bcb54",
+    "74": "810443",
+    "8": "7c52a1",
+    "9": "00a8cf"
+   },
+   "linien": [
+    "bus_ASM_Auto_74",
+    "bus_Verkehrsbetriebe_Biel_1",
+    "bus_Verkehrsbetriebe_Biel_2",
+    "bus_Verkehrsbetriebe_Biel_3",
+    "bus_Verkehrsbetriebe_Biel_5",
+    "bus_Verkehrsbetriebe_Biel_6",
+    "bus_Verkehrsbetriebe_Biel_8",
+    "bus_Verkehrsbetriebe_Biel_9"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz libero biel und umgebung 27",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/bern/liniennetz-libero-biel-und-umgebung-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.938,
+    7.208,
+    47.173,
+    7.454
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "100": "810443",
+    "105": "a6a324",
+    "11": "a63136",
+    "12": "4cc0ad",
+    "361": "f89d28",
+    "362": "4cc0ad",
+    "363": "126e89",
+    "365": "5e5a16",
+    "367": "5e5a16",
+    "368": "d94922",
+    "369": "9cb5c0",
+    "4": "f48333",
+    "70": "126e89",
+    "71": "810443",
+    "72": "5e5a16",
+    "73": "f89d28",
+    "86": "810443",
+    "87": "4b1706"
+   },
+   "linien": [
+    "bus_ASM_Auto_72",
+    "bus_ASM_Auto_73",
+    "bus_Bernmobil_12",
+    "bus_PostAuto_AG_100~46.98_7.33",
+    "bus_PostAuto_AG_105",
+    "bus_PostAuto_AG_361~47.06_7.29",
+    "bus_PostAuto_AG_365~47.04_7.30",
+    "bus_PostAuto_AG_369",
+    "bus_PostAuto_AG_86~47.08_7.25",
+    "bus_PostAuto_AG_87~47.11_7.25",
+    "bus_RBS_362",
+    "bus_RBS_363",
+    "bus_RBS_367",
+    "bus_RBS_368",
+    "bus_Verkehrsbetriebe_Biel_11",
+    "bus_Verkehrsbetriebe_Biel_4",
+    "bus_Verkehrsbetriebe_Biel_70",
+    "bus_Verkehrsbetriebe_Biel_71"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 64 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/64-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.216,
+    8.748,
+    47.496,
+    8.969
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "622": "85c2eb",
+    "630": "85c2eb",
+    "631": "85c2eb",
+    "854": "85c2eb",
+    "857": "85c2eb",
+    "869": "85c2eb",
+    "870": "85c2eb",
+    "875": "85c2eb",
+    "878": "85c2eb",
+    "880": "85c2eb",
+    "882": "85c2eb",
+    "883": "85c2eb",
+    "885": "85c2eb",
+    "893": "85c2eb",
+    "991": "85c2eb",
+    "992": "85c2eb",
+    "993": "85c2eb",
+    "994": "85c2eb",
+    "995": "85c2eb"
+   },
+   "linien": [
+    "bus_BRER_622",
+    "bus_BRER_631",
+    "bus_BRER_995",
+    "bus_PostAuto_AG_630",
+    "bus_VZO_854",
+    "bus_VZO_857",
+    "bus_VZO_869",
+    "bus_VZO_870",
+    "bus_VZO_875",
+    "bus_VZO_878",
+    "bus_VZO_880",
+    "bus_VZO_882",
+    "bus_VZO_883",
+    "bus_VZO_885",
+    "bus_VZO_893",
+    "bus_VZO_991",
+    "bus_VZO_992",
+    "bus_VZO_993",
+    "bus_VZO_994"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 31 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/31-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.404,
+    8.439,
+    47.57,
+    8.812
+   ],
+   "farben": {
+    "10": "e82d89",
+    "12": "8ad0e4"
+   },
+   "linien": [
+    "tram_VBZ_10",
+    "tram_VBZ_12"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 31 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/31-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.404,
+    8.439,
+    47.57,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "430": "85c2eb",
+    "453": "85c2eb",
+    "454": "85c2eb",
+    "456": "85c2eb",
+    "485": "85c2eb",
+    "501": "85c2eb",
+    "504": "85c2eb",
+    "505": "85c2eb",
+    "510": "85c2eb",
+    "520": "85c2eb",
+    "521": "85c2eb",
+    "522": "85c2eb",
+    "524": "85c2eb",
+    "525": "85c2eb",
+    "529": "85c2eb",
+    "530": "85c2eb",
+    "531": "85c2eb",
+    "535": "85c2eb",
+    "540": "85c2eb",
+    "731": "85c2eb",
+    "732": "85c2eb",
+    "733": "85c2eb",
+    "734": "85c2eb",
+    "735": "85c2eb",
+    "736": "85c2eb",
+    "759": "85c2eb",
+    "765": "85c2eb",
+    "768": "85c2eb",
+    "797": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_501",
+    "bus_PAZ_504",
+    "bus_PAZ_505",
+    "bus_PAZ_510",
+    "bus_PAZ_520",
+    "bus_PAZ_521",
+    "bus_PAZ_522",
+    "bus_PAZ_524",
+    "bus_PAZ_525",
+    "bus_PAZ_529",
+    "bus_PAZ_530",
+    "bus_PAZ_531",
+    "bus_PAZ_535",
+    "bus_PAZ_540",
+    "bus_VBG_430",
+    "bus_VBG_453",
+    "bus_VBG_454",
+    "bus_VBG_456",
+    "bus_VBG_485",
+    "bus_VBG_731",
+    "bus_VBG_732",
+    "bus_VBG_733",
+    "bus_VBG_734",
+    "bus_VBG_735",
+    "bus_VBG_736",
+    "bus_VBG_759",
+    "bus_VBG_765",
+    "bus_VBG_768",
+    "bus_VBG_797"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan le locle 2026 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-le-locle-2026-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.842,
+    6.55,
+    47.078,
+    6.828
+   ],
+   "farben": {
+    "380": "ffd500",
+    "381": "ffd500"
+   },
+   "linien": [
+    "bus_PostAuto_AG_380",
+    "bus_PostAuto_AG_381~47.01_6.68"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan le locle 2026 27 (13 décembre 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-le-locle-2026-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.842,
+    6.55,
+    47.078,
+    6.828
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "382": "ffd500",
+    "383": "ffd500",
+    "385": "ffd500",
+    "625": "ffd500"
+   },
+   "linien": [
+    "bus_PostAuto_AG_382~46.95_6.55",
+    "bus_PostAuto_AG_383",
+    "bus_PostAuto_AG_385~47.07_6.70",
+    "bus_PostAuto_AG_625"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 61 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/61-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.247,
+    8.74,
+    47.496,
+    9.014
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "809": "85c2eb",
+    "835": "85c2eb",
+    "837": "85c2eb",
+    "850": "85c2eb",
+    "851": "85c2eb",
+    "852": "85c2eb",
+    "854": "85c2eb",
+    "856": "85c2eb",
+    "857": "85c2eb",
+    "858": "85c2eb",
+    "859": "85c2eb",
+    "862": "85c2eb",
+    "867": "85c2eb",
+    "869": "85c2eb",
+    "870": "85c2eb",
+    "875": "85c2eb",
+    "878": "85c2eb",
+    "880": "85c2eb",
+    "882": "85c2eb",
+    "883": "85c2eb",
+    "893": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_809",
+    "bus_PAZ_835",
+    "bus_PAZ_837",
+    "bus_PAZ_859",
+    "bus_VZO_850",
+    "bus_VZO_851",
+    "bus_VZO_852",
+    "bus_VZO_854",
+    "bus_VZO_856",
+    "bus_VZO_857",
+    "bus_VZO_858",
+    "bus_VZO_862",
+    "bus_VZO_867",
+    "bus_VZO_869",
+    "bus_VZO_870",
+    "bus_VZO_875",
+    "bus_VZO_878",
+    "bus_VZO_880",
+    "bus_VZO_882",
+    "bus_VZO_883",
+    "bus_VZO_893"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 30 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/30-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.421,
+    8.386,
+    47.589,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "455": "85c2eb",
+    "456": "85c2eb",
+    "485": "85c2eb",
+    "501": "85c2eb",
+    "504": "85c2eb",
+    "505": "85c2eb",
+    "510": "85c2eb",
+    "515": "85c2eb",
+    "525": "85c2eb",
+    "535": "85c2eb",
+    "540": "85c2eb",
+    "543": "85c2eb",
+    "555": "85c2eb",
+    "593": "85c2eb",
+    "797": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_501",
+    "bus_PAZ_504",
+    "bus_PAZ_505",
+    "bus_PAZ_510",
+    "bus_PAZ_515",
+    "bus_PAZ_525",
+    "bus_PAZ_535",
+    "bus_PAZ_540",
+    "bus_PAZ_543",
+    "bus_PAZ_555",
+    "bus_VBG_455",
+    "bus_VBG_456",
+    "bus_VBG_485",
+    "bus_VBG_593",
+    "bus_VBG_797"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 03 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/03-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.267,
+    8.495,
+    47.496,
+    8.812
+   ],
+   "farben": {
+    "2": "e3000b",
+    "31": "a3a7d3",
+    "4": "4a3a90",
+    "701": "009ee3",
+    "702": "afca00",
+    "703": "ffd400",
+    "704": "a21a64",
+    "705": "009d3a",
+    "706": "e82d89",
+    "743": "e3000b",
+    "910": "4a3a90"
+   },
+   "linien": [
+    "bus_VBZ_31",
+    "bus_VBZ_701",
+    "bus_VBZ_702",
+    "bus_VBZ_703",
+    "bus_VBZ_704",
+    "bus_VBZ_705",
+    "bus_VBZ_706",
+    "bus_VBZ_743",
+    "bus_VBZ_910",
+    "tram_VBZ_2",
+    "tram_VBZ_4"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 03 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/03-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.267,
+    8.495,
+    47.496,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "12": "8ad0e4",
+    "156": "85c2eb",
+    "3": "009d3a",
+    "5": "945a25",
+    "720": "85c2eb",
+    "721": "85c2eb",
+    "722": "85c2eb",
+    "727": "85c2eb",
+    "745": "85c2eb",
+    "748": "85c2eb",
+    "751": "4a3a90",
+    "752": "85c2eb",
+    "754": "85c2eb",
+    "759": "85c2eb",
+    "760": "85c2eb",
+    "77": "85c2eb",
+    "8": "afca00",
+    "91": "85c2eb",
+    "912": "85c2eb",
+    "916": "85c2eb",
+    "918": "85c2eb",
+    "919": "85c2eb",
+    "962": "85c2eb",
+    "972": "85c2eb",
+    "973": "85c2eb",
+    "99": "85c2eb"
+   },
+   "linien": [
+    "bus_SZU_Auto_156",
+    "bus_VBG_720",
+    "bus_VBG_721",
+    "bus_VBG_722",
+    "bus_VBG_727",
+    "bus_VBG_748",
+    "bus_VBG_752",
+    "bus_VBG_754",
+    "bus_VBG_759",
+    "bus_VBG_760",
+    "bus_VBZ_745",
+    "bus_VBZ_751",
+    "bus_VBZ_77",
+    "bus_VBZ_91",
+    "bus_VBZ_912",
+    "bus_VBZ_916",
+    "bus_VBZ_918",
+    "bus_VBZ_919",
+    "bus_VBZ_99",
+    "bus_VZO_962",
+    "bus_VZO_972",
+    "bus_VZO_973",
+    "tram_VBZ_12",
+    "tram_VBZ_3",
+    "tram_VBZ_5",
+    "tram_VBZ_8"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz baden nord 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-baden-nord-2026-27.pdf?vs=4",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.405,
+    8.147,
+    47.614,
+    8.504
+   ],
+   "farben": {
+    "1": "ed1c24",
+    "352": "fdb913",
+    "353": "fdb913",
+    "354": "fdb913",
+    "355": "fdb913",
+    "357": "fdb913",
+    "358": "fdb913",
+    "360": "fdb913",
+    "5": "df3688",
+    "7": "26479e",
+    "9": "ea9f66"
+   },
+   "linien": [
+    "bus_PostAuto_AG_352~47.50_8.32",
+    "bus_PostAuto_AG_353",
+    "bus_PostAuto_AG_354",
+    "bus_PostAuto_AG_355",
+    "bus_PostAuto_AG_357",
+    "bus_PostAuto_AG_358",
+    "bus_PostAuto_AG_360~47.54_8.26",
+    "bus_RVBW_1",
+    "bus_RVBW_5",
+    "bus_RVBW_7",
+    "bus_RVBW_9"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz baden nord 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-baden-nord-2026-27.pdf?vs=4",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.405,
+    8.147,
+    47.614,
+    8.504
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "147": "fdb913",
+    "148": "fdb913",
+    "149": "fdb913",
+    "150": "fdb913",
+    "2": "0097d8",
+    "3": "ffd12a",
+    "320": "fdb913",
+    "321": "fdb913",
+    "322": "fdb913",
+    "332": "fdb913",
+    "334": "fdb913",
+    "362": "fdb913",
+    "376": "fdb913",
+    "4": "0dab51",
+    "510": "fdb913",
+    "515": "fdb913"
+   },
+   "linien": [
+    "bus_PAZ_510",
+    "bus_PAZ_515",
+    "bus_PostAuto_AG_147",
+    "bus_PostAuto_AG_148",
+    "bus_PostAuto_AG_149",
+    "bus_PostAuto_AG_150",
+    "bus_PostAuto_AG_320",
+    "bus_PostAuto_AG_321~47.43_8.31",
+    "bus_PostAuto_AG_322",
+    "bus_PostAuto_AG_332",
+    "bus_PostAuto_AG_334",
+    "bus_PostAuto_AG_362~47.46_8.25",
+    "bus_PostAuto_AG_376",
+    "bus_RVBW_2",
+    "bus_RVBW_3",
+    "bus_RVBW_4"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 62 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/62-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.217,
+    8.523,
+    47.496,
+    8.812
+   ],
+   "farben": {
+    "701": "009ee3",
+    "910": "4a3a90"
+   },
+   "linien": [
+    "bus_VBZ_701",
+    "bus_VBZ_910"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 62 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/62-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.217,
+    8.523,
+    47.496,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "121": "85c2eb",
+    "132": "85c2eb",
+    "134": "85c2eb",
+    "150": "85c2eb",
+    "31": "a3a7d3",
+    "702": "afca00",
+    "703": "ffd400",
+    "704": "a21a64",
+    "705": "009d3a",
+    "706": "e82d89",
+    "743": "e3000b",
+    "816": "85c2eb",
+    "817": "85c2eb",
+    "827": "85c2eb",
+    "842": "85c2eb",
+    "91": "85c2eb",
+    "912": "85c2eb",
+    "916": "85c2eb",
+    "918": "85c2eb",
+    "919": "85c2eb",
+    "921": "85c2eb",
+    "922": "85c2eb",
+    "925": "85c2eb",
+    "950": "85c2eb",
+    "962": "85c2eb",
+    "972": "85c2eb",
+    "973": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_827",
+    "bus_SZU_Auto_121",
+    "bus_SZU_Auto_132",
+    "bus_SZU_Auto_134",
+    "bus_SZU_Auto_150",
+    "bus_VBZ_31",
+    "bus_VBZ_702",
+    "bus_VBZ_703",
+    "bus_VBZ_704",
+    "bus_VBZ_705",
+    "bus_VBZ_706",
+    "bus_VBZ_743",
+    "bus_VBZ_91",
+    "bus_VBZ_912",
+    "bus_VBZ_916",
+    "bus_VBZ_918",
+    "bus_VBZ_919",
+    "bus_VZO_816",
+    "bus_VZO_817",
+    "bus_VZO_842",
+    "bus_VZO_921",
+    "bus_VZO_922",
+    "bus_VZO_925",
+    "bus_VZO_950",
+    "bus_VZO_962",
+    "bus_VZO_972",
+    "bus_VZO_973"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 63 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/63-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.216,
+    8.673,
+    47.496,
+    8.962
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "842": "85c2eb",
+    "845": "85c2eb",
+    "846": "85c2eb",
+    "850": "85c2eb",
+    "851": "85c2eb",
+    "852": "85c2eb",
+    "856": "85c2eb",
+    "857": "85c2eb",
+    "859": "85c2eb",
+    "862": "85c2eb",
+    "867": "85c2eb",
+    "869": "85c2eb",
+    "880": "85c2eb",
+    "883": "85c2eb",
+    "885": "85c2eb",
+    "940": "85c2eb",
+    "950": "85c2eb",
+    "952": "85c2eb",
+    "955": "85c2eb",
+    "970": "85c2eb",
+    "993": "85c2eb",
+    "994": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_859",
+    "bus_VZO_842",
+    "bus_VZO_845",
+    "bus_VZO_846",
+    "bus_VZO_850",
+    "bus_VZO_851",
+    "bus_VZO_852",
+    "bus_VZO_856",
+    "bus_VZO_857",
+    "bus_VZO_862",
+    "bus_VZO_867",
+    "bus_VZO_869",
+    "bus_VZO_880",
+    "bus_VZO_883",
+    "bus_VZO_885",
+    "bus_VZO_940",
+    "bus_VZO_950",
+    "bus_VZO_952",
+    "bus_VZO_955",
+    "bus_VZO_970",
+    "bus_VZO_993",
+    "bus_VZO_994"
+   ]
+  },
+  {
+   "name": "ZVB – Freiamt/Seetal (14.12.2025)",
+   "url": "https://www.zvb.ch/fileadmin/Files/Fahrplan/Seetal/2026/Liniennetzplan.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.076,
+    8.042,
+    47.258,
+    8.5
+   ],
+   "farben": {
+    "109": "009f7a",
+    "52": "0072bc"
+   },
+   "linien": [
+    "bus_AAGR_52",
+    "bus_BSF_109"
+   ]
+  },
+  {
+   "name": "ZVB – Freiamt/Seetal (14.12.2025)",
+   "url": "https://www.zvb.ch/fileadmin/Files/Fahrplan/Seetal/2026/Liniennetzplan.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.076,
+    8.042,
+    47.258,
+    8.5
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "101": "a4cf57",
+    "105": "83428f",
+    "106": "ee4d9b",
+    "107": "24408f",
+    "110": "0072bc",
+    "111": "0072bc",
+    "22": "0072bc",
+    "23": "0072bc",
+    "347": "008ac9",
+    "348": "9c0f12",
+    "398": "0072bc",
+    "399": "0072bc",
+    "50": "0072bc",
+    "51": "0072bc",
+    "525": "0072bc",
+    "526": "0072bc",
+    "62": "0072bc",
+    "641": "0072bc",
+    "648": "0072bc",
+    "65": "0072bc",
+    "651": "0072bc",
+    "652": "0072bc",
+    "653": "0072bc",
+    "66": "0072bc",
+    "73": "0072bc",
+    "81": "0072bc",
+    "84": "0072bc",
+    "85": "0072bc",
+    "87": "0072bc",
+    "88": "0072bc",
+    "89": "0072bc"
+   },
+   "linien": [
+    "bus_AAGR_50",
+    "bus_AAGR_51",
+    "bus_ARAG_111",
+    "bus_ARAG_62",
+    "bus_ARAG_65",
+    "bus_ARAG_66",
+    "bus_BSF_101",
+    "bus_BSF_105",
+    "bus_BSF_106",
+    "bus_BSF_107",
+    "bus_BSF_347",
+    "bus_BSF_348",
+    "bus_PostAuto_AG_110~47.14_8.36",
+    "bus_PostAuto_AG_398",
+    "bus_PostAuto_AG_399",
+    "bus_PostAuto_AG_73",
+    "bus_PostAuto_AG_81~47.19_8.14",
+    "bus_PostAuto_AG_84",
+    "bus_PostAuto_AG_85",
+    "bus_PostAuto_AG_87",
+    "bus_PostAuto_AG_88",
+    "bus_PostAuto_AG_89~47.15_8.18",
+    "bus_VBL_22",
+    "bus_VBL_23",
+    "bus_ZVB_525",
+    "bus_ZVB_526",
+    "bus_ZVB_641",
+    "bus_ZVB_648",
+    "bus_ZVB_651",
+    "bus_ZVB_652",
+    "bus_ZVB_653"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 42 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/42-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.189,
+    8.54,
+    47.496,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "121": "85c2eb",
+    "122": "85c2eb",
+    "123": "85c2eb",
+    "125": "85c2eb",
+    "126": "85c2eb",
+    "127": "85c2eb",
+    "128": "85c2eb",
+    "131": "85c2eb",
+    "132": "85c2eb",
+    "133": "85c2eb",
+    "134": "85c2eb",
+    "137": "85c2eb",
+    "140": "85c2eb",
+    "142": "85c2eb",
+    "145": "85c2eb",
+    "150": "85c2eb",
+    "155": "85c2eb",
+    "160": "85c2eb",
+    "170": "85c2eb",
+    "921": "85c2eb",
+    "922": "85c2eb",
+    "925": "85c2eb",
+    "972": "85c2eb",
+    "973": "85c2eb"
+   },
+   "linien": [
+    "bus_SZU_Auto_121",
+    "bus_SZU_Auto_122",
+    "bus_SZU_Auto_123",
+    "bus_SZU_Auto_125",
+    "bus_SZU_Auto_126",
+    "bus_SZU_Auto_127",
+    "bus_SZU_Auto_128",
+    "bus_SZU_Auto_131",
+    "bus_SZU_Auto_132",
+    "bus_SZU_Auto_133",
+    "bus_SZU_Auto_134",
+    "bus_SZU_Auto_137",
+    "bus_SZU_Auto_140",
+    "bus_SZU_Auto_142",
+    "bus_SZU_Auto_145",
+    "bus_SZU_Auto_150",
+    "bus_SZU_Auto_155",
+    "bus_SZU_Auto_160",
+    "bus_SZU_Auto_170",
+    "bus_VZO_921",
+    "bus_VZO_922",
+    "bus_VZO_925",
+    "bus_VZO_972",
+    "bus_VZO_973"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 43 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/43-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.175,
+    8.618,
+    47.496,
+    8.892
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "120": "85c2eb",
+    "123": "85c2eb",
+    "125": "85c2eb",
+    "126": "85c2eb",
+    "127": "85c2eb",
+    "160": "85c2eb",
+    "170": "85c2eb",
+    "175": "85c2eb",
+    "176": "85c2eb",
+    "180": "85c2eb",
+    "190": "85c2eb",
+    "880": "85c2eb",
+    "925": "85c2eb",
+    "940": "85c2eb",
+    "950": "85c2eb",
+    "952": "85c2eb",
+    "955": "85c2eb",
+    "970": "85c2eb"
+   },
+   "linien": [
+    "bus_BWS_175",
+    "bus_BWS_176",
+    "bus_PostAuto_AG_180",
+    "bus_PostAuto_AG_190~47.19_8.75",
+    "bus_SZU_Auto_120",
+    "bus_SZU_Auto_123",
+    "bus_SZU_Auto_125",
+    "bus_SZU_Auto_126",
+    "bus_SZU_Auto_127",
+    "bus_SZU_Auto_160",
+    "bus_SZU_Auto_170",
+    "bus_VZO_880",
+    "bus_VZO_925",
+    "bus_VZO_940",
+    "bus_VZO_950",
+    "bus_VZO_952",
+    "bus_VZO_955",
+    "bus_VZO_970"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 51 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/51-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.361,
+    8.304,
+    47.549,
+    8.812
+   ],
+   "farben": {
+    "20": "a21a64",
+    "309": "009ee3"
+   },
+   "linien": [
+    "bus_VBZ_309",
+    "tram_AVA_20"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 51 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/51-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.361,
+    8.304,
+    47.549,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "13": "ffd400",
+    "17": "a21a64",
+    "2": "e3000b",
+    "301": "afca00",
+    "302": "009d3a",
+    "305": "945a25",
+    "306": "ffd400",
+    "307": "dca043",
+    "31": "a3a7d3",
+    "314": "ee7770",
+    "317": "4a3a90",
+    "32": "dcb6d7",
+    "325": "e82d89",
+    "4": "4a3a90",
+    "430": "85c2eb",
+    "45": "85c2eb",
+    "453": "85c2eb",
+    "454": "85c2eb",
+    "455": "85c2eb",
+    "456": "85c2eb",
+    "46": "cbe0a9",
+    "485": "85c2eb",
+    "491": "85c2eb",
+    "492": "85c2eb",
+    "504": "85c2eb",
+    "505": "85c2eb",
+    "510": "85c2eb",
+    "515": "85c2eb",
+    "525": "85c2eb",
+    "535": "85c2eb",
+    "555": "85c2eb",
+    "593": "85c2eb",
+    "62": "d9cec1",
+    "78": "85c2eb",
+    "797": "85c2eb",
+    "89": "d9cec1"
+   },
+   "linien": [
+    "bus_PAZ_504",
+    "bus_PAZ_505",
+    "bus_PAZ_510",
+    "bus_PAZ_515",
+    "bus_PAZ_525",
+    "bus_PAZ_535",
+    "bus_PAZ_555",
+    "bus_RVBW_13",
+    "bus_RVBW_2",
+    "bus_VBG_430",
+    "bus_VBG_453",
+    "bus_VBG_454",
+    "bus_VBG_455",
+    "bus_VBG_456",
+    "bus_VBG_485",
+    "bus_VBG_491",
+    "bus_VBG_492",
+    "bus_VBG_593",
+    "bus_VBG_797",
+    "bus_VBZ_301",
+    "bus_VBZ_302",
+    "bus_VBZ_305",
+    "bus_VBZ_306",
+    "bus_VBZ_307",
+    "bus_VBZ_31",
+    "bus_VBZ_314",
+    "bus_VBZ_317",
+    "bus_VBZ_32",
+    "bus_VBZ_325",
+    "bus_VBZ_45",
+    "bus_VBZ_46",
+    "bus_VBZ_62",
+    "bus_VBZ_78",
+    "bus_VBZ_89",
+    "tram_VBZ_17",
+    "tram_VBZ_4"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 41 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/41-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.204,
+    8.468,
+    47.496,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "121": "85c2eb",
+    "128": "85c2eb",
+    "131": "85c2eb",
+    "132": "85c2eb",
+    "133": "85c2eb",
+    "134": "85c2eb",
+    "137": "85c2eb",
+    "140": "85c2eb",
+    "142": "85c2eb",
+    "145": "85c2eb",
+    "150": "85c2eb",
+    "151": "85c2eb",
+    "152": "85c2eb",
+    "153": "85c2eb",
+    "155": "85c2eb",
+    "156": "85c2eb",
+    "162": "85c2eb",
+    "185": "85c2eb",
+    "236": "85c2eb",
+    "240": "85c2eb",
+    "280": "85c2eb",
+    "918": "85c2eb",
+    "919": "85c2eb",
+    "921": "85c2eb",
+    "962": "85c2eb",
+    "972": "85c2eb",
+    "973": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_236",
+    "bus_PAZ_240",
+    "bus_PAZ_280",
+    "bus_SZU_Auto_121",
+    "bus_SZU_Auto_128",
+    "bus_SZU_Auto_131",
+    "bus_SZU_Auto_132",
+    "bus_SZU_Auto_133",
+    "bus_SZU_Auto_134",
+    "bus_SZU_Auto_137",
+    "bus_SZU_Auto_140",
+    "bus_SZU_Auto_142",
+    "bus_SZU_Auto_145",
+    "bus_SZU_Auto_150",
+    "bus_SZU_Auto_151",
+    "bus_SZU_Auto_152",
+    "bus_SZU_Auto_153",
+    "bus_SZU_Auto_155",
+    "bus_SZU_Auto_156",
+    "bus_VBZ_162",
+    "bus_VBZ_185",
+    "bus_VBZ_918",
+    "bus_VBZ_919",
+    "bus_VZO_921",
+    "bus_VZO_962",
+    "bus_VZO_972",
+    "bus_VZO_973"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 20 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/20-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.249,
+    8.361,
+    47.496,
+    8.812
+   ],
+   "farben": {
+    "14": "009ee3",
+    "9": "4a3a90"
+   },
+   "linien": [
+    "tram_VBZ_14",
+    "tram_VBZ_9"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 20 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/20-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.249,
+    8.361,
+    47.496,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "10": "e82d89",
+    "13": "ffd400",
+    "151": "85c2eb",
+    "152": "85c2eb",
+    "153": "85c2eb",
+    "184": "85c2eb",
+    "185": "85c2eb",
+    "2": "e3000b",
+    "200": "85c2eb",
+    "201": "85c2eb",
+    "205": "85c2eb",
+    "210": "85c2eb",
+    "212": "85c2eb",
+    "214": "85c2eb",
+    "215": "85c2eb",
+    "220": "85c2eb",
+    "221": "85c2eb",
+    "225": "85c2eb",
+    "227": "85c2eb",
+    "231": "85c2eb",
+    "235": "85c2eb",
+    "236": "85c2eb",
+    "240": "85c2eb",
+    "245": "85c2eb",
+    "302": "009d3a",
+    "31": "a3a7d3",
+    "314": "ee7770",
+    "317": "4a3a90",
+    "32": "dcb6d7",
+    "350": "85c2eb",
+    "444": "85c2eb",
+    "445": "85c2eb",
+    "67": "85c2eb",
+    "70": "85c2eb",
+    "76": "85c2eb",
+    "8": "afca00",
+    "89": "d9cec1"
+   },
+   "linien": [
+    "bus_AVA_444",
+    "bus_AVA_445",
+    "bus_PAZ_200",
+    "bus_PAZ_201",
+    "bus_PAZ_205",
+    "bus_PAZ_210",
+    "bus_PAZ_212",
+    "bus_PAZ_214",
+    "bus_PAZ_215",
+    "bus_PAZ_220",
+    "bus_PAZ_221",
+    "bus_PAZ_225",
+    "bus_PAZ_227",
+    "bus_PAZ_235",
+    "bus_PAZ_236",
+    "bus_PAZ_240",
+    "bus_PAZ_245",
+    "bus_PostAuto_AG_231",
+    "bus_PostAuto_AG_350",
+    "bus_RVBW_13",
+    "bus_SZU_Auto_151",
+    "bus_SZU_Auto_152",
+    "bus_SZU_Auto_153",
+    "bus_VBZ_184",
+    "bus_VBZ_185",
+    "bus_VBZ_302",
+    "bus_VBZ_31",
+    "bus_VBZ_314",
+    "bus_VBZ_317",
+    "bus_VBZ_32",
+    "bus_VBZ_67",
+    "bus_VBZ_70",
+    "bus_VBZ_76",
+    "bus_VBZ_89",
+    "tram_VBZ_10",
+    "tram_VBZ_2",
+    "tram_VBZ_8"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz freiamt 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-freiamt-2026-27.pdf?vs=4",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.242,
+    8.039,
+    47.481,
+    8.548
+   ],
+   "farben": {
+    "1": "ed1c24",
+    "215": "fdb913",
+    "217": "fdb913",
+    "231": "fdb913",
+    "245": "fdb913",
+    "3": "97ca3c",
+    "332": "fdb913",
+    "336": "fdb913",
+    "339": "fdb913",
+    "340": "b8282f",
+    "341": "fdb913",
+    "342": "fdb913",
+    "343": "fdb913",
+    "344": "fdb913",
+    "345": "fdb913",
+    "346": "fdb913",
+    "4": "ec008c",
+    "444": "ed1c24",
+    "445": "ed1c24",
+    "5": "005aaa",
+    "8": "790000",
+    "9": "00aeef"
+   },
+   "linien": [
+    "bus_AVA_340",
+    "bus_AVA_444",
+    "bus_AVA_445",
+    "bus_BBA_5",
+    "bus_PAZ_215",
+    "bus_PAZ_245",
+    "bus_PostAuto_AG_217",
+    "bus_PostAuto_AG_231",
+    "bus_PostAuto_AG_332",
+    "bus_PostAuto_AG_336",
+    "bus_PostAuto_AG_339",
+    "bus_PostAuto_AG_341",
+    "bus_PostAuto_AG_342~47.34_8.27",
+    "bus_PostAuto_AG_343~47.26_8.32",
+    "bus_PostAuto_AG_344",
+    "bus_PostAuto_AG_345",
+    "bus_PostAuto_AG_346",
+    "bus_RVBW_1",
+    "bus_RVBW_3",
+    "bus_RVBW_4",
+    "bus_RVBW_9",
+    "tram_VBZ_8"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz freiamt 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-freiamt-2026-27.pdf?vs=4",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.242,
+    8.039,
+    47.481,
+    8.548
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "205": "fdb913",
+    "320": "fdb913",
+    "322": "fdb913",
+    "338": "fdb913",
+    "350": "fdb913",
+    "390": "f8aba6",
+    "392": "d58785"
+   },
+   "linien": [
+    "bus_PAZ_205",
+    "bus_PostAuto_AG_320",
+    "bus_PostAuto_AG_322",
+    "bus_PostAuto_AG_338",
+    "bus_PostAuto_AG_350",
+    "bus_RBL_390",
+    "bus_RBL_392"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 22 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/22-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.21,
+    8.383,
+    47.496,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "137": "85c2eb",
+    "140": "85c2eb",
+    "142": "85c2eb",
+    "151": "85c2eb",
+    "152": "85c2eb",
+    "153": "85c2eb",
+    "156": "85c2eb",
+    "162": "85c2eb",
+    "185": "85c2eb",
+    "200": "85c2eb",
+    "205": "85c2eb",
+    "212": "85c2eb",
+    "215": "85c2eb",
+    "217": "85c2eb",
+    "223": "85c2eb",
+    "225": "85c2eb",
+    "227": "85c2eb",
+    "230": "85c2eb",
+    "232": "85c2eb",
+    "235": "85c2eb",
+    "236": "85c2eb",
+    "240": "85c2eb",
+    "280": "85c2eb"
+   },
+   "linien": [
+    "bus_PAZ_200",
+    "bus_PAZ_205",
+    "bus_PAZ_212",
+    "bus_PAZ_215",
+    "bus_PAZ_223",
+    "bus_PAZ_225",
+    "bus_PAZ_227",
+    "bus_PAZ_230",
+    "bus_PAZ_232",
+    "bus_PAZ_235",
+    "bus_PAZ_236",
+    "bus_PAZ_240",
+    "bus_PAZ_280",
+    "bus_PostAuto_AG_217",
+    "bus_SZU_Auto_137",
+    "bus_SZU_Auto_140",
+    "bus_SZU_Auto_142",
+    "bus_SZU_Auto_151",
+    "bus_SZU_Auto_152",
+    "bus_SZU_Auto_153",
+    "bus_SZU_Auto_156",
+    "bus_VBZ_162",
+    "bus_VBZ_185"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 40 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/40-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.21,
+    8.362,
+    47.496,
+    8.812
+   ],
+   "farben": {
+    "2": "e3000b",
+    "31": "a3a7d3",
+    "8": "afca00"
+   },
+   "linien": [
+    "bus_VBZ_31",
+    "tram_VBZ_2",
+    "tram_VBZ_8"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 40 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/40-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.21,
+    8.362,
+    47.496,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "10": "e82d89",
+    "13": "ffd400",
+    "131": "85c2eb",
+    "133": "85c2eb",
+    "137": "85c2eb",
+    "140": "85c2eb",
+    "142": "85c2eb",
+    "145": "85c2eb",
+    "150": "85c2eb",
+    "151": "85c2eb",
+    "152": "85c2eb",
+    "153": "85c2eb",
+    "156": "85c2eb",
+    "161": "85c2eb",
+    "162": "85c2eb",
+    "165": "85c2eb",
+    "184": "85c2eb",
+    "185": "85c2eb",
+    "200": "85c2eb",
+    "201": "85c2eb",
+    "205": "85c2eb",
+    "210": "85c2eb",
+    "220": "85c2eb",
+    "221": "85c2eb",
+    "223": "85c2eb",
+    "225": "85c2eb",
+    "227": "85c2eb",
+    "232": "85c2eb",
+    "235": "85c2eb",
+    "236": "85c2eb",
+    "240": "85c2eb",
+    "3": "009d3a",
+    "444": "85c2eb",
+    "445": "85c2eb",
+    "66": "85c2eb",
+    "70": "85c2eb",
+    "701": "009ee3",
+    "702": "afca00",
+    "703": "ffd400",
+    "704": "a21a64",
+    "77": "85c2eb",
+    "89": "d9cec1",
+    "910": "4a3a90",
+    "912": "85c2eb",
+    "916": "85c2eb",
+    "99": "85c2eb"
+   },
+   "linien": [
+    "bus_AVA_444",
+    "bus_AVA_445",
+    "bus_PAZ_200",
+    "bus_PAZ_201",
+    "bus_PAZ_205",
+    "bus_PAZ_210",
+    "bus_PAZ_220",
+    "bus_PAZ_221",
+    "bus_PAZ_223",
+    "bus_PAZ_225",
+    "bus_PAZ_227",
+    "bus_PAZ_232",
+    "bus_PAZ_235",
+    "bus_PAZ_236",
+    "bus_PAZ_240",
+    "bus_RVBW_13",
+    "bus_SZU_Auto_131",
+    "bus_SZU_Auto_133",
+    "bus_SZU_Auto_137",
+    "bus_SZU_Auto_140",
+    "bus_SZU_Auto_142",
+    "bus_SZU_Auto_145",
+    "bus_SZU_Auto_150",
+    "bus_SZU_Auto_151",
+    "bus_SZU_Auto_152",
+    "bus_SZU_Auto_153",
+    "bus_SZU_Auto_156",
+    "bus_VBZ_161",
+    "bus_VBZ_162",
+    "bus_VBZ_165",
+    "bus_VBZ_184",
+    "bus_VBZ_185",
+    "bus_VBZ_66",
+    "bus_VBZ_70",
+    "bus_VBZ_701",
+    "bus_VBZ_702",
+    "bus_VBZ_703",
+    "bus_VBZ_704",
+    "bus_VBZ_77",
+    "bus_VBZ_89",
+    "bus_VBZ_910",
+    "bus_VBZ_912",
+    "bus_VBZ_916",
+    "bus_VBZ_99",
+    "tram_VBZ_10",
+    "tram_VBZ_3"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz aarau 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-aarau-2026-27.pdf?vs=3",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.134,
+    7.888,
+    47.485,
+    8.26
+   ],
+   "farben": {
+    "1": "ed1c24",
+    "102": "fdb913",
+    "135": "fdb913",
+    "136": "fdb913",
+    "2": "0bb14b",
+    "3": "005aaa",
+    "4": "812990",
+    "5": "ffcb04",
+    "519": "db228b",
+    "6": "f58232",
+    "613": "d71920",
+    "616": "fdb913",
+    "7": "c6168d"
+   },
+   "linien": [
+    "bus_AVA_szr_613",
+    "bus_BBA_1",
+    "bus_BBA_2",
+    "bus_BBA_3",
+    "bus_BBA_4",
+    "bus_BBA_5",
+    "bus_BBA_6",
+    "bus_BBA_7",
+    "bus_BOGG_519",
+    "bus_PostAuto_AG_102",
+    "bus_PostAuto_AG_135",
+    "bus_PostAuto_AG_136",
+    "bus_PostAuto_AG_616"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz aarau 2026 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-aarau-2026-27.pdf?vs=3",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.134,
+    7.888,
+    47.485,
+    8.26
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "395": "005aaa",
+    "398": "fdb913",
+    "399": "fdb913",
+    "50": "009247",
+    "501": "ed1c24",
+    "85": "fdb913"
+   },
+   "linien": [
+    "bus_AAGR_50",
+    "bus_BOGG_501",
+    "bus_PostAuto_AG_398",
+    "bus_PostAuto_AG_399",
+    "bus_PostAuto_AG_85",
+    "bus_RBL_395"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 21 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/21-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.226,
+    8.317,
+    47.496,
+    8.812
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "200": "85c2eb",
+    "201": "85c2eb",
+    "205": "85c2eb",
+    "210": "85c2eb",
+    "212": "85c2eb",
+    "214": "85c2eb",
+    "215": "85c2eb",
+    "217": "85c2eb",
+    "220": "85c2eb",
+    "221": "85c2eb",
+    "223": "85c2eb",
+    "225": "85c2eb",
+    "227": "85c2eb",
+    "231": "85c2eb",
+    "235": "85c2eb",
+    "236": "85c2eb",
+    "245": "85c2eb",
+    "314": "ee7770",
+    "317": "4a3a90",
+    "350": "85c2eb",
+    "444": "85c2eb",
+    "445": "85c2eb"
+   },
+   "linien": [
+    "bus_AVA_444",
+    "bus_AVA_445",
+    "bus_PAZ_200",
+    "bus_PAZ_201",
+    "bus_PAZ_205",
+    "bus_PAZ_210",
+    "bus_PAZ_212",
+    "bus_PAZ_214",
+    "bus_PAZ_215",
+    "bus_PAZ_220",
+    "bus_PAZ_221",
+    "bus_PAZ_223",
+    "bus_PAZ_225",
+    "bus_PAZ_227",
+    "bus_PAZ_235",
+    "bus_PAZ_236",
+    "bus_PAZ_245",
+    "bus_PostAuto_AG_217",
+    "bus_PostAuto_AG_231",
+    "bus_PostAuto_AG_350",
+    "bus_VBZ_314",
+    "bus_VBZ_317"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan canton de neuchatel",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-canton-de-neuchatel.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.905,
+    6.54,
+    47.141,
+    7.148
+   ],
+   "farben": {
+    "101": "2e3092",
+    "106": "d180b5",
+    "107": "ed1c24",
+    "109": "92278f",
+    "122": "7cccbf",
+    "132": "ffd201",
+    "301": "2e3092",
+    "302": "ed1c24",
+    "303": "d6e040",
+    "304": "009058",
+    "341": "3e4797",
+    "342": "ed1c24",
+    "360": "4395d1",
+    "361": "7cccbf",
+    "371": "ffd201",
+    "380": "ffd201",
+    "381": "ffd201",
+    "421": "d6e040",
+    "422": "d180b5",
+    "423": "009058",
+    "424": "ffd201",
+    "425": "ec008c",
+    "590": "ed1c24",
+    "612": "ffd201",
+    "613": "ffd201"
+   },
+   "linien": [
+    "bus_PostAuto_AG_132",
+    "bus_PostAuto_AG_371~47.12_6.81",
+    "bus_PostAuto_AG_380",
+    "bus_PostAuto_AG_381~47.01_6.68",
+    "bus_PostAuto_AG_424",
+    "bus_PostAuto_AG_612",
+    "bus_PostAuto_AG_613",
+    "bus_TN_101",
+    "bus_TN_106",
+    "bus_TN_107",
+    "bus_TN_109",
+    "bus_TN_122",
+    "bus_TN_421",
+    "bus_TRN_Auto_rvt_590",
+    "bus_TRN_Autovr_422",
+    "bus_TRN_Autovr_423",
+    "bus_TRN_Autovr_425",
+    "bus_TRN_tc_301",
+    "bus_TRN_tc_302",
+    "bus_TRN_tc_303",
+    "bus_TRN_tc_304",
+    "bus_TRN_tc_360",
+    "bus_TRN_tc_361",
+    "bus_Transports_Publics_Neuch_telois_SA_341",
+    "bus_Transports_Publics_Neuch_telois_SA_342"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan canton de neuchatel",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/neuenburg-jura-berner-jura/liniennetzplan-canton-de-neuchatel.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.905,
+    6.54,
+    47.141,
+    7.148
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "102": "4395d1",
+    "108": "009058",
+    "120": "f5821f",
+    "121": "8dc63f",
+    "131": "ffd201",
+    "133": "ffd201",
+    "134": "ffd201",
+    "135": "ffd201",
+    "310": "d180b5",
+    "311": "f5821f",
+    "312": "92278f",
+    "370": "ec008c",
+    "382": "ffd201",
+    "383": "ffd201",
+    "385": "ffd201",
+    "591": "009058"
+   },
+   "linien": [
+    "bus_PostAuto_AG_131~47.08_7.07",
+    "bus_PostAuto_AG_133",
+    "bus_PostAuto_AG_134",
+    "bus_PostAuto_AG_135~47.10_7.14",
+    "bus_PostAuto_AG_382~46.95_6.55",
+    "bus_PostAuto_AG_383",
+    "bus_PostAuto_AG_385~47.07_6.70",
+    "bus_TN_102",
+    "bus_TN_108",
+    "bus_TN_120",
+    "bus_TN_121",
+    "bus_TRN_Auto_rvt_591",
+    "bus_TRN_tc_310",
+    "bus_TRN_tc_311",
+    "bus_TRN_tc_312",
+    "bus_TRN_tc_370"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz paessefahrten zentralalpen 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-paessefahrten-zentralalpen-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.408,
+    8.263,
+    46.732,
+    8.808
+   ],
+   "farben": {
+    "161": "ea5a5b",
+    "162": "800041"
+   },
+   "linien": [
+    "bus_PostAuto_AG_161",
+    "bus_PostAuto_AG_162"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz paessefahrten zentralalpen 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-paessefahrten-zentralalpen-27.pdf?vs=5",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.408,
+    8.263,
+    46.732,
+    8.808
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "110": "ea5a5b",
+    "111": "9ab3bf",
+    "112": "f99d28",
+    "113": "800041",
+    "117": "a5a322",
+    "120": "5e5913",
+    "172": "a5a322",
+    "411": "9ab3bf",
+    "681": "a5a322"
+   },
+   "linien": [
+    "bus_AAGU_411",
+    "bus_PostAuto_AG_110",
+    "bus_PostAuto_AG_111~46.50_8.43",
+    "bus_PostAuto_AG_112~46.51_8.54",
+    "bus_PostAuto_AG_113~46.52_8.61",
+    "bus_PostAuto_AG_117",
+    "bus_PostAuto_AG_120~46.44_8.82",
+    "bus_PostAuto_AG_172",
+    "bus_PostAuto_AG_681"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz berner oberland 25 (15. Dezember 2024)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-berner-oberland-25.pdf?vs=1",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.67,
+    7.362,
+    47.023,
+    7.875
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "101": "ffd401",
+    "102": "ffd401",
+    "103": "ffd401",
+    "104": "ffd401",
+    "105": "ffd401",
+    "106": "ffd401",
+    "108": "ffd401",
+    "161": "ffd401",
+    "252": "ffd401"
+   },
+   "linien": [
+    "bus_Bernmobil_161",
+    "bus_PostAuto_AG_101~46.96_7.40",
+    "bus_PostAuto_AG_102~46.98_7.39",
+    "bus_PostAuto_AG_103~46.96_7.43",
+    "bus_PostAuto_AG_104",
+    "bus_PostAuto_AG_105",
+    "bus_PostAuto_AG_106",
+    "bus_PostAuto_AG_108",
+    "bus_PostAuto_AG_252"
+   ]
+  }
+ ]
+}
