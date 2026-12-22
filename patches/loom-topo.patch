@@ -1,8 +1,39 @@
 diff --git a/src/topo/mapconstructor/MapConstructor.cpp b/src/topo/mapconstructor/MapConstructor.cpp
-index 1a45de4..59fa531 100644
+index 1a45de4..46209c6 100644
 --- a/src/topo/mapconstructor/MapConstructor.cpp
 +++ b/src/topo/mapconstructor/MapConstructor.cpp
-@@ -993,15 +993,17 @@ bool MapConstructor::cleanUpGeoms() {
+@@ -277,7 +277,10 @@ int MapConstructor::collapseShrdSegs(double dCut, size_t MAX_ITERS,
+         if (cur == imgNds[e->getFrom()]) {
+           imgFromCovered = true;
+         }
+-        if (imgNds.count(e->getTo()) && cur == imgNds[e->getTo()]) {
++        // oev-linienkarte: a loop may pass its own end node long before its
++        // end. Only stop there if (almost) nothing of the edge is left.
++        const bool atEnd = (plDense.size() - i) * SEGL <= 4 * dCut;
++        if (atEnd && imgNds.count(e->getTo()) && cur == imgNds[e->getTo()]) {
+           imgToCovered = true;
+         }
+ 
+@@ -299,7 +302,8 @@ int MapConstructor::collapseShrdSegs(double dCut, size_t MAX_ITERS,
+         if (!front) front = cur;
+         last = cur;
+ 
+-        if (imgNds.count(e->getTo()) && last == imgNds.find(e->getTo())->second)
++        if (atEnd && imgNds.count(e->getTo()) &&
++            last == imgNds.find(e->getTo())->second)
+           break;
+       }
+ 
+@@ -320,7 +324,7 @@ int MapConstructor::collapseShrdSegs(double dCut, size_t MAX_ITERS,
+         densifyEdg(newE, &tgNew, SEGL);
+       }
+ 
+-      if (!imgToCovered) {
++      if (!imgToCovered && last != imgNds[e->getTo()]) {
+         auto newE = tgNew.getEdg(last, imgNds[e->getTo()]);
+         if (!newE) {
+           newE = tgNew.addEdg(last, imgNds[e->getTo()]);
+@@ -993,15 +997,17 @@ bool MapConstructor::cleanUpGeoms() {
    for (auto n : _g->getNds()) {
      for (auto e : n->getAdjList()) {
        if (e->getFrom() != n) continue;
@@ -29,7 +60,7 @@ index 1a45de4..59fa531 100644
      }
    }
  
-@@ -1022,6 +1024,10 @@ void MapConstructor::removeOrphanLines() {
+@@ -1022,6 +1028,10 @@ void MapConstructor::removeOrphanLines() {
        for (auto e : n->getAdjList()) {
          if (e->getFrom() != n) continue;
  

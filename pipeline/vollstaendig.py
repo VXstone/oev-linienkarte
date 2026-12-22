@@ -55,7 +55,7 @@ def main():
     liste.sort(reverse=True)
     print(f"Vollständigkeit: {alle} Linien geprüft, {len(liste)} mit fehlenden Haltestellen ({sum(x[0] for x in liste)} Halte); "
           f"{100 * weg_fehlt / max(weg_soll, 1e-9):.2f} % des Wegs nicht gezeichnet")
-    for n, i, h in liste[:25]:
+    for n, i, h in liste:
         print(f"   {i}: {n} – {', '.join(h)}")
 
 
