@@ -1,0 +1,4 @@
+200 https://83025b28472d6aa2bf5ae59f3724aa78.eu.r2.cloudflarestorage.com/dx-omd-prod/resources/1bd73a68-eb0e-4ef0-85b3-1d19e2accc7e/actual-date-timetable-field-number.csv?response-content-disposition=attachment%3B%20filename%3Dactual-date-timetable-field-number.csv&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=9bd93e9511bb186699e38b472e825929%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T185419Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c71cf9a50b66349f32c97257a1f17be150bfe330adce7621336c606cb74f462a 649545
+200 https://www.oev-info.ch/themes/custom/tailwinded/dist/script.js 8246
+200 https://widget.oev-info.ch/de/main.js?v=1914791778 595498
+200 https://widget.oev-info.ch/de/polyfills.js?v=1914791778 6229
