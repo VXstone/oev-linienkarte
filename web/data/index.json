@@ -33,23 +33,6 @@
    "stand": "2026-12-21",
    "linien": 77,
    "abschnitte": 842
-  },
-  {
-   "id": "schweiz",
-   "name": "Schweiz (Test)",
-   "bbox": [
-    45.8,
-    5.95,
-    47.81,
-    10.5
-   ],
-   "center": [
-    46.805,
-    8.225
-   ],
-   "stand": "2026-12-21",
-   "linien": 2512,
-   "abschnitte": 49493
   }
  ]
 }
