@@ -1,0 +1,3 @@
+{"grenzwerte":{"max_linien":450,"max_schnitt_promille":5},"bbox":[46.90,7.40,47.00,7.50],
+ "regionen":[{"id":"stadt","name":"Stadt"},{"id":"land","name":"Land"},{"id":"fernbus","name":"Fernbusse","fern":true}],
+ "regeln":[{"region":"stadt","betreiber":"bernmobil"},{"region":"land","betreiber":"."}]}

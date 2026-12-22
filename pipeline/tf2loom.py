@@ -17,6 +17,7 @@ Zwei Ausgaben:
 """
 import argparse
 import json
+import pathlib
 import math
 import re
 import sys
@@ -110,6 +111,16 @@ def line_clusters(net, modes, aliases):
             for i in m:
                 out[rids[i]] = tag
     return out
+
+
+def cached_colours(pbf):
+    """read_colours mit Zwischenspeicher neben der PBF (jede Teilregion braucht dieselben Farben)."""
+    cache = pathlib.Path(str(pbf) + ".farben.json")
+    if cache.exists() and cache.stat().st_mtime >= pathlib.Path(pbf).stat().st_mtime:
+        return {int(k): v for k, v in json.load(open(cache)).items()}
+    c = read_colours(pbf)
+    json.dump(c, open(cache, "w"))
+    return c
 
 
 def load_rules(path):
@@ -320,13 +331,15 @@ def main():
     ap.add_argument("--halt-radius", type=float, default=10,
                     help="gleichnamige Haltestellen bis zu diesem Abstand (m) auf einen Knoten legen")
     ap.add_argument("--lines", help="Ausgabe lines.json")
+    ap.add_argument("--nur-linien", help="JSON-Liste mit Linien-IDs: nur diese Linien (Teilregionen)")
     a = ap.parse_args()
 
     net = TransitRouteNetwork.load(a.network)
-    colours = read_colours(a.pbf) if a.pbf else {}
+    colours = cached_colours(a.pbf) if a.pbf else {}
     rules = load_rules(a.farben)
     aliases = load_aliases(a.betreiber)
     modes = set(a.modes.split(","))
+    nur = set(json.load(open(a.nur_linien, encoding="utf-8"))) if a.nur_linien else None
     clip = None
     if a.bbox:
         s, w, n, e = map(float, a.bbox.split(","))
@@ -344,6 +357,11 @@ def main():
         mode = MODES.get(r.route_type)
         if mode not in modes or r.geometry is None:
             continue
+        who = canonical(r.operator or r.network or "ohne Betreiber", aliases)
+        ref = (r.ref or r.name or str(rid)).strip()
+        lid = slug(f"{mode}_{who}_{ref}") + cluster.get(rid, "")
+        if nur is not None and lid not in nur:
+            continue
         g = r.geometry
         if clip is not None:
             if not g.intersects(clip):
@@ -355,9 +373,6 @@ def main():
             skipped += 1
             continue
 
-        who = canonical(r.operator or r.network or "ohne Betreiber", aliases)
-        ref = (r.ref or r.name or str(rid)).strip()
-        lid = slug(f"{mode}_{who}_{ref}") + cluster.get(rid, "")
         mid = r.geometry.interpolate(0.5, normalized=True)
         col, src = rule_colour(rules, r, (mid.y, mid.x), who)
         if not col:

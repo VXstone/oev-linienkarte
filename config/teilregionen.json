@@ -1,0 +1,26 @@
+{
+  "_info": "Teilregionen der Schweiz für Bus, Tram und Schiff. Die Aufteilung ist eingefroren: welche Linie zu welcher Teilregion gehört, steht in teilregionen_linien.json (wird von pipeline/zuteilung.py nachgeführt, nicht von Hand ändern). Hier stehen Namen, Grenzwerte und Regeln von Hand. regeln: gehen immer vor; eine Regel gilt für Linien, deren Betreiber zum Ausdruck passt und die mindestens mit dem angegebenen Anteil ihrer Strecke im Gebiet [S, W, N, E] liegen (optional nummern: nur diese Liniennummern). grenzwerte: werden sie überschritten, meldet der Lauf, dass sich ein neuer Schnitt lohnt (Workflow «Teilregionen vorschlagen»). vorschlag: Nummer der Gruppe im Vorschlag, aus dem die Teilregion entstanden ist (nur beim ersten Einfrieren gebraucht).",
+  "grenzwerte": { "max_linien": 450, "max_schnitt_promille": 5 },
+  "bbox": [45.8, 5.95, 47.81, 10.5],
+  "regionen": [
+    { "id": "genf-waadt", "name": "Genf – Waadt", "vorschlag": "t1" },
+    { "id": "fribourg-chablais", "name": "Fribourg – Chablais", "vorschlag": "t2" },
+    { "id": "bern-jura", "name": "Bern – Biel – Jura", "vorschlag": "t3" },
+    { "id": "wallis", "name": "Wallis", "vorschlag": "t4" },
+    { "id": "basel", "name": "Basel – Nordwestschweiz", "vorschlag": "t5" },
+    { "id": "zentralschweiz", "name": "Zentralschweiz – Berner Oberland", "vorschlag": "t6" },
+    { "id": "zuerich-aargau", "name": "Zürich – Aargau", "vorschlag": "t7" },
+    { "id": "ostschweiz", "name": "Ostschweiz", "vorschlag": "t8" },
+    { "id": "graubuenden-tessin", "name": "Graubünden – Tessin", "vorschlag": "t9" },
+    { "id": "fernbus", "name": "Fernbusse", "fern": true }
+  ],
+  "regeln": [
+    {
+      "name": "Längenberg/Schwarzenburg gehört zu Bern (gemeinsame Strecke mit Bernmobil in Köniz)",
+      "region": "bern-jura",
+      "betreiber": "postauto|frg|moonliner",
+      "gebiet": [46.70, 7.27, 46.95, 7.56],
+      "anteil": 0.8
+    }
+  ]
+}

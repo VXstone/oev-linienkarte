@@ -51,21 +51,8 @@ def zellen(geom, schritt=0.0008):
     return out
 
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("network")
-    ap.add_argument("--betreiber", required=True)
-    ap.add_argument("--out", required=True)
-    ap.add_argument("--max", type=int, default=450, help="höchstens so viele Linien je Teilregion")
-    ap.add_argument("--min", type=int, default=120, help="kleinere Gruppen werden verschmolzen")
-    ap.add_argument("--aufloesung", type=float, default=1.0, help="Louvain-Auflösung (grösser = kleinere Gemeinschaften)")
-    ap.add_argument("--gtfs", help="Fahrplan (GTFS-ZIP): Linien mit weniger als --selten Kursen gelten als selten")
-    ap.add_argument("--selten", type=int, default=12, help="Kurse an Mi+Sa+So zusammen, darunter = selten")
-    ap.add_argument("--ortsnetz-km", type=float, default=30, help="Betreiber, deren Linien alle in so einem Gebiet liegen, nie teilen")
-    a = ap.parse_args()
-
-    net = TransitRouteNetwork.load(a.network)
-    aliases = tf2loom.load_aliases(a.betreiber)
+def linien_sammeln(net, aliases):
+    """Alle Bus-, Tram- und Schifflinien: ID -> {ref, mode, betreiber, namen, relationen, geoms, selten, zellen}."""
     cl = tf2loom.line_clusters(net, STRASSE, aliases)
 
     # Linien sammeln (wie tf2loom: Verkehrsmittel + Betreiber + Nummer, weit Entferntes getrennt)
@@ -89,6 +76,25 @@ def main():
 
     for lid, L in lines.items():
         L["zellen"] = set().union(*(zellen(g) for g in L["geoms"]))
+    return lines
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("network")
+    ap.add_argument("--betreiber", required=True)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--max", type=int, default=450, help="höchstens so viele Linien je Teilregion")
+    ap.add_argument("--min", type=int, default=120, help="kleinere Gruppen werden verschmolzen")
+    ap.add_argument("--aufloesung", type=float, default=1.0, help="Louvain-Auflösung (grösser = kleinere Gemeinschaften)")
+    ap.add_argument("--gtfs", help="Fahrplan (GTFS-ZIP): Linien mit weniger als --selten Kursen gelten als selten")
+    ap.add_argument("--selten", type=int, default=12, help="Kurse an Mi+Sa+So zusammen, darunter = selten")
+    ap.add_argument("--ortsnetz-km", type=float, default=30, help="Betreiber, deren Linien alle in so einem Gebiet liegen, nie teilen")
+    a = ap.parse_args()
+
+    net = TransitRouteNetwork.load(a.network)
+    aliases = tf2loom.load_aliases(a.betreiber)
+    lines = linien_sammeln(net, aliases)
 
     if a.gtfs:
         # Kurse je OSM-Linie: Fahrplan-Haltefolgen mit passender Nummer, deren Halte im Gebiet der Linie liegen
