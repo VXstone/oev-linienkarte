@@ -135,14 +135,14 @@
    17006098
   ]
  },
- "bus_SNL_Auto_439": {
-  "id": "bus_SNL_Auto_439",
+ "bus_SNL_439": {
+  "id": "bus_SNL_439",
   "label": "439",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SNL Auto",
+  "betreiber": "SNL",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -258,14 +258,17 @@
    9.0311
   ],
   "betreiber_osm": [
-   "PAG"
+   "PAG",
+   "PAG Ticino"
   ],
   "namen": [
    "Bus 448: Tesserete => Insone",
+   "Bus 448: Maglio di Colla --> Tesseret",
    "Bus 448: Insone => Tesseret"
   ],
   "relationen": [
    152742,
+   18437687,
    18437701
   ]
  },
@@ -471,14 +474,14 @@
    20743937
   ]
  },
- "bus_PAG_Ticino_446": {
-  "id": "bus_PAG_Ticino_446",
+ "bus_PostAuto_AG_446": {
+  "id": "bus_PostAuto_AG_446",
   "label": "446",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAG Ticino",
+  "betreiber": "PostAuto AG",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -549,8 +552,8 @@
    18442677
   ]
  },
- "bus_PostAuto_AG_532~45.92_8.95": {
-  "id": "bus_PostAuto_AG_532~45.92_8.95",
+ "bus_PostAuto_AG_532": {
+  "id": "bus_PostAuto_AG_532",
   "label": "532",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -560,8 +563,8 @@
   "network": "Arcobaleno",
   "osm_farbe": "ffcc00",
   "mitte": [
-   45.9359,
-   8.9491
+   45.9335,
+   8.9447
   ],
   "betreiber_osm": [
    "PAG"
@@ -802,8 +805,8 @@
   "network": "CH-GR;Arcobaleno",
   "osm_farbe": "ffcc00",
   "mitte": [
-   46.2784,
-   9.4272
+   46.228,
+   9.4449
   ],
   "betreiber_osm": [
    "PAG"
@@ -828,8 +831,8 @@
   "network": "Rete urbana di Como",
   "osm_farbe": null,
   "mitte": [
-   45.8321,
-   9.0338
+   45.8099,
+   9.0865
   ],
   "betreiber_osm": [
    "ASF Autolinee"
@@ -843,14 +846,14 @@
    5509810
   ]
  },
- "bus_BuS_eb_606": {
-  "id": "bus_BuS_eb_606",
+ "bus_BuS_606": {
+  "id": "bus_BuS_606",
   "label": "606",
   "color": "b57900",
   "farbquelle": "engadin mobil Linien- und Zonenplan (Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BuS/eb",
+  "betreiber": "BuS",
   "network": "CH-GR;Engadinmobil",
   "osm_farbe": "439cd9",
   "mitte": [
@@ -958,8 +961,8 @@
   "network": "Verkehrsverbund Tirol",
   "osm_farbe": null,
   "mitte": [
-   46.932,
-   10.4887
+   47.0218,
+   10.6135
   ],
   "betreiber_osm": [
    "Tiroler Linien Bus GmbH"
@@ -1098,8 +1101,8 @@
   "network": null,
   "osm_farbe": "ffcc00",
   "mitte": [
-   46.5259,
-   9.3297
+   46.4385,
+   9.3587
   ],
   "betreiber_osm": [
    "STPS"
@@ -1124,8 +1127,8 @@
   "network": "CH-GR",
   "osm_farbe": "ffcc00",
   "mitte": [
-   46.6465,
-   10.2777
+   46.63,
+   10.321
   ],
   "betreiber_osm": [
    "PAG"
@@ -1150,8 +1153,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.6712,
-   10.1664
+   46.6472,
+   10.1927
   ],
   "betreiber_osm": [
    "ASL"
@@ -1228,8 +1231,8 @@
   "network": "Verkehrsverbund Tirol",
   "osm_farbe": null,
   "mitte": [
-   46.932,
-   10.4887
+   46.9596,
+   10.5207
   ],
   "betreiber_osm": [
    "Tiroler Linien Bus GmbH"
@@ -1254,8 +1257,8 @@
   "network": "CH-GR",
   "osm_farbe": "ffcc00",
   "mitte": [
-   46.8823,
-   10.4614
+   46.8853,
+   10.4647
   ],
   "betreiber_osm": [
    "PAG"
@@ -1292,8 +1295,8 @@
   "network": null,
   "osm_farbe": "ffcc00",
   "mitte": [
-   46.5576,
-   10.4343
+   46.4806,
+   10.3684
   ],
   "betreiber_osm": [
    "PAG"
@@ -1348,8 +1351,8 @@
   "network": "Rete urbana di Como",
   "osm_farbe": null,
   "mitte": [
-   45.8418,
-   9.0376
+   45.7986,
+   9.0591
   ],
   "betreiber_osm": [
    "ASF Autolinee"
@@ -1553,14 +1556,14 @@
    12236126
   ]
  },
- "bus_FART_Auto_1": {
-  "id": "bus_FART_Auto_1",
+ "bus_FART_1": {
+  "id": "bus_FART_1",
   "label": "1",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "FART Auto",
+  "betreiber": "FART",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -1579,14 +1582,14 @@
    17909194
   ]
  },
- "bus_Postauto_Graub_nden_552": {
-  "id": "bus_Postauto_Graub_nden_552",
+ "bus_PostAuto_AG_552~46.51_9.48": {
+  "id": "bus_PostAuto_AG_552~46.51_9.48",
   "label": "552",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Postauto Graubünden",
+  "betreiber": "PostAuto AG",
   "network": null,
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -1665,14 +1668,14 @@
    3258125
   ]
  },
- "bus_FART_Auto_7": {
-  "id": "bus_FART_Auto_7",
+ "bus_FART_7": {
+  "id": "bus_FART_7",
   "label": "7",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "FART Auto",
+  "betreiber": "FART",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -1691,14 +1694,14 @@
    17909193
   ]
  },
- "bus_FART_Auto_4": {
-  "id": "bus_FART_Auto_4",
+ "bus_FART_4": {
+  "id": "bus_FART_4",
   "label": "4",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "FART Auto",
+  "betreiber": "FART",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -1719,14 +1722,14 @@
    17902639
   ]
  },
- "bus_FART_Auto_315": {
-  "id": "bus_FART_Auto_315",
+ "bus_FART_315": {
+  "id": "bus_FART_315",
   "label": "315",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "FART Auto",
+  "betreiber": "FART",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -1745,14 +1748,14 @@
    17902864
   ]
  },
- "bus_FART_Auto_311": {
-  "id": "bus_FART_Auto_311",
+ "bus_FART_311": {
+  "id": "bus_FART_311",
   "label": "311",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "FART Auto",
+  "betreiber": "FART",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -1771,14 +1774,14 @@
    9629334
   ]
  },
- "bus_FART_Auto_312": {
-  "id": "bus_FART_Auto_312",
+ "bus_FART_312": {
+  "id": "bus_FART_312",
   "label": "312",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "FART Auto",
+  "betreiber": "FART",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -1797,14 +1800,14 @@
    17902866
   ]
  },
- "bus_FART_Auto_314": {
-  "id": "bus_FART_Auto_314",
+ "bus_FART_314": {
+  "id": "bus_FART_314",
   "label": "314",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "FART Auto",
+  "betreiber": "FART",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -1823,14 +1826,14 @@
    17909192
   ]
  },
- "bus_FART_Auto_316": {
-  "id": "bus_FART_Auto_316",
+ "bus_FART_316": {
+  "id": "bus_FART_316",
   "label": "316",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "FART Auto",
+  "betreiber": "FART",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -2062,14 +2065,14 @@
    5752527
   ]
  },
- "bus_BuS_eb_608": {
-  "id": "bus_BuS_eb_608",
+ "bus_BuS_608": {
+  "id": "bus_BuS_608",
   "label": "608",
   "color": "a87e9a",
   "farbquelle": "engadin mobil Linien- und Zonenplan (Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BuS/eb",
+  "betreiber": "BuS",
   "network": "CH-GR;Engadinmobil",
   "osm_farbe": "985595",
   "mitte": [
@@ -2118,14 +2121,14 @@
    12236740
   ]
  },
- "bus_TPB_PAG_1": {
-  "id": "bus_TPB_PAG_1",
+ "bus_PostAuto_AG_1~46.20_9.03": {
+  "id": "bus_PostAuto_AG_1~46.20_9.03",
   "label": "1",
   "color": "ffcc00",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPB: PAG",
+  "betreiber": "PostAuto AG",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -2144,14 +2147,14 @@
    8964003
   ]
  },
- "bus_TPB_PAG_3": {
-  "id": "bus_TPB_PAG_3",
+ "bus_PostAuto_AG_3~46.18_9.01": {
+  "id": "bus_PostAuto_AG_3~46.18_9.01",
   "label": "3",
   "color": "ffcc00",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPB: PAG",
+  "betreiber": "PostAuto AG",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -2170,14 +2173,14 @@
    20706107
   ]
  },
- "bus_TPB_PAG_2": {
-  "id": "bus_TPB_PAG_2",
+ "bus_PostAuto_AG_2~46.19_9.01": {
+  "id": "bus_PostAuto_AG_2~46.19_9.01",
   "label": "2",
   "color": "ffcc00",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPB: PAG",
+  "betreiber": "PostAuto AG",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -2196,14 +2199,14 @@
    20684339
   ]
  },
- "bus_TPB_PAG_4": {
-  "id": "bus_TPB_PAG_4",
+ "bus_PostAuto_AG_4~46.19_9.03": {
+  "id": "bus_PostAuto_AG_4~46.19_9.03",
   "label": "4",
   "color": "ffcc00",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPB: PAG",
+  "betreiber": "PostAuto AG",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -2222,14 +2225,14 @@
    20684336
   ]
  },
- "bus_TPB_PAG_5": {
-  "id": "bus_TPB_PAG_5",
+ "bus_PostAuto_AG_5": {
+  "id": "bus_PostAuto_AG_5",
   "label": "5",
   "color": "ffcc00",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPB: PAG",
+  "betreiber": "PostAuto AG",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -2364,8 +2367,8 @@
    12221002
   ]
  },
- "bus_PostAuto_AG_541": {
-  "id": "bus_PostAuto_AG_541",
+ "bus_PostAuto_AG_541~45.93_8.98": {
+  "id": "bus_PostAuto_AG_541~45.93_8.98",
   "label": "541",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -2390,14 +2393,14 @@
    5754216
   ]
  },
- "bus_BuS_eb_601": {
-  "id": "bus_BuS_eb_601",
+ "bus_BuS_601": {
+  "id": "bus_BuS_601",
   "label": "601",
   "color": "f39ac0",
   "farbquelle": "engadin mobil Linien- und Zonenplan (Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BuS/eb",
+  "betreiber": "BuS",
   "network": "CH-GR;Engadinmobil",
   "osm_farbe": "4aa356",
   "mitte": [
@@ -2446,8 +2449,8 @@
    5738318
   ]
  },
- "bus_PostAuto_AG_515": {
-  "id": "bus_PostAuto_AG_515",
+ "bus_PostAuto_AG_515~45.87_9.03": {
+  "id": "bus_PostAuto_AG_515~45.87_9.03",
   "label": "515",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -2973,8 +2976,8 @@
   "network": "CH-GR;Engadinmobil",
   "osm_farbe": "ffcc00",
   "mitte": [
-   46.4071,
-   9.7001
+   46.3939,
+   9.6708
   ],
   "betreiber_osm": [
    "PAG"
@@ -3154,14 +3157,14 @@
    8728594
   ]
  },
- "bus_PAG_Graub_nden_541": {
-  "id": "bus_PAG_Graub_nden_541",
+ "bus_PostAuto_AG_541": {
+  "id": "bus_PostAuto_AG_541",
   "label": "541",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAG Graubünden",
+  "betreiber": "PostAuto AG",
   "network": "CH-GR",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -3657,14 +3660,14 @@
    9170636
   ]
  },
- "bus_CHUR_BUS_11": {
-  "id": "bus_CHUR_BUS_11",
+ "bus_BuS_11": {
+  "id": "bus_BuS_11",
   "label": "11",
   "color": "00ab67",
   "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "CHUR BUS",
+  "betreiber": "BuS",
   "network": "TransReno",
   "osm_farbe": "4aa356",
   "mitte": [
@@ -3888,8 +3891,8 @@
   "network": "Verkehrsverbund Tirol",
   "osm_farbe": null,
   "mitte": [
-   46.9483,
-   10.4725
+   46.943,
+   10.489
   ],
   "betreiber_osm": [
    "Österreichische Postbus AG"
@@ -3933,14 +3936,14 @@
    12007222
   ]
  },
- "bus_BuS_eb_605": {
-  "id": "bus_BuS_eb_605",
+ "bus_BuS_605": {
+  "id": "bus_BuS_605",
   "label": "605",
   "color": "005ba8",
   "farbquelle": "engadin mobil Linien- und Zonenplan (Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BuS/eb",
+  "betreiber": "BuS",
   "network": "CH-GR;Engadinmobil",
   "osm_farbe": null,
   "mitte": [
@@ -5082,8 +5085,8 @@
    12232968
   ]
  },
- "bus_PostAuto_AG_235": {
-  "id": "bus_PostAuto_AG_235",
+ "bus_PostAuto_AG_235~46.88_9.88": {
+  "id": "bus_PostAuto_AG_235~46.88_9.88",
   "label": "235",
   "color": "396aa1",
   "farbquelle": "OSM",
@@ -6008,8 +6011,8 @@
    12261476
   ]
  },
- "bus_PostAuto_AG_532": {
-  "id": "bus_PostAuto_AG_532",
+ "bus_PostAuto_AG_532~46.72_9.42": {
+  "id": "bus_PostAuto_AG_532~46.72_9.42",
   "label": "532",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -6034,14 +6037,14 @@
    12261588
   ]
  },
- "bus_PAG_Graub_nden_551": {
-  "id": "bus_PAG_Graub_nden_551",
+ "bus_PostAuto_AG_551": {
+  "id": "bus_PostAuto_AG_551",
   "label": "551",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAG Graubünden",
+  "betreiber": "PostAuto AG",
   "network": null,
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -6223,14 +6226,14 @@
    12270539
   ]
  },
- "bus_BuS_eb_602": {
-  "id": "bus_BuS_eb_602",
+ "bus_BuS_602": {
+  "id": "bus_BuS_602",
   "label": "602",
   "color": "e70023",
   "farbquelle": "engadin mobil Linien- und Zonenplan (Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BuS/eb",
+  "betreiber": "BuS",
   "network": "CH-GR;Engadinmobil",
   "osm_farbe": "cc433c",
   "mitte": [
@@ -6253,14 +6256,14 @@
    12271312
   ]
  },
- "bus_BuS_eb_607": {
-  "id": "bus_BuS_eb_607",
+ "bus_BuS_607": {
+  "id": "bus_BuS_607",
   "label": "607",
   "color": "00a231",
   "farbquelle": "engadin mobil Linien- und Zonenplan (Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BuS/eb",
+  "betreiber": "BuS",
   "network": "CH-GR;Engadinmobil",
   "osm_farbe": null,
   "mitte": [
@@ -6342,8 +6345,8 @@
   "network": "CH-GR",
   "osm_farbe": null,
   "mitte": [
-   46.4468,
-   9.966
+   46.4162,
+   10.0192
   ],
   "betreiber_osm": [
    "ASL"
@@ -6368,8 +6371,8 @@
   "network": "CH-GR",
   "osm_farbe": null,
   "mitte": [
-   46.343,
-   10.061
+   46.3802,
+   10.0735
   ],
   "betreiber_osm": [
    "ASL"
@@ -6472,8 +6475,8 @@
   "network": null,
   "osm_farbe": "d02c29",
   "mitte": [
-   46.0015,
-   8.9801
+   46.1452,
+   9.4837
   ],
   "betreiber_osm": [
    "RhB"
@@ -6761,8 +6764,8 @@
   "network": "TVS",
   "osm_farbe": null,
   "mitte": [
-   46.5315,
-   10.4613
+   46.5336,
+   10.4933
   ],
   "betreiber_osm": [
    "TVS"
@@ -6839,8 +6842,8 @@
   "network": "Arcobaleno",
   "osm_farbe": "ffcc00",
   "mitte": [
-   45.9891,
-   8.8213
+   45.9934,
+   8.7955
   ],
   "betreiber_osm": [
    "PAG"
@@ -7262,14 +7265,14 @@
    17891569
   ]
  },
- "bus_FART_Auto_3": {
-  "id": "bus_FART_Auto_3",
+ "bus_FART_3": {
+  "id": "bus_FART_3",
   "label": "3",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "FART Auto",
+  "betreiber": "FART",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -7366,30 +7369,6 @@
   "relationen": [
    18381373,
    18383024
-  ]
- },
- "bus_PAG_Ticino_448": {
-  "id": "bus_PAG_Ticino_448",
-  "label": "448",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PAG Ticino",
-  "network": "Arcobaleno",
-  "osm_farbe": null,
-  "mitte": [
-   46.088,
-   9.0492
-  ],
-  "betreiber_osm": [
-   "PAG Ticino"
-  ],
-  "namen": [
-   "Bus 448: Maglio di Colla --> Tesseret"
-  ],
-  "relationen": [
-   18437687
   ]
  },
  "bus_PostAuto_AG_455~46.13_8.92": {
@@ -7889,8 +7868,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   45.9989,
-   8.987
+   46.021,
+   9.0324
   ],
   "betreiber_osm": [
    "SNL"
@@ -8145,8 +8124,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.0882,
-   8.7128
+   46.0359,
+   8.7305
   ],
   "betreiber_osm": [
    "NLM"
@@ -8174,8 +8153,8 @@
    18702366
   ]
  },
- "bus_PostAuto_AG_510": {
-  "id": "bus_PostAuto_AG_510",
+ "bus_PostAuto_AG_510~46.73_9.44": {
+  "id": "bus_PostAuto_AG_510~46.73_9.44",
   "label": "510",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -8276,14 +8255,14 @@
    18780298
   ]
  },
- "bus_CHUR_BUS_10": {
-  "id": "bus_CHUR_BUS_10",
+ "bus_BuS_10": {
+  "id": "bus_BuS_10",
   "label": "10",
   "color": "4aa356",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "CHUR BUS",
+  "betreiber": "BuS",
   "network": null,
   "osm_farbe": "4aa356",
   "mitte": [
@@ -8304,14 +8283,14 @@
    18851079
   ]
  },
- "bus_PAG_Commune_di_Messoco_542": {
-  "id": "bus_PAG_Commune_di_Messoco_542",
+ "bus_PostAuto_AG_542": {
+  "id": "bus_PostAuto_AG_542",
   "label": "542",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAG Commune di Messoco",
+  "betreiber": "PostAuto AG",
   "network": null,
   "osm_farbe": null,
   "mitte": [
@@ -8330,14 +8309,14 @@
    19810605
   ]
  },
- "bus_FART_Auto_8": {
-  "id": "bus_FART_Auto_8",
+ "bus_FART_8": {
+  "id": "bus_FART_8",
   "label": "8",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "FART Auto",
+  "betreiber": "FART",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -8368,14 +8347,14 @@
    20265375
   ]
  },
- "bus_FART_Auto_370": {
-  "id": "bus_FART_Auto_370",
+ "bus_FART_370": {
+  "id": "bus_FART_370",
   "label": "370",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "FART Auto",
+  "betreiber": "FART",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -8394,14 +8373,14 @@
    20265377
   ]
  },
- "bus_SNL_Auto_490": {
-  "id": "bus_SNL_Auto_490",
+ "bus_SNL_490": {
+  "id": "bus_SNL_490",
   "label": "490",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SNL Auto",
+  "betreiber": "SNL",
   "network": "Arcobaleno",
   "osm_farbe": null,
   "mitte": [
@@ -8640,14 +8619,14 @@
    20981235
   ]
  },
- "bus_BuS_eb_603": {
-  "id": "bus_BuS_eb_603",
+ "bus_BuS_603": {
+  "id": "bus_BuS_603",
   "label": "603",
   "color": "2c95d1",
   "farbquelle": "engadin mobil Linien- und Zonenplan (Fahrplan 2027)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BuS/eb",
+  "betreiber": "BuS",
   "network": "CH-GR;Engadinmobil",
   "osm_farbe": null,
   "mitte": [

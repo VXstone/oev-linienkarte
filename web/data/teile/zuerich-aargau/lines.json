@@ -780,14 +780,14 @@
    11717209
   ]
  },
- "bus_SZU_Auto_170": {
-  "id": "bus_SZU_Auto_170",
+ "bus_SZU_170": {
+  "id": "bus_SZU_170",
   "label": "170",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -1642,14 +1642,14 @@
    10528777
   ]
  },
- "bus_PAZ_827": {
-  "id": "bus_PAZ_827",
+ "bus_PostAuto_AG_827": {
+  "id": "bus_PostAuto_AG_827",
   "label": "827",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -1668,14 +1668,14 @@
    2995928
   ]
  },
- "bus_PAZ_830": {
-  "id": "bus_PAZ_830",
+ "bus_PostAuto_AG_830~47.36_8.75": {
+  "id": "bus_PostAuto_AG_830~47.36_8.75",
   "label": "830",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -1720,19 +1720,19 @@
    10528774
   ]
  },
- "bus_S_dbadenbus_GmbH_7338": {
-  "id": "bus_S_dbadenbus_GmbH_7338",
+ "bus_S_dbadenbus_7338": {
+  "id": "bus_S_dbadenbus_7338",
   "label": "7338",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Verkehrsverbund Schwarzwald-Baar;Waldshuter Tarifverbund",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.6768,
-   8.362
+   47.7029,
+   8.4066
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -1744,14 +1744,14 @@
    109194
   ]
  },
- "bus_PAZ_245": {
-  "id": "bus_PAZ_245",
+ "bus_PostAuto_AG_245": {
+  "id": "bus_PostAuto_AG_245",
   "label": "245",
   "color": "fdb913",
   "farbquelle": "Postauto – liniennetz freiamt 2026 27 (13. Dezember 2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "A-Welle;ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -1782,14 +1782,14 @@
    20109899
   ]
  },
- "bus_PAZ_215": {
-  "id": "bus_PAZ_215",
+ "bus_PostAuto_AG_215~47.33_8.44": {
+  "id": "bus_PostAuto_AG_215~47.33_8.44",
   "label": "215",
-  "color": "fdb913",
-  "farbquelle": "Postauto – liniennetz freiamt 2026 27 (13. Dezember 2026)",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -2097,14 +2097,14 @@
    143618
   ]
  },
- "ferry_Z_richsee_Schifffahrtsgesellschaft_ZSG_Zuerichseeschif": {
-  "id": "ferry_Z_richsee_Schifffahrtsgesellschaft_ZSG_Zuerichseeschif",
+ "ferry_ZSG_Zuerichseeschiff": {
+  "id": "ferry_ZSG_Zuerichseeschiff",
   "label": "Zuerichseeschiff",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Zürichsee Schifffahrtsgesellschaft ZSG",
+  "betreiber": "ZSG",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -2227,14 +2227,14 @@
    7581668
   ]
  },
- "bus_PAZ_200": {
-  "id": "bus_PAZ_200",
+ "bus_PostAuto_AG_200~47.33_8.48": {
+  "id": "bus_PostAuto_AG_200~47.33_8.48",
   "label": "200",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -2321,14 +2321,14 @@
    11717189
   ]
  },
- "ferry_Schifffahrtsgesellschaft_Greifensee_SGG_Maur_Uster": {
-  "id": "ferry_Schifffahrtsgesellschaft_Greifensee_SGG_Maur_Uster",
+ "ferry_SGG_Maur_Uster": {
+  "id": "ferry_SGG_Maur_Uster",
   "label": "Maur-Uster",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Schifffahrtsgesellschaft Greifensee SGG",
+  "betreiber": "SGG",
   "network": "Zürcher Verkehrsverbund",
   "osm_farbe": null,
   "mitte": [
@@ -2452,14 +2452,14 @@
    11717899
   ]
  },
- "bus_PAZ_832": {
-  "id": "bus_PAZ_832",
+ "bus_PostAuto_AG_832~47.41_8.77": {
+  "id": "bus_PostAuto_AG_832~47.41_8.77",
   "label": "832",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -2482,14 +2482,14 @@
    11739967
   ]
  },
- "bus_PAZ_833": {
-  "id": "bus_PAZ_833",
+ "bus_PostAuto_AG_833~47.39_8.82": {
+  "id": "bus_PostAuto_AG_833~47.39_8.82",
   "label": "833",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -2809,14 +2809,14 @@
    20345372
   ]
  },
- "bus_PAZ_212": {
-  "id": "bus_PAZ_212",
+ "bus_PostAuto_AG_212~47.27_8.42": {
+  "id": "bus_PostAuto_AG_212~47.27_8.42",
   "label": "212",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -3390,14 +3390,14 @@
    8611712
   ]
  },
- "bus_PAZ_520": {
-  "id": "bus_PAZ_520",
+ "bus_PostAuto_AG_520": {
+  "id": "bus_PostAuto_AG_520",
   "label": "520",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -3416,19 +3416,19 @@
    2833812
   ]
  },
- "bus_S_dbadenbus_GmbH_7334": {
-  "id": "bus_S_dbadenbus_GmbH_7334",
+ "bus_S_dbadenbus_7334": {
+  "id": "bus_S_dbadenbus_7334",
   "label": "7334",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.5672,
-   8.0693
+   47.6236,
+   8.2103
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -3440,19 +3440,19 @@
    1070486
   ]
  },
- "bus_S_dbadenbus_GmbH_7325_2": {
-  "id": "bus_S_dbadenbus_GmbH_7325_2",
+ "bus_S_dbadenbus_7325_2": {
+  "id": "bus_S_dbadenbus_7325_2",
   "label": "7325.2",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.561,
-   8.0893
+   47.5698,
+   8.0975
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -3475,8 +3475,8 @@
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": null,
   "mitte": [
-   47.6211,
-   8.1991
+   47.6226,
+   8.2065
   ],
   "betreiber_osm": [
    "Waldshuter Tarifverbund"
@@ -3810,14 +3810,14 @@
    1152897
   ]
  },
- "bus_SZU_Auto_156": {
-  "id": "bus_SZU_Auto_156",
+ "bus_SZU_156": {
+  "id": "bus_SZU_156",
   "label": "156",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 03 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -3874,14 +3874,14 @@
    11742632
   ]
  },
- "bus_PAZ_227": {
-  "id": "bus_PAZ_227",
+ "bus_PostAuto_AG_227": {
+  "id": "bus_PostAuto_AG_227",
   "label": "227",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -3904,14 +3904,14 @@
    5681727
   ]
  },
- "bus_PAZ_201": {
-  "id": "bus_PAZ_201",
+ "bus_PostAuto_AG_201~47.37_8.46": {
+  "id": "bus_PostAuto_AG_201~47.37_8.46",
   "label": "201",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -3960,14 +3960,14 @@
    11732019
   ]
  },
- "bus_PAZ_223": {
-  "id": "bus_PAZ_223",
+ "bus_PostAuto_AG_223~47.25_8.48": {
+  "id": "bus_PostAuto_AG_223~47.25_8.48",
   "label": "223",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -3986,14 +3986,14 @@
    1279646
   ]
  },
- "bus_PAZ_240": {
-  "id": "bus_PAZ_240",
+ "bus_PostAuto_AG_240": {
+  "id": "bus_PostAuto_AG_240",
   "label": "240",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -4042,14 +4042,14 @@
    16855317
   ]
  },
- "bus_PAZ_235": {
-  "id": "bus_PAZ_235",
+ "bus_PostAuto_AG_235": {
+  "id": "bus_PostAuto_AG_235",
   "label": "235",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -4072,14 +4072,14 @@
    11742635
   ]
  },
- "bus_PAZ_280": {
-  "id": "bus_PAZ_280",
+ "bus_PostAuto_AG_280": {
+  "id": "bus_PostAuto_AG_280",
   "label": "280",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -4124,14 +4124,14 @@
    2799200
   ]
  },
- "bus_PAZ_205": {
-  "id": "bus_PAZ_205",
+ "bus_PostAuto_AG_205~47.32_8.45": {
+  "id": "bus_PostAuto_AG_205~47.32_8.45",
   "label": "205",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -4176,14 +4176,14 @@
    1321566
   ]
  },
- "bus_PAZ_521": {
-  "id": "bus_PAZ_521",
+ "bus_PostAuto_AG_521~47.49_8.59": {
+  "id": "bus_PostAuto_AG_521~47.49_8.59",
   "label": "521",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -4280,14 +4280,14 @@
    2820385
   ]
  },
- "bus_PAZ_221": {
-  "id": "bus_PAZ_221",
+ "bus_PostAuto_AG_221~47.34_8.47": {
+  "id": "bus_PostAuto_AG_221~47.34_8.47",
   "label": "221",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -4687,14 +4687,14 @@
    10579234
   ]
  },
- "bus_PAZ_510": {
-  "id": "bus_PAZ_510",
+ "bus_PostAuto_AG_510": {
+  "id": "bus_PostAuto_AG_510",
   "label": "510",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -5151,14 +5151,14 @@
    2001862
   ]
  },
- "bus_SZU_Auto_127": {
-  "id": "bus_SZU_Auto_127",
+ "bus_SZU_127": {
+  "id": "bus_SZU_127",
   "label": "127",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffffff",
   "mitte": [
@@ -5175,14 +5175,14 @@
    2004944
   ]
  },
- "bus_SZU_Auto_126": {
-  "id": "bus_SZU_Auto_126",
+ "bus_SZU_126": {
+  "id": "bus_SZU_126",
   "label": "126",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffffff",
   "mitte": [
@@ -5201,14 +5201,14 @@
    2005020
   ]
  },
- "bus_SZU_Auto_122": {
-  "id": "bus_SZU_Auto_122",
+ "bus_SZU_122": {
+  "id": "bus_SZU_122",
   "label": "122",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffffff",
   "mitte": [
@@ -5231,14 +5231,14 @@
    2005140
   ]
  },
- "bus_SZU_Auto_128": {
-  "id": "bus_SZU_Auto_128",
+ "bus_SZU_128": {
+  "id": "bus_SZU_128",
   "label": "128",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -5257,14 +5257,14 @@
    2005279
   ]
  },
- "bus_SZU_Auto_121": {
-  "id": "bus_SZU_Auto_121",
+ "bus_SZU_121": {
+  "id": "bus_SZU_121",
   "label": "121",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 62 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffffff",
   "mitte": [
@@ -5291,14 +5291,14 @@
    20054266
   ]
  },
- "bus_SZU_Auto_125": {
-  "id": "bus_SZU_Auto_125",
+ "bus_SZU_125": {
+  "id": "bus_SZU_125",
   "label": "125",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffffff",
   "mitte": [
@@ -5315,14 +5315,14 @@
    2005859
   ]
  },
- "bus_SZU_Auto_150": {
-  "id": "bus_SZU_Auto_150",
+ "bus_SZU_150": {
+  "id": "bus_SZU_150",
   "label": "150",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -5345,14 +5345,14 @@
    2006540
   ]
  },
- "bus_SZU_Auto_160": {
-  "id": "bus_SZU_Auto_160",
+ "bus_SZU_160": {
+  "id": "bus_SZU_160",
   "label": "160",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -5371,14 +5371,14 @@
    2008539
   ]
  },
- "bus_SZU_Auto_155": {
-  "id": "bus_SZU_Auto_155",
+ "bus_SZU_155": {
+  "id": "bus_SZU_155",
   "label": "155",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -5397,14 +5397,14 @@
    2009848
   ]
  },
- "bus_SZU_Auto_123": {
-  "id": "bus_SZU_Auto_123",
+ "bus_SZU_123": {
+  "id": "bus_SZU_123",
   "label": "123",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffffff",
   "mitte": [
@@ -5739,14 +5739,14 @@
    2084205
   ]
  },
- "bus_SZU_Auto_133": {
-  "id": "bus_SZU_Auto_133",
+ "bus_SZU_133": {
+  "id": "bus_SZU_133",
   "label": "133",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -5765,14 +5765,14 @@
    2087520
   ]
  },
- "bus_SZU_Auto_134": {
-  "id": "bus_SZU_Auto_134",
+ "bus_SZU_134": {
+  "id": "bus_SZU_134",
   "label": "134",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 62 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -5792,14 +5792,14 @@
    11719520
   ]
  },
- "bus_SZU_Auto_131": {
-  "id": "bus_SZU_Auto_131",
+ "bus_SZU_131": {
+  "id": "bus_SZU_131",
   "label": "131",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffffff",
   "mitte": [
@@ -5826,14 +5826,14 @@
    11721945
   ]
  },
- "bus_SZU_Auto_132": {
-  "id": "bus_SZU_Auto_132",
+ "bus_SZU_132": {
+  "id": "bus_SZU_132",
   "label": "132",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 62 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffffff",
   "mitte": [
@@ -5852,14 +5852,14 @@
    2087905
   ]
  },
- "bus_SZU_Auto_145": {
-  "id": "bus_SZU_Auto_145",
+ "bus_SZU_145": {
+  "id": "bus_SZU_145",
   "label": "145",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -5878,14 +5878,14 @@
    2088703
   ]
  },
- "bus_SZU_Auto_136": {
-  "id": "bus_SZU_Auto_136",
+ "bus_SZU_136": {
+  "id": "bus_SZU_136",
   "label": "136",
   "color": "82bfe7",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -5904,14 +5904,14 @@
    2088737
   ]
  },
- "bus_SZU_Auto_137": {
-  "id": "bus_SZU_Auto_137",
+ "bus_SZU_137": {
+  "id": "bus_SZU_137",
   "label": "137",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -6008,14 +6008,14 @@
    2093803
   ]
  },
- "bus_SZU_Auto_151": {
-  "id": "bus_SZU_Auto_151",
+ "bus_SZU_151": {
+  "id": "bus_SZU_151",
   "label": "151",
   "color": "82bfe7",
   "farbquelle": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -6034,14 +6034,14 @@
    2093992
   ]
  },
- "bus_SZU_Auto_152": {
-  "id": "bus_SZU_Auto_152",
+ "bus_SZU_152": {
+  "id": "bus_SZU_152",
   "label": "152",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 41 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -6060,14 +6060,14 @@
    20040161
   ]
  },
- "bus_SZU_Auto_153": {
-  "id": "bus_SZU_Auto_153",
+ "bus_SZU_153": {
+  "id": "bus_SZU_153",
   "label": "153",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 41 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -6090,14 +6090,14 @@
    16842825
   ]
  },
- "bus_SZU_Auto_140": {
-  "id": "bus_SZU_Auto_140",
+ "bus_SZU_140": {
+  "id": "bus_SZU_140",
   "label": "140",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -6128,14 +6128,14 @@
    16904761
   ]
  },
- "bus_SZU_Auto_142": {
-  "id": "bus_SZU_Auto_142",
+ "bus_SZU_142": {
+  "id": "bus_SZU_142",
   "label": "142",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 42 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": null,
   "mitte": [
@@ -6154,14 +6154,14 @@
    9756247
   ]
  },
- "bus_SZU_Auto_129": {
-  "id": "bus_SZU_Auto_129",
+ "bus_SZU_129": {
+  "id": "bus_SZU_129",
   "label": "129",
   "color": "82bfe7",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffffff",
   "mitte": [
@@ -6498,8 +6498,8 @@
    2245592
   ]
  },
- "bus_PostAuto_AG_520": {
-  "id": "bus_PostAuto_AG_520",
+ "bus_PostAuto_AG_520~47.19_8.95": {
+  "id": "bus_PostAuto_AG_520~47.19_8.95",
   "label": "520",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -6898,14 +6898,14 @@
    2323108
   ]
  },
- "bus_PAZ_543": {
-  "id": "bus_PAZ_543",
+ "bus_PostAuto_AG_543": {
+  "id": "bus_PostAuto_AG_543",
   "label": "543",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7396,14 +7396,14 @@
    2790913
   ]
  },
- "bus_PAZ_220": {
-  "id": "bus_PAZ_220",
+ "bus_PostAuto_AG_220~47.36_8.48": {
+  "id": "bus_PostAuto_AG_220~47.36_8.48",
   "label": "220",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7422,14 +7422,14 @@
    2804666
   ]
  },
- "bus_PAZ_225": {
-  "id": "bus_PAZ_225",
+ "bus_PostAuto_AG_225~47.28_8.47": {
+  "id": "bus_PostAuto_AG_225~47.28_8.47",
   "label": "225",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7478,14 +7478,14 @@
    8277324
   ]
  },
- "bus_PAZ_232": {
-  "id": "bus_PAZ_232",
+ "bus_PostAuto_AG_232~47.24_8.48": {
+  "id": "bus_PostAuto_AG_232~47.24_8.48",
   "label": "232",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7692,14 +7692,14 @@
    2828617
   ]
  },
- "bus_PAZ_501": {
-  "id": "bus_PAZ_501",
+ "bus_PostAuto_AG_501~47.52_8.54": {
+  "id": "bus_PostAuto_AG_501~47.52_8.54",
   "label": "501",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7718,14 +7718,14 @@
    2830000
   ]
  },
- "bus_PAZ_504": {
-  "id": "bus_PAZ_504",
+ "bus_PostAuto_AG_504~47.50_8.53": {
+  "id": "bus_PostAuto_AG_504~47.50_8.53",
   "label": "504",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7744,14 +7744,14 @@
    2831165
   ]
  },
- "bus_PAZ_515": {
-  "id": "bus_PAZ_515",
+ "bus_PostAuto_AG_515": {
+  "id": "bus_PostAuto_AG_515",
   "label": "515",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7804,14 +7804,14 @@
    9880864
   ]
  },
- "bus_PAZ_522": {
-  "id": "bus_PAZ_522",
+ "bus_PostAuto_AG_522~47.53_8.58": {
+  "id": "bus_PostAuto_AG_522~47.53_8.58",
   "label": "522",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7834,14 +7834,14 @@
    11745286
   ]
  },
- "bus_PAZ_525": {
-  "id": "bus_PAZ_525",
+ "bus_PostAuto_AG_525~47.50_8.51": {
+  "id": "bus_PostAuto_AG_525~47.50_8.51",
   "label": "525",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7860,14 +7860,14 @@
    2861913
   ]
  },
- "bus_PAZ_530": {
-  "id": "bus_PAZ_530",
+ "bus_PostAuto_AG_530": {
+  "id": "bus_PostAuto_AG_530",
   "label": "530",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7890,14 +7890,14 @@
    11745288
   ]
  },
- "bus_PAZ_531": {
-  "id": "bus_PAZ_531",
+ "bus_PostAuto_AG_531~47.48_8.56": {
+  "id": "bus_PostAuto_AG_531~47.48_8.56",
   "label": "531",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7916,14 +7916,14 @@
    2858241
   ]
  },
- "bus_PAZ_535": {
-  "id": "bus_PAZ_535",
+ "bus_PostAuto_AG_535": {
+  "id": "bus_PostAuto_AG_535",
   "label": "535",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7942,14 +7942,14 @@
    2859497
   ]
  },
- "bus_PAZ_540": {
-  "id": "bus_PAZ_540",
+ "bus_PostAuto_AG_540": {
+  "id": "bus_PostAuto_AG_540",
   "label": "540",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7972,14 +7972,14 @@
    11745290
   ]
  },
- "bus_PAZ_542": {
-  "id": "bus_PAZ_542",
+ "bus_PostAuto_AG_542~47.58_8.52": {
+  "id": "bus_PostAuto_AG_542~47.58_8.52",
   "label": "542",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -7998,14 +7998,14 @@
    2860025
   ]
  },
- "bus_PAZ_545": {
-  "id": "bus_PAZ_545",
+ "bus_PostAuto_AG_545": {
+  "id": "bus_PostAuto_AG_545",
   "label": "545",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8028,14 +8028,14 @@
    11745280
   ]
  },
- "bus_PAZ_546": {
-  "id": "bus_PAZ_546",
+ "bus_PostAuto_AG_546": {
+  "id": "bus_PostAuto_AG_546",
   "label": "546",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8110,14 +8110,14 @@
    11742156
   ]
  },
- "bus_PAZ_612": {
-  "id": "bus_PAZ_612",
+ "bus_PostAuto_AG_612~47.57_8.73": {
+  "id": "bus_PostAuto_AG_612~47.57_8.73",
   "label": "612",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8140,14 +8140,14 @@
    11744014
   ]
  },
- "bus_PAZ_615": {
-  "id": "bus_PAZ_615",
+ "bus_PostAuto_AG_615": {
+  "id": "bus_PostAuto_AG_615",
   "label": "615",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8170,14 +8170,14 @@
    11744012
   ]
  },
- "bus_PAZ_620": {
-  "id": "bus_PAZ_620",
+ "bus_PostAuto_AG_620~47.64_8.63": {
+  "id": "bus_PostAuto_AG_620~47.64_8.63",
   "label": "620",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8390,14 +8390,14 @@
    2896581
   ]
  },
- "bus_PAZ_529": {
-  "id": "bus_PAZ_529",
+ "bus_PostAuto_AG_529": {
+  "id": "bus_PostAuto_AG_529",
   "label": "529",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8416,14 +8416,14 @@
    2897261
   ]
  },
- "bus_PAZ_670": {
-  "id": "bus_PAZ_670",
+ "bus_PostAuto_AG_670~47.54_8.65": {
+  "id": "bus_PostAuto_AG_670~47.54_8.65",
   "label": "670",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8468,14 +8468,14 @@
    2903823
   ]
  },
- "bus_PAZ_675": {
-  "id": "bus_PAZ_675",
+ "bus_PostAuto_AG_675": {
+  "id": "bus_PostAuto_AG_675",
   "label": "675",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8498,14 +8498,14 @@
    16829144
   ]
  },
- "bus_PAZ_676": {
-  "id": "bus_PAZ_676",
+ "bus_PostAuto_AG_676": {
+  "id": "bus_PostAuto_AG_676",
   "label": "676",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8532,14 +8532,14 @@
    20147864
   ]
  },
- "bus_PAZ_680": {
-  "id": "bus_PAZ_680",
+ "bus_PostAuto_AG_680": {
+  "id": "bus_PostAuto_AG_680",
   "label": "680",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8792,14 +8792,14 @@
    2926655
   ]
  },
- "bus_PAZ_809": {
-  "id": "bus_PAZ_809",
+ "bus_PostAuto_AG_809": {
+  "id": "bus_PostAuto_AG_809",
   "label": "809",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8818,14 +8818,14 @@
    2961705
   ]
  },
- "bus_PAZ_825": {
-  "id": "bus_PAZ_825",
+ "bus_PostAuto_AG_825~47.41_8.80": {
+  "id": "bus_PostAuto_AG_825~47.41_8.80",
   "label": "825",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8844,14 +8844,14 @@
    2994221
   ]
  },
- "bus_PAZ_835": {
-  "id": "bus_PAZ_835",
+ "bus_PostAuto_AG_835": {
+  "id": "bus_PostAuto_AG_835",
   "label": "835",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -8874,14 +8874,14 @@
    11739916
   ]
  },
- "bus_PAZ_837": {
-  "id": "bus_PAZ_837",
+ "bus_PostAuto_AG_837~47.36_8.81": {
+  "id": "bus_PostAuto_AG_837~47.36_8.81",
   "label": "837",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -9086,19 +9086,19 @@
    10526214
   ]
  },
- "bus_S_dbadenbus_GmbH_7342": {
-  "id": "bus_S_dbadenbus_GmbH_7342",
+ "bus_S_dbadenbus_7342": {
+  "id": "bus_S_dbadenbus_7342",
   "label": "7342",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.6143,
-   8.2392
+   47.6546,
+   8.2492
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -9174,14 +9174,14 @@
    4046845
   ]
  },
- "bus_PAZ_682": {
-  "id": "bus_PAZ_682",
+ "bus_PostAuto_AG_682~47.47_8.86": {
+  "id": "bus_PostAuto_AG_682~47.47_8.86",
   "label": "682",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -9211,8 +9211,8 @@
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": "ff0000",
   "mitte": [
-   47.5586,
-   7.9713
+   47.5589,
+   7.9701
   ],
   "betreiber_osm": [
    "CityBus Bad Säckingen"
@@ -9334,14 +9334,14 @@
    12043588
   ]
  },
- "bus_PAZ_859": {
-  "id": "bus_PAZ_859",
+ "bus_PostAuto_AG_859": {
+  "id": "bus_PostAuto_AG_859",
   "label": "859",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -9798,14 +9798,14 @@
    20345373
   ]
  },
- "bus_PAZ_N60": {
-  "id": "bus_PAZ_N60",
+ "bus_PostAuto_AG_N60": {
+  "id": "bus_PostAuto_AG_N60",
   "label": "N60",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -10138,14 +10138,14 @@
    15004500
   ]
  },
- "bus_PAZ_236": {
-  "id": "bus_PAZ_236",
+ "bus_PostAuto_AG_236": {
+  "id": "bus_PostAuto_AG_236",
   "label": "236",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10168,14 +10168,14 @@
    11742634
   ]
  },
- "bus_PAZ_229": {
-  "id": "bus_PAZ_229",
+ "bus_PostAuto_AG_229~47.34_8.47": {
+  "id": "bus_PostAuto_AG_229~47.34_8.47",
   "label": "229",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10194,14 +10194,14 @@
    8273561
   ]
  },
- "bus_PAZ_228": {
-  "id": "bus_PAZ_228",
+ "bus_PostAuto_AG_228~47.32_8.47": {
+  "id": "bus_PostAuto_AG_228~47.32_8.47",
   "label": "228",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10222,14 +10222,14 @@
    16946613
   ]
  },
- "bus_PAZ_210": {
-  "id": "bus_PAZ_210",
+ "bus_PostAuto_AG_210~47.34_8.49": {
+  "id": "bus_PostAuto_AG_210~47.34_8.49",
   "label": "210",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10380,14 +10380,14 @@
    11533939
   ]
  },
- "bus_PAZ_677": {
-  "id": "bus_PAZ_677",
+ "bus_PostAuto_AG_677": {
+  "id": "bus_PostAuto_AG_677",
   "label": "677",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10406,14 +10406,14 @@
    9535754
   ]
  },
- "bus_PAZ_671": {
-  "id": "bus_PAZ_671",
+ "bus_PostAuto_AG_671": {
+  "id": "bus_PostAuto_AG_671",
   "label": "671",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10612,14 +10612,14 @@
    10824205
   ]
  },
- "bus_PAZ_524": {
-  "id": "bus_PAZ_524",
+ "bus_PostAuto_AG_524~47.47_8.59": {
+  "id": "bus_PostAuto_AG_524~47.47_8.59",
   "label": "524",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10638,14 +10638,14 @@
    9660303
   ]
  },
- "bus_PAZ_502": {
-  "id": "bus_PAZ_502",
+ "bus_PostAuto_AG_502~47.52_8.55": {
+  "id": "bus_PostAuto_AG_502~47.52_8.55",
   "label": "502",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10712,14 +10712,14 @@
    9748670
   ]
  },
- "bus_PAZ_831": {
-  "id": "bus_PAZ_831",
+ "bus_PostAuto_AG_831~47.39_8.77": {
+  "id": "bus_PostAuto_AG_831~47.39_8.77",
   "label": "831",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10738,14 +10738,14 @@
    9815776
   ]
  },
- "bus_PAZ_555": {
-  "id": "bus_PAZ_555",
+ "bus_PostAuto_AG_555~47.50_8.40": {
+  "id": "bus_PostAuto_AG_555~47.50_8.40",
   "label": "555",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10764,14 +10764,14 @@
    9873842
   ]
  },
- "bus_PAZ_679": {
-  "id": "bus_PAZ_679",
+ "bus_PostAuto_AG_679": {
+  "id": "bus_PostAuto_AG_679",
   "label": "679",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10840,14 +10840,14 @@
    9916776
   ]
  },
- "bus_PAZ_826": {
-  "id": "bus_PAZ_826",
+ "bus_PostAuto_AG_826~47.39_8.77": {
+  "id": "bus_PostAuto_AG_826~47.39_8.77",
   "label": "826",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -10934,14 +10934,14 @@
    10843422
   ]
  },
- "bus_PAZ_N53": {
-  "id": "bus_PAZ_N53",
+ "bus_PostAuto_AG_N53": {
+  "id": "bus_PostAuto_AG_N53",
   "label": "N53",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -10958,14 +10958,14 @@
    10468181
   ]
  },
- "bus_PAZ_214": {
-  "id": "bus_PAZ_214",
+ "bus_PostAuto_AG_214~47.28_8.43": {
+  "id": "bus_PostAuto_AG_214~47.28_8.43",
   "label": "214",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -11184,14 +11184,14 @@
    10532084
   ]
  },
- "bus_PAZ_N82": {
-  "id": "bus_PAZ_N82",
+ "bus_PostAuto_AG_N82": {
+  "id": "bus_PostAuto_AG_N82",
   "label": "N82",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -11420,14 +11420,14 @@
    10535093
   ]
  },
- "bus_PAZ_N54": {
-  "id": "bus_PAZ_N54",
+ "bus_PostAuto_AG_N54": {
+  "id": "bus_PostAuto_AG_N54",
   "label": "N54",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -11446,14 +11446,14 @@
    15100661
   ]
  },
- "bus_PAZ_N52": {
-  "id": "bus_PAZ_N52",
+ "bus_PostAuto_AG_N52": {
+  "id": "bus_PostAuto_AG_N52",
   "label": "N52",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -11474,14 +11474,14 @@
    15100662
   ]
  },
- "bus_PAZ_N51": {
-  "id": "bus_PAZ_N51",
+ "bus_PostAuto_AG_N51": {
+  "id": "bus_PostAuto_AG_N51",
   "label": "N51",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -11500,14 +11500,14 @@
    10547169
   ]
  },
- "bus_PAZ_N24": {
-  "id": "bus_PAZ_N24",
+ "bus_PostAuto_AG_N24": {
+  "id": "bus_PostAuto_AG_N24",
   "label": "N24",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -11528,14 +11528,14 @@
    11742625
   ]
  },
- "bus_PAZ_N23": {
-  "id": "bus_PAZ_N23",
+ "bus_PostAuto_AG_N23": {
+  "id": "bus_PostAuto_AG_N23",
   "label": "N23",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -11552,14 +11552,14 @@
    10550625
   ]
  },
- "bus_PAZ_N22": {
-  "id": "bus_PAZ_N22",
+ "bus_PostAuto_AG_N22": {
+  "id": "bus_PostAuto_AG_N22",
   "label": "N22",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -11576,14 +11576,14 @@
    10550626
   ]
  },
- "bus_SZU_Auto_N29": {
-  "id": "bus_SZU_Auto_N29",
+ "bus_SZU_N29": {
+  "id": "bus_SZU_N29",
   "label": "N29",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -11602,14 +11602,14 @@
    15031478
   ]
  },
- "bus_SZU_Auto_N26": {
-  "id": "bus_SZU_Auto_N26",
+ "bus_SZU_N26": {
+  "id": "bus_SZU_N26",
   "label": "N26",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -11680,14 +11680,14 @@
    15058660
   ]
  },
- "bus_PAZ_N61": {
-  "id": "bus_PAZ_N61",
+ "bus_PostAuto_AG_N61": {
+  "id": "bus_PostAuto_AG_N61",
   "label": "N61",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -11766,14 +11766,14 @@
    15061840
   ]
  },
- "bus_PAZ_N64": {
-  "id": "bus_PAZ_N64",
+ "bus_PostAuto_AG_N64": {
+  "id": "bus_PostAuto_AG_N64",
   "label": "N64",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -11816,14 +11816,14 @@
    15058668
   ]
  },
- "bus_PAZ_N68": {
-  "id": "bus_PAZ_N68",
+ "bus_PostAuto_AG_N68": {
+  "id": "bus_PostAuto_AG_N68",
   "label": "N68",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -12074,19 +12074,19 @@
    10746455
   ]
  },
- "bus_S_dbadenbus_GmbH_7324": {
-  "id": "bus_S_dbadenbus_GmbH_7324",
+ "bus_S_dbadenbus_7324": {
+  "id": "bus_S_dbadenbus_7324",
   "label": "7324",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.5848,
-   8.1116
+   47.6072,
+   8.083
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -12098,19 +12098,19 @@
    10748716
   ]
  },
- "bus_S_dbadenbus_GmbH_7340_1": {
-  "id": "bus_S_dbadenbus_GmbH_7340_1",
+ "bus_S_dbadenbus_7340_1": {
+  "id": "bus_S_dbadenbus_7340_1",
   "label": "7340.1",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.5757,
-   8.33
+   47.5977,
+   8.3278
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -13501,19 +13501,19 @@
    12043586
   ]
  },
- "bus_S_dbadenbus_GmbH_7342_3": {
-  "id": "bus_S_dbadenbus_GmbH_7342_3",
+ "bus_S_dbadenbus_7342_3": {
+  "id": "bus_S_dbadenbus_7342_3",
   "label": "7342.3",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.6143,
-   8.2392
+   47.6849,
+   8.2588
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -13942,14 +13942,14 @@
    15029450
   ]
  },
- "bus_SZU_Auto_N28": {
-  "id": "bus_SZU_Auto_N28",
+ "bus_SZU_N28": {
+  "id": "bus_SZU_N28",
   "label": "N28",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -13968,14 +13968,14 @@
    15031479
   ]
  },
- "bus_SZU_Auto_N25": {
-  "id": "bus_SZU_Auto_N25",
+ "bus_SZU_N25": {
+  "id": "bus_SZU_N25",
   "label": "N25",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -14046,14 +14046,14 @@
    15061842
   ]
  },
- "bus_PAZ_N59": {
-  "id": "bus_PAZ_N59",
+ "bus_PostAuto_AG_N59": {
+  "id": "bus_PostAuto_AG_N59",
   "label": "N59",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -14170,14 +14170,14 @@
    15097874
   ]
  },
- "bus_PAZ_N50": {
-  "id": "bus_PAZ_N50",
+ "bus_PostAuto_AG_N50": {
+  "id": "bus_PostAuto_AG_N50",
   "label": "N50",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -14276,19 +14276,19 @@
    15761865
   ]
  },
- "bus_S_badenbus_GmbH_7326": {
-  "id": "bus_S_badenbus_GmbH_7326",
+ "bus_S_dbadenbus_7326": {
+  "id": "bus_S_dbadenbus_7326",
   "label": "7326",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Sübadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": null,
   "mitte": [
-   47.5575,
-   8.002
+   47.5885,
+   8.0345
   ],
   "betreiber_osm": [
    "Sübadenbus GmbH"
@@ -14300,19 +14300,19 @@
    15865256
   ]
  },
- "bus_S_dbadenbus_GmbH_7330": {
-  "id": "bus_S_dbadenbus_GmbH_7330",
+ "bus_S_dbadenbus_7330": {
+  "id": "bus_S_dbadenbus_7330",
   "label": "7330",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": null,
   "mitte": [
-   47.5648,
-   8.0626
+   47.595,
+   8.0292
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -14335,8 +14335,8 @@
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": null,
   "mitte": [
-   47.5633,
-   8.0568
+   47.5848,
+   8.0676
   ],
   "betreiber_osm": [
    "WTV"
@@ -14506,19 +14506,19 @@
    16946487
   ]
  },
- "bus_S_dbadenbus_GmbH_7318": {
-  "id": "bus_S_dbadenbus_GmbH_7318",
+ "bus_S_dbadenbus_7318": {
+  "id": "bus_S_dbadenbus_7318",
   "label": "7318",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": null,
   "mitte": [
-   47.6211,
-   8.1991
+   47.6184,
+   8.1926
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -14530,19 +14530,19 @@
    17597093
   ]
  },
- "bus_S_dbadenbus_GmbH_7341": {
-  "id": "bus_S_dbadenbus_GmbH_7341",
+ "bus_S_dbadenbus_7341": {
+  "id": "bus_S_dbadenbus_7341",
   "label": "7341",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Waldshuter Tarifverbund",
   "osm_farbe": null,
   "mitte": [
-   47.6145,
-   8.2404
+   47.6514,
+   8.2484
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -14868,14 +14868,14 @@
    20051218
   ]
  },
- "bus_PAZ_N58": {
-  "id": "bus_PAZ_N58",
+ "bus_PostAuto_AG_N58": {
+  "id": "bus_PostAuto_AG_N58",
   "label": "N58",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -14968,14 +14968,14 @@
    20332903
   ]
  },
- "bus_AVA_szr_N28": {
-  "id": "bus_AVA_szr_N28",
+ "bus_AVA_N28": {
+  "id": "bus_AVA_N28",
   "label": "N28",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle",
   "osm_farbe": "000000",
   "mitte": [
@@ -15024,14 +15024,14 @@
    23098130
   ]
  },
- "bus_SZU_Auto_120": {
-  "id": "bus_SZU_Auto_120",
+ "bus_SZU_120": {
+  "id": "bus_SZU_120",
   "label": "120",
   "color": "85c2eb",
   "farbquelle": "ZVV – Regionalnetz 43 (13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "SZU Auto",
+  "betreiber": "SZU",
   "network": "ZVV",
   "osm_farbe": "ffffff",
   "mitte": [
@@ -15050,14 +15050,14 @@
    23122248
   ]
  },
- "bus_PAZ_505": {
-  "id": "bus_PAZ_505",
+ "bus_PostAuto_AG_505": {
+  "id": "bus_PostAuto_AG_505",
   "label": "505",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [

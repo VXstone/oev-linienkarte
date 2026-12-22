@@ -40,8 +40,8 @@
   "network": "Verkehrsverbund Hegau-Bodensee",
   "osm_farbe": null,
   "mitte": [
-   47.6594,
-   9.1669
+   47.6639,
+   9.166
   ],
   "betreiber_osm": [
    "Stadtwerke Konstanz"
@@ -64,8 +64,8 @@
   "network": "Verkehrsverbund Hegau-Bodensee",
   "osm_farbe": null,
   "mitte": [
-   47.6594,
-   9.1669
+   47.6788,
+   9.1994
   ],
   "betreiber_osm": [
    "Stadtwerke Konstanz"
@@ -77,14 +77,14 @@
    109498
   ]
  },
- "bus_BOTG_941": {
-  "id": "bus_BOTG_941",
+ "bus_BOS_941": {
+  "id": "bus_BOS_941",
   "label": "941",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOTG",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -239,8 +239,8 @@
   "network": "Verkehrsverbund Vorarlberg",
   "osm_farbe": "c82128",
   "mitte": [
-   47.469,
-   9.6047
+   47.4784,
+   9.6643
   ],
   "betreiber_osm": [
    "Landbus Unterland"
@@ -265,8 +265,8 @@
   "network": "Verkehrsverbund Vorarlberg",
   "osm_farbe": "f68712",
   "mitte": [
-   47.4539,
-   9.6613
+   47.4848,
+   9.6872
   ],
   "betreiber_osm": [
    "Landbus Unterland"
@@ -489,8 +489,8 @@
   "network": "Verkehrsverbund Vorarlberg",
   "osm_farbe": null,
   "mitte": [
-   47.4087,
-   9.6473
+   47.4161,
+   9.6883
   ],
   "betreiber_osm": [
    "Landbus Unterland"
@@ -515,8 +515,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": "003881",
   "mitte": [
-   47.0653,
-   9.465
+   47.07,
+   9.5017
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -541,8 +541,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": "45a12b",
   "mitte": [
-   47.076,
-   9.4854
+   47.157,
+   9.5096
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -593,8 +593,8 @@
   "network": "Verkehrsverbund Vorarlberg",
   "osm_farbe": "f1e800",
   "mitte": [
-   47.4664,
-   9.6224
+   47.4318,
+   9.6535
   ],
   "betreiber_osm": [
    "Landbus Unterland"
@@ -619,8 +619,8 @@
   "network": "Verkehrsverbund Vorarlberg",
   "osm_farbe": "f1e800",
   "mitte": [
-   47.4559,
-   9.6537
+   47.4385,
+   9.6862
   ],
   "betreiber_osm": [
    "Landbus Unterland"
@@ -634,19 +634,19 @@
    3445816
   ]
  },
- "bus_BOS_rtb_323": {
-  "id": "bus_BOS_rtb_323",
+ "bus_BOS_323": {
+  "id": "bus_BOS_323",
   "label": "323",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind;Verkehrsverbund Vorarlberg",
   "osm_farbe": "918f90",
   "mitte": [
-   47.3914,
-   9.644
+   47.3997,
+   9.6893
   ],
   "betreiber_osm": [
    "BOS/rtb"
@@ -664,14 +664,14 @@
    20421737
   ]
  },
- "bus_BOS_rtb_335": {
-  "id": "bus_BOS_rtb_335",
+ "bus_BOS_335": {
+  "id": "bus_BOS_335",
   "label": "335",
   "color": "0000ff",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "0000ff",
   "mitte": [
@@ -698,19 +698,19 @@
    20421741
   ]
  },
- "bus_BOS_bsw_411": {
-  "id": "bus_BOS_bsw_411",
+ "bus_BOS_411": {
+  "id": "bus_BOS_411",
   "label": "411",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
-   47.2278,
-   9.4531
+   47.2267,
+   9.4526
   ],
   "betreiber_osm": [
    "BOS/bsw"
@@ -728,14 +728,14 @@
    11998210
   ]
  },
- "bus_BOS_bsw_412": {
-  "id": "bus_BOS_bsw_412",
+ "bus_BOS_412": {
+  "id": "bus_BOS_412",
   "label": "412",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -906,14 +906,14 @@
    12102363
   ]
  },
- "bus_BOTG_940": {
-  "id": "bus_BOTG_940",
+ "bus_BOS_940": {
+  "id": "bus_BOS_940",
   "label": "940",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOTG",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -988,14 +988,14 @@
    9520041
   ]
  },
- "bus_PAZ_605": {
-  "id": "bus_PAZ_605",
+ "bus_PostAuto_AG_605": {
+  "id": "bus_PostAuto_AG_605",
   "label": "605",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -1014,14 +1014,14 @@
    2869088
   ]
  },
- "bus_PAZ_621": {
-  "id": "bus_PAZ_621",
+ "bus_PostAuto_AG_621~47.63_8.70": {
+  "id": "bus_PostAuto_AG_621~47.63_8.70",
   "label": "621",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -1040,14 +1040,14 @@
    2874589
   ]
  },
- "bus_PAZ_806": {
-  "id": "bus_PAZ_806",
+ "bus_PostAuto_AG_806": {
+  "id": "bus_PostAuto_AG_806",
   "label": "806",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "Ostwind;ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -1070,14 +1070,14 @@
    11740716
   ]
  },
- "bus_PAZ_630": {
-  "id": "bus_PAZ_630",
+ "bus_PostAuto_AG_630~47.67_8.64": {
+  "id": "bus_PostAuto_AG_630~47.67_8.64",
   "label": "630",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -1098,14 +1098,14 @@
    9873834
   ]
  },
- "bus_PAZ_632": {
-  "id": "bus_PAZ_632",
+ "bus_PostAuto_AG_632~47.69_8.64": {
+  "id": "bus_PostAuto_AG_632~47.69_8.64",
   "label": "632",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -1456,8 +1456,8 @@
   "network": "Ostwind",
   "osm_farbe": "ef7a1a",
   "mitte": [
-   47.711,
-   8.7224
+   47.7124,
+   8.7231
   ],
   "betreiber_osm": [
    "VBSH"
@@ -1605,14 +1605,14 @@
    17033097
   ]
  },
- "bus_BOS_bsw_442": {
-  "id": "bus_BOS_bsw_442",
+ "bus_BOS_442": {
+  "id": "bus_BOS_442",
   "label": "442",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -1631,14 +1631,14 @@
    3180770
   ]
  },
- "bus_BOS_bsw_443": {
-  "id": "bus_BOS_bsw_443",
+ "bus_BOS_443": {
+  "id": "bus_BOS_443",
   "label": "443",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -1668,8 +1668,8 @@
   "network": "Verkehrsverbund Vorarlberg",
   "osm_farbe": "965709",
   "mitte": [
-   47.338,
-   9.5989
+   47.3513,
+   9.6278
   ],
   "betreiber_osm": [
    "Landbus Unterland"
@@ -1768,8 +1768,8 @@
   "network": "Verkehrsverbund Hegau-Bodensee",
   "osm_farbe": null,
   "mitte": [
-   47.6582,
-   8.8706
+   47.6889,
+   8.9886
   ],
   "betreiber_osm": [
    "Stadtbus Tuttlingen Klink GmbH"
@@ -2032,8 +2032,8 @@
   "network": "Verkehrsverbund Vorarlberg",
   "osm_farbe": "f033a3",
   "mitte": [
-   47.4432,
-   9.6552
+   47.4276,
+   9.6745
   ],
   "betreiber_osm": [
    "Landbus Unterland"
@@ -2058,8 +2058,8 @@
   "network": "Verkehrsverbund Vorarlberg",
   "osm_farbe": "00a650",
   "mitte": [
-   47.3683,
-   9.6591
+   47.3637,
+   9.6677
   ],
   "betreiber_osm": [
    "Landbus Unterland"
@@ -2084,8 +2084,8 @@
   "network": "Verkehrsverbund Vorarlberg",
   "osm_farbe": "f1e800",
   "mitte": [
-   47.338,
-   9.5989
+   47.3347,
+   9.5975
   ],
   "betreiber_osm": [
    "Landbus Oberes Rheintal"
@@ -2341,14 +2341,14 @@
    3559045
   ]
  },
- "bus_BOS_rtb_333": {
-  "id": "bus_BOS_rtb_333",
+ "bus_BOS_333": {
+  "id": "bus_BOS_333",
   "label": "333",
   "color": "0000ff",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "0000ff",
   "mitte": [
@@ -2945,14 +2945,14 @@
    10605139
   ]
  },
- "bus_BOS_wimo_733": {
-  "id": "bus_BOS_wimo_733",
+ "bus_BOS_733": {
+  "id": "bus_BOS_733",
   "label": "733",
   "color": "8acaaf",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "8acaaf",
   "mitte": [
@@ -2975,14 +2975,14 @@
    12048169
   ]
  },
- "bus_BOS_wimo_734": {
-  "id": "bus_BOS_wimo_734",
+ "bus_BOS_734": {
+  "id": "bus_BOS_734",
   "label": "734",
   "color": "10b080",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "10b080",
   "mitte": [
@@ -3005,14 +3005,14 @@
    10583037
   ]
  },
- "bus_BOS_bsw_432": {
-  "id": "bus_BOS_bsw_432",
+ "bus_BOS_432": {
+  "id": "bus_BOS_432",
   "label": "432",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -3050,8 +3050,8 @@
   "network": "Verkehrsverbund Hegau-Bodensee",
   "osm_farbe": null,
   "mitte": [
-   47.6594,
-   9.1669
+   47.666,
+   9.1771
   ],
   "betreiber_osm": [
    "Stadtwerke Konstanz"
@@ -3074,8 +3074,8 @@
   "network": "Ostwind;Verkehrsverbund Hegau-Bodensee",
   "osm_farbe": "cd853f",
   "mitte": [
-   47.6852,
-   8.828
+   47.7058,
+   8.8143
   ],
   "betreiber_osm": [
    "Südbadenbus"
@@ -3104,8 +3104,8 @@
   "network": "Verkehrsverbund Hegau-Bodensee",
   "osm_farbe": "cd853f",
   "mitte": [
-   47.7021,
-   8.7433
+   47.7085,
+   8.7386
   ],
   "betreiber_osm": [
    "Stadtbus Tuttlingen Klink GmbH"
@@ -3134,8 +3134,8 @@
   "network": "Verkehrsverbund Hegau-Bodensee",
   "osm_farbe": "cd853f",
   "mitte": [
-   47.7974,
-   8.6451
+   47.814,
+   8.6752
   ],
   "betreiber_osm": [
    "Stadtbus Tuttlingen Klink GmbH"
@@ -3146,19 +3146,19 @@
    6145648
   ]
  },
- "ferry_Schweizerische_Schifffahrtsgesellschaft_Untersee_und_R": {
-  "id": "ferry_Schweizerische_Schifffahrtsgesellschaft_Untersee_und_R",
+ "ferry_URh_3820": {
+  "id": "ferry_URh_3820",
   "label": "3820",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Schweizerische Schifffahrtsgesellschaft Untersee und Rhein",
+  "betreiber": "URh",
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.6544,
-   8.9239
+   47.6553,
+   8.9249
   ],
   "betreiber_osm": [
    "Schweizerische Schifffahrtsgesellschaft Untersee und Rhein"
@@ -3174,19 +3174,19 @@
    19043044
   ]
  },
- "ferry_Bodensee_Schiffsbetriebe_GmbH_1": {
-  "id": "ferry_Bodensee_Schiffsbetriebe_GmbH_1",
+ "ferry_BSB_1": {
+  "id": "ferry_BSB_1",
   "label": "1",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Bodensee-Schiffsbetriebe GmbH",
+  "betreiber": "BSB",
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.6603,
-   9.18
+   47.68,
+   9.2532
   ],
   "betreiber_osm": [
    "Bodensee-Schiffsbetriebe GmbH"
@@ -3280,14 +3280,14 @@
    10685960
   ]
  },
- "bus_BOS_wimo_732": {
-  "id": "bus_BOS_wimo_732",
+ "bus_BOS_732": {
+  "id": "bus_BOS_732",
   "label": "732",
   "color": "4a50a0",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "4a50a0",
   "mitte": [
@@ -3310,14 +3310,14 @@
    11693904
   ]
  },
- "bus_BOS_wimo_735": {
-  "id": "bus_BOS_wimo_735",
+ "bus_BOS_735": {
+  "id": "bus_BOS_735",
   "label": "735",
   "color": "90c01f",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "90c01f",
   "mitte": [
@@ -3347,8 +3347,8 @@
   "network": "Ostwind",
   "osm_farbe": "ef1f20",
   "mitte": [
-   47.6394,
-   9.2104
+   47.6397,
+   9.2017
   ],
   "betreiber_osm": [
    "PAG"
@@ -3532,14 +3532,14 @@
    10947240
   ]
  },
- "bus_BOS_rtb_301": {
-  "id": "bus_BOS_rtb_301",
+ "bus_BOS_301": {
+  "id": "bus_BOS_301",
   "label": "301",
   "color": "0000ff",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "0000ff",
   "mitte": [
@@ -3558,14 +3558,14 @@
    7479136
   ]
  },
- "bus_BOS_rtb_321": {
-  "id": "bus_BOS_rtb_321",
+ "bus_BOS_321": {
+  "id": "bus_BOS_321",
   "label": "321",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "918f90",
   "mitte": [
@@ -3672,14 +3672,14 @@
    10667410
   ]
  },
- "bus_BOS_wimo_722": {
-  "id": "bus_BOS_wimo_722",
+ "bus_BOS_722": {
+  "id": "bus_BOS_722",
   "label": "722",
   "color": "f0aa20",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "f0aa20",
   "mitte": [
@@ -3717,8 +3717,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": "d87266",
   "mitte": [
-   47.2235,
-   9.5078
+   47.2191,
+   9.5035
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -3743,8 +3743,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": "9c637d",
   "mitte": [
-   47.2235,
-   9.5078
+   47.1965,
+   9.5022
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -3773,8 +3773,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": "0094d8",
   "mitte": [
-   47.1299,
-   9.4859
+   47.1239,
+   9.4876
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -3799,8 +3799,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": "003881",
   "mitte": [
-   47.1679,
-   9.483
+   47.1694,
+   9.4909
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -3822,14 +3822,14 @@
    18431368
   ]
  },
- "bus_BOS_wimo_702": {
-  "id": "bus_BOS_wimo_702",
+ "bus_BOS_702": {
+  "id": "bus_BOS_702",
   "label": "702",
   "color": "009fe0",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "009fe0",
   "mitte": [
@@ -3874,14 +3874,14 @@
    10663744
   ]
  },
- "bus_BOS_wimo_706": {
-  "id": "bus_BOS_wimo_706",
+ "bus_BOS_706": {
+  "id": "bus_BOS_706",
   "label": "706",
   "color": "9070b0",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "9070b0",
   "mitte": [
@@ -3904,14 +3904,14 @@
    11891185
   ]
  },
- "bus_BOS_bsw_420": {
-  "id": "bus_BOS_bsw_420",
+ "bus_BOS_420": {
+  "id": "bus_BOS_420",
   "label": "420",
   "color": "ba7aaa",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "ba7aaa",
   "mitte": [
@@ -3934,14 +3934,14 @@
    12128199
   ]
  },
- "bus_BOS_bsw_400": {
-  "id": "bus_BOS_bsw_400",
+ "bus_BOS_400": {
+  "id": "bus_BOS_400",
   "label": "400",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -3964,14 +3964,14 @@
    12121959
   ]
  },
- "bus_BOS_wimo_705": {
-  "id": "bus_BOS_wimo_705",
+ "bus_BOS_705": {
+  "id": "bus_BOS_705",
   "label": "705",
   "color": "bfa0cf",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "bfa0cf",
   "mitte": [
@@ -4001,8 +4001,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": "fcc300",
   "mitte": [
-   47.0641,
-   9.4626
+   47.1465,
+   9.5136
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -4078,14 +4078,14 @@
    10663401
   ]
  },
- "bus_BOS_wimo_736": {
-  "id": "bus_BOS_wimo_736",
+ "bus_BOS_736": {
+  "id": "bus_BOS_736",
   "label": "736",
   "color": "ea5080",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "ea5080",
   "mitte": [
@@ -4275,14 +4275,14 @@
    10608575
   ]
  },
- "bus_PAZ_623": {
-  "id": "bus_PAZ_623",
+ "bus_PostAuto_AG_623~47.62_8.69": {
+  "id": "bus_PostAuto_AG_623~47.62_8.69",
   "label": "623",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -4335,14 +4335,14 @@
    12102365
   ]
  },
- "bus_BOS_wimo_703": {
-  "id": "bus_BOS_wimo_703",
+ "bus_BOS_703": {
+  "id": "bus_BOS_703",
   "label": "703",
   "color": "e00000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "e00000",
   "mitte": [
@@ -4361,14 +4361,14 @@
    10588032
   ]
  },
- "bus_BOS_wimo_704": {
-  "id": "bus_BOS_wimo_704",
+ "bus_BOS_704": {
+  "id": "bus_BOS_704",
   "label": "704",
   "color": "c9d000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "c9d000",
   "mitte": [
@@ -4387,14 +4387,14 @@
    10588033
   ]
  },
- "bus_BOS_wimo_701": {
-  "id": "bus_BOS_wimo_701",
+ "bus_BOS_701": {
+  "id": "bus_BOS_701",
   "label": "701",
   "color": "80d0ff",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "80d0ff",
   "mitte": [
@@ -4477,14 +4477,14 @@
    11890200
   ]
  },
- "bus_BOS_wimo_761": {
-  "id": "bus_BOS_wimo_761",
+ "bus_BOS_761": {
+  "id": "bus_BOS_761",
   "label": "761",
   "color": "ea600a",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "ea600a",
   "mitte": [
@@ -4591,14 +4591,14 @@
    11510993
   ]
  },
- "bus_PAZ_681": {
-  "id": "bus_PAZ_681",
+ "bus_PostAuto_AG_681~47.50_8.88": {
+  "id": "bus_PostAuto_AG_681~47.50_8.88",
   "label": "681",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -4669,14 +4669,14 @@
    11981770
   ]
  },
- "bus_PAZ_N65": {
-  "id": "bus_PAZ_N65",
+ "bus_PostAuto_AG_N65": {
+  "id": "bus_PostAuto_AG_N65",
   "label": "N65",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -4693,14 +4693,14 @@
    10554057
   ]
  },
- "bus_PAZ_N69": {
-  "id": "bus_PAZ_N69",
+ "bus_PostAuto_AG_N69": {
+  "id": "bus_PostAuto_AG_N69",
   "label": "N69",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "000000",
   "mitte": [
@@ -4783,14 +4783,14 @@
    12102751
   ]
  },
- "bus_BOS_rtb_305": {
-  "id": "bus_BOS_rtb_305",
+ "bus_BOS_305": {
+  "id": "bus_BOS_305",
   "label": "305",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -4835,14 +4835,14 @@
    10605143
   ]
  },
- "bus_BOS_rtb_251": {
-  "id": "bus_BOS_rtb_251",
+ "bus_BOS_251": {
+  "id": "bus_BOS_251",
   "label": "251",
   "color": "ea1f2f",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "ea1f2f",
   "mitte": [
@@ -4861,14 +4861,14 @@
    11981769
   ]
  },
- "bus_BOS_rtb_252": {
-  "id": "bus_BOS_rtb_252",
+ "bus_BOS_252": {
+  "id": "bus_BOS_252",
   "label": "252",
   "color": "00aa50",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "00aa50",
   "mitte": [
@@ -4887,14 +4887,14 @@
    11981768
   ]
  },
- "bus_BOS_rtb_253": {
-  "id": "bus_BOS_rtb_253",
+ "bus_BOS_253": {
+  "id": "bus_BOS_253",
   "label": "253",
   "color": "905f30",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "905f30",
   "mitte": [
@@ -5222,8 +5222,8 @@
   "network": "Ostwind",
   "osm_farbe": "ffcc00",
   "mitte": [
-   47.6332,
-   9.2218
+   47.6335,
+   9.2215
   ],
   "betreiber_osm": [
    "PAG"
@@ -5289,14 +5289,14 @@
    10686534
   ]
  },
- "bus_BOTG_943": {
-  "id": "bus_BOTG_943",
+ "bus_BOS_943": {
+  "id": "bus_BOS_943",
   "label": "943",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOTG",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5321,14 +5321,14 @@
    15660213
   ]
  },
- "bus_BOTG_942": {
-  "id": "bus_BOTG_942",
+ "bus_BOS_942": {
+  "id": "bus_BOS_942",
   "label": "942",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOTG",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5381,14 +5381,14 @@
    10694896
   ]
  },
- "bus_BOS_rtb_302": {
-  "id": "bus_BOS_rtb_302",
+ "bus_BOS_302": {
+  "id": "bus_BOS_302",
   "label": "302",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5407,14 +5407,14 @@
    10807438
   ]
  },
- "bus_BOS_rtb_353": {
-  "id": "bus_BOS_rtb_353",
+ "bus_BOS_353": {
+  "id": "bus_BOS_353",
   "label": "353",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5431,14 +5431,14 @@
    10868528
   ]
  },
- "bus_BOS_rtb_304": {
-  "id": "bus_BOS_rtb_304",
+ "bus_BOS_304": {
+  "id": "bus_BOS_304",
   "label": "304",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5487,14 +5487,14 @@
    10947975
   ]
  },
- "bus_BOS_bsw_429": {
-  "id": "bus_BOS_bsw_429",
+ "bus_BOS_429": {
+  "id": "bus_BOS_429",
   "label": "429",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5565,14 +5565,14 @@
    10949829
   ]
  },
- "bus_BOS_bsw_431": {
-  "id": "bus_BOS_bsw_431",
+ "bus_BOS_431": {
+  "id": "bus_BOS_431",
   "label": "431",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5591,14 +5591,14 @@
    11999469
   ]
  },
- "bus_BOS_bsw_430": {
-  "id": "bus_BOS_bsw_430",
+ "bus_BOS_430": {
+  "id": "bus_BOS_430",
   "label": "430",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5615,14 +5615,14 @@
    10977315
   ]
  },
- "bus_BOS_bsw_433": {
-  "id": "bus_BOS_bsw_433",
+ "bus_BOS_433": {
+  "id": "bus_BOS_433",
   "label": "433",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5645,8 +5645,8 @@
    11999468
   ]
  },
- "bus_PostAuto_AG_227": {
-  "id": "bus_PostAuto_AG_227",
+ "bus_PostAuto_AG_227~47.40_9.56": {
+  "id": "bus_PostAuto_AG_227~47.40_9.56",
   "label": "227",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -5697,14 +5697,14 @@
    11484664
   ]
  },
- "bus_BOS_rtb_332": {
-  "id": "bus_BOS_rtb_332",
+ "bus_BOS_332": {
+  "id": "bus_BOS_332",
   "label": "332",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5723,14 +5723,14 @@
    11497402
   ]
  },
- "bus_BOS_rtb_331": {
-  "id": "bus_BOS_rtb_331",
+ "bus_BOS_331": {
+  "id": "bus_BOS_331",
   "label": "331",
   "color": "0000ff",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "0000ff",
   "mitte": [
@@ -5805,14 +5805,14 @@
    11519995
   ]
  },
- "bus_PAZ_634": {
-  "id": "bus_PAZ_634",
+ "bus_PostAuto_AG_634": {
+  "id": "bus_PostAuto_AG_634",
   "label": "634",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -5859,14 +5859,14 @@
    11920523
   ]
  },
- "bus_BOS_bsw_445": {
-  "id": "bus_BOS_bsw_445",
+ "bus_BOS_445": {
+  "id": "bus_BOS_445",
   "label": "445",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5885,14 +5885,14 @@
    11988568
   ]
  },
- "bus_BOS_bsw_444": {
-  "id": "bus_BOS_bsw_444",
+ "bus_BOS_444": {
+  "id": "bus_BOS_444",
   "label": "444",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5911,14 +5911,14 @@
    11988570
   ]
  },
- "bus_BOS_rtb_403": {
-  "id": "bus_BOS_rtb_403",
+ "bus_BOS_403": {
+  "id": "bus_BOS_403",
   "label": "403",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5937,14 +5937,14 @@
    11998200
   ]
  },
- "bus_BOS_bsw_410": {
-  "id": "bus_BOS_bsw_410",
+ "bus_BOS_410": {
+  "id": "bus_BOS_410",
   "label": "410",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/bsw",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5967,14 +5967,14 @@
    11998208
   ]
  },
- "bus_BOS_rtb_401": {
-  "id": "bus_BOS_rtb_401",
+ "bus_BOS_401": {
+  "id": "bus_BOS_401",
   "label": "401",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -5993,14 +5993,14 @@
    11998212
   ]
  },
- "bus_BOS_rtb_300": {
-  "id": "bus_BOS_rtb_300",
+ "bus_BOS_300": {
+  "id": "bus_BOS_300",
   "label": "300",
   "color": "0000ff",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "0000ff",
   "mitte": [
@@ -6049,14 +6049,14 @@
    20415114
   ]
  },
- "bus_BOS_wimo_737": {
-  "id": "bus_BOS_wimo_737",
+ "bus_BOS_737": {
+  "id": "bus_BOS_737",
   "label": "737",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "000000",
   "mitte": [
@@ -6075,14 +6075,14 @@
    12105392
   ]
  },
- "bus_BOS_wimo_738": {
-  "id": "bus_BOS_wimo_738",
+ "bus_BOS_738": {
+  "id": "bus_BOS_738",
   "label": "738",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "000000",
   "mitte": [
@@ -6116,8 +6116,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": "aaaaaa",
   "mitte": [
-   47.1327,
-   9.5141
+   47.1448,
+   9.5213
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -6140,8 +6140,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": "4060af",
   "mitte": [
-   47.2438,
-   9.5142
+   47.2473,
+   9.5253
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -6181,14 +6181,14 @@
    12333945
   ]
  },
- "bus_BOS_wimo_739": {
-  "id": "bus_BOS_wimo_739",
+ "bus_BOS_739": {
+  "id": "bus_BOS_739",
   "label": "739",
   "color": "f59c19",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/wimo",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "f59c19",
   "mitte": [
@@ -6244,8 +6244,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": "8f9f5f",
   "mitte": [
-   47.1677,
-   9.4825
+   47.1353,
+   9.522
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -6268,8 +6268,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": "dc6c49",
   "mitte": [
-   47.0641,
-   9.4626
+   47.1476,
+   9.5128
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -6281,19 +6281,19 @@
    14132206
   ]
  },
- "ferry_Bodensee_Schiffsbetriebe_GmbH_3": {
-  "id": "ferry_Bodensee_Schiffsbetriebe_GmbH_3",
+ "ferry_BSB_3": {
+  "id": "ferry_BSB_3",
   "label": "3",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Bodensee-Schiffsbetriebe GmbH",
+  "betreiber": "BSB",
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.6639,
-   9.2268
+   47.7018,
+   9.2267
   ],
   "betreiber_osm": [
    "Bodensee-Schiffsbetriebe GmbH"
@@ -6316,8 +6316,8 @@
   "network": "Verkehrsverbund Vorarlberg",
   "osm_farbe": "f1e800",
   "mitte": [
-   47.4647,
-   9.6279
+   47.4619,
+   9.6307
   ],
   "betreiber_osm": [
    "Landbus Unterland"
@@ -6331,19 +6331,19 @@
    15000438
   ]
  },
- "ferry_Bodensee_Schiffsbetriebe_GmbH_3820": {
-  "id": "ferry_Bodensee_Schiffsbetriebe_GmbH_3820",
+ "ferry_BSB_3820": {
+  "id": "ferry_BSB_3820",
   "label": "3820",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Bodensee-Schiffsbetriebe GmbH",
+  "betreiber": "BSB",
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.7002,
-   9.016
+   47.6894,
+   9.0529
   ],
   "betreiber_osm": [
    "Bodensee-Schiffsbetriebe GmbH"
@@ -6823,14 +6823,14 @@
    17154321
   ]
  },
- "bus_BOS_rtb_352": {
-  "id": "bus_BOS_rtb_352",
+ "bus_BOS_352": {
+  "id": "bus_BOS_352",
   "label": "352",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
@@ -6858,8 +6858,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.616,
-   9.2957
+   47.6272,
+   9.2728
   ],
   "betreiber_osm": [
    "ohne Betreiber"
@@ -6871,19 +6871,19 @@
    18274692
   ]
  },
- "ferry_Schweizerische_Bodensee_Schiffahrtsgesellschaft_3800_R": {
-  "id": "ferry_Schweizerische_Bodensee_Schiffahrtsgesellschaft_3800_R",
+ "ferry_SBS_3800_Rorschach_Wasserburg_Lindau": {
+  "id": "ferry_SBS_3800_Rorschach_Wasserburg_Lindau",
   "label": "3800: Rorschach->Wasserburg->Lindau",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Schweizerische Bodensee-Schiffahrtsgesellschaft",
+  "betreiber": "SBS",
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.5221,
-   9.5619
+   47.5408,
+   9.591
   ],
   "betreiber_osm": [
    "Schweizerische Bodensee-Schiffahrtsgesellschaft"
@@ -6919,14 +6919,14 @@
    18527886
   ]
  },
- "ferry_BSB_Bodensee_Schifffahrt_SBS_Schweizerische_Bodensee_S": {
-  "id": "ferry_BSB_Bodensee_Schifffahrt_SBS_Schweizerische_Bodensee_S",
+ "ferry_SBS_3810": {
+  "id": "ferry_SBS_3810",
   "label": "3810",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "BSB Bodensee Schifffahrt & SBS Schweizerische Bodensee Schifffahrt",
+  "betreiber": "SBS",
   "network": null,
   "osm_farbe": null,
   "mitte": [
@@ -6971,14 +6971,14 @@
    18997117
   ]
  },
- "ferry_Schweizerische_Bodensee_Schifffahrt_AG_3800": {
-  "id": "ferry_Schweizerische_Bodensee_Schifffahrt_AG_3800",
+ "ferry_SBS_3800": {
+  "id": "ferry_SBS_3800",
   "label": "3800",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Schweizerische Bodensee Schifffahrt AG",
+  "betreiber": "SBS",
   "network": null,
   "osm_farbe": null,
   "mitte": [
@@ -7027,19 +7027,19 @@
    19000974
   ]
  },
- "ferry_Schweizerische_Bodensee_Schifffahrt_AG_DLE": {
-  "id": "ferry_Schweizerische_Bodensee_Schifffahrt_AG_DLE",
+ "ferry_SBS_DLE": {
+  "id": "ferry_SBS_DLE",
   "label": "DLE",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Schweizerische Bodensee Schifffahrt AG",
+  "betreiber": "SBS",
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.4917,
-   9.5152
+   47.5378,
+   9.6827
   ],
   "betreiber_osm": [
    "Schweizerische Bodensee Schifffahrt AG"
@@ -7057,14 +7057,14 @@
    18998563
   ]
  },
- "ferry_Schweizerische_Bodensee_Schifffahrt_AG_LA": {
-  "id": "ferry_Schweizerische_Bodensee_Schifffahrt_AG_LA",
+ "ferry_SBS_LA": {
+  "id": "ferry_SBS_LA",
   "label": "LA",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Schweizerische Bodensee Schifffahrt AG",
+  "betreiber": "SBS",
   "network": null,
   "osm_farbe": null,
   "mitte": [
@@ -7107,19 +7107,19 @@
    18528665
   ]
  },
- "ferry_Schweizerische_Bodensee_Schifffahrt_AG_3801": {
-  "id": "ferry_Schweizerische_Bodensee_Schifffahrt_AG_3801",
+ "ferry_SBS_3801": {
+  "id": "ferry_SBS_3801",
   "label": "3801",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Schweizerische Bodensee Schifffahrt AG",
+  "betreiber": "SBS",
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.6687,
-   9.3102
+   47.67,
+   9.3113
   ],
   "betreiber_osm": [
    "Schweizerische Bodensee Schifffahrt AG"
@@ -7133,19 +7133,19 @@
    18997115
   ]
  },
- "ferry_Schweizerische_Bodensee_Schifffahrt_AG_MA": {
-  "id": "ferry_Schweizerische_Bodensee_Schifffahrt_AG_MA",
+ "ferry_SBS_MA": {
+  "id": "ferry_SBS_MA",
   "label": "MA",
   "color": "3b8fc4",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Schweizerische Bodensee Schifffahrt AG",
+  "betreiber": "SBS",
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.6604,
-   9.1989
+   47.6986,
+   9.2387
   ],
   "betreiber_osm": [
    "Schweizerische Bodensee Schifffahrt AG"
@@ -7170,8 +7170,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.6495,
-   9.2051
+   47.6532,
+   9.2106
   ],
   "betreiber_osm": [
    "Personenschiffahrt Wilfried Griess"
@@ -7181,30 +7181,6 @@
   ],
   "relationen": [
    18535807
-  ]
- },
- "ferry_Katamaran_Reederei_Bodensee_GmbH_Kat": {
-  "id": "ferry_Katamaran_Reederei_Bodensee_GmbH_Kat",
-  "label": "Kat",
-  "color": "3b8fc4",
-  "farbquelle": "Hausfarbe",
-  "mode": "ferry",
-  "route": "ferry",
-  "betreiber": "Katamaran-Reederei Bodensee GmbH",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   47.646,
-   9.3335
-  ],
-  "betreiber_osm": [
-   "Katamaran-Reederei Bodensee GmbH"
-  ],
-  "namen": [
-   "Katamaran Konstanz->Friedrichshafen"
-  ],
-  "relationen": [
-   18535850
   ]
  },
  "ferry_Katamaran_Reederei_Bodensee_Kat": {
@@ -7222,12 +7198,15 @@
    9.3335
   ],
   "betreiber_osm": [
+   "Katamaran-Reederei Bodensee GmbH",
    "Katamaran-Reederei Bodensee"
   ],
   "namen": [
+   "Katamaran Konstanz->Friedrichshafen",
    "Katamaran Firedrichshafen->Konstanz"
   ],
   "relationen": [
+   18535850,
    18535878
   ]
  },
@@ -7303,19 +7282,19 @@
    18542127
   ]
  },
- "bus_BOS_rtb_322": {
-  "id": "bus_BOS_rtb_322",
+ "bus_BOS_322": {
+  "id": "bus_BOS_322",
   "label": "322",
   "color": "0000ff",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind;Verkehrsverbund Vorarlberg",
   "osm_farbe": "0000ff",
   "mitte": [
-   47.4072,
-   9.6094
+   47.4096,
+   9.6215
   ],
   "betreiber_osm": [
    "BOS/rtb"
@@ -7340,8 +7319,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.6639,
-   9.2268
+   47.6975,
+   9.2474
   ],
   "betreiber_osm": [
    "BSB"
@@ -7378,8 +7357,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.6639,
-   9.2268
+   47.6654,
+   9.2293
   ],
   "betreiber_osm": [
    "BSB"
@@ -7526,8 +7505,8 @@
   "network": "Liechtenstein Bus",
   "osm_farbe": null,
   "mitte": [
-   47.1843,
-   9.4843
+   47.2034,
+   9.4927
   ],
   "betreiber_osm": [
    "Verkehrsbetrieb LIECHTENSTEINmobil"
@@ -7539,14 +7518,14 @@
    20507672
   ]
  },
- "bus_Bus_Ostschweiz_N90": {
-  "id": "bus_Bus_Ostschweiz_N90",
+ "bus_BOS_N90": {
+  "id": "bus_BOS_N90",
   "label": "N90",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Bus Ostschweiz",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": "000000",
   "mitte": [
@@ -7565,14 +7544,14 @@
    21043594
   ]
  },
- "bus_Regiobus_Gossau_SG_N72": {
-  "id": "bus_Regiobus_Gossau_SG_N72",
+ "bus_REGO_N72": {
+  "id": "bus_REGO_N72",
   "label": "N72",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Regiobus Gossau SG",
+  "betreiber": "REGO",
   "network": "Ostwind",
   "osm_farbe": "000000",
   "mitte": [
@@ -7591,19 +7570,19 @@
    21052085
   ]
  },
- "bus_BOS_rtb_N31": {
-  "id": "bus_BOS_rtb_N31",
+ "bus_BOS_N31": {
+  "id": "bus_BOS_N31",
   "label": "N31",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BOS/rtb",
+  "betreiber": "BOS",
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
-   47.3947,
-   9.6429
+   47.3883,
+   9.6521
   ],
   "betreiber_osm": [
    "BOS/rtb"

@@ -288,14 +288,14 @@
    11623351
   ]
  },
- "bus_PAG_CarPostal_451": {
-  "id": "bus_PAG_CarPostal_451",
+ "bus_PostAuto_AG_451~46.27_7.56": {
+  "id": "bus_PostAuto_AG_451~46.27_7.56",
   "label": "451",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAG CarPostal",
+  "betreiber": "PostAuto AG",
   "network": null,
   "osm_farbe": null,
   "mitte": [
@@ -545,14 +545,14 @@
    20823807
   ]
  },
- "bus_Leukerbad_Busbetriebe_471": {
-  "id": "bus_Leukerbad_Busbetriebe_471",
+ "bus_LLB_471": {
+  "id": "bus_LLB_471",
   "label": "471",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Leukerbad Busbetriebe",
+  "betreiber": "LLB",
   "network": "LLB",
   "osm_farbe": null,
   "mitte": [
@@ -560,13 +560,16 @@
    7.6259
   ],
   "betreiber_osm": [
-   "Leukerbad Busbetriebe"
+   "Leukerbad Busbetriebe",
+   "Leukerbad Busbetriebe LLB"
   ],
   "namen": [
-   "Bus 471 Leuk -> Leukerbad"
+   "Bus 471 Leuk -> Leukerbad",
+   "Bus 471 Leukerbad -> Leuk"
   ],
   "relationen": [
-   2790089
+   2790089,
+   18869720
   ]
  },
  "bus_Office_du_Tourisme_de_Chandolin_NAV": {
@@ -823,14 +826,14 @@
    20733578
   ]
  },
- "bus_PAG_BCS_11": {
-  "id": "bus_PAG_BCS_11",
+ "bus_PostAuto_AG_11~46.23_7.36": {
+  "id": "bus_PostAuto_AG_11~46.23_7.36",
   "label": "11",
   "color": "ffc0cb",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAG/BCS",
+  "betreiber": "PostAuto AG",
   "network": "Bus Sédunois",
   "osm_farbe": "ffc0cb",
   "mitte": [
@@ -1922,8 +1925,8 @@
    9773169
   ]
  },
- "bus_PostAuto_AG_631~46.25_8.05": {
-  "id": "bus_PostAuto_AG_631~46.25_8.05",
+ "bus_PostAuto_AG_631~46.24_8.09": {
+  "id": "bus_PostAuto_AG_631~46.24_8.09",
   "label": "631",
   "color": "ffcc00",
   "farbquelle": "Hausfarbe",
@@ -1933,8 +1936,8 @@
   "network": "CH-VS",
   "osm_farbe": null,
   "mitte": [
-   46.2511,
-   8.0421
+   46.2226,
+   8.0308
   ],
   "betreiber_osm": [
    "PAG"
@@ -3036,14 +3039,14 @@
    14141305
   ]
  },
- "bus_Leukerbad_Busbetriebe_481": {
-  "id": "bus_Leukerbad_Busbetriebe_481",
+ "bus_LLB_481": {
+  "id": "bus_LLB_481",
   "label": "481",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Leukerbad Busbetriebe",
+  "betreiber": "LLB",
   "network": null,
   "osm_farbe": null,
   "mitte": [
@@ -3377,14 +3380,14 @@
    18873467
   ]
  },
- "bus_Region_Alps_492": {
-  "id": "bus_Region_Alps_492",
+ "bus_RegionAlps_492": {
+  "id": "bus_RegionAlps_492",
   "label": "492",
   "color": "ff0000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Region Alps",
+  "betreiber": "RegionAlps",
   "network": "Region Alps",
   "osm_farbe": "ff0000",
   "mitte": [
@@ -3392,71 +3395,53 @@
    7.7033
   ],
   "betreiber_osm": [
-   "Region Alps"
+   "Region Alps",
+   "RA/bus"
   ],
   "namen": [
-   "Bus 492 Leuk --> Gample Steg"
+   "Bus 492 Leuk --> Gample Steg",
+   "Bus 492: Gampel-Steg --> Leuk"
   ],
   "relationen": [
-   18386679
+   18386679,
+   18387055
   ]
  },
- "bus_RA_bus_492": {
-  "id": "bus_RA_bus_492",
-  "label": "492",
+ "bus_RegionAlps_491": {
+  "id": "bus_RegionAlps_491",
+  "label": "491",
   "color": "ff0000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "RA/bus",
-  "network": "RA/bus",
-  "osm_farbe": "ff0000",
-  "mitte": [
-   46.3001,
-   7.7017
-  ],
-  "betreiber_osm": [
-   "RA/bus"
-  ],
-  "namen": [
-   "Bus 492: Gampel-Steg --> Leuk"
-  ],
-  "relationen": [
-   18387055
-  ]
- },
- "bus_PA_bus_491": {
-  "id": "bus_PA_bus_491",
-  "label": "491",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PA/bus",
+  "betreiber": "RegionAlps",
   "network": "PA/bus",
-  "osm_farbe": null,
+  "osm_farbe": "ff0000",
   "mitte": [
    46.3129,
    7.7727
   ],
   "betreiber_osm": [
-   "PA/bus"
+   "PA/bus",
+   "RA/bus"
   ],
   "namen": [
-   "Bus 491: Leuk --> Visp"
+   "Bus 491: Leuk --> Visp",
+   "Bus 491: Visp --> Leuk"
   ],
   "relationen": [
-   18390924
+   18390924,
+   18409895
   ]
  },
- "bus_RA_bus_483": {
-  "id": "bus_RA_bus_483",
+ "bus_RegionAlps_483": {
+  "id": "bus_RegionAlps_483",
   "label": "483",
   "color": "ff0000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "RA/bus",
+  "betreiber": "RegionAlps",
   "network": "RA/bus",
   "osm_farbe": "ff0000",
   "mitte": [
@@ -3475,14 +3460,14 @@
    18392025
   ]
  },
- "bus_RA_bus_494": {
-  "id": "bus_RA_bus_494",
+ "bus_RegionAlps_494": {
+  "id": "bus_RegionAlps_494",
   "label": "494",
   "color": "ff0000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "RA/bus",
+  "betreiber": "RegionAlps",
   "network": "Ra/bus",
   "osm_farbe": "ff0000",
   "mitte": [
@@ -3490,71 +3475,26 @@
    7.7848
   ],
   "betreiber_osm": [
-   "RA/bus"
-  ],
-  "namen": [
-   "Bus 494: Gampel --> Raron"
-  ],
-  "relationen": [
-   18392202
-  ]
- },
- "bus_PA_bus_494": {
-  "id": "bus_PA_bus_494",
-  "label": "494",
-  "color": "ff0000",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PA/bus",
-  "network": "PA/bus",
-  "osm_farbe": "ff0000",
-  "mitte": [
-   46.3118,
-   7.7837
-  ],
-  "betreiber_osm": [
+   "RA/bus",
    "PA/bus"
   ],
   "namen": [
+   "Bus 494: Gampel --> Raron",
    "Bus 494: Raron --> Gampel"
   ],
   "relationen": [
+   18392202,
    18404765
   ]
  },
- "bus_RA_bus_491": {
-  "id": "bus_RA_bus_491",
-  "label": "491",
-  "color": "ff0000",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "RA/bus",
-  "network": "RA/bus",
-  "osm_farbe": "ff0000",
-  "mitte": [
-   46.3135,
-   7.7736
-  ],
-  "betreiber_osm": [
-   "RA/bus"
-  ],
-  "namen": [
-   "Bus 491: Visp --> Leuk"
-  ],
-  "relationen": [
-   18409895
-  ]
- },
- "bus_PA_bus_493": {
-  "id": "bus_PA_bus_493",
+ "bus_RegionAlps_493": {
+  "id": "bus_RegionAlps_493",
   "label": "493",
   "color": "ff0000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PA/bus",
+  "betreiber": "RegionAlps",
   "network": "PA/bus",
   "osm_farbe": "ff0000",
   "mitte": [
@@ -3562,36 +3502,15 @@
    7.8105
   ],
   "betreiber_osm": [
-   "PA/bus"
-  ],
-  "namen": [
-   "Bus 493: Gampel --> Visp"
-  ],
-  "relationen": [
-   18418882
-  ]
- },
- "bus_RA_bus_493": {
-  "id": "bus_RA_bus_493",
-  "label": "493",
-  "color": "ff0000",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "RA/bus",
-  "network": "Ra/bus",
-  "osm_farbe": "ff0000",
-  "mitte": [
-   46.302,
-   7.8111
-  ],
-  "betreiber_osm": [
+   "PA/bus",
    "RA/bus"
   ],
   "namen": [
+   "Bus 493: Gampel --> Visp",
    "Bus 493: Visp --> Gampel"
   ],
   "relationen": [
+   18418882,
    18419018
   ]
  },
@@ -3647,30 +3566,6 @@
   "relationen": [
    18859709,
    18859710
-  ]
- },
- "bus_Leukerbad_Busbetriebe_LLB_471": {
-  "id": "bus_Leukerbad_Busbetriebe_LLB_471",
-  "label": "471",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Leukerbad Busbetriebe LLB",
-  "network": "LLB",
-  "osm_farbe": null,
-  "mitte": [
-   46.3352,
-   7.6265
-  ],
-  "betreiber_osm": [
-   "Leukerbad Busbetriebe LLB"
-  ],
-  "namen": [
-   "Bus 471 Leukerbad -> Leuk"
-  ],
-  "relationen": [
-   18869720
   ]
  },
  "bus_PostAuto_AG_441~46.27_7.52": {
@@ -3913,14 +3808,14 @@
    18894414
   ]
  },
- "bus_Commune_de_riddes_BCR_393": {
-  "id": "bus_Commune_de_riddes_BCR_393",
+ "bus_Commune_de_riddes_393": {
+  "id": "bus_Commune_de_riddes_393",
   "label": "393",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Commune de riddes BCR",
+  "betreiber": "Commune de riddes",
   "network": null,
   "osm_farbe": "ffffff",
   "mitte": [

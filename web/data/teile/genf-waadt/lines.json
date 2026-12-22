@@ -701,14 +701,14 @@
    17961076
   ]
  },
- "bus_TPG_Gen_ve_Tours_44": {
-  "id": "bus_TPG_Gen_ve_Tours_44",
+ "bus_TPG_44": {
+  "id": "bus_TPG_44",
   "label": "44",
   "color": "00afab",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Genève-Tours",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "00b0a4",
   "mitte": [
@@ -768,23 +768,26 @@
    6.0828
   ],
   "betreiber_osm": [
-   "TPG"
+   "TPG",
+   "TPG: Globe Limo"
   ],
   "namen": [
-   "Bus 57: Genève-Aéroport-Terminal → ZIMEYSA-Gare"
+   "Bus 57: Genève-Aéroport-Terminal → ZIMEYSA-Gare",
+   "Bus 57: ZIMEYSA-Gare → Genève-Aéroport-Terminal"
   ],
   "relationen": [
-   152128
+   152128,
+   8902348
   ]
  },
- "bus_TPG_Gen_ve_Tours_41": {
-  "id": "bus_TPG_Gen_ve_Tours_41",
+ "bus_TPG_41": {
+  "id": "bus_TPG_41",
   "label": "41",
   "color": "00afab",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Genève-Tours",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "00b0a4",
   "mitte": [
@@ -803,19 +806,19 @@
    9504898
   ]
  },
- "bus_TPG_GEM_Bus_80": {
-  "id": "bus_TPG_GEM_Bus_80",
+ "bus_TPG_80": {
+  "id": "bus_TPG_80",
   "label": "80",
   "color": "f196ce",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: GEM Bus",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "f5b5d2",
   "mitte": [
-   46.1739,
-   6.1287
+   46.1704,
+   6.1218
   ],
   "betreiber_osm": [
    "TPG: GEM Bus"
@@ -840,8 +843,8 @@
   "network": "TER Franche-Comté",
   "osm_farbe": "e00018",
   "mitte": [
-   46.7238,
-   6.3935
+   46.764,
+   6.2863
   ],
   "betreiber_osm": [
    "SNCF Voyageurs"
@@ -881,14 +884,14 @@
    12378796
   ]
  },
- "bus_TPG_Gen_ve_Tours_45": {
-  "id": "bus_TPG_Gen_ve_Tours_45",
+ "bus_TPG_45": {
+  "id": "bus_TPG_45",
   "label": "45",
   "color": "67c9bb",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Genève-Tours",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "89cbbe",
   "mitte": [
@@ -907,14 +910,14 @@
    403172
   ]
  },
- "bus_TPG_RATP_Dev_L": {
-  "id": "bus_TPG_RATP_Dev_L",
+ "bus_TPG_L": {
+  "id": "bus_TPG_L",
   "label": "L",
   "color": "ff7e00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: RATP Dev",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "ff7e00",
   "mitte": [
@@ -944,8 +947,8 @@
   "network": "Unireso",
   "osm_farbe": "89cbbe",
   "mitte": [
-   46.1725,
-   6.045
+   46.1724,
+   6.0438
   ],
   "betreiber_osm": [
    "TPG"
@@ -963,14 +966,14 @@
    9892755
   ]
  },
- "bus_MBC_Auto_705": {
-  "id": "bus_MBC_Auto_705",
+ "bus_MBC_705": {
+  "id": "bus_MBC_705",
   "label": "705",
   "color": "624020",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "624020",
   "mitte": [
@@ -1127,14 +1130,14 @@
    8210647
   ]
  },
- "bus_MBC_Auto_702": {
-  "id": "bus_MBC_Auto_702",
+ "bus_MBC_702": {
+  "id": "bus_MBC_702",
   "label": "702",
   "color": "f68714",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "f68714",
   "mitte": [
@@ -1155,14 +1158,14 @@
    12587551
   ]
  },
- "bus_TPG_Globe_Limo_92": {
-  "id": "bus_TPG_Globe_Limo_92",
+ "bus_TPG_92": {
+  "id": "bus_TPG_92",
   "label": "92",
   "color": "67c9bb",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "7d7d7d",
   "mitte": [
@@ -1283,14 +1286,14 @@
    9425793
   ]
  },
- "bus_MBC_Auto_703": {
-  "id": "bus_MBC_Auto_703",
+ "bus_MBC_703": {
+  "id": "bus_MBC_703",
   "label": "703",
   "color": "5e2590",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "5e2590",
   "mitte": [
@@ -1629,14 +1632,14 @@
    9517673
   ]
  },
- "bus_TPG_RATP_Dev_34": {
-  "id": "bus_TPG_RATP_Dev_34",
+ "bus_TPG_34": {
+  "id": "bus_TPG_34",
   "label": "34",
   "color": "67c9bb",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: RATP Dev",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "89cbbe",
   "mitte": [
@@ -1659,14 +1662,14 @@
    11806209
   ]
  },
- "bus_TPG_Globe_Limo_91": {
-  "id": "bus_TPG_Globe_Limo_91",
+ "bus_TPG_91": {
+  "id": "bus_TPG_91",
   "label": "91",
   "color": "005e63",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "7d7d7d",
   "mitte": [
@@ -1685,14 +1688,14 @@
    9712418
   ]
  },
- "bus_TPG_RATP_Dev_43": {
-  "id": "bus_TPG_RATP_Dev_43",
+ "bus_TPG_43": {
+  "id": "bus_TPG_43",
   "label": "43",
   "color": "67c9bb",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: RATP Dev",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "89cbbe",
   "mitte": [
@@ -1715,14 +1718,14 @@
    11889701
   ]
  },
- "bus_TPG_Globe_Limo_51": {
-  "id": "bus_TPG_Globe_Limo_51",
+ "bus_TPG_51": {
+  "id": "bus_TPG_51",
   "label": "51",
   "color": "00afab",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "00b0a4",
   "mitte": [
@@ -1741,14 +1744,14 @@
    9454528
   ]
  },
- "bus_TPG_Globe_Limo_73": {
-  "id": "bus_TPG_Globe_Limo_73",
+ "bus_TPG_73": {
+  "id": "bus_TPG_73",
   "label": "73",
   "color": "005e63",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "005f61",
   "mitte": [
@@ -1803,19 +1806,19 @@
    9516497
   ]
  },
- "bus_TPG_Gen_ve_Tours_38": {
-  "id": "bus_TPG_Gen_ve_Tours_38",
+ "bus_TPG_38": {
+  "id": "bus_TPG_38",
   "label": "38",
   "color": "005e63",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Genève-Tours",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "005f61",
   "mitte": [
-   46.2527,
-   6.2033
+   46.2543,
+   6.215
   ],
   "betreiber_osm": [
    "TPG: Genève-Tours"
@@ -1833,14 +1836,14 @@
    11272335
   ]
  },
- "bus_TPG_RATP_Dev_32": {
-  "id": "bus_TPG_RATP_Dev_32",
+ "bus_TPG_32": {
+  "id": "bus_TPG_32",
   "label": "32",
   "color": "67c9bb",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: RATP Dev",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "89cbbe",
   "mitte": [
@@ -1908,8 +1911,8 @@
   "network": "Unireso",
   "osm_farbe": "ec619f",
   "mitte": [
-   46.2314,
-   6.1336
+   46.2771,
+   6.0925
   ],
   "betreiber_osm": [
    "TPG"
@@ -1927,14 +1930,14 @@
    16817281
   ]
  },
- "bus_TPG_Globe_Limo_75": {
-  "id": "bus_TPG_Globe_Limo_75",
+ "bus_TPG_75": {
+  "id": "bus_TPG_75",
   "label": "75",
   "color": "005e63",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "005f61",
   "mitte": [
@@ -1972,8 +1975,8 @@
   "network": "Unireso",
   "osm_farbe": "ff9baa",
   "mitte": [
-   46.2447,
-   6.2051
+   46.2448,
+   6.2052
   ],
   "betreiber_osm": [
    "TPG"
@@ -1999,14 +2002,14 @@
    12202079
   ]
  },
- "bus_TPG_RATP_Dev_70": {
-  "id": "bus_TPG_RATP_Dev_70",
+ "bus_TPG_70": {
+  "id": "bus_TPG_70",
   "label": "70",
   "color": "00afab",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: RATP Dev",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "00b0a4",
   "mitte": [
@@ -2051,14 +2054,14 @@
    11218321
   ]
  },
- "bus_TPG_Globe_Limo_72": {
-  "id": "bus_TPG_Globe_Limo_72",
+ "bus_TPG_72": {
+  "id": "bus_TPG_72",
   "label": "72",
   "color": "67c9bb",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "89cbbe",
   "mitte": [
@@ -2075,19 +2078,19 @@
    1314931
   ]
  },
- "bus_TPG_Odier_Excursions_52": {
-  "id": "bus_TPG_Odier_Excursions_52",
+ "bus_TPG_52": {
+  "id": "bus_TPG_52",
   "label": "52",
   "color": "67c9bb",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Odier Excursions",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "89cbbe",
   "mitte": [
-   46.2554,
-   6.1411
+   46.2562,
+   6.1352
   ],
   "betreiber_osm": [
    "TPG: Odier Excursions"
@@ -2115,8 +2118,8 @@
   "network": "TAC",
   "osm_farbe": "e5007b",
   "mitte": [
-   46.2021,
-   6.2345
+   46.2037,
+   6.2463
   ],
   "betreiber_osm": [
    "TP2A"
@@ -2145,8 +2148,8 @@
   "network": "TAC",
   "osm_farbe": "f39600",
   "mitte": [
-   46.1663,
-   6.1897
+   46.1753,
+   6.2216
   ],
   "betreiber_osm": [
    "TP2A"
@@ -2175,8 +2178,8 @@
   "network": "TAC",
   "osm_farbe": "ffe400",
   "mitte": [
-   46.1831,
-   6.1988
+   46.192,
+   6.2358
   ],
   "betreiber_osm": [
    "TP2A"
@@ -2190,14 +2193,14 @@
    1335845
   ]
  },
- "ferry_Compagnie_g_n_rale_de_navigation_sur_le_lac_L_man_CGN_": {
-  "id": "ferry_Compagnie_g_n_rale_de_navigation_sur_le_lac_L_man_CGN_",
+ "ferry_CGN_N2": {
+  "id": "ferry_CGN_N2",
   "label": "N2",
   "color": "25b155",
   "farbquelle": "OSM",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "Compagnie générale de navigation sur le lac Léman (CGN)",
+  "betreiber": "CGN",
   "network": "CGN",
   "osm_farbe": "25b155",
   "mitte": [
@@ -2209,146 +2212,79 @@
   ],
   "namen": [
    "Navibus N2 : Lausanne-Ouchy → Thonon-les-Bains",
+   "Navibus N2 : Thonon-les-Bains → Lausanne-Ouchy"
+  ],
+  "relationen": [
+   1347473,
+   13320657
+  ]
+ },
+ "ferry_CGN_N1": {
+  "id": "ferry_CGN_N1",
+  "label": "N1",
+  "color": "e04a5e",
+  "farbquelle": "OSM",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "CGN",
+  "network": "CGN",
+  "osm_farbe": "e04a5e",
+  "mitte": [
+   46.4519,
+   6.6099
+  ],
+  "betreiber_osm": [
+   "Compagnie générale de navigation sur le lac Léman (CGN)"
+  ],
+  "namen": [
    "Navibus N1 : Lausanne-Ouchy → Evian-les-Bains",
-   "Navibus N3 : Nyon → Yvoire",
-   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Nyon (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => Saint-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Céligny (lac) => Nyon (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => Saint-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3150: Lausanne-Ouchy (lac) => Saint-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nyon(lac) => Céligny (lac) => Coppet (lac) => Versoix (lac) => Genève-Eaux-Vives (lac) => Genève-Mt-Blanc (lac)",
-   "CGN 3150: Lausanne-Ouchy (lac) => Saint-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nyon(lac) => Coppet (lac) => Versoix (lac) => Genève-Mt-Blanc (lac)",
-   "CGN 3150: Genève-Jardin-Anglais (lac) => Corsier (lac) => Anières (lac) => Hermance (lac) => Yvoire (F) (lac)",
-   "CGN 3150: Genève-Jardin-Anglais (lac) => Genève-Pâquis (lac) => Hermance (lac) => Yvoire (F) (lac)",
-   "CGN 3150: Yvoire (F) (lac) => Nyon (lac) => Hermance (lac) => Anières (lac) => Corsier (lac) => Genève-Jardin-Anglais (lac)",
-   "CGN 3150: Genève-Jardin-Anglais (lac) => Genève-Pâquis (lac) => Versoix (lac) => Coppet (lac) => Yvoire (F) (lac)",
-   "CGN 3150: Genève-Jardin-Anglais (lac) => Versoix (lac) => Coppet (lac) => Yvoire (F) (lac)",
-   "CGN 3150: Yvoire (F) (lac) => Coppet (lac) => Versoix (lac) => Genève-Pâquis (lac) => Genève-Jardin-Anglais (lac)",
-   "CGN 3150: Yvoire (F) (lac) => Nyon (lac) => Coppet (lac) => Versoix (lac) => Genève-Pâquis (lac) => Genève-Jardin-Anglais (lac)",
-   "CGN 3150: Genève-Jardin-Anglais (lac) => Genève-Pâquis (lac) => Versoix (lac)",
-   "Bateau 3154: Versoix → Genève-Jardin-Anglais",
-   "Bateau 3154 : Genève-Mt-Blanc → Coppet → Genève-Mt-Blanc",
-   "Bateau 3154 : Genève-Jardin-Anglais → Genève-Pâquis → Versoix → Hermance → Genève-Pâquis → Genève-Jardin-Anglais",
-   "Bateau 3154 : Genève-Jardin-Anglais → Corsier → Hermance → Genève-Jardin-Anglais",
-   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac) => Rivaz-St-Saphorin (lac) => Vevey-Marché (lac) => Vevey-La Tour (lac) => Clarens (lac) => Montreux (lac) => Territet (lac) => Château-de-Chillon (lac) => Villeneuve (lac) => Bou",
-   "CGN 3100: St-Gingolph (Suisse) (lac) => Bouveret (lac) => Villeneuve (lac) => Château-de-Chillon (lac) => Montreux (lac) => Vevey-Marché (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac) => Vevey-Marché (lac) => Vevey-La Tour (lac) => Clarens (lac) => Montreux (lac) => Territet (lac) => Château-de-Chillon (lac)",
-   "CGN 3100: Château-de-Chillon (lac) => Territet (lac) => Montreux (lac) => Clarens (lac) => Vevey-La Tour (lac) => Vevey-Marché (lac) => Cully (lac) => Lutry (lac) => Pully (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac) => Rivaz-St-Saphorin (lac) => Vevey-Marché (lac) => Montreux (lac) => Château-de-Chillon (lac)",
-   "CGN 3100: Château-de-Chillon (lac) => Montreux (lac) => Vevey-Marché (lac) => Rivaz-St-Saphorin (lac) => Cully (lac) => Lutry (lac) => Pully (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac) => Rivaz-St-Saphorin (lac) => Vevey-Marché (lac) => Vevey-La Tour (lac) => Clarens (lac) => Montreux (lac) => Château-de-Chillon (lac)",
-   "CGN 3100: Château-de-Chillon → Lausanne-Ouchy",
-   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac) => Vevey-Marché (lac) => Château-de-Chillon (lac)",
-   "CGN 3100: Lausanne-Ouchy (lac) => Pully (lac) => Lutry (lac) => Cully (lac)",
-   "CGN 3100: Cully (lac) => Lutry (lac) => Pully (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3100: Lausanne-Ouchy (lac) => Vevey-Marché (lac) => Montreux (lac)",
-   "CGN 3100: Montreux (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3100: Lausanne-Ouchy (lac) => St-Gingolph (Suisse) (lac)",
-   "CGN 3100: St-Gingolph (Suisse) (lac) => Montreux (lac) => Vevey-Marché (lac) => Rivaz-St-Saphorin (lac) => Cully (lac) => Lutry (lac) => Pully (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3100: Vevey-Marché (lac) => Vevey-La Tour (lac) => Clarens (lac) => Montreux (lac) => Territet (lac) => Château-de-Chillon (lac) => Villeneuve (lac) => Bouveret (lac) => St-Gingolph (Suisse) (lac)",
-   "CGN 3100: St-Gingolph (Suisse) (lac) => Villeneuve (lac) => Château-de-Chillon (lac) => Montreux (lac) => Vevey-Marché (lac)",
-   "CGN 3100: Vevey-Marché (lac) => Bouveret (lac)",
-   "CGN 3100: Bouveret → Lausanne-Ouchy",
-   "CGN 3100: Vevey-Marché (lac) => Vevey-La Tour (lac) => Clarens (lac) => Montreux (lac) => Territet (lac) => Château-de-Chillon (lac) => Villeneuve (lac) => Bouveret (lac)",
-   "CGN 3100: Bouveret → St-Gingolph",
-   "CGN 3100: St-Gingolph (Suisse) (lac) => Vevey-Marché (lac)",
-   "CGN 3100: Bouveret → Vevey-Marché",
-   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Nyon (lac) => Nernier (F) (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => St-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3150: Lausanne-Ouchy (lac) => St-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nernier (F) (lac) => Nyon (lac) => Coppet (lac) => Versoix (lac) => Genève-Eaux-Vives (lac) => Genève-Mt-Blanc (lac)",
-   "Bateau 3154 : Genève-Mt-Blanc → Nyon",
-   "Bateau 3154 : Nyon → Genève-Mt-Blanc",
-   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Nyon (lac) => Nernier (F) (lac) => Yvoire (F) (lac)",
-   "CGN 3150: Yvoire (F) (lac) => Genève-Mt-Blanc (lac)",
-   "CGN 3150: Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => St-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3150: Nyon (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => St-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3150: Lausanne-Ouchy (lac) => Morges (lac)",
-   "CGN 3150: Morges (lac) => Lausanne-Ouchy (lac)",
-   "CGN 3150: Lausanne-Ouchy (lac) => St-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Yvoire (F) (lac)",
-   "CGN 3150: Lausanne-Ouchy (lac) => St-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nernier (F) (lac) => Nyon (lac)",
-   "Bateau 3154 : Genève-Mt-Blanc → Genève-Jardin-Anglais → La Belotte → Bellevue → Genève-Mt-Blanc → Genève-Jardin-Anglais",
    "Navibus N1 : Evian-les-Bains → Lausanne-Ouchy",
-   "Navibus N2 : Thonon-les-Bains → Lausanne-Ouchy",
-   "Navibus N1 : Lausanne-Ouchy → Evian-les-Bains → Thonon-les-Bains",
-   "Navibus N2 : Evian-les-Bains → Thonon-les-Bains → Lausanne-Ouchy",
+   "Navibus N1 : Lausanne-Ouchy → Evian-les-Bains → Thonon-les-Bains"
+  ],
+  "relationen": [
+   1347474,
+   13260063,
+   13333825
+  ]
+ },
+ "ferry_CGN_N3": {
+  "id": "ferry_CGN_N3",
+  "label": "N3",
+  "color": "ffc700",
+  "farbquelle": "OSM",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "CGN",
+  "network": "CGN",
+  "osm_farbe": "ffc700",
+  "mitte": [
+   46.3772,
+   6.2839
+  ],
+  "betreiber_osm": [
+   "Compagnie générale de navigation sur le lac Léman (CGN)"
+  ],
+  "namen": [
+   "Navibus N3 : Nyon → Yvoire",
    "Navibus N3 : Yvoire → Nyon",
-   "Navibus N4 : Corsier → Bellevue",
-   "Navibus N4 : Bellevue → Corsier",
    "Navibus N3 : Nyon → Nernier → Yvoire",
    "Navibus N3 : Yvoire →Nernier → Nyon"
   ],
   "relationen": [
-   1347473,
-   1347474,
    1347475,
-   12936075,
-   12936336,
-   12936337,
-   12936338,
-   12947004,
-   12947079,
-   12947142,
-   12948555,
-   12948556,
-   12948557,
-   12948558,
-   12948625,
-   12948626,
-   12967710,
-   12967766,
-   12991567,
-   12991730,
-   12999519,
-   12999585,
-   13008266,
-   13008277,
-   13008303,
-   13008833,
-   13008868,
-   13009329,
-   13011636,
-   13013922,
-   13013923,
-   13013940,
-   13013941,
-   13013942,
-   13013943,
-   13013984,
-   13013985,
-   13014019,
-   13014020,
-   13014021,
-   13014022,
-   13014043,
-   13014044,
-   13014368,
-   13014477,
-   13014480,
-   13014494,
-   13026201,
-   13026202,
-   13026203,
-   13026229,
-   13027140,
-   13027141,
-   13027155,
-   13042652,
-   13042678,
-   13260063,
-   13320657,
-   13333825,
-   13333826,
    14379177,
-   19608070,
-   19608071,
    19873144,
    19873145
   ]
  },
- "bus_MBC_Auto_726": {
-  "id": "bus_MBC_Auto_726",
+ "bus_MBC_726": {
+  "id": "bus_MBC_726",
   "label": "726",
   "color": "00adef",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "00adef",
   "mitte": [
@@ -2378,8 +2314,8 @@
   "network": "Cars Région Haute-Savoie",
   "osm_farbe": "ed6a41",
   "mitte": [
-   46.1465,
-   6.1475
+   46.1575,
+   6.1736
   ],
   "betreiber_osm": [
    "SAT Annemasse"
@@ -2538,8 +2474,8 @@
   "network": "Cars Région Express",
   "osm_farbe": null,
   "mitte": [
-   46.2253,
-   5.995
+   46.221,
+   5.9843
   ],
   "betreiber_osm": [
    "Cars Région Express"
@@ -2561,8 +2497,8 @@
    15479427
   ]
  },
- "bus_PostAuto_AG_835": {
-  "id": "bus_PostAuto_AG_835",
+ "bus_PostAuto_AG_835~46.45_6.30": {
+  "id": "bus_PostAuto_AG_835~46.45_6.30",
   "label": "835",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -2587,19 +2523,19 @@
    17977184
   ]
  },
- "bus_TPG_Globe_Limo_69": {
-  "id": "bus_TPG_Globe_Limo_69",
+ "bus_TPG_69": {
+  "id": "bus_TPG_69",
   "label": "69",
   "color": "f196ce",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "ff9baa",
   "mitte": [
-   46.1787,
-   5.9951
+   46.1788,
+   5.9846
   ],
   "betreiber_osm": [
    "TPG: Globe Limo"
@@ -2734,8 +2670,8 @@
   "network": "Thonon Agglomération;Unireso",
   "osm_farbe": "ffc034",
   "mitte": [
-   46.2396,
-   6.1979
+   46.3177,
+   6.3294
   ],
   "betreiber_osm": [
    "Alpbus"
@@ -2809,14 +2745,14 @@
    17971556
   ]
  },
- "bus_MBC_Auto_742": {
-  "id": "bus_MBC_Auto_742",
+ "bus_MBC_742": {
+  "id": "bus_MBC_742",
   "label": "742",
   "color": "bf1931",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "bf1931",
   "mitte": [
@@ -2839,14 +2775,14 @@
    17969602
   ]
  },
- "bus_MBC_Auto_750": {
-  "id": "bus_MBC_Auto_750",
+ "bus_MBC_750": {
+  "id": "bus_MBC_750",
   "label": "750",
   "color": "293d9b",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "293d9b",
   "mitte": [
@@ -2873,14 +2809,14 @@
    17992416
   ]
  },
- "bus_MBC_Auto_730": {
-  "id": "bus_MBC_Auto_730",
+ "bus_MBC_730": {
+  "id": "bus_MBC_730",
   "label": "730",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "7b7979",
   "mitte": [
@@ -2911,14 +2847,14 @@
    18041622
   ]
  },
- "bus_MBC_Auto_740": {
-  "id": "bus_MBC_Auto_740",
+ "bus_MBC_740": {
+  "id": "bus_MBC_740",
   "label": "740",
   "color": "f14624",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "f14624",
   "mitte": [
@@ -2963,14 +2899,14 @@
    12683448
   ]
  },
- "bus_TPG_Globe_Limo_48": {
-  "id": "bus_TPG_Globe_Limo_48",
+ "bus_TPG_48": {
+  "id": "bus_TPG_48",
   "label": "48",
   "color": "67c9bb",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "005f61",
   "mitte": [
@@ -3145,14 +3081,14 @@
    12418829
   ]
  },
- "bus_MBC_Auto_701": {
-  "id": "bus_MBC_Auto_701",
+ "bus_MBC_701": {
+  "id": "bus_MBC_701",
   "label": "701",
   "color": "154b26",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "154b26",
   "mitte": [
@@ -3212,8 +3148,8 @@
   "network": "Rete urbana di Como",
   "osm_farbe": null,
   "mitte": [
-   45.844,
-   9.0396
+   45.8106,
+   9.0772
   ],
   "betreiber_osm": [
    "ASF Autolinee"
@@ -3322,8 +3258,8 @@
   "network": "Rete urbana di Como",
   "osm_farbe": null,
   "mitte": [
-   45.8373,
-   9.0397
+   45.8126,
+   9.0734
   ],
   "betreiber_osm": [
    "ASF Autolinee"
@@ -3346,8 +3282,8 @@
   "network": "Rete urbana di Como",
   "osm_farbe": null,
   "mitte": [
-   45.8373,
-   9.0397
+   45.8119,
+   9.0726
   ],
   "betreiber_osm": [
    "ASF Autolinee"
@@ -3361,19 +3297,19 @@
    6387674
   ]
  },
- "bus_TPG_GEM_Bus_M": {
-  "id": "bus_TPG_GEM_Bus_M",
+ "bus_TPG_M": {
+  "id": "bus_TPG_M",
   "label": "M",
   "color": "9ac31c",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: GEM Bus",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "9ac31c",
   "mitte": [
-   46.1397,
-   6.1236
+   46.1431,
+   6.0899
   ],
   "betreiber_osm": [
    "TPG: GEM Bus"
@@ -3841,8 +3777,8 @@
    12651203
   ]
  },
- "bus_PostAuto_AG_675": {
-  "id": "bus_PostAuto_AG_675",
+ "bus_PostAuto_AG_675~46.74_6.62": {
+  "id": "bus_PostAuto_AG_675~46.74_6.62",
   "label": "675",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -3867,14 +3803,14 @@
    12675498
   ]
  },
- "bus_MBC_Auto_760": {
-  "id": "bus_MBC_Auto_760",
+ "bus_MBC_760": {
+  "id": "bus_MBC_760",
   "label": "760",
   "color": "1c9894",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "1c9894",
   "mitte": [
@@ -4028,8 +3964,8 @@
   "network": "BlaBlaCar Bus",
   "osm_farbe": "ee0064",
   "mitte": [
-   46.1944,
-   6.0781
+   45.9035,
+   6.0925
   ],
   "betreiber_osm": [
    "VFD"
@@ -4080,8 +4016,8 @@
   "network": "Unireso",
   "osm_farbe": "f5b5d2",
   "mitte": [
-   46.2317,
-   6.1329
+   46.2795,
+   6.0915
   ],
   "betreiber_osm": [
    "TPG"
@@ -4232,8 +4168,8 @@
   "network": "Cars Région Ain",
   "osm_farbe": null,
   "mitte": [
-   46.2047,
-   5.9683
+   46.1225,
+   5.8967
   ],
   "betreiber_osm": [
    "Cars Région Ain"
@@ -4245,14 +4181,14 @@
    4487770
   ]
  },
- "bus_TRN_Auto_rvt_590": {
-  "id": "bus_TRN_Auto_rvt_590",
+ "bus_transN_590": {
+  "id": "bus_transN_590",
   "label": "590",
   "color": "ea1829",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TRN Auto/rvt",
+  "betreiber": "transN",
   "network": "Onde Verte",
   "osm_farbe": "ea1829",
   "mitte": [
@@ -4369,14 +4305,14 @@
    20699489
   ]
  },
- "bus_TRN_Auto_rvt_591": {
-  "id": "bus_TRN_Auto_rvt_591",
+ "bus_transN_591": {
+  "id": "bus_transN_591",
   "label": "591",
   "color": "0f9259",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TRN Auto/rvt",
+  "betreiber": "transN",
   "network": "Onde Verte",
   "osm_farbe": "0f9259",
   "mitte": [
@@ -4406,8 +4342,8 @@
   "network": "BlaBlaCar Bus",
   "osm_farbe": "ee0064",
   "mitte": [
-   46.1796,
-   6.0853
+   46.0731,
+   6.4479
   ],
   "betreiber_osm": [
    "SAT - Mont Blanc / Borini"
@@ -4432,8 +4368,8 @@
   "network": "Cars Région Haute-Savoie;Unireso",
   "osm_farbe": "ed6da6",
   "mitte": [
-   46.2043,
-   6.1504
+   46.0799,
+   6.3755
   ],
   "betreiber_osm": [
    "Alpbus"
@@ -4447,14 +4383,14 @@
    5817892
   ]
  },
- "bus_MBC_Auto_735": {
-  "id": "bus_MBC_Auto_735",
+ "bus_MBC_735": {
+  "id": "bus_MBC_735",
   "label": "735",
   "color": "ec008c",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "ec008c",
   "mitte": [
@@ -4473,14 +4409,14 @@
    12886645
   ]
  },
- "bus_TPG_Odier_Excursions_55": {
-  "id": "bus_TPG_Odier_Excursions_55",
+ "bus_TPG_55": {
+  "id": "bus_TPG_55",
   "label": "55",
   "color": "005e63",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Odier Excursions",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "005f61",
   "mitte": [
@@ -4529,14 +4465,14 @@
    7222988
   ]
  },
- "bus_TPG_Globe_Limo_74": {
-  "id": "bus_TPG_Globe_Limo_74",
+ "bus_TPG_74": {
+  "id": "bus_TPG_74",
   "label": "74",
   "color": "67c9bb",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "7bccc0",
   "mitte": [
@@ -4583,14 +4519,14 @@
    9722719
   ]
  },
- "bus_MBC_Auto_704": {
-  "id": "bus_MBC_Auto_704",
+ "bus_MBC_704": {
+  "id": "bus_MBC_704",
   "label": "704",
   "color": "90ca45",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "90ca45",
   "mitte": [
@@ -4646,8 +4582,8 @@
   "network": "Distribus",
   "osm_farbe": "96dc00",
   "mitte": [
-   47.5382,
-   7.4978
+   47.5061,
+   7.4613
   ],
   "betreiber_osm": [
    "METROCARS"
@@ -4659,30 +4595,6 @@
   "relationen": [
    8834973,
    10408786
-  ]
- },
- "bus_TPG_Globe_Limo_57": {
-  "id": "bus_TPG_Globe_Limo_57",
-  "label": "57",
-  "color": "67c9bb",
-  "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "TPG: Globe Limo",
-  "network": "Unireso",
-  "osm_farbe": "89cbbe",
-  "mitte": [
-   46.2297,
-   6.0819
-  ],
-  "betreiber_osm": [
-   "TPG: Globe Limo"
-  ],
-  "namen": [
-   "Bus 57: ZIMEYSA-Gare → Genève-Aéroport-Terminal"
-  ],
-  "relationen": [
-   8902348
   ]
  },
  "bus_TPG_56": {
@@ -4711,19 +4623,19 @@
    9130749
   ]
  },
- "bus_TPG_RDTA_68": {
-  "id": "bus_TPG_RDTA_68",
+ "bus_TPG_68": {
+  "id": "bus_TPG_68",
   "label": "68",
   "color": "ee41aa",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: RDTA",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "ec619f",
   "mitte": [
-   46.2311,
-   6.064
+   46.2501,
+   6.0298
   ],
   "betreiber_osm": [
    "TPG: RDTA"
@@ -4749,19 +4661,19 @@
    11703346
   ]
  },
- "bus_TPG_RATP_Dev_64": {
-  "id": "bus_TPG_RATP_Dev_64",
+ "bus_TPG_64": {
+  "id": "bus_TPG_64",
   "label": "64",
   "color": "ee41aa",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: RATP Dev",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "ec619f",
   "mitte": [
-   46.247,
-   6.0895
+   46.253,
+   6.0708
   ],
   "betreiber_osm": [
    "TPG: RATP Dev"
@@ -4775,19 +4687,19 @@
    9131205
   ]
  },
- "bus_TPG_RDTA_66": {
-  "id": "bus_TPG_RDTA_66",
+ "bus_TPG_66": {
+  "id": "bus_TPG_66",
   "label": "66",
   "color": "f196ce",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: RDTA",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "ff9baa",
   "mitte": [
-   46.2463,
-   6.1226
+   46.2558,
+   6.0767
   ],
   "betreiber_osm": [
    "TPG: RDTA"
@@ -4869,14 +4781,14 @@
    13761922
   ]
  },
- "bus_TPG_Globe_Limo_47": {
-  "id": "bus_TPG_Globe_Limo_47",
+ "bus_TPG_47": {
+  "id": "bus_TPG_47",
   "label": "47",
   "color": "00afab",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "00b0a4",
   "mitte": [
@@ -4895,14 +4807,14 @@
    9483616
   ]
  },
- "bus_TPG_RATP_Dev_37": {
-  "id": "bus_TPG_RATP_Dev_37",
+ "bus_TPG_37": {
+  "id": "bus_TPG_37",
   "label": "37",
   "color": "005e63",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: RATP Dev",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "005f61",
   "mitte": [
@@ -4921,14 +4833,14 @@
    11255627
   ]
  },
- "bus_TPG_Globe_Limo_78": {
-  "id": "bus_TPG_Globe_Limo_78",
+ "bus_TPG_78": {
+  "id": "bus_TPG_78",
   "label": "78",
   "color": "005e63",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "005f61",
   "mitte": [
@@ -4958,8 +4870,8 @@
   "network": "Unireso",
   "osm_farbe": "00ace7",
   "mitte": [
-   46.2001,
-   6.1646
+   46.1989,
+   6.1797
   ],
   "betreiber_osm": [
    "TPG"
@@ -4973,14 +4885,14 @@
    10486181
   ]
  },
- "bus_TPG_Globe_Limo_71": {
-  "id": "bus_TPG_Globe_Limo_71",
+ "bus_TPG_71": {
+  "id": "bus_TPG_71",
   "label": "71",
   "color": "005e63",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "005f61",
   "mitte": [
@@ -5010,8 +4922,8 @@
   "network": "Unireso",
   "osm_farbe": "ff9baa",
   "mitte": [
-   46.1847,
-   6.0573
+   46.1808,
+   6.0679
   ],
   "betreiber_osm": [
    "TPG"
@@ -5025,19 +4937,19 @@
    10818377
   ]
  },
- "bus_TPG_Globe_Limo_76": {
-  "id": "bus_TPG_Globe_Limo_76",
+ "bus_TPG_76": {
+  "id": "bus_TPG_76",
   "label": "76",
   "color": "005e63",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "89cbbe",
   "mitte": [
-   46.1664,
-   6.0268
+   46.1589,
+   6.0328
   ],
   "betreiber_osm": [
    "TPG: Globe Limo"
@@ -5077,14 +4989,14 @@
    10830964
   ]
  },
- "bus_TPG_Gen_ve_Tours_39": {
-  "id": "bus_TPG_Gen_ve_Tours_39",
+ "bus_TPG_39": {
+  "id": "bus_TPG_39",
   "label": "39",
   "color": "00afab",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Genève Tours",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "00b0a4",
   "mitte": [
@@ -5140,8 +5052,8 @@
   "network": "Mobigo",
   "osm_farbe": null,
   "mitte": [
-   46.5211,
-   6.1291
+   46.5373,
+   6.1333
   ],
   "betreiber_osm": [
    "Mobigo"
@@ -5179,14 +5091,14 @@
    11726241
   ]
  },
- "bus_TPG_Globe_Limo_28": {
-  "id": "bus_TPG_Globe_Limo_28",
+ "bus_TPG_28": {
+  "id": "bus_TPG_28",
   "label": "28",
   "color": "9579d3",
   "farbquelle": "tpg Plan de réseau Genève (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPG: Globe Limo",
+  "betreiber": "TPG",
   "network": "Unireso",
   "osm_farbe": "ffdc00",
   "mitte": [
@@ -5294,8 +5206,8 @@
   "network": "Mobilis",
   "osm_farbe": null,
   "mitte": [
-   46.3305,
-   6.1699
+   46.342,
+   6.1606
   ],
   "betreiber_osm": [
    "TPN"
@@ -5619,14 +5531,14 @@
    12650885
   ]
  },
- "bus_TPF_Auto_478": {
-  "id": "bus_TPF_Auto_478",
+ "bus_tpf_478": {
+  "id": "bus_tpf_478",
   "label": "478",
   "color": "8c1d40",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPF Auto",
+  "betreiber": "tpf",
   "network": "Frimobil;Mobilis",
   "osm_farbe": null,
   "mitte": [
@@ -5773,14 +5685,14 @@
    12666940
   ]
  },
- "bus_MBC_Auto_724": {
-  "id": "bus_MBC_Auto_724",
+ "bus_MBC_724": {
+  "id": "bus_MBC_724",
   "label": "724",
   "color": "a945a9",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "a945a9",
   "mitte": [
@@ -5829,8 +5741,8 @@
    12683449
   ]
  },
- "bus_PostAuto_AG_680": {
-  "id": "bus_PostAuto_AG_680",
+ "bus_PostAuto_AG_680~46.76_6.57": {
+  "id": "bus_PostAuto_AG_680~46.76_6.57",
   "label": "680",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -5893,14 +5805,14 @@
    17992421
   ]
  },
- "bus_MBC_Auto_736": {
-  "id": "bus_MBC_Auto_736",
+ "bus_MBC_736": {
+  "id": "bus_MBC_736",
   "label": "736",
   "color": "9390c0",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "9390c0",
   "mitte": [
@@ -5934,19 +5846,100 @@
   "network": "CGN",
   "osm_farbe": null,
   "mitte": [
-   46.301,
-   6.2272
+   46.4175,
+   6.3359
   ],
   "betreiber_osm": [
+   "Compagnie générale de navigation sur le lac Léman (CGN)",
    "CGN"
   ],
   "namen": [
+   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Nyon (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => Saint-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Céligny (lac) => Nyon (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => Saint-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => Saint-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nyon(lac) => Céligny (lac) => Coppet (lac) => Versoix (lac) => Genève-Eaux-Vives (lac) => Genève-Mt-Blanc (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => Saint-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nyon(lac) => Coppet (lac) => Versoix (lac) => Genève-Mt-Blanc (lac)",
    "CGN 3150: Genève-Jardin-Anglais (lac) => Genève-Pâquis (lac) => Yvoire (F) (lac)",
-   "CGN 3150: Yvoire (F) (lac) => Genève-Pâquis (lac) => Genève-Jardin-Anglais (lac)"
+   "CGN 3150: Yvoire (F) (lac) => Genève-Pâquis (lac) => Genève-Jardin-Anglais (lac)",
+   "CGN 3150: Genève-Jardin-Anglais (lac) => Corsier (lac) => Anières (lac) => Hermance (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Genève-Jardin-Anglais (lac) => Genève-Pâquis (lac) => Hermance (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Yvoire (F) (lac) => Nyon (lac) => Hermance (lac) => Anières (lac) => Corsier (lac) => Genève-Jardin-Anglais (lac)",
+   "CGN 3150: Genève-Jardin-Anglais (lac) => Genève-Pâquis (lac) => Versoix (lac) => Coppet (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Genève-Jardin-Anglais (lac) => Versoix (lac) => Coppet (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Yvoire (F) (lac) => Coppet (lac) => Versoix (lac) => Genève-Pâquis (lac) => Genève-Jardin-Anglais (lac)",
+   "CGN 3150: Yvoire (F) (lac) => Nyon (lac) => Coppet (lac) => Versoix (lac) => Genève-Pâquis (lac) => Genève-Jardin-Anglais (lac)",
+   "CGN 3150: Genève-Jardin-Anglais (lac) => Genève-Pâquis (lac) => Versoix (lac)",
+   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Nyon (lac) => Nernier (F) (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => St-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => St-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nernier (F) (lac) => Nyon (lac) => Coppet (lac) => Versoix (lac) => Genève-Eaux-Vives (lac) => Genève-Mt-Blanc (lac)",
+   "CGN 3150: Genève-Mt-Blanc (lac) => Genève-Eaux-Vives (lac) => Versoix (lac) => Coppet (lac) => Nyon (lac) => Nernier (F) (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Yvoire (F) (lac) => Genève-Mt-Blanc (lac)",
+   "CGN 3150: Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => St-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Nyon (lac) => Yvoire (F) (lac) => Rolle (lac) => St-Prex (lac) => Morges (lac) => St-Sulpice VD (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => Morges (lac)",
+   "CGN 3150: Morges (lac) => Lausanne-Ouchy (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => St-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Yvoire (F) (lac)",
+   "CGN 3150: Lausanne-Ouchy (lac) => St-Sulpice VD (lac) => Morges (lac) => St-Prex (lac) => Rolle (lac) => Yvoire (F) (lac) => Nernier (F) (lac) => Nyon (lac)"
   ],
   "relationen": [
+   12936075,
+   12936336,
+   12936337,
+   12936338,
    12941539,
-   12941540
+   12941540,
+   12947004,
+   12947079,
+   12947142,
+   12948555,
+   12948556,
+   12948557,
+   12948558,
+   12948625,
+   13014368,
+   13014477,
+   13026201,
+   13026202,
+   13026203,
+   13026229,
+   13027140,
+   13027141,
+   13027155,
+   13042652
+  ]
+ },
+ "ferry_CGN_3154": {
+  "id": "ferry_CGN_3154",
+  "label": "3154",
+  "color": "3b8fc4",
+  "farbquelle": "Hausfarbe",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "CGN",
+  "network": "CGN",
+  "osm_farbe": null,
+  "mitte": [
+   46.2387,
+   6.1725
+  ],
+  "betreiber_osm": [
+   "Compagnie générale de navigation sur le lac Léman (CGN)"
+  ],
+  "namen": [
+   "Bateau 3154: Versoix → Genève-Jardin-Anglais",
+   "Bateau 3154 : Genève-Mt-Blanc → Coppet → Genève-Mt-Blanc",
+   "Bateau 3154 : Genève-Jardin-Anglais → Genève-Pâquis → Versoix → Hermance → Genève-Pâquis → Genève-Jardin-Anglais",
+   "Bateau 3154 : Genève-Jardin-Anglais → Corsier → Hermance → Genève-Jardin-Anglais",
+   "Bateau 3154 : Genève-Mt-Blanc → Nyon",
+   "Bateau 3154 : Nyon → Genève-Mt-Blanc",
+   "Bateau 3154 : Genève-Mt-Blanc → Genève-Jardin-Anglais → La Belotte → Bellevue → Genève-Mt-Blanc → Genève-Jardin-Anglais"
+  ],
+  "relationen": [
+   12948626,
+   12967710,
+   12967766,
+   12991567,
+   13014480,
+   13014494,
+   13042678
   ]
  },
  "bus_TPG_54": {
@@ -5986,8 +5979,8 @@
   "network": "Cars Région Haute-Savoie;Unireso",
   "osm_farbe": "009c98",
   "mitte": [
-   46.1663,
-   6.1135
+   46.0489,
+   6.0881
   ],
   "betreiber_osm": [
    "Alpbus"
@@ -6005,14 +5998,14 @@
    13969476
   ]
  },
- "bus_TPF_Auto_553": {
-  "id": "bus_TPF_Auto_553",
+ "bus_tpf_553": {
+  "id": "bus_tpf_553",
   "label": "553",
   "color": "8c1d40",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TPF Auto",
+  "betreiber": "tpf",
   "network": "Frimobil",
   "osm_farbe": null,
   "mitte": [
@@ -6039,6 +6032,30 @@
    13286413
   ]
  },
+ "ferry_CGN_Navibus_N2_Evian_les_Bains_Thonon_les_Bains_Lausan": {
+  "id": "ferry_CGN_Navibus_N2_Evian_les_Bains_Thonon_les_Bains_Lausan",
+  "label": "Navibus N2 : Evian-les-Bains → Thonon-les-Bains → Lausanne-Ouchy",
+  "color": "25b155",
+  "farbquelle": "OSM",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "CGN",
+  "network": "CGN",
+  "osm_farbe": "25b155",
+  "mitte": [
+   46.4037,
+   6.4846
+  ],
+  "betreiber_osm": [
+   "Compagnie générale de navigation sur le lac Léman (CGN)"
+  ],
+  "namen": [
+   "Navibus N2 : Evian-les-Bains → Thonon-les-Bains → Lausanne-Ouchy"
+  ],
+  "relationen": [
+   13333826
+  ]
+ },
  "bus_TPG_86": {
   "id": "bus_TPG_86",
   "label": "86",
@@ -6050,8 +6067,8 @@
   "network": "Unireso",
   "osm_farbe": "ff9baa",
   "mitte": [
-   46.2166,
-   6.2369
+   46.212,
+   6.2332
   ],
   "betreiber_osm": [
    "TPG"
@@ -6076,8 +6093,8 @@
   "network": "Mobilis",
   "osm_farbe": null,
   "mitte": [
-   46.3815,
-   6.1949
+   46.3569,
+   6.1456
   ],
   "betreiber_osm": [
    "TPN"
@@ -6106,8 +6123,8 @@
   "network": "TAC",
   "osm_farbe": "ff2f6e",
   "mitte": [
-   46.1653,
-   6.1873
+   46.1713,
+   6.2125
   ],
   "betreiber_osm": [
    "TP2A"
@@ -6601,14 +6618,14 @@
    18642768
   ]
  },
- "bus_MBC_Auto_752": {
-  "id": "bus_MBC_Auto_752",
+ "bus_MBC_752": {
+  "id": "bus_MBC_752",
   "label": "752",
   "color": "d781b5",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "MBC Auto",
+  "betreiber": "MBC",
   "network": "Mobilis",
   "osm_farbe": "d781b5",
   "mitte": [
@@ -6638,8 +6655,8 @@
   "network": "Unireso",
   "osm_farbe": "f5b5d2",
   "mitte": [
-   46.2328,
-   6.0579
+   46.264,
+   6.0318
   ],
   "betreiber_osm": [
    "TPG"
@@ -6648,6 +6665,32 @@
   "relationen": [
    19443266,
    19443267
+  ]
+ },
+ "ferry_CGN_N4": {
+  "id": "ferry_CGN_N4",
+  "label": "N4",
+  "color": "1187b3",
+  "farbquelle": "OSM",
+  "mode": "ferry",
+  "route": "ferry",
+  "betreiber": "CGN",
+  "network": "CGN",
+  "osm_farbe": "1187b3",
+  "mitte": [
+   46.2633,
+   6.1829
+  ],
+  "betreiber_osm": [
+   "Compagnie générale de navigation sur le lac Léman (CGN)"
+  ],
+  "namen": [
+   "Navibus N4 : Corsier → Bellevue",
+   "Navibus N4 : Bellevue → Corsier"
+  ],
+  "relationen": [
+   19608070,
+   19608071
   ]
  },
  "bus_PostAuto_AG_382~46.95_6.55": {
@@ -6739,8 +6782,8 @@
   "network": "TER Auvergne-Rhône-Alpes",
   "osm_farbe": null,
   "mitte": [
-   46.1516,
-   6.1541
+   45.9216,
+   6.104
   ],
   "betreiber_osm": [
    "TER Auvergne-Rhône-Alpes"
@@ -6760,14 +6803,14 @@
    20392568
   ]
  },
- "bus_TRAVYS_Auto_B12": {
-  "id": "bus_TRAVYS_Auto_B12",
+ "bus_TRAVYS_B12": {
+  "id": "bus_TRAVYS_B12",
   "label": "B12",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "TRAVYS Auto",
+  "betreiber": "TRAVYS",
   "network": "Mobilis",
   "osm_farbe": null,
   "mitte": [

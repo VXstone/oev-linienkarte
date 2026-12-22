@@ -2406,14 +2406,14 @@
    2783462
   ]
  },
- "bus_PAZ_230": {
-  "id": "bus_PAZ_230",
+ "bus_PostAuto_AG_230~47.24_8.44": {
+  "id": "bus_PostAuto_AG_230~47.24_8.44",
   "label": "230",
   "color": "ffcc00",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "PAZ",
+  "betreiber": "PostAuto AG",
   "network": "ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
@@ -2432,14 +2432,14 @@
    2806054
   ]
  },
- "ferry_BLS_brs_3470": {
-  "id": "ferry_BLS_brs_3470",
+ "ferry_BLS_3470": {
+  "id": "ferry_BLS_3470",
   "label": "3470",
-  "color": "3b8fc4",
+  "color": "9ab800",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "BLS-brs",
+  "betreiber": "BLS",
   "network": "Brienzersee",
   "osm_farbe": null,
   "mitte": [
@@ -2462,14 +2462,14 @@
    3088452
   ]
  },
- "ferry_BLS_ths_3310": {
-  "id": "ferry_BLS_ths_3310",
+ "ferry_BLS_3310": {
+  "id": "ferry_BLS_3310",
   "label": "3310",
-  "color": "3b8fc4",
+  "color": "9ab800",
   "farbquelle": "Hausfarbe",
   "mode": "ferry",
   "route": "ferry",
-  "betreiber": "BLS-ths",
+  "betreiber": "BLS",
   "network": "Thunersee",
   "osm_farbe": null,
   "mitte": [
@@ -2477,7 +2477,8 @@
    7.7276
   ],
   "betreiber_osm": [
-   "BLS-ths"
+   "BLS-ths",
+   "BLS"
   ],
   "namen": [
    "Schiff 3310: Kaffe/Kuchenfahrt",
@@ -2488,6 +2489,8 @@
    "Schiff 3310: OaSee",
    "BAT 3310: Thun => Beatenbucht Kurs 125",
    "BAT 3310: Thun => Interlaken West Kurs 15",
+   "BAT 3310: Interlaken -> Thun Kurs 20",
+   "BAT 3310: Interlaken => Thun Kurs 22",
    "BAT 3310: Thun->Interlaken Kurs 7"
   ],
   "relationen": [
@@ -2499,6 +2502,8 @@
    3088726,
    3088727,
    3088728,
+   18630432,
+   18630433,
    18630434
   ]
  },
@@ -2552,30 +2557,6 @@
    3091576
   ]
  },
- "bus_Postauto_Berner_Oberland_31_142": {
-  "id": "bus_Postauto_Berner_Oberland_31_142",
-  "label": "31.142",
-  "color": "ffcc00",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Postauto Berner Oberland",
-  "network": "Libero",
-  "osm_farbe": null,
-  "mitte": [
-   46.6178,
-   7.9001
-  ],
-  "betreiber_osm": [
-   "Postauto Berner Oberland"
-  ],
-  "namen": [
-   "Bus 142: Isenfluh => Lauterbrunnen Bahnhof"
-  ],
-  "relationen": [
-   3091577
-  ]
- },
  "bus_PostAuto_AG_31_142": {
   "id": "bus_PostAuto_AG_31_142",
   "label": "31.142",
@@ -2591,12 +2572,15 @@
    7.9001
   ],
   "betreiber_osm": [
+   "Postauto Berner Oberland",
    "PAG"
   ],
   "namen": [
+   "Bus 142: Isenfluh => Lauterbrunnen Bahnhof",
    "Bus 142: Lauterbrunnen Bahnhof => Isenfluh"
   ],
   "relationen": [
+   3091577,
    3091932
   ]
  },
@@ -7769,32 +7753,6 @@
   "relationen": [
    18629254,
    18629374
-  ]
- },
- "ferry_BLS_3310": {
-  "id": "ferry_BLS_3310",
-  "label": "3310",
-  "color": "9ab800",
-  "farbquelle": "Hausfarbe",
-  "mode": "ferry",
-  "route": "ferry",
-  "betreiber": "BLS",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.6825,
-   7.7205
-  ],
-  "betreiber_osm": [
-   "BLS"
-  ],
-  "namen": [
-   "BAT 3310: Interlaken -> Thun Kurs 20",
-   "BAT 3310: Interlaken => Thun Kurs 22"
-  ],
-  "relationen": [
-   18630432,
-   18630433
   ]
  },
  "ferry_FBG_3610": {

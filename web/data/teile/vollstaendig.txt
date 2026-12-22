@@ -1,20 +1,26 @@
-Vollständigkeit: 2441 Linien geprüft, 19 mit fehlenden Haltestellen (31 Halte); 0.98 % des Wegs nicht gezeichnet
-   bus_Leukerbad_Busbetriebe_481: 5 – Leukerbad Gemmi-Bahnen, Leukerbad, La Bohème, Leukerbad, Diana, Leukerbad, Obere Maressen, Leukerbad, Lärchenwald
-   bus_TRN_tc_311: 4 – Cerisier, Combe-Perret, Prés-Verts, Orée-du-Bois
+Vollständigkeit: 2437 Linien geprüft, 64 mit fehlenden Haltestellen (273 Halte); 5.73 % des Wegs nicht gezeichnet
+   bus_Tiroler_Linien_Bus_GmbH_210: 33 – Nauders Dorf, Nauders Mühle, Mühle, Pfunds Stuben Moosgasse, Pfunds Stuben Kirche, Pfunds Dorf
+   bus_Tiroler_Linien_Bus_GmbH_273: 25 – Mals, Bahnhof - Malles Venosta, Stazione, Mals, Abzweigung Schleis - Malles, Bivio Clusio, Burgeis, Kreisverkehr - Burgusio, Rotatoria, Graun, Fischerhäuser - Curon Venosta, Case dei Pescatori, St. Valentin, Post - San Valentino, Posta, Sankt Valentin, Kabinenbahn - San Valentino, Cabinovia
+   bus_ASF_Autolinee_N12: 24 – Como - Camerlata (Distributore), Como - Camerlata (ang. Scalabrini), Como - Gobbi (Camerlata), Como - Stazione Nord Camerlata, Como - Repubblica Romana, Como - Ca' Morta (V. Paoli)
+   bus_Stadtbus_Tuttlingen_Klink_GmbH_301: 21 – ?, 2, Schillerstraße, Hegaustraße, Anselfingen Rathaus, Anselfingen Haldenhof
+   bus_ASF_Autolinee_N11: 16 – Como - Mille, Como - S. Giuseppe, Como - Vodice, Como - Noseda, Como - Silo, Como - Mocchetti
+   bus_ASF_Autolinee_N1: 16 – Como - Stadio del Ghiaccio (Casate), Como - Nicolodi (Breccia), Como - Rimembranze (Breccia), Como - Perego (Breccia), Como - Risorgimento, Como - Collina (Rebbio)
+   bus_ASF_Autolinee_N6: 14 – Como - Nuovo Ospedale S. Anna, Lucino - Tre Camini, Como - Magistri Cumacini, Como - Varesina ang. Venturino, Como - Risorgimento, Como - Collina (Rebbio)
+   bus_Cars_R_gion_Express_X33: 8 – Valserhône Gare SNCF, Léaz - Longeray, Collonges - Poste, Peron - Bas, Logras, Farges - Église
+   bus_TVS_270: 6 – Trafoi, Parkplatz - Trafoi, Parcheggio, Trafoi, Hotel Post - Trafoi, Hotel Posta, Trafoi, Tannenheim, Gomagoi, Abzweigung Stilfs - Bivio Stelvio, Stilfs, Dorf - Stelvio, Paese
+   bus_S_dbadenbus_7338: 6 – Tiengen Stadtmitte, ?, Hallauer Straße, Ofteringen, Stühlingen Kath. Kirche, Stühlingen Schulzentrum
+   bus_LLB_481: 5 – Leukerbad Gemmi-Bahnen, Leukerbad, La Bohème, Leukerbad, Diana, Leukerbad, Obere Maressen, Leukerbad, Lärchenwald
+   bus_Cars_R_gion_Ain_A60: 5 – Saint-Genis - Jean Monnet, Farges - Église, Victor Bérard, Peron - Arrêt TER Logras, Collonges - Poste
+   bus_transN_311: 4 – Cerisier, Combe-Perret, Prés-Verts, Orée-du-Bois
+   bus_Tourismo_Baranzelli_472: 4 – Bergamo, Orio al Serio aeroporto, Aosta Autostazione platform 6, Aosta Autostazione, Piazzale Monte Bianco
+   bus_PostAuto_AG_811: 4 – Laatsch/Laudes, Calvenbrücke, Laatsch, Calvenbrücke - Laudes, Ponte di Calva, Glurns, Tauferer Tor - Glorenza, Porta Tubre, Mals, Bahnhof - Malles Venosta, Stazione
+   bus_PostAuto_AG_101~46.96_7.40: 4 – Hinterkappelen Post, Homeadress Aumatt, Hinterkappelen Schlossmatt, Hinterkappelen Aumatt
+   bus_Flixbus_N474: 4 – Malpensa Aeroporto T1, Malpensa Aeroporto T2, ?, Via Collodi fr. D'Annunzio
+   bus_Flixbus_495: 4 – Malpensa Aeroporto T1, Malpensa Aeroporto T2, ?, Via Collodi fr. D'Annunzio
+   bus_Flixbus_405: 4 – Bergamo, Orio al Serio aeroporto, Aosta Autostazione platform 6, Aosta Autostazione, Piazzale Monte Bianco
+   bus_Morandi_Tour_470: 3 – Malpensa Aeroporto T2, ?, Via Collodi fr. D'Annunzio
+   bus_Lubina_Bus_K997: 3 – Donaueschingen Busbahnhof A1, Donaueschingen Busbahnhof, Neustadt Bahnhof
+   bus_Garbellini_s_r_l_507: 3 – Aosta Autostazione platform 6, Aosta Autostazione, Piazzale Monte Bianco
+   bus_Eurobus_475: 3 – Bergamo, Orio al Serio aeroporto, Aosta Autostazione platform 6, Aosta Autostazione
    bus_Bernmobil_M73: 3 – Ostermundigen Rüti, Oberfeld, Sportplatzweg
    bus_Bernmobil_15: 3 – Ostermundigen Rüti, Oberfeld, Sportplatzweg
-   bus_ZVB_603: 2 – Lättichstrasse, Lättich
-   bus_VZO_994: 1 – Rapperswil Bahnhof
-   bus_VMCV_201: 1 – Rennaz Village
-   bus_VBL_2: 1 – Luzern Bahnhof
-   bus_TPL_5: 1 – San Siro
-   bus_TMR_5: 1 – Sonalon
-   bus_TMR_3: 1 – Patier
-   bus_STI_33: 1 – Teuffenthal Dorf
-   bus_PostAuto_AG_31_171: 1 – Handegg, Gelmerbahn
-   bus_PostAuto_AG_3: 1 – Cholplatzweg
-   bus_PostAuto_AG_281: 1 – St. Urban Bahnhof
-   bus_PostAuto_AG_121~46.34_6.91: 1 – 16
-   bus_BNP_803: 1 – Colovray
-   bus_AVA_szr_608: 1 – St. Urban Bahnhof
-   bus_AVA_340: 1 – Meisterschwanden Schulhaus

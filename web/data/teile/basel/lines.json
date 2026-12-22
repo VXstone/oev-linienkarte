@@ -104,8 +104,8 @@
   "network": "TNW",
   "osm_farbe": "324ea1",
   "mitte": [
-   47.5559,
-   7.586
+   47.5589,
+   7.5797
   ],
   "betreiber_osm": [
    "BVB"
@@ -321,19 +321,19 @@
    9487820
   ]
  },
- "bus_S_dbadenbus_GmbH_7311": {
-  "id": "bus_S_dbadenbus_GmbH_7311",
+ "bus_S_dbadenbus_7311": {
+  "id": "bus_S_dbadenbus_7311",
   "label": "7311",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Regio Verkehrsverbund Lörrach",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.5637,
-   7.6684
+   47.5512,
+   7.6698
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -345,43 +345,47 @@
    545670
   ]
  },
- "bus_S_dbadenbus_GmbH_7312_2~47.55_7.77": {
-  "id": "bus_S_dbadenbus_GmbH_7312_2~47.55_7.77",
+ "bus_S_dbadenbus_7312_2": {
+  "id": "bus_S_dbadenbus_7312_2",
   "label": "7312.2",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Regio Verkehrsverbund Lörrach",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.5536,
-   7.7736
+   47.5551,
+   7.761
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
   ],
   "namen": [
-   "Bus 7312.2: Rheinfelden Busbahnhof => Warmbach Ochsen => Rheinfelden Busbahnhof"
+   "Bus 7312.2: Rheinfelden Busbahnhof => Warmbach Ochsen => Rheinfelden Busbahnhof",
+   "Bus 7312.2: Rheinfelden Busbahnhof => Riedmatt",
+   "Bus 7312.2: Riedmatt => Rheinfelden Busbahnhof"
   ],
   "relationen": [
-   546268
+   546268,
+   8870900,
+   8893350
   ]
  },
- "bus_S_dbadenbus_GmbH_7312_3": {
-  "id": "bus_S_dbadenbus_GmbH_7312_3",
+ "bus_S_dbadenbus_7312_3": {
+  "id": "bus_S_dbadenbus_7312_3",
   "label": "7312.3",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Regio Verkehrsverbund Lörrach",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.5895,
-   7.823
+   47.566,
+   7.7943
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -393,19 +397,19 @@
    547336
   ]
  },
- "bus_S_dbadenbus_GmbH_7335": {
-  "id": "bus_S_dbadenbus_GmbH_7335",
+ "bus_S_dbadenbus_7335": {
+  "id": "bus_S_dbadenbus_7335",
   "label": "7335",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Regio Verkehrsverbund Lörrach",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.57,
-   7.9132
+   47.6012,
+   7.9134
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -417,14 +421,14 @@
    547426
   ]
  },
- "bus_AVA_szr_605": {
-  "id": "bus_AVA_szr_605",
+ "bus_AVA_605": {
+  "id": "bus_AVA_605",
   "label": "605",
   "color": "97c93c",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle",
   "osm_farbe": "97c93c",
   "mitte": [
@@ -443,14 +447,14 @@
    10918777
   ]
  },
- "bus_AVA_szr_611": {
-  "id": "bus_AVA_szr_611",
+ "bus_AVA_611": {
+  "id": "bus_AVA_611",
   "label": "611",
   "color": "a2238e",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle",
   "osm_farbe": "a2238e",
   "mitte": [
@@ -467,14 +471,14 @@
    1414583
   ]
  },
- "bus_AVA_szr_604": {
-  "id": "bus_AVA_szr_604",
+ "bus_AVA_604": {
+  "id": "bus_AVA_604",
   "label": "604",
   "color": "00aeef",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle",
   "osm_farbe": "00aeef",
   "mitte": [
@@ -493,14 +497,14 @@
    10918778
   ]
  },
- "bus_AVA_szr_606": {
-  "id": "bus_AVA_szr_606",
+ "bus_AVA_606": {
+  "id": "bus_AVA_606",
   "label": "606",
   "color": "ed028c",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle",
   "osm_farbe": "ed028c",
   "mitte": [
@@ -527,14 +531,14 @@
    11755031
   ]
  },
- "bus_AVA_szr_612": {
-  "id": "bus_AVA_szr_612",
+ "bus_AVA_612": {
+  "id": "bus_AVA_612",
   "label": "612",
   "color": "770000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle",
   "osm_farbe": "770000",
   "mitte": [
@@ -561,14 +565,14 @@
    12042252
   ]
  },
- "bus_BLT_Auto_64": {
-  "id": "bus_BLT_Auto_64",
+ "bus_BLT_64": {
+  "id": "bus_BLT_64",
   "label": "64",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "c0c0c0",
   "mitte": [
@@ -587,14 +591,14 @@
    9572080
   ]
  },
- "bus_BLT_Auto_37": {
-  "id": "bus_BLT_Auto_37",
+ "bus_BLT_37": {
+  "id": "bus_BLT_37",
   "label": "37",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "d0d0d0",
   "mitte": [
@@ -617,14 +621,14 @@
    11796893
   ]
  },
- "bus_BLT_Auto_47": {
-  "id": "bus_BLT_Auto_47",
+ "bus_BLT_47": {
+  "id": "bus_BLT_47",
   "label": "47",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "c0c0c0",
   "mitte": [
@@ -643,14 +647,14 @@
    9493900
   ]
  },
- "bus_BLT_Auto_58": {
-  "id": "bus_BLT_Auto_58",
+ "bus_BLT_58": {
+  "id": "bus_BLT_58",
   "label": "58",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "aeaeae",
   "mitte": [
@@ -669,14 +673,14 @@
    9598966
   ]
  },
- "bus_BLT_Auto_60": {
-  "id": "bus_BLT_Auto_60",
+ "bus_BLT_60": {
+  "id": "bus_BLT_60",
   "label": "60",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "c0c0c0",
   "mitte": [
@@ -703,14 +707,14 @@
    20029871
   ]
  },
- "bus_BLT_Auto_62": {
-  "id": "bus_BLT_Auto_62",
+ "bus_BLT_62": {
+  "id": "bus_BLT_62",
   "label": "62",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "c0c0c0",
   "mitte": [
@@ -729,14 +733,14 @@
    9572078
   ]
  },
- "bus_BLT_Auto_65": {
-  "id": "bus_BLT_Auto_65",
+ "bus_BLT_65": {
+  "id": "bus_BLT_65",
   "label": "65",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "c0c0c0",
   "mitte": [
@@ -785,19 +789,19 @@
    11588599
   ]
  },
- "bus_S_dwestdeutsche_Landesverkehrs_AG_6": {
-  "id": "bus_S_dwestdeutsche_Landesverkehrs_AG_6",
+ "bus_SWEG_6": {
+  "id": "bus_SWEG_6",
   "label": "6",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südwestdeutsche Landesverkehrs-AG",
+  "betreiber": "SWEG",
   "network": "Regio Verkehrsverbund Lörrach",
   "osm_farbe": null,
   "mitte": [
-   47.5909,
-   7.6489
+   47.6007,
+   7.6572
   ],
   "betreiber_osm": [
    "Südwestdeutsche Landesverkehrs-AG"
@@ -821,42 +825,30 @@
    12344733
   ]
  },
- "bus_S_dwestdeutsche_Landesverkehrs_AG_Weil_am_Rhein_L_rrach_": {
-  "id": "bus_S_dwestdeutsche_Landesverkehrs_AG_Weil_am_Rhein_L_rrach_",
+ "bus_SWEG_3": {
+  "id": "bus_SWEG_3",
   "label": "3",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südwestdeutsche Landesverkehrs-AG Weil am Rhein Lörrach",
+  "betreiber": "SWEG",
   "network": "Regio Verkehrsverbund Lörrach;Tarifverbund Nordwestschweiz",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.5864,
-   7.6639
+   47.5993,
+   7.7028
   ],
   "betreiber_osm": [
    "Südwestdeutsche Landesverkehrs-AG Weil am Rhein Lörrach"
   ],
   "namen": [
    "Bus 3: Riehen Weilstrasse => Lörrach Museum",
-   "Bus 55: Basel Claraplatz => Kandern Busbahnhof",
-   "Bus 55: Kandern Busbahnhof => Basel Claraplatz",
-   "Bus 3: Lörrach Museum => Riehen Weilstrasse",
-   "Bus 55: Haltingen Markgräfler Strasse/Bahnhof => Basel Claraplatz",
-   "Bus 55: Basel Claraplatz => Haltingen Zentrum",
-   "Bus 9: Stetten Struve-Platz => Lörrach Alter Markt",
-   "Bus 9: Lörrach Alter Markt => Stetten Struve-Platz"
+   "Bus 3: Lörrach Museum => Riehen Weilstrasse"
   ],
   "relationen": [
    1853827,
-   3802452,
-   3802453,
-   9492106,
-   10649422,
-   10649423,
-   12176809,
-   12176812
+   9492106
   ]
  },
  "bus_BOGG_505": {
@@ -915,14 +907,14 @@
    11368286
   ]
  },
- "tram_BLT_wb_19": {
-  "id": "tram_BLT_wb_19",
+ "tram_BLT_19": {
+  "id": "tram_BLT_19",
   "label": "19",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "tram",
   "route": "tram",
-  "betreiber": "BLT-wb",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": null,
   "mitte": [
@@ -1013,7 +1005,7 @@
   "osm_farbe": "808080",
   "mitte": [
    47.5606,
-   7.5873
+   7.6199
   ],
   "betreiber_osm": [
    "BVB"
@@ -1069,14 +1061,14 @@
    9482105
   ]
  },
- "bus_BLT_Auto_61": {
-  "id": "bus_BLT_Auto_61",
+ "bus_BLT_61": {
+  "id": "bus_BLT_61",
   "label": "61",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "c0c0c0",
   "mitte": [
@@ -1132,8 +1124,8 @@
   "network": "TNW",
   "osm_farbe": "808080",
   "mitte": [
-   47.5706,
-   7.5693
+   47.5767,
+   7.5588
   ],
   "betreiber_osm": [
    "BVB"
@@ -1246,8 +1238,8 @@
   "network": "Distribus;TNW",
   "osm_farbe": "008200",
   "mitte": [
-   47.5708,
-   7.578
+   47.5883,
+   7.5853
   ],
   "betreiber_osm": [
    "Distribus"
@@ -1276,8 +1268,8 @@
   "network": "Distribus;TNW",
   "osm_farbe": "ffd200",
   "mitte": [
-   47.5708,
-   7.578
+   47.591,
+   7.5568
   ],
   "betreiber_osm": [
    "Distribus"
@@ -1430,6 +1422,36 @@
    15331386
   ]
  },
+ "bus_SWEG_55": {
+  "id": "bus_SWEG_55",
+  "label": "55",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SWEG",
+  "network": "Regio Verkehrsverbund Lörrach;Tarifverbund Nordwestschweiz",
+  "osm_farbe": null,
+  "mitte": [
+   47.6331,
+   7.631
+  ],
+  "betreiber_osm": [
+   "Südwestdeutsche Landesverkehrs-AG Weil am Rhein Lörrach"
+  ],
+  "namen": [
+   "Bus 55: Basel Claraplatz => Kandern Busbahnhof",
+   "Bus 55: Kandern Busbahnhof => Basel Claraplatz",
+   "Bus 55: Haltingen Markgräfler Strasse/Bahnhof => Basel Claraplatz",
+   "Bus 55: Basel Claraplatz => Haltingen Zentrum"
+  ],
+  "relationen": [
+   3802452,
+   3802453,
+   10649422,
+   10649423
+  ]
+ },
  "bus_PostAuto_AG_282": {
   "id": "bus_PostAuto_AG_282",
   "label": "282",
@@ -1493,8 +1515,8 @@
   "network": "RVL;TNW",
   "osm_farbe": "ed6ea7",
   "mitte": [
-   47.5554,
-   7.5893
+   47.5595,
+   7.5874
   ],
   "betreiber_osm": [
    "BVB"
@@ -1981,8 +2003,8 @@
   "network": "Distribus;TNW",
   "osm_farbe": "ff8cff",
   "mitte": [
-   47.5547,
-   7.5427
+   47.5999,
+   7.4977
   ],
   "betreiber_osm": [
    "Distribus"
@@ -2034,45 +2056,19 @@
    15448570
   ]
  },
- "bus_S_dbadenbus_GmbH_7312_2": {
-  "id": "bus_S_dbadenbus_GmbH_7312_2",
-  "label": "7312.2",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
-  "network": "Regio Verkehrsverbund Lörrach",
-  "osm_farbe": "ffffff",
-  "mitte": [
-   47.5895,
-   7.823
-  ],
-  "betreiber_osm": [
-   "Südbadenbus GmbH"
-  ],
-  "namen": [
-   "Bus 7312.2: Rheinfelden Busbahnhof => Riedmatt",
-   "Bus 7312.2: Riedmatt => Rheinfelden Busbahnhof"
-  ],
-  "relationen": [
-   8870900,
-   8893350
-  ]
- },
- "bus_S_dbadenbus_GmbH_7312": {
-  "id": "bus_S_dbadenbus_GmbH_7312",
+ "bus_S_dbadenbus_7312": {
+  "id": "bus_S_dbadenbus_7312",
   "label": "7312",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Regio Verkehrsverbund Lörrach;Tarifverbund Nordwestschweiz",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.5529,
-   7.795
+   47.5564,
+   7.7844
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -2385,14 +2381,14 @@
    11794675
   ]
  },
- "bus_BLT_Auto_59": {
-  "id": "bus_BLT_Auto_59",
+ "bus_BLT_59": {
+  "id": "bus_BLT_59",
   "label": "59",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "c0c0c0",
   "mitte": [
@@ -2471,14 +2467,14 @@
    10376096
   ]
  },
- "bus_BLT_Auto_66": {
-  "id": "bus_BLT_Auto_66",
+ "bus_BLT_66": {
+  "id": "bus_BLT_66",
   "label": "66",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "c0c0c0",
   "mitte": [
@@ -2497,14 +2493,14 @@
    10626631
   ]
  },
- "bus_BLT_Auto_92": {
-  "id": "bus_BLT_Auto_92",
+ "bus_BLT_92": {
+  "id": "bus_BLT_92",
   "label": "92",
   "color": "80503a",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "80503a",
   "mitte": [
@@ -2523,14 +2519,14 @@
    10635310
   ]
  },
- "bus_BLT_Auto_93": {
-  "id": "bus_BLT_Auto_93",
+ "bus_BLT_93": {
+  "id": "bus_BLT_93",
   "label": "93",
   "color": "9a3a90",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "9a3a90",
   "mitte": [
@@ -2864,14 +2860,14 @@
    16946472
   ]
  },
- "bus_AVA_szr_613": {
-  "id": "bus_AVA_szr_613",
+ "bus_AVA_613": {
+  "id": "bus_AVA_613",
   "label": "613",
   "color": "d71920",
   "farbquelle": "Postauto – liniennetz aarau 2026 27 (13. Dezember 2026)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle",
   "osm_farbe": "d7171f",
   "mitte": [
@@ -2898,14 +2894,14 @@
    11755025
   ]
  },
- "bus_AVA_szr_609": {
-  "id": "bus_AVA_szr_609",
+ "bus_AVA_609": {
+  "id": "bus_AVA_609",
   "label": "609",
   "color": "66c7c5",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle;Passepartout",
   "osm_farbe": "66c7c5",
   "mitte": [
@@ -2928,14 +2924,14 @@
    10926184
   ]
  },
- "bus_AVA_szr_608": {
-  "id": "bus_AVA_szr_608",
+ "bus_AVA_608": {
+  "id": "bus_AVA_608",
   "label": "608",
   "color": "015aaa",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle;Passepartout",
   "osm_farbe": "015aaa",
   "mitte": [
@@ -2968,14 +2964,14 @@
    20354311
   ]
  },
- "bus_AVA_szr_601": {
-  "id": "bus_AVA_szr_601",
+ "bus_AVA_601": {
+  "id": "bus_AVA_601",
   "label": "601",
   "color": "f58220",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle",
   "osm_farbe": "f58220",
   "mitte": [
@@ -3002,14 +2998,14 @@
    12042256
   ]
  },
- "bus_AVA_szr_602": {
-  "id": "bus_AVA_szr_602",
+ "bus_AVA_602": {
+  "id": "bus_AVA_602",
   "label": "602",
   "color": "231f20",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle",
   "osm_farbe": "231f20",
   "mitte": [
@@ -3028,14 +3024,14 @@
    10918781
   ]
  },
- "bus_AVA_szr_N60": {
-  "id": "bus_AVA_szr_N60",
+ "bus_AVA_N60": {
+  "id": "bus_AVA_N60",
   "label": "N60",
   "color": "000000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle",
   "osm_farbe": "000000",
   "mitte": [
@@ -3054,14 +3050,14 @@
    10932687
   ]
  },
- "bus_AVA_szr_603": {
-  "id": "bus_AVA_szr_603",
+ "bus_AVA_603": {
+  "id": "bus_AVA_603",
   "label": "603",
   "color": "009247",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVA-szr",
+  "betreiber": "AVA",
   "network": "A-Welle",
   "osm_farbe": "009247",
   "mitte": [
@@ -3536,14 +3532,14 @@
    20058023
   ]
  },
- "bus_BLT_Auto_106": {
-  "id": "bus_BLT_Auto_106",
+ "bus_BLT_106": {
+  "id": "bus_BLT_106",
   "label": "106",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": null,
   "mitte": [
@@ -3568,14 +3564,14 @@
    11789738
   ]
  },
- "bus_BLT_Auto_108": {
-  "id": "bus_BLT_Auto_108",
+ "bus_BLT_108": {
+  "id": "bus_BLT_108",
   "label": "108",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": null,
   "mitte": [
@@ -3598,14 +3594,14 @@
    11789736
   ]
  },
- "bus_BLT_Auto_105": {
-  "id": "bus_BLT_Auto_105",
+ "bus_BLT_105": {
+  "id": "bus_BLT_105",
   "label": "105",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": null,
   "mitte": [
@@ -3624,14 +3620,14 @@
    11576610
   ]
  },
- "bus_BLT_Auto_107": {
-  "id": "bus_BLT_Auto_107",
+ "bus_BLT_107": {
+  "id": "bus_BLT_107",
   "label": "107",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": null,
   "mitte": [
@@ -3650,14 +3646,14 @@
    11576867
   ]
  },
- "bus_BLT_Auto_109": {
-  "id": "bus_BLT_Auto_109",
+ "bus_BLT_109": {
+  "id": "bus_BLT_109",
   "label": "109",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": null,
   "mitte": [
@@ -3679,14 +3675,14 @@
    20381000
   ]
  },
- "bus_BLT_Auto_110": {
-  "id": "bus_BLT_Auto_110",
+ "bus_BLT_110": {
+  "id": "bus_BLT_110",
   "label": "110",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": null,
   "mitte": [
@@ -3927,19 +3923,45 @@
    12042257
   ]
  },
- "bus_S_dwestdeutsche_Landesverkehrs_AG_16": {
-  "id": "bus_S_dwestdeutsche_Landesverkehrs_AG_16",
+ "bus_SWEG_9": {
+  "id": "bus_SWEG_9",
+  "label": "9",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SWEG",
+  "network": "Regio Verkehrsverbund Lörrach",
+  "osm_farbe": "ffffff",
+  "mitte": [
+   47.5982,
+   7.6535
+  ],
+  "betreiber_osm": [
+   "Südwestdeutsche Landesverkehrs-AG Weil am Rhein Lörrach"
+  ],
+  "namen": [
+   "Bus 9: Stetten Struve-Platz => Lörrach Alter Markt",
+   "Bus 9: Lörrach Alter Markt => Stetten Struve-Platz"
+  ],
+  "relationen": [
+   12176809,
+   12176812
+  ]
+ },
+ "bus_SWEG_16": {
+  "id": "bus_SWEG_16",
   "label": "16",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südwestdeutsche Landesverkehrs-AG",
+  "betreiber": "SWEG",
   "network": "Regio Verkehrsverbund Lörrach",
   "osm_farbe": null,
   "mitte": [
-   47.5918,
-   7.6471
+   47.6147,
+   7.6603
   ],
   "betreiber_osm": [
    "Südwestdeutsche Landesverkehrs-AG"
@@ -3956,19 +3978,19 @@
    12344737
   ]
  },
- "bus_S_dbadenbus_GmbH_7301": {
-  "id": "bus_S_dbadenbus_GmbH_7301",
+ "bus_S_dbadenbus_7301": {
+  "id": "bus_S_dbadenbus_7301",
   "label": "7301",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
+  "betreiber": "Südbadenbus",
   "network": "Regio Verkehrsverbund Lörrach;Tarifverbund Nordwestschweiz",
   "osm_farbe": "ffffff",
   "mitte": [
-   47.5506,
-   7.76
+   47.5546,
+   7.7345
   ],
   "betreiber_osm": [
    "Südbadenbus GmbH"
@@ -3976,6 +3998,9 @@
   "namen": [
    "Bus 7301: Wyhlen Schulzentrum => Rheinfelden Busbahnhof",
    "Bus 7301: Rheinfelden Busbahnhof => Wyhlen Schulzentrum",
+   "Bus 7301: Schwörstadt Oberdorf => Rheinfelden Gewerbeschule => Rheinfelden Busbahnhof",
+   "Bus 7301: Schwörstadt Oberdorf => Rheinfelden Busbahnhof",
+   "Bus 7301: Rheinfelden Realschule => Schwörstadt Oberdorf",
    "Bus 7301: Basel Badischer Bahnhof => Rheinfelden Busbahnhof",
    "Bus 7301: Rheinfelden Busbahnhof => Basel Badischer Bahnhof",
    "Bus 7301: Lörrach Busbahnhof => Rheinfelden Busbahnhof",
@@ -3984,38 +4009,13 @@
   "relationen": [
    12345253,
    12345254,
+   12345255,
+   12345256,
+   12345257,
    12345258,
    12345259,
    12345260,
    12345261
-  ]
- },
- "bus_S_dbadenbus_GmbH_7301~47.59_7.82": {
-  "id": "bus_S_dbadenbus_GmbH_7301~47.59_7.82",
-  "label": "7301",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Südbadenbus GmbH",
-  "network": "Regio Verkehrsverbund Lörrach",
-  "osm_farbe": "ffffff",
-  "mitte": [
-   47.5889,
-   7.8187
-  ],
-  "betreiber_osm": [
-   "Südbadenbus GmbH"
-  ],
-  "namen": [
-   "Bus 7301: Schwörstadt Oberdorf => Rheinfelden Gewerbeschule => Rheinfelden Busbahnhof",
-   "Bus 7301: Schwörstadt Oberdorf => Rheinfelden Busbahnhof",
-   "Bus 7301: Rheinfelden Realschule => Schwörstadt Oberdorf"
-  ],
-  "relationen": [
-   12345255,
-   12345256,
-   12345257
   ]
  },
  "ferry_ohne_Betreiber_Rheinf_hre_Mumpf": {
@@ -4174,14 +4174,14 @@
    19984944
   ]
  },
- "bus_BLT_Auto_56": {
-  "id": "bus_BLT_Auto_56",
+ "bus_BLT_56": {
+  "id": "bus_BLT_56",
   "label": "56",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "c0c0c0",
   "mitte": [
@@ -4200,14 +4200,14 @@
    19989198
   ]
  },
- "bus_BLT_Auto_63": {
-  "id": "bus_BLT_Auto_63",
+ "bus_BLT_63": {
+  "id": "bus_BLT_63",
   "label": "63",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": null,
   "mitte": [
@@ -4226,14 +4226,14 @@
    19989280
   ]
  },
- "bus_BLT_Auto_49": {
-  "id": "bus_BLT_Auto_49",
+ "bus_BLT_49": {
+  "id": "bus_BLT_49",
   "label": "49",
   "color": "f7d417",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BLT Auto",
+  "betreiber": "BLT",
   "network": "TNW",
   "osm_farbe": "c0c0c0",
   "mitte": [
