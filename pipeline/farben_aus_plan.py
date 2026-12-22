@@ -15,11 +15,14 @@ def pastell(c):
     r, g, b = c[:3]
     return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.85
 
-def analyse(path):
+def analyse(path, mehr=False):
+    """mehr=True: zusätzlich farbige Ziffern ohne Kästchen und weisse Kästchen mit farbigem Rand."""
     doc = pymupdf.open(path); out = {}
     for page in doc:
         fills = [(d["rect"], d["fill"]) for d in page.get_drawings()
                  if d.get("fill") and d["rect"].width < 60 and d["rect"].height < 30]
+        raender = [(d["rect"], d["color"]) for d in page.get_drawings()
+                   if mehr and d.get("color") and d["rect"].width < 60 and d["rect"].height < 30]
         votes = collections.defaultdict(collections.Counter)
         textcol = collections.defaultdict(collections.Counter)
         for b in page.get_text("dict")["blocks"]:
@@ -39,6 +42,17 @@ def analyse(path):
                             continue
                         if grau(fc) and max(fc[:3]) < 0.5 and tcol not in ("000000", "ffffff"):
                             textcol[t][tcol] += 1   # dunkles Kästchen mit farbiger Schrift (z. B. Nachtbus)
+                            continue
+                    if mehr:
+                        rgb = tuple((sp["color"] >> k & 255) / 255 for k in (16, 8, 0))
+                        rand = [(fr, fc) for fr, fc in raender if fr.x0 <= cx <= fr.x1 and fr.y0 <= cy <= fr.y1
+                                and fr.width * fr.height < 12 * r.width * r.height]
+                        if rand:
+                            fc = min(rand, key=lambda x: x[0].width * x[0].height)[1]
+                            if not grau(fc) and not pastell(fc):
+                                textcol[t][hexc(fc)] += 1
+                        elif not grau(rgb) and not pastell(rgb):
+                            textcol[t][tcol] += 1
         for n in set(votes) | set(textcol):
             src = votes[n] if votes[n] else textcol[n]
             col, k = src.most_common(1)[0]

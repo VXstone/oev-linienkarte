@@ -30,7 +30,7 @@ def anwenden(lines, rules, haus, mitten):
             continue
         r = types.SimpleNamespace(route_type=L.get("route") or L["mode"], ref=L["label"], network=L.get("network"),
                                   operator=(L.get("betreiber_osm") or [""])[0], name=(L.get("namen") or [""])[0])
-        col, src = tf2loom.farbe_bestimmen(rules, haus, r, L["mode"], mitte, L["betreiber"], osm)
+        col, src = tf2loom.farbe_bestimmen(rules, haus, r, L["mode"], mitte, L["betreiber"], osm, i)
         if src not in plan and L["farbquelle"] in plan and "osm_farbe" not in L:
             continue   # ältere Daten: Planfarbe behalten, OSM-Farbe ist nicht gespeichert
         n += (col, src) != (L["color"], L["farbquelle"])

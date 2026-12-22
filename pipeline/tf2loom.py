@@ -127,6 +127,9 @@ def load_rules(path):
     if not path:
         return []
     rules = json.load(open(path, encoding="utf-8"))["regeln"]
+    auto = pathlib.Path(path).with_name("farben_auto.json")   # aus Plänen automatisch gelesen, nach den Regeln von Hand
+    if auto.exists():
+        rules += json.load(open(auto, encoding="utf-8"))["regeln"]
     for r in rules:
         r["_re"] = re.compile(r["betreiber"], re.I)
     return rules
@@ -138,14 +141,14 @@ def load_betreiberfarben(path):
     return [{**b, "_re": re.compile(b["betreiber"], re.I)} for b in json.load(open(path, encoding="utf-8")).get("betreiberfarben", [])]
 
 
-def farbe_bestimmen(rules, hausfarben, route, mode, center, who, osm):
+def farbe_bestimmen(rules, hausfarben, route, mode, center, who, osm, lid=None):
     """Reihenfolge: offizieller Plan, OSM, Plan-Ersatz (nur_ohne_osm), Hausfarbe des Betreibers, grau. -> (Farbe, Quelle)"""
-    col, src = rule_colour(rules, route, center, who)
+    col, src = rule_colour(rules, route, center, who, lid=lid)
     if col:
         return col, src
     if osm and not fast_weiss(osm) and not (mode == "bus" and ist_grau(osm)):
         return osm, "OSM"
-    col, src = rule_colour(rules, route, center, who, ersatz=True)
+    col, src = rule_colour(rules, route, center, who, ersatz=True, lid=lid)
     if col:
         return col, src
     marke = "Flixbus" if re.search("flixbus", route.name or "", re.I) else who
@@ -178,13 +181,15 @@ def ist_grau(c):
     return max(r, g, b) - min(r, g, b) < 0x10 and min(r, g, b) >= 0x60
 
 
-def rule_colour(rules, route, center, who_canon="", ersatz=False):
+def rule_colour(rules, route, center, who_canon="", ersatz=False, lid=None):
     """Farbe aus config/farben.json. ersatz=True: nur Regeln mit nur_ohne_osm (gelten, wenn OSM keine Farbe hat)."""
     lat, lon = center
     who = f"{who_canon} {route.operator or ''} {route.network or ''}"
     ref = (route.ref or "").strip()
     for r in rules:
         if bool(r.get("nur_ohne_osm")) != ersatz:
+            continue
+        if "linien" in r and lid not in r["linien"]:   # automatisch gelesene Pläne gelten je Linie
             continue
         s, w, n, e = r["bbox"]
         if route.route_type in r["route"] and r["_re"].search(who) and (ref in r["farben"] or ref.replace(" ", "") in r["farben"]) and s < lat < n and w < lon < e:
@@ -474,7 +479,7 @@ def main():
 
         mid = r.geometry.interpolate(0.5, normalized=True)
         osm = norm_colour(colours.get(rid))
-        col, src = farbe_bestimmen(rules, hausfarben, r, mode, (mid.y, mid.x), who, osm)
+        col, src = farbe_bestimmen(rules, hausfarben, r, mode, (mid.y, mid.x), who, osm, lid)
 
         L = lines.setdefault(lid, {"id": lid, "label": ref, "color": col, "farbquelle": src, "mode": mode,
                                    "route": r.route_type, "betreiber": who, "network": r.network,

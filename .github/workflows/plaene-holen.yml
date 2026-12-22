@@ -1,0 +1,29 @@
+name: Pläne holen
+# Lädt die offiziellen Liniennetzpläne aus config/plaene.json, liest die Linienfarben aus und verteilt sie.
+# Eingecheckt werden nur Farbwerte, nicht die Pläne.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: regionen-rechnen
+  cancel-in-progress: false
+jobs:
+  plaene:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+      - name: Pläne laden und auslesen
+        run: uv run --no-project --with pymupdf python -u pipeline/plaene_holen.py
+      - name: Ergebnis einchecken
+        run: |
+          git config user.name "linienkarte-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add config/farben_auto.json web/data/teile/plaene_auto.json
+          git commit -m "Linienfarben aus offiziellen Plänen ($(date -u +%Y-%m-%d))" || exit 0
+          git pull --rebase origin main
+          git push
