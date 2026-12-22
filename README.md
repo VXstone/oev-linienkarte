@@ -106,11 +106,20 @@ Nachtlinien, erscheint er als «… Tag» und «… Nacht».
 **Auf GitHub:** Reiter *Actions* → *Regionen rechnen* → *Run workflow*. Optional
 nur bestimmte Regionen angeben (z. B. `bern`). Läuft zusätzlich jeden Montag.
 
+**Linienfarben aus offiziellen Plänen:** *Pläne holen* lädt jede Nacht höchstens 20 neue
+Pläne je Server aus `config/plaene.json`, liest nur die Linienfarben aus (`config/farben_auto.json`)
+und verteilt sie. Die PDF-Dateien werden nicht eingecheckt. Regeln von Hand in `config/farben.json`
+gehen vor. Bericht: `web/data/teile/plaene_auto.json`.
+
+**Vollständigkeit:** `pipeline/vollstaendig.py` prüft nach jedem Lauf, ob jede Haltestelle auf der
+gezeichneten Linie liegt (`web/data/teile/vollstaendig.txt`).
+
 **Lokal** (Linux/macOS, Python 3.13, [uv](https://docs.astral.sh/uv/), cmake, g++):
 
 ```bash
 # einmalig
 git clone --recurse-submodules https://github.com/ad-freiburg/loom.git tools/loom
+git -C tools/loom apply ../../patches/loom-kurze-stummel.patch
 cmake -S tools/loom -B tools/loom/build -DCMAKE_BUILD_TYPE=Release
 make -C tools/loom/build -j4 topo loom transitmap
 git clone https://github.com/EPFL-LASUR/transitforge.git tools/transitforge
@@ -146,6 +155,11 @@ Direkt per Doppelklick geöffnet kann der Browser `data/` nicht laden; dann
 - **topo braucht Haltestellen an jedem Linienende:** sonst löscht es die Linie («orphan
   line»). `tf2loom.py` zerlegt jede Linie deshalb an ihren Haltestellen; Haltestellen
   mit gleichem Namen werden zusammengelegt.
+- **TransitForge liest nur Haltestellen, die in OSM ein Punkt sind.** Als Linie oder Fläche
+  gezeichnete Haltekanten ergänzt `build_network.py` (`kanten_einfuegen`). Führt der Weg über
+  den letzten Halt der Relation hinaus, setzt `enden_setzen` dort einen Endpunkt.
+- **topo löscht ganze Endabschnitte**, wenn der Endhalt ein paar Meter daneben eingesetzt
+  wird: `patches/loom-kurze-stummel.patch` beschränkt das Löschen auf Stummel bis 150 m.
 - **topo braucht gemeinsame Knoten:** Haben aneinanderstossende Abschnitte eigene
   Endknoten, zerfällt der Graph in tausende Teile und topo rechnet quadratisch
   (Bern: über 30 Min. statt 29 s). `tf2loom.py` legt deshalb gleiche Haltestellen
