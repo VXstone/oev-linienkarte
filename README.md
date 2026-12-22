@@ -114,6 +114,12 @@ gehen vor. Bericht: `web/data/teile/plaene_auto.json`.
 **Vollständigkeit:** `pipeline/vollstaendig.py` prüft nach jedem Lauf, ob jede Haltestelle auf der
 gezeichneten Linie liegt (`web/data/teile/vollstaendig.txt`).
 
+**Klick auf Linie oder Haltestelle:** `pipeline/fahrplan_links.py` (Workflow *Fahrplan-Links*, läuft nach
+jedem Rechenlauf) ordnet jeder Linie ihr Fahrplanfeld zu (Datensatz «Fahrplanfeldnummern» von atlas, Ergebnis
+`web/data/teile/fahrplanfelder.json`) und jeder Haltestelle den amtlichen Namen aus dem GTFS-Fahrplan
+(`web/data/teile/<teil>/halte.json`). Das Abfahrtsplakat auf öv-info.ch lässt sich nicht je Haltestelle
+verlinken, darum kopiert die Karte den Namen in die Zwischenablage.
+
 **Lokal** (Linux/macOS, Python 3.13, [uv](https://docs.astral.sh/uv/), cmake, g++):
 
 ```bash

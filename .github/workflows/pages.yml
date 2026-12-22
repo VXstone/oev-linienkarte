@@ -9,7 +9,7 @@ on:
     branches: [main]
     paths: ["web/**"]
   workflow_run:
-    workflows: ["Regionen rechnen", "Teilregionen vorschlagen", "Pläne holen"]
+    workflows: ["Regionen rechnen", "Teilregionen vorschlagen", "Pläne holen", "Fahrplan-Links"]
     types: [completed]
   workflow_dispatch:
 

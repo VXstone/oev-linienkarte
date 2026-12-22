@@ -43,6 +43,14 @@ input[type=checkbox]{width:17px;height:17px;margin:0}
 footer{padding:12px 16px;font-size:12px;color:var(--mute)}
 #pruef:not(:empty),#mapping:not(:empty){margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid var(--line)}
 #mapping b{color:var(--ink);font-weight:600}
+.leaflet-popup-content{font:14px/1.4 "Source Sans 3",sans-serif;margin:12px 14px;min-width:200px}
+.leaflet-popup-content .pk{display:flex;gap:8px;align-items:center;margin:0 18px 4px 0}.leaflet-popup-content .chip{flex:none}
+.leaflet-popup-content h3{font-size:12px;font-weight:600;color:#6b6b66;margin:10px 0 3px}
+.leaflet-popup-content ul{list-style:none;margin:0;padding:0;max-height:170px;overflow:auto}
+.leaflet-popup-content li a,.leaflet-popup-content .plk{display:block;padding:5px 0;color:#003da5}
+.leaflet-popup-content .pz{display:flex;flex-wrap:wrap;gap:4px;max-height:150px;overflow:auto}
+.leaflet-popup-content small{color:#6b6b66}
+.leaflet-popup-content .zeig{margin-top:8px;padding:5px 10px;border:1px solid #c9c9c4;border-radius:6px;background:#fff;font:inherit;cursor:pointer}
 .leaflet-tooltip{font:13px "Source Sans 3",sans-serif}
 .stlabel span{display:inline-block;white-space:nowrap;font:600 11.5px/16px "Source Sans 3",sans-serif;color:#1d1d1b;padding:0 3px;background:rgba(255,255,255,.82);border-radius:3px}
 #handle{display:none}
@@ -339,6 +347,7 @@ function draw(){
     if(id===hl){const h=L.polyline(parts.get(id),{renderer:R,interactive:false,color:"#1d1d1b",weight:Math.max(.8,W*(MW[l.mode]||1))+7,opacity:.85,lineCap:"round",lineJoin:"round"});h.addTo(map);drawn.push(h)}
     const pl=L.polyline(parts.get(id),{renderer:R,color:l.css,weight:Math.max(id===hl?3:.8,W*(MW[l.mode]||1)),opacity:hl&&id!==hl?.3:.95,lineCap:"round",lineJoin:"round"});
     pl.bindTooltip(()=>`<b>${esc(l.label)}</b> · ${esc(l.betreiber)}<br>${(l.namen||[]).slice(0,2).map(esc).join("<br>")}`,{sticky:true});
+    pl.on("click",e=>{L.DomEvent.stopPropagation(e);pl.closeTooltip();lineInfo(id,e.latlng)});
     pl.on("mouseover",()=>pl.setStyle({weight:Math.max(.8,W*(MW[l.mode]||1))+2}));
     pl.on("mouseout",()=>pl.setStyle({weight:Math.max(.8,W*(MW[l.mode]||1))}));
     pl.addTo(map);drawn.push(pl);
@@ -419,6 +428,7 @@ function drawStations(){
     if(!alle&&labels&&!label)continue;
     const m=L.circleMarker([st.lat,st.lon],{renderer:SR,radius:big?r*1.25:r,weight:big?2:1.5,color:"#1d1d1b",fillColor:"#fff",fillOpacity:1});
     m.bindTooltip(()=>`<b>${esc(st.name)}</b><br>${[...st.lines].filter(visible).map(id=>esc(lines[id].label)).sort((a,b)=>num(a)-num(b)).join(" · ")}`);
+    m.on("click",e=>{L.DomEvent.stopPropagation(e);m.closeTooltip();stopInfo(st)});
     m.addTo(map);stLayers.push(m);
     if(label){
       const t=L.marker([st.lat,st.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"stlabel",html:`<span>${esc(st.name)}</span>`,iconSize:[0,0],iconAnchor:[-(r+3),8]})});
@@ -460,6 +470,39 @@ $("groups").addEventListener("click",e=>{
 $("groups").addEventListener("change",e=>{const t=e.target;if(t.dataset.mode)t.checked?modeOff.delete(t.dataset.mode):modeOff.add(t.dataset.mode);else if(t.dataset.net)t.checked?netOff.delete(t.dataset.net):netOff.add(t.dataset.net);draw()});
 let ft=0;
 $("filt").addEventListener("input",e=>{clearTimeout(ft);ft=setTimeout(()=>{F=e.target.value.trim().toLowerCase();render();draw();searchAll()},150)});
+
+// ---------- Klick auf Linie oder Haltestelle: Fahrplanfeld und Abfahrtsplakat (öv-info.ch) ----------
+// Fahrplanfeld: PDF der amtlichen Publikation, Zuordnung aus pipeline/fahrplan_links.py.
+// Abfahrtsplakat: Die Seite übernimmt die Haltestelle nicht aus der Adresse, darum kommt der amtliche Name in die Zwischenablage.
+const FELD=n=>`https://widgets.oev-info.ch/publikation/jahresfpl/${encodeURIComponent(n)}.pdf`,FELDER="https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen",
+  PLAKAT="https://www.oev-info.ch/de/fahrplan-aktuell/fahrplan-abfragen/fahrplanabfrage-streckenfahrplan-und-abfahrtsplakate?tab=tab-3";
+const nachgeladen=new Map(),einmal=u=>{if(!nachgeladen.has(u))nachgeladen.set(u,getJ(u).catch(()=>({})));return nachgeladen.get(u)};
+const chip=l=>`<button class="chip${light(l.css)?" light":""}" style="background-color:${esc(l.css)}" data-jump="${esc(l.id)}">${esc(l.label)}</button>`;
+let pop=null;
+function popup(ll,html){pop=L.popup({maxWidth:300,autoPanPadding:[12,60]}).setLatLng(ll).setContent(html).openOn(map);return pop}
+async function lineInfo(id,ll){
+  const l=lines[id];if(!l)return;
+  const kopf=`<div class="pk">${chip(l)}<b>${esc(l.betreiber)}</b></div>${(l.namen||[]).slice(0,2).map(n=>`<div>${esc(n.replace(/^[^:]{1,20}:\s*/,""))}</div>`).join("")}`,
+    fuss=`<button class="zeig" data-jump="${esc(id)}">Ganze Linie zeigen</button>`;
+  const p=popup(ll,kopf+"<h3>Fahrplanfeld</h3><small>lädt …</small>"+fuss);
+  const f=(await einmal("data/teile/fahrplanfelder.json"))[id]||[];
+  if(pop!==p)return;
+  p.setContent(kopf+(f.length?`<h3>${f.length>1?"Fahrplanfelder":"Fahrplanfeld"} (PDF)</h3><ul>${f.map(([n,t])=>`<li><a href="${FELD(n)}" target="_blank" rel="noopener"><b>${esc(n)}</b> ${esc(t.length>90?t.slice(0,88)+" …":t)}</a></li>`).join("")}</ul>`
+    :`<h3>Fahrplanfeld</h3><small>Nicht eindeutig zugeordnet.</small> <a href="${FELDER}" target="_blank" rel="noopener">Selber suchen</a>`)+fuss);
+}
+async function stopInfo(st){
+  const ls=[...st.lines].filter(visible).map(id=>lines[id]).sort((a,b)=>num(a.label)-num(b.label)||String(a.label).localeCompare(b.label));
+  const html=n=>`<div class="pk"><b>${esc(n)}</b></div><div class="pz">${ls.map(chip).join("")}</div><a class="plk" href="${PLAKAT}" target="_blank" rel="noopener" data-copy="${esc(n)}">Abfahrtsplakat auf öv-info.ch</a><small>Der Name der Haltestelle wird kopiert, dort nur noch einfügen.</small>`;
+  const p=popup([st.lat,st.lon],html(st.name));
+  let best=null,bd=.6;   // amtlicher Name, z. B. «Blumenstein, Dorf»
+  for(const t of loaded.keys())for(const [la,lo,n] of (await einmal(`data/teile/${t}/halte.json`))[st.name]||[]){const d=Math.hypot((la-st.lat)*111,(lo-st.lon)*76);if(d<bd){bd=d;best=n}}
+  if(best&&best!==st.name&&pop===p)p.setContent(html(best));
+}
+map.getPane("popupPane").addEventListener("click",e=>{
+  const c=e.target.closest("[data-copy]"),j=e.target.closest("[data-jump]");
+  if(c)try{navigator.clipboard.writeText(c.dataset.copy).catch(()=>{})}catch(x){}
+  if(j){map.closePopup();jump(j.dataset.jump,partOf(j.dataset.jump))}
+});
 
 // ---------- Hinspringen und landesweite Suche ----------
 let action="toggle";
