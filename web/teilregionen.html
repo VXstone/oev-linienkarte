@@ -55,7 +55,7 @@
 <script>
 const COL = ["#1f77b4","#d62728","#2ca02c","#9467bd","#ff7f0e","#17becf","#8c564b","#e377c2","#bcbd22","#7f7f7f","#393b79","#637939","#843c39","#7b4173"];
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const map = L.map("map", {preferCanvas: true}).setView([46.8, 8.2], 8);
+const map = L.map("map", {preferCanvas: true, zoomSnap: .25}).setView([46.8, 8.2], 8);
 L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
   {maxNativeZoom: 16, maxZoom: 19, attribution: "© Esri · Daten © OpenStreetMap-Mitwirkende"}).addTo(map);
 const cutLayer = L.layerGroup().addTo(map);
