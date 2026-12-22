@@ -91,8 +91,8 @@
    5662965
   ]
  },
- "train_BLS_S6": {
-  "id": "train_BLS_S6",
+ "train_BLS_S6~46.89_7.39": {
+  "id": "train_BLS_S6~46.89_7.39",
   "label": "S6",
   "color": "ea5a5b",
   "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
@@ -817,8 +817,8 @@
    15418851
   ]
  },
- "train_SBB_S21": {
-  "id": "train_SBB_S21",
+ "train_SBB_S21~47.25_7.47": {
+  "id": "train_SBB_S21~47.25_7.47",
   "label": "S21",
   "color": "a5a322",
   "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
@@ -1339,8 +1339,8 @@
    12628507
   ]
  },
- "bus_PostAuto_AG_361": {
-  "id": "bus_PostAuto_AG_361",
+ "bus_PostAuto_AG_361~47.06_7.29": {
+  "id": "bus_PostAuto_AG_361~47.06_7.29",
   "label": "361",
   "color": "f59c0e",
   "farbquelle": "Libero Liniennetz Lyss (Stand Dez. 2024)",
@@ -1381,8 +1381,8 @@
    12589730
   ]
  },
- "bus_PostAuto_AG_100": {
-  "id": "bus_PostAuto_AG_100",
+ "bus_PostAuto_AG_100~46.98_7.33": {
+  "id": "bus_PostAuto_AG_100~46.98_7.33",
   "label": "100",
   "color": "51bbab",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027) – Regionallinien",
@@ -1402,8 +1402,8 @@
    10515047
   ]
  },
- "bus_PostAuto_AG_86": {
-  "id": "bus_PostAuto_AG_86",
+ "bus_PostAuto_AG_86~47.08_7.25": {
+  "id": "bus_PostAuto_AG_86~47.08_7.25",
   "label": "86",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -1423,8 +1423,8 @@
    5691012
   ]
  },
- "bus_PostAuto_AG_365": {
-  "id": "bus_PostAuto_AG_365",
+ "bus_PostAuto_AG_365~47.04_7.30": {
+  "id": "bus_PostAuto_AG_365~47.04_7.30",
   "label": "365",
   "color": "665f0d",
   "farbquelle": "Libero Liniennetz Lyss (Stand Dez. 2024)",
@@ -2459,8 +2459,8 @@
    2131090
   ]
  },
- "bus_PostAuto_AG_101": {
-  "id": "bus_PostAuto_AG_101",
+ "bus_PostAuto_AG_101~46.96_7.40": {
+  "id": "bus_PostAuto_AG_101~46.96_7.40",
   "label": "101",
   "color": "4e1b07",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027) – Regionallinien",
@@ -2950,8 +2950,8 @@
    12208527
   ]
  },
- "bus_PostAuto_AG_130": {
-  "id": "bus_PostAuto_AG_130",
+ "bus_PostAuto_AG_130~46.89_7.32": {
+  "id": "bus_PostAuto_AG_130~46.89_7.32",
   "label": "130",
   "color": "4bc0ad",
   "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
@@ -3232,8 +3232,8 @@
    4113620
   ]
  },
- "bus_PostAuto_AG_102": {
-  "id": "bus_PostAuto_AG_102",
+ "bus_PostAuto_AG_102~46.98_7.39": {
+  "id": "bus_PostAuto_AG_102~46.98_7.39",
   "label": "102",
   "color": "665f0d",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027) – Regionallinien",
@@ -3881,8 +3881,8 @@
    21088807
   ]
  },
- "bus_PostAuto_AG_791": {
-  "id": "bus_PostAuto_AG_791",
+ "bus_PostAuto_AG_791~46.94_7.59": {
+  "id": "bus_PostAuto_AG_791~46.94_7.59",
   "label": "791",
   "color": "ea5a5b",
   "farbquelle": "Libero Liniennetz Worb (Fahrplan 2027)",
@@ -4235,8 +4235,8 @@
    20057914
   ]
  },
- "bus_PostAuto_AG_87": {
-  "id": "bus_PostAuto_AG_87",
+ "bus_PostAuto_AG_87~47.11_7.25": {
+  "id": "bus_PostAuto_AG_87~47.11_7.25",
   "label": "87",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -4321,8 +4321,8 @@
    5705632
   ]
  },
- "bus_PostAuto_AG_631": {
-  "id": "bus_PostAuto_AG_631",
+ "bus_PostAuto_AG_631~46.86_7.45": {
+  "id": "bus_PostAuto_AG_631~46.86_7.45",
   "label": "631",
   "color": "800041",
   "farbquelle": "Libero Liniennetz Längenberg/Schwarzenburg (Fahrplan 2027)",
@@ -4342,8 +4342,8 @@
    12444874
   ]
  },
- "bus_PostAuto_AG_322": {
-  "id": "bus_PostAuto_AG_322",
+ "bus_PostAuto_AG_322~46.83_7.44": {
+  "id": "bus_PostAuto_AG_322~46.83_7.44",
   "label": "322",
   "color": "da471f",
   "farbquelle": "Libero Liniennetz Längenberg/Schwarzenburg (Fahrplan 2027)",
@@ -4497,8 +4497,8 @@
    12270684
   ]
  },
- "bus_PostAuto_AG_451": {
-  "id": "bus_PostAuto_AG_451",
+ "bus_PostAuto_AG_451~47.01_7.54": {
+  "id": "bus_PostAuto_AG_451~47.01_7.54",
   "label": "451",
   "color": "800041",
   "farbquelle": "Libero Liniennetz Worb (Fahrplan 2027)",
@@ -4591,8 +4591,8 @@
    12360825
   ]
  },
- "bus_PostAuto_AG_792": {
-  "id": "bus_PostAuto_AG_792",
+ "bus_PostAuto_AG_792~46.93_7.60": {
+  "id": "bus_PostAuto_AG_792~46.93_7.60",
   "label": "792",
   "color": "800041",
   "farbquelle": "Libero Liniennetz Worb (Fahrplan 2027)",
@@ -4685,8 +4685,8 @@
    7528328
   ]
  },
- "bus_PostAuto_AG_131": {
-  "id": "bus_PostAuto_AG_131",
+ "bus_PostAuto_AG_131~46.87_7.31": {
+  "id": "bus_PostAuto_AG_131~46.87_7.31",
   "label": "131",
   "color": "ea5a5b",
   "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
@@ -4701,21 +4701,13 @@
    "Bus 131: Flamatt → Niedermettlen → Albligen",
    "Bus 131: Albligen → Niedermettlen → Flamatt",
    "Bus 131: Flamatt → Albligen",
-   "Bus 131: Albligen → Flamatt",
-   "Bus 131: Nods → Le Landeron → La Neuveville",
-   "Bus 131: La Neuveville → Le Landeron → Nods",
-   "Bus 131: Lignières → Le Landeron → La Neuveville",
-   "Bus 131: La Neuveville → Le Landeron → Lignières"
+   "Bus 131: Albligen → Flamatt"
   ],
   "relationen": [
    7070322,
    12382203,
    12382204,
-   12382205,
-   13838271,
-   13838272,
-   17216943,
-   17216944
+   12382205
   ]
  },
  "bus_STI_53": {
@@ -4739,8 +4731,8 @@
    12266869
   ]
  },
- "bus_PostAuto_AG_103": {
-  "id": "bus_PostAuto_AG_103",
+ "bus_PostAuto_AG_103~46.96_7.43": {
+  "id": "bus_PostAuto_AG_103~46.96_7.43",
   "label": "103",
   "color": "f59c0e",
   "farbquelle": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027) – Regionallinien",
@@ -4957,8 +4949,8 @@
    9184873
   ]
  },
- "bus_PostAuto_AG_320": {
-  "id": "bus_PostAuto_AG_320",
+ "bus_PostAuto_AG_320~46.81_7.50": {
+  "id": "bus_PostAuto_AG_320~46.81_7.50",
   "label": "320",
   "color": "4bc0ad",
   "farbquelle": "Libero Liniennetz Längenberg/Schwarzenburg (Fahrplan 2027)",
@@ -5743,8 +5735,8 @@
    21064534
   ]
  },
- "bus_PostAuto_AG_527": {
-  "id": "bus_PostAuto_AG_527",
+ "bus_PostAuto_AG_527~47.02_7.07": {
+  "id": "bus_PostAuto_AG_527~47.02_7.07",
   "label": "527",
   "color": "a5a322",
   "farbquelle": "Libero Liniennetz Bielersee (Fahrplan 2027)",
@@ -5764,8 +5756,8 @@
    12442325
   ]
  },
- "bus_PostAuto_AG_523": {
-  "id": "bus_PostAuto_AG_523",
+ "bus_PostAuto_AG_523~47.02_7.10": {
+  "id": "bus_PostAuto_AG_523~47.02_7.10",
   "label": "523",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -5785,8 +5777,8 @@
    12442327
   ]
  },
- "bus_PostAuto_AG_524": {
-  "id": "bus_PostAuto_AG_524",
+ "bus_PostAuto_AG_524~47.02_7.09": {
+  "id": "bus_PostAuto_AG_524~47.02_7.09",
   "label": "524",
   "color": "800041",
   "farbquelle": "Libero Liniennetz Bielersee (Fahrplan 2027)",
@@ -5806,8 +5798,8 @@
    12442331
   ]
  },
- "bus_PostAuto_AG_521": {
-  "id": "bus_PostAuto_AG_521",
+ "bus_PostAuto_AG_521~47.02_7.09": {
+  "id": "bus_PostAuto_AG_521~47.02_7.09",
   "label": "521",
   "color": "9ab3bf",
   "farbquelle": "Libero Liniennetz Bielersee (Fahrplan 2027)",
@@ -5827,8 +5819,8 @@
    12442332
   ]
  },
- "bus_PostAuto_AG_522": {
-  "id": "bus_PostAuto_AG_522",
+ "bus_PostAuto_AG_522~47.02_7.10": {
+  "id": "bus_PostAuto_AG_522~47.02_7.10",
   "label": "522",
   "color": "ea5a5b",
   "farbquelle": "Libero Liniennetz Bielersee (Fahrplan 2027)",
@@ -5848,8 +5840,8 @@
    12442333
   ]
  },
- "bus_PostAuto_AG_525": {
-  "id": "bus_PostAuto_AG_525",
+ "bus_PostAuto_AG_525~47.04_7.14": {
+  "id": "bus_PostAuto_AG_525~47.04_7.14",
   "label": "525",
   "color": "f99d28",
   "farbquelle": "Libero Liniennetz Bielersee (Fahrplan 2027)",
@@ -5869,8 +5861,8 @@
    12442336
   ]
  },
- "bus_PostAuto_AG_612": {
-  "id": "bus_PostAuto_AG_612",
+ "bus_PostAuto_AG_612~46.79_7.34": {
+  "id": "bus_PostAuto_AG_612~46.79_7.34",
   "label": "612",
   "color": "800041",
   "farbquelle": "Libero Liniennetz Längenberg/Schwarzenburg (Fahrplan 2027)",
@@ -5957,8 +5949,8 @@
    13565928
   ]
  },
- "bus_PostAuto_AG_621": {
-  "id": "bus_PostAuto_AG_621",
+ "bus_PostAuto_AG_621~46.88_7.41": {
+  "id": "bus_PostAuto_AG_621~46.88_7.41",
   "label": "621",
   "color": "9ab3bf",
   "farbquelle": "Libero Liniennetz Längenberg/Schwarzenburg (Fahrplan 2027)",
@@ -6227,6 +6219,31 @@
    13838274,
    17216945,
    17216946
+  ]
+ },
+ "bus_PostAuto_AG_131~47.08_7.07": {
+  "id": "bus_PostAuto_AG_131~47.08_7.07",
+  "label": "131",
+  "color": "4bc0ad",
+  "farbquelle": "Libero Liniennetz Bielersee (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Libero;Onde Verte",
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 131: Nods → Le Landeron → La Neuveville",
+   "Bus 131: La Neuveville → Le Landeron → Nods",
+   "Bus 131: Lignières → Le Landeron → La Neuveville",
+   "Bus 131: La Neuveville → Le Landeron → Lignières"
+  ],
+  "relationen": [
+   13838271,
+   13838272,
+   17216943,
+   17216944
   ]
  },
  "bus_TPF_Auto_13": {
@@ -6625,8 +6642,8 @@
    21063791
   ]
  },
- "bus_PostAuto_AG_135": {
-  "id": "bus_PostAuto_AG_135",
+ "bus_PostAuto_AG_135~47.10_7.14": {
+  "id": "bus_PostAuto_AG_135~47.10_7.14",
   "label": "135",
   "color": "a5a322",
   "farbquelle": "Libero Liniennetz Bielersee (Fahrplan 2027)",

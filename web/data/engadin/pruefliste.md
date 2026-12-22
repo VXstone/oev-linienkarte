@@ -1,6 +1,6 @@
 # Prüfliste Engadin: OSM-Linien gegen Fahrplan
 
-Stand: 2026-12-21. Fahrplan-Bezugstage: Mi 13.01.2027, Sa 09.01.2027, So 10.01.2027.
+Stand: 2026-12-22. Fahrplan-Bezugstage: Mi 13.01.2027, Sa 09.01.2027, So 10.01.2027.
 
 159 OSM-Linienvarianten zugeordnet: 110 ohne Abweichung, 31 mit Abweichung, 0 mit Abweichung bei geringer Priorität (Nachtlinien, Fernbusse, seltene Linien), 18 nur mit Halten, die ein Teil der Kurse bedient. 40 ohne Fahrplan-Gegenstück; 18 Fahrplan-Linien ohne OSM-Relation.
 

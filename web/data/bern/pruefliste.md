@@ -1,6 +1,6 @@
 # Prüfliste Bern – Fribourg – Biel – Solothurn: OSM-Linien gegen Fahrplan
 
-Stand: 2026-12-21. Fahrplan-Bezugstage: Mi 13.01.2027, Sa 09.01.2027, So 10.01.2027.
+Stand: 2026-12-22. Fahrplan-Bezugstage: Mi 13.01.2027, Sa 09.01.2027, So 10.01.2027.
 
 762 OSM-Linienvarianten zugeordnet: 494 ohne Abweichung, 220 mit Abweichung, 14 mit Abweichung bei geringer Priorität (Nachtlinien, Fernbusse, seltene Linien), 34 nur mit Halten, die ein Teil der Kurse bedient. 82 ohne Fahrplan-Gegenstück; 83 Fahrplan-Linien ohne OSM-Relation.
 

@@ -316,8 +316,8 @@
    20796926
   ]
  },
- "bus_PostAuto_AG_923": {
-  "id": "bus_PostAuto_AG_923",
+ "bus_PostAuto_AG_923~46.80_10.31": {
+  "id": "bus_PostAuto_AG_923~46.80_10.31",
   "label": "923",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -513,8 +513,8 @@
    12289515
   ]
  },
- "bus_PostAuto_AG_832": {
-  "id": "bus_PostAuto_AG_832",
+ "bus_PostAuto_AG_832~46.61_10.38": {
+  "id": "bus_PostAuto_AG_832~46.61_10.38",
   "label": "832",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -534,8 +534,8 @@
    12290070
   ]
  },
- "bus_PostAuto_AG_831": {
-  "id": "bus_PostAuto_AG_831",
+ "bus_PostAuto_AG_831~46.60_10.39": {
+  "id": "bus_PostAuto_AG_831~46.60_10.39",
   "label": "831",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -745,8 +745,8 @@
    12273412
   ]
  },
- "bus_PostAuto_AG_331": {
-  "id": "bus_PostAuto_AG_331",
+ "bus_PostAuto_AG_331~46.77_9.95": {
+  "id": "bus_PostAuto_AG_331~46.77_9.95",
   "label": "331",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -986,8 +986,8 @@
    12182591
   ]
  },
- "bus_PostAuto_AG_41": {
-  "id": "bus_PostAuto_AG_41",
+ "bus_PostAuto_AG_41~46.84_9.54": {
+  "id": "bus_PostAuto_AG_41~46.84_9.54",
   "label": "41",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -1126,8 +1126,8 @@
    12231003
   ]
  },
- "bus_PostAuto_AG_231": {
-  "id": "bus_PostAuto_AG_231",
+ "bus_PostAuto_AG_231~46.90_9.83": {
+  "id": "bus_PostAuto_AG_231~46.90_9.83",
   "label": "231",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -1147,8 +1147,8 @@
    12232308
   ]
  },
- "bus_PostAuto_AG_232": {
-  "id": "bus_PostAuto_AG_232",
+ "bus_PostAuto_AG_232~46.86_9.90": {
+  "id": "bus_PostAuto_AG_232~46.86_9.90",
   "label": "232",
   "color": "009551",
   "farbquelle": "OSM",
@@ -1170,8 +1170,8 @@
    12232924
   ]
  },
- "bus_PostAuto_AG_234": {
-  "id": "bus_PostAuto_AG_234",
+ "bus_PostAuto_AG_234~46.86_9.88": {
+  "id": "bus_PostAuto_AG_234~46.86_9.88",
   "label": "234",
   "color": "549fc9",
   "farbquelle": "OSM",
@@ -1324,8 +1324,8 @@
  "bus_VBD_312": {
   "id": "bus_VBD_312",
   "label": "312",
-  "color": "ffffff",
-  "farbquelle": "OSM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VBD",
@@ -1624,8 +1624,8 @@
    21069830
   ]
  },
- "bus_PostAuto_AG_931": {
-  "id": "bus_PostAuto_AG_931",
+ "bus_PostAuto_AG_931~46.84_10.37": {
+  "id": "bus_PostAuto_AG_931~46.84_10.37",
   "label": "931",
   "color": "ffcc00",
   "farbquelle": "OSM",
