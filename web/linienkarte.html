@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ÖV-Linienkarte</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -11,7 +11,6 @@
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;height:100%}
 body{font:15px/1.4 "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:#fff;display:grid;grid-template-columns:340px 1fr;height:100vh}
-@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:50vh 1fr}#side{order:2}}
 #side{overflow:auto;border-right:1px solid var(--line)}
 header{padding:14px 16px 10px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:2}
 h1{font-size:22px;line-height:1.1;margin:0 0 6px}
@@ -46,39 +45,82 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
 #mapping b{color:var(--ink);font-weight:600}
 .leaflet-tooltip{font:13px "Source Sans 3",sans-serif}
 .stlabel span{display:inline-block;white-space:nowrap;font:600 11.5px/16px "Source Sans 3",sans-serif;color:#1d1d1b;padding:0 3px;background:rgba(255,255,255,.82);border-radius:3px}
+#handle{display:none}
+#mapwrap{position:relative;height:100%}
+#set>summary{cursor:pointer;font-size:13px;color:var(--mute);margin-top:8px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{border:0;border-radius:0;background:#fff}
+.seg button[aria-pressed=true]{background:#1d1d1b;color:#fff}
+#hits{padding:8px 16px;border-bottom:1px solid var(--line)}
+#hits:empty{display:none}
+#hits h2{font-size:13px;margin:0 0 4px}
+.hit{display:flex;width:100%;gap:8px;align-items:center;text-align:left;border:0;background:none;padding:5px 0;border-radius:0}
+.hit .chip{flex:none}.hit span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#hl{position:absolute;z-index:1000;left:50%;top:10px;transform:translateX(-50%);max-width:calc(100% - 110px);display:flex;gap:8px;align-items:center;background:#fff;border-radius:8px;box-shadow:0 1px 6px #0004;padding:6px 6px 6px 10px;font-size:14px}
+#hl[hidden]{display:none}
+#hl span.t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:760px){
+  body{display:block;height:100dvh;overflow:hidden}
+  #mapwrap{position:absolute;inset:0 0 calc(58px + env(safe-area-inset-bottom)) 0;height:auto}
+  #side{position:fixed;z-index:1100;left:0;right:0;bottom:0;height:72dvh;border:0;border-radius:14px 14px 0 0;background:#fff;box-shadow:0 -2px 12px #0003;transform:translateY(calc(100% - 58px - env(safe-area-inset-bottom)));transition:transform .22s;overscroll-behavior:contain;overflow:hidden}
+  #side.open{transform:none;overflow:auto}
+  #handle{display:flex;width:100%;height:58px;border:0;border-radius:14px 14px 0 0;background:#fff;align-items:center;gap:10px;padding:8px 16px 0;text-align:left;position:sticky;top:0;z-index:3}
+  #handle::before{content:"";position:absolute;top:6px;left:50%;width:38px;height:4px;margin-left:-19px;border-radius:2px;background:#cfccc4}
+  #handle b{font-size:17px}#handle small{color:var(--mute);font-size:13px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  header{position:static;padding-top:4px}
+  h1,header #status:not(.err){display:none}
+  button,select,input[type=search]{font-size:16px;min-height:40px}
+  .mini{font-size:14px;min-height:34px;padding:4px 10px}
+  .chips{gap:6px}.chip{height:36px;min-width:42px;min-height:0;font-size:15px}
+  label.opt{font-size:15px;min-height:32px}
+  input[type=checkbox]{width:22px;height:22px}
+  .nh{font-size:15px}
+  footer{padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){#side{transition:none}}
 </style>
 </head>
 <body>
 <aside id="side">
+  <button id="handle" aria-expanded="false" aria-controls="side"><b>Linien</b><small id="hstat"></small><span id="harr" aria-hidden="true">▲</span></button>
   <header>
     <h1>ÖV-Linienkarte</h1>
-    <div id="status">Lade Liniengraph …</div>
+    <div id="status" role="status">Lade Liniengraph …</div>
     <div class="row">
       <select id="region" aria-label="Region"></select>
-      <label class="opt">Datei <input type="file" id="file" accept=".json" multiple></label>
+      <input type="search" id="filt" placeholder="Linie suchen" aria-label="Linie suchen" autocomplete="off">
     </div>
     <div class="row">
-      <label class="opt">Linienbreite <input type="range" id="w" min="2" max="8" step="0.5" value="4"></label>
-      <label class="opt">Abstand <input type="range" id="gap" min="0" max="4" step="0.5" value="1"></label>
+      <label class="opt" style="gap:8px">Linie antippen: <span class="seg" id="act"><button data-a="toggle" aria-pressed="true">ein/aus</button><button data-a="jump" aria-pressed="false">hinspringen</button></span></label>
     </div>
     <div class="row">
-      <label class="opt"><input type="checkbox" id="stops" checked> Haltestellen</label>
-      <label class="opt"><input type="checkbox" id="names" checked> Namen (ab Zoom 15)</label>
+      <label class="opt"><input type="checkbox" id="inview" checked> nur Linien im Ausschnitt</label>
     </div>
-    <div class="row">
-      <select id="base" aria-label="Hintergrundkarte">
-        <option value="gray">Hintergrund grau</option>
-        <option value="ch">Landeskarte CH grau</option>
-        <option value="osm">OSM Standard</option>
-        <option value="none">Kein Hintergrund</option>
-      </select>
-      <input type="search" id="filt" placeholder="Linien filtern">
-    </div>
+    <details id="set"><summary>Darstellung</summary>
+      <div class="row">
+        <label class="opt">Linienbreite <input type="range" id="w" min="2" max="8" step="0.5" value="4"></label>
+        <label class="opt">Abstand <input type="range" id="gap" min="0" max="4" step="0.5" value="1"></label>
+      </div>
+      <div class="row">
+        <label class="opt"><input type="checkbox" id="stops" checked> Haltestellen</label>
+        <label class="opt"><input type="checkbox" id="names" checked> Namen (ab Zoom 15)</label>
+      </div>
+      <div class="row">
+        <select id="base" aria-label="Hintergrundkarte">
+          <option value="gray">Hintergrund grau</option>
+          <option value="ch">Landeskarte CH grau</option>
+          <option value="osm">OSM Standard</option>
+          <option value="none">Kein Hintergrund</option>
+        </select>
+        <label class="opt">Datei <input type="file" id="file" accept=".json" multiple></label>
+      </div>
+    </details>
   </header>
+  <div id="hits"></div>
   <div id="groups"></div>
   <footer><div id="pruef"></div><div id="mapping"></div>Reihenfolge der Linien: LOOM (Uni Freiburg), berechnet im Voraus. Ausgeblendete Linien werden aus jedem Bündel entfernt und die übrigen zusammengeschoben – dabei entstehen keine neuen Kreuzungen. Daten © OpenStreetMap-Mitwirkende.</footer>
 </aside>
-<div id="map"></div>
+<div id="mapwrap"><div id="map"></div><div id="hl" hidden><span class="chip" id="hlc"></span><span class="t" id="hlt"></span><button class="mini" id="hlx" aria-label="Hervorhebung beenden">✕</button></div></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
@@ -104,35 +146,87 @@ const bases={
 };
 let base=null;function setBase(k){if(base)map.removeLayer(base);base=bases[k]||null;if(base){base.setOpacity(.55);base.addTo(map)}}
 setBase("gray");$("base").onchange=e=>setBase(e.target.value);
-const R=L.canvas({padding:.4,tolerance:4});
+const R=L.canvas({padding:.5,tolerance:matchMedia("(pointer:coarse)").matches?10:4});
+const START={c:[46.948,7.44],z:13};
 
 // ---------- Daten ----------
+// Die ganze Schweiz besteht aus Teilen (Bahn landesweit, Bus/Tram/Schiff je Teilregion). Geladen wird
+// nur, was im Ausschnitt liegt; parts: Teil-ID -> {edges,nodes,lines}.
+const TEILE="teile",ROADZ=10.5;
+let teile=null,suche=null,loading=new Map(),gen=0,keepT=null,hl=null;
+const loaded=new Map();
+const noneNet=new Set(),noneMode=new Set();   // «keine» gilt auch für Linien, die erst später geladen werden
 let edges=[],nodes=new Map(),lines={};   // edges: {id,from,to,ll:[[lat,lon]],order:[lineId]}
 const off=new Set(),modeOff=new Set(),netOff=new Set();
 let F="";
-function ingest(graph,meta){
-  edges=[];nodes=new Map();lines=meta||{};
+function parse(graph,meta,px){
+  const E=[],N=new Map(),LN=meta||{};
   for(const f of graph.features||[]){
     const p=f.properties||{},g=f.geometry;if(!g)continue;
-    if(g.type==="Point"){nodes.set(p.id,{ll:[g.coordinates[1],g.coordinates[0]],name:p.station_label||null,ns:new Set(p.not_serving||[])});continue}
+    if(g.type==="Point"){N.set(px+p.id,{ll:[g.coordinates[1],g.coordinates[0]],name:p.station_label||null,ns:new Set(p.not_serving||[])});continue}
     if(g.type!=="LineString"||!p.lines||!p.lines.length)continue;
     const order=[];
     for(const ln of p.lines){
       order.push(ln.id);
-      if(!lines[ln.id])lines[ln.id]={id:ln.id,label:ln.label,color:ln.color,mode:"bus",betreiber:"?",namen:[],farbquelle:"LOOM"};
+      if(!LN[ln.id])LN[ln.id]={id:ln.id,label:ln.label,color:ln.color,mode:"bus",betreiber:"?",namen:[],farbquelle:"LOOM"};
     }
-    edges.push({id:p.id,from:p.from,to:p.to,ll:g.coordinates.map(c=>[c[1],c[0]]),order});
+    let s=90,w=180,n=-90,e=-180;
+    const ll=g.coordinates.map(c=>{s=Math.min(s,c[1]);n=Math.max(n,c[1]);w=Math.min(w,c[0]);e=Math.max(e,c[0]);return[c[1],c[0]]});
+    E.push({id:px+p.id,from:px+p.from,to:px+p.to,ll,order,bb:[s,w,n,e]});
   }
-  for(const l of Object.values(lines)){l.css="#"+String(l.color||"8f8f8a").replace(/^#/,"")}
-  assignNets();
-  showMapping();
-  buildStations();
-  render();draw();
-  const b=L.latLngBounds([]);for(const e of edges)for(const p of e.ll)b.extend(p);
-  if(b.isValid())map.fitBounds(b,{maxZoom:15});
-  status.className="";status.textContent=`${Object.keys(lines).length} Linien · ${edges.length} Abschnitte`;
+  for(const l of Object.values(LN))l.css="#"+String(l.color||"8f8f8a").replace(/^#/,"");
+  return{edges:E,nodes:N,lines:LN};
 }
-const visible=id=>{const l=lines[id];return l&&!modeOff.has(l.mode)&&!netOff.has(l.mode+"|"+l.net)&&!off.has(id)&&matchF(l)};
+// alle geladenen Teile zusammensetzen
+function merge(){
+  const had=new Set(Object.keys(lines));
+  edges=[];nodes=new Map();lines={};
+  for(const t of loaded.values()){for(const e of t.edges)edges.push(e);for(const [k,v] of t.nodes)nodes.set(k,v);Object.assign(lines,t.lines)}
+  assignNets();
+  for(const l of Object.values(lines))if(!had.has(l.id)&&(noneMode.has(l.mode)||noneNet.has(l.mode+"|"+l.net)))off.add(l.id);
+  showMapping();buildStations();refresh(true);
+}
+function reset(){gen++;loaded.clear();loading.clear();edges=[];nodes=new Map();lines={};off.clear();modeOff.clear();netOff.clear();noneNet.clear();noneMode.clear();keepT=null;setHl(null)}
+function ingest(graph,meta){
+  reset();teile=null;loaded.set("datei",parse(graph,meta,""));
+  const b=L.latLngBounds([]);for(const e of loaded.get("datei").edges){b.extend([e.bb[0],e.bb[1]]);b.extend([e.bb[2],e.bb[3]])}
+  if(b.isValid())map.fitBounds(b,{maxZoom:15,animate:false});
+  merge();
+}
+const say=(t,err)=>{status.className=err?"err":"";status.textContent=t;$("hstat").textContent=t};
+function sayCount(){
+  if(teile&&loading.size){say("Lade "+[...loading.keys()].map(id=>teile.byId.get(id)?.name||id).join(", ")+" …");return}
+  const n=inViewIds().size;
+  say(teile&&map.getZoom()<ROADZ?`${n} Linien · Bus/Tram: näher zoomen`:`${n} Linien im Ausschnitt`);
+}
+function needed(){
+  const need=new Set(["bahn"]);if(keepT)need.add(keepT);
+  if(map.getZoom()>=ROADZ){
+    const b=map.getBounds(),k=teile.kachel,y0=Math.floor(b.getSouth()/k),y1=Math.floor(b.getNorth()/k),x0=Math.floor(b.getWest()/k),x1=Math.floor(b.getEast()/k);
+    for(const t of teile.teile)if(t.art!=="bahn"&&t.kacheln.some(c=>c[0]>=y0&&c[0]<=y1&&c[1]>=x0&&c[1]<=x1))need.add(t.id);
+  }
+  return need;
+}
+const getJ=async u=>{const r=await fetch(u);if(!r.ok)throw new Error("HTTP "+r.status+" "+u);return r.json()};
+function loadPart(id){
+  if(loaded.has(id))return Promise.resolve();
+  if(loading.has(id))return loading.get(id);
+  const g=gen,pr=Promise.all([getJ(`data/teile/${id}/loom.json`),getJ(`data/teile/${id}/lines.json`)]).then(([a,b])=>{
+    if(g!==gen)return;
+    loading.delete(id);loaded.set(id,parse(a,b,id+":"));
+    // Speicher begrenzen: nicht mehr sichtbare Teile entfernen, sobald mehr als 5 geladen sind
+    const need=needed();need.add(id);
+    for(const k of [...loaded.keys()])if(loaded.size>5&&!need.has(k))loaded.delete(k);
+    merge();
+  }).catch(e=>{if(g!==gen)return;loading.delete(id);say("Teil nicht geladen: "+e.message,true);throw e});
+  loading.set(id,pr);sayCount();return pr;
+}
+function loadNeeded(){if(teile)for(const id of needed())loadPart(id).catch(()=>{})}
+// Linien mit einem Abschnitt im Ausschnitt
+const hits=(bb,b)=>bb[0]<=b.getNorth()&&bb[2]>=b.getSouth()&&bb[1]<=b.getEast()&&bb[3]>=b.getWest();
+const shown=l=>!teile||map.getZoom()>=ROADZ||l.mode==="train"||l.mode==="metro"||l.id===hl;
+function inViewIds(){const b=map.getBounds(),o=new Set();for(const e of edges)if(hits(e.bb,b))for(const id of e.order)if(shown(lines[id]))o.add(id);return o}
+const visible=id=>{const l=lines[id];return l&&!modeOff.has(l.mode)&&!netOff.has(l.mode+"|"+l.net)&&!off.has(id)&&(matchF(l)||id===hl)&&shown(l)};
 // Nachtlinien: Nummer beginnt mit M (Moonliner Bern) oder N, oder Name nennt Nacht/Moonliner.
 // Hat ein Betreiber Tag- und Nachtlinien, wird er in «… Tag» und «… Nacht» geteilt.
 const isNight=l=>/^(M\s?\d{1,3}|N\s?\d{1,2})$/i.test(String(l.label).trim())||/\b(moonliner|nachtbus|nachtnetz|night ?bus)\b/i.test((l.namen||[]).join(" "));
@@ -150,7 +244,7 @@ function assignNets(){
     l.net=both?l.betreiber+(isNight(l)?" Nacht":" Tag"):l.betreiber;
   }
 }
-const matchF=l=>!F||(l.label+" "+l.betreiber+" "+(l.namen||[]).join(" ")).toLowerCase().includes(F);
+const matchF=l=>{if(!F)return true;const h=(l.label+" "+l.betreiber+" "+(l.namen||[]).join(" ")).toLowerCase();return F.split(/\s+/).every(t=>h.includes(t))};
 
 // ---------- Zeichnen ----------
 // Reihenfolge nach LOOM (transitmap SvgRenderer): Position 0 liegt in Richtung from->to ganz rechts.
@@ -188,16 +282,17 @@ function bezier(p0,t0,p3,t3){
   for(let i=0;i<=10;i++){const t=i/10,u=1-t;o.push(P(u*u*u*p0.x+3*u*u*t*c1.x+3*u*t*t*c2.x+t*t*t*p3.x,u*u*u*p0.y+3*u*u*t*c1.y+3*u*t*t*c2.y+t*t*t*p3.y))}
   return o;
 }
-let drawn=[];
+let drawn=[],drawnB=null,drawnZ=null;
 function draw(){
   for(const l of drawn)map.removeLayer(l);drawn=[];
-  const z=map.getZoom();
+  const z=map.getZoom(),area=map.getBounds().pad(.5);drawnB=area;drawnZ=z;
   const s=Math.min(1.2,Math.max(.28,Math.pow(2,(z-15)*.75)));     // Massstab der Linienbreite
   const W=+$("w").value*s,G=+$("gap").value*s;
   const parts=new Map();   // Linie -> [[latlng...],...]
   const ends=new Map();    // Knoten -> Linie -> [{p, t}]  (t: Richtung vom Abschnitt in den Knoten hinein)
   const push=(id,pts)=>{if(!parts.has(id))parts.set(id,[]);parts.get(id).push(pts.map(q=>map.layerPointToLatLng(L.point(q.x,q.y))))};
   for(const e of edges){
+    if(!hits(e.bb,area))continue;
     const vis=e.order.filter(visible);if(!vis.length)continue;
     let pts=L.LineUtil.simplify(e.ll.map(p=>map.latLngToLayerPoint(p)),1.2).map(q=>P(q.x,q.y));
     if(pts.length<2)continue;
@@ -230,9 +325,13 @@ function draw(){
   // eine Leaflet-Linie je ÖV-Linie, Reihenfolge der Verkehrsmittel: Bahn obenauf
   const rank={ferry:0,bus:1,tram:2,metro:3,train:4};
   const ids=[...parts.keys()].sort((a,b)=>(rank[lines[a].mode]??1)-(rank[lines[b].mode]??1));
+  if(hl&&parts.has(hl)){   // hervorgehobene Linie zuoberst, mit hellem Rand
+    ids.splice(ids.indexOf(hl),1);ids.push(hl);
+  }
   for(const id of ids){
     const l=lines[id];
-    const pl=L.polyline(parts.get(id),{renderer:R,color:l.css,weight:Math.max(.8,W*(MW[l.mode]||1)),opacity:.95,lineCap:"round",lineJoin:"round"});
+    if(id===hl){const h=L.polyline(parts.get(id),{renderer:R,interactive:false,color:"#1d1d1b",weight:Math.max(.8,W*(MW[l.mode]||1))+7,opacity:.85,lineCap:"round",lineJoin:"round"});h.addTo(map);drawn.push(h)}
+    const pl=L.polyline(parts.get(id),{renderer:R,color:l.css,weight:Math.max(id===hl?3:.8,W*(MW[l.mode]||1)),opacity:hl&&id!==hl?.3:.95,lineCap:"round",lineJoin:"round"});
     pl.bindTooltip(()=>`<b>${esc(l.label)}</b> · ${esc(l.betreiber)}<br>${(l.namen||[]).slice(0,2).map(esc).join("<br>")}`,{sticky:true});
     pl.on("mouseover",()=>pl.setStyle({weight:Math.max(.8,W*(MW[l.mode]||1))+2}));
     pl.on("mouseout",()=>pl.setStyle({weight:Math.max(.8,W*(MW[l.mode]||1))}));
@@ -240,8 +339,14 @@ function draw(){
   }
   drawStations();
 }
-map.on("zoomend",draw);
-map.on("moveend",drawStations);
+// nach jeder Bewegung: fehlende Teile laden, Liste nachführen, neu zeichnen nur wenn nötig
+function refresh(force){
+  if(force||map.getZoom()!==drawnZ||!drawnB||!drawnB.contains(map.getBounds()))draw();else drawStations();
+  if($("inview").checked||force)render();
+  sayCount();
+}
+map.on("moveend",()=>{loadNeeded();refresh(false)});
+$("inview").addEventListener("change",()=>render());
 ["stops","names"].forEach(k=>$(k).addEventListener("change",drawStations));
 ["w","gap"].forEach(k=>$(k).addEventListener("input",draw));
 
@@ -250,7 +355,7 @@ map.on("moveend",drawStations);
 // Haltestelle auf verschiedenen Strassen bleiben getrennt; beschriftet wird der Name nur einmal.
 // Sichtbar ist eine Haltestelle, wenn eine eingeblendete Linie dort hält.
 let stations=[];
-const SR=L.canvas({padding:.4});
+R.addTo(map);const SR=L.canvas({padding:.4}).addTo(map);   // Reihenfolge: Haltestellen über den Linien
 function buildStations(){
   const serve=new Map();  // Knoten -> Linien, die dort halten
   for(const e of edges)for(const nid of [e.from,e.to]){const n=nodes.get(nid);if(!n||!n.name)continue;if(!serve.has(nid))serve.set(nid,new Set());for(const id of e.order)if(!n.ns.has(id))serve.get(nid).add(id)}
@@ -298,12 +403,13 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const light=c=>{const v=[1,3,5].map(i=>parseInt(c.substr(i,2),16));return v[0]*.299+v[1]*.587+v[2]*.114>170};
 const num=s=>{const m=String(s).match(/\d+/);return m?+m[0]:1e9};
 function render(){
-  const by={};for(const l of Object.values(lines)){if(!matchF(l))continue;((by[l.mode]??={})[l.net]??=[]).push(l)}
+  const iv=$("inview").checked&&!F?inViewIds():null;
+  const by={};for(const l of Object.values(lines)){if(!matchF(l)||(iv&&!iv.has(l.id)))continue;((by[l.mode]??={})[l.net]??=[]).push(l)}
   $("groups").innerHTML=MODES.filter(m=>by[m.id]).map(m=>{
     // grösste Betreiber zuerst, Tag vor Nacht beim selben Betreiber
     const base=n=>n.replace(/ (Tag|Nacht)$/,""),cnt={};for(const [n,ls] of Object.entries(by[m.id]))cnt[base(n)]=(cnt[base(n)]||0)+ls.length;
     const nets=Object.entries(by[m.id]).sort((a,b)=>cnt[base(b[0])]-cnt[base(a[0])]||base(a[0]).localeCompare(base(b[0]))||/Nacht$/.test(a[0])-/Nacht$/.test(b[0]));
-    return `<details class="mode"${closedModes.has(m.id)?"":" open"} data-m="${m.id}"><summary><input type="checkbox" data-mode="${m.id}"${modeOff.has(m.id)?"":" checked"}>${esc(m.name)}<small>${nets.reduce((s,n)=>s+n[1].length,0)} Linien</small><span class="nb"><button class="mini" data-mall="${m.id}">alle</button><button class="mini" data-mnone="${m.id}">keine</button></span></summary>${
+    return `<details class="mode"${closedModes.has(m.id)?"":" open"} data-m="${m.id}"><summary><input type="checkbox" data-mode="${m.id}"${modeOff.has(m.id)?"":" checked"}>${esc(m.name)}<small>${(c=>c+(c===1?" Linie":" Linien"))(nets.reduce((s,n)=>s+n[1].length,0))}</small><span class="nb"><button class="mini" data-mall="${m.id}">alle</button><button class="mini" data-mnone="${m.id}">keine</button></span></summary>${
       nets.map(([n,ls])=>{ls.sort((a,b)=>num(a.label)-num(b.label)||String(a.label).localeCompare(b.label));const nk=m.id+"|"+n;
       return `<div class="net"><div class="nh"><label><input type="checkbox" data-net="${esc(nk)}"${netOff.has(nk)?"":" checked"}> ${esc(n)} <small>(${ls.length})</small></label><span class="nb"><button class="mini" data-all="${esc(nk)}">alle</button><button class="mini" data-none="${esc(nk)}">keine</button></span></div><div class="chips">${
       ls.map(l=>`<button class="chip${light(l.css)?" light":""}${l.farbquelle==="unbekannt"?" unk":""}${off.has(l.id)?" off":""}" style="background-color:${esc(l.css)}" data-k="${esc(l.id)}" title="${esc((l.namen||[])[0]||l.label)}">${esc(l.label)}</button>`).join("")}</div></div>`}).join("")}</details>`}).join("");
@@ -315,22 +421,59 @@ $("groups").addEventListener("toggle",e=>{const d=e.target;if(d.dataset&&d.datas
 $("groups").addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;const d=b.dataset;
   if(b.closest("summary"))e.preventDefault();   // Knopf in der Kopfzeile klappt die Gruppe nicht zu
-  if(d.mall){modeOff.delete(d.mall);inMode(d.mall).forEach(l=>{off.delete(l.id);netOff.delete(l.mode+"|"+l.net)})}
-  else if(d.mnone){inMode(d.mnone).forEach(l=>off.add(l.id))}
-  else if(d.all){netOff.delete(d.all);inNet(d.all).forEach(l=>off.delete(l.id))}
-  else if(d.none){inNet(d.none).forEach(l=>off.add(l.id))}
+  if(d.k&&action==="jump"){jump(d.k,partOf(d.k));return}
+  if(d.mall){noneMode.delete(d.mall);for(const k of [...noneNet])if(k.startsWith(d.mall+"|"))noneNet.delete(k);modeOff.delete(d.mall);inMode(d.mall).forEach(l=>{off.delete(l.id);netOff.delete(l.mode+"|"+l.net)})}
+  else if(d.mnone){noneMode.add(d.mnone);inMode(d.mnone).forEach(l=>off.add(l.id))}
+  else if(d.all){noneNet.delete(d.all);noneMode.delete(d.all.split("|")[0]);netOff.delete(d.all);inNet(d.all).forEach(l=>off.delete(l.id))}
+  else if(d.none){noneNet.add(d.none);inNet(d.none).forEach(l=>off.add(l.id))}
   else if(d.k){off.has(d.k)?off.delete(d.k):off.add(d.k)}
   else return;
   render();draw();
 });
 $("groups").addEventListener("change",e=>{const t=e.target;if(t.dataset.mode)t.checked?modeOff.delete(t.dataset.mode):modeOff.add(t.dataset.mode);else if(t.dataset.net)t.checked?netOff.delete(t.dataset.net):netOff.add(t.dataset.net);draw()});
-$("filt").addEventListener("input",e=>{F=e.target.value.trim().toLowerCase();render();draw()});
+let ft=0;
+$("filt").addEventListener("input",e=>{clearTimeout(ft);ft=setTimeout(()=>{F=e.target.value.trim().toLowerCase();render();draw();searchAll()},150)});
+
+// ---------- Hinspringen und landesweite Suche ----------
+let action="toggle";
+$("act").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;e.preventDefault();action=b.dataset.a;for(const x of $("act").children)x.setAttribute("aria-pressed",x===b)});
+const partOf=id=>{for(const [k,t] of loaded)if(t.lines[id])return k;return null};
+function setHl(id){
+  hl=id;const l=id&&lines[id];$("hl").hidden=!l;
+  if(l){const c=$("hlc");c.textContent=l.label;c.style.backgroundColor=l.css;c.className="chip"+(light(l.css)?" light":"");$("hlt").textContent=(l.namen||[])[0]||l.betreiber}
+}
+function sheet(open){$("side").classList.toggle("open",open);$("handle").setAttribute("aria-expanded",open);$("harr").textContent=open?"▼":"▲";if(!open)$("side").scrollTop=0}
+$("handle").onclick=()=>sheet(!$("side").classList.contains("open"));
+$("hlx").onclick=()=>{setHl(null);keepT=null;draw();render();sayCount()};
+async function jump(id,part){
+  if(teile&&part){keepT=part;try{await loadPart(part)}catch(e){return}}
+  const l=lines[id];if(!l)return;
+  off.delete(id);modeOff.delete(l.mode);netOff.delete(l.mode+"|"+l.net);
+  const b=L.latLngBounds([]);for(const e of edges)if(e.order.includes(id)){b.extend([e.bb[0],e.bb[1]]);b.extend([e.bb[2],e.bb[3]])}
+  if(!b.isValid())return;
+  setHl(id);sheet(false);
+  map.fitBounds(b,{padding:[30,45],maxZoom:16,animate:false});
+  loadNeeded();refresh(true);
+}
+async function searchAll(){
+  const box=$("hits");if(!teile||!F){box.innerHTML="";return}
+  const q=F;
+  if(!suche)try{suche=await getJ("data/teile/suche.json")}catch(e){return}
+  if(q!==F)return;
+  const w=q.split(/\s+/),res=[];
+  for(const x of suche){const h=(x.l+" "+x.b+" "+x.n).toLowerCase();if(w.every(t=>h.includes(t)))res.push(x)}
+  const ex=x=>String(x.l).toLowerCase()===w[0]?0:1;
+  res.sort((a,b)=>ex(a)-ex(b)||num(a.l)-num(b.l)||a.b.localeCompare(b.b));
+  box.innerHTML=res.length?`<h2>Hinspringen (${res.length})</h2>`+res.slice(0,30).map(x=>{const c="#"+String(x.c).replace(/^#/,"");return`<button class="hit" data-id="${esc(x.id)}" data-t="${esc(x.t)}"><span class="chip${light(c)?" light":""}" style="background-color:${esc(c)}">${esc(x.l)}</span><span>${esc(x.b)} · ${esc(x.n.replace(/^[^:]{1,20}:\s*/,""))}</span></button>`}).join("")+(res.length>30?`<small>… und ${res.length-30} weitere, Suche verfeinern</small>`:""):"";
+}
+$("hits").addEventListener("click",e=>{const b=e.target.closest(".hit");if(!b)return;$("filt").value="";F="";$("hits").innerHTML="";jump(b.dataset.id,b.dataset.t)});
 
 // ---------- Laden ----------
 // Prüfliste (Abgleich OSM gegen Fahrplan), falls für die Region vorhanden
 const REPO="https://github.com/VXstone/oev-linienkarte/blob/main/web/data/";
 async function loadPruef(id){
   $("pruef").innerHTML="";
+  if(id==="schweiz"){$("pruef").innerHTML=`<b>Abgleich mit dem Fahrplan</b>: <a href="${REPO}schweiz/pruefliste.md" target="_blank" rel="noopener">Prüfliste Schweiz öffnen</a> (grosse Datei)`;return}
   try{
     const r=await fetch(`data/${id}/pruefliste.json`);if(!r.ok)return;const d=await r.json();
     const ab=(d.linien||[]).filter(x=>x.status!=="ok");
@@ -339,21 +482,28 @@ async function loadPruef(id){
   }catch(e){}
 }
 async function loadRegion(id){
-  loadPruef(id);
-  status.className="";status.textContent="Lade "+id+" …";
+  loadPruef(id===TEILE?"schweiz":id);
+  if(id===TEILE){
+    reset();
+    try{teile=await getJ("data/teile/index.json");teile.byId=new Map(teile.teile.map(t=>[t.id,t]))}
+    catch(e){teile=null;say("Teilregionen nicht geladen ("+e.message+").",true);return}
+    map.setView(START.c,START.z,{animate:false});loadNeeded();return;
+  }
+  say("Lade "+id+" …");
   try{
     const [g,m]=await Promise.all([fetch(`data/${id}/loom.json`).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}),fetch(`data/${id}/lines.json`).then(r=>r.ok?r.json():{}).catch(()=>({}))]);
     ingest(g,m);
-  }catch(err){status.className="err";status.textContent="Region nicht geladen ("+err.message+"). Lokal geöffnet? Dann loom.json und lines.json über «Datei» wählen."}
+  }catch(err){say("Region nicht geladen ("+err.message+"). Lokal geöffnet? Dann loom.json und lines.json über «Datei» wählen.",true)}
 }
 $("region").onchange=e=>{history.replaceState(null,"","#region="+e.target.value);loadRegion(e.target.value)};
 $("file").addEventListener("change",async e=>{
   let g=null,m={};
   for(const f of e.target.files){const d=JSON.parse(await f.text());if(d.type==="FeatureCollection")g=d;else m=d}
-  if(g)ingest(g,m);else{status.className="err";status.textContent="Keine loom.json (FeatureCollection) dabei."}
+  if(g)ingest(g,m);else say("Keine loom.json (FeatureCollection) dabei.",true)
 });
 (async()=>{
   try{const r=await fetch("data/index.json");if(r.ok){const d=await r.json();if(d.regionen&&d.regionen.length)REGIONS=d.regionen}}catch(e){}
+  try{const r=await fetch("data/teile/index.json",{method:"HEAD"});if(r.ok)REGIONS.unshift({id:TEILE,name:"Ganze Schweiz"})}catch(e){}
   fillRegions();
   const want=(location.hash.match(/region=([\w-]+)/)||[])[1];
   const first=REGIONS.find(r=>r.id===want)||REGIONS[0];

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teilregionen – Vorschlag</title>
+<title>Teilregionen</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <style>
   html, body { margin: 0; height: 100%; font: 14px/1.4 system-ui, sans-serif; color: #222; }
@@ -20,22 +20,35 @@
   tr.reg:hover { background: #eef; }
   label { display: block; margin: 4px 0; }
   .lbl { background: rgba(255,255,255,.85); border: 0; box-shadow: none; font-weight: 600; font-size: 12px; padding: 1px 4px; border-radius: 3px; }
+  .warn { background: #fff4d6; border: 1px solid #e8c96a; border-radius: 6px; padding: 8px 10px; margin: 8px 0; }
+  .warn:empty { display: none; }
+  input[type=checkbox] { width: 18px; height: 18px; vertical-align: -3px; }
+  @media (max-width: 760px) {
+    #wrap { flex-direction: column; height: 100dvh; }
+    #map { flex: none; height: 52dvh; }
+    #side { flex: 1; width: auto; border-left: 0; border-top: 1px solid #ddd; padding: 12px 16px calc(16px + env(safe-area-inset-bottom)); box-sizing: border-box; }
+    table { font-size: 14px; }
+    td, th { padding: 8px 6px; }
+    .muted { font-size: 14px; }
+  }
 </style>
 </head>
 <body>
 <div id="wrap">
   <div id="map"></div>
   <div id="side">
-    <h1>Teilregionen – Vorschlag</h1>
-    <div class="muted">Jede Bus-, Tram- und Schifflinie gehört ganz zu einer Teilregion. Geschnitten wird dort,
-      wo wenige Linien gemeinsam fahren. Seltene Linien (Fernbusse, Nachtlinien u. ä.) zählen beim Schneiden nicht.
-      Die Bahn wird landesweit in einem Stück gerechnet.</div>
-    <label><input type="checkbox" id="cuts" checked> Schnittstellen zeigen (Strassen, auf denen Linien zweier Teilregionen fahren)</label>
+    <h1>Teilregionen</h1>
     <div id="stats" class="muted"></div>
-    <h2>Teilregionen</h2>
-    <table id="regs"><thead><tr><th>Teil</th><th>Linien</th><th>seltene</th><th>Beispiele</th></tr></thead><tbody></tbody></table>
+    <div id="warn" class="warn"></div>
+    <label><input type="checkbox" id="cuts" checked> Schnittstellen zeigen</label>
+    <table id="regs"><thead><tr><th>Teilregion</th><th>Linien</th><th>seltene</th></tr></thead><tbody></tbody></table>
+    <div id="neu"></div>
     <h2>Grösste Schnitte</h2>
-    <table id="schn"><thead><tr><th>zwischen</th><th>Zellen</th><th>Linien</th></tr></thead><tbody></tbody></table>
+    <table id="schn"><tbody></tbody></table>
+    <p class="muted">Jede Bus-, Tram- und Schifflinie gehört ganz zu einer Teilregion. Die Aufteilung ist eingefroren:
+      Neue Linien kommen zur Teilregion, mit der sie am meisten Strecke teilen, alle anderen bleiben, wo sie sind.
+      Rote Punkte: Strassen, auf denen Linien zweier Teilregionen fahren. Die Bahn wird landesweit in einem Stück gerechnet.</p>
+    <p><a href="linienkarte.html">Zur Linienkarte</a></p>
   </div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -48,42 +61,42 @@ L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_L
 const cutLayer = L.layerGroup().addTo(map);
 document.getElementById("cuts").onchange = e => e.target.checked ? cutLayer.addTo(map) : map.removeLayer(cutLayer);
 
-Promise.all([fetch("data/teilregionen/vorschlag.geojson").then(r => r.json()),
-             fetch("data/teilregionen/vorschlag.json").then(r => r.json())]).then(([gj, info]) => {
-  const ids = info.teilregionen.map(r => r.id), colOf = id => COL[ids.indexOf(id) % COL.length];
-  const polys = {};
+Promise.all(["geojson", "json"].map(x => fetch("data/teilregionen/zuteilung." + x).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }))).then(([gj, info]) => {
+  const ids = info.regionen.map(r => r.id), colOf = id => COL[ids.indexOf(id) % COL.length];
+  const nameOf = id => (info.regionen.find(r => r.id === id) || {name: id}).name;
+  const polys = {}, all = L.latLngBounds([]);
   for (const f of gj.features) {
     const p = f.properties;
     if (f.geometry.type === "Point") {
       const [x, y] = f.geometry.coordinates;
-      L.circleMarker([y, x], {radius: 3, color: "#c00", weight: 1, fillOpacity: .8})
-        .bindTooltip(`<b>${esc(p.schnitt.join(" | "))}</b><br>${esc(p.linien.join(", "))}`).addTo(cutLayer);
+      L.circleMarker([y, x], {radius: 4, color: "#c00", weight: 1, fillOpacity: .8})
+        .bindPopup(`<b>${esc(p.schnitt.map(nameOf).join(" | "))}</b><br>${esc(p.linien.join(", "))}`).addTo(cutLayer);
     } else {
-      polys[p.id] = L.geoJSON(f, {style: {color: colOf(p.id), weight: 2, fillOpacity: .12}})
-        .bindTooltip(`<b>${esc(p.id)}</b>: ${p.linien} Linien (+${p.selten} seltene)`, {sticky: true}).addTo(map);
-      const c = polys[p.id].getBounds().getCenter();
-      L.tooltip({permanent: true, direction: "center", className: "lbl"}).setLatLng(c).setContent(p.id).addTo(map);
+      polys[p.id] = L.geoJSON(f, {style: {color: colOf(p.id), weight: 1.5, fillOpacity: .15}})
+        .bindPopup(`<b>${esc(p.name)}</b><br>${p.linien} Linien, dazu ${p.selten} seltene<br>${esc(p.betreiber.join(", "))}`).addTo(map);
+      all.extend(polys[p.id].getBounds());
     }
   }
+  if (all.isValid()) map.fitBounds(all, {padding: [8, 8]});
+  cutLayer.eachLayer(l => l.bringToFront());
   const tb = document.querySelector("#regs tbody");
-  for (const r of info.teilregionen) {
-    const f = gj.features.find(f => f.properties.id === r.id);
+  for (const r of info.regionen) {
     const tr = document.createElement("tr"); tr.className = "reg";
-    tr.innerHTML = `<td><span class="sw" style="background:${colOf(r.id)}"></span>${esc(r.id)}</td><td>${r.linien}</td><td>${r.selten}</td><td>${esc((f?.properties.beispiele || []).slice(0, 6).join(", "))}</td>`;
+    tr.innerHTML = `<td><span class="sw" style="background:${r.fern ? "#fff;border:1px solid #999" : colOf(r.id)}"></span>${esc(r.name)}</td><td>${r.linien}</td><td>${r.selten}</td>`;
     tr.onclick = () => polys[r.id] && map.fitBounds(polys[r.id].getBounds());
     tb.appendChild(tr);
   }
   const ts = document.querySelector("#schn tbody");
-  for (const s of info.schnitte.slice(0, 25)) {
+  for (const s of info.schnitte.slice(0, 12)) {
     const tr = document.createElement("tr");
-    tr.innerHTML = `<td>${esc(s.zwischen.join("–"))}</td><td>${s.gemeinsame_zellen}</td><td>${esc(s.linien.slice(0, 6).join(", "))}</td>`;
+    tr.innerHTML = `<td>${esc(s.zwischen.map(nameOf).join(" | "))}</td><td>${s.zellen}</td>`;
     ts.appendChild(tr);
   }
-  const p = info.parameter;
-  document.getElementById("stats").innerHTML = `${info.teilregionen.length} Teilregionen (je ${p.min}–${p.max} Linien). ` +
-    `Geschnitten: ${info.geschnitten} von ${info.gemeinsame_strecke_gesamt} gemeinsam befahrenen Zellen ` +
-    `(${(1000 * info.geschnitten / info.gemeinsame_strecke_gesamt).toFixed(1)} ‰, Zelle ≈ 200 m).`;
-}).catch(e => document.getElementById("stats").textContent = "Noch kein Vorschlag gerechnet (" + e + ").");
+  document.getElementById("stats").textContent = `Stand ${info.stand}. Geschnitten: ${String(info.schnitt_promille).replace(".", ",")} ‰ der gemeinsam befahrenen Strecke (Grenze ${info.grenzwerte.max_schnitt_promille} ‰).`;
+  document.getElementById("warn").textContent = info.warnungen.length ? "Ein neuer Schnitt lohnt sich: " + info.warnungen.join("; ") : "";
+  if (info.neu.length) document.getElementById("neu").innerHTML = `<h2>Neu zugeteilt im letzten Lauf (${info.neu.length})</h2>` +
+    info.neu.slice(0, 40).map(n => `<div>${esc(n.linie)} ${esc(n.betreiber)} → ${esc(nameOf(n.teilregion))}</div>`).join("");
+}).catch(e => document.getElementById("stats").textContent = "Zuteilung nicht geladen (" + e.message + ").");
 </script>
 </body>
 </html>
