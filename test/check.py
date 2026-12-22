@@ -38,4 +38,12 @@ lang = sum(math.hypot((b[0]-a[0])*76, (b[1]-a[1])*111) for f in e88 for a, b in 
 need(e88 and len({wurzel(a) for a in par}) == 1 and {"Schlaufe West", "Schlaufe Ost"} <= {nm.get(a) for a in par},
      "Linie 88 (kreuzt sich selbst) ist ein zusammenhängendes Stück")
 need(0.8 < lang < 1.15, f"Linie 88 in voller Länge ({lang:.2f} km, Soll 1,05)")
+def von(nr):
+    e = [f for f in fs if f["geometry"]["type"] == "LineString" and any(l["label"] == nr for l in f["properties"]["lines"])]
+    km = sum(math.hypot((b[0]-a[0])*76, (b[1]-a[1])*111) for f in e for a, b in zip(f["geometry"]["coordinates"], f["geometry"]["coordinates"][1:]))
+    return {nm.get(f["properties"][k]) for f in e for k in ("from", "to")}, km
+h, km = von("86")
+need({"Wende Anfang", "Wende Ende"} <= h and 0.33 < km < 0.43, f"Linie 86 (Wende am Ende) bis zur Endstation, einmal gezeichnet ({km:.2f} km, Soll 0,38)")
+h, km = von("85")
+need({"Kreisel West", "Kreisel Ost"} <= h and 0.34 < km < 0.44, f"Linie 85: im Kreisel nur ein Bogen ({km:.2f} km, Soll 0,39)")
 sys.exit(0 if ok else 1)

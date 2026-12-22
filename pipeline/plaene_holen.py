@@ -8,6 +8,7 @@ OSM-Namen im Plan vorkommt UND sie dort liegt, wo die meisten Linien des Plans l
 Sicher (>= 3 Fundstellen, >= 80 % einig): geht vor OSM. Sonst nur, wenn OSM keine Farbe hat.
 """
 import argparse
+import hashlib
 import collections
 import html
 import json
@@ -27,7 +28,7 @@ from farben_aus_plan import analyse  # noqa: E402
 
 UA = "oev-linienkarte (github.com/VXstone/oev-linienkarte)"
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-ROBOTS = {}
+ROBOTS, PAUSE, LETZTER, AUSFALL = {}, {}, {}, collections.Counter()
 
 
 def erlaubt(url):
@@ -52,8 +53,23 @@ def hole(url):
     url = sauber(url)
     if not erlaubt(url):
         raise RuntimeError("laut robots.txt nicht erlaubt")
-    time.sleep(1)
-    return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=90).read()
+    host = urllib.parse.urlsplit(url).netloc
+    if AUSFALL[host] >= 3:
+        raise RuntimeError("Server antwortet nicht mehr, für diesen Lauf übersprungen")
+    warten = max(PAUSE.get(host, 2), float(ROBOTS[host].crawl_delay(UA) or 0) if ROBOTS[host].default_entry or ROBOTS[host].entries else 0)
+    time.sleep(max(0.0, LETZTER.get(host, 0) + warten - time.time()))
+    try:
+        b = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=45).read()
+        AUSFALL[host] = 0
+        return b
+    except Exception as e:
+        if "timed out" in str(e):
+            AUSFALL[host] += 1
+            LETZTER[host] = time.time() + 45   # nach einem Ausfall länger Pause
+            raise
+        raise
+    finally:
+        LETZTER[host] = max(LETZTER.get(host, 0), time.time())
 
 
 def norm(s):
@@ -115,6 +131,7 @@ def main():
     ap.add_argument("--work", default="data/plaene")
     ap.add_argument("--data", default=str(ROOT / "web/data"))
     ap.add_argument("--nur", help="nur diese lokale PDF-Datei auswerten (Test)")
+    ap.add_argument("--minuten", type=float, default=45, help="danach nichts mehr laden, Ergebnis schreiben")
     a = ap.parse_args()
     work = pathlib.Path(a.work)
     work.mkdir(parents=True, exist_ok=True)
@@ -128,13 +145,18 @@ def main():
         if L["mode"] in ("bus", "tram") and i in bb:
             m = L.get("mitte") or [(bb[i][0] + bb[i][2]) / 2, (bb[i][1] + bb[i][3]) / 2]
             nach_nr[L["label"].strip()].append((i, m, orte(L)))
-    q = [{"von": "Test", "name": a.nur, "url": None}] if a.nur else quellen(json.load(open(ROOT / "config/plaene.json", encoding="utf-8")))
+    cfg = json.load(open(ROOT / "config/plaene.json", encoding="utf-8"))
+    PAUSE.update(cfg.get("pause_s", {}))
+    ende = time.time() + a.minuten * 60
+    q = [{"von": "Test", "name": a.nur, "url": None}] if a.nur else quellen(cfg)
     regeln, bericht = [], []
     for k, p in enumerate(q):
         z = {"von": p["von"], "name": p["name"], "url": p["url"]}
         try:
-            f = pathlib.Path(a.nur) if a.nur else work / f"{k:03d}.pdf"
-            if not a.nur:
+            f = pathlib.Path(a.nur) if a.nur else work / (hashlib.sha1(sauber(p["url"]).encode()).hexdigest()[:16] + ".pdf")
+            if not a.nur and not f.exists():   # schon geladene Pläne aus dem Cache
+                if time.time() > ende:
+                    raise RuntimeError("Zeit um, im nächsten Lauf")
                 b = hole(p["url"])
                 if not b.startswith(b"%PDF"):
                     raise RuntimeError("keine PDF-Datei")

@@ -1,16 +1,33 @@
 {
-  "_info": "Quellen für offizielle Liniennetzpläne. pipeline/plaene_holen.py lädt sie (Workflow «Pläne holen»), liest nur die Linienfarben aus und schreibt config/farben_auto.json. Die PDF-Dateien selbst werden nicht eingecheckt. seiten: Übersichtsseiten, deren PDF-Links zum Muster passen; plaene: einzelne Adressen. aus: Muster, die übersprungen werden.",
+  "_info": "Quellen für offizielle Liniennetzpläne. pipeline/plaene_holen.py lädt sie (Workflow «Pläne holen»), liest nur die Linienfarben aus und schreibt config/farben_auto.json. Die PDF-Dateien selbst werden nicht eingecheckt. seiten: Übersichtsseiten, deren PDF-Links zum Muster passen; plaene: einzelne Adressen. aus: Muster, die übersprungen werden. pause_s: Sekunden zwischen zwei Abrufen je Server (Postauto antwortet sonst nicht mehr).",
   "seiten": [
-    {"von": "Postauto", "url": "https://www.postauto.ch/de/fahrplan-und-netz/liniennetz", "muster": "liniennetz|netzplan|plan-de|reseau|zonenplan"},
-    {"von": "ZVV", "url": "https://www.zvv.ch/de/fahrplan-und-informationen/liniennetzplaene/regionalnetz.html", "muster": "regionalnetz"},
-    {"von": "BLS", "url": "https://www.bls.ch/de/fahren/unterwegs-mit/bus", "muster": "netzplan|liniennetz"}
+    {
+      "von": "Postauto",
+      "url": "https://www.postauto.ch/de/fahrplan-und-netz/liniennetz",
+      "muster": "liniennetz|netzplan|plan-de|reseau|zonenplan"
+    }
   ],
   "plaene": [
-    {"von": "tpf", "name": "Agglo Fribourg", "url": "https://www.tpf.ch/Portals/0/Images/Fichiers/Horaires et plans/Plans du réseau/2026/Plan Agglo (Fribourg).pdf"},
-    {"von": "BLS", "name": "Oberaargau/Emmental", "url": "https://www.bls.ch/-/media/bls/pdf/fahrplaene/bus/netzplaene/netzplan-bus-oberaargau.pdf"},
-    {"von": "ZVB", "name": "Freiamt/Seetal", "url": "https://www.zvb.ch/fileadmin/Files/Fahrplan/Seetal/2026/Liniennetzplan.pdf"},
-    {"von": "Postauto", "name": "Frimobil", "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/freiburg/plan-de-zones-frimobil-2026-27.pdf"}
+    {
+      "von": "tpf",
+      "name": "Agglo Fribourg",
+      "url": "https://www.tpf.ch/Portals/0/Images/Fichiers/Horaires et plans/Plans du réseau/2026/Plan Agglo (Fribourg).pdf"
+    },
+    {
+      "von": "BLS",
+      "name": "Oberaargau/Emmental",
+      "url": "https://www.bls.ch/-/media/bls/pdf/fahrplaene/bus/netzplaene/netzplan-bus-oberaargau.pdf"
+    },
+    {
+      "von": "ZVB",
+      "name": "Freiamt/Seetal",
+      "url": "https://www.zvb.ch/fileadmin/Files/Fahrplan/Seetal/2026/Liniennetzplan.pdf"
+    }
   ],
   "zvv_regionalnetz": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/{:02d}-regionalnetz.pdf",
-  "aus": "bahnhof|haltestellenplan|umgebungsplan|fahrplan-|horaire|tarif"
+  "aus": "bahnhof|haltestellenplan|umgebungsplan|fahrplan-|horaire|tarif|libero-(bern-west|bielersee|lyss|worb|thun|bern-und)|laengenberg|zonenplan|plan-de-zones",
+  "pause_s": {
+    "www.postauto.ch": 12,
+    "www.zvv.ch": 4
+  }
 }

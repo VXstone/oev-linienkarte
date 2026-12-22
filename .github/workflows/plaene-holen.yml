@@ -6,19 +6,31 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: regionen-rechnen
+  group: plaene-holen
   cancel-in-progress: false
 jobs:
   plaene:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
         with:
           python-version: "3.13"
+      - name: Pläne aus dem Cache
+        uses: actions/cache/restore@v4
+        with:
+          path: data/plaene
+          key: plaene-keiner
+          restore-keys: plaene-
       - name: Pläne laden und auslesen
         run: uv run --no-project --with pymupdf python -u pipeline/plaene_holen.py
+      - name: Pläne für den nächsten Lauf merken
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/plaene
+          key: plaene-${{ github.run_id }}
       - name: Ergebnis einchecken
         run: |
           git config user.name "linienkarte-bot"

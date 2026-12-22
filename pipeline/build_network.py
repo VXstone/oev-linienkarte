@@ -3,41 +3,62 @@
 Aufruf:
     python pipeline/build_network.py data/raw/switzerland.osm.pbf data/work/network.pkl
 
-Enthält eine Korrektur für TransitForge 0.2.0: Dort wird die Ausrichtung des
-ersten Wegs einer Linie nie geprüft. Ist er in OSM gegen die Fahrtrichtung
-gezeichnet, entsteht am Anfang ein Zacken, den die Schlaufen-Bereinigung samt
-erstem Weg löscht. Die Korrektur dreht den ersten Weg vorab, wenn sein Anfang
-näher am zweiten Weg liegt als sein Ende. (Meldung an die Autoren offen.)
+Die Geometrie einer Linie setzen wir selbst zusammen (linie_bauen), aus zwei Gründen:
+- TransitForge 0.2.0 prüft die Ausrichtung des ersten Wegs nicht.
+- TransitForge löscht «wiederholte Schlaufen» (_remove_repeated_loops). Fährt ein Bus am Ende auf
+  derselben Strasse zurück oder macht unterwegs eine Stichfahrt, verschwindet das ganze Stück samt
+  Haltestellen (STI 50 endete vor Blumenstein, STI 44 vor Oberdiessbach). Doppelt befahrene
+  Strecken bleiben darum erhalten; tf2loom.einfach() zeichnet sie nur einmal.
 """
 import argparse
-from collections import ChainMap
 
-from shapely.geometry import LineString, Point
+from shapely.geometry import LineString
 from transitforge import TransitRouteBuilder
 
 ROUTE_TYPES = ["train", "light_rail", "subway", "monorail", "tram", "bus", "trolleybus", "ferry"]
 
-_orig = TransitRouteBuilder._build_route_geometry
+def _d2(a, b):
+    return (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2
 
 
-def _usable(geoms, wid):
-    g = geoms.get(wid)
-    return g is not None and len(g.coords) >= 2
+def linie_bauen(ordered_way_ids, way_geometries, *args, **kwargs):
+    """Wege in der Reihenfolge der Relation aneinanderhängen. Kreisel (geschlossene Wege): nur der befahrene Bogen."""
+    wege = []
+    for w in ordered_way_ids:
+        g = way_geometries.get(w)
+        if g is not None and len(g.coords) >= 2:
+            wege.append([tuple(c[:2]) for c in g.coords])
+    out = []
+    for i, cs in enumerate(wege):
+        vor = out[-1] if out else None
+        nach = wege[i + 1] if i + 1 < len(wege) else None
+        if len(cs) > 3 and cs[0] == cs[-1]:   # Kreisel oder Wendeschlaufe, in Zeichenrichtung befahren
+            ring = cs[:-1]
+            n = len(ring)
+            ein = min(range(n), key=lambda k: _d2(ring[k], vor)) if vor else None
+            aus = min(range(n), key=lambda k: min(_d2(ring[k], p) for p in (nach if nach[0] == nach[-1] else (nach[0], nach[-1])))) if nach else None
+            if ein is None and aus is None:
+                cs = cs[:]
+            elif ein is None:
+                cs = [ring[(aus + k) % n] for k in range(n + 1)]
+            elif aus is None:
+                cs = [ring[(ein + k) % n] for k in range(n + 1)]
+            else:
+                cs = [ring[(ein + k) % n] for k in range((aus - ein) % n + 1)]
+        elif vor is not None:
+            if _d2(vor, cs[-1]) < _d2(vor, cs[0]):
+                cs = cs[::-1]
+        elif nach is not None:   # erster Weg: Ende muss am zweiten liegen
+            z = nach if nach[0] == nach[-1] else (nach[0], nach[-1])
+            if min(_d2(cs[0], p) for p in z) < min(_d2(cs[-1], p) for p in z):
+                cs = cs[::-1]
+        for c in cs:
+            if not out or _d2(out[-1], c) > 1e-18:
+                out.append(c)
+    return LineString(out) if len(out) >= 2 else None
 
 
-def _fixed_build_route_geometry(ordered_way_ids, way_geometries, *args, **kwargs):
-    ids = [w for w in ordered_way_ids if _usable(way_geometries, w)]
-    if len(ids) >= 2:
-        g0, g1 = way_geometries[ids[0]], way_geometries[ids[1]]
-        ends1 = (Point(g1.coords[0]), Point(g1.coords[-1]))
-        d_start = min(Point(g0.coords[0]).distance(p) for p in ends1)
-        d_end = min(Point(g0.coords[-1]).distance(p) for p in ends1)
-        if d_start < d_end:
-            way_geometries = ChainMap({ids[0]: LineString(list(g0.coords)[::-1])}, way_geometries)
-    return _orig(ordered_way_ids, way_geometries, *args, **kwargs)
-
-
-TransitRouteBuilder._build_route_geometry = staticmethod(_fixed_build_route_geometry)
+TransitRouteBuilder._build_route_geometry = staticmethod(linie_bauen)
 
 
 def main():

@@ -26,6 +26,10 @@ P = {
     "TB": (7.4400, 46.9500),
     "TC": (7.4435, 46.9494),
     "TB2": (7.4400, 46.94946),  # zweites Perrongleis desselben Bahnhofs, 60 m südlich
+    # Linie mit Wende am Ende (wie STI 50 Blumenstein): fährt bis Y3 und auf derselben Strasse zurück bis Y2
+    "Y1": (7.4270, 46.9550), "Y2": (7.4300, 46.9550), "Y3": (7.4320, 46.9550),
+    # Kreisel zwischen Z1 und Z2: befahren wird nur der untere Bogen
+    "Z1": (7.4350, 46.9550), "K1": (7.4370, 46.9550), "K2": (7.4375, 46.9547), "K3": (7.4380, 46.9550), "K4": (7.4375, 46.9553), "Z2": (7.4400, 46.9550),
     # Linie, die sich selbst kreuzt (wie Bus 73 Porrentruy, Route de Fahy)
     "X1": (7.4270, 46.9425), "L1": (7.4300, 46.9425), "L2": (7.4300, 46.9440), "L3": (7.4285, 46.9440),
     "L4": (7.4285, 46.9415), "X2": (7.4320, 46.9415),
@@ -46,6 +50,9 @@ W = {
     202: ["TB", "TC"],
     203: ["TA", "TB2"],
     204: ["TB2", "TC"],
+    311: ["Y1", "Y2"],
+    312: ["Y2", "Y3"],
+    321: ["Z1", "K1"], 322: ["K1", "K2", "K3", "K4", "K1"], 323: ["K3", "Z2"],
     301: ["X1", "L1", "L2", "L3"],
     302: ["L3", "L4", "X2"],
 }
@@ -59,13 +66,15 @@ R = [
     (1005, "bus", "12", "BERNMOBIL", "#f39100", [105, 101, 102, 103]),
     (1006, "tram", "9", "BERNMOBIL", "#fdc300", [106, 101, 102, 104]),
     (1007, "bus", "77", "Testbus AG", None, [105, 101]),              # ohne Farbe
+    (1011, "bus", "86", "Testbus AG", None, [311, 312, 312]),        # Wende am Ende
+    (1012, "bus", "85", "Testbus AG", None, [321, 322, 323]),        # Kreisel
     (1010, "bus", "88", "Testbus AG", None, [301, 302]),              # Schlaufe über die eigene Strecke
     (1008, "train", "S1", "BLS AG", "#4fb848", [201, 202]),           # S-Bahn kreuzt den Busstamm
     (1009, "train", "S2", "BLS AG", "#00abe6", [203, 204]),           # andere S-Bahn, anderes Perrongleis
 ]
 
 # Haltestellen auf A, B, C
-STOP = {"A": "Bahnhof", "B": "Bärenplatz", "C": "Zytglogge", "W1": "Bierhübeli", "W2": "Inselspital", "S": "Monbijou", "N": "Lorraine", "X1": "Schlaufe West", "X2": "Schlaufe Ost", "E1": "Wankdorf", "E2": "Ostring", "TA": "Bern Wankdorf Nord", "TB": "Bern Fischermätteli", "TB2": "Bern Fischermätteli", "TC": "Bern Weissenbühl"}
+STOP = {"A": "Bahnhof", "B": "Bärenplatz", "C": "Zytglogge", "W1": "Bierhübeli", "W2": "Inselspital", "S": "Monbijou", "N": "Lorraine", "Y1": "Wende Anfang", "Y3": "Wende Ende", "Z1": "Kreisel West", "Z2": "Kreisel Ost", "X1": "Schlaufe West", "X2": "Schlaufe Ost", "E1": "Wankdorf", "E2": "Ostring", "TA": "Bern Wankdorf Nord", "TB": "Bern Fischermätteli", "TB2": "Bern Fischermätteli", "TC": "Bern Weissenbühl"}
 
 w = osmium.SimpleWriter(out)
 for k, (lon, lat) in P.items():
