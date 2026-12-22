@@ -150,47 +150,6 @@
   }
  ],
  "warnungen": [],
- "neu": [
-  {
-   "linie": "DFBD",
-   "betreiber": "Commune d'Anniviers",
-   "name": [
-    "NAV: La Duit -> Les Flives -> Beauregard -> La Duite"
-   ],
-   "teilregion": "wallis"
-  },
-  {
-   "linie": "NAV",
-   "betreiber": "Office du Tourisme de Chandolin",
-   "name": [
-    "Bus Navette hivernale"
-   ],
-   "teilregion": "wallis"
-  },
-  {
-   "linie": "448",
-   "betreiber": "PAG Ticino",
-   "name": [
-    "Bus 448: Maglio di Colla --> Tesseret"
-   ],
-   "teilregion": "graubuenden-tessin"
-  },
-  {
-   "linie": "3211",
-   "betreiber": "LNM",
-   "name": [
-    "3211: Yverdon-Yverdon Course 511"
-   ],
-   "teilregion": "genf-waadt"
-  },
-  {
-   "linie": "3700",
-   "betreiber": "ohne Betreiber",
-   "name": [
-    "Schleusenfahrt"
-   ],
-   "teilregion": "basel"
-  }
- ],
+ "neu": [],
  "verschwunden": []
 }

@@ -3020,8 +3020,8 @@
  "bus_PostAuto_AG_613": {
   "id": "bus_PostAuto_AG_613",
   "label": "613",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
+  "color": "ffd500",
+  "farbquelle": "Postauto – liniennetzplan gorgier st aubin boudry cortaillod 2026 27 (13 décembre 2026)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "PostAuto AG",
@@ -3062,8 +3062,8 @@
  "bus_PostAuto_AG_612": {
   "id": "bus_PostAuto_AG_612",
   "label": "612",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
+  "color": "ffd500",
+  "farbquelle": "Postauto – liniennetzplan gorgier st aubin boudry cortaillod 2026 27 (13 décembre 2026)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "PostAuto AG",
@@ -5682,8 +5682,8 @@
  "bus_PostAuto_AG_640": {
   "id": "bus_PostAuto_AG_640",
   "label": "640",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
+  "color": "ffd500",
+  "farbquelle": "Postauto – liniennetzplan gorgier st aubin boudry cortaillod 2026 27 (13 décembre 2026)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "PostAuto AG",

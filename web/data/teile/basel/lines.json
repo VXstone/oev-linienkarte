@@ -2867,8 +2867,8 @@
  "bus_AVA_szr_613": {
   "id": "bus_AVA_szr_613",
   "label": "613",
-  "color": "d7171f",
-  "farbquelle": "OSM",
+  "color": "d71920",
+  "farbquelle": "Postauto – liniennetz aarau 2026 27 (13. Dezember 2026)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "AVA-szr",
@@ -3213,8 +3213,8 @@
  "bus_PostAuto_AG_102": {
   "id": "bus_PostAuto_AG_102",
   "label": "102",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
+  "color": "fdb913",
+  "farbquelle": "Postauto – liniennetz aarau 2026 27 (13. Dezember 2026)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "PostAuto AG",
@@ -4069,8 +4069,8 @@
  "bus_BOGG_519": {
   "id": "bus_BOGG_519",
   "label": "519",
-  "color": "d5007c",
-  "farbquelle": "OSM",
+  "color": "db228b",
+  "farbquelle": "Postauto – liniennetz aarau 2026 27 (13. Dezember 2026)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "BOGG",
