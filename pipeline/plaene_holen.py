@@ -151,7 +151,7 @@ def main():
         kand = [(n, i, m, sum(x in flach for x in o) / len(o)) for n in farben for i, m, o in nach_nr.get(n, []) if any(x in flach for x in o)]
         # Schwerpunkt: Fenster (ca. 45 x 45 km) mit den meisten verschiedenen Nummern
         best = []
-        for _, _, c in kand:
+        for _, _, c, _ in kand:
             w = [x for x in kand if abs(x[2][0] - c[0]) < .22 and abs(x[2][1] - c[1]) < .32]
             if len({x[0] for x in w}) > len({x[0] for x in best}):
                 best = w
