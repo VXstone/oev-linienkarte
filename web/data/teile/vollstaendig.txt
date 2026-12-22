@@ -1,0 +1,26 @@
+Vollständigkeit: 2438 Linien geprüft, 84 mit fehlenden Haltestellen (232 Halte); 1.22 % des Wegs nicht gezeichnet
+   bus_BRER_623: 22 – Rapperswil Bahnhof, Tor, Spital Ost, Rotfarb, Fischhausen, Sonnhalde
+   bus_VSK_905: 18 – Kreuzlingen Bernrain Bahnhof, Seeblickstrasse, Bergstrasse, Löwenstrasse, Bärenplatz, Alterszentrum
+   bus_PostAuto_AG_321: 12 – Otzenbach, Beissern, Lauimatt, Helgisried-Rohrbach Post, Rüeggisberg Post, Rüeggisberg Gemeindehaus
+   bus_BBA_5: 10 – Heinerich-Wirri-Strasse, Keba/Brügglifeld, General-Guisan-Strasse, Käfergrund, Hans-Hässig-Strasse, Binzenhofstrasse
+   bus_Leukerbad_Busbetriebe_481: 9 – Leukerbad, City, Leukerbad Gemmi-Bahnen, Leukerbad, La Bohème, Leukerbad, Diana, Leukerbad, Obere Maressen, Leukerbad, Lärchenwald
+   bus_ohne_Betreiber_Rot: 8 – Lenzerheide/Lai, Fadail/Lido, Valbella, Seehof, Valbella, Skilift/Kirche, Valbella, Posthotel;Pizzeria Mamma mia, Valbella, Canols, Lenzerheide/Lai, Rothornbahn
+   bus_PostAuto_AG_900: 7 – Chantröven, Bügl Grond, Plaz, Porta, Manaröl, Serras
+   bus_Bus_navettes_3: 7 – La Pattier, La crête, Le Cerisier, Les Râches, Antenne, Haute-Nendaz, Tourism
+   bus_BLAG_461: 7 – Kronenplatz, Musikschule, Jungfraustrasse, Steinhof Bahnhof, Friedhof, Gsteighof
+   bus_PostAuto_AG_ZB3: 6 – Zurzacher Hof, Rietheim Bahnhof, Badstrasse, Feldblumenweg, Fliederweg, Tulpenweg
+   bus_VBL_7: 5 – Biregghof, Rodtegg, Sternmatt, Geissenstein, Bodenhofterrasse
+   bus_TRN_tc_311: 4 – Cerisier, Combe-Perret, Prés-Verts, Orée-du-Bois
+   bus_PostAuto_AG_635~47.18_9.03: 4 – Ziegelbrücke Bahnhof Nord, Winklen, Oberbirg, Windegg
+   bus_Funiculaire_St_Luc_Chandolin_NAV_M: 4 – Le Crou, La Clive, Les Tsanlons, Parking Funiculaire
+   bus_AAGR_382: 4 – Obermatt, Schlüssel, Badi, Mattli
+   bus_AAGR_381: 4 – Dorfhaldenstrasse, Zwyden, Käppelimattstrasse, Schulhaus Dorf
+   bus_tpf_9: 3 – Givisiez, Corbusier, Givisiez, Jean-Prouvé, Givisiez, La Faye
+   bus_VMCV_206: 3 – Rue du Marché, Montreux Gare, Vernex-Dessus
+   bus_VBL_22: 3 – Ronstrasse, Halte, Ebikon Bahnhof
+   bus_TPF_Auto_12: 3 – Düdingen, Gantrischweg, Düdingen, Zelg, Düdingen, Blumenrain
+   bus_RBL_390: 3 – Bärenplatz, Chäsiplatz, Bettwil Oberdorf
+   bus_PostAuto_AG_101~46.96_7.40: 3 – Kappelenring Nord, Kappelenring West, Kappelenring Ost
+   bus_PAZ_230: 3 – Sagi, Uttenberg, Mettmenstetten Bahnhof
+   bus_Bernmobil_M81: 3 – Sandwürfi Friedhof, Eichmatt, Schliern
+   bus_Bernmobil_M73: 3 – Ostermundigen Rüti, Oberfeld, Sportplatzweg
