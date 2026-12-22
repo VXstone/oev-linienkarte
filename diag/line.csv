@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<!--[if IE 9]> <html lang="de" class="ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html lang="de"  > <!--<![endif]-->
+  <head>
+    
+  <meta charset="utf-8" />
+      <meta name="csrf_field_name" content="_csrf_token" />
+      <meta name="_csrf_token" content="ImRiNDRiZTFkNjhhNjc2N2UyNTY3OTMyZTk0NzVjYWUwYmI0OWVjMTQi.ayrHJQ.D4ccO60WlRoUm9Jk9oLVPghQIi0" />
+
+      <meta name="generator" content="ckan 2.11.7" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+
+    <title>Fehler 404 - opentransportdata.swiss - CKAN data catalog</title>
+
+    
+    
+  <!-- Data layer initialization -->
+  <script>
+    window._mtm = [];
+    // Populate OneTrust update from dataLayer to _mtm.
+    // Listen to dataLayer variable change and replicate change in Matomo data layer _mtm
+    window.dataLayer = new Proxy([], {
+      set: (obj, prop, value) => {
+        if (prop !== 'length') {
+          window._mtm.push(value);
+        }
+
+        return Reflect.set(obj, prop, value);
+      }
+    });
+  </script>
+
+  <!-- OneTrust -->
+  <script type="text/javascript" src="https://cdn.cookielaw.org/consent/6a57740f-ad92-4305-9e29-6be13f37ff12/OtAutoBlock.js"></script>
+  <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-document-language="true" type="text/javascript" charset="UTF-8" data-domain-script="6a57740f-ad92-4305-9e29-6be13f37ff12"></script>
+  <script type="text/javascript">
+    function OptanonWrapper() { }
+  </script>
+
+  <!-- Matomo -->
+  <script type="text/javascript">
+    _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+    (function() {
+      var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+      g.async=true; g.src='https://stats.opentransportdata.swiss/js/container_agVN5ZM7.js'; s.parentNode.insertBefore(g,s);
+    })();
+  </script>
+  <link rel="shortcut icon" href="/favicon.ico" />
+    
+
+    
+  
+  
+    
+      
+      
+      
+    
+    
+
+  
+
+  
+
+    
+
+
+    
+    <link href="/webassets/base/c5c63dee_main.css" rel="stylesheet"/>
+<link href="/webassets/ckanext-geoview/f197a782_geo-resource-styles.css" rel="stylesheet"/>
+<link href="/webassets/ckanext-activity/8dd77216_activity.css" rel="stylesheet"/>
+<link href="/webassets/ckanext-scheming/073d7cfa_scheming_css.css" rel="stylesheet"/>
+<link href="/webassets/ckanext-harvest/c95a0af2_harvest_css.css" rel="stylesheet"/><style>
+        /** Removing "Login" button */
+.account-masthead .account.not-authed {
+    display: none;
+}
+
+/** Removing "dirty" background */
+.main {
+    background: #FFFFFF
+}
+
+/** Formatting the admin header band */
+.account-masthead {
+    background: #F6F6F6 !important;
+    color: 444444;
+}
+
+/** Formatting the admin header menu items default, hover, and changing border */
+.account-masthead .account ul li a {
+    color: #444444;
+}
+
+.account-masthead .account ul li a:hover {
+    background: #F6F6F6;
+    color: #444444;
+}
+
+.account-masthead .account ul li {
+    border-left: 1px solid #5A5A5A
+}
+
+/** Formatting the header band */
+.masthead {
+    background: #F6F6F6 !important;
+}
+
+/** Formatting header menu items default, hover, selected */
+.masthead .main-navbar ul li a {
+    color: #444444;
+}
+
+.masthead .main-navbar ul li a:hover{
+    background: #F6F6F6;
+}
+
+.masthead .main-navbar ul li.active >a {
+    background: #F6F6F6;
+    font-weight: 600;
+}
+
+/** Formatting the footer band */
+.site-footer {
+    background: #F6F6F6 !important;
+}
+
+/** Formatting footer menu LEFT items default, hover, selected */
+.site-footer .footer-links ul li a {
+    color: #444444;
+}
+
+.site-footer .footer-links ul li a:hover{
+    text-decoration: none;
+}
+
+/** Formatting footer menu RIGHT items default, hover, selected */
+.site-footer .attribution ul li a {
+    color: #444444;
+}
+
+.site-footer .attribution ul li a:hover{
+    text-decoration: none;
+}
+
+.site-footer .attribution p {
+    color: #444444;
+}
+
+.site-footer .attribution p a {
+    color: #444444;
+}
+
+.site-footer .attribution form div label {
+    color: #444444;
+}
+
+/** Set logo bg-color otherwise it is invisible */
+.site-footer .attribution .ckan-footer-logo {
+    background-color: #E0E0E0;
+}
+
+/** Define the colors on the data page */
+/** for filters that are selected - including the right pointing arrow */
+.nav-item.active > a {
+    background-color: #384E77 !important;
+}
+
+.module-narrow .nav-item.active > a:before, .module-narrow .nav-aside li.active a:before {
+    border-left-color: #384E77 !important;
+}
+
+/** For the number of items "pill" */
+.item-count.badge {
+    background-color: #5A5A5A !important;
+}
+
+/** Filter "pill" */
+.search-form .filter-list .pill {
+    background-color: #384E77 !important;
+}
+
+/** Search button for datasets */
+.input-group-btn:last-child > .btn {
+    background-color: #384E77 !important;
+    color: #FFFFFF
+}
+
+.input-group-btn:last-child > .btn:hover {
+    background-color: #18314F !important;
+    color: #FFFFFF
+}
+
+/** Small search at the top in header */
+.masthead .main-navbar .site-search button {
+    background-color: #384E77 !important;
+    color: #FFFFFF;
+    margin-left: -49px;
+}
+
+.masthead .main-navbar .site-search button:hover {
+    background-color: #18314F !important;
+    color: #FFFFFF;
+    margin-left: -49px;
+}
+
+button > span.fa.fa-bars.text-white {
+    color: #384E77 !important;
+}
+
+/** Color of tabs for data items */
+.nav-link, .page-header .nav-tabs li a {
+    color: #384E77 !important;
+}
+
+/** BG-Color of button for data items */
+.btn-primary {
+    background-color: #384E77 !important;
+}
+
+/** Modifying showcases to look more aligned in the overview */
+.media-grid .media-item .media-image {
+  height: 100px;
+}
+
+.media-heading {
+  overflow: hidden;
+  height: 100px;
+}
+
+.media-item div {
+  height: 210px;
+}
+
+.media-item, .module-item {
+  width: 190px;
+  height: 466px;
+}
+      </style>
+    
+    
+
+  </head>
+
+  
+  <body data-site-root="https://data.opentransportdata.swiss/" data-locale-root="https://data.opentransportdata.swiss/" >
+
+    
+    <div class="visually-hidden-focusable"><a href="#content">Überspringen zum Hauptinhalt</a></div>
+  
+
+  
+    
+
+ 
+<div class="account-masthead">
+  <div class="container">
+     
+    <nav class="account not-authed" aria-label="Benutzerkonto">
+      <ul class="list-unstyled">
+        
+        <li><a href="/user/login">Einloggen</a></li>
+         
+      </ul>
+    </nav>
+     
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="container">
+      
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <hgroup class="header-image navbar-left">
+
+      
+  
+    <a class="logo" href="https://opentransportdata.swiss/">
+      <img src="/uploads/admin/2024-12-12-120601.839759logo.png" alt="opentransportdata.swiss - CKAN data catalog"
+        aria-label="Navigate to Home - opentransportdata.swiss - CKAN data catalog"/>
+    </a>
+  
+
+
+       </hgroup>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation-toggle"
+        aria-controls="main-navigation-toggle" aria-expanded="false" aria-label="Navigationsmenü ein- oder ausblenden">
+        <span class="fa fa-bars text-white"></span>
+      </button>
+
+      <div class="main-navbar collapse navbar-collapse" id="main-navigation-toggle">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          
+            
+  
+  
+  
+
+  
+    <li><a href="/dataset/">Datensätze</a></li><li><a href="/group/">Gruppen</a></li><li><a href="/showcase">Showcases</a></li><li><a href="/about">Über uns</a></li>
+  
+
+          </ul>
+
+      
+      
+          <form class="d-flex site-search" action="/dataset/" method="get">
+              <label class="d-none" for="field-sitewide-search">Datensätze suchen...</label>
+              <input id="field-sitewide-search" class="form-control me-2"  type="text" name="q" placeholder="Suche" aria-label="Datensätze suchen..."/>
+              <button class="btn" type="submit" aria-label="Absenden"><i class="fa fa-search"></i></button>
+          </form>
+      
+      </div>
+    </nav>
+  </div>
+</header>
+
+  
+    <div class="main">
+      <div id="content" class="container">
+        
+          
+  
+  
+
+
+          
+            <div class="toolbar" role="navigation" aria-label="Brotkrumen-Navigation">
+              
+
+            </div>
+          
+
+          <div class="row wrapper no-nav">
+            
+            
+            
+
+            
+
+            
+  <article class="module">
+    <div class="module-content">
+      
+      <h1>404 Not Found</h1>
+      
+      Ressource nicht gefunden
+    </div>
+    
+    
+  
+  </article>
+
+          </div>
+        
+      </div>
+    </div>
+  
+    <footer class="site-footer">
+  <div class="container">
+    
+    <div class="row">
+      <div class="col-md-8 footer-links">
+        
+          <ul class="list-unstyled">
+            
+    <li><strong>Spielregeln</strong></li>
+    <li><a href="https://opentransportdata.swiss/de/terms-of-use">Nutzungsbedingungen Open Data</a></li>
+    <li><a href="https://opentransportdata.swiss/de/tac-fedro">Nutzungsbedingungen ASTRA</a></li>
+    <li><a href="https://opentransportdata.swiss/de/limits-and-costs">Limiten und Kosten</a></li>
+    <li><a href="https://opentransportdata.swiss/de/authorised-databases">Datenbankwerke</a></li>
+    <li><a href="https://opentransportdata.swiss/de/privacy-notice">Datenschutzerklärung</a></li>
+    <li><a class="ot-sdk-show-settings">Cookie-Einstellungen</a></li>
+
+          </ul>
+          <ul class="list-unstyled">
+            
+
+          </ul>
+        
+      </div>
+      <div class="col-md-4 attribution">
+        
+    <ul class="list-unstyled">
+        <li><strong>Über uns</strong></li>
+        <li><a href="https://opentransportdata.swiss/de/imprint">Impressum</a></li>
+        <li><a href="https://opentransportdata.swiss/de/contact">Kontakt</a></li>
+        <li><a href="https://opentransportdata.swiss/de/newsletter">Newsletter</a></li>
+        <li><a href="https://öv-info.ch">öv-info.ch</a></li>
+        <li><a href="https://status.opentransportdata.swiss/">Betriebszustand</a></li>
+    </ul>
+
+        
+          
+<form class="lang-select" action="/util/redirect" data-module="select-switch" method="POST">
+  
+<input type="hidden" name="_csrf_token" value="ImRiNDRiZTFkNjhhNjc2N2UyNTY3OTMyZTk0NzVjYWUwYmI0OWVjMTQi.ayrHJQ.D4ccO60WlRoUm9Jk9oLVPghQIi0"/>
+  <div class="form-group">
+    <label for="field-lang-select">Sprache</label>
+    <select id="field-lang-select" name="url" data-module="autocomplete" data-module-dropdown-class="lang-dropdown" data-module-container-class="lang-container">
+      
+        <option value="/de/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/d3854f4d-19a7-4dd4-85ab-a7563505dcb3/download/timetable-years-line.csv" selected="selected">
+          DE
+        </option>
+      
+        <option value="/en/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/d3854f4d-19a7-4dd4-85ab-a7563505dcb3/download/timetable-years-line.csv" >
+          EN
+        </option>
+      
+        <option value="/fr/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/d3854f4d-19a7-4dd4-85ab-a7563505dcb3/download/timetable-years-line.csv" >
+          FR
+        </option>
+      
+        <option value="/it/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/d3854f4d-19a7-4dd4-85ab-a7563505dcb3/download/timetable-years-line.csv" >
+          IT
+        </option>
+      
+    </select>
+  </div>
+  <button class="btn btn-default d-none " type="submit">Los</button>
+</form>
+        
+      </div>
+    </div>
+    
+  </div>
+</footer>
+  
+  
+  
+  
+  
+    
+
+  
+
+
+    
+    
+    <link href="/webassets/vendor/f3b8236b_select2.css" rel="stylesheet"/>
+<link href="/webassets/vendor/53df638c_fontawesome.css" rel="stylesheet"/>
+    <script src="/webassets/vendor/240e5086_jquery.js" type="text/javascript"></script>
+<script src="/webassets/vendor/794b5440_vendor.js" type="text/javascript"></script>
+<script src="/webassets/vendor/6d1ad7e6_bootstrap.js" type="text/javascript"></script>
+<script src="/webassets/vendor/529a0eb7_htmx.js" type="text/javascript"></script>
+<script src="/webassets/base/ebc2f0b9_main.js" type="text/javascript"></script>
+<script src="/webassets/base/78ac888d_ckan.js" type="text/javascript"></script>
+<script src="/webassets/activity/0fdb5ee0_activity.js" type="text/javascript"></script>
+  </body>
+</html>
