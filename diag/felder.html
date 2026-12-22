@@ -1,0 +1,1347 @@
+
+<!DOCTYPE html>
+<html lang="de" dir="ltr" prefix="og: https://ogp.me/ns#">
+	<head>
+		<meta charset="utf-8" />
+<meta name="description" content="Fahrplanfelder filtern und anzeigen." />
+<link rel="canonical" href="https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style>div#sliding-popup, div#sliding-popup .eu-cookie-withdraw-banner, .eu-cookie-withdraw-tab {background: #0779bf} div#sliding-popup.eu-cookie-withdraw-wrapper { background: transparent; } #sliding-popup h1, #sliding-popup h2, #sliding-popup h3, #sliding-popup p, #sliding-popup label, #sliding-popup div, .eu-cookie-compliance-more-button, .eu-cookie-compliance-secondary-button, .eu-cookie-withdraw-tab { color: #ffffff;} .eu-cookie-withdraw-tab { border-color: #ffffff;}</style>
+<script type="module" src="https://widget.oev-info.ch/de/polyfills.js?v=1914791778"></script>
+<script type="module" src="https://widget.oev-info.ch/de/main.js?v=1914791778"></script>
+<link rel="alternate" hreflang="de" href="https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen" />
+<link rel="alternate" hreflang="fr" href="https://www.oev-info.ch/fr/horaire-actuel/rechercher-un-tableau-horaire" />
+<link rel="alternate" hreflang="it" href="https://www.oev-info.ch/it/orario-attuale-archivio/consultare-i-quadri-dorario" />
+<link rel="preload" href="/themes/custom/tailwinded/dist/ibm-plex-sans-v13-latin-regular.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" href="/themes/custom/tailwinded/dist/ibm-plex-sans-v13-latin-500.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" href="/themes/custom/tailwinded/dist/ibm-plex-sans-v13-latin-700.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+
+        <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme-preference') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.classList.add(theme);
+        } catch (e) {}
+      })();
+    </script>
+		<link rel="stylesheet" media="all" href="/sites/default/files/css/css_FC670_teB1tYpJqTK8h967oAslPeZLxWZFnJA-LQsVI.css?delta=0&amp;language=de&amp;theme=tailwinded&amp;include=eJxtjksOwyAMRC-EwpGQCRNi1Xxkg9r09EWqom66mjdvNhMxBjTg1ZshhYNlVfMZFUridiGzy0cy3FxgRhl299rS2ppikRYSfsNhhr21B2NF6cJUd_h_MiQcNGW4TkpZqZ_mk85Osv3MNmufUdhOJGeXDZTvo0EsT64JyWdpkeQD4RhRKA" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_3nvEnrQtTFGvTtrqaD7T-Gk4N2zWEc_JfB_YrCJzNGY.css?delta=1&amp;language=de&amp;theme=tailwinded&amp;include=eJxtjksOwyAMRC-EwpGQCRNi1Xxkg9r09EWqom66mjdvNhMxBjTg1ZshhYNlVfMZFUridiGzy0cy3FxgRhl299rS2ppikRYSfsNhhr21B2NF6cJUd_h_MiQcNGW4TkpZqZ_mk85Osv3MNmufUdhOJGeXDZTvo0EsT64JyWdpkeQD4RhRKA" />
+
+    <title>Fahrplanfelder abfragen | öv-info.ch</title>
+    <link rel="shortcut icon" href="/themes/custom/tailwinded/dist/favicons/favicon.ico"><link rel="icon" type="image/png" sizes="16x16" href="/themes/custom/tailwinded/dist/favicons/favicon-16x16.png"><link rel="icon" type="image/png" sizes="32x32" href="/themes/custom/tailwinded/dist/favicons/favicon-32x32.png"><link rel="icon" type="image/png" sizes="48x48" href="/themes/custom/tailwinded/dist/favicons/favicon-48x48.png"><link rel="icon" type="image/png" sizes="228x228" href="/themes/custom/tailwinded/dist/favicons/coast-228x228.png">    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <script src="/sites/default/files/js/js_0Yrz-nK5vCpbE4171uQQNIKBiKacYxeHDFWjqJqpxwI.js?scope=header&amp;delta=0&amp;language=de&amp;theme=tailwinded&amp;include=eJx1zmEKwjAMBeALTXoKz1HS9XVG22akqdvxHYJQZf4K-RKSF2AG9dhXaYg-cT7a5qib-NZDYZvC-cqCCqX8b6xoME932id0P4s8GEcpa2aqM9wZTo0NG0d4ylBzXI_3Rpw3rhHRva8NfRItV1XREZcs4Yg1yA0UVaSMVohrQe1fJoEzflVSmqk-qY34CXp5B30BstiA0Q"></script>
+
+
+    <!-- Matomo Tag Manager -->
+    <script>
+      var _mtm = window._mtm = window._mtm || [];
+      _mtm.push({
+      'mtm.startTime': (new Date().getTime()),
+      'event': 'mtm.Start'
+      });
+      var d = document,
+      g = d.createElement('script'),
+      s = d.getElementsByTagName('script')[0];
+      g.async = true;
+      g.src = 'https://skiw.opsone-analytics.ch/js/container_Kn4tBEmd.js';
+      s.parentNode.insertBefore(g, s);
+    </script>
+    <!-- End Matomo Tag Manager -->
+  </head>
+
+  <body class="path-node page-node-type-page">
+    <nav aria-label="Skip links" class="menu-skip-links fixed">
+      <ul>
+        <li><a class="sr-only" href="#site-navigation">Zur Hauptnavigation springen</a></li>
+        <li><a class="sr-only" href="#content">Direkt zum Inhalt</a></li>
+        <li><a class="sr-only" href="#footer">Zur Fusszeile springen</a></li>
+      </ul>
+    </nav>
+    
+    
+      
+<header role='banner' class="fixed flex flex-col justify-center w-full header xl:justify-start md:py-3 xl:py-4 z-21 top-0">
+	<div data-sitewide-alert aria-live="polite"></div>
+
+	<div class="container">
+		<div class="flex items-center justify-between mb-0 header__top xl:mb-11">
+
+			<div class="header__logo">
+				<a href="https://www.oev-info.ch/de" class="flex p-0" title="Zur Startseite gehen">
+  				  				<picture class="logo">
+  					<source media="(max-width: 767px)" srcset="/themes/custom/tailwinded/dist/logo-de-mobile.svg">
+  					<img src="/themes/custom/tailwinded/dist/logo-de.svg" alt="Logo oev-info.ch, zur Startseite gehen">
+  				</picture>
+  				<picture class="logo-dark">
+  					<source media="(max-width: 767px)" srcset="/themes/custom/tailwinded/dist/logo-de-mobile-dark.svg">
+  					<img src="/themes/custom/tailwinded/dist/logo-de-dark.svg" alt="Logo oev-info.ch im Dunkelmodus, zur Startseite gehen" loading="lazy">
+  				</picture>
+				</a>
+			</div>
+
+			<div class="flex items-center header__meta">
+
+				<div class="relative">
+					<button id="copyButton" class="relative p-4" title="URL kopieren" data-copy-text="URL kopiert">
+						<span class="sr-only">URL kopieren</span>
+						  <svg class="icon text-current text-blue-400 dark:text-dm-white w-4 h-4 pointer-events-none" aria-hidden="true" focusable="false" >
+    <use href="/themes/custom/tailwinded/dist/icons.svg#share"></use>
+  </svg>
+
+					</button>
+					<div id="notification" aria-live="polite"></div>
+				</div>
+
+				<button class="theme-toggle md:mr-4 p-4" id="theme-toggle" title="Umschalten zwischen hellem und dunklem Modus" aria-label="auto" aria-live="polite" data-light="Heller Modus derzeit eingeschaltet" data-dark="Dunkler Modus derzeit eingeschaltet">
+					<span class="sr-only">Umschalten zwischen hellem und dunklem Modus</span>
+					<span class="theme-toggle-content">
+						<svg class="sun-and-moon" aria-hidden="true" width="24" height="24" viewbox="0 0 24 24">
+							<mask class="moon" id="moon-mask">
+								<rect x="0" y="0" width="100%" height="100%" fill="white"></rect>
+								<circle cx="24" cy="10" r="6" fill="black"></circle>
+							</mask>
+							<circle class="sun" cx="12" cy="12" r="6" mask="url(#moon-mask)" fill="currentColor"></circle>
+							<g class="sun-beams" stroke="currentColor">
+								<line x1="12" y1="1" x2="12" y2="3"></line>
+								<line x1="12" y1="21" x2="12" y2="23"></line>
+								<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+								<line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+								<line x1="1" y1="12" x2="3" y2="12"></line>
+								<line x1="21" y1="12" x2="23" y2="12"></line>
+								<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+								<line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+							</g>
+						</svg>
+					</span>
+				</button>
+
+				                <div class="language-switcher-language-url block block-language block-language-blocklanguage-interface" id="block-languageswitcher" role="navigation">
+  
+    
+      <ul class="links"><li data-drupal-language="de" data-drupal-link-system-path="node/33697" class="de is-active"><a href="https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen" class="language-link is-active" hreflang="de" data-drupal-link-system-path="node/33697" aria-current="page">De<span class="sr-only">Deutsch (aktiv)</span></a></li><li data-drupal-language="fr" data-drupal-link-system-path="node/33697" class="fr"><a href="https://www.tp-info.ch/fr/horaire-actuel/rechercher-un-tableau-horaire" class="language-link" hreflang="fr" data-drupal-link-system-path="node/33697">Fr<span class="sr-only">French</span></a></li><li data-drupal-language="it" data-drupal-link-system-path="node/33697" class="it"><a href="https://www.tp-info.ch/it/orario-attuale-archivio/consultare-i-quadri-dorario" class="language-link" hreflang="it" data-drupal-link-system-path="node/33697">It<span class="sr-only">Italian</span></a></li></ul>
+  </div>
+
+
+    
+				<button class="flex items-center offcanvas-trigger xl:hidden md:bg-white md:dark:bg-dm-dark-lightest p-4 -mr-4 md:mr-0 md:py-4 md:px-8" data-offcanvas-trigger='{"asideSelector":"#offcanvas","openClass":"offcanvas--open"}' id="offcanvas-trigger" aria-controls="offcanvas" aria-expanded="false" aria-label="Hauptnavigation öffnen">
+					<span class="hidden mr-4 sm:flex">Menü</span>
+					  <svg class="icon text-current menu-icon text-gray-900 dark:text-dm-white w-6 h-6" aria-hidden="true" focusable="false" >
+    <use href="/themes/custom/tailwinded/dist/icons.svg#menu"></use>
+  </svg>
+
+					  <svg class="icon text-current close-icon text-gray-900 dark:text-dm-white w-6 h-6" aria-hidden="true" focusable="false" >
+    <use href="/themes/custom/tailwinded/dist/icons.svg#close"></use>
+  </svg>
+
+				</button>
+			</div>
+		</div>
+
+		<div class="items-center justify-between hidden header__bottom xl:flex">
+			<h1 class="sr-only">Hauptnavigation</h1>
+			                
+<nav role="navigation" aria-label="Hauptnavigation" id="site-navigation"  class="block block-menu navigation menu--main">
+      
+              <ul class="menu menu--main flex">
+                    <li class="menu__item">
+                  <a href="/de/informationshub-fuer-kundeninformation-und-fahrplandaten" data-drupal-link-system-path="node/5">Startseite</a>
+                      </li>
+                <li class="menu__item menu__item--expanded menu__item--active-trail">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Fahrplan aktuell &amp; Archiv
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item menu__item--active-trail">
+                  <a href="/de/fahrplan-aktuell/fahrplanfelder-abfragen" data-drupal-link-system-path="node/33697" class="is-active" aria-current="page">Fahrplanfelder abfragen</a>
+                      </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Fahrplan abfragen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell/fahrplan-abfragen/fahrplanabfrage-streckenfahrplan-und-abfahrtsplakate" data-drupal-link-system-path="node/33698">Fahrplanabfrage, Streckenfahrplan und individuelle Fahrplanfelder</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell-archiv/grafische-fahrplaene" data-drupal-link-system-path="node/30">Grafische Fahrpläne</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell-archiv/liniennetzplaene-netzgrafiken" title="Liniennetzpläne &amp; Netzgrafiken" data-drupal-link-system-path="node/74">Liniennetzpläne &amp; Netzgrafiken</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell/reisen-mit-eingeschraenkter-mobilitaet" data-drupal-link-system-path="node/10828">Reisen mit eingeschränkter Mobilität</a>
+                      </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Fahrplanwissen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell/fahrplanwissen/ombudsstelle-oeffentlicher-verkehr" title="Ombudsstelle öffentlicher Verkehr" data-drupal-link-system-path="node/75">Ombudsstelle öffentlicher Verkehr</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell-archiv/fahrplanwissen/fahrplanfelder-einfach-erklaert" data-drupal-link-system-path="node/27915">Fahrplanfelder einfach erklärt</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell-archiv/fahrplanwissen/fahrplanverfahren-und-fahrplanwechsel" data-drupal-link-system-path="node/72">Fahrplanverfahren und Fahrplanwechsel</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell/fahrplanwissen/fahrplanverordnung" data-drupal-link-system-path="node/16433">Fahrplanverordnung</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell/fahrplanwissen/demand-verkehr-rufbus" data-drupal-link-system-path="node/16439">On Demand Verkehr (Rufbus)</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell-archiv/fahrplanarchiv" data-drupal-link-system-path="node/31">Fahrplanarchiv</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Fahrplan-Entwurf
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/fahrplan-entwurf/fahrplanentwurf-abfragen" data-drupal-link-system-path="node/2001358">Fahrplanentwurf abfragen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-entwurf/rueckmeldung-zum-fahrplanentwurf-erfassen" data-drupal-link-system-path="node/27857">Rückmeldung Fahrplanentwurf</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-entwurf/angebotsveraenderungen-zum-fahrplanwechsel" data-drupal-link-system-path="node/36304">Angebotsveränderungen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-entwurf/baustellen-im-jahresfahrplan" data-drupal-link-system-path="node/16438">Baustellen im Jahresfahrplan</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-entwurf/fahrplananhoerung" data-drupal-link-system-path="node/2347586">Fahrplananhörung</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Datenmanagement
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Haltestellen und Betriebspunkte
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/haltestellen-und-betriebspunkte/strukturierung-haltestellen-und-dienststellen" data-drupal-link-system-path="node/2334870">Strukturierung Haltestellen und Betriebspunkte</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/haltestellen-und-betriebspunkte/haltestellen" data-drupal-link-system-path="node/27889">Haltestellen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/haltestellen-und-betriebspunkte/haltekanten" data-drupal-link-system-path="node/27891">Haltekanten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/haltestellen-und-betriebspunkte/betriebspunkte" data-drupal-link-system-path="node/27890">Betriebspunkte</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/account" data-drupal-link-system-path="node/27895">Account</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/anhoerung" data-drupal-link-system-path="node/927793">Anhörung</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/benutzerhandbuch" data-drupal-link-system-path="node/922014">Benutzerhandbuch</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Barrierefreier Zugang
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/barrierefreier-zugang/behindertengleichstellung-im-oeffentlichen-verkehr" data-drupal-link-system-path="node/367743">Übersicht</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/barrierefreier-zugang/erfassung" data-drupal-link-system-path="node/27887">Erfassung</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/barrierefreier-zugang/barrierefreiheit-der-fahrplanauskunft" data-drupal-link-system-path="node/569720">Barrierefreiheit in der Fahrplanauskunft</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/benutzerhandbuchbehig" data-drupal-link-system-path="node/942237">Benutzerhandbuch BehiG</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/barrierefreier-zugang/fehlerbehebung-behig-daten" data-drupal-link-system-path="node/405955">Fehlerbehebung BehiG Daten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/barrierefreier-zugang/anmelde-und-informationssystem-amo-und-ersatzloesung-shuttle" data-drupal-link-system-path="node/468726">Assistierte Mobilität (AMO) und Shuttle</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/geschaeftsorganisationen" data-drupal-link-system-path="node/27956">Geschäftsorganisationen</a>
+                      </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Linien- und Fahrplanfeldnummern
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/linien-und-fahrplanfeldnummern/linienmodell-3.0" data-drupal-link-system-path="node/27899">Linienmodell 3.0</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/benutzerhandbuchlinien" data-drupal-link-system-path="node/1109326">Benutzerhandbuch Linienverzeichnis</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/linien-und-fahrplanfeldnummern/fahrplanfeld-nummern" data-drupal-link-system-path="node/27955">Fahrplanfeldnummern</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/linien-und-fahrplanfeldnummern/bedienung-atlas" data-drupal-link-system-path="node/27952">atlas</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Produkte und Fachstellen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/produkte-und-fachstellen/stammdaten-atlas" data-drupal-link-system-path="node/33719">Stammdaten - atlas</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/produkte-und-fachstellen/fahrplansammlung-info-quovadis" data-drupal-link-system-path="node/33716">Fahrplansammlung - INFO+/QuoVadis</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/produkte-und-fachstellen/echtzeitdaten-cus" data-drupal-link-system-path="node/33717">Echtzeitdaten - CUS</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/produkte-und-fachstellen/normierter-echtzeitdatenaustausch-ndx" data-drupal-link-system-path="node/33718">Normierter Echtzeitdatenaustausch - NDx</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/ems-ski" data-drupal-link-system-path="node/6">Ereignismanagement - EMS SKI</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/produkte-und-fachstellen/open-data-plattform-mobilitaet-schweiz" data-drupal-link-system-path="node/33720">Open-Data-Plattform Mobilität Schweiz</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Datenqualität
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/datenqualitaet/richtlinien-und-hilfsdokumente" data-drupal-link-system-path="node/33711">Richtlinien und Hilfsdokumente</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/datenqualitaet/beratungsangebot-zur-verbesserung-der-datenqualitaet" data-drupal-link-system-path="node/27870">Beratungsangebot</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/datenqualitaet/eskalationsprozess" data-drupal-link-system-path="node/384121">Eskalationsprozess</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/datenqualitaet/anforderungskatalog-leitsysteme" data-drupal-link-system-path="node/1390075">Anforderungskatalog an Leitsysteme</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            SKI+
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/ski/mobilitaetsdaten-und-dienste-von-ski" data-drupal-link-system-path="node/33701">Mobilitätsdaten und Dienste von SKI+</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/ski/standards-der-ski" data-drupal-link-system-path="node/36305">Standards der SKI+</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/ski/archivierte-standards-ski" data-drupal-link-system-path="node/33757">Archivierte Standards SKI+</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Swiss Identification for Public Transport (SID4PT)
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/initiative-swiss-identification-public-transport-sid4pt" data-drupal-link-system-path="node/100219">Initiative «Swiss Identification for Public Transport» (SID4PT)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/swiss-journey-identification-sjyid" data-drupal-link-system-path="node/263792">Swiss Journey Identification (SJYID)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/swiss-location-identification-sloid" data-drupal-link-system-path="node/414143">Swiss Location Identification (SLOID)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/swiss-line-identification-slnid" data-drupal-link-system-path="node/460538">Swiss Line Identification (SLNID)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/swiss-business-organisation-identification-sboid" data-drupal-link-system-path="node/1224999">Swiss Business Organisation Identification (SBOID)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/swiss-situation-identification-sstid" title="Swiss Situation Identification (SSTID)" data-drupal-link-system-path="node/2347540">Swiss Situation Identification (SSTID)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/sid4pt-branchenmeetings" data-drupal-link-system-path="node/930682">Branchenmeetings</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/sid4pt-faq" data-drupal-link-system-path="node/2242226">FAQ</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/sid4pt-migrationsstatus" data-drupal-link-system-path="node/2245315">Migrationsstatus</a>
+                      </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Branchenstandard
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/branchenstandard/nationaler-branchenstandard-kundeninformation" data-drupal-link-system-path="node/33752">Übersicht</a>
+                      </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Branchenstandard Kundeninformation (BS-KI)
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/branchenstandard/branchenstandard-kundeninformation-bs-ki/branchenstandard-kundeninformation-bs-ki" data-drupal-link-system-path="node/2347398">Übersicht</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/branchenstandard-kundeninformation-bs-ki/download-branchenstandard" data-drupal-link-system-path="node/2347395">Download Branchenstandard</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/branchenstandard-kundeninformation-bs-ki/online-tool" data-drupal-link-system-path="node/2347225">Online-Tool</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Fachliche Ausführungsbestimmungen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/branchenstandard/fachliche-ausfuehrungsbestimmungen/download-fachliche-ausfuehrungsbestimmungen" data-drupal-link-system-path="node/2347541">Download fachliche Ausführungsbestimmungen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/fachliche-ausfuehrungsbestimmungen/download-uebergangsdokument" data-drupal-link-system-path="node/2347542">Download Übergangsdokument</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Technische Ausführungsbestimmungen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-ausfuehrungsbestimmungen/technische-ausfuehrungsbestimmungen" data-drupal-link-system-path="node/965342">Übersicht</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-standards/dateneinlieferungspflicht" data-drupal-link-system-path="node/2307077">Dateneinlieferungspflicht</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-ausfuehrungsbestimmungen/ersatzverkehr" data-drupal-link-system-path="node/685183">Ersatzverkehr</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-standards/strukturelle-standards" data-drupal-link-system-path="node/965343">Strukturelle Standards</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-ausfuehrungsbestimmungen/fahrplandaten" data-drupal-link-system-path="node/965344">Fahrplandaten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-ausfuehrungsbestimmungen/echtzeitdaten" data-drupal-link-system-path="node/965345">Echtzeitdaten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-standards/ereignisdaten" data-drupal-link-system-path="node/965346">Ereignisdaten</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/glossar" data-drupal-link-system-path="node/1285651">Glossar</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Organisation
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/organisation/aktuelles" data-drupal-link-system-path="node/39">Aktuelles</a>
+                      </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Nationale Kommission Kundeninformation (KKI)
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/organisation/nationale-kommission-kundeninformation-kki/aufgaben-und-verantwortungen" data-drupal-link-system-path="node/27933">Aufgaben und Verantwortungen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/nationale-kommission-kundeninformation-kki/medienmitteilungen" data-drupal-link-system-path="node/27944">Medienmitteilungen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/nationale-kommission-kundeninformation-kki/newsletter-kundeninformation" data-drupal-link-system-path="node/100221">Newsletter Kundeninformation</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/nationale-kommission-kundeninformation-kki/protokolle-und-traktandenlisten-kki" data-drupal-link-system-path="node/171183">Protokolle und Traktandenlisten KKI</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Systemaufgaben Kundeninformation (SKI)
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/organisation/systemaufgaben-kundeninformation-ski/auftrag-ski" data-drupal-link-system-path="node/27958">Auftrag</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/systemaufgaben-kundeninformation-ski/geschaeftsstelle-ski" data-drupal-link-system-path="node/27942">Geschäftsstelle SKI</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/systemaufgaben-kundeninformation-ski/ski-roadmap" data-drupal-link-system-path="node/42">SKI-Roadmap</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/systemaufgaben-kundeninformation-ski/informationsveranstaltungen-ski" data-drupal-link-system-path="node/584131">Informationsveranstaltungen SKI</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            SKI+
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/organisation/ski/unterlagen-und-aufzeichnungen" data-drupal-link-system-path="node/763167">Unterlagen und Aufzeichnungen SKI+</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/ski/ueber-ski" data-drupal-link-system-path="node/763168">Über SKI+</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Arbeitsgruppen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/arbeitsgruppenuebersicht" data-drupal-link-system-path="node/33695">Übersicht</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/arbeitsgruppe-nationaler-branchenstandard" data-drupal-link-system-path="node/252874">Nationaler Branchenstandard</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/arbeitsgruppe-kundeninformation-barrierefreiheit-ki-bfr" data-drupal-link-system-path="node/1810009">Kundeninformation Barrierefreiheit (KI Bfr)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/kundeninformation-architektur-und-datenmanagement-ki-adm" data-drupal-link-system-path="node/252873">Architektur und Datenmanagement (KI ADM)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/kids-solldaten" data-drupal-link-system-path="node/252872">KIDS SollDaten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/kids-istdaten" data-drupal-link-system-path="node/228308">KIDS IstDaten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/kids-ereignisdaten" data-drupal-link-system-path="node/332261">KIDS EreignisDaten</a>
+                      </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+
+
+  </nav>
+
+
+    			<div role="search" class="relative">
+				<button class="dropdown-toggle flex items-center text-blue font-medium px-4 py-3 group hover:bg-blue rounded-5px hover:text-white">
+					<span class="mr-2">Suchen</span>
+					  <svg class="icon text-current  text-blue w-5 h-5 group-hover:text-white" aria-hidden="true" focusable="false" >
+    <use href="/themes/custom/tailwinded/dist/icons.svg#search"></use>
+  </svg>
+
+				</button>
+			
+				<div class="dropdown overflow-hidden">
+					<ul class="list-none flex flex-col">
+						<li class="">
+							<a href="/de/fahrplan-aktuell/fahrplanfelder-abfragen" class="flex font-normal relative no-underline py-3 px-4 hover:bg-blue-50 hover:text-blue-400">Fahrplanfeld suchen</a>
+						</li>
+						<li class="">
+							<a href="/search" class="flex font-normal relative no-underline py-3 px-4 hover:bg-blue-50 hover:text-blue-400">Seite durchsuchen</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</header>
+<script>window.tailwindedSitewideAlert && window.tailwindedSitewideAlert.init();</script>
+
+
+<aside id="offcanvas" class="fixed top-0 right-0 z-20 flex flex-col w-full h-full offcanvas xl:hidden bg-gray-50 dark:bg-dm-dark-lightest" data-back-text="Zurück" aria-labelledby="offcanvas-trigger">
+	<div class="h-full overflow-x-hidden overflow-y-scroll offcanvas-content pb-7">
+		                <div id="block-exposedformsearchpage-1" class="block block-views block-views-exposed-filter-blocksearch-page-1">
+  
+    
+      <form role="search" action="/de/search" method="get" id="views-exposed-form-search-page-1" accept-charset="UTF-8">
+  <form class="views-exposed-form bef-exposed-form" data-bef-auto-submit="" data-bef-auto-submit-delay="500" data-bef-auto-submit-minimum-length="3" data-bef-exposed-block="true" data-bef-auto-submit-full-form="" data-drupal-selector="views-exposed-form-search-page-1" action="/de/search" method="get" id="views-exposed-form-search-page-1" accept-charset="UTF-8">
+  <div class="form--inline clearfix">
+  <div class="js-form-item form-item js-form-type-textfield form-type-textfield js-form-item-keys form-item-keys">
+      <label for="edit-keys">Ganze Seite durchsuchen</label>
+        <input placeholder="Ganze Seite durchsuchen" data-drupal-selector="edit-keys" type="text" id="edit-keys" name="keys" value="" size="30" maxlength="128" class="form-text" />
+
+        </div>
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><div class="input-container flex">
+    <button data-bef-auto-submit-click="" data-drupal-selector="edit-submit-search" type="submit" id="edit-submit-search" value="Seite durchsuchen" class="button js-form-submit form-submit">
+      
+      Seite durchsuchen
+    </button>
+    </div>
+</div>
+
+</div>
+
+</form>
+
+</form>
+
+  </div>
+
+
+    		                <nav role="navigation" aria-label="Hauptnavigation"  id="block-hauptnavigation-2" class="block block-menu navigation menu--main">
+        
+              <ul class="menu menu--main flex">
+                    <li class="menu__item">
+                  <a href="/de/informationshub-fuer-kundeninformation-und-fahrplandaten" data-drupal-link-system-path="node/5">Startseite</a>
+                      </li>
+                <li class="menu__item menu__item--expanded menu__item--active-trail">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Fahrplan aktuell &amp; Archiv
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item menu__item--active-trail">
+                  <a href="/de/fahrplan-aktuell/fahrplanfelder-abfragen" data-drupal-link-system-path="node/33697" class="is-active" aria-current="page">Fahrplanfelder abfragen</a>
+                      </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Fahrplan abfragen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell/fahrplan-abfragen/fahrplanabfrage-streckenfahrplan-und-abfahrtsplakate" data-drupal-link-system-path="node/33698">Fahrplanabfrage, Streckenfahrplan und individuelle Fahrplanfelder</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell-archiv/grafische-fahrplaene" data-drupal-link-system-path="node/30">Grafische Fahrpläne</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell-archiv/liniennetzplaene-netzgrafiken" title="Liniennetzpläne &amp; Netzgrafiken" data-drupal-link-system-path="node/74">Liniennetzpläne &amp; Netzgrafiken</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell/reisen-mit-eingeschraenkter-mobilitaet" data-drupal-link-system-path="node/10828">Reisen mit eingeschränkter Mobilität</a>
+                      </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Fahrplanwissen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell/fahrplanwissen/ombudsstelle-oeffentlicher-verkehr" title="Ombudsstelle öffentlicher Verkehr" data-drupal-link-system-path="node/75">Ombudsstelle öffentlicher Verkehr</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell-archiv/fahrplanwissen/fahrplanfelder-einfach-erklaert" data-drupal-link-system-path="node/27915">Fahrplanfelder einfach erklärt</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell-archiv/fahrplanwissen/fahrplanverfahren-und-fahrplanwechsel" data-drupal-link-system-path="node/72">Fahrplanverfahren und Fahrplanwechsel</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell/fahrplanwissen/fahrplanverordnung" data-drupal-link-system-path="node/16433">Fahrplanverordnung</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell/fahrplanwissen/demand-verkehr-rufbus" data-drupal-link-system-path="node/16439">On Demand Verkehr (Rufbus)</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-aktuell-archiv/fahrplanarchiv" data-drupal-link-system-path="node/31">Fahrplanarchiv</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Fahrplan-Entwurf
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/fahrplan-entwurf/fahrplanentwurf-abfragen" data-drupal-link-system-path="node/2001358">Fahrplanentwurf abfragen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-entwurf/rueckmeldung-zum-fahrplanentwurf-erfassen" data-drupal-link-system-path="node/27857">Rückmeldung Fahrplanentwurf</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-entwurf/angebotsveraenderungen-zum-fahrplanwechsel" data-drupal-link-system-path="node/36304">Angebotsveränderungen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-entwurf/baustellen-im-jahresfahrplan" data-drupal-link-system-path="node/16438">Baustellen im Jahresfahrplan</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/fahrplan-entwurf/fahrplananhoerung" data-drupal-link-system-path="node/2347586">Fahrplananhörung</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Datenmanagement
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Haltestellen und Betriebspunkte
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/haltestellen-und-betriebspunkte/strukturierung-haltestellen-und-dienststellen" data-drupal-link-system-path="node/2334870">Strukturierung Haltestellen und Betriebspunkte</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/haltestellen-und-betriebspunkte/haltestellen" data-drupal-link-system-path="node/27889">Haltestellen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/haltestellen-und-betriebspunkte/haltekanten" data-drupal-link-system-path="node/27891">Haltekanten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/haltestellen-und-betriebspunkte/betriebspunkte" data-drupal-link-system-path="node/27890">Betriebspunkte</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/account" data-drupal-link-system-path="node/27895">Account</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/anhoerung" data-drupal-link-system-path="node/927793">Anhörung</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/benutzerhandbuch" data-drupal-link-system-path="node/922014">Benutzerhandbuch</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Barrierefreier Zugang
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/barrierefreier-zugang/behindertengleichstellung-im-oeffentlichen-verkehr" data-drupal-link-system-path="node/367743">Übersicht</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/barrierefreier-zugang/erfassung" data-drupal-link-system-path="node/27887">Erfassung</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/barrierefreier-zugang/barrierefreiheit-der-fahrplanauskunft" data-drupal-link-system-path="node/569720">Barrierefreiheit in der Fahrplanauskunft</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/benutzerhandbuchbehig" data-drupal-link-system-path="node/942237">Benutzerhandbuch BehiG</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/barrierefreier-zugang/fehlerbehebung-behig-daten" data-drupal-link-system-path="node/405955">Fehlerbehebung BehiG Daten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/barrierefreier-zugang/anmelde-und-informationssystem-amo-und-ersatzloesung-shuttle" data-drupal-link-system-path="node/468726">Assistierte Mobilität (AMO) und Shuttle</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/geschaeftsorganisationen" data-drupal-link-system-path="node/27956">Geschäftsorganisationen</a>
+                      </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Linien- und Fahrplanfeldnummern
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/linien-und-fahrplanfeldnummern/linienmodell-3.0" data-drupal-link-system-path="node/27899">Linienmodell 3.0</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/benutzerhandbuchlinien" data-drupal-link-system-path="node/1109326">Benutzerhandbuch Linienverzeichnis</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/linien-und-fahrplanfeldnummern/fahrplanfeld-nummern" data-drupal-link-system-path="node/27955">Fahrplanfeldnummern</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/linien-und-fahrplanfeldnummern/bedienung-atlas" data-drupal-link-system-path="node/27952">atlas</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Produkte und Fachstellen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/produkte-und-fachstellen/stammdaten-atlas" data-drupal-link-system-path="node/33719">Stammdaten - atlas</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/produkte-und-fachstellen/fahrplansammlung-info-quovadis" data-drupal-link-system-path="node/33716">Fahrplansammlung - INFO+/QuoVadis</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/produkte-und-fachstellen/echtzeitdaten-cus" data-drupal-link-system-path="node/33717">Echtzeitdaten - CUS</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/produkte-und-fachstellen/normierter-echtzeitdatenaustausch-ndx" data-drupal-link-system-path="node/33718">Normierter Echtzeitdatenaustausch - NDx</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/ems-ski" data-drupal-link-system-path="node/6">Ereignismanagement - EMS SKI</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/produkte-und-fachstellen/open-data-plattform-mobilitaet-schweiz" data-drupal-link-system-path="node/33720">Open-Data-Plattform Mobilität Schweiz</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Datenqualität
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/datenqualitaet/richtlinien-und-hilfsdokumente" data-drupal-link-system-path="node/33711">Richtlinien und Hilfsdokumente</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/datenqualitaet/beratungsangebot-zur-verbesserung-der-datenqualitaet" data-drupal-link-system-path="node/27870">Beratungsangebot</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/datenqualitaet/eskalationsprozess" data-drupal-link-system-path="node/384121">Eskalationsprozess</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/datenqualitaet/anforderungskatalog-leitsysteme" data-drupal-link-system-path="node/1390075">Anforderungskatalog an Leitsysteme</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            SKI+
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/ski/mobilitaetsdaten-und-dienste-von-ski" data-drupal-link-system-path="node/33701">Mobilitätsdaten und Dienste von SKI+</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/ski/standards-der-ski" data-drupal-link-system-path="node/36305">Standards der SKI+</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/ski/archivierte-standards-ski" data-drupal-link-system-path="node/33757">Archivierte Standards SKI+</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Swiss Identification for Public Transport (SID4PT)
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/initiative-swiss-identification-public-transport-sid4pt" data-drupal-link-system-path="node/100219">Initiative «Swiss Identification for Public Transport» (SID4PT)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/swiss-journey-identification-sjyid" data-drupal-link-system-path="node/263792">Swiss Journey Identification (SJYID)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/swiss-location-identification-sloid" data-drupal-link-system-path="node/414143">Swiss Location Identification (SLOID)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/swiss-line-identification-slnid" data-drupal-link-system-path="node/460538">Swiss Line Identification (SLNID)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/swiss-business-organisation-identification-sboid" data-drupal-link-system-path="node/1224999">Swiss Business Organisation Identification (SBOID)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/swiss-situation-identification-sstid" title="Swiss Situation Identification (SSTID)" data-drupal-link-system-path="node/2347540">Swiss Situation Identification (SSTID)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/sid4pt-branchenmeetings" data-drupal-link-system-path="node/930682">Branchenmeetings</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/sid4pt-faq" data-drupal-link-system-path="node/2242226">FAQ</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/datenmanagement/swiss-identification-public-transport-sid4pt/sid4pt-migrationsstatus" data-drupal-link-system-path="node/2245315">Migrationsstatus</a>
+                      </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Branchenstandard
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/branchenstandard/nationaler-branchenstandard-kundeninformation" data-drupal-link-system-path="node/33752">Übersicht</a>
+                      </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Branchenstandard Kundeninformation (BS-KI)
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/branchenstandard/branchenstandard-kundeninformation-bs-ki/branchenstandard-kundeninformation-bs-ki" data-drupal-link-system-path="node/2347398">Übersicht</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/branchenstandard-kundeninformation-bs-ki/download-branchenstandard" data-drupal-link-system-path="node/2347395">Download Branchenstandard</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/branchenstandard-kundeninformation-bs-ki/online-tool" data-drupal-link-system-path="node/2347225">Online-Tool</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Fachliche Ausführungsbestimmungen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/branchenstandard/fachliche-ausfuehrungsbestimmungen/download-fachliche-ausfuehrungsbestimmungen" data-drupal-link-system-path="node/2347541">Download fachliche Ausführungsbestimmungen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/fachliche-ausfuehrungsbestimmungen/download-uebergangsdokument" data-drupal-link-system-path="node/2347542">Download Übergangsdokument</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Technische Ausführungsbestimmungen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-ausfuehrungsbestimmungen/technische-ausfuehrungsbestimmungen" data-drupal-link-system-path="node/965342">Übersicht</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-standards/dateneinlieferungspflicht" data-drupal-link-system-path="node/2307077">Dateneinlieferungspflicht</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-ausfuehrungsbestimmungen/ersatzverkehr" data-drupal-link-system-path="node/685183">Ersatzverkehr</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-standards/strukturelle-standards" data-drupal-link-system-path="node/965343">Strukturelle Standards</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-ausfuehrungsbestimmungen/fahrplandaten" data-drupal-link-system-path="node/965344">Fahrplandaten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-ausfuehrungsbestimmungen/echtzeitdaten" data-drupal-link-system-path="node/965345">Echtzeitdaten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/technische-standards/ereignisdaten" data-drupal-link-system-path="node/965346">Ereignisdaten</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item">
+                  <a href="/de/branchenstandard/glossar" data-drupal-link-system-path="node/1285651">Glossar</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Organisation
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/organisation/aktuelles" data-drupal-link-system-path="node/39">Aktuelles</a>
+                      </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Nationale Kommission Kundeninformation (KKI)
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/organisation/nationale-kommission-kundeninformation-kki/aufgaben-und-verantwortungen" data-drupal-link-system-path="node/27933">Aufgaben und Verantwortungen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/nationale-kommission-kundeninformation-kki/medienmitteilungen" data-drupal-link-system-path="node/27944">Medienmitteilungen</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/nationale-kommission-kundeninformation-kki/newsletter-kundeninformation" data-drupal-link-system-path="node/100221">Newsletter Kundeninformation</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/nationale-kommission-kundeninformation-kki/protokolle-und-traktandenlisten-kki" data-drupal-link-system-path="node/171183">Protokolle und Traktandenlisten KKI</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Systemaufgaben Kundeninformation (SKI)
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/organisation/systemaufgaben-kundeninformation-ski/auftrag-ski" data-drupal-link-system-path="node/27958">Auftrag</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/systemaufgaben-kundeninformation-ski/geschaeftsstelle-ski" data-drupal-link-system-path="node/27942">Geschäftsstelle SKI</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/systemaufgaben-kundeninformation-ski/ski-roadmap" data-drupal-link-system-path="node/42">SKI-Roadmap</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/systemaufgaben-kundeninformation-ski/informationsveranstaltungen-ski" data-drupal-link-system-path="node/584131">Informationsveranstaltungen SKI</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            SKI+
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/organisation/ski/unterlagen-und-aufzeichnungen" data-drupal-link-system-path="node/763167">Unterlagen und Aufzeichnungen SKI+</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/ski/ueber-ski" data-drupal-link-system-path="node/763168">Über SKI+</a>
+                      </li>
+        </ul>
+  
+              </li>
+                <li class="menu__item menu__item--expanded">
+                  <button type="button" class="menu__link" aria-expanded="false" aria-haspopup="true">
+            Arbeitsgruppen
+          </button>
+                                        <ul class="menu flex">
+                    <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/arbeitsgruppenuebersicht" data-drupal-link-system-path="node/33695">Übersicht</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/arbeitsgruppe-nationaler-branchenstandard" data-drupal-link-system-path="node/252874">Nationaler Branchenstandard</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/arbeitsgruppe-kundeninformation-barrierefreiheit-ki-bfr" data-drupal-link-system-path="node/1810009">Kundeninformation Barrierefreiheit (KI Bfr)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/kundeninformation-architektur-und-datenmanagement-ki-adm" data-drupal-link-system-path="node/252873">Architektur und Datenmanagement (KI ADM)</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/kids-solldaten" data-drupal-link-system-path="node/252872">KIDS SollDaten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/kids-istdaten" data-drupal-link-system-path="node/228308">KIDS IstDaten</a>
+                      </li>
+                <li class="menu__item">
+                  <a href="/de/organisation/arbeitsgruppen/kids-ereignisdaten" data-drupal-link-system-path="node/332261">KIDS EreignisDaten</a>
+                      </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+
+
+  </nav>
+<nav role="navigation" aria-label="Fußzeile"  id="block-fusszeile-2" class="block block-menu navigation menu--footer">
+        
+              <ul class="menu menu--footer">
+                    <li class="menu__item">
+        <a href="/de/impressum" data-drupal-link-system-path="node/16440">Impressum</a>
+              </li>
+                <li class="menu__item">
+        <a href="/de/datenschutzerklaerung" data-drupal-link-system-path="node/27973">Datenschutz</a>
+              </li>
+                <li class="menu__item">
+        <a href="/de/kontakt" data-drupal-link-system-path="node/27888">Kontakt</a>
+              </li>
+                <li class="menu__item">
+        <a href="https://opentransportdata.swiss/">Opentransportdata.swiss</a>
+              </li>
+              <li class="menu__item"><button type="button" class="eu-cookie-withdraw-tab ">Cookie-Einstellungen</button></li>
+    </ul>
+  
+
+
+  </nav>
+<div class="language-switcher-language-url block block-language block-language-blocklanguage-interface" id="block-languageswitcher-2" role="navigation">
+  
+    
+      <ul class="links"><li data-drupal-language="de" data-drupal-link-system-path="node/33697" class="de is-active"><a href="https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen" class="language-link is-active" hreflang="de" data-drupal-link-system-path="node/33697" aria-current="page">De<span class="sr-only">Deutsch (aktiv)</span></a></li><li data-drupal-language="fr" data-drupal-link-system-path="node/33697" class="fr"><a href="https://www.tp-info.ch/fr/horaire-actuel/rechercher-un-tableau-horaire" class="language-link" hreflang="fr" data-drupal-link-system-path="node/33697">Fr<span class="sr-only">French</span></a></li><li data-drupal-language="it" data-drupal-link-system-path="node/33697" class="it"><a href="https://www.tp-info.ch/it/orario-attuale-archivio/consultare-i-quadri-dorario" class="language-link" hreflang="it" data-drupal-link-system-path="node/33697">It<span class="sr-only">Italian</span></a></li></ul>
+  </div>
+
+
+    	</div>
+</aside>
+
+
+<main role='main' id="content" class="pt-7 mb-28 xl:mb-36">
+	<div class="container">
+		<div class="flex flex-wrap">
+			<div class="w-full lg:w-3/4">
+				                <div id="block-breadcrumbs" class="block block-system block-system-breadcrumb-block">
+  
+    
+      
+	<nav class="mb-8 breadcrumb md:mb-12 xl:mb-16" role="navigation" aria-label="Pfadnavigation">
+		<ol class="flex flex-wrap">
+							<li class="!flex items-center item-1 items-3">
+					                        <a href="/de" aria-label="Startseite" class="flex py-1 mr-3 text-sm font-bold text-blue-400 no-underline dark:text-dm-blue-50">
+							<span>Startseite</span>
+						</a>
+						<span aria-hidden="true">
+							  <svg class="icon text-current w-4 h-4 mr-3" aria-hidden="true" focusable="false" >
+    <use href="/themes/custom/tailwinded/dist/icons.svg#keyboard_arrow_right"></use>
+  </svg>
+
+						</span>
+									</li>
+							<li class="!flex items-center item-2 items-3">
+					                        <a href="/de/fahrplan-aktuell-archiv" aria-label="Fahrplan Aktuell &amp; Archiv" class="flex py-1 mr-3 text-sm font-bold text-blue-400 no-underline dark:text-dm-blue-50">
+							<span>Fahrplan Aktuell &amp; Archiv</span>
+						</a>
+						<span aria-hidden="true">
+							  <svg class="icon text-current w-4 h-4 mr-3" aria-hidden="true" focusable="false" >
+    <use href="/themes/custom/tailwinded/dist/icons.svg#keyboard_arrow_right"></use>
+  </svg>
+
+						</span>
+									</li>
+							<li class="!flex items-center item-3 items-3">
+											<span class="py-1 text-sm font-normal"  aria-current="location" >Fahrplanfelder Abfragen</span>
+									</li>
+					</ol>
+	</nav>
+
+  </div>
+
+
+    				                
+
+    				    			</div>
+			<div class="w-full">
+				                <div data-drupal-messages-fallback class="hidden"></div><div id="block-mainpagecontent" class="block block-system block-system-main-block">
+  
+    
+      
+
+
+<article class="node node--type-page node--view-mode-full">
+  <div class="flex flex-wrap justify-between">
+        <div class="w-full content-container xl:pr-0">
+                
+
+<div class="field field--name-field-shared-paragraphs flex flex-col flex-wrap justify-start items-start field__items">
+      
+
+
+  <div id="pg-1924"></div>
+  <div class="paragraphs-items paragraphs-items--pg-block paragraphs-items-default paragraphs-paragraphs-items--pg-block-default pb-12 xl:pb-24 mb-11 xl:mb-14 w-full">
+              
+              
+            <div class="field field--name-field-pg-block-ref-block field__item"><div id="block-skiwwidgetregularblock--2" class="block block-skiw-fapla-widget-blocks block-skiw-fapla-widget-regular-block">
+  
+    
+      
+<div  class="clear-both fapla-widget-regular">
+	<skiw-root style="outline: none !important;"></skiw-root>
+</div>
+
+  </div>
+</div>
+      
+                </div>
+
+  </div>
+
+    </div>
+        </div>
+</article>
+
+  </div>
+
+
+    			</div>
+		</div>
+	</div>
+</main>
+
+
+<footer id="footer" class="py-6 text-white bg-blue-500 footer dark:bg-dm-blue-400 lg:py-8">
+	<h1 class="sr-only">Fusszeile</h1>
+	<div class="container">
+		<div class="flex flex-wrap justify-between footer__top xl:justify-start">
+			                
+
+    		</div>
+
+		<div class="flex justify-center mb-6 footer__middle lg:mb-4">
+			<a href="#content" class="flex items-center justify-center text-2xl no-underline rounded-full back-to-top bg-gray-transparent w-14 h-14" tabindex="-1" aria-label="Nach oben">
+				  <svg class="icon text-current text-white w-6 h-6" aria-hidden="true" focusable="false" >
+    <use href="/themes/custom/tailwinded/dist/icons.svg#keyboard_arrow_up"></use>
+  </svg>
+
+				<span class="sr-only">Nach oben</span>
+			</a>
+		</div>
+
+		<div class="flex flex-col-reverse flex-wrap items-baseline justify-between footer__bottom lg:flex-row">
+			<span class="text-sm xl:text-base">
+				&copy;
+				Systemaufgaben Kundeninformation
+				2026
+			</span>
+			                <nav role="navigation" aria-label="Fußzeile"  id="block-fusszeile" class="block block-menu navigation menu--footer">
+        
+              <ul class="menu menu--footer">
+                    <li class="menu__item">
+        <a href="/de/impressum" data-drupal-link-system-path="node/16440">Impressum</a>
+              </li>
+                <li class="menu__item">
+        <a href="/de/datenschutzerklaerung" data-drupal-link-system-path="node/27973">Datenschutz</a>
+              </li>
+                <li class="menu__item">
+        <a href="/de/kontakt" data-drupal-link-system-path="node/27888">Kontakt</a>
+              </li>
+                <li class="menu__item">
+        <a href="https://opentransportdata.swiss/">Opentransportdata.swiss</a>
+              </li>
+              <li class="menu__item"><button type="button" class="eu-cookie-withdraw-tab ">Cookie-Einstellungen</button></li>
+    </ul>
+  
+
+
+  </nav>
+
+
+    		</div>
+	</div>
+</footer>
+<div class="hidden title-text-placeholder" data-title-text="Die Übermittlung des Formulars ist fehlgeschlagen."></div>
+
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"de\/","currentPath":"node\/33697","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"de"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"eu_cookie_compliance":{"cookie_policy_version":"1.0.0","popup_enabled":true,"popup_agreed_enabled":false,"popup_hide_agreed":false,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab hidden\u0022\u003EDatenschutzeinstellungen\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--categories\u0022 role=\u0022alertdialog\u0022 aria-modal=\u0022true\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EIhre Privatsph\u00e4re\u003C\/h2\u003E\u003Cp\u003ESie k\u00f6nnen Ihre Einwilligung individuell anpassen. Weitere Informationen erhalten Sie in unserer Datenschutzerkl\u00e4rung:\u003C\/p\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EWeitere Informationen\u003C\/button\u003E\n          \u003C\/div\u003E\n\n          \u003Cdiv id=\u0022eu-cookie-compliance-categories\u0022 class=\u0022eu-cookie-compliance-categories\u0022\u003E\n                  \u003Cdiv class=\u0022eu-cookie-compliance-category mb-4\u0022\u003E\n            \u003Cdiv\u003E\n              \u003Cinput type=\u0022checkbox\u0022 name=\u0022cookie-categories\u0022 class=\u0022eu-cookie-compliance-category-checkbox\u0022 id=\u0022cookie-category-notwendige_cookies\u0022\n                     value=\u0022notwendige_cookies\u0022\n                      checked                       disabled  \u003E\n              \u003Clabel for=\u0022cookie-category-notwendige_cookies\u0022 class=\u0022font-bold !text-blue ml-1\u0022\u003ENotwendige Cookies\u003C\/label\u003E\n            \u003C\/div\u003E\n                          \u003Cdiv class=\u0022relative\u0022\u003E\n                \u003Cdiv class=\u0022eu-cookie-compliance-category-description ml-6 text-sm\u0022\u003EDiese Cookies sind zur Funktion der Website erforderlich und k\u00f6nnen in Ihren Systemen nicht deaktiviert werden.\u003C\/div\u003E\n              \u003C\/div\u003E\n                      \u003C\/div\u003E\n                  \u003Cdiv class=\u0022eu-cookie-compliance-category mb-4\u0022\u003E\n            \u003Cdiv\u003E\n              \u003Cinput type=\u0022checkbox\u0022 name=\u0022cookie-categories\u0022 class=\u0022eu-cookie-compliance-category-checkbox\u0022 id=\u0022cookie-category-statistik\u0022\n                     value=\u0022statistik\u0022\n                                           \u003E\n              \u003Clabel for=\u0022cookie-category-statistik\u0022 class=\u0022font-bold !text-blue ml-1\u0022\u003EStatistik\u003C\/label\u003E\n            \u003C\/div\u003E\n                          \u003Cdiv class=\u0022relative\u0022\u003E\n                \u003Cdiv class=\u0022eu-cookie-compliance-category-description ml-6 text-sm\u0022\u003EAnalytics: Diese Technologie erm\u00f6glicht es uns, die Nutzung der Webseite zu analysieren, um die Leistung zu messen und zu verbessern.\u003C\/div\u003E\n              \u003C\/div\u003E\n                      \u003C\/div\u003E\n                \u003Cdiv class=\u0022flex flex-wrap gap-2 gap-y-4 my-4\u0022\u003E\n                      \u003Cdiv class=\u0022eu-cookie-compliance-categories-buttons w-full md:w-auto max-w-none\u0022\u003E\n              \u003Cbutton type=\u0022button\u0022\n                      class=\u0022eu-cookie-compliance-save-preferences-button \u0022\u003EAuswahl speichern\u003C\/button\u003E\n            \u003C\/div\u003E\n                    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons eu-cookie-compliance-has-categories w-full md:w-auto\u0022\u003E\n                        \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-default-button\u0022\u003EAlle akzeptieren\u003C\/button\u003E\n                          \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button visually-hidden\u0022\u003EZustimmung zur\u00fcckziehen\u003C\/button\u003E\n                      \u003C\/div\u003E\n        \u003C\/div\u003E\n      \u003C\/div\u003E\n      \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab hidden\u0022\u003EDatenschutzeinstellungen\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--categories\u0022 role=\u0022alertdialog\u0022 aria-modal=\u0022true\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EWeitere Informationen\u003C\/button\u003E\n          \u003C\/div\u003E\n\n          \u003Cdiv id=\u0022eu-cookie-compliance-categories\u0022 class=\u0022eu-cookie-compliance-categories\u0022\u003E\n                  \u003Cdiv class=\u0022eu-cookie-compliance-category mb-4\u0022\u003E\n            \u003Cdiv\u003E\n              \u003Cinput type=\u0022checkbox\u0022 name=\u0022cookie-categories\u0022 class=\u0022eu-cookie-compliance-category-checkbox\u0022 id=\u0022cookie-category-notwendige_cookies\u0022\n                     value=\u0022notwendige_cookies\u0022\n                      checked                       disabled  \u003E\n              \u003Clabel for=\u0022cookie-category-notwendige_cookies\u0022 class=\u0022font-bold !text-blue ml-1\u0022\u003ENotwendige Cookies\u003C\/label\u003E\n            \u003C\/div\u003E\n                          \u003Cdiv class=\u0022relative\u0022\u003E\n                \u003Cdiv class=\u0022eu-cookie-compliance-category-description ml-6 text-sm\u0022\u003EDiese Cookies sind zur Funktion der Website erforderlich und k\u00f6nnen in Ihren Systemen nicht deaktiviert werden.\u003C\/div\u003E\n              \u003C\/div\u003E\n                      \u003C\/div\u003E\n                  \u003Cdiv class=\u0022eu-cookie-compliance-category mb-4\u0022\u003E\n            \u003Cdiv\u003E\n              \u003Cinput type=\u0022checkbox\u0022 name=\u0022cookie-categories\u0022 class=\u0022eu-cookie-compliance-category-checkbox\u0022 id=\u0022cookie-category-statistik\u0022\n                     value=\u0022statistik\u0022\n                                           \u003E\n              \u003Clabel for=\u0022cookie-category-statistik\u0022 class=\u0022font-bold !text-blue ml-1\u0022\u003EStatistik\u003C\/label\u003E\n            \u003C\/div\u003E\n                          \u003Cdiv class=\u0022relative\u0022\u003E\n                \u003Cdiv class=\u0022eu-cookie-compliance-category-description ml-6 text-sm\u0022\u003EAnalytics: Diese Technologie erm\u00f6glicht es uns, die Nutzung der Webseite zu analysieren, um die Leistung zu messen und zu verbessern.\u003C\/div\u003E\n              \u003C\/div\u003E\n                      \u003C\/div\u003E\n                \u003Cdiv class=\u0022flex flex-wrap gap-2 gap-y-4 my-4\u0022\u003E\n                      \u003Cdiv class=\u0022eu-cookie-compliance-categories-buttons w-full md:w-auto max-w-none\u0022\u003E\n              \u003Cbutton type=\u0022button\u0022\n                      class=\u0022eu-cookie-compliance-save-preferences-button \u0022\u003EAuswahl speichern\u003C\/button\u003E\n            \u003C\/div\u003E\n                    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons eu-cookie-compliance-has-categories w-full md:w-auto\u0022\u003E\n                        \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-default-button\u0022\u003EAlle akzeptieren\u003C\/button\u003E\n                          \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button visually-hidden\u0022\u003EZustimmung zur\u00fcckziehen\u003C\/button\u003E\n                      \u003C\/div\u003E\n        \u003C\/div\u003E\n      \u003C\/div\u003E\n      \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":768,"popup_html_agreed":false,"popup_use_bare_css":false,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"\/de\/datenschutzerklaerung","popup_link_new_window":false,"popup_position":false,"fixed_top_position":true,"popup_language":"de","store_consent":false,"better_support_for_screen_readers":true,"cookie_name":"","reload_page":false,"domain":"","domain_all_sites":false,"popup_eu_only":false,"popup_eu_only_js":false,"cookie_lifetime":100,"cookie_session":0,"set_cookie_session_zero_on_disagree":0,"disagree_do_not_show_popup":false,"method":"categories","automatic_cookies_removal":true,"allowed_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EDatenschutzeinstellungen\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWir verwenden Cookies auf dieser Website, um das Nutzungserlebnis zu verbessern\u003C\/h2\u003E\u003Cp\u003ESie haben uns Ihre Zustimmung gegeben, Cookies zu setzen.\u003C\/p\u003E\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button \u0022\u003EZustimmung zur\u00fcckziehen\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","withdraw_enabled":true,"reload_options":0,"reload_routes_list":"","withdraw_button_on_info_popup":true,"cookie_categories":["notwendige_cookies","statistik"],"cookie_categories_details":{"notwendige_cookies":{"uuid":"5e4fc22f-9483-4f0c-a574-193b662816ad","langcode":"de","status":true,"dependencies":[],"id":"notwendige_cookies","label":"Notwendige Cookies","description":"Diese Cookies sind zur Funktion der Website erforderlich und k\u00f6nnen in Ihren Systemen nicht deaktiviert werden.","checkbox_default_state":"required","weight":-9},"statistik":{"uuid":"90d998fe-6084-4006-a2ac-dd2c407355f2","langcode":"de","status":true,"dependencies":[],"id":"statistik","label":"Statistik","description":"Analytics: Diese Technologie erm\u00f6glicht es uns, die Nutzung der Webseite zu analysieren, um die Leistung zu messen und zu verbessern.","checkbox_default_state":"unchecked","weight":-8}},"enable_save_preferences_button":true,"cookie_value_disagreed":"0","cookie_value_agreed_show_thank_you":"1","cookie_value_agreed":"2","containing_element":"body","settings_tab_enabled":true,"olivero_primary_button_classes":"","olivero_secondary_button_classes":"","close_button_action":"reject_all_cookies","open_by_default":true,"modules_allow_popup":true,"hide_the_banner":false,"geoip_match":true,"unverified_scripts":[]},"sitewideAlert":{"refreshInterval":15000,"automaticRefresh":false,"showCount":false,"serverSideRender":false},"better_exposed_filters":{"autosubmit_exclude_textfield":true},"ajaxTrustedUrl":{"\/de\/search":true},"user":{"uid":0,"permissionsHash":"39cfc5c2fe255f93b2a1c9403e611abd7cbc241d7d70a1e3659dcec4b3407a8e"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"></script>
+<script src="/sites/default/files/js/js_p2agyrmyiu1jcE0LB1lUjd6P0u6Mml8rnDhPtYy8Dzw.js?scope=footer&amp;delta=1&amp;language=de&amp;theme=tailwinded&amp;include=eJx1zmEKwjAMBeALTXoKz1HS9XVG22akqdvxHYJQZf4K-RKSF2AG9dhXaYg-cT7a5qib-NZDYZvC-cqCCqX8b6xoME932id0P4s8GEcpa2aqM9wZTo0NG0d4ylBzXI_3Rpw3rhHRva8NfRItV1XREZcs4Yg1yA0UVaSMVohrQe1fJoEzflVSmqk-qY34CXp5B30BstiA0Q"></script>
+<script src="/themes/custom/tailwinded/dist/tailwinded.ajax.js?tqftsi" defer></script>
+<script src="/themes/custom/tailwinded/dist/tailwinded.formError.js?tqftsi" defer></script>
+<script src="/themes/custom/tailwinded/dist/script.js?tqftsi" defer></script>
+<script src="/themes/custom/tailwinded/dist/tailwinded.headroom.js?tqftsi" defer></script>
+<script src="/themes/custom/tailwinded/dist/tailwinded.mainmenu.js?tqftsi" defer></script>
+<script src="/themes/custom/tailwinded/dist/tailwinded.mobilemenu.js?tqftsi" defer></script>
+<script src="/themes/custom/tailwinded/dist/tailwinded.offcanvas.js?tqftsi" defer></script>
+
+
+        <script defer>
+      const storageKey = 'theme-preference'
+      let lightTranslation = document.querySelector('.theme-toggle').getAttribute('data-light');
+      let darkTranslation = document.querySelector('.theme-toggle').getAttribute('data-dark');
+
+      const onClick = () => { // flip current value
+        theme.value = theme.value === 'light' ? 'dark' : 'light'
+        setPreference()
+      }
+
+      const getColorPreference = () => {
+        if (localStorage.getItem(storageKey)) 
+        return localStorage.getItem(storageKey)
+        else 
+        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+      }
+
+      const setPreference = () => {
+        localStorage.setItem(storageKey, theme.value)
+        reflectPreference()
+      }
+
+
+      const reflectPreference = () => {
+        document.firstElementChild.setAttribute('data-theme', theme.value)
+
+        document.documentElement.classList.toggle('light', theme.value === 'light')
+        document.documentElement.classList.toggle('dark', theme.value === 'dark')
+
+        // Use conditional statement to set aria-label based on theme.value
+        const themeToggle = document.querySelector('#theme-toggle');
+        if (theme.value === 'light') {
+        themeToggle.setAttribute('aria-label', lightTranslation);
+        } else {
+        themeToggle.setAttribute('aria-label', darkTranslation);
+        }
+
+        const shadow = document.querySelector('skiw-root')?.shadowRoot?.querySelector('*[part="shadow-root"]');
+
+        if (!shadow) return;
+        shadow.setAttribute('data-theme', theme.value);
+        shadow.classList.toggle('light', theme.value === 'light');
+        shadow.classList.toggle('dark', theme.value === 'dark');
+      }
+
+      const theme = {
+        value: getColorPreference()
+      }
+
+      // set early so no page flashes / CSS is made aware
+      reflectPreference()
+
+      window.onload = () => { // set on load so screen readers can see latest value on the button
+        reflectPreference()
+
+        // now this script can find and listen for clicks on the control
+        document.querySelector('#theme-toggle').addEventListener('click', onClick)
+      }
+
+      // sync with system changes
+      window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', ({matches: isDark}) => {
+        theme.value = isDark ? 'dark' : 'light'
+        setPreference()
+      });
+    </script>
+  </body>
+</html>
