@@ -38,6 +38,7 @@ jobs:
           import json, sys
           only = {x.strip().lower() for x in sys.argv[1].split(",") if x.strip()}
           known = {r["id"].lower() for r in json.load(open("config/regionen.json"))["regionen"]}
+          known |= {"teile", "bahn"} | {r["id"] for r in json.load(open("config/teilregionen.json"))["regionen"]}
           bad = sorted(only - known)
           if bad:
               sys.exit(f"Unbekannte Region(en): {', '.join(bad)}. Vorhanden: {', '.join(sorted(known))}")
