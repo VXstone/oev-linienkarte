@@ -12,7 +12,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "R 16: Chur => Arosa",
-   "osm_haltestellen": 5,
+   "osm_haltestellen": 4,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 19,
    "fahrplan_von": "Peist",
@@ -32,7 +32,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "RE4/RE24: Scuol-Tarasp => Klosters Platz => Landquart",
-   "osm_haltestellen": 10,
+   "osm_haltestellen": 8,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 14,
    "fahrplan_von": "Scuol-Tarasp",
@@ -50,14 +50,11 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-1417601218",
-    "-957467775"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 37,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "teilweise"
   },
   {
    "relation": 89799,
@@ -65,7 +62,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "IR38: Chur => St. Moritz",
-   "osm_haltestellen": 10,
+   "osm_haltestellen": 7,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 7,
    "fahrplan_von": "Filisur",
@@ -83,14 +80,11 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-1252554183",
-    "-472166331"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 54,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "teilweise"
   },
   {
    "relation": 89802,
@@ -98,7 +92,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "RE24/RE2: Landquart => Klosters Platz => Davos Platz",
-   "osm_haltestellen": 10,
+   "osm_haltestellen": 8,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 5,
    "fahrplan_von": "Küblis",
@@ -116,10 +110,7 @@
    ],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-1417601217",
-    "-758933265"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 46,
    "variante_tage": null,
    "prioritaet": "normal",
@@ -131,7 +122,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "RE13/RE1/R1: Landquart => Klosters Platz => Filisur",
-   "osm_haltestellen": 12,
+   "osm_haltestellen": 10,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 14,
    "fahrplan_von": "Davos Platz",
@@ -140,8 +131,6 @@
    "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [
-    "-384897461",
-    "-758933265",
     "Saas"
    ],
    "kurse_linie": 59,
@@ -155,7 +144,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "R15: Scuol-Tarasp => Pontresina",
-   "osm_haltestellen": 23,
+   "osm_haltestellen": 17,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 14,
    "fahrplan_von": "Scuol-Tarasp",
@@ -163,18 +152,11 @@
    "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-1212207787",
-    "-1417556797",
-    "-207987415",
-    "-473091897",
-    "-558316756",
-    "-957921623"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 46,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 407724,
@@ -202,7 +184,7 @@
    "mode": "bus",
    "betreiber": "PostAuto AG",
    "name": "Bus 631: St. Moritz → Lugano",
-   "osm_haltestellen": 8,
+   "osm_haltestellen": 7,
    "fahrplan_betreiber": "PostAuto AG",
    "fahrplan_kurse": 3,
    "fahrplan_von": "St. Moritz, Bahnhof",
@@ -314,7 +296,7 @@
    "mode": "bus",
    "betreiber": "PostAuto AG",
    "name": "Bus 811: Zernez → Mals/Malles",
-   "osm_haltestellen": 55,
+   "osm_haltestellen": 54,
    "fahrplan_betreiber": "PostAuto AG",
    "fahrplan_kurse": 39,
    "fahrplan_von": "Zernez, staziun",
@@ -350,9 +332,7 @@
    ],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-24580190"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 141,
    "variante_tage": null,
    "prioritaet": "normal",
@@ -680,50 +660,13 @@
    "fahrplan_von": "St. Moritz, Bahnhof",
    "fahrplan_nach": "Sils/Segl Maria, Posta",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Silvaplana, Camping",
-     "nach": "Surlej, Punt",
-     "lat": 46.45655633,
-     "lon": 9.79240915,
-     "anteil_kurse": 0.49,
-     "kurse": 57,
-     "tage": null
-    },
-    {
-     "name": "Sils/Segl Maria, Seglias",
-     "nach": "Silvaplana, Camping",
-     "lat": 46.4347188,
-     "lon": 9.76602563,
-     "anteil_kurse": 0.49,
-     "kurse": 57,
-     "tage": null
-    },
-    {
-     "name": "Sils/Segl Maria,Furtschellasb.",
-     "nach": "Sils/Segl Maria, Seglias",
-     "lat": 46.43249618,
-     "lon": 9.77261028,
-     "anteil_kurse": 0.49,
-     "kurse": 57,
-     "tage": null
-    },
-    {
-     "name": "Sils/Segl Maria, Posta",
-     "nach": "Sils/Segl Maria,Furtschellasb.",
-     "lat": 46.43024252,
-     "lon": 9.76504646,
-     "anteil_kurse": 0.49,
-     "kurse": 57,
-     "tage": null
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 185,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 6034434,
@@ -911,7 +854,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "RE9: St. Moritz => Tirano",
-   "osm_haltestellen": 13,
+   "osm_haltestellen": 12,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 5,
    "fahrplan_von": "St. Moritz",
@@ -919,13 +862,11 @@
    "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-917439837"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 12,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 8370995,
@@ -1334,24 +1275,14 @@
    "fahrplan_kurse": 27,
    "fahrplan_von": "Fideris, Rüfi",
    "fahrplan_nach": "Küblis, Bahnhof",
-   "fehlt_in_osm": [
-    {
-     "name": "Küblis, Bahnhof",
-     "nach": "Fideris, Arieschbach",
-     "lat": 46.91408613,
-     "lon": 9.77132569,
-     "anteil_kurse": 0.66,
-     "kurse": 27,
-     "tage": null
-    }
-   ],
+   "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 83,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 12220351,
@@ -1465,44 +1396,7 @@
      "tage": null
     }
    ],
-   "teilweise": [
-    {
-     "name": "Conters im Prättigau, Brunnen",
-     "nach": "Küblis, Dorfplatz",
-     "lat": 46.90778374,
-     "lon": 9.79066642,
-     "anteil_kurse": 0.06,
-     "kurse": 2,
-     "tage": "nur Mi"
-    },
-    {
-     "name": "Conters im Prättigau,Cafilonga",
-     "nach": "Conters im Prättigau, Brunnen",
-     "lat": 46.905648,
-     "lon": 9.7949424,
-     "anteil_kurse": 0.06,
-     "kurse": 2,
-     "tage": "nur Mi"
-    },
-    {
-     "name": "Conters im Prättigau, Malutt",
-     "nach": "Conters im Prättigau,Cafilonga",
-     "lat": 46.90376381,
-     "lon": 9.79811345,
-     "anteil_kurse": 0.06,
-     "kurse": 2,
-     "tage": "nur Mi"
-    },
-    {
-     "name": "Conters im Prättigau, Dorf",
-     "nach": "Conters im Prättigau, Malutt",
-     "lat": 46.90183046,
-     "lon": 9.79846379,
-     "anteil_kurse": 0.06,
-     "kurse": 2,
-     "tage": "nur Mi"
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 59,
@@ -1622,26 +1516,7 @@
      "tage": null
     }
    ],
-   "teilweise": [
-    {
-     "name": "Küblis, Abzw. innerer Stutz",
-     "nach": "Küblis, Dorfplatz",
-     "lat": 46.91440522,
-     "lon": 9.7881691,
-     "anteil_kurse": 0.06,
-     "kurse": 2,
-     "tage": "nur Mi"
-    },
-    {
-     "name": "Küblis, Tälfsch",
-     "nach": "Küblis, Abzw. innerer Stutz",
-     "lat": 46.91877409,
-     "lon": 9.77865594,
-     "anteil_kurse": 0.06,
-     "kurse": 2,
-     "tage": "nur Mi"
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 59,
@@ -2140,151 +2015,14 @@
    "fahrplan_kurse": 24,
    "fahrplan_von": "Davos Glaris, Ortolfi",
    "fahrplan_nach": "Davos Laret, Landhaus",
-   "fehlt_in_osm": [
-    {
-     "name": "Davos Glaris, Ortolfi",
-     "nach": null,
-     "lat": 46.74062649,
-     "lon": 9.77779356,
-     "anteil_kurse": 0.7,
-     "kurse": 47,
-     "tage": null
-    },
-    {
-     "name": "Davos Glaris, Bahnhof",
-     "nach": "Davos Glaris, Ortolfi",
-     "lat": 46.74594516,
-     "lon": 9.78029986,
-     "anteil_kurse": 0.7,
-     "kurse": 47,
-     "tage": null
-    },
-    {
-     "name": "Davos Glaris, Mühle",
-     "nach": "Davos Glaris, Bahnhof",
-     "lat": 46.7507586,
-     "lon": 9.78364159,
-     "anteil_kurse": 0.7,
-     "kurse": 47,
-     "tage": null
-    },
-    {
-     "name": "Davos Glaris, ARA",
-     "nach": "Davos Glaris, Mühle",
-     "lat": 46.75810719,
-     "lon": 9.78952556,
-     "anteil_kurse": 0.7,
-     "kurse": 47,
-     "tage": null
-    },
-    {
-     "name": "Davos Frauenkirch, Landhaus",
-     "nach": "Davos Glaris, ARA",
-     "lat": 46.76702385,
-     "lon": 9.79916448,
-     "anteil_kurse": 0.7,
-     "kurse": 47,
-     "tage": null
-    },
-    {
-     "name": "Davos Frauenkirch, Gadenstatt",
-     "nach": "Davos Frauenkirch, Landhaus",
-     "lat": 46.77029108,
-     "lon": 9.8003772,
-     "anteil_kurse": 0.7,
-     "kurse": 47,
-     "tage": null
-    },
-    {
-     "name": "Davos Platz, Islen",
-     "nach": "Davos Frauenkirch, Gadenstatt",
-     "lat": 46.77873819,
-     "lon": 9.80758169,
-     "anteil_kurse": 0.7,
-     "kurse": 47,
-     "tage": null
-    },
-    {
-     "name": "Davos Platz, Crestannes",
-     "nach": "Davos Platz, Islen",
-     "lat": 46.78309966,
-     "lon": 9.81063597,
-     "anteil_kurse": 0.7,
-     "kurse": 47,
-     "tage": null
-    },
-    {
-     "name": "Davos Dorf, Flüelakreuzung",
-     "nach": "Davos Dorf, Bahnhof",
-     "lat": 46.81147438,
-     "lon": 9.84382871,
-     "anteil_kurse": 0.66,
-     "kurse": 44,
-     "tage": null
-    },
-    {
-     "name": "Davos Dorf, Meierhöfe",
-     "nach": "Davos Dorf, Flüelakreuzung",
-     "lat": 46.81991503,
-     "lon": 9.84955997,
-     "anteil_kurse": 0.66,
-     "kurse": 44,
-     "tage": null
-    },
-    {
-     "name": "Davos Wolfgang, Seebüel",
-     "nach": "Davos Dorf, Meierhöfe",
-     "lat": 46.82477103,
-     "lon": 9.85337781,
-     "anteil_kurse": 0.66,
-     "kurse": 44,
-     "tage": null
-    },
-    {
-     "name": "Davos Wolfgang, Hochgebirgskl.",
-     "nach": "Davos Wolfgang, Seebüel",
-     "lat": 46.82787495,
-     "lon": 9.85639615,
-     "anteil_kurse": 0.66,
-     "kurse": 44,
-     "tage": null
-    },
-    {
-     "name": "Davos Wolfgang (Bus)",
-     "nach": "Davos Wolfgang, Hochgebirgskl.",
-     "lat": 46.83259503,
-     "lon": 9.85371018,
-     "anteil_kurse": 0.66,
-     "kurse": 44,
-     "tage": null
-    }
-   ],
-   "teilweise": [
-    {
-     "name": "Davos Laret, Ober Laret",
-     "nach": "Davos Wolfgang (Bus)",
-     "lat": 46.83681079,
-     "lon": 9.85670157,
-     "anteil_kurse": 0.36,
-     "kurse": 24,
-     "tage": null
-    },
-    {
-     "name": "Davos Laret, Landhaus",
-     "nach": "Davos Laret, Ober Laret",
-     "lat": 46.83975425,
-     "lon": 9.87061648,
-     "anteil_kurse": 0.36,
-     "kurse": 24,
-     "tage": null
-    }
-   ],
+   "fehlt_in_osm": [],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 145,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 12236123,
@@ -2297,33 +2035,14 @@
    "fahrplan_kurse": 24,
    "fahrplan_von": "Davos Glaris, Ortolfi",
    "fahrplan_nach": "Davos Laret, Landhaus",
-   "fehlt_in_osm": [
-    {
-     "name": "Davos Laret, Ober Laret",
-     "nach": "Davos Wolfgang (Bus)",
-     "lat": 46.83681079,
-     "lon": 9.85670157,
-     "anteil_kurse": 0.6,
-     "kurse": 32,
-     "tage": null
-    },
-    {
-     "name": "Davos Laret, Landhaus",
-     "nach": "Davos Laret, Ober Laret",
-     "lat": 46.83975425,
-     "lon": 9.87061648,
-     "anteil_kurse": 0.6,
-     "kurse": 32,
-     "tage": null
-    }
-   ],
+   "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 145,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 12236124,
@@ -2356,151 +2075,14 @@
    "fahrplan_kurse": 28,
    "fahrplan_von": "Davos Laret, Landhaus",
    "fahrplan_nach": "Davos Glaris, Ortolfi",
-   "fehlt_in_osm": [
-    {
-     "name": "Davos Wolfgang (Bus)",
-     "nach": "Davos Laret, Unter Laret",
-     "lat": 46.83259503,
-     "lon": 9.85371018,
-     "anteil_kurse": 0.76,
-     "kurse": 52,
-     "tage": null
-    },
-    {
-     "name": "Davos Wolfgang, Hochgebirgskl.",
-     "nach": "Davos Wolfgang (Bus)",
-     "lat": 46.82787495,
-     "lon": 9.85639615,
-     "anteil_kurse": 0.76,
-     "kurse": 52,
-     "tage": null
-    },
-    {
-     "name": "Davos Wolfgang, Seebüel",
-     "nach": "Davos Wolfgang, Hochgebirgskl.",
-     "lat": 46.82477103,
-     "lon": 9.85337781,
-     "anteil_kurse": 0.76,
-     "kurse": 52,
-     "tage": null
-    },
-    {
-     "name": "Davos Dorf, Meierhöfe",
-     "nach": "Davos Wolfgang, Seebüel",
-     "lat": 46.81991503,
-     "lon": 9.84955997,
-     "anteil_kurse": 0.76,
-     "kurse": 52,
-     "tage": null
-    },
-    {
-     "name": "Davos Dorf, Flüelakreuzung",
-     "nach": "Davos Dorf, Meierhöfe",
-     "lat": 46.81147438,
-     "lon": 9.84382871,
-     "anteil_kurse": 0.76,
-     "kurse": 52,
-     "tage": null
-    },
-    {
-     "name": "Davos Platz, Crestannes",
-     "nach": "Davos Platz, Spital",
-     "lat": 46.78309966,
-     "lon": 9.81063597,
-     "anteil_kurse": 0.72,
-     "kurse": 48,
-     "tage": null
-    },
-    {
-     "name": "Davos Platz, Islen",
-     "nach": "Davos Platz, Crestannes",
-     "lat": 46.77873819,
-     "lon": 9.80758169,
-     "anteil_kurse": 0.72,
-     "kurse": 48,
-     "tage": null
-    },
-    {
-     "name": "Davos Frauenkirch, Gadenstatt",
-     "nach": "Davos Platz, Islen",
-     "lat": 46.77029108,
-     "lon": 9.8003772,
-     "anteil_kurse": 0.72,
-     "kurse": 48,
-     "tage": null
-    },
-    {
-     "name": "Davos Frauenkirch, Landhaus",
-     "nach": "Davos Frauenkirch, Gadenstatt",
-     "lat": 46.76702385,
-     "lon": 9.79916448,
-     "anteil_kurse": 0.72,
-     "kurse": 48,
-     "tage": null
-    },
-    {
-     "name": "Davos Glaris, ARA",
-     "nach": "Davos Frauenkirch, Landhaus",
-     "lat": 46.75810719,
-     "lon": 9.78952556,
-     "anteil_kurse": 0.72,
-     "kurse": 48,
-     "tage": null
-    },
-    {
-     "name": "Davos Glaris, Mühle",
-     "nach": "Davos Glaris, ARA",
-     "lat": 46.7507586,
-     "lon": 9.78364159,
-     "anteil_kurse": 0.72,
-     "kurse": 48,
-     "tage": null
-    },
-    {
-     "name": "Davos Glaris, Bahnhof",
-     "nach": "Davos Glaris, Mühle",
-     "lat": 46.74594516,
-     "lon": 9.78029986,
-     "anteil_kurse": 0.72,
-     "kurse": 48,
-     "tage": null
-    },
-    {
-     "name": "Davos Glaris, Ortolfi",
-     "nach": "Davos Glaris, Bahnhof",
-     "lat": 46.74062649,
-     "lon": 9.77779356,
-     "anteil_kurse": 0.72,
-     "kurse": 48,
-     "tage": null
-    }
-   ],
-   "teilweise": [
-    {
-     "name": "Davos Laret, Landhaus",
-     "nach": null,
-     "lat": 46.83975425,
-     "lon": 9.87061648,
-     "anteil_kurse": 0.43,
-     "kurse": 29,
-     "tage": null
-    },
-    {
-     "name": "Davos Laret, Unter Laret",
-     "nach": "Davos Laret, Landhaus",
-     "lat": 46.84059609,
-     "lon": 9.86523557,
-     "anteil_kurse": 0.43,
-     "kurse": 29,
-     "tage": null
-    }
-   ],
+   "fehlt_in_osm": [],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 145,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 12236126,
@@ -2513,33 +2095,14 @@
    "fahrplan_kurse": 28,
    "fahrplan_von": "Davos Laret, Landhaus",
    "fahrplan_nach": "Davos Glaris, Ortolfi",
-   "fehlt_in_osm": [
-    {
-     "name": "Davos Laret, Landhaus",
-     "nach": null,
-     "lat": 46.83975425,
-     "lon": 9.87061648,
-     "anteil_kurse": 0.57,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Davos Laret, Unter Laret",
-     "nach": "Davos Laret, Landhaus",
-     "lat": 46.84059609,
-     "lon": 9.86523557,
-     "anteil_kurse": 0.57,
-     "kurse": 30,
-     "tage": null
-    }
-   ],
+   "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 145,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 12236200,
@@ -2547,7 +2110,7 @@
    "mode": "bus",
    "betreiber": "VBD",
    "name": "Bus 303: Davos Platz => Davos Dorf",
-   "osm_haltestellen": 9,
+   "osm_haltestellen": 8,
    "fahrplan_betreiber": "Verkehrsbetrieb der Landschaft Davos",
    "fahrplan_kurse": 48,
    "fahrplan_von": "Davos Platz, Bahnhof",
@@ -2565,9 +2128,7 @@
    ],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-122362000"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 105,
    "variante_tage": null,
    "prioritaet": "normal",
@@ -2769,30 +2330,12 @@
    "mode": "bus",
    "betreiber": "VBD",
    "name": "Bus 313: Davos Dorf Duchli => Davos Dorf",
-   "osm_haltestellen": 6,
+   "osm_haltestellen": 5,
    "fahrplan_betreiber": "Verkehrsbetrieb der Landschaft Davos",
    "fahrplan_kurse": 13,
    "fahrplan_von": "Davos Dischma, Teufi",
    "fahrplan_nach": "Davos Dorf, Bahnhof",
    "fehlt_in_osm": [
-    {
-     "name": "Davos Dischma, Teufi",
-     "nach": null,
-     "lat": 46.77196461,
-     "lon": 9.88173762,
-     "anteil_kurse": 0.52,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Davos Dischma, Hof",
-     "nach": "Davos Dischma, Teufi",
-     "lat": 46.77887968,
-     "lon": 9.87530568,
-     "anteil_kurse": 0.52,
-     "kurse": 13,
-     "tage": null
-    },
     {
      "name": "Davos Dischma, In den Stücken",
      "nach": "Davos Dischma, Hof",
@@ -2801,31 +2344,11 @@
      "anteil_kurse": 0.52,
      "kurse": 13,
      "tage": null
-    },
-    {
-     "name": "Davos Dischma, Chaiseren",
-     "nach": "Davos Dischma, In den Stücken",
-     "lat": 46.79163702,
-     "lon": 9.86305266,
-     "anteil_kurse": 0.52,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Davos Dischma, Abzw. Büelen",
-     "nach": "Davos Dischma, Chaiseren",
-     "lat": 46.79668621,
-     "lon": 9.85447375,
-     "anteil_kurse": 0.52,
-     "kurse": 13,
-     "tage": null
     }
    ],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-122365490"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 50,
    "variante_tage": null,
    "prioritaet": "normal",
@@ -2844,46 +2367,10 @@
    "fahrplan_nach": "Davos Dischma, Teufi",
    "fehlt_in_osm": [
     {
-     "name": "Davos Dischma, Abzw. Büelen",
-     "nach": "Davos Dorf, Duchli",
-     "lat": 46.79668621,
-     "lon": 9.85447375,
-     "anteil_kurse": 0.52,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Davos Dischma, Chaiseren",
-     "nach": "Davos Dischma, Abzw. Büelen",
-     "lat": 46.79163702,
-     "lon": 9.86305266,
-     "anteil_kurse": 0.52,
-     "kurse": 13,
-     "tage": null
-    },
-    {
      "name": "Davos Dischma, In den Stücken",
      "nach": "Davos Dischma, Chaiseren",
      "lat": 46.78605836,
      "lon": 9.86997867,
-     "anteil_kurse": 0.52,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Davos Dischma, Hof",
-     "nach": "Davos Dischma, In den Stücken",
-     "lat": 46.77887968,
-     "lon": 9.87530568,
-     "anteil_kurse": 0.52,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Davos Dischma, Teufi",
-     "nach": "Davos Dischma, Hof",
-     "lat": 46.77196461,
-     "lon": 9.88173762,
      "anteil_kurse": 0.52,
      "kurse": 13,
      "tage": null
@@ -2903,7 +2390,7 @@
    "mode": "bus",
    "betreiber": "VBD",
    "name": "Bus 313: Davos Dischma Teufi => Davos Dorf",
-   "osm_haltestellen": 10,
+   "osm_haltestellen": 9,
    "fahrplan_betreiber": "Verkehrsbetrieb der Landschaft Davos",
    "fahrplan_kurse": 13,
    "fahrplan_von": "Davos Dischma, Teufi",
@@ -2921,9 +2408,7 @@
    ],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-122365510"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 50,
    "variante_tage": null,
    "prioritaet": "normal",
@@ -3073,39 +2558,12 @@
    "mode": "bus",
    "betreiber": "BuS/eb",
    "name": "Bus 602: Silvaplana → Pontresina",
-   "osm_haltestellen": 40,
+   "osm_haltestellen": 39,
    "fahrplan_betreiber": "Bus und Service AG",
    "fahrplan_kurse": 12,
    "fahrplan_von": "Surlej, Corvatschbahn",
    "fahrplan_nach": "Pontresina, Bahnhof",
    "fehlt_in_osm": [
-    {
-     "name": "Surlej, Corvatschbahn",
-     "nach": null,
-     "lat": 46.45528766,
-     "lon": 9.81457059,
-     "anteil_kurse": 0.84,
-     "kurse": 63,
-     "tage": null
-    },
-    {
-     "name": "Surlej, Foppas",
-     "nach": "Surlej, Corvatschbahn",
-     "lat": 46.45851806,
-     "lon": 9.81100427,
-     "anteil_kurse": 0.84,
-     "kurse": 63,
-     "tage": null
-    },
-    {
-     "name": "Surlej, Punt",
-     "nach": "Surlej, Foppas",
-     "lat": 46.45963194,
-     "lon": 9.80468013,
-     "anteil_kurse": 0.84,
-     "kurse": 63,
-     "tage": null
-    },
     {
      "name": "Celerina, Olympia Bob Run",
      "nach": "St. Moritz, Bären",
@@ -3164,33 +2622,6 @@
      "anteil_kurse": 0.57,
      "kurse": 48,
      "tage": null
-    },
-    {
-     "name": "Surlej, Punt",
-     "nach": "Silvaplana, Rundella Curtins",
-     "lat": 46.45963194,
-     "lon": 9.80468013,
-     "anteil_kurse": 0.78,
-     "kurse": 63,
-     "tage": null
-    },
-    {
-     "name": "Surlej, Foppas",
-     "nach": "Surlej, Punt",
-     "lat": 46.45851806,
-     "lon": 9.81100427,
-     "anteil_kurse": 0.78,
-     "kurse": 63,
-     "tage": null
-    },
-    {
-     "name": "Surlej, Corvatschbahn",
-     "nach": "Surlej, Foppas",
-     "lat": 46.45528766,
-     "lon": 9.81457059,
-     "anteil_kurse": 0.78,
-     "kurse": 63,
-     "tage": null
     }
    ],
    "teilweise": [],
@@ -3232,35 +2663,7 @@
    "fahrplan_kurse": 39,
    "fahrplan_von": "Pontresina, Post",
    "fahrplan_nach": "Maloja, Posta",
-   "fehlt_in_osm": [
-    {
-     "name": "Maloja, Cad'Maté",
-     "nach": "Maloja, Posta",
-     "lat": 46.39899114,
-     "lon": 9.69491499,
-     "anteil_kurse": 0.55,
-     "kurse": 48,
-     "tage": null
-    },
-    {
-     "name": "Casaccia, Cavril",
-     "nach": "Maloja, Cad'Maté",
-     "lat": 46.3986566,
-     "lon": 9.68303926,
-     "anteil_kurse": 0.55,
-     "kurse": 48,
-     "tage": null
-    },
-    {
-     "name": "Casaccia, Villaggio",
-     "nach": "Casaccia, Cavril",
-     "lat": 46.39016864,
-     "lon": 9.66554008,
-     "anteil_kurse": 0.55,
-     "kurse": 48,
-     "tage": null
-    }
-   ],
+   "fehlt_in_osm": [],
    "teilweise": [
     {
      "name": "St. Moritz, Serlas",
@@ -3367,7 +2770,7 @@
    "kurse_linie": 196,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "teilweise"
   },
   {
    "relation": 12271585,
@@ -3509,44 +2912,7 @@
    "fahrplan_kurse": 39,
    "fahrplan_von": "Casaccia, Löbbia",
    "fahrplan_nach": "Pontresina, Post",
-   "fehlt_in_osm": [
-    {
-     "name": "Casaccia, Löbbia",
-     "nach": null,
-     "lat": 46.37557493,
-     "lon": 9.66006934,
-     "anteil_kurse": 0.57,
-     "kurse": 51,
-     "tage": null
-    },
-    {
-     "name": "Casaccia, Villaggio",
-     "nach": "Casaccia, Löbbia",
-     "lat": 46.39016864,
-     "lon": 9.66554008,
-     "anteil_kurse": 0.57,
-     "kurse": 51,
-     "tage": null
-    },
-    {
-     "name": "Casaccia, Cavril",
-     "nach": "Casaccia, Villaggio",
-     "lat": 46.3986566,
-     "lon": 9.68303926,
-     "anteil_kurse": 0.57,
-     "kurse": 51,
-     "tage": null
-    },
-    {
-     "name": "Maloja, Cad'Maté",
-     "nach": "Casaccia, Cavril",
-     "lat": 46.39899114,
-     "lon": 9.69491499,
-     "anteil_kurse": 0.57,
-     "kurse": 51,
-     "tage": null
-    }
-   ],
+   "fehlt_in_osm": [],
    "teilweise": [
     {
      "name": "Surlej, Punt",
@@ -3662,7 +3028,7 @@
    "kurse_linie": 196,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "teilweise"
   },
   {
    "relation": 12273375,
@@ -3715,26 +3081,7 @@
    "fahrplan_kurse": 33,
    "fahrplan_von": "Cinuos-chel-Brail, staziun",
    "fahrplan_nach": "Chamues-ch, plaz",
-   "fehlt_in_osm": [
-    {
-     "name": "Cinuos-chel-Brail, staziun",
-     "nach": null,
-     "lat": 46.63812744,
-     "lon": 10.02144361,
-     "anteil_kurse": 0.82,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Chapella, La Resgia",
-     "nach": "Cinuos-chel-Brail, staziun",
-     "lat": 46.63294618,
-     "lon": 10.00884923,
-     "anteil_kurse": 0.82,
-     "kurse": 33,
-     "tage": null
-    }
-   ],
+   "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [
     "S-chanf, Parc Naziunal"
@@ -3756,26 +3103,7 @@
    "fahrplan_kurse": 33,
    "fahrplan_von": "Chamues-ch, plaz",
    "fahrplan_nach": "Cinuos-chel-Brail, staziun",
-   "fehlt_in_osm": [
-    {
-     "name": "Chapella, La Resgia",
-     "nach": "S-chanf, Pradels",
-     "lat": 46.63294618,
-     "lon": 10.00884923,
-     "anteil_kurse": 0.82,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Cinuos-chel-Brail, staziun",
-     "nach": "Chapella, La Resgia",
-     "lat": 46.63812744,
-     "lon": 10.02144361,
-     "anteil_kurse": 0.82,
-     "kurse": 33,
-     "tage": null
-    }
-   ],
+   "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [
     "S-chanf, Parc Naziunal"
@@ -3874,7 +3202,7 @@
    "mode": "bus",
    "betreiber": "PostAuto AG",
    "name": "Bus 811: Mals/Malles → Zernez",
-   "osm_haltestellen": 55,
+   "osm_haltestellen": 54,
    "fahrplan_betreiber": "PostAuto AG",
    "fahrplan_kurse": 42,
    "fahrplan_von": "Taufers, Rifair/Tubre, Rivaira",
@@ -3910,9 +3238,7 @@
    ],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-122893601"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 141,
    "variante_tage": null,
    "prioritaet": "normal",
@@ -4037,122 +3363,13 @@
    "fahrplan_von": "Ftan, cumün",
    "fahrplan_nach": "Scuol-Tarasp, staziun",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Scuol, posta",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.7955239,
-     "lon": 10.29523215,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Belvédère",
-     "nach": "Scuol, posta",
-     "lat": 46.79720279,
-     "lon": 10.29866371,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Bogn Engiadina",
-     "nach": "Scuol, Belvédère",
-     "lat": 46.79835893,
-     "lon": 10.30173595,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Clozza",
-     "nach": "Scuol, Bogn Engiadina",
-     "lat": 46.79852496,
-     "lon": 10.30439496,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Scuol, Clozza",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Ramosch, Fermada",
-     "nach": "Crusch",
-     "lat": 46.83171619,
-     "lon": 10.38210822,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Strada i. E., spv. Seraplana",
-     "nach": "Ramosch, Fermada",
-     "lat": 46.84539493,
-     "lon": 10.41875948,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Strada i. E., San Niclà",
-     "nach": "Strada i. E., spv. Seraplana",
-     "lat": 46.85837606,
-     "lon": 10.42347564,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Strada i. E., Cuncalada",
-     "nach": "Strada i. E., San Niclà",
-     "lat": 46.86222126,
-     "lon": 10.43207251,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Strada i. E., spv. Chaflur",
-     "nach": "Strada i. E., Cuncalada",
-     "lat": 46.86324701,
-     "lon": 10.43656409,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Strada i. E., Sclamischot",
-     "nach": "Strada i. E., spv. Chaflur",
-     "lat": 46.87038372,
-     "lon": 10.44525978,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Martina, cunfin",
-     "nach": "Strada i. E., Sclamischot",
-     "lat": 46.88429206,
-     "lon": 10.46374711,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 282,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 12293088,
@@ -4212,116 +3429,7 @@
      "tage": null
     }
    ],
-   "teilweise": [
-    {
-     "name": "Tarasp, Fontana",
-     "nach": null,
-     "lat": 46.77732326,
-     "lon": 10.26035955,
-     "anteil_kurse": 0.31,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Florins",
-     "nach": "Tarasp, Fontana",
-     "lat": 46.78105123,
-     "lon": 10.26058412,
-     "anteil_kurse": 0.31,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Sgnè",
-     "nach": "Tarasp, Florins",
-     "lat": 46.78204777,
-     "lon": 10.27016915,
-     "anteil_kurse": 0.31,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Villa Maria",
-     "nach": "Tarasp, Sgnè",
-     "lat": 46.78532024,
-     "lon": 10.27801144,
-     "anteil_kurse": 0.31,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Vulpera",
-     "nach": "Tarasp, Villa Maria",
-     "lat": 46.78686414,
-     "lon": 10.28406609,
-     "anteil_kurse": 0.31,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Ftan, cumün",
-     "nach": null,
-     "lat": 46.79290397,
-     "lon": 10.24704651,
-     "anteil_kurse": 0.33,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Ftan, Baraigla",
-     "nach": "Ftan, cumün",
-     "lat": 46.79076366,
-     "lon": 10.26575842,
-     "anteil_kurse": 0.33,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Putschigls",
-     "nach": "Ftan, Baraigla",
-     "lat": 46.79200604,
-     "lon": 10.27335817,
-     "anteil_kurse": 0.33,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Guarda, staziun",
-     "nach": null,
-     "lat": 46.77162007,
-     "lon": 10.15069322,
-     "anteil_kurse": 0.05,
-     "kurse": 2,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Guarda, Pitschen",
-     "nach": "Guarda, staziun",
-     "lat": 46.77625895,
-     "lon": 10.149211,
-     "anteil_kurse": 0.02,
-     "kurse": 1,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Guarda, cumün",
-     "nach": "Guarda, Pitschen",
-     "lat": 46.77555761,
-     "lon": 10.15248086,
-     "anteil_kurse": 0.02,
-     "kurse": 1,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Ardez, Bröl",
-     "nach": "Guarda, staziun",
-     "lat": 46.77521308,
-     "lon": 10.2038106,
-     "anteil_kurse": 0.02,
-     "kurse": 1,
-     "tage": "nur Sa"
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 134,
@@ -4341,41 +3449,13 @@
    "fahrplan_von": "Scuol-Tarasp, staziun",
    "fahrplan_nach": "Martina, cunfin",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Ftan, cumün",
-     "nach": null,
-     "lat": 46.79290397,
-     "lon": 10.24704651,
-     "anteil_kurse": 0.31,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Ftan, Baraigla",
-     "nach": "Ftan, cumün",
-     "lat": 46.79076366,
-     "lon": 10.26575842,
-     "anteil_kurse": 0.31,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Putschigls",
-     "nach": "Ftan, Baraigla",
-     "lat": 46.79200604,
-     "lon": 10.27335817,
-     "anteil_kurse": 0.31,
-     "kurse": 27,
-     "tage": null
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 282,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 12293159,
@@ -4390,33 +3470,6 @@
    "fahrplan_nach": "Martina, cunfin",
    "fehlt_in_osm": [],
    "teilweise": [
-    {
-     "name": "Ftan, cumün",
-     "nach": null,
-     "lat": 46.79290397,
-     "lon": 10.24704651,
-     "anteil_kurse": 0.31,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Ftan, Baraigla",
-     "nach": "Ftan, cumün",
-     "lat": 46.79076366,
-     "lon": 10.26575842,
-     "anteil_kurse": 0.31,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Putschigls",
-     "nach": "Ftan, Baraigla",
-     "lat": 46.79200604,
-     "lon": 10.27335817,
-     "anteil_kurse": 0.31,
-     "kurse": 27,
-     "tage": null
-    },
     {
      "name": "Scuol, Chauennas",
      "nach": "Scuol, Clozza",
@@ -4482,41 +3535,13 @@
    "fahrplan_von": "Martina, cunfin",
    "fahrplan_nach": "Scuol-Tarasp, staziun",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Scuol, Putschigls",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.79200604,
-     "lon": 10.27335817,
-     "anteil_kurse": 0.34,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Ftan, Baraigla",
-     "nach": "Scuol, Putschigls",
-     "lat": 46.79076366,
-     "lon": 10.26575842,
-     "anteil_kurse": 0.34,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Ftan, cumün",
-     "nach": "Ftan, Baraigla",
-     "lat": 46.79290397,
-     "lon": 10.24704651,
-     "anteil_kurse": 0.34,
-     "kurse": 33,
-     "tage": null
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 282,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 12293174,
@@ -4530,122 +3555,13 @@
    "fahrplan_von": "Scuol-Tarasp, staziun",
    "fahrplan_nach": "Ftan, cumün",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Scuol, posta",
-     "nach": null,
-     "lat": 46.7955239,
-     "lon": 10.29523215,
-     "anteil_kurse": 0.42,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Clozza",
-     "nach": null,
-     "lat": 46.79852496,
-     "lon": 10.30439496,
-     "anteil_kurse": 0.38,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Bogn Engiadina",
-     "nach": "Scuol, Clozza",
-     "lat": 46.79835893,
-     "lon": 10.30173595,
-     "anteil_kurse": 0.38,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Belvédère",
-     "nach": "Scuol, Bogn Engiadina",
-     "lat": 46.79720279,
-     "lon": 10.29866371,
-     "anteil_kurse": 0.38,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Martina, cunfin",
-     "nach": null,
-     "lat": 46.88429206,
-     "lon": 10.46374711,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Strada i. E., Sclamischot",
-     "nach": "Martina, cunfin",
-     "lat": 46.87038372,
-     "lon": 10.44525978,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Strada i. E., spv. Chaflur",
-     "nach": "Strada i. E., Sclamischot",
-     "lat": 46.86324701,
-     "lon": 10.43656409,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Strada i. E., Cuncalada",
-     "nach": "Strada i. E., spv. Chaflur",
-     "lat": 46.86222126,
-     "lon": 10.43207251,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Strada i. E., San Niclà",
-     "nach": "Strada i. E., Cuncalada",
-     "lat": 46.85837606,
-     "lon": 10.42347564,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Strada i. E., spv. Seraplana",
-     "nach": "Strada i. E., San Niclà",
-     "lat": 46.84539493,
-     "lon": 10.41875948,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Ramosch, Fermada",
-     "nach": "Strada i. E., spv. Seraplana",
-     "lat": 46.83171619,
-     "lon": 10.38210822,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Ramosch, Fermada",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.35,
-     "kurse": 27,
-     "tage": null
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 282,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 12293175,
@@ -4703,33 +3619,6 @@
      "lon": 10.32022328,
      "anteil_kurse": 0.09,
      "kurse": 8,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Putschigls",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.79200604,
-     "lon": 10.27335817,
-     "anteil_kurse": 0.34,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Ftan, Baraigla",
-     "nach": "Scuol, Putschigls",
-     "lat": 46.79076366,
-     "lon": 10.26575842,
-     "anteil_kurse": 0.34,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Ftan, cumün",
-     "nach": "Ftan, Baraigla",
-     "lat": 46.79290397,
-     "lon": 10.24704651,
-     "anteil_kurse": 0.34,
-     "kurse": 33,
      "tage": null
     }
    ],
@@ -4798,98 +3687,7 @@
      "tage": null
     }
    ],
-   "teilweise": [
-    {
-     "name": "Ardez, Bröl",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.77521308,
-     "lon": 10.2038106,
-     "anteil_kurse": 0.07,
-     "kurse": 2,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Guarda, staziun",
-     "nach": "Ardez, Bröl",
-     "lat": 46.77162007,
-     "lon": 10.15069322,
-     "anteil_kurse": 0.07,
-     "kurse": 2,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Scuol, Putschigls",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.79200604,
-     "lon": 10.27335817,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Ftan, Baraigla",
-     "nach": "Scuol, Putschigls",
-     "lat": 46.79076366,
-     "lon": 10.26575842,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Ftan, cumün",
-     "nach": "Ftan, Baraigla",
-     "lat": 46.79290397,
-     "lon": 10.24704651,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Vulpera",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.78686414,
-     "lon": 10.28406609,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Villa Maria",
-     "nach": "Tarasp, Vulpera",
-     "lat": 46.78532024,
-     "lon": 10.27801144,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Sgnè",
-     "nach": "Tarasp, Villa Maria",
-     "lat": 46.78204777,
-     "lon": 10.27016915,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Florins",
-     "nach": "Tarasp, Sgnè",
-     "lat": 46.78105123,
-     "lon": 10.26058412,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Fontana",
-     "nach": "Tarasp, Florins",
-     "lat": 46.77732326,
-     "lon": 10.26035955,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 134,
@@ -4909,104 +3707,13 @@
    "fahrplan_von": "Scuol-Tarasp, staziun",
    "fahrplan_nach": "Sent, Plaz",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Tarasp, Fontana",
-     "nach": null,
-     "lat": 46.77732326,
-     "lon": 10.26035955,
-     "anteil_kurse": 0.36,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Florins",
-     "nach": "Tarasp, Fontana",
-     "lat": 46.78105123,
-     "lon": 10.26058412,
-     "anteil_kurse": 0.36,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Sgnè",
-     "nach": "Tarasp, Florins",
-     "lat": 46.78204777,
-     "lon": 10.27016915,
-     "anteil_kurse": 0.36,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Villa Maria",
-     "nach": "Tarasp, Sgnè",
-     "lat": 46.78532024,
-     "lon": 10.27801144,
-     "anteil_kurse": 0.36,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Vulpera",
-     "nach": "Tarasp, Villa Maria",
-     "lat": 46.78686414,
-     "lon": 10.28406609,
-     "anteil_kurse": 0.36,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Sent, Tuffera",
-     "nach": "Sent, Plaz",
-     "lat": 46.81738851,
-     "lon": 10.34688527,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Sent, via da Crusch",
-     "nach": "Sent, Tuffera",
-     "lat": 46.81950317,
-     "lon": 10.35840168,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Sent, via da Crusch",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En Camping",
-     "nach": "Crusch",
-     "lat": 46.81854421,
-     "lon": 10.36582176,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En",
-     "nach": "Sent, Sur En Camping",
-     "lat": 46.81626352,
-     "lon": 10.36345021,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 269,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 12293264,
@@ -5020,122 +3727,13 @@
    "fahrplan_von": "Tarasp, Fontana",
    "fahrplan_nach": "Scuol-Tarasp, staziun",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Scuol, posta",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.7955239,
-     "lon": 10.29523215,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Belvédère",
-     "nach": "Scuol, posta",
-     "lat": 46.79720279,
-     "lon": 10.29866371,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Bogn Engiadina",
-     "nach": "Scuol, Belvédère",
-     "lat": 46.79835893,
-     "lon": 10.30173595,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Clozza",
-     "nach": "Scuol, Bogn Engiadina",
-     "lat": 46.79852496,
-     "lon": 10.30439496,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Chauennas",
-     "nach": "Scuol, Clozza",
-     "lat": 46.80843099,
-     "lon": 10.32022328,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sala",
-     "nach": "Scuol, Chauennas",
-     "lat": 46.81672458,
-     "lon": 10.33444361,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Sent, Plaz",
-     "nach": "Sent, Sala",
-     "lat": 46.8169336,
-     "lon": 10.33757873,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Sent, Tuffera",
-     "nach": "Sent, Plaz",
-     "lat": 46.81738851,
-     "lon": 10.34688527,
-     "anteil_kurse": 0.29,
-     "kurse": 24,
-     "tage": null
-    },
-    {
-     "name": "Sent, via da Crusch",
-     "nach": "Sent, Tuffera",
-     "lat": 46.81950317,
-     "lon": 10.35840168,
-     "anteil_kurse": 0.29,
-     "kurse": 24,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Sent, via da Crusch",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.29,
-     "kurse": 24,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En Camping",
-     "nach": "Crusch",
-     "lat": 46.81854421,
-     "lon": 10.36582176,
-     "anteil_kurse": 0.29,
-     "kurse": 24,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En",
-     "nach": "Sent, Sur En Camping",
-     "lat": 46.81626352,
-     "lon": 10.36345021,
-     "anteil_kurse": 0.29,
-     "kurse": 24,
-     "tage": null
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 269,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 12293265,
@@ -5169,104 +3767,13 @@
    "fahrplan_von": "Sent, Plaz",
    "fahrplan_nach": "Scuol-Tarasp, staziun",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Sent, Sur En",
-     "nach": null,
-     "lat": 46.81626352,
-     "lon": 10.36345021,
-     "anteil_kurse": 0.41,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En Camping",
-     "nach": "Sent, Sur En",
-     "lat": 46.81854421,
-     "lon": 10.36582176,
-     "anteil_kurse": 0.41,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Sent, Sur En Camping",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.41,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Sent, via da Crusch",
-     "nach": "Crusch",
-     "lat": 46.81950317,
-     "lon": 10.35840168,
-     "anteil_kurse": 0.41,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Sent, Tuffera",
-     "nach": "Sent, via da Crusch",
-     "lat": 46.81738851,
-     "lon": 10.34688527,
-     "anteil_kurse": 0.41,
-     "kurse": 33,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Vulpera",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.78686414,
-     "lon": 10.28406609,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Villa Maria",
-     "nach": "Tarasp, Vulpera",
-     "lat": 46.78532024,
-     "lon": 10.27801144,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Sgnè",
-     "nach": "Tarasp, Villa Maria",
-     "lat": 46.78204777,
-     "lon": 10.27016915,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Florins",
-     "nach": "Tarasp, Sgnè",
-     "lat": 46.78105123,
-     "lon": 10.26058412,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Fontana",
-     "nach": "Tarasp, Florins",
-     "lat": 46.77732326,
-     "lon": 10.26035955,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 269,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 12293267,
@@ -5280,122 +3787,13 @@
    "fahrplan_von": "Scuol-Tarasp, staziun",
    "fahrplan_nach": "Tarasp, Fontana",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Sent, Plaz",
-     "nach": null,
-     "lat": 46.8169336,
-     "lon": 10.33757873,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sala",
-     "nach": "Sent, Plaz",
-     "lat": 46.81672458,
-     "lon": 10.33444361,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Chauennas",
-     "nach": "Sent, Sala",
-     "lat": 46.80843099,
-     "lon": 10.32022328,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Clozza",
-     "nach": "Scuol, Chauennas",
-     "lat": 46.79852496,
-     "lon": 10.30439496,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Bogn Engiadina",
-     "nach": "Scuol, Clozza",
-     "lat": 46.79835893,
-     "lon": 10.30173595,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Belvédère",
-     "nach": "Scuol, Bogn Engiadina",
-     "lat": 46.79720279,
-     "lon": 10.29866371,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Scuol, posta",
-     "nach": "Scuol, Belvédère",
-     "lat": 46.7955239,
-     "lon": 10.29523215,
-     "anteil_kurse": 0.37,
-     "kurse": 30,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En",
-     "nach": null,
-     "lat": 46.81626352,
-     "lon": 10.36345021,
-     "anteil_kurse": 0.22,
-     "kurse": 18,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En Camping",
-     "nach": "Sent, Sur En",
-     "lat": 46.81854421,
-     "lon": 10.36582176,
-     "anteil_kurse": 0.22,
-     "kurse": 18,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Sent, Sur En Camping",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.22,
-     "kurse": 18,
-     "tage": null
-    },
-    {
-     "name": "Sent, via da Crusch",
-     "nach": "Crusch",
-     "lat": 46.81950317,
-     "lon": 10.35840168,
-     "anteil_kurse": 0.22,
-     "kurse": 18,
-     "tage": null
-    },
-    {
-     "name": "Sent, Tuffera",
-     "nach": "Sent, via da Crusch",
-     "lat": 46.81738851,
-     "lon": 10.34688527,
-     "anteil_kurse": 0.22,
-     "kurse": 18,
-     "tage": null
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 269,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 12293307,
@@ -5549,7 +3947,7 @@
    "mode": "train",
    "betreiber": "MGB",
    "name": "Glacier Express: St. Moritz => Zermatt",
-   "osm_haltestellen": 5,
+   "osm_haltestellen": 3,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 1,
    "fahrplan_von": "St. Moritz",
@@ -5557,13 +3955,11 @@
    "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-207932130"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 2,
    "variante_tage": null,
    "prioritaet": "niedrig",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 14616807,
@@ -5571,7 +3967,7 @@
    "mode": "train",
    "betreiber": "MGB",
    "name": "Glacier Express: Zermatt => St. Moritz",
-   "osm_haltestellen": 4,
+   "osm_haltestellen": 3,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 1,
    "fahrplan_von": "Filisur",
@@ -5591,7 +3987,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "R15: Pontresina => Scuol-Tarasp",
-   "osm_haltestellen": 23,
+   "osm_haltestellen": 17,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 14,
    "fahrplan_von": "Pontresina",
@@ -5599,18 +3995,11 @@
    "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-1212207787",
-    "-1417556797",
-    "-207987415",
-    "-473091897",
-    "-558316756",
-    "-957921623"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 46,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 19392474,
@@ -5638,7 +4027,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "RE13/RE3: Landquart => Klosters Platz => St. Moritz",
-   "osm_haltestellen": 12,
+   "osm_haltestellen": 9,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 1,
    "fahrplan_von": "Küblis",
@@ -5693,9 +4082,6 @@
    ],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [
-    "-1417556797",
-    "-384897461",
-    "-472166331",
     "Saas"
    ],
    "kurse_linie": 33,
@@ -5709,7 +4095,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "IR38: St. Moritz => Chur",
-   "osm_haltestellen": 10,
+   "osm_haltestellen": 7,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 7,
    "fahrplan_von": "St. Moritz",
@@ -5727,14 +4113,11 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-207932130",
-    "-472166331"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 54,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "teilweise"
   },
   {
    "relation": 20688956,
@@ -5742,7 +4125,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "RE 6: Chur => Arosa",
-   "osm_haltestellen": 4,
+   "osm_haltestellen": 3,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 3,
    "fahrplan_von": "Langwies GR",
@@ -5782,7 +4165,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "R19: St. Moritz => Tirano",
-   "osm_haltestellen": 13,
+   "osm_haltestellen": 12,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 10,
    "fahrplan_von": "St. Moritz",
@@ -5790,13 +4173,11 @@
    "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-917439837"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 23,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 20698414,
@@ -5824,7 +4205,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "Bernina Express: Tirano => St. Moritz",
-   "osm_haltestellen": 5,
+   "osm_haltestellen": 4,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 1,
    "fahrplan_von": "Alp Grüm",
@@ -5832,13 +4213,11 @@
    "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-208047388"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 6,
    "variante_tage": null,
    "prioritaet": "niedrig",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 20698417,
@@ -5846,7 +4225,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "RE9: Tirano => St. Moritz",
-   "osm_haltestellen": 14,
+   "osm_haltestellen": 12,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 5,
    "fahrplan_von": "Cavaglia",
@@ -5854,14 +4233,11 @@
    "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-208047388",
-    "-917439837"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 12,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 20698420,
@@ -5869,7 +4245,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "R19: Tirano => St. Moritz",
-   "osm_haltestellen": 14,
+   "osm_haltestellen": 12,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 8,
    "fahrplan_von": "Cavaglia",
@@ -5877,14 +4253,11 @@
    "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-208047388",
-    "-917439837"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 23,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 20786088,
@@ -5892,7 +4265,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "RE2/RE24: Davos Platz => Klosters Platz => Landquart",
-   "osm_haltestellen": 11,
+   "osm_haltestellen": 8,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 3,
    "fahrplan_von": "Davos Platz",
@@ -5910,11 +4283,7 @@
    ],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-1417601218",
-    "-384897461",
-    "-758933265"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 46,
    "variante_tage": null,
    "prioritaet": "normal",
@@ -5926,7 +4295,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "RE24/RE4: Landquart => Klosters Platz => Scuol-Tarasp",
-   "osm_haltestellen": 11,
+   "osm_haltestellen": 8,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 1,
    "fahrplan_von": "Küblis",
@@ -5954,11 +4323,7 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-1417601217",
-    "-384897461",
-    "-957467775"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 37,
    "variante_tage": null,
    "prioritaet": "normal",
@@ -5970,7 +4335,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "RE3/RE13: St. Moritz => Klosters Platz => Landquart",
-   "osm_haltestellen": 13,
+   "osm_haltestellen": 9,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 1,
    "fahrplan_von": "St. Moritz",
@@ -6044,10 +4409,6 @@
    ],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [
-    "-1417556797",
-    "-384897461",
-    "-472166331",
-    "-957921623",
     "Saas"
    ],
    "kurse_linie": 33,
@@ -6061,7 +4422,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "R1/RE1/RE13: Filisur => Klosters Platz => Landquart",
-   "osm_haltestellen": 12,
+   "osm_haltestellen": 10,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 14,
    "fahrplan_von": "Filisur",
@@ -6070,8 +4431,6 @@
    "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [
-    "-384897461",
-    "-758933265",
     "Saas"
    ],
    "kurse_linie": 59,
@@ -6085,7 +4444,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "Bernina Express: Tirano => Chur",
-   "osm_haltestellen": 6,
+   "osm_haltestellen": 4,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 1,
    "fahrplan_von": "Alp Grüm",
@@ -6103,14 +4462,11 @@
     }
    ],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-207932130",
-    "-208047388"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 6,
    "variante_tage": null,
    "prioritaet": "niedrig",
-   "status": "abweichung"
+   "status": "teilweise"
   },
   {
    "relation": 20796926,
@@ -6118,7 +4474,7 @@
    "mode": "train",
    "betreiber": "RhB",
    "name": "Bernina Express: Chur => Tirano",
-   "osm_haltestellen": 7,
+   "osm_haltestellen": 6,
    "fahrplan_betreiber": "RhB",
    "fahrplan_kurse": 1,
    "fahrplan_von": "Filisur",
@@ -6126,13 +4482,11 @@
    "fehlt_in_osm": [],
    "teilweise": [],
    "nicht_im_fahrplan": [],
-   "ohne_zuordnung": [
-    "-208047388"
-   ],
+   "ohne_zuordnung": [],
    "kurse_linie": 6,
    "variante_tage": null,
    "prioritaet": "niedrig",
-   "status": "abweichung"
+   "status": "ok"
   },
   {
    "relation": 21014187,
@@ -6390,50 +4744,13 @@
    "fahrplan_von": "Guarda, staziun",
    "fahrplan_nach": "Scuol-Tarasp, staziun",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Scuol, posta",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.7955239,
-     "lon": 10.29523215,
-     "anteil_kurse": 0.07,
-     "kurse": 1,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Scuol, Belvédère",
-     "nach": "Scuol, posta",
-     "lat": 46.79720279,
-     "lon": 10.29866371,
-     "anteil_kurse": 0.07,
-     "kurse": 1,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Scuol, Bogn Engiadina",
-     "nach": "Scuol, Belvédère",
-     "lat": 46.79835893,
-     "lon": 10.30173595,
-     "anteil_kurse": 0.07,
-     "kurse": 1,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Scuol, Clozza",
-     "nach": "Scuol, Bogn Engiadina",
-     "lat": 46.79852496,
-     "lon": 10.30439496,
-     "anteil_kurse": 0.07,
-     "kurse": 1,
-     "tage": "nur Sa"
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 134,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 21070831,
@@ -6447,185 +4764,13 @@
    "fahrplan_von": "Guarda, staziun",
    "fahrplan_nach": "Scuol, Clozza",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Scuol, Chauennas",
-     "nach": "Scuol, Clozza",
-     "lat": 46.80843099,
-     "lon": 10.32022328,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sala",
-     "nach": "Scuol, Chauennas",
-     "lat": 46.81672458,
-     "lon": 10.33444361,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Plaz",
-     "nach": "Sent, Sala",
-     "lat": 46.8169336,
-     "lon": 10.33757873,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Tuffera",
-     "nach": "Sent, Plaz",
-     "lat": 46.81738851,
-     "lon": 10.34688527,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, via da Crusch",
-     "nach": "Sent, Tuffera",
-     "lat": 46.81950317,
-     "lon": 10.35840168,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Sent, via da Crusch",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.33,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En Camping",
-     "nach": "Crusch",
-     "lat": 46.81854421,
-     "lon": 10.36582176,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En",
-     "nach": "Sent, Sur En Camping",
-     "lat": 46.81626352,
-     "lon": 10.36345021,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Ramosch, Fermada",
-     "nach": "Crusch",
-     "lat": 46.83171619,
-     "lon": 10.38210822,
-     "anteil_kurse": 0.19,
-     "kurse": 8,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Ramosch, Plaz",
-     "nach": "Ramosch, Fermada",
-     "lat": 46.83451245,
-     "lon": 10.38231483,
-     "anteil_kurse": 0.19,
-     "kurse": 8,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Vnà, Jalmèr",
-     "nach": "Ramosch, Plaz",
-     "lat": 46.84260539,
-     "lon": 10.36532769,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Seraplana",
-     "nach": "Ramosch, Fermada",
-     "lat": 46.84539493,
-     "lon": 10.41875948,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Tschlin, Terza Storta",
-     "nach": "Strada i. E., spv. Seraplana",
-     "lat": 46.86635485,
-     "lon": 10.42608075,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Tschlin, cumün",
-     "nach": "Tschlin, Terza Storta",
-     "lat": 46.86819122,
-     "lon": 10.42310733,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., San Niclà",
-     "nach": "Tschlin, cumün",
-     "lat": 46.85837606,
-     "lon": 10.42347564,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Cuncalada",
-     "nach": "Strada i. E., San Niclà",
-     "lat": 46.86222126,
-     "lon": 10.43207251,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Chaflur",
-     "nach": "Strada i. E., Cuncalada",
-     "lat": 46.86324701,
-     "lon": 10.43656409,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Sclamischot",
-     "nach": "Strada i. E., spv. Chaflur",
-     "lat": 46.87038372,
-     "lon": 10.44525978,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Martina, cunfin",
-     "nach": "Strada i. E., Sclamischot",
-     "lat": 46.88429206,
-     "lon": 10.46374711,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 134,
    "variante_tage": "nur Sa",
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 21070832,
@@ -6640,150 +4785,6 @@
    "fahrplan_nach": "Guarda, staziun",
    "fehlt_in_osm": [],
    "teilweise": [
-    {
-     "name": "Sent, Sur En",
-     "nach": null,
-     "lat": 46.81626352,
-     "lon": 10.36345021,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En Camping",
-     "nach": "Sent, Sur En",
-     "lat": 46.81854421,
-     "lon": 10.36582176,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Sent, Sur En Camping",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.47,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Sent, via da Crusch",
-     "nach": "Crusch",
-     "lat": 46.81950317,
-     "lon": 10.35840168,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Tuffera",
-     "nach": "Sent, via da Crusch",
-     "lat": 46.81738851,
-     "lon": 10.34688527,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Plaz",
-     "nach": "Sent, Tuffera",
-     "lat": 46.8169336,
-     "lon": 10.33757873,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sala",
-     "nach": "Sent, Plaz",
-     "lat": 46.81672458,
-     "lon": 10.33444361,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Chauennas",
-     "nach": "Sent, Sala",
-     "lat": 46.80843099,
-     "lon": 10.32022328,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Martina, cunfin",
-     "nach": null,
-     "lat": 46.88429206,
-     "lon": 10.46374711,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Sclamischot",
-     "nach": "Martina, cunfin",
-     "lat": 46.87038372,
-     "lon": 10.44525978,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Chaflur",
-     "nach": "Strada i. E., Sclamischot",
-     "lat": 46.86324701,
-     "lon": 10.43656409,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Cuncalada",
-     "nach": "Strada i. E., spv. Chaflur",
-     "lat": 46.86222126,
-     "lon": 10.43207251,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., San Niclà",
-     "nach": "Strada i. E., Cuncalada",
-     "lat": 46.85837606,
-     "lon": 10.42347564,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Seraplana",
-     "nach": "Strada i. E., San Niclà",
-     "lat": 46.84539493,
-     "lon": 10.41875948,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Ramosch, Fermada",
-     "nach": "Strada i. E., spv. Seraplana",
-     "lat": 46.83171619,
-     "lon": 10.38210822,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Guarda, cumün",
-     "nach": "Guarda, staziun",
-     "lat": 46.77555761,
-     "lon": 10.15248086,
-     "anteil_kurse": 0.07,
-     "kurse": 1,
-     "tage": "nur Sa"
-    },
     {
      "name": "Lavin, Plazza Gronda",
      "nach": "Guarda, cumün",
@@ -6831,104 +4832,13 @@
    "fahrplan_von": "Sent, Sur En",
    "fahrplan_nach": "Scuol-Tarasp, staziun",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Ardez, Bröl",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.77521308,
-     "lon": 10.2038106,
-     "anteil_kurse": 0.07,
-     "kurse": 2,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Guarda, staziun",
-     "nach": "Ardez, Bröl",
-     "lat": 46.77162007,
-     "lon": 10.15069322,
-     "anteil_kurse": 0.07,
-     "kurse": 2,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Scuol, Putschigls",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.79200604,
-     "lon": 10.27335817,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Ftan, Baraigla",
-     "nach": "Scuol, Putschigls",
-     "lat": 46.79076366,
-     "lon": 10.26575842,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Ftan, cumün",
-     "nach": "Ftan, Baraigla",
-     "lat": 46.79290397,
-     "lon": 10.24704651,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Vulpera",
-     "nach": "Scuol-Tarasp, staziun",
-     "lat": 46.78686414,
-     "lon": 10.28406609,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Villa Maria",
-     "nach": "Tarasp, Vulpera",
-     "lat": 46.78532024,
-     "lon": 10.27801144,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Sgnè",
-     "nach": "Tarasp, Villa Maria",
-     "lat": 46.78204777,
-     "lon": 10.27016915,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Florins",
-     "nach": "Tarasp, Sgnè",
-     "lat": 46.78105123,
-     "lon": 10.26058412,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Fontana",
-     "nach": "Tarasp, Florins",
-     "lat": 46.77732326,
-     "lon": 10.26035955,
-     "anteil_kurse": 0.23,
-     "kurse": 7,
-     "tage": null
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 134,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 21070837,
@@ -6942,122 +4852,13 @@
    "fahrplan_von": "Scuol-Tarasp, staziun",
    "fahrplan_nach": "Sent, Sur En",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Tarasp, Fontana",
-     "nach": null,
-     "lat": 46.77732326,
-     "lon": 10.26035955,
-     "anteil_kurse": 0.31,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Florins",
-     "nach": "Tarasp, Fontana",
-     "lat": 46.78105123,
-     "lon": 10.26058412,
-     "anteil_kurse": 0.31,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Sgnè",
-     "nach": "Tarasp, Florins",
-     "lat": 46.78204777,
-     "lon": 10.27016915,
-     "anteil_kurse": 0.31,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Villa Maria",
-     "nach": "Tarasp, Sgnè",
-     "lat": 46.78532024,
-     "lon": 10.27801144,
-     "anteil_kurse": 0.31,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Tarasp, Vulpera",
-     "nach": "Tarasp, Villa Maria",
-     "lat": 46.78686414,
-     "lon": 10.28406609,
-     "anteil_kurse": 0.31,
-     "kurse": 13,
-     "tage": null
-    },
-    {
-     "name": "Ftan, cumün",
-     "nach": null,
-     "lat": 46.79290397,
-     "lon": 10.24704651,
-     "anteil_kurse": 0.33,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Ftan, Baraigla",
-     "nach": "Ftan, cumün",
-     "lat": 46.79076366,
-     "lon": 10.26575842,
-     "anteil_kurse": 0.33,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Putschigls",
-     "nach": "Ftan, Baraigla",
-     "lat": 46.79200604,
-     "lon": 10.27335817,
-     "anteil_kurse": 0.33,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Guarda, staziun",
-     "nach": null,
-     "lat": 46.77162007,
-     "lon": 10.15069322,
-     "anteil_kurse": 0.05,
-     "kurse": 2,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Guarda, Pitschen",
-     "nach": "Guarda, staziun",
-     "lat": 46.77625895,
-     "lon": 10.149211,
-     "anteil_kurse": 0.02,
-     "kurse": 1,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Guarda, cumün",
-     "nach": "Guarda, Pitschen",
-     "lat": 46.77555761,
-     "lon": 10.15248086,
-     "anteil_kurse": 0.02,
-     "kurse": 1,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Ardez, Bröl",
-     "nach": "Guarda, staziun",
-     "lat": 46.77521308,
-     "lon": 10.2038106,
-     "anteil_kurse": 0.02,
-     "kurse": 1,
-     "tage": "nur Sa"
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 134,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 21070838,
@@ -7071,149 +4872,13 @@
    "fahrplan_von": "Scuol, Clozza",
    "fahrplan_nach": "Tarasp, Fontana",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Sent, Sur En",
-     "nach": null,
-     "lat": 46.81626352,
-     "lon": 10.36345021,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En Camping",
-     "nach": "Sent, Sur En",
-     "lat": 46.81854421,
-     "lon": 10.36582176,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Sent, Sur En Camping",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.47,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Sent, via da Crusch",
-     "nach": "Crusch",
-     "lat": 46.81950317,
-     "lon": 10.35840168,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Tuffera",
-     "nach": "Sent, via da Crusch",
-     "lat": 46.81738851,
-     "lon": 10.34688527,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Plaz",
-     "nach": "Sent, Tuffera",
-     "lat": 46.8169336,
-     "lon": 10.33757873,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sala",
-     "nach": "Sent, Plaz",
-     "lat": 46.81672458,
-     "lon": 10.33444361,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Chauennas",
-     "nach": "Sent, Sala",
-     "lat": 46.80843099,
-     "lon": 10.32022328,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Martina, cunfin",
-     "nach": null,
-     "lat": 46.88429206,
-     "lon": 10.46374711,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Sclamischot",
-     "nach": "Martina, cunfin",
-     "lat": 46.87038372,
-     "lon": 10.44525978,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Chaflur",
-     "nach": "Strada i. E., Sclamischot",
-     "lat": 46.86324701,
-     "lon": 10.43656409,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Cuncalada",
-     "nach": "Strada i. E., spv. Chaflur",
-     "lat": 46.86222126,
-     "lon": 10.43207251,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., San Niclà",
-     "nach": "Strada i. E., Cuncalada",
-     "lat": 46.85837606,
-     "lon": 10.42347564,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Seraplana",
-     "nach": "Strada i. E., San Niclà",
-     "lat": 46.84539493,
-     "lon": 10.41875948,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Ramosch, Fermada",
-     "nach": "Strada i. E., spv. Seraplana",
-     "lat": 46.83171619,
-     "lon": 10.38210822,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 134,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 21070839,
@@ -7227,185 +4892,13 @@
    "fahrplan_von": "Tarasp, Fontana",
    "fahrplan_nach": "Scuol, Clozza",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Scuol, Chauennas",
-     "nach": "Scuol, Clozza",
-     "lat": 46.80843099,
-     "lon": 10.32022328,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sala",
-     "nach": "Scuol, Chauennas",
-     "lat": 46.81672458,
-     "lon": 10.33444361,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Plaz",
-     "nach": "Sent, Sala",
-     "lat": 46.8169336,
-     "lon": 10.33757873,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Tuffera",
-     "nach": "Sent, Plaz",
-     "lat": 46.81738851,
-     "lon": 10.34688527,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, via da Crusch",
-     "nach": "Sent, Tuffera",
-     "lat": 46.81950317,
-     "lon": 10.35840168,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Sent, via da Crusch",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.33,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En Camping",
-     "nach": "Crusch",
-     "lat": 46.81854421,
-     "lon": 10.36582176,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En",
-     "nach": "Sent, Sur En Camping",
-     "lat": 46.81626352,
-     "lon": 10.36345021,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Ramosch, Fermada",
-     "nach": "Crusch",
-     "lat": 46.83171619,
-     "lon": 10.38210822,
-     "anteil_kurse": 0.19,
-     "kurse": 8,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Ramosch, Plaz",
-     "nach": "Ramosch, Fermada",
-     "lat": 46.83451245,
-     "lon": 10.38231483,
-     "anteil_kurse": 0.19,
-     "kurse": 8,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Vnà, Jalmèr",
-     "nach": "Ramosch, Plaz",
-     "lat": 46.84260539,
-     "lon": 10.36532769,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Seraplana",
-     "nach": "Ramosch, Fermada",
-     "lat": 46.84539493,
-     "lon": 10.41875948,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Tschlin, Terza Storta",
-     "nach": "Strada i. E., spv. Seraplana",
-     "lat": 46.86635485,
-     "lon": 10.42608075,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Tschlin, cumün",
-     "nach": "Tschlin, Terza Storta",
-     "lat": 46.86819122,
-     "lon": 10.42310733,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., San Niclà",
-     "nach": "Tschlin, cumün",
-     "lat": 46.85837606,
-     "lon": 10.42347564,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Cuncalada",
-     "nach": "Strada i. E., San Niclà",
-     "lat": 46.86222126,
-     "lon": 10.43207251,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Chaflur",
-     "nach": "Strada i. E., Cuncalada",
-     "lat": 46.86324701,
-     "lon": 10.43656409,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Sclamischot",
-     "nach": "Strada i. E., spv. Chaflur",
-     "lat": 46.87038372,
-     "lon": 10.44525978,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Martina, cunfin",
-     "nach": "Strada i. E., Sclamischot",
-     "lat": 46.88429206,
-     "lon": 10.46374711,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 134,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 21070840,
@@ -7419,149 +4912,13 @@
    "fahrplan_von": "Scuol, Clozza",
    "fahrplan_nach": "Ftan, cumün",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Sent, Sur En",
-     "nach": null,
-     "lat": 46.81626352,
-     "lon": 10.36345021,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En Camping",
-     "nach": "Sent, Sur En",
-     "lat": 46.81854421,
-     "lon": 10.36582176,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Sent, Sur En Camping",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.47,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Sent, via da Crusch",
-     "nach": "Crusch",
-     "lat": 46.81950317,
-     "lon": 10.35840168,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Tuffera",
-     "nach": "Sent, via da Crusch",
-     "lat": 46.81738851,
-     "lon": 10.34688527,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Plaz",
-     "nach": "Sent, Tuffera",
-     "lat": 46.8169336,
-     "lon": 10.33757873,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sala",
-     "nach": "Sent, Plaz",
-     "lat": 46.81672458,
-     "lon": 10.33444361,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Scuol, Chauennas",
-     "nach": "Sent, Sala",
-     "lat": 46.80843099,
-     "lon": 10.32022328,
-     "anteil_kurse": 0.33,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Martina, cunfin",
-     "nach": null,
-     "lat": 46.88429206,
-     "lon": 10.46374711,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Sclamischot",
-     "nach": "Martina, cunfin",
-     "lat": 46.87038372,
-     "lon": 10.44525978,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Chaflur",
-     "nach": "Strada i. E., Sclamischot",
-     "lat": 46.86324701,
-     "lon": 10.43656409,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Cuncalada",
-     "nach": "Strada i. E., spv. Chaflur",
-     "lat": 46.86222126,
-     "lon": 10.43207251,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., San Niclà",
-     "nach": "Strada i. E., Cuncalada",
-     "lat": 46.85837606,
-     "lon": 10.42347564,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Seraplana",
-     "nach": "Strada i. E., San Niclà",
-     "lat": 46.84539493,
-     "lon": 10.41875948,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Ramosch, Fermada",
-     "nach": "Strada i. E., spv. Seraplana",
-     "lat": 46.83171619,
-     "lon": 10.38210822,
-     "anteil_kurse": 0.13,
-     "kurse": 4,
-     "tage": "nur Sa"
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 134,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   },
   {
    "relation": 21070841,
@@ -7575,185 +4932,13 @@
    "fahrplan_von": "Ftan, cumün",
    "fahrplan_nach": "Scuol, Clozza",
    "fehlt_in_osm": [],
-   "teilweise": [
-    {
-     "name": "Scuol, Chauennas",
-     "nach": "Scuol, Clozza",
-     "lat": 46.80843099,
-     "lon": 10.32022328,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sala",
-     "nach": "Scuol, Chauennas",
-     "lat": 46.81672458,
-     "lon": 10.33444361,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Plaz",
-     "nach": "Sent, Sala",
-     "lat": 46.8169336,
-     "lon": 10.33757873,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Tuffera",
-     "nach": "Sent, Plaz",
-     "lat": 46.81738851,
-     "lon": 10.34688527,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, via da Crusch",
-     "nach": "Sent, Tuffera",
-     "lat": 46.81950317,
-     "lon": 10.35840168,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Crusch",
-     "nach": "Sent, via da Crusch",
-     "lat": 46.82024083,
-     "lon": 10.36006356,
-     "anteil_kurse": 0.33,
-     "kurse": 14,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En Camping",
-     "nach": "Crusch",
-     "lat": 46.81854421,
-     "lon": 10.36582176,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Sent, Sur En",
-     "nach": "Sent, Sur En Camping",
-     "lat": 46.81626352,
-     "lon": 10.36345021,
-     "anteil_kurse": 0.24,
-     "kurse": 10,
-     "tage": null
-    },
-    {
-     "name": "Ramosch, Fermada",
-     "nach": "Crusch",
-     "lat": 46.83171619,
-     "lon": 10.38210822,
-     "anteil_kurse": 0.19,
-     "kurse": 8,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Ramosch, Plaz",
-     "nach": "Ramosch, Fermada",
-     "lat": 46.83451245,
-     "lon": 10.38231483,
-     "anteil_kurse": 0.19,
-     "kurse": 8,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Vnà, Jalmèr",
-     "nach": "Ramosch, Plaz",
-     "lat": 46.84260539,
-     "lon": 10.36532769,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Seraplana",
-     "nach": "Ramosch, Fermada",
-     "lat": 46.84539493,
-     "lon": 10.41875948,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Tschlin, Terza Storta",
-     "nach": "Strada i. E., spv. Seraplana",
-     "lat": 46.86635485,
-     "lon": 10.42608075,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Tschlin, cumün",
-     "nach": "Tschlin, Terza Storta",
-     "lat": 46.86819122,
-     "lon": 10.42310733,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., San Niclà",
-     "nach": "Tschlin, cumün",
-     "lat": 46.85837606,
-     "lon": 10.42347564,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Cuncalada",
-     "nach": "Strada i. E., San Niclà",
-     "lat": 46.86222126,
-     "lon": 10.43207251,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., spv. Chaflur",
-     "nach": "Strada i. E., Cuncalada",
-     "lat": 46.86324701,
-     "lon": 10.43656409,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Strada i. E., Sclamischot",
-     "nach": "Strada i. E., spv. Chaflur",
-     "lat": 46.87038372,
-     "lon": 10.44525978,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    },
-    {
-     "name": "Martina, cunfin",
-     "nach": "Strada i. E., Sclamischot",
-     "lat": 46.88429206,
-     "lon": 10.46374711,
-     "anteil_kurse": 0.1,
-     "kurse": 4,
-     "tage": "nur Sa"
-    }
-   ],
+   "teilweise": [],
    "nicht_im_fahrplan": [],
    "ohne_zuordnung": [],
    "kurse_linie": 134,
    "variante_tage": null,
    "prioritaet": "normal",
-   "status": "teilweise"
+   "status": "ok"
   }
  ],
  "osm_ohne_fahrplan": [
@@ -7796,7 +4981,7 @@
    "mode": "bus",
    "betreiber": "PostAuto AG",
    "name": "Bus 821: Müstair → Tirano",
-   "osm_haltestellen": 21,
+   "osm_haltestellen": 20,
    "status": "ohne_fahrplan",
    "prioritaet": "normal",
    "grund": "Liniennummer im Fahrplan nicht gefunden"
@@ -7818,7 +5003,7 @@
    "mode": "bus",
    "betreiber": "PostAuto AG",
    "name": "Bus 331: Davos Platz => Susch (Flüelapass-Linie)",
-   "osm_haltestellen": 13,
+   "osm_haltestellen": 12,
    "status": "ohne_fahrplan",
    "prioritaet": "normal",
    "grund": "Linie im Fahrplan vorhanden, aber keine passende Haltefolge (Richtung/Variante)"
@@ -7917,7 +5102,7 @@
    "mode": "bus",
    "betreiber": "VBD",
    "name": "Bus 312: Dürrboden => Davos Dorf",
-   "osm_haltestellen": 6,
+   "osm_haltestellen": 5,
    "status": "ohne_fahrplan",
    "prioritaet": "normal",
    "grund": "Liniennummer im Fahrplan nicht gefunden"
@@ -7939,7 +5124,7 @@
    "mode": "bus",
    "betreiber": "PostAuto AG",
    "name": "Bus 331: Susch => Davos Platz (Flüelapass-Linie)",
-   "osm_haltestellen": 12,
+   "osm_haltestellen": 11,
    "status": "ohne_fahrplan",
    "prioritaet": "normal",
    "grund": "Linie im Fahrplan vorhanden, aber keine passende Haltefolge (Richtung/Variante)"
@@ -8016,7 +5201,7 @@
    "mode": "bus",
    "betreiber": "ASL",
    "name": "Bus 705: St. Moritz → Livigno",
-   "osm_haltestellen": 23,
+   "osm_haltestellen": 22,
    "status": "ohne_fahrplan",
    "prioritaet": "normal",
    "grund": "Liniennummer im Fahrplan nicht gefunden"
@@ -8027,7 +5212,7 @@
    "mode": "bus",
    "betreiber": "ASL",
    "name": "Bus 705: Livigno → St. Moritz",
-   "osm_haltestellen": 23,
+   "osm_haltestellen": 22,
    "status": "ohne_fahrplan",
    "prioritaet": "normal",
    "grund": "Liniennummer im Fahrplan nicht gefunden"
@@ -8038,7 +5223,7 @@
    "mode": "bus",
    "betreiber": "ASL",
    "name": "Bus 707: Tirano → Livigno",
-   "osm_haltestellen": 7,
+   "osm_haltestellen": 6,
    "status": "ohne_fahrplan",
    "prioritaet": "normal",
    "grund": "Liniennummer im Fahrplan nicht gefunden"
@@ -8049,7 +5234,7 @@
    "mode": "bus",
    "betreiber": "ASL",
    "name": "Bus 707: Livigno → Tirano",
-   "osm_haltestellen": 7,
+   "osm_haltestellen": 6,
    "status": "ohne_fahrplan",
    "prioritaet": "normal",
    "grund": "Liniennummer im Fahrplan nicht gefunden"
