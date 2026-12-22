@@ -56,7 +56,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: tools/loom-bin
-          key: loom-${{ env.LOOM_SHA }}-cbc
+          key: loom-${{ env.LOOM_SHA }}-cbc-${{ hashFiles('patches/loom-*.patch') }}
 
       - name: LOOM bauen
         if: steps.loomcache.outputs.cache-hit != 'true'
@@ -64,6 +64,7 @@ jobs:
           git clone --recurse-submodules https://github.com/ad-freiburg/loom.git tools/loom
           git -C tools/loom checkout "$LOOM_SHA"
           git -C tools/loom submodule update --init --recursive
+          for p in patches/loom-*.patch; do git -C tools/loom apply "$PWD/$p"; done
           cmake -S tools/loom -B tools/loom/build -DCMAKE_BUILD_TYPE=Release
           make -C tools/loom/build -j"$(nproc)" topo loom transitmap
           mkdir -p tools/loom-bin
