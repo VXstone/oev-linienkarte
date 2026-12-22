@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linienfarben – was noch fehlt</title>
+<style>
+  :root { --line:#e4e1d9; --mute:#66635c; }
+  body { margin:0; font:16px/1.45 system-ui,sans-serif; color:#1d1d1b; background:#fff; }
+  main { max-width:860px; margin:0 auto; padding:16px 16px 40px; }
+  h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:18px; margin:26px 0 8px; }
+  p { margin:6px 0; } .mute { color:var(--mute); font-size:14px; }
+  .bar { display:flex; height:14px; border-radius:7px; overflow:hidden; margin:12px 0 8px; }
+  .leg { display:flex; flex-wrap:wrap; gap:4px 16px; font-size:14px; }
+  .sw { display:inline-block; width:11px; height:11px; border-radius:2px; margin-right:5px; vertical-align:-1px; }
+  .ctl { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+  select { font:inherit; padding:8px; border:1px solid var(--line); border-radius:6px; background:#fff; max-width:100%; }
+  .op { border-top:1px solid var(--line); padding:10px 0; }
+  .op b { font-size:16px; } .op .n { color:var(--mute); font-size:14px; margin-left:6px; }
+  .nums { font-variant-numeric:tabular-nums; margin-top:2px; overflow-wrap:anywhere; }
+  table { border-collapse:collapse; width:100%; font-size:15px; } td { border-top:1px solid var(--line); padding:7px 4px; } td:last-child { text-align:right; white-space:nowrap; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Linienfarben: was noch fehlt</h1>
+  <p class="mute" id="stand">Lade …</p>
+  <div class="bar" id="bar"></div><div class="leg" id="leg"></div>
+  <h2>Offene Linien je Betreiber</h2>
+  <p class="mute">Zuoberst steht, wo ein Plan am meisten bringt.</p>
+  <div class="ctl">
+    <select id="art" aria-label="Welche Linien">
+      <option value="grau">Grau: gar keine Farbe</option>
+      <option value="haus">Nur Betreiberfarbe</option>
+      <option value="beide" selected>Grau und nur Betreiberfarbe</option>
+      <option value="osm">Farbe aus OSM, nicht mit Plan geprüft</option>
+    </select>
+    <select id="reg" aria-label="Region"><option value="">Ganze Schweiz</option></select>
+  </div>
+  <div id="list"></div>
+  <h2>Eingelesene Pläne</h2>
+  <table id="pl"></table>
+  <p><a href="linienkarte.html">Zur Linienkarte</a></p>
+</main>
+<script>
+const $ = i => document.getElementById(i), esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const MODE = {bus:"Bus", tram:"Tram", train:"Bahn", metro:"Metro", ferry:"Schiff"};
+const ART = [["plan","aus offiziellem Plan","#1d7a46"],["osm","aus OpenStreetMap","#7fb99a"],["haus","nur Betreiberfarbe","#e8b84a"],["grau","ohne Farbe","#a9a59b"]];
+Promise.all(["farben","index"].map(f => fetch(`data/teile/${f}.json`).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }))).then(([d, ix]) => {
+  const name = Object.fromEntries(ix.teile.map(t => [t.id, t.name])), sum = ART.reduce((s, a) => s + (d.zahl[a[0]] || 0), 0);
+  $("stand").textContent = `Stand ${d.stand.split("-").reverse().join(".")} · ${sum} Linien`;
+  $("bar").innerHTML = ART.map(a => `<div style="width:${100 * (d.zahl[a[0]] || 0) / sum}%;background:${a[2]}"></div>`).join("");
+  $("leg").innerHTML = ART.map(a => `<span><span class="sw" style="background:${a[2]}"></span>${d.zahl[a[0]] || 0} ${a[1]}</span>`).join("");
+  $("reg").innerHTML += [...new Set(d.offen.map(o => o.t))].map(t => `<option value="${esc(t)}">${esc(name[t] || t)}</option>`).join("");
+  const show = () => {
+    const arts = $("art").value === "beide" ? ["grau", "haus"] : [$("art").value];
+    const rows = d.offen.filter(o => !$("reg").value || o.t === $("reg").value).map(o => ({...o, l: [...new Set(arts.flatMap(a => o[a] || []))]})).filter(o => o.l.length)
+      .sort((a, b) => b.l.length - a.l.length || a.b.localeCompare(b.b));
+    $("list").innerHTML = rows.length ? rows.map(o => `<div class="op">${o.farbe && !arts.includes("osm") ? `<span class="sw" style="background:#${esc(o.farbe)}"></span>` : ""}<b>${esc(o.b)}</b><span class="n">${MODE[o.m] || esc(o.m)} · ${esc(name[o.t] || o.t)} · ${o.l.length}</span><div class="nums">${esc(o.l.join(", "))}</div></div>`).join("") : "<p>Nichts offen.</p>";
+  };
+  $("art").onchange = $("reg").onchange = show; show();
+  $("pl").innerHTML = d.plaene.map(p => `<tr><td>${esc(p.name)}</td><td>${p.linien} Linien</td></tr>`).join("");
+}).catch(e => $("stand").textContent = "Liste nicht geladen (" + e.message + ").");
+</script>
+</body>
+</html>

@@ -75,6 +75,11 @@ legt topo dort, wo Gleis und Strasse sich in spitzem Winkel nahe kommen, beide z
 Abschnitt zusammen (Bern Fischermätteli: S-Bahn knickte zur Bushaltestelle ab). Anpassbar
 je Region über `gruppen` in `config/regionen.json`.
 
+**Linienfarben** – Reihenfolge: offizieller Plan (`regeln` in `config/farben.json`), OSM, Hausfarbe des
+Betreibers (`betreiberfarben`, dort anpassen), sonst grau. Neuer Plan: Farben mit
+`pipeline/farben_aus_plan.py` auslesen, Regel ergänzen, dann `pipeline/farben_neu.py` – verteilt nur die
+Farben neu, ohne LOOM. Offene Linien: `web/farben.html`.
+
 **Ganze Schweiz in Teilregionen** – Bus, Tram und Schiff sind in Teilregionen aufgeteilt, die Bahn
 wird landesweit in einem Stück gerechnet (`web/data/teile/`). Jede Linie gehört ganz zu einer
 Teilregion. Die Aufteilung ist eingefroren (`config/teilregionen_linien.json`); neue Linien teilt

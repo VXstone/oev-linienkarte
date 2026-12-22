@@ -132,6 +132,29 @@ def load_rules(path):
     return rules
 
 
+def load_betreiberfarben(path):
+    if not path:
+        return []
+    return [{**b, "_re": re.compile(b["betreiber"], re.I)} for b in json.load(open(path, encoding="utf-8")).get("betreiberfarben", [])]
+
+
+def farbe_bestimmen(rules, hausfarben, route, mode, center, who, osm):
+    """Reihenfolge: offizieller Plan, OSM, Plan-Ersatz (nur_ohne_osm), Hausfarbe des Betreibers, grau. -> (Farbe, Quelle)"""
+    col, src = rule_colour(rules, route, center, who)
+    if col:
+        return col, src
+    if osm and not fast_weiss(osm) and not (mode == "bus" and ist_grau(osm)):
+        return osm, "OSM"
+    col, src = rule_colour(rules, route, center, who, ersatz=True)
+    if col:
+        return col, src
+    marke = "Flixbus" if re.search("flixbus", route.name or "", re.I) else who
+    for b in hausfarben:
+        if b["_re"].search(marke) and (not b.get("art") or mode in b["art"]):
+            return b["farbe"], "Hausfarbe"
+    return GREY, "unbekannt"
+
+
 def load_aliases(path):
     if not path:
         return {}
@@ -149,6 +172,12 @@ def fast_weiss(c):
     return bool(c) and min(int(c[i:i + 2], 16) for i in (0, 2, 4)) >= 0xf0
 
 
+def ist_grau(c):
+    """Mittleres Grau bei Bussen (z. B. Basel) steht für «ohne eigene Farbe»; Schwarz bleibt (Nachtbusse)."""
+    r, g, b = (int(c[i:i + 2], 16) for i in (0, 2, 4))
+    return max(r, g, b) - min(r, g, b) < 0x10 and min(r, g, b) >= 0x60
+
+
 def rule_colour(rules, route, center, who_canon="", ersatz=False):
     """Farbe aus config/farben.json. ersatz=True: nur Regeln mit nur_ohne_osm (gelten, wenn OSM keine Farbe hat)."""
     lat, lon = center
@@ -158,8 +187,8 @@ def rule_colour(rules, route, center, who_canon="", ersatz=False):
         if bool(r.get("nur_ohne_osm")) != ersatz:
             continue
         s, w, n, e = r["bbox"]
-        if route.route_type in r["route"] and r["_re"].search(who) and ref in r["farben"] and s < lat < n and w < lon < e:
-            return r["farben"][ref], r["name"]
+        if route.route_type in r["route"] and r["_re"].search(who) and (ref in r["farben"] or ref.replace(" ", "") in r["farben"]) and s < lat < n and w < lon < e:
+            return r["farben"].get(ref) or r["farben"][ref.replace(" ", "")], r["name"]
     return None, None
 
 
@@ -406,6 +435,7 @@ def main():
     net = TransitRouteNetwork.load(a.network)
     colours = cached_colours(a.pbf) if a.pbf else {}
     rules = load_rules(a.farben)
+    hausfarben = load_betreiberfarben(a.farben)
     aliases = load_aliases(a.betreiber)
     modes = set(a.modes.split(","))
     nur = set(json.load(open(a.nur_linien, encoding="utf-8"))) if a.nur_linien else None
@@ -443,23 +473,18 @@ def main():
             continue
 
         mid = r.geometry.interpolate(0.5, normalized=True)
-        col, src = rule_colour(rules, r, (mid.y, mid.x), who)
-        if not col:
-            col, src = norm_colour(colours.get(rid)), "OSM"
-            if fast_weiss(col):
-                col = None
-        if not col:
-            col, src = rule_colour(rules, r, (mid.y, mid.x), who, ersatz=True)
-        if not col:
-            col, src = GREY, "unbekannt"
+        osm = norm_colour(colours.get(rid))
+        col, src = farbe_bestimmen(rules, hausfarben, r, mode, (mid.y, mid.x), who, osm)
 
         L = lines.setdefault(lid, {"id": lid, "label": ref, "color": col, "farbquelle": src, "mode": mode,
                                    "route": r.route_type, "betreiber": who, "network": r.network,
+                                   "osm_farbe": osm, "mitte": [round(mid.y, 4), round(mid.x, 4)],
                                    "betreiber_osm": [], "namen": [], "relationen": []})
         raw = (r.operator or r.network or "ohne Betreiber").split(";")[0].strip()
         if raw not in L["betreiber_osm"]:
             L["betreiber_osm"].append(raw)   # Originalname(n) aus OSM, für die Anzeige der Zusammenlegung
-        if L["farbquelle"] == "unbekannt" and src != "unbekannt":
+        L["osm_farbe"] = L["osm_farbe"] or osm
+        if L["farbquelle"] in ("unbekannt", "Hausfarbe") and src not in ("unbekannt", "Hausfarbe"):
             L["color"], L["farbquelle"] = col, src
         if r.name and r.name not in L["namen"]:
             L["namen"].append(r.name)

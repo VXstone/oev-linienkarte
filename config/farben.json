@@ -1,5 +1,5 @@
 {
- "_info": "Feste Linienfarben, die vor dem OSM-Tag colour gelten. Eine Regel greift, wenn route, betreiber (Regex auf operator+network) und ref passen und die Linienmitte in bbox [S,W,N,E] liegt. Ortslinien (Nr. < 100) gelten nur in der Agglomeration Bern, weil Biel, Solothurn und Fribourg dieselben Nummern haben. Regionale Libero-Pläne und engadin mobil (Dez. 2026): Farben automatisch aus den Nummern-Kästchen der PDF-Pläne gelesen (skripte/farben_aus_plan.py), gültig im Gebiet des Plans; Bernmobil-Regeln gehen vor. Reihenfolge: Bernmobil-Ortslinien, dann Regionalpläne (zeigen die Regionallinien im Detail), dann Zonenplan Bern für übrige Regionallinien, dann Bahn. nur_ohne_osm: Regel gilt nur, wenn OSM keine Farbe (oder Weiss) hat. Weiss aus OSM gilt als «keine Farbe», weil die Linie sonst unsichtbar wäre.",
+ "_info": "Feste Linienfarben, die vor dem OSM-Tag colour gelten. Eine Regel greift, wenn route, betreiber (Regex auf operator+network) und ref passen und die Linienmitte in bbox [S,W,N,E] liegt. Ortslinien (Nr. < 100) gelten nur in der Agglomeration Bern, weil Biel, Solothurn und Fribourg dieselben Nummern haben. Regionale Libero-Pläne und engadin mobil (Dez. 2026): Farben automatisch aus den Nummern-Kästchen der PDF-Pläne gelesen (skripte/farben_aus_plan.py), gültig im Gebiet des Plans; Bernmobil-Regeln gehen vor. Reihenfolge: Bernmobil-Ortslinien, dann Regionalpläne (zeigen die Regionallinien im Detail), dann Zonenplan Bern für übrige Regionallinien, dann Bahn. nur_ohne_osm: Regel gilt nur, wenn OSM keine Farbe (oder Weiss) hat. Weiss aus OSM gilt als «keine Farbe», weil die Linie sonst unsichtbar wäre. Grau aus OSM bei Bussen gilt wie Weiss als «keine eigene Farbe».",
  "regeln": [
   {
    "name": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027) – Ortslinien",
@@ -487,56 +487,198 @@
    }
   },
   {
-   "name": "TNW Liniennetz Basel und Umgebung – Bus (grau, ohne eigene Farbe)",
-   "_plan": "basel",
-   "nur_ohne_osm": true,
+   "name": "tpg Plan de réseau Genève (ab 13.12.2026)",
+   "_plan": "genf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram",
+    "light_rail"
+   ],
+   "betreiber": "tpg|transports publics genevois",
+   "bbox": [
+    46.05,
+    5.85,
+    46.45,
+    6.45
+   ],
+   "farben": {
+    "818": "803207",
+    "76": "005e63",
+    "64": "ee41aa",
+    "32": "67c9bb",
+    "71": "005e63",
+    "2": "c3e86c",
+    "271": "fcc313",
+    "42": "00afab",
+    "66": "f196ce",
+    "51": "00afab",
+    "80": "f196ce",
+    "83": "ee41aa",
+    "52": "67c9bb",
+    "47": "00afab",
+    "39": "00afab",
+    "68": "ee41aa",
+    "33": "00afab",
+    "20": "62a70f",
+    "23": "8f489a",
+    "70": "00afab",
+    "28": "9579d3",
+    "50": "00afab",
+    "78": "005e63",
+    "30": "00afab",
+    "812": "6a9b53",
+    "15": "774e29",
+    "31": "00afab",
+    "7": "62a70f",
+    "53": "67c9bb",
+    "5": "3db5e6",
+    "22": "410099",
+    "11": "9579d3",
+    "25": "ab6c11",
+    "73": "005e63",
+    "74": "67c9bb",
+    "67": "f196ce",
+    "6": "009bdf",
+    "46": "00afab",
+    "44": "00afab",
+    "60": "ee41aa",
+    "55": "005e63",
+    "82": "ee41aa",
+    "48": "67c9bb",
+    "41": "00afab",
+    "57": "67c9bb",
+    "81": "f196ce",
+    "35": "67c9bb",
+    "36": "005e63",
+    "14": "410099",
+    "38": "005e63",
+    "12": "ffa500",
+    "45": "67c9bb",
+    "17": "3db5e6",
+    "274": "f172ac",
+    "21": "6f1d46",
+    "29": "ed0180",
+    "40": "67c9bb",
+    "91": "005e63",
+    "8": "774e29",
+    "75": "005e63",
+    "19": "ab6c11",
+    "59": "005e63",
+    "3": "8f489a",
+    "10": "00754a",
+    "37": "005e63",
+    "9": "d8292f",
+    "92": "67c9bb",
+    "69": "f196ce",
+    "43": "67c9bb",
+    "62": "ee41aa",
+    "54": "67c9bb",
+    "272": "00a89f",
+    "34": "67c9bb",
+    "58": "00afab",
+    "72": "67c9bb",
+    "84": "f196ce",
+    "18": "8f489a",
+    "61": "f196ce",
+    "1": "410099"
+   }
+  },
+  {
+   "name": "Transreno Zonenplan Chur (ab 13.12.2026)",
+   "_plan": "transreno",
    "route": [
     "bus",
     "trolleybus"
    ],
-   "betreiber": "bvb|blt|aagl",
+   "betreiber": ".",
    "bbox": [
-    47.4,
-    7.38,
-    47.68,
-    7.82
+    46.8,
+    9.38,
+    46.94,
+    9.64
    ],
    "farben": {
-    "30": "adafaf",
-    "31": "adafaf",
-    "32": "adafaf",
-    "34": "adafaf",
-    "36": "adafaf",
-    "45": "adafaf",
-    "47": "adafaf",
-    "48": "adafaf",
-    "58": "adafaf",
-    "59": "adafaf",
-    "61": "adafaf",
-    "62": "adafaf",
-    "65": "adafaf",
-    "66": "adafaf",
-    "69": "adafaf",
-    "77": "adafaf",
-    "81": "adafaf",
-    "82": "adafaf",
-    "83": "adafaf",
-    "33": "cfd0d0",
-    "35": "cfd0d0",
-    "37": "cfd0d0",
-    "38": "cfd0d0",
-    "42": "cfd0d0",
-    "46": "cfd0d0",
-    "49": "cfd0d0",
-    "50": "cfd0d0",
-    "56": "cfd0d0",
-    "60": "cfd0d0",
-    "63": "cfd0d0",
-    "64": "cfd0d0",
-    "67": "cfd0d0",
-    "68": "cfd0d0",
-    "80": "cfd0d0",
-    "85": "cfd0d0"
+    "4": "006bb6",
+    "6": "0facca",
+    "9": "b1790b",
+    "10": "00ab67",
+    "11": "00ab67",
+    "12": "00ab67",
+    "18": "c35f23",
+    "30": "ed1b34",
+    "31": "ed1b34",
+    "32": "ed1b34",
+    "2": "ffe600"
+   },
+   "_hinweis": "In OSM steht als Betreiber teils «BuS», teils «CHUR BUS», darum nur über das Gebiet."
+  },
+  {
+   "name": "SBB Liniennetzplan Fernverkehr (ab 13.12.2026)",
+   "_plan": "fernverkehr",
+   "route": [
+    "train"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    45.7,
+    5.8,
+    47.95,
+    10.6
+   ],
+   "_hinweis": "IC4: Zürich–Schaffhausen, im Plan ohne Nummer dunkelgrau. Nummern ohne Leerzeichen (IC 1 = IC1).",
+   "farben": {
+    "IC1": "e33d2d",
+    "IC2": "8781bd",
+    "IC3": "00984a",
+    "IC4": "58595b",
+    "IC5": "f7941d",
+    "IC6": "8dc63f",
+    "IC8": "009bdf",
+    "IC21": "ffc708",
+    "IC51": "b11116",
+    "IC61": "ef5ba1",
+    "IC81": "6aa3bb",
+    "IR13": "24b1b2",
+    "IR15": "13b795",
+    "IR16": "9f6f32",
+    "IR17": "22539c",
+    "IR26": "af888a",
+    "IR27": "5b6e25",
+    "IR35": "005b23",
+    "IR36": "ad227a",
+    "IR37": "b9d989",
+    "IR46": "006d8a",
+    "IR55": "aba000",
+    "IR56": "b455a0",
+    "IR57": "7d8846",
+    "IR65": "007dbe",
+    "IR66": "24b1b2",
+    "IR70": "f391bc",
+    "IR75": "744c97",
+    "IR90": "007ca2",
+    "IR95": "842b71",
+    "RE33": "006767",
+    "RE34": "8a73b4",
+    "RE37": "f9aa8f",
+    "RE48": "baa871"
+   }
+  },
+  {
+   "name": "SBB Liniennetzplan Fernverkehr – RE6 Neuchâtel–La Chaux-de-Fonds",
+   "_plan": "fernverkehr",
+   "route": [
+    "train"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.95,
+    6.75,
+    47.15,
+    7.0
+   ],
+   "farben": {
+    "RE6": "56174b"
    }
   },
   {
@@ -624,6 +766,115 @@
     "RE7": "800041",
     "R9": "a5a322"
    }
+  }
+ ],
+ "betreiberfarben_info": "Hausfarbe, wenn eine Linie weder im Plan noch in OSM eine eigene Farbe hat. Erste passende Zeile gilt (Ausdruck auf vereinheitlichten Betreiber; optional art = nur dieses Verkehrsmittel). Ungefähre Farbtöne; quelle sagt, woher.",
+ "betreiberfarben": [
+  {
+   "betreiber": "^(vbz|vbg|vzo|szu auto|azzk)\\b",
+   "farbe": "82bfe7",
+   "quelle": "ZVV-Plan: Standardfarbe Bus",
+   "art": [
+    "bus"
+   ]
+  },
+  {
+   "betreiber": "^(postauto|paz\\b|tpb: pag|carpostal|autopostale)",
+   "farbe": "ffcc00",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^tpf\\b",
+   "farbe": "8c1d40",
+   "quelle": "Angabe Daniel: weinrot"
+  },
+  {
+   "betreiber": "^blt\\b",
+   "farbe": "f7d417",
+   "quelle": "Angabe Daniel: gelb"
+  },
+  {
+   "betreiber": "^bvb\\b",
+   "farbe": "009640",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^vbl\\b",
+   "farbe": "0072bc",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^rbs\\b",
+   "farbe": "ee7203",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^bernmobil",
+   "farbe": "e2001a",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^tpg\\b",
+   "farbe": "ff7900",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^(sbb|sbb gmbh)$",
+   "farbe": "eb0000",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^bls$",
+   "farbe": "9ab800",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^rhb$",
+   "farbe": "d50b1b",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^(mgb|matterhorn gotthard)",
+   "farbe": "c8102e",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^(zb|zentralbahn)$",
+   "farbe": "c4122f",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^mob$",
+   "farbe": "003a70",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "flixbus",
+   "farbe": "73d700",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^euronight",
+   "farbe": "1f2a5a",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^(db |deutsche bahn)",
+   "farbe": "ec0016",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": "^öbb",
+   "farbe": "e2002a",
+   "quelle": "ungefähre Hausfarbe"
+  },
+  {
+   "betreiber": ".",
+   "farbe": "3b8fc4",
+   "quelle": "einheitliches Schiffsblau",
+   "art": [
+    "ferry"
+   ]
   }
  ]
 }

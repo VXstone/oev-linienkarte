@@ -217,6 +217,8 @@ def main():
 
     if teile is None or teile:
         teile_rechnen(a, out, work, binp, teile)
+        # Liste der Linien ohne Planfarbe (web/farben.html); im eigenen Prozess, weil farben_neu shapely braucht
+        subprocess.run([sys.executable, str(ROOT / "pipeline/farben_neu.py"), "--farben", a.farben, "--data", str(out)], check=True)
 
     # Regionen, deren Kartendaten nicht mehr da sind, aus der Auswahl nehmen
     by_id = {k: v for k, v in by_id.items() if (out / k / "loom.json").exists()}
