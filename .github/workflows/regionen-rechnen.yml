@@ -127,6 +127,11 @@ jobs:
             --network data/work/network.pkl --pbf data/raw/switzerland.osm.pbf \
             --loom-bin tools/loom-bin ${ONLY:+--only "$ONLY"}
 
+      - name: Vollständigkeit prüfen (jede Haltestelle auf der gezeichneten Linie?)
+        continue-on-error: true
+        run: |
+          uv run --project tools/transitforge python pipeline/vollstaendig.py data/work/network.pkl web/data/teile/*/ | tee web/data/teile/vollstaendig.txt
+
       # ---------- Fahrplan-Abgleich (Prüfliste) ----------
       - name: Fahrplan (GTFS) finden
         id: gtfs

@@ -363,12 +363,17 @@ def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_day
         osm_keys = set(k2 for k2 in keys if k2)
         fehlt, teilweise, seen = [], [], set()
         pjs = sorted(pj)
-        for i1, i2 in zip(pjs, pjs[1:]):
-            a, b = pat[i1], pat[i2]
+        # None = vor dem ersten bzw. nach dem letzten OSM-Halt (Linie endet in OSM zu früh)
+        for i1, i2 in [(None, pjs[0])] + list(zip(pjs, pjs[1:])) + [(pjs[-1], None)]:
+            a, b = (None if x is None else pat[x] for x in (i1, i2))
             den, cnt, prev, with_k, order = 0, Counter(), {}, defaultdict(list), []
             for p2, c2 in sorted(patterns[k].items(), key=lambda x: x[0] != pat):
-                if a in p2 and b in p2:
-                    ia, ib = p2.index(a), p2.index(b)
+                if len(pjs) > 1 and (a is None or b is None):   # Richtung über die anderen OSM-Halte sichern
+                    x, y = (pat[pjs[0]], pat[pjs[1]]) if a is None else (pat[pjs[-2]], pat[pjs[-1]])
+                    if x not in p2 or y not in p2 or p2.index(x) >= p2.index(y):
+                        continue
+                if (a is None or a in p2) and (b is None or b in p2):
+                    ia, ib = -1 if a is None else p2.index(a), len(p2) if b is None else p2.index(b)
                     if ia < ib:
                         den += c2
                         for jj in range(ia + 1, ib):
@@ -377,7 +382,7 @@ def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_day
                                 continue
                             if kk not in cnt:
                                 order.append(kk)
-                                prev[kk] = p2[jj - 1]
+                                prev[kk] = p2[jj - 1] if jj else None
                             cnt[kk] += c2
                             with_k[kk].append(p2)
             for kk in order:
@@ -453,7 +458,7 @@ def write_md(path, reg, rows, unmatched, gtfs_only, stand, ref_dates=()):
          f"{len(tw)} nur mit Halten, die ein Teil der Kurse bedient. "
          f"{len(unmatched)} ohne Fahrplan-Gegenstück; {len(gtfs_only)} Fahrplan-Linien ohne OSM-Relation.", "",
          "Lesehilfe:",
-         "- **Fehlt in OSM**: Auf diesem Abschnitt hält mindestens die Hälfte der Kurse in dieser Richtung dort, "
+         "- **Fehlt in OSM**: Auf diesem Abschnitt (oder am Linienende) hält mindestens die Hälfte der Kurse in dieser Richtung dort, "
          "die Relation führt die Haltestelle aber nicht. Prozent = Anteil der Kurse auf dem Abschnitt "
          "(Kurse zwischen den beiden benachbarten OSM-Haltestellen, gleiche Richtung).",
          "- **Nur Teil der Kurse**: weniger als die Hälfte der Kurse hält dort (z. B. Randzeiten, andere "

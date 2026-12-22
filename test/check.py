@@ -44,6 +44,8 @@ def von(nr):
     return {nm.get(f["properties"][k]) for f in e for k in ("from", "to")}, km
 h, km = von("86")
 need({"Wende Anfang", "Wende Ende"} <= h and 0.33 < km < 0.43, f"Linie 86 (Wende am Ende) bis zur Endstation, einmal gezeichnet ({km:.2f} km, Soll 0,38)")
+h, km = von("84")
+need({"Kante Anfang", "Kante Mitte", "Kante Ende"} <= h and 0.62 < km < 0.75, f"Linie 84: Haltekante als Weg und fehlender Endhalt ({km:.2f} km, Soll 0,68; {sorted(h)})")
 h, km = von("85")
 need({"Kreisel West", "Kreisel Ost"} <= h and 0.34 < km < 0.44, f"Linie 85: im Kreisel nur ein Bogen ({km:.2f} km, Soll 0,39)")
 sys.exit(0 if ok else 1)

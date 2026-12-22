@@ -277,7 +277,7 @@ def stop_cuts(line, stops):
             if d <= last + 1e-6:
                 continue
         name = (s.name or "").strip()
-        out.append((d, slug(name) if name else f"stop{s.osm_id}", name or str(s.osm_id)))
+        out.append((d, slug(name) if name else f"stop{s.osm_id}", name))
         last = d
     return out
 
