@@ -144,11 +144,19 @@ def canonical(name, aliases):
     return aliases.get(n.lower(), n)
 
 
-def rule_colour(rules, route, center, who_canon=""):
+def fast_weiss(c):
+    """Weiss als Linienfarbe in OSM heisst «keine eigene Farbe» (z. B. Busse in Zürich) und wäre unsichtbar."""
+    return bool(c) and min(int(c[i:i + 2], 16) for i in (0, 2, 4)) >= 0xf0
+
+
+def rule_colour(rules, route, center, who_canon="", ersatz=False):
+    """Farbe aus config/farben.json. ersatz=True: nur Regeln mit nur_ohne_osm (gelten, wenn OSM keine Farbe hat)."""
     lat, lon = center
     who = f"{who_canon} {route.operator or ''} {route.network or ''}"
     ref = (route.ref or "").strip()
     for r in rules:
+        if bool(r.get("nur_ohne_osm")) != ersatz:
+            continue
         s, w, n, e = r["bbox"]
         if route.route_type in r["route"] and r["_re"].search(who) and ref in r["farben"] and s < lat < n and w < lon < e:
             return r["farben"][ref], r["name"]
@@ -377,6 +385,10 @@ def main():
         col, src = rule_colour(rules, r, (mid.y, mid.x), who)
         if not col:
             col, src = norm_colour(colours.get(rid)), "OSM"
+            if fast_weiss(col):
+                col = None
+        if not col:
+            col, src = rule_colour(rules, r, (mid.y, mid.x), who, ersatz=True)
         if not col:
             col, src = GREY, "unbekannt"
 

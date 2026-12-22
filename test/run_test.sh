@@ -29,3 +29,4 @@ $RUN pipeline/zuteilung.py test/out/test.pkl --betreiber config/betreiber.json -
 $RUN pipeline/run_regions.py --network test/out/test.pkl --pbf test/out/test.osm.pbf --loom-bin "$LOOM_BIN" \
      --config test/regionen_test.json --out test/out/web --work test/out/work --teile-config test/teilregionen_test.json --only teile
 python3 test/check_teile.py test/out/web/teile || exit 1
+$RUN test/check_farben.py || exit 1

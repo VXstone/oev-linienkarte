@@ -1,5 +1,5 @@
 {
- "_info": "Feste Linienfarben, die vor dem OSM-Tag colour gelten. Eine Regel greift, wenn route, betreiber (Regex auf operator+network) und ref passen und die Linienmitte in bbox [S,W,N,E] liegt. Ortslinien (Nr. < 100) gelten nur in der Agglomeration Bern, weil Biel, Solothurn und Fribourg dieselben Nummern haben. Regionale Libero-Pläne und engadin mobil (Dez. 2026): Farben automatisch aus den Nummern-Kästchen der PDF-Pläne gelesen (skripte/farben_aus_plan.py), gültig im Gebiet des Plans; Bernmobil-Regeln gehen vor. Reihenfolge: Bernmobil-Ortslinien, dann Regionalpläne (zeigen die Regionallinien im Detail), dann Zonenplan Bern für übrige Regionallinien, dann Bahn.",
+ "_info": "Feste Linienfarben, die vor dem OSM-Tag colour gelten. Eine Regel greift, wenn route, betreiber (Regex auf operator+network) und ref passen und die Linienmitte in bbox [S,W,N,E] liegt. Ortslinien (Nr. < 100) gelten nur in der Agglomeration Bern, weil Biel, Solothurn und Fribourg dieselben Nummern haben. Regionale Libero-Pläne und engadin mobil (Dez. 2026): Farben automatisch aus den Nummern-Kästchen der PDF-Pläne gelesen (skripte/farben_aus_plan.py), gültig im Gebiet des Plans; Bernmobil-Regeln gehen vor. Reihenfolge: Bernmobil-Ortslinien, dann Regionalpläne (zeigen die Regionallinien im Detail), dann Zonenplan Bern für übrige Regionallinien, dann Bahn. nur_ohne_osm: Regel gilt nur, wenn OSM keine Farbe (oder Weiss) hat. Weiss aus OSM gilt als «keine Farbe», weil die Linie sonst unsichtbar wäre.",
  "regeln": [
   {
    "name": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027) – Ortslinien",
@@ -325,6 +325,218 @@
     "610": "ffed00",
     "611": "ffed00",
     "620": "f9ac00"
+   }
+  },
+  {
+   "name": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Tram",
+   "_plan": "zuerich",
+   "route": [
+    "tram",
+    "light_rail"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.28,
+    8.33,
+    47.53,
+    8.75
+   ],
+   "farben": {
+    "2": "e7000e",
+    "3": "009a38",
+    "4": "46398e",
+    "5": "905722",
+    "6": "d89d3e",
+    "7": "000000",
+    "8": "a6c700",
+    "9": "46398e",
+    "10": "e82788",
+    "11": "009a38",
+    "12": "85cfe0",
+    "13": "ffd200",
+    "14": "00a1e5",
+    "15": "e7000e",
+    "17": "9e1762",
+    "20": "9e1762",
+    "50": "000000",
+    "51": "000000"
+   }
+  },
+  {
+   "name": "ZVV Liniennetz Stadt Zürich (13.12.2026–27.7.2027) – Bus",
+   "_plan": "zuerich",
+   "route": [
+    "bus",
+    "trolleybus"
+   ],
+   "betreiber": "vbz|verkehrsbetriebe zürich",
+   "bbox": [
+    47.28,
+    8.33,
+    47.53,
+    8.75
+   ],
+   "farben": {
+    "31": "9fa3cd",
+    "32": "dab2d2",
+    "33": "e9e6a5",
+    "46": "c5dfa5",
+    "61": "a29a91",
+    "62": "d7ccbc",
+    "72": "d8aa99",
+    "80": "d5ddbe",
+    "89": "d7ccbc"
+   }
+  },
+  {
+   "name": "ZVV Liniennetz Stadt Zürich – Bus ohne eigene Farbe (hellblau)",
+   "_plan": "zuerich",
+   "nur_ohne_osm": true,
+   "route": [
+    "bus",
+    "trolleybus"
+   ],
+   "betreiber": "vbz|verkehrsbetriebe zürich|vbg|vzo|szu",
+   "bbox": [
+    47.28,
+    8.33,
+    47.53,
+    8.75
+   ],
+   "farben": {
+    "37": "82bfe7",
+    "38": "82bfe7",
+    "39": "82bfe7",
+    "40": "82bfe7",
+    "42": "82bfe7",
+    "43": "82bfe7",
+    "44": "82bfe7",
+    "45": "82bfe7",
+    "64": "82bfe7",
+    "66": "82bfe7",
+    "67": "82bfe7",
+    "69": "82bfe7",
+    "70": "82bfe7",
+    "75": "82bfe7",
+    "76": "82bfe7",
+    "77": "82bfe7",
+    "78": "82bfe7",
+    "83": "82bfe7",
+    "91": "82bfe7",
+    "99": "82bfe7",
+    "151": "82bfe7",
+    "161": "82bfe7",
+    "165": "82bfe7",
+    "184": "82bfe7",
+    "185": "82bfe7",
+    "307": "82bfe7",
+    "444": "82bfe7",
+    "445": "82bfe7",
+    "485": "82bfe7",
+    "492": "82bfe7",
+    "701": "82bfe7",
+    "702": "82bfe7",
+    "703": "82bfe7",
+    "704": "82bfe7",
+    "742": "82bfe7",
+    "743": "82bfe7",
+    "745": "82bfe7",
+    "751": "82bfe7",
+    "752": "82bfe7",
+    "754": "82bfe7",
+    "759": "82bfe7",
+    "760": "82bfe7",
+    "761": "82bfe7",
+    "762": "82bfe7",
+    "768": "82bfe7",
+    "781": "82bfe7",
+    "787": "82bfe7",
+    "912": "82bfe7",
+    "916": "82bfe7"
+   }
+  },
+  {
+   "name": "TNW Liniennetz Basel und Umgebung (ab 13.12.2026) – Tram",
+   "_plan": "basel",
+   "route": [
+    "tram",
+    "light_rail"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.4,
+    7.38,
+    47.68,
+    7.82
+   ],
+   "_hinweis": "3 und 8: im Ausland heller gezeichnet (anderer Tarif), hier die Hauptfarbe. Busse 3, 6, 16 aus Deutschland haben dieselben Nummern, darum nur Tram.",
+   "farben": {
+    "1": "7c4425",
+    "2": "a47e42",
+    "3": "364093",
+    "6": "0068b2",
+    "8": "ed6aa4",
+    "10": "fec800",
+    "11": "e7000e",
+    "12": "8f6da8",
+    "14": "f17900",
+    "15": "00943d",
+    "16": "a6c700",
+    "17": "00a1e5",
+    "21": "00a192"
+   }
+  },
+  {
+   "name": "TNW Liniennetz Basel und Umgebung – Bus (grau, ohne eigene Farbe)",
+   "_plan": "basel",
+   "nur_ohne_osm": true,
+   "route": [
+    "bus",
+    "trolleybus"
+   ],
+   "betreiber": "bvb|blt|aagl",
+   "bbox": [
+    47.4,
+    7.38,
+    47.68,
+    7.82
+   ],
+   "farben": {
+    "30": "adafaf",
+    "31": "adafaf",
+    "32": "adafaf",
+    "34": "adafaf",
+    "36": "adafaf",
+    "45": "adafaf",
+    "47": "adafaf",
+    "48": "adafaf",
+    "58": "adafaf",
+    "59": "adafaf",
+    "61": "adafaf",
+    "62": "adafaf",
+    "65": "adafaf",
+    "66": "adafaf",
+    "69": "adafaf",
+    "77": "adafaf",
+    "81": "adafaf",
+    "82": "adafaf",
+    "83": "adafaf",
+    "33": "cfd0d0",
+    "35": "cfd0d0",
+    "37": "cfd0d0",
+    "38": "cfd0d0",
+    "42": "cfd0d0",
+    "46": "cfd0d0",
+    "49": "cfd0d0",
+    "50": "cfd0d0",
+    "56": "cfd0d0",
+    "60": "cfd0d0",
+    "63": "cfd0d0",
+    "64": "cfd0d0",
+    "67": "cfd0d0",
+    "68": "cfd0d0",
+    "80": "cfd0d0",
+    "85": "cfd0d0"
    }
   },
   {
