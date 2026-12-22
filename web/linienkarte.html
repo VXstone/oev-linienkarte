@@ -103,7 +103,7 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
       </div>
       <div class="row">
         <label class="opt"><input type="checkbox" id="stops" checked> Haltestellen</label>
-        <label class="opt"><input type="checkbox" id="names" checked> Namen (ab Zoom 15)</label>
+        <label class="opt"><input type="checkbox" id="names" checked> Namen</label>
       </div>
       <div class="row">
         <select id="base" aria-label="Hintergrundkarte">
@@ -365,40 +365,62 @@ const SR=R;   // gleiche Zeichenfläche wie die Linien: eine zweite darüber wü
 function buildStations(){
   const serve=new Map();  // Knoten -> Linien, die dort halten
   for(const e of edges)for(const nid of [e.from,e.to]){const n=nodes.get(nid);if(!n||!n.name)continue;if(!serve.has(nid))serve.set(nid,new Set());for(const id of e.order)if(!n.ns.has(id))serve.get(nid).add(id)}
+  // Endstationen: Knoten, an dem genau ein Abschnitt einer Linie hängt
+  const deg=new Map();
+  for(const e of edges)for(const nid of [e.from,e.to])for(const id of e.order){const k=nid+"\n"+id;deg.set(k,(deg.get(k)||0)+1)}
   const byName=new Map();
-  for(const [nid,set] of serve){const n=nodes.get(nid);if(!byName.has(n.name))byName.set(n.name,[]);byName.get(n.name).push({ll:n.ll,lines:set})}
+  for(const [nid,set] of serve){const n=nodes.get(nid);if(!byName.has(n.name))byName.set(n.name,[]);byName.get(n.name).push({ll:n.ll,lines:set,end:[...set].filter(id=>deg.get(nid+"\n"+id)===1)})}
   stations=[];
   for(const [name,arr] of byName){
     const cl=[];
     for(const a of arr){let c=cl.find(c=>Math.abs(c.lat-a.ll[0])<.00045&&Math.abs(c.lon-a.ll[1])<.00065);   // ca. 50 m
-      if(!c){c={name,lat:0,lon:0,n:0,lines:new Set()};cl.push(c)}
-      c.lat=(c.lat*c.n+a.ll[0])/(c.n+1);c.lon=(c.lon*c.n+a.ll[1])/(c.n+1);c.n++;a.lines.forEach(x=>c.lines.add(x))}
+      if(!c){c={name,lat:0,lon:0,n:0,lines:new Set(),ends:new Set()};cl.push(c)}
+      c.lat=(c.lat*c.n+a.ll[0])/(c.n+1);c.lon=(c.lon*c.n+a.ll[1])/(c.n+1);c.n++;a.lines.forEach(x=>c.lines.add(x));a.end.forEach(x=>c.ends.add(x))}
     stations.push(...cl);
   }
-  // wichtige Haltestellen (viele Linien) zuerst beschriften
-  stations.sort((a,b)=>b.lines.size-a.lines.size);
+  // Bedeutung einer Haltestelle: Bahnhof, Endstationen, Anzahl Linien und ob sie im Umkreis von rund 700 m die
+  // wichtigste ist (Umsteigehaltestelle im Dorf). Nacht- und Fernbusse zählen nicht mit.
+  const tag=id=>{const m=lines[id].mode;return m!=="night"&&m!=="coach"},GR=.0065,grid=new Map(),key=(a,b)=>a+"_"+b;
+  for(const st of stations){
+    const ls=[...st.lines].filter(tag);st.nl=ls.length;st.rail=ls.filter(id=>lines[id].mode==="train"||lines[id].mode==="metro").length;
+    st.ne=[...st.ends].filter(tag).length;
+    const k=key(Math.floor(st.lat/GR),Math.floor(st.lon/(GR*1.45)));if(!grid.has(k))grid.set(k,[]);grid.get(k).push(st);
+  }
+  for(const st of stations){
+    st.top=st.nl>=3;const a=Math.floor(st.lat/GR),b=Math.floor(st.lon/(GR*1.45));
+    if(st.top)for(let i=-1;i<2&&st.top;i++)for(let j=-1;j<2&&st.top;j++)for(const o of grid.get(key(a+i,b+j))||[])
+      if(o!==st&&o.nl>st.nl&&Math.hypot((o.lat-st.lat)*111,(o.lon-st.lon)*76)<.7){st.top=false;break}
+    st.score=(st.rail?30+3*st.rail:0)+4*Math.min(st.ne,5)+Math.min(st.nl,20)+(st.top?6:0);
+    st.hub=st.rail>0||st.ne>0||st.top;
+  }
+  stations.sort((a,b)=>b.score-a.score);
   drawStations();
 }
 let stLayers=[];
 function drawStations(){
   for(const l of stLayers)map.removeLayer(l);stLayers=[];
   if(!$("stops").checked)return;
-  const z=map.getZoom();if(z<12.5)return;
+  const z=map.getZoom(),alle=z>=12.5;   // weiter weg: nur Knoten, für deren Namen Platz ist
+  const mind=alle?0:z>=10.5?5:z>=9?39:51,luft=z>=15?0:z>=12.5?10:18;
   const r=z>=16?5:z>=15?4:z>=14?3:2.2;
-  const view=map.getBounds().pad(.1),labels=$("names").checked&&z>=15,boxes=[],named=new Set();
+  const view=map.getBounds().pad(.1),labels=$("names").checked,boxes=[],named=new Set();
   for(const st of stations){
+    if(!alle&&(!st.hub||st.score<mind))continue;
     if(!view.contains([st.lat,st.lon]))continue;
     let any=false;for(const id of st.lines)if(visible(id)){any=true;break}
     if(!any)continue;
-    const big=st.lines.size>=6;
+    const big=st.lines.size>=6||(z<15&&st.hub);
+    let label=null;
+    if(labels&&(z>=15||st.hub)&&!named.has(st.name)){   // jeden Namen nur einmal beschriften (wichtigster Haltepunkt)
+      const pt=map.latLngToContainerPoint([st.lat,st.lon]),w=st.name.length*6.6+8,h=16;
+      const bx={x:pt.x+r+3,y:pt.y-h/2,w,h};
+      if(!boxes.some(b=>bx.x-luft<b.x+b.w&&b.x<bx.x+bx.w+luft&&bx.y-luft<b.y+b.h&&b.y<bx.y+bx.h+luft)){boxes.push(bx);named.add(st.name);label=1}
+    }
+    if(!alle&&labels&&!label)continue;
     const m=L.circleMarker([st.lat,st.lon],{renderer:SR,radius:big?r*1.25:r,weight:big?2:1.5,color:"#1d1d1b",fillColor:"#fff",fillOpacity:1});
     m.bindTooltip(()=>`<b>${esc(st.name)}</b><br>${[...st.lines].filter(visible).map(id=>esc(lines[id].label)).sort((a,b)=>num(a)-num(b)).join(" · ")}`);
     m.addTo(map);stLayers.push(m);
-    if(labels&&!named.has(st.name)){   // jeden Namen nur einmal beschriften (Haltepunkt mit den meisten Linien)
-      const pt=map.latLngToContainerPoint([st.lat,st.lon]),w=st.name.length*6.6+8,h=16;
-      const bx={x:pt.x+r+3,y:pt.y-h/2,w,h};
-      if(boxes.some(b=>bx.x<b.x+b.w&&b.x<bx.x+bx.w&&bx.y<b.y+b.h&&b.y<bx.y+bx.h))continue;
-      boxes.push(bx);named.add(st.name);
+    if(label){
       const t=L.marker([st.lat,st.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"stlabel",html:`<span>${esc(st.name)}</span>`,iconSize:[0,0],iconAnchor:[-(r+3),8]})});
       t.addTo(map);stLayers.push(t);
     }

@@ -4,3 +4,4 @@ tools/
 test/out/
 __pycache__/
 *.pkl
+data/plaene/
