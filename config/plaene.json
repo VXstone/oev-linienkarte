@@ -1,5 +1,5 @@
 {
-  "_info": "Quellen für offizielle Liniennetzpläne. pipeline/plaene_holen.py lädt sie (Workflow «Pläne holen»), liest nur die Linienfarben aus und schreibt config/farben_auto.json. Die PDF-Dateien selbst werden nicht eingecheckt. seiten: Übersichtsseiten, deren PDF-Links zum Muster passen; plaene: einzelne Adressen. aus: Muster, die übersprungen werden. pause_s: Sekunden zwischen zwei Abrufen je Server (Postauto antwortet sonst nicht mehr).",
+  "_info": "Quellen für offizielle Liniennetzpläne. pipeline/plaene_holen.py lädt sie (Workflow «Pläne holen»), liest nur die Linienfarben aus und schreibt config/farben_auto.json. Die PDF-Dateien selbst werden nicht eingecheckt. seiten: Übersichtsseiten, deren PDF-Links zum Muster passen; plaene: einzelne Adressen. aus: Muster, die übersprungen werden. pause_s: Sekunden zwischen zwei Abrufen je Server (Postauto antwortet sonst nicht mehr). neu_pro_lauf: höchstens so viele neue Pläne je Server und Lauf, der Rest folgt in den nächsten Nächten.",
   "seiten": [
     {
       "von": "Postauto",
@@ -24,10 +24,12 @@
       "url": "https://www.zvb.ch/fileadmin/Files/Fahrplan/Seetal/2026/Liniennetzplan.pdf"
     }
   ],
+  "zvv_nummern": [1, 2, 3, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 40, 41, 42, 43, 51, 52, 60, 61, 62, 63, 64, 70, 71],
   "zvv_regionalnetz": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/{:02d}-regionalnetz.pdf",
   "aus": "bahnhof|haltestellenplan|umgebungsplan|fahrplan-|horaire|tarif|libero-(bern-west|bielersee|lyss|worb|thun|bern-und)|laengenberg|zonenplan|plan-de-zones",
+  "neu_pro_lauf": 20,
   "pause_s": {
-    "www.postauto.ch": 12,
+    "www.postauto.ch": 20,
     "www.zvv.ch": 4
   }
 }

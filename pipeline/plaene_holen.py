@@ -54,7 +54,7 @@ def hole(url):
     if not erlaubt(url):
         raise RuntimeError("laut robots.txt nicht erlaubt")
     host = urllib.parse.urlsplit(url).netloc
-    if AUSFALL[host] >= 3:
+    if AUSFALL[host] >= 2:
         raise RuntimeError("Server antwortet nicht mehr, für diesen Lauf übersprungen")
     warten = max(PAUSE.get(host, 2), float(ROBOTS[host].crawl_delay(UA) or 0) if ROBOTS[host].default_entry or ROBOTS[host].entries else 0)
     time.sleep(max(0.0, LETZTER.get(host, 0) + warten - time.time()))
@@ -63,7 +63,9 @@ def hole(url):
         AUSFALL[host] = 0
         return b
     except Exception as e:
-        if "timed out" in str(e):
+        if "refused" in str(e):   # Server will gerade nicht mehr: in Ruhe lassen
+            AUSFALL[host] = 99
+        elif "timed out" in str(e):
             AUSFALL[host] += 1
             LETZTER[host] = time.time() + 45   # nach einem Ausfall länger Pause
             raise
@@ -116,7 +118,7 @@ def quellen(cfg):
                 dazu(s["von"], re.sub(r"[-_ ]+", " ", f.rsplit(".", 1)[0]), u)
                 n += 1
         print(f"Seite {s['url']}: {n} Pläne")
-    for i in range(1, 80):
+    for i in cfg["zvv_nummern"]:
         dazu("ZVV", f"Regionalnetz {i:02d}", cfg["zvv_regionalnetz"].format(i))
     return out
 
@@ -149,7 +151,7 @@ def main():
     PAUSE.update(cfg.get("pause_s", {}))
     ende = time.time() + a.minuten * 60
     q = [{"von": "Test", "name": a.nur, "url": None}] if a.nur else quellen(cfg)
-    regeln, bericht = [], []
+    regeln, bericht, neu = [], [], collections.Counter()
     for k, p in enumerate(q):
         z = {"von": p["von"], "name": p["name"], "url": p["url"]}
         try:
@@ -157,6 +159,10 @@ def main():
             if not a.nur and not f.exists():   # schon geladene Pläne aus dem Cache
                 if time.time() > ende:
                     raise RuntimeError("Zeit um, im nächsten Lauf")
+                host = urllib.parse.urlsplit(p["url"]).netloc
+                if neu[host] >= cfg.get("neu_pro_lauf", 20):
+                    raise RuntimeError("folgt in einem der nächsten Läufe")
+                neu[host] += 1
                 b = hole(p["url"])
                 if not b.startswith(b"%PDF"):
                     raise RuntimeError("keine PDF-Datei")

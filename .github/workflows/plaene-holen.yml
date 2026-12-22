@@ -3,6 +3,8 @@ name: Pläne holen
 # Eingecheckt werden nur Farbwerte, nicht die Pläne.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "23 1 * * *"   # jede Nacht eine kleine Portion neuer Pläne (neu_pro_lauf), bis alle da sind
 permissions:
   contents: write
 concurrency:
@@ -25,6 +27,8 @@ jobs:
           restore-keys: plaene-
       - name: Pläne laden und auslesen
         run: uv run --no-project --with pymupdf python -u pipeline/plaene_holen.py
+      - name: Farben auf die Linien verteilen
+        run: uv run --no-project --with shapely python pipeline/farben_neu.py
       - name: Pläne für den nächsten Lauf merken
         if: always()
         uses: actions/cache/save@v4
@@ -35,7 +39,7 @@ jobs:
         run: |
           git config user.name "linienkarte-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add config/farben_auto.json web/data/teile/plaene_auto.json
+          git add config/farben_auto.json web/data
           git commit -m "Linienfarben aus offiziellen Plänen ($(date -u +%Y-%m-%d))" || exit 0
           git pull --rebase origin main
           git push
