@@ -75,6 +75,15 @@ legt topo dort, wo Gleis und Strasse sich in spitzem Winkel nahe kommen, beide z
 Abschnitt zusammen (Bern Fischermätteli: S-Bahn knickte zur Bushaltestelle ab). Anpassbar
 je Region über `gruppen` in `config/regionen.json`.
 
+**Ganze Schweiz in Teilregionen** – Bus, Tram und Schiff sind in Teilregionen aufgeteilt, die Bahn
+wird landesweit in einem Stück gerechnet (`web/data/teile/`). Jede Linie gehört ganz zu einer
+Teilregion. Die Aufteilung ist eingefroren (`config/teilregionen_linien.json`); neue Linien teilt
+`pipeline/zuteilung.py` bei jedem Lauf der Teilregion zu, mit der sie am meisten Strecke teilen.
+Von Hand übersteuern: `regeln` in `config/teilregionen.json`. Neu schneiden: Workflow «Teilregionen
+vorschlagen», danach `vorschlag` in `config/teilregionen.json` anpassen und
+`config/teilregionen_linien.json` löschen. Übersicht: `web/teilregionen.html`. Einzelne Teile rechnen:
+Workflow «Regionen rechnen» mit `teile`, `bahn`, `wallis` usw.
+
 **Abgleich mit dem Fahrplan** – `pipeline/gtfs_check.py` vergleicht jede OSM-Linienvariante
 mit dem Schweizer Fahrplan (GTFS von opentransportdata.swiss, neueste Datei über
 `pipeline/gtfs_find.py`). Ergebnis je Region: `web/data/<region>/pruefliste.md` (lesbar auf
