@@ -13,8 +13,10 @@ web/data/teile/<teil>/ plus teile/index.json und teile/suche.json (alle Linien m
 Kette je Region und Gruppe (Bahn | Strasse):  tf2loom.py  ->  topo  ->  clean_graph.py  ->  loom
 """
 import argparse
+import collections
 import datetime as dt
 import json
+import math
 import os
 import pathlib
 import subprocess
@@ -88,7 +90,8 @@ def rechne(r, d, a, work, binp, nur_linien=None):
                         "--min-len", str(r.get("min_abschnitt_m", 40))], check=True)
         t_loom += run([str(binp / "loom"), "-m", r.get("loom_methode", "comb-no-ilp")], c, lj)
         # Knoten-IDs aus topo/loom sind nur je Lauf eindeutig -> Präfix je Gruppe
-        for f in json.load(open(lj))["features"]:
+        neu = json.load(open(lj))["features"]
+        for f in neu:
             p = f["properties"]
             for k in ("id", "from", "to"):
                 if k in p:
@@ -100,6 +103,8 @@ def rechne(r, d, a, work, binp, nur_linien=None):
                     del p["station_label"]   # Hilfspunkt ohne Namen
             f["geometry"]["coordinates"] = runden(f["geometry"]["coordinates"])
             feats.append(f)
+        if set(grp) & {"train", "metro"}:
+            print(f"   {namen_versetzen(neu, json.load(open(g))['features'])} Bahnhofsnamen auf den Hauptknoten versetzt")
         lines.update(json.load(open(lf, encoding="utf-8")))
         n_ab += count(lj)
     json.dump({"type": "FeatureCollection", "features": feats}, open(d / "loom.json", "w"), separators=(",", ":"))
@@ -164,6 +169,48 @@ def teile_rechnen(a, out, work, binp, nur):
               open(base / "index.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     json.dump([x for x in suche if x["t"] in ids], open(base / "suche.json", "w", encoding="utf-8"),
               ensure_ascii=False, separators=(",", ":"))
+
+
+def namen_versetzen(feats, graph, weit_m=80):
+    """Bahn: topo setzt einen Bahnhof manchmal auf ein Nebengleis (Basel SBB: 2 statt 25 Linien). Liegt ein
+    namenloser Knoten daneben, durch den mehr der dort haltenden Linien laufen, bekommt er den Namen."""
+    gn = {f["properties"]["id"]: f for f in graph if f["geometry"]["type"] == "Point"}
+    halten = collections.defaultdict(list)      # Name -> [(lon, lat, Linien)] laut Eingabe von topo
+    an = collections.defaultdict(set)
+    for f in graph:
+        if f["geometry"]["type"] == "LineString":
+            for k in ("from", "to"):
+                an[f["properties"][k]] |= {q["id"] for q in f["properties"]["lines"]}
+    for i, f in gn.items():
+        name = str(f["properties"].get("station_label") or "").split("#")[0]
+        if name:
+            halten[name].append((*f["geometry"]["coordinates"], an[i]))
+    m = lambda a, b: math.hypot((a[0] - b[0]) * 111320 * math.cos(math.radians(a[1])), (a[1] - b[1]) * 110540)
+    pt = [f for f in feats if f["geometry"]["type"] == "Point"]
+    durch = collections.defaultdict(set)
+    for f in feats:
+        if f["geometry"]["type"] == "LineString":
+            for k in ("from", "to"):
+                durch[f["properties"][k]] |= {q["id"] for q in f["properties"]["lines"]}
+    n = 0
+    for f in pt:
+        p, c = f["properties"], f["geometry"]["coordinates"]
+        name = p.get("station_label")
+        if not name:
+            continue
+        soll = set().union(*(x[2] for x in halten.get(name, []) if m(c, x) < 400))
+        hier = len(soll & durch[p["id"]])
+        best = max((o for o in pt if not o["properties"].get("station_label") and abs(o["geometry"]["coordinates"][1] - c[1]) < .001
+                    and m(c, o["geometry"]["coordinates"]) < weit_m), key=lambda o: len(soll & durch[o["properties"]["id"]]), default=None)
+        if best is None or len(soll & durch[best["properties"]["id"]]) <= hier:
+            continue
+        q = best["properties"]
+        for k in ("station_label", "station_id", "not_serving"):
+            if k in p:
+                q[k] = p.pop(k)
+        q["not_serving"] = sorted(durch[q["id"]] - soll)
+        n += 1
+    return n
 
 
 def main():
