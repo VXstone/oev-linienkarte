@@ -102,12 +102,44 @@ jobs:
           curl -fL --retry 3 -o data/raw/switzerland.osm.pbf "$PBF_URL"
           ls -lh data/raw
 
+      # Der Auszug Schweiz endet an der Grenze. Fehlende Wege der Linien (Rafz–Neuhausen, Léman Express …) aus den
+      # Auszügen der Nachbarländer holen: nur diese Wege, nur grenznah, einmal pro Woche.
+      - name: Grenzgebiete aus dem Cache
+        id: grenzcache
+        uses: actions/cache@v4
+        with:
+          path: data/raw/grenze.osm.pbf
+          key: pbf-grenze2-${{ steps.woche.outputs.w }}
+
+      - name: Fehlende Wege aus den Nachbarländern
+        if: steps.grenzcache.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
+          uv run --project tools/transitforge python pipeline/fehlende_wege.py data/raw/switzerland.osm.pbf data/work-fehlend.txt
+          mkdir -p data/nachbarn && cd data/nachbarn
+          for g in liechtenstein germany/baden-wuerttemberg/freiburg-regbez germany/baden-wuerttemberg/tuebingen-regbez \
+                   germany/bayern/schwaben austria france/alsace france/franche-comte france/rhone-alpes italy/nord-ovest italy/nord-est; do
+            n=$(basename $g)
+            curl -fsSL --retry 3 -o $n.pbf "https://download.geofabrik.de/europe/$g-latest.osm.pbf" || { echo "::warning::$g nicht geladen"; rm -f $n.pbf; continue; }
+            osmium getid $n.pbf -i ../work-fehlend.txt -r -o teil-$n.osm.pbf -O 2>&1 | tail -2 || true
+            ls -l $n.pbf teil-$n.osm.pbf | awk '{print $5, $9}'; rm -f $n.pbf
+          done
+          osmium merge teil-*.osm.pbf -o alle.osm.pbf -O
+          osmium extract -b 5.70,45.60,10.75,47.95 -s complete_ways alle.osm.pbf -o ../raw/grenze.osm.pbf -O
+          ls -l ../raw/grenze.osm.pbf
+
+      - name: Schweiz und Grenzgebiete zusammenführen
+        run: |
+          which osmium || { sudo apt-get update -q && sudo apt-get install -y -q osmium-tool; }
+          osmium merge data/raw/switzerland.osm.pbf data/raw/grenze.osm.pbf -o data/raw/netz.osm.pbf -O
+          ls -lh data/raw
+
       # ---------- Rechnen ----------
       - name: Liniennetz bauen (TransitForge)
         run: |
           mkdir -p data/work
           uv run --project tools/transitforge python pipeline/build_network.py \
-            data/raw/switzerland.osm.pbf data/work/network.pkl
+            data/raw/netz.osm.pbf data/work/network.pkl
 
       - name: Netzgrösse (Schweiz und Regionen)
         continue-on-error: true
@@ -124,7 +156,7 @@ jobs:
         run: |
           ONLY="${{ github.event.inputs.regionen }}"
           uv run --project tools/transitforge python pipeline/run_regions.py \
-            --network data/work/network.pkl --pbf data/raw/switzerland.osm.pbf \
+            --network data/work/network.pkl --pbf data/raw/netz.osm.pbf \
             --loom-bin tools/loom-bin ${ONLY:+--only "$ONLY"}
 
       - name: Vollständigkeit prüfen (jede Haltestelle auf der gezeichneten Linie?)
@@ -163,11 +195,20 @@ jobs:
             --network data/work/network.pkl --config config/regionen.json --betreiber config/betreiber.json \
             --out web/data ${ONLY:+--only "$ONLY"}
 
+      - name: Prüfliste ganze Schweiz und Betreibernamen aus dem Fahrplan
+        if: ${{ github.event.inputs.regionen == '' || github.event.inputs.regionen == 'teile' }}
+        continue-on-error: true
+        run: |
+          uv run --project tools/transitforge python pipeline/gtfs_check.py --gtfs data/raw/gtfs.zip \
+            --network data/work/network.pkl --config config/regionen.json --betreiber config/betreiber.json \
+            --out web/data --only schweiz
+          python3 pipeline/betreiber_abgleich.py web/data/schweiz/pruefliste.json
+
       - name: Ergebnis einchecken
         run: |
           git config user.name "linienkarte-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add web/data config/teilregionen_linien.json
+          git add web/data config/teilregionen_linien.json config/betreiber_auto.json
           if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
           git commit -m "Regionen gerechnet ($(date -u +%Y-%m-%d))"
           # falls main während des Laufs geändert wurde: Ergebnis obendrauf setzen

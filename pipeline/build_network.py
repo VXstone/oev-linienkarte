@@ -18,6 +18,7 @@ Die Haltestellen ergänzen wir ebenfalls (haltestellen_ergaenzen):
 """
 import argparse
 import collections
+import json
 import math
 import pathlib
 import sys
@@ -35,6 +36,8 @@ from tf2loom import slug, stop_cuts  # noqa: E402
 ROUTE_TYPES = ["train", "light_rail", "subway", "monorail", "tram", "bus", "trolleybus", "ferry"]
 
 PLATTFORMEN = {}      # Weg-ID -> (Name, LineString) aller Haltekanten, die als Weg gezeichnet sind
+LUECKEN = set()       # (Punkt, Punkt): Sprung zwischen zwei Wegen, dazwischen fehlt etwas
+LUECKE_AB_M = 300
 HALTE = []            # (Name, Geometrie, ist_bahn, von einer Linie bedient) aller Haltestellen-Punkte und -Kanten
 NAH_M = 200           # Haltekante und Haltepunkt gleichen Namens gelten bis hier als dieselbe Haltestelle
 ENDE_AB_M, ENDE_NAME_M, ENDE_MAX_M = 50, 150, 1500
@@ -77,6 +80,8 @@ def linie_bauen(ordered_way_ids, way_geometries, *args, **kwargs):
             z = nach if nach[0] == nach[-1] else (nach[0], nach[-1])
             if min(_d2(cs[0], p) for p in z) < min(_d2(cs[-1], p) for p in z):
                 cs = cs[::-1]
+        if out and _m(out[-1], cs[0]) > LUECKE_AB_M:   # Weg fehlt: tf2loom unterbricht die Linie hier
+            LUECKEN.add((out[-1], cs[0]))
         for c in cs:
             if not out or _d2(out[-1], c) > 1e-18:
                 out.append(c)
@@ -210,6 +215,8 @@ def main():
     glieder = halte_lesen(a.pbf)
     net = TransitRouteBuilder(a.pbf, route_types=a.route_types.split(",")).build()
     haltestellen_ergaenzen(net, glieder)
+    pathlib.Path(a.out_pickle + ".luecken.json").write_text(json.dumps(sorted(LUECKEN)))
+    print(f"Lücken im Weg (ab {LUECKE_AB_M} m): {len(LUECKEN)}")
     net.save(a.out_pickle)
 
 

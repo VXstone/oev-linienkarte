@@ -771,7 +771,7 @@
  "betreiberfarben_info": "Hausfarbe, wenn eine Linie weder im Plan noch in OSM eine eigene Farbe hat. Erste passende Zeile gilt (Ausdruck auf vereinheitlichten Betreiber; optional art = nur dieses Verkehrsmittel). Ungefähre Farbtöne; quelle sagt, woher.",
  "betreiberfarben": [
   {
-   "betreiber": "^(vbz|vbg|vzo|szu auto|azzk)\\b",
+   "betreiber": "^(vbz|vbg|vzo|szu|azzk)\\b",
    "farbe": "82bfe7",
    "quelle": "ZVV-Plan: Standardfarbe Bus",
    "art": [

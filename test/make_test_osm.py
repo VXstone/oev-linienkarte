@@ -33,6 +33,8 @@ P = {
     # Anfang: Haltekante als Weg gezeichnet (wie Oberdiessbach Bahnhof); Ende: Halt steht nicht in der Relation (wie Blumenstein Dorf)
     "V1": (7.4340, 46.9410), "V2": (7.4370, 46.9410), "V3": (7.4400, 46.9410), "V4": (7.4430, 46.9410),
     "H1": (7.4339, 46.94105), "H2": (7.4342, 46.94105),
+    # Fahrweg fehlt zwischen U2 und U3 (Ausland): nicht mit einer Geraden überbrücken
+    "U1": (7.4270, 46.9562), "U2": (7.4300, 46.9562), "U3": (7.4350, 46.9562), "U4": (7.4380, 46.9562),
     # Linie, die sich selbst kreuzt (wie Bus 73 Porrentruy, Route de Fahy)
     "X1": (7.4270, 46.9425), "L1": (7.4300, 46.9425), "L2": (7.4300, 46.9440), "L3": (7.4285, 46.9440),
     "L4": (7.4285, 46.9415), "X2": (7.4320, 46.9415),
@@ -57,6 +59,7 @@ W = {
     312: ["Y2", "Y3"],
     321: ["Z1", "K1"], 322: ["K1", "K2", "K3", "K4", "K1"], 323: ["K3", "Z2"],
     331: ["V1", "V2"], 332: ["V2", "V3"], 333: ["V3", "V4"], 339: ["H1", "H2"],
+    341: ["U1", "U2"], 343: ["U3", "U4"],
     301: ["X1", "L1", "L2", "L3"],
     302: ["L3", "L4", "X2"],
 }
@@ -72,6 +75,7 @@ R = [
     (1007, "bus", "77", "Testbus AG", None, [105, 101]),              # ohne Farbe
     (1011, "bus", "86", "Testbus AG", None, [311, 312, 312]),        # Wende am Ende
     (1012, "bus", "85", "Testbus AG", None, [321, 322, 323]),        # Kreisel
+    (1014, "bus", "83", "Testbus AG", None, [341, 342, 343]),        # Weg 342 fehlt im Auszug
     (1013, "bus", "84", "Testbus AG", None, [331, 332, 333]),        # Haltekante als Weg, Endhalt fehlt in der Relation
     (1010, "bus", "88", "Testbus AG", None, [301, 302]),              # Schlaufe über die eigene Strecke
     (1008, "train", "S1", "BLS AG", "#4fb848", [201, 202]),           # S-Bahn kreuzt den Busstamm
@@ -79,7 +83,7 @@ R = [
 ]
 
 # Haltestellen auf A, B, C
-STOP = {"V2": "Kante Mitte", "V3": "Kante Ost", "V4": "Kante Ende", "A": "Bahnhof", "B": "Bärenplatz", "C": "Zytglogge", "W1": "Bierhübeli", "W2": "Inselspital", "S": "Monbijou", "N": "Lorraine", "Y1": "Wende Anfang", "Y3": "Wende Ende", "Z1": "Kreisel West", "Z2": "Kreisel Ost", "X1": "Schlaufe West", "X2": "Schlaufe Ost", "E1": "Wankdorf", "E2": "Ostring", "TA": "Bern Wankdorf Nord", "TB": "Bern Fischermätteli", "TB2": "Bern Fischermätteli", "TC": "Bern Weissenbühl"}
+STOP = {"U1": "Lücke A", "U2": "Lücke B", "U3": "Lücke C", "U4": "Lücke D", "V2": "Kante Mitte", "V3": "Kante Ost", "V4": "Kante Ende", "A": "Bahnhof", "B": "Bärenplatz", "C": "Zytglogge", "W1": "Bierhübeli", "W2": "Inselspital", "S": "Monbijou", "N": "Lorraine", "Y1": "Wende Anfang", "Y3": "Wende Ende", "Z1": "Kreisel West", "Z2": "Kreisel Ost", "X1": "Schlaufe West", "X2": "Schlaufe Ost", "E1": "Wankdorf", "E2": "Ostring", "TA": "Bern Wankdorf Nord", "TB": "Bern Fischermätteli", "TB2": "Bern Fischermätteli", "TC": "Bern Weissenbühl"}
 
 w = osmium.SimpleWriter(out)
 for k, (lon, lat) in P.items():
@@ -93,7 +97,7 @@ for rid, route, ref, op, col, ways in R:
     members = []
     seen = []
     for wid in ways:
-        for n in W[wid]:
+        for n in W.get(wid, []):
             if n in STOP and n not in seen and n != "V4":
                 seen.append(n)
     members += [("n", nid[n], "stop") for n in seen]

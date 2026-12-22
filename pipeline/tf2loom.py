@@ -167,7 +167,12 @@ def farbe_bestimmen(rules, hausfarben, route, mode, center, who, osm, lid=None):
 def load_aliases(path):
     if not path:
         return {}
-    return {k.strip().lower(): v for k, v in json.load(open(path, encoding="utf-8"))["namen"].items()}
+    hand = {k.strip().lower(): v for k, v in json.load(open(path, encoding="utf-8"))["namen"].items()}
+    auto = pathlib.Path(path).with_name("betreiber_auto.json")   # aus dem Fahrplan abgeleitet, Einträge von Hand gehen vor
+    if auto.exists():
+        for k, v in json.load(open(auto, encoding="utf-8"))["namen"].items():
+            hand.setdefault(k.strip().lower(), hand.get(v.lower(), v))
+    return hand
 
 
 def canonical(name, aliases):
@@ -241,6 +246,25 @@ def zuschneiden(line, S, W, N, E):
     if len(akt) >= 2:
         out.append(LineString(akt))
     return out
+
+
+def luecken_lesen(network):
+    """Stellen, an denen build_network.py zwei Wege über eine Lücke hinweg aneinandergehängt hat."""
+    p = pathlib.Path(str(network) + ".luecken.json")
+    return {(tuple(a), tuple(b)) for a, b in json.load(open(p))} if p.exists() else set()
+
+
+def an_luecken_trennen(line, luecken):
+    """Fehlt in OSM ein Stück Weg, wird die Linie unterbrochen statt mit einer Geraden überbrückt."""
+    cs = [c[:2] for c in line.coords]
+    out, akt = [], [cs[0]]
+    for a, b in zip(cs, cs[1:]):
+        if (a, b) in luecken:
+            out.append(akt)
+            akt = []
+        akt.append(b)
+    out.append(akt)
+    return [LineString(x) for x in out if len(x) >= 2]
 
 
 def einfach(seg):
@@ -491,6 +515,7 @@ def main():
     rules = load_rules(a.farben)
     hausfarben = load_betreiberfarben(a.farben)
     aliases = load_aliases(a.betreiber)
+    luecken = luecken_lesen(a.network)
     modes = set(a.modes.split(","))
     nur = set(json.load(open(a.nur_linien, encoding="utf-8"))) if a.nur_linien else None
     clip = None
@@ -516,6 +541,12 @@ def main():
         if nur is not None and lid not in nur:
             continue
         g = r.geometry
+        teile = [t for q in ([g] if isinstance(g, LineString) else g.geoms) for t in an_luecken_trennen(q, luecken)]
+        if len(teile) > 1:   # kurze Reste ohne Haltestelle zwischen zwei Lücken weglassen
+            teile = [t for t in teile if len(stop_cuts(t, r.stops)) >= 2 or t.length > .02] or [max(teile, key=lambda t: t.length)]
+        if not teile:
+            continue
+        g = teile[0] if len(teile) == 1 else MultiLineString(teile)
         if clip is not None:
             if not g.intersects(clip):
                 continue
