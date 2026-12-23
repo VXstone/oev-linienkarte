@@ -28,16 +28,31 @@ jobs:
           key: pbf-ch-keiner
           restore-keys: pbf-ch-
       - run: |
-          rm -rf diag; mkdir -p diag
-          python3 pipeline/gtfs_muster.py data/raw/gtfs.zip diag/muster.json.gz > diag/log.txt 2>&1 || true
-          sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
-          curl -fL --retry 3 -o /tmp/ch.osm.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
-          osmium fileinfo /tmp/ch.osm.pbf >> diag/log.txt
-          osmium extract -b 8.14,46.96,8.50,47.18 -s complete_ways /tmp/ch.osm.pbf -o /tmp/lu0.osm.pbf
-          osmium tags-filter /tmp/lu0.osm.pbf w/highway w/public_transport n/public_transport n/highway=bus_stop r/route=bus,trolleybus -o diag/luzern.osm.pbf
-          osmium tags-filter -R /tmp/ch.osm.pbf r/route=bus,trolleybus -f opl -o /tmp/r.opl
-          grep -iE "operator=[^ ]*(VBL|Verkehrsbetriebe%20%Luzern)" /tmp/r.opl | sed -E 's/ M.*//' > diag/vbl.txt || true
-          for u in https://www.luzern-faehrt-neu.ch/busnetz https://www.vbl.ch/fahren/fahrplan/liniennetz/ https://passepartout.ch/liniennetz/ https://www.vvl.ch/; do echo "== $u" >> diag/web.txt; curl -sL -m 30 -A Mozilla/5.0 "$u" -o /tmp/x.html; wc -c /tmp/x.html >> diag/web.txt; grep -oE '(href|src)="[^"]+(pdf|js|css|svg)[^"]*"' /tmp/x.html | sort -u | head -80 >> diag/web.txt; grep -oE '.{60}#[0-9a-fA-F]{6}.{20}' /tmp/x.html | head -80 >> diag/web.txt; done
-          ls -l diag; date > diag/status.txt
+          curl -sL -m 30 -A Mozilla/5.0 https://www.luzern-faehrt-neu.ch/busnetz -o /tmp/x.html
+          python3 - > diag/farben.txt <<'PY'
+          import re,collections
+          h=open('/tmp/x.html').read()
+          print(len(h)); 
+          t=re.findall(r'<(?!line )[a-zA-Z][^>]*>',h)
+          c=collections.Counter(re.sub(r'#[0-9a-fA-F]{3,6}|[0-9.,-]+','N',re.sub(r' d="[^"]*"',' d',x))[:140] for x in t)
+          for k,v in c.most_common(60): print(v,k)
+          print(collections.Counter(re.findall(r'(?:stroke|fill|color|background)[=:]"?\s*(#[0-9a-fA-F]{3,6})',h)))
+          for m in list(re.finditer(r'data-line|data-linie|line-badge|id="[Ll]in[^"]*"',h))[:60]: print(repr(h[max(0,m.start()-120):m.end()+200]))
+          PY
+          pip install -q pdfplumber || true
+          curl -sL -m 60 -A Mozilla/5.0 https://www.luzern-faehrt-neu.ch/flyer/infoflyer-neues-busnetz.pdf -o /tmp/f.pdf; ls -l /tmp/f.pdf >> diag/farben.txt
+          python3 - >> diag/farben.txt <<'PY' || true
+          import pdfplumber
+          p=pdfplumber.open('/tmp/f.pdf')
+          for i,s in enumerate(p.pages):
+              print('SEITE',i,s.width,s.height,len(s.chars),len(s.rects),len(s.curves))
+              for w in s.extract_words(extra_attrs=['non_stroking_color'])[:0]: pass
+              import re
+              for w in s.extract_words():
+                  if re.fullmatch(r'N?\d{1,2}',w['text']):
+                      f=[r['non_stroking_color'] for r in s.rects+s.curves if r.get('fill') and r['x0']<=w['x0']+1 and r['x1']>=w['x1']-1 and r['top']<=w['top']+3 and r['bottom']>=w['bottom']-3 and r['x1']-r['x0']<60]
+                      if f: print(w['text'],round(w['x0']),round(w['top']),f[-1])
+          PY
+          date > diag/status2.txt
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f -A diag && git commit -qm "Diagnose: Luzern" && git push
+          git add -f -A diag && git commit -qm "Diagnose: Farben Luzern" && git push
