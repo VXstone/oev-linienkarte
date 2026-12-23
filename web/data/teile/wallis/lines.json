@@ -841,13 +841,16 @@
    7.3582
   ],
   "betreiber_osm": [
-   "PAG/BCS"
+   "PAG/BCS",
+   "BCS"
   ],
   "namen": [
-   "Bus 11: Sion, Garenne => Sion, Gare Bus Sédunois => Sion, SUVA"
+   "Bus 11: Sion, Garenne => Sion, Gare Bus Sédunois => Sion, SUVA",
+   "Bus 11: Sion, SUVA => Sion, Gare Bus Sédunois => Sion, Garenne"
   ],
   "relationen": [
-   4296847
+   4296847,
+   13187625
   ]
  },
  "bus_PostAuto_AG_361~46.20_7.30": {
@@ -902,14 +905,14 @@
    20734278
   ]
  },
- "bus_BCS_12": {
-  "id": "bus_BCS_12",
+ "bus_PostAuto_AG_12~46.22_7.34": {
+  "id": "bus_PostAuto_AG_12~46.22_7.34",
   "label": "12",
   "color": "0080ff",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BCS",
+  "betreiber": "PostAuto AG",
   "network": "Bus Sédunois",
   "osm_farbe": "0080ff",
   "mitte": [
@@ -928,14 +931,14 @@
    14091919
   ]
  },
- "bus_BCS_14": {
-  "id": "bus_BCS_14",
+ "bus_PostAuto_AG_14": {
+  "id": "bus_PostAuto_AG_14",
   "label": "14",
   "color": "008000",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BCS",
+  "betreiber": "PostAuto AG",
   "network": "Bus Sédunois",
   "osm_farbe": "008000",
   "mitte": [
@@ -1522,15 +1525,20 @@
    7.7556
   ],
   "betreiber_osm": [
-   "PAG"
+   "PAG",
+   "CH-VS"
   ],
   "namen": [
    "Bus 591: Gampel-Steg, Bahnhof => Wiler (Lötschen)",
-   "Bus 591: Wiler (Lötschen) => Gampel-Steg, Bahnhof"
+   "Bus 591: Wiler (Lötschen) => Gampel-Steg, Bahnhof",
+   "Bus 591: Fafleralp => Wiler (Lötschen), Lauchernalp",
+   "Bus 591: Wiler (Lötschen), Lauchernalp => Fafleralp"
   ],
   "relationen": [
    7011153,
-   7011219
+   7011219,
+   21040802,
+   21040803
   ]
  },
  "bus_OSF_2": {
@@ -1769,14 +1777,14 @@
    18899171
   ]
  },
- "bus_BCS_13": {
-  "id": "bus_BCS_13",
+ "bus_PostAuto_AG_13~46.23_7.35": {
+  "id": "bus_PostAuto_AG_13~46.23_7.35",
   "label": "13",
   "color": "808040",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BCS",
+  "betreiber": "PostAuto AG",
   "network": "Bus Sédunois",
   "osm_farbe": "808040",
   "mitte": [
@@ -2618,30 +2626,6 @@
   "relationen": [
    12477854,
    12478305
-  ]
- },
- "bus_BCS_11": {
-  "id": "bus_BCS_11",
-  "label": "11",
-  "color": "ffc0cb",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "BCS",
-  "network": "Bus Sédunois",
-  "osm_farbe": "ffc0cb",
-  "mitte": [
-   46.228,
-   7.3587
-  ],
-  "betreiber_osm": [
-   "BCS"
-  ],
-  "namen": [
-   "Bus 11: Sion, SUVA => Sion, Gare Bus Sédunois => Sion, Garenne"
-  ],
-  "relationen": [
-   13187625
   ]
  },
  "bus_PostAuto_AG_454~46.23_7.59": {
@@ -3750,14 +3734,14 @@
    18887308
   ]
  },
- "bus_CH_VS_413": {
-  "id": "bus_CH_VS_413",
+ "bus_PostAuto_AG_413": {
+  "id": "bus_PostAuto_AG_413",
   "label": "413",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "CH-VS",
+  "betreiber": "PostAuto AG",
   "network": "CH-VS",
   "osm_farbe": null,
   "mitte": [
@@ -4167,32 +4151,6 @@
   "relationen": [
    20355768,
    20823879
-  ]
- },
- "bus_CH_VS_591": {
-  "id": "bus_CH_VS_591",
-  "label": "591",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "CH-VS",
-  "network": "CH-VS",
-  "osm_farbe": null,
-  "mitte": [
-   46.4244,
-   7.8199
-  ],
-  "betreiber_osm": [
-   "CH-VS"
-  ],
-  "namen": [
-   "Bus 591: Fafleralp => Wiler (Lötschen), Lauchernalp",
-   "Bus 591: Wiler (Lötschen), Lauchernalp => Fafleralp"
-  ],
-  "relationen": [
-   21040802,
-   21040803
   ]
  },
  "bus_Aletsch_Express_Riederalp_Bettmeralp_641": {

@@ -2066,14 +2066,14 @@
    12266993
   ]
  },
- "bus_BSF_347": {
-  "id": "bus_BSF_347",
+ "bus_ZVB_347": {
+  "id": "bus_ZVB_347",
   "label": "347",
   "color": "2a8fca",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BSF",
+  "betreiber": "ZVB",
   "network": "A-Welle",
   "osm_farbe": "2a8fca",
   "mitte": [
@@ -2745,65 +2745,20 @@
    8.0345
   ],
   "betreiber_osm": [
-   "STI"
+   "STI",
+   "AVG"
   ],
   "namen": [
    "Bus 122: Bodmi => Gletscherschlucht (Winter)",
+   "Bus 122: Gletscherschlucht->Bodmi (Winter)",
    "Bus 122: Gletscherschlucht => Klusi (Sommer)",
    "Bus 122: Klusi => Gletscherschlucht (Sommer)"
   ],
   "relationen": [
    3380722,
+   3380723,
    3380724,
    4344151
-  ]
- },
- "bus_AVG_122": {
-  "id": "bus_AVG_122",
-  "label": "122",
-  "color": "ff0000",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "AVG",
-  "network": "Libero",
-  "osm_farbe": "ff0000",
-  "mitte": [
-   46.6236,
-   8.0369
-  ],
-  "betreiber_osm": [
-   "AVG"
-  ],
-  "namen": [
-   "Bus 122: Gletscherschlucht->Bodmi (Winter)"
-  ],
-  "relationen": [
-   3380723
-  ]
- },
- "bus_AVG_123": {
-  "id": "bus_AVG_123",
-  "label": "123",
-  "color": "ffff00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "AVG",
-  "network": "Libero",
-  "osm_farbe": "ffff00",
-  "mitte": [
-   46.6203,
-   8.0275
-  ],
-  "betreiber_osm": [
-   "AVG"
-  ],
-  "namen": [
-   "Bus 123: Itramen => Kirche"
-  ],
-  "relationen": [
-   3382615
   ]
  },
  "bus_STI_123": {
@@ -2814,19 +2769,22 @@
   "mode": "bus",
   "route": "bus",
   "betreiber": "STI",
-  "network": "Libero;TVBeo",
+  "network": "Libero",
   "osm_farbe": "ffff00",
   "mitte": [
-   46.6231,
-   8.0227
+   46.6203,
+   8.0275
   ],
   "betreiber_osm": [
+   "AVG",
    "STI"
   ],
   "namen": [
+   "Bus 123: Itramen => Kirche",
    "Bus 123: Kirche => Itramen"
   ],
   "relationen": [
+   3382615,
    3382616
   ]
  },
@@ -3319,14 +3277,14 @@
    3635757
   ]
  },
- "bus_BSF_101": {
-  "id": "bus_BSF_101",
+ "bus_ZVB_101": {
+  "id": "bus_ZVB_101",
   "label": "101",
   "color": "afcf4f",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BSF",
+  "betreiber": "ZVB",
   "network": "Passepartout",
   "osm_farbe": "afcf4f",
   "mitte": [
@@ -3345,14 +3303,14 @@
    12222239
   ]
  },
- "bus_AVG_M41": {
-  "id": "bus_AVG_M41",
+ "bus_STI_M41": {
+  "id": "bus_STI_M41",
   "label": "M41",
   "color": "8f8f8a",
   "farbquelle": "unbekannt",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "AVG",
+  "betreiber": "STI",
   "network": "Libero",
   "osm_farbe": null,
   "mitte": [
@@ -3360,36 +3318,15 @@
    7.9156
   ],
   "betreiber_osm": [
-   "AVG"
-  ],
-  "namen": [
-   "Bus M41: Grindelwald => Interlaken-West"
-  ],
-  "relationen": [
-   3833532
-  ]
- },
- "bus_GWB_M41": {
-  "id": "bus_GWB_M41",
-  "label": "M41",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "GWB",
-  "network": "Libero",
-  "osm_farbe": null,
-  "mitte": [
-   46.633,
-   7.9152
-  ],
-  "betreiber_osm": [
+   "AVG",
    "GWB"
   ],
   "namen": [
+   "Bus M41: Grindelwald => Interlaken-West",
    "Bus M41: Interlaken West => Grindelwald"
   ],
   "relationen": [
+   3833532,
    3833533
   ]
  },
@@ -5506,14 +5443,14 @@
    11770280
   ]
  },
- "bus_BSF_107": {
-  "id": "bus_BSF_107",
+ "bus_ZVB_107": {
+  "id": "bus_ZVB_107",
   "label": "107",
   "color": "292980",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BSF",
+  "betreiber": "ZVB",
   "network": "Passepartout",
   "osm_farbe": "292980",
   "mitte": [
@@ -5540,14 +5477,14 @@
    12222237
   ]
  },
- "bus_BSF_106": {
-  "id": "bus_BSF_106",
+ "bus_ZVB_106": {
+  "id": "bus_ZVB_106",
   "label": "106",
   "color": "e93990",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BSF",
+  "betreiber": "ZVB",
   "network": "Passepartout",
   "osm_farbe": "e93990",
   "mitte": [
@@ -5566,14 +5503,14 @@
    12222238
   ]
  },
- "bus_BSF_105": {
-  "id": "bus_BSF_105",
+ "bus_ZVB_105": {
+  "id": "bus_ZVB_105",
   "label": "105",
   "color": "8a3a8a",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BSF",
+  "betreiber": "ZVB",
   "network": "Passepartout",
   "osm_farbe": "8a3a8a",
   "mitte": [
@@ -5596,14 +5533,14 @@
    12222398
   ]
  },
- "bus_BSF_109": {
-  "id": "bus_BSF_109",
+ "bus_ZVB_109": {
+  "id": "bus_ZVB_109",
   "label": "109",
   "color": "009f7a",
   "farbquelle": "ZVB – Freiamt/Seetal (14.12.2025)",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BSF",
+  "betreiber": "ZVB",
   "network": "Passepartout",
   "osm_farbe": "109970",
   "mitte": [
@@ -5622,14 +5559,14 @@
    10732489
   ]
  },
- "bus_BSF_348": {
-  "id": "bus_BSF_348",
+ "bus_ZVB_348": {
+  "id": "bus_ZVB_348",
   "label": "348",
   "color": "9a001a",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BSF",
+  "betreiber": "ZVB",
   "network": "A-Welle;Passepartout",
   "osm_farbe": "9a001a",
   "mitte": [
@@ -6964,14 +6901,14 @@
    17717417
   ]
  },
- "bus_BSF_PE": {
-  "id": "bus_BSF_PE",
+ "bus_ZVB_PE": {
+  "id": "bus_ZVB_PE",
   "label": "PE",
   "color": "0a8f40",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
-  "betreiber": "BSF",
+  "betreiber": "ZVB",
   "network": "Passepartout",
   "osm_farbe": "0a8f40",
   "mitte": [
