@@ -176,6 +176,13 @@ const off=new Set(),modeOff=new Set(),netOff=new Set();
 const an=new Set();   // Linien, die trotz «keine» einzeln eingeschaltet sind (auch in noch nicht geladenen Teilen)
 function schalte(id,ein){if(ein){off.delete(id);an.add(id)}else{off.add(id);an.delete(id)}}
 let F="";
+// Sehr helle Planfarben (Moonliner) sieht man als Linie kaum: im selben Farbton dunkler zeichnen
+function kraeftig(c){
+  const [r,g,b]=[1,3,5].map(i=>parseInt(c.substr(i,2),16)/255),hi=Math.max(r,g,b),lo=Math.min(r,g,b),h=(hi+lo)/2;
+  if(!(h>.82))return c;
+  const f=x=>Math.round(255*(hi-lo<.02?.6:.55+((x-lo)/(hi-lo)-.5)*.75));
+  return`rgb(${f(r)},${f(g)},${f(b)})`;
+}
 function parse(graph,meta,px){
   const E=[],N=new Map(),LN=meta||{};
   for(const f of graph.features||[]){
@@ -191,8 +198,8 @@ function parse(graph,meta,px){
     const ll=g.coordinates.map(c=>{s=Math.min(s,c[1]);n=Math.max(n,c[1]);w=Math.min(w,c[0]);e=Math.max(e,c[0]);return[c[1],c[0]]});
     E.push({id:px+p.id,from:px+p.from,to:px+p.to,ll,order,bb:[s,w,n,e]});
   }
-  for(const l of Object.values(LN))if(l.mode==="bus"&&(px==="fernbus:"||isFern(l)))l.mode="coach";else if(isNight(l))l.mode="night";
-  for(const l of Object.values(LN))l.css="#"+String(l.color||"8f8f8a").replace(/^#/,"");
+  for(const l of Object.values(LN))if(l.mode==="bus"&&(px==="fernbus:"||isFern(l)))l.mode="coach";else if(isNight(l)){l.zug=l.mode==="train";l.mode="night"}
+  for(const l of Object.values(LN)){l.css="#"+String(l.color||"8f8f8a").replace(/^#/,"");l.strich=kraeftig(l.css)}
   return{edges:E,nodes:N,lines:LN};
 }
 // alle geladenen Teile zusammensetzen
@@ -242,14 +249,14 @@ function loadPart(id){
 function loadNeeded(){if(teile)for(const id of needed())loadPart(id).catch(()=>{})}
 // Linien mit einem Abschnitt im Ausschnitt
 const hits=(bb,b)=>bb[0]<=b.getNorth()&&bb[2]>=b.getSouth()&&bb[1]<=b.getEast()&&bb[3]>=b.getWest();
-const shown=l=>l.id===hl||((!teile||map.getZoom()>=ROADZ||l.mode==="train"||l.mode==="metro")&&(!ang||faehrt(l)));
+const shown=l=>l.id===hl||((!teile||map.getZoom()>=ROADZ||l.mode==="train"||l.mode==="metro"||l.zug)&&(!ang||faehrt(l)));
 function inViewIds(){const b=map.getBounds(),o=new Set();for(const e of edges)if(hits(e.bb,b))for(const id of e.order)if(shown(lines[id]))o.add(id);return o}
 const visible=id=>{const l=lines[id];return l&&!modeOff.has(l.mode)&&!netOff.has(l.mode+"|"+l.net)&&!off.has(id)&&(matchF(l)||id===hl)&&shown(l)};
-// Nachtlinien: eigene Gruppe. Bus/Tram mit Nummer M… (Moonliner) oder N…, Nacht-S-Bahn SN…, sonst wenn alle
+// Nachtlinien: eigene Gruppe. Bus/Tram mit Nummer M… (Moonliner) oder N…, Nachtzüge SN…/N…, sonst wenn alle
 // Fahrtrichtungen im Namen Nacht/Moonliner nennen. Nicht bei Metro (Lausanne m1/m2) und Schiff (M1, N2).
 const NACHT=/\b(moonliner|nachtbus|nachtnetz|nachtverkehr|nachtkurs|nachtlinie|night ?bus)\b/i;
 const isNight=l=>{const x=String(l.label).trim(),n=l.namen||[];
-  if(l.mode==="train")return/^SN\s?\d{1,2}$/i.test(x);
+  if(l.mode==="train")return/^S?N\s?\d{0,2}$/i.test(x);
   return(l.mode==="bus"||l.mode==="tram")&&(/^[MN]\s?\d{1,3}$/i.test(x)||(n.length>0&&n.every(t=>NACHT.test(t))))};
 // Fernbusse: eigene Gruppe. Gefahren werden sie von vielen Subunternehmen (Autoservizi …), darum nach Marke statt Betreiber.
 const FERN=/\b(flixbus|blablacar|eurolines)\b/i,isFern=l=>FERN.test((l.namen||[]).join(" ")+" "+l.betreiber+" "+(l.network||""));
@@ -414,7 +421,7 @@ function draw(){
     if(id===hl)for(const [k,g] of kl){const h=L.polyline(g,{renderer:R,interactive:false,color:"#1d1d1b",weight:breite(id,k)+7,opacity:.85,lineCap:"round",lineJoin:"round"});h.addTo(map);drawn.push(h)}
     for(const [k,g] of kl){
       const w=breite(id,k),dash=k===1?"7 5":l.mode==="seil"?"9 4":null;
-      const pl=L.polyline(g,{renderer:R,color:l.css,weight:Math.max(id===hl?3:0,w),opacity:hl&&id!==hl?.3:k?.95:.4,lineCap:dash?"butt":"round",lineJoin:"round",dashArray:dash});
+      const pl=L.polyline(g,{renderer:R,color:l.strich,weight:Math.max(id===hl?3:0,w),opacity:hl&&id!==hl?.3:k?.95:.4,lineCap:dash?"butt":"round",lineJoin:"round",dashArray:dash});
       pl.bindTooltip(()=>`<b>${esc(l.label)}</b> · ${esc(l.betreiber)}<br>${(l.namen||[]).slice(0,2).map(esc).join("<br>")}${ang?`<br>${TNAME[ang.t]}, ${SNAME[ang.s]}: ${kabel(l)&&k===3?"in Betrieb":KT[k]}`:""}`,{sticky:true});
       pl.on("click",e=>{L.DomEvent.stopPropagation(e);pl.closeTooltip();lineInfo(id,e.latlng)});
       pl.on("mouseover",()=>pl.setStyle({weight:w+2}));

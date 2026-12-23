@@ -2587,19 +2587,19 @@
   ],
   "betreiber_osm": [],
   "namen": [
-   "Klewenalp – Beckenried (Klewenalpbahn)"
+   "Beckenried (Klewenalpbahn) – Klewenalp"
   ],
   "relationen": [],
   "enden": [
    [
-    46.9404,
-    8.473,
-    "Klewenalp"
-   ],
-   [
     46.9663,
     8.4732,
     "Beckenried (Klewenalpbahn)"
+   ],
+   [
+    46.9404,
+    8.473,
+    "Klewenalp"
    ]
   ]
  },
@@ -6555,19 +6555,19 @@
   ],
   "betreiber_osm": [],
   "namen": [
-   "Niederbauen – Emmetten (Niederbauenbahn)"
+   "Emmetten (Niederbauenbahn) – Niederbauen"
   ],
   "relationen": [],
   "enden": [
    [
-    46.9464,
-    8.5349,
-    "Niederbauen"
-   ],
-   [
     46.9559,
     8.519,
     "Emmetten (Niederbauenbahn)"
+   ],
+   [
+    46.9464,
+    8.5349,
+    "Niederbauen"
    ]
   ]
  },
@@ -7981,19 +7981,19 @@
   ],
   "betreiber_osm": [],
   "namen": [
-   "Felskinn – Saas-Fee (Alpin Express)"
+   "Saas-Fee (Alpin Express) – Felskinn"
   ],
   "relationen": [],
   "enden": [
    [
-    46.0689,
-    7.9161,
-    "Felskinn"
-   ],
-   [
     46.1059,
     7.9281,
     "Saas-Fee (Alpin Express)"
+   ],
+   [
+    46.0689,
+    7.9161,
+    "Felskinn"
    ]
   ]
  },
@@ -8043,19 +8043,19 @@
   ],
   "betreiber_osm": [],
   "namen": [
-   "Heidbodme – Furggstalden (Heidbodme)"
+   "Furggstalden (Heidbodme) – Heidbodme"
   ],
   "relationen": [],
   "enden": [
    [
-    46.0821,
-    7.9755,
-    "Heidbodme"
-   ],
-   [
     46.0874,
     7.9615,
     "Furggstalden (Heidbodme)"
+   ],
+   [
+    46.0821,
+    7.9755,
+    "Heidbodme"
    ]
   ]
  },
@@ -10815,6 +10815,37 @@
     45.9391,
     7.7296,
     "Klein Matterhorn"
+   ]
+  ]
+ },
+ "seil_2285": {
+  "id": "seil_2285",
+  "label": "2285",
+  "color": "4a6fa5",
+  "farbquelle": "Hausfarbe",
+  "mode": "seil",
+  "route": "Luftseilbahn",
+  "betreiber": "Zermatt Bergbahnen AG",
+  "network": null,
+  "mitte": [
+   45.9865,
+   7.7271
+  ],
+  "betreiber_osm": [],
+  "namen": [
+   "Furi – Trockener Steg"
+  ],
+  "relationen": [],
+  "enden": [
+   [
+    46.0017,
+    7.7321,
+    "Furi"
+   ],
+   [
+    45.9714,
+    7.7222,
+    "Trockener Steg"
    ]
   ]
  },

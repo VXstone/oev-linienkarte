@@ -36,6 +36,7 @@ jobs:
           mkdir -p data/work
           python3 pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz
           python3 pipeline/seilbahnen.py data/work/muster.json.gz
+          python3 pipeline/nachtzuege.py data/work/muster.json.gz
           python3 pipeline/takt.py data/work/muster.json.gz
       - run: python3 pipeline/fahrplan_links.py --gtfs data/raw/gtfs.zip
       - run: |

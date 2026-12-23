@@ -20,6 +20,7 @@ from seilbahnen import KURZ
 
 FANG = {"train": 600, "metro": 250, "tram": 200, "bus": 250, "ferry": 500, "funi": 400, "seil": 600}
 NULL = [0] * 16
+FERN = {"IC", "ICE", "EC", "TGV", "RJ", "RJX", "EN", "NJ"}
 
 
 def m(a, b):
@@ -141,15 +142,19 @@ def main():
         nach[art(x.L["mode"]), nummer(x.L["label"])].append(x)
         if x.L["mode"] in ("funi", "seil"):
             nach["seil", x.L["label"]].append(x)
-        # zweite Wahl: Nummer im Namen («Bus 141: …» bei Label 31.141), bei der Bahn nur Ziffern (CC64 – 64) oder nur Gattung (ICE 43 – ICE)
+        # zweite Wahl: Nummer im Namen («Bus 141: …» bei Label 31.141), bei der Bahn CC64 – 64 oder nur die Gattung im Fernverkehr (ICE 43 – ICE)
         n = nummer(x.L["label"])
         alt = {nummer(t) for l in x.L.get("namen") or [] for t in re.findall(r"^\w+ (\w{1,4}):", l)}
         if x.L["mode"] == "train":
-            alt |= {re.sub(r"\D", "", n), re.sub(r"\d.*", "", n)}
+            alt |= {nummer(t) for t in x.L["label"].split(";")}                          # «RE13;RE1;R1»
+            if n.startswith("CC"):
+                alt.add(n[2:])
+            if re.sub(r"\d.*", "", n) in FERN:
+                alt.add(re.sub(r"\d.*", "", n))
         for t in alt - {n, ""}:
             zweit[art(x.L["mode"]), t].append(x)
     treffer = ohne = 0
-    fehl = collections.Counter()
+    fehl, nachts = collections.Counter(), collections.Counter()
     for nr, mo, wer, desc, _, folge, w in M["muster"]:
         n, g, wer = nummer(nr), nummer(KURZ.get(desc, desc)), kanon(wer)
         stufen = [nach.get((mo, n))]
@@ -157,7 +162,9 @@ def main():
             stufen.append(nach.get((mo, g)))
         stufen.append(zweit.get((mo, n)))
         if mo == "train":
-            stufen += [zweit.get((mo, re.sub(r"\D", "", n))), zweit.get((mo, g))]
+            stufen.append(nach.get((mo, "S" + n)) if re.fullmatch(r"N\d+", n) else None)      # Nacht-S-Bahn N1 – SN1
+            stufen += [x.get((mo, re.sub(r"^R", "", n))) for x in (nach, zweit)]      # RL4 – L4 (Léman Express), R83 – CC83
+            stufen.append(zweit.get((mo, g)) if g in FERN else None)
         best = None
         for kand in stufen:
             for x in kand or ():
@@ -173,6 +180,8 @@ def main():
         if not best:
             ohne += sum(w[1:8:2])
             fehl[mo, wer] += w[1]
+            if mo == "train" and (w[6] or w[7]):
+                nachts[wer, nr] += max(w[6], w[7])
             continue
         x, ks = best[2], [k for k in best[3] if k]
         gez = set()
@@ -189,6 +198,7 @@ def main():
         treffer += sum(w[1:8:2])
     print(f"Takt: {treffer / (treffer + ohne):.1%} der Kurse einer Linie der Karte zugeordnet; ohne Linie am meisten: "
           + ", ".join(f"{b} ({a}) {n}" for (a, b), n in fehl.most_common(12)))
+    print("Nachtzüge ohne Linie auf der Karte: " + ", ".join(f"{b} ({a}) {n}" for (a, b), n in nachts.most_common(40)))
     for t, (ka, li) in teile.items():
         prof, liste, kanten, nl = {}, [], [], sum(bool(x.n) for x in li.values())
         for k, ids in enumerate(ka):
