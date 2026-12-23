@@ -133,7 +133,7 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
   </header>
   <div id="hits"></div>
   <div id="groups"></div>
-  <footer><div id="pruef"></div><div><a href="farben.html">Linienfarben: was noch fehlt</a> · <a href="teilregionen.html">Teilregionen</a></div><div id="mapping"></div>Reihenfolge der Linien: LOOM (Uni Freiburg), berechnet im Voraus. Ausgeblendete Linien werden aus jedem Bündel entfernt und die übrigen zusammengeschoben – dabei entstehen keine neuen Kreuzungen. Daten © OpenStreetMap-Mitwirkende.</footer>
+  <footer><div id="pruef"></div><div><a href="farben.html">Linienfarben: was noch fehlt</a> · <a href="teilregionen.html">Teilregionen</a> · <a href="quellen.html">Quellen</a></div><div id="mapping"></div>Reihenfolge der Linien: LOOM (Uni Freiburg), berechnet im Voraus. Ausgeblendete Linien werden aus jedem Bündel entfernt und die übrigen zusammengeschoben – dabei entstehen keine neuen Kreuzungen. Daten © OpenStreetMap-Mitwirkende (ODbL), Fahrplan: opentransportdata.swiss.</footer>
 </aside>
 <div id="mapwrap"><div id="map"></div><div id="hl" hidden><span class="chip" id="hlc"></span><span class="t" id="hlt"></span><button class="mini" id="hlx" aria-label="Hervorhebung beenden">✕</button></div></div>
 
@@ -590,7 +590,7 @@ function popup(ll,html){pop=L.popup({maxWidth:300,autoPanPadding:[12,60]}).setLa
 async function lineInfo(id,ll){
   const l=lines[id];if(!l)return;
   let kopf=`<div class="pk">${chip(l)}<b>${esc(l.betreiber)}</b></div>${(l.namen||[]).slice(0,2).map(n=>`<div>${esc(n.replace(/^[^:]{1,20}:\s*/,""))}</div>`).join("")}`;
-  const fuss=`<button class="zeig" data-jump="${esc(id)}">Ganze Linie zeigen</button> <button class="zeig" data-weg="${esc(id)}">Ausblenden</button>`;
+  const fuss=`<small style="display:block;margin-top:8px">Verlauf: ${l.verlauf&&l.verlauf!=="OSM"?esc(l.verlauf)+(l.verlauf==="Fahrplan"?" (fehlt in OSM oder dort noch alt)":""):"OSM"} · Farbe: ${esc(l.farbquelle==="unbekannt"?"keine gefunden":l.farbquelle)} · <a href="quellen.html">Quellen</a></small><button class="zeig" data-jump="${esc(id)}">Ganze Linie zeigen</button> <button class="zeig" data-weg="${esc(id)}">Ausblenden</button>`;
   const ku=ang&&kurse(id);
   if(ku)kopf+=`<h3>Kurse je Richtung, ${SNAME[ang.s]}</h3><small>${kabel(l)&&Math.max(...ku)<6?"Fährt laufend, ohne feste Zeiten im Fahrplan":Object.keys(TAGE).map((t,i)=>`${TNAME[t]} <b>${ku[i]}</b>`).join(" · ")}</small>`;
   const p=popup(ll,kopf+"<h3>Fahrplanfeld</h3><small>lädt …</small>"+fuss);

@@ -88,7 +88,7 @@ def main():
                         knoten[n]["not_serving"].append(lid)
             titel = [f"{nr}: {H[x][0]} – {H[y][0]}" for (x, y), _ in enden.most_common(6)]
             LN[lid] = {"id": lid, "label": nr, "color": FARBE, "farbquelle": "Hausfarbe", "mode": "train", "route": "train", "betreiber": wer, "network": None,
-                       "mitte": [round((bb[0] + bb[2]) / 2, 4), round((bb[1] + bb[3]) / 2, 4)], "betreiber_osm": [], "namen": titel, "relationen": [],
+                       "mitte": [round((bb[0] + bb[2]) / 2, 4), round((bb[1] + bb[3]) / 2, 4)], "betreiber_osm": [], "namen": titel, "relationen": [], "verlauf": "Fahrplan",
                        "enden": [[round(H[h][1], 4), round(H[h][2], 4), H[h][0]] for h in {h for e, _ in enden.most_common(4) for h in e}]}
             suche.append({"id": lid, "t": "bahn", "l": nr, "b": wer, "m": "train", "c": FARBE, "n": titel[0], "bb": [round(v, 4) for v in bb]})
             neu += 1

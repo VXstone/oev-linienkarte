@@ -134,12 +134,43 @@ jobs:
           osmium merge data/raw/switzerland.osm.pbf data/raw/grenze.osm.pbf -o data/raw/netz.osm.pbf -O
           ls -lh data/raw
 
+      # ---------- Fahrplan ----------
+      - name: Fahrplan (GTFS) finden
+        id: gtfs
+        continue-on-error: true
+        run: |
+          URL=$(python3 pipeline/gtfs_find.py)
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "key=gtfs-$(basename "$URL" .zip)" >> "$GITHUB_OUTPUT"
+
+      - name: Fahrplan aus dem Cache
+        id: gtfscache
+        uses: actions/cache@v4
+        with:
+          path: data/raw/gtfs.zip
+          key: ${{ steps.gtfs.outputs.key || 'gtfs-unbekannt' }}
+          restore-keys: gtfs-
+
+      - name: Fahrplan herunterladen
+        if: steps.gtfscache.outputs.cache-hit != 'true' && steps.gtfs.outputs.url != ''
+        continue-on-error: true
+        run: curl -fL --retry 3 -m 900 -o data/raw/gtfs.zip "${{ steps.gtfs.outputs.url }}" && ls -lh data/raw/gtfs.zip
+
       # ---------- Rechnen ----------
       - name: Liniennetz bauen (TransitForge)
         run: |
           mkdir -p data/work
           uv run --project tools/transitforge python pipeline/build_network.py \
             data/raw/netz.osm.pbf data/work/network.pkl
+          cp data/work/network.pkl data/work/network_osm.pkl   # Stand OSM für die Prüfliste
+
+      - name: Fehlende und veraltete Linien aus dem Fahrplan
+        if: hashFiles('data/raw/gtfs.zip') != ''
+        continue-on-error: true
+        run: |
+          python3 pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz
+          uv run --project tools/transitforge python pipeline/fahrplan_linien.py data/work/network.pkl data/work/muster.json.gz \
+            data/raw/netz.osm.pbf --betreiber config/betreiber.json --bericht web/data/teile/fahrplan_linien.md
 
       - name: Netzgrösse (Schweiz und Regionen)
         continue-on-error: true
@@ -165,34 +196,13 @@ jobs:
           uv run --project tools/transitforge python pipeline/vollstaendig.py data/work/network.pkl web/data/teile/*/ | tee web/data/teile/vollstaendig.txt
 
       # ---------- Fahrplan-Abgleich (Prüfliste) ----------
-      - name: Fahrplan (GTFS) finden
-        id: gtfs
-        continue-on-error: true
-        run: |
-          URL=$(python3 pipeline/gtfs_find.py)
-          echo "url=$URL" >> "$GITHUB_OUTPUT"
-          echo "key=gtfs-$(basename "$URL" .zip)" >> "$GITHUB_OUTPUT"
-
-      - name: Fahrplan aus dem Cache
-        id: gtfscache
-        uses: actions/cache@v4
-        with:
-          path: data/raw/gtfs.zip
-          key: ${{ steps.gtfs.outputs.key || 'gtfs-unbekannt' }}
-          restore-keys: gtfs-
-
-      - name: Fahrplan herunterladen
-        if: steps.gtfscache.outputs.cache-hit != 'true' && steps.gtfs.outputs.url != ''
-        continue-on-error: true
-        run: curl -fL --retry 3 -m 900 -o data/raw/gtfs.zip "${{ steps.gtfs.outputs.url }}" && ls -lh data/raw/gtfs.zip
-
       - name: Prüfliste (OSM gegen Fahrplan)
         if: hashFiles('data/raw/gtfs.zip') != ''
         continue-on-error: true
         run: |
           ONLY="${{ github.event.inputs.regionen }}"
           uv run --project tools/transitforge python pipeline/gtfs_check.py --gtfs data/raw/gtfs.zip \
-            --network data/work/network.pkl --config config/regionen.json --betreiber config/betreiber.json \
+            --network data/work/network_osm.pkl --config config/regionen.json --betreiber config/betreiber.json \
             --out web/data ${ONLY:+--only "$ONLY"}
 
       - name: Prüfliste ganze Schweiz und Betreibernamen aus dem Fahrplan
@@ -200,7 +210,7 @@ jobs:
         continue-on-error: true
         run: |
           uv run --project tools/transitforge python pipeline/gtfs_check.py --gtfs data/raw/gtfs.zip \
-            --network data/work/network.pkl --config config/regionen.json --betreiber config/betreiber.json \
+            --network data/work/network_osm.pkl --config config/regionen.json --betreiber config/betreiber.json \
             --out web/data --only schweiz
           python3 pipeline/betreiber_abgleich.py web/data/schweiz/pruefliste.json
 

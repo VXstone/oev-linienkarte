@@ -74,7 +74,7 @@ def alles(farben, data):
             if art == "haus":
                 farbe[k] = L["color"]
     num = lambda s: (int("".join(c for c in s if c.isdigit())[:6] or 10 ** 6), s)
-    json.dump({"stand": dt.date.today().isoformat(), "zahl": zahl, "plaene": [{"name": r["name"], "linien": pl[r["name"]]} for r in rules],
+    json.dump({"stand": dt.date.today().isoformat(), "zahl": zahl, "plaene": [{"name": r["name"], "linien": pl[r["name"]], "url": r.get("url"), "plan": r.get("_plan")} for r in rules],
                "offen": [{"t": k[0], "b": k[1], "m": k[2], **({"farbe": farbe[k]} if k in farbe else {}),
                           **{a: sorted(set(v), key=num) for a, v in o.items() if v}} for k, o in sorted(offen.items())]},
               open(data / "teile/farben.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

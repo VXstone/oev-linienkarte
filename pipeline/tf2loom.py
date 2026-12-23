@@ -574,6 +574,7 @@ def main():
         if r.name and r.name not in L["namen"]:
             L["namen"].append(r.name)
         L["relationen"].append(rid)
+        L["verlauf"] = "Fahrplan" if all(x < -1_000_000 for x in L["relationen"]) else "OSM"   # siehe fahrplan_linien.py
         # erster und letzter Halt: bei Wendeschlaufen ist die Endstation im Graph nicht als Ende erkennbar
         for st in {id(h): h for h in (r.stops or [])[:1] + (r.stops or [])[-1:]}.values():
             endhalt = [round(st.lat, 4), round(st.lon, 4), (st.name or "").strip()]

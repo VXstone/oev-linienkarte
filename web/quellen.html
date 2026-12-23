@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quellen – ÖV-Linienkarte</title>
+<style>
+  :root { --line:#e4e1d9; --mute:#66635c; }
+  body { margin:0; font:16px/1.45 system-ui,sans-serif; color:#1d1d1b; background:#fff; }
+  main { max-width:860px; margin:0 auto; padding:16px 16px 40px; }
+  h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:18px; margin:28px 0 6px; }
+  p { margin:6px 0; } .mute { color:var(--mute); font-size:14px; } a { color:#003da5; }
+  dl { margin:0; } dt { font-weight:600; border-top:1px solid var(--line); padding-top:10px; margin-top:10px; } dd { margin:2px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:15px; } td,th { border-top:1px solid var(--line); padding:7px 4px; text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+  td:last-child,th:last-child { text-align:right; white-space:nowrap; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Quellen</h1>
+  <p class="mute">Woher welche Angabe in der Karte stammt. Bei jeder Linie steht im Fenster nach dem Antippen, woher Verlauf und Farbe kommen. · <a href="linienkarte.html">Zur Karte</a></p>
+  <h2>Daten</h2>
+  <dl>
+    <dt>Linienverlauf, Haltestellen, Strassen und Gleise</dt>
+    <dd>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a>, Lizenz ODbL. Auszüge von <a href="https://download.geofabrik.de/europe/switzerland.html">Geofabrik</a>, wöchentlich neu.</dd>
+    <dt>Fahrplan: Takt, Tagesarten und Saisons, Seilbahnen, Nachtzüge, Linien, die in OSM fehlen oder veraltet sind, amtliche Haltestellennamen</dt>
+    <dd>Quelle: <a href="https://opentransportdata.swiss">opentransportdata.swiss</a>, Sollfahrplan 2027 (GTFS). Welche Linien daraus stammen: <a href="https://github.com/VXstone/oev-linienkarte/blob/main/web/data/teile/fahrplan_linien.md">Liste</a>.</dd>
+    <dt>Fahrplanfelder</dt>
+    <dd>Datensatz «Fahrplanfeldnummern» (atlas) auf opentransportdata.swiss. Die PDF und Abfahrtsplakate liegen auf <a href="https://www.oev-info.ch">öv-info.ch</a>.</dd>
+    <dt>Hintergrundkarten</dt>
+    <dd>© Esri (grau), © swisstopo (Landeskarte), © OpenStreetMap-Mitwirkende.</dd>
+  </dl>
+  <h2>Programme</h2>
+  <dl>
+    <dt>Reihenfolge der Linien im Bündel</dt>
+    <dd><a href="https://github.com/ad-freiburg/loom">LOOM</a>, Universität Freiburg i. Br. (GPL-3.0)</dd>
+    <dt>Lesen der Linien aus OSM</dt>
+    <dd><a href="https://github.com/EPFL-LASUR/transitforge">TransitForge</a>, EPFL LASUR (GPL-3.0)</dd>
+    <dt>Kartenanzeige</dt>
+    <dd><a href="https://leafletjs.com">Leaflet</a> (BSD-2-Clause)</dd>
+  </dl>
+  <h2>Linienfarben</h2>
+  <p id="zahl" class="mute">Lade …</p>
+  <p>Aus den Plänen übernehmen wir nur den Farbwert je Linie. Widersprechen sich zwei Pläne, gilt der neuere, bei gleichem Stand der regionale. Hausfarben sind ungefähre Werte. Noch offen: <a href="farben.html">was fehlt</a>.</p>
+  <table id="pl"></table>
+</main>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+fetch("data/teile/farben.json").then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(d => {
+  const z = d.zahl;
+  document.getElementById("zahl").textContent = `Stand ${d.stand.split("-").reverse().join(".")}: ${z.plan || 0} Linien aus offiziellen Plänen, ${z.osm || 0} aus OpenStreetMap, ${z.haus || 0} in der Hausfarbe des Betreibers, ${z.grau || 0} noch ohne Farbe.`;
+  document.getElementById("pl").innerHTML = "<tr><th>Offizieller Plan</th><th>Linien</th></tr>" + d.plaene.filter(p => p.linien).sort((a, b) => a.name.localeCompare(b.name)).map(p =>
+    `<tr><td>${p.url ? `<a href="${esc(p.url)}" rel="noopener">${esc(p.name)}</a>` : esc(p.name)}</td><td>${p.linien}</td></tr>`).join("");
+}).catch(e => { document.getElementById("zahl").textContent = "Liste nicht geladen: " + e.message; });
+</script>
+</body>
+</html>

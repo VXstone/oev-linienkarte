@@ -136,7 +136,7 @@ def main():
         wer = alias.get(wer.lower(), wer)
         lines[lid] = {"id": lid, "label": nr or KURZ.get(desc, desc), "color": FARBE[art], "farbquelle": "Hausfarbe", "mode": art, "route": ART.get(desc, "Seilbahn"),
                       "betreiber": wer, "network": None, "mitte": [round(sum(bb[::2]) / 2, 4), round(sum(bb[1::2]) / 2, 4)], "betreiber_osm": [],
-                      "namen": [name], "relationen": [], "enden": [[round(H[h][1], 4), round(H[h][2], 4), H[h][0]] for h in (folge[0], folge[-1])]}
+                      "namen": [name], "relationen": [], "verlauf": "Fahrplan, Trasse OSM", "enden": [[round(H[h][1], 4), round(H[h][2], 4), H[h][0]] for h in (folge[0], folge[-1])]}
         suche.append({"id": lid, "t": "seil", "l": nr or KURZ.get(desc, desc), "b": wer, "m": art, "c": FARBE[art], "n": name, "bb": [round(v, 4) for v in bb]})
     base = pathlib.Path(a.teile)
     d = base / "seil"

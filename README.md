@@ -117,6 +117,11 @@ gezeichneten Linie liegt (`web/data/teile/vollstaendig.txt`).
 **Link teilen:** Ausschnitt, ausgeblendete Gruppen, Betreiber und Linien sowie die hervorgehobene Linie stehen
 in der Adresse (`#region=…&k=zoom/lat/lon&ohne=night,coach&aus=…`), Aufbau siehe `adresse()` in `linienkarte.html`.
 
+**Linien aus dem Fahrplan:** `pipeline/fahrplan_linien.py` läuft nach `build_network.py`. Fehlt eine Bus- oder Tramlinie in OSM
+oder deckt OSM weniger als die Hälfte ihrer Kurse ab, legt es den Verlauf aus dem Fahrplan auf die OSM-Strassen (Anlass: neues
+Busnetz Luzern ab 13.12.2026). Ist OSM nachgeführt, gilt wieder OSM. Bericht: `web/data/teile/fahrplan_linien.md`. In
+`lines.json` steht unter `verlauf`, woher eine Linie stammt.
+
 **Seilbahnen:** `pipeline/seilbahnen.py` macht aus dem Fahrplan einen eigenen Teil `web/data/teile/seil` (Standseilbahnen,
 Luftseilbahnen, Gondeln, Sessellifte), ohne LOOM. Der Verlauf kommt aus OSM (`config/seilachsen.json`, neu erzeugen mit
 `--achsen seil.geojson`), sonst eine Gerade.
@@ -202,5 +207,6 @@ Direkt per Doppelklick geöffnet kann der Browser `data/` nicht laden; dann
 
 ## Lizenzen
 
-Daten © OpenStreetMap-Mitwirkende (ODbL). LOOM und TransitForge stehen unter GPL-3.0
+Daten © OpenStreetMap-Mitwirkende (ODbL). Fahrplan: Quelle opentransportdata.swiss (Quellenangabe ist Pflicht).
+Alle Quellen samt Plänen für die Linienfarben: `web/quellen.html`. LOOM und TransitForge stehen unter GPL-3.0
 und werden hier nur aufgerufen, nicht mitgeliefert.

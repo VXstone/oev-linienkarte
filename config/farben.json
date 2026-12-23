@@ -2,6 +2,245 @@
  "_info": "Feste Linienfarben, die vor dem OSM-Tag colour gelten. Eine Regel greift, wenn route, betreiber (Regex auf operator+network) und ref passen und die Linienmitte in bbox [S,W,N,E] liegt. Ortslinien (Nr. < 100) gelten nur in der Agglomeration Bern, weil Biel, Solothurn und Fribourg dieselben Nummern haben. Regionale Libero-Pläne und engadin mobil (Dez. 2026): Farben automatisch aus den Nummern-Kästchen der PDF-Pläne gelesen (skripte/farben_aus_plan.py), gültig im Gebiet des Plans; Bernmobil-Regeln gehen vor. Reihenfolge: Bernmobil-Ortslinien, dann Regionalpläne (zeigen die Regionallinien im Detail), dann Zonenplan Bern für übrige Regionallinien, dann Bahn. nur_ohne_osm: Regel gilt nur, wenn OSM keine Farbe (oder Weiss) hat. Weiss aus OSM gilt als «keine Farbe», weil die Linie sonst unsichtbar wäre. Grau aus OSM bei Bussen gilt wie Weiss als «keine eigene Farbe».",
  "regeln": [
   {
+   "name": "VBL/VVL Flyer «Neues Busnetz Luzern» (ab 13.12.2026)",
+   "_plan": "infoflyer-neues-busnetz.pdf",
+   "url": "https://www.luzern-faehrt-neu.ch/flyer/infoflyer-neues-busnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus"
+   ],
+   "betreiber": "vbl|aagr|rothenburg|rottal|arag",
+   "bbox": [
+    46.93,
+    8.05,
+    47.25,
+    8.6
+   ],
+   "farben": {
+    "1": "e7000e",
+    "11": "758e25",
+    "12": "f19100",
+    "15": "841e81",
+    "17": "ca6b0b",
+    "18": "00943d",
+    "2": "e7000e",
+    "20": "e06891",
+    "21": "0e4194",
+    "22": "e6007e",
+    "23": "7c912a",
+    "25": "7e932e",
+    "26": "d18911",
+    "3": "e7000e",
+    "30": "00943d",
+    "31": "c54d1b",
+    "32": "2c2483",
+    "33": "7f7ca5",
+    "4": "e7000e",
+    "40": "00943d",
+    "41": "009fcb",
+    "42": "7e1780",
+    "43": "e6007c",
+    "44": "cd8600",
+    "45": "758e25",
+    "46": "fdcd00",
+    "5": "daa300",
+    "50": "0068b2",
+    "51": "0068b2",
+    "52": "0068b2",
+    "56": "fec800",
+    "6": "fec800",
+    "60": "0068b2",
+    "61": "0068b2",
+    "7": "009fcb",
+    "8": "a6c700",
+    "9": "396242",
+    "N1": "e7000e",
+    "N11": "758e25",
+    "N12": "f19100",
+    "N15": "841e81",
+    "N17": "ca6b0b",
+    "N18": "00943d",
+    "N2": "e7000e",
+    "N20": "e06891",
+    "N21": "0e4194",
+    "N22": "e6007e",
+    "N23": "7c912a",
+    "N25": "7e932e",
+    "N26": "d18911",
+    "N3": "e7000e",
+    "N30": "00943d",
+    "N31": "c54d1b",
+    "N32": "2c2483",
+    "N33": "7f7ca5",
+    "N4": "e7000e",
+    "N5": "daa300",
+    "N6": "fec800",
+    "N7": "009fcb",
+    "N8": "a6c700",
+    "N9": "396242"
+   }
+  },
+  {
+   "name": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
+   "_plan": "L-17, SBB-RV-AG-A1-26, von Daniel",
+   "route": [
+    "train"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.0,
+    7.5,
+    47.7,
+    8.95
+   ],
+   "farben": {
+    "S1": "87c879",
+    "S6": "8552a1",
+    "S11": "ad99c9",
+    "S12": "da2128",
+    "S14": "06ad99",
+    "S17": "00abbd",
+    "S19": "f5821f",
+    "S23": "ffcf01",
+    "S25": "f27179",
+    "S26": "b79962",
+    "S27": "76593b",
+    "S28": "8781bd",
+    "S29": "14b3e9",
+    "S36": "cb7eb5",
+    "S42": "95632f",
+    "RE6": "568d9f",
+    "RE12": "f47920",
+    "RE24": "6b752a",
+    "RE37": "f287b6"
+   },
+   "linien": [
+    "train_SBB_S1~47.55_7.83",
+    "train_SBB_S6",
+    "train_SBB_S11",
+    "train_SBB_S12",
+    "train_AVA_S14",
+    "train_AVA_S17",
+    "train_SBB_S19",
+    "train_SBB_S23",
+    "train_SBB_S25",
+    "train_SBB_S26",
+    "train_SBB_S27",
+    "train_SBB_S28",
+    "train_SBB_S29",
+    "train_THURBO_S36",
+    "train_SBB_S42",
+    "train_SBB_RE6",
+    "train_SBB_RE12",
+    "train_SBB_RE24",
+    "train_SBB_RE37"
+   ]
+  },
+  {
+   "name": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025) – S11 Basel",
+   "_plan": "L-17",
+   "route": [
+    "train"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.4,
+    7.5,
+    47.7,
+    8.0
+   ],
+   "farben": {
+    "S11": "b7dba4"
+   },
+   "linien": [
+    "train_SBB_S11~47.55_7.77"
+   ]
+  },
+  {
+   "name": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
+   "_plan": "L-20, SBB-RV-LU-ZG-A2-26, von Daniel",
+   "route": [
+    "train"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.7,
+    7.6,
+    47.45,
+    8.85
+   ],
+   "farben": {
+    "S1": "00ab4e",
+    "S2": "e33d2d",
+    "S3": "f5821f",
+    "S4": "a62b48",
+    "S5": "ee3c96",
+    "S6": "0066b3",
+    "S7": "78b6e4",
+    "S9": "a6ce38",
+    "S31": "ffc708",
+    "S41": "006180",
+    "S44": "ca626b",
+    "S55": "f287b6",
+    "S77": "8781bd",
+    "S99": "9aad5d"
+   },
+   "linien": [
+    "train_SBB_S1",
+    "train_SBB_S3~47.05_8.47",
+    "train_SBB_S2",
+    "train_SOB_S31",
+    "train_ZB_S4",
+    "train_ZB_S5",
+    "train_SBB_S9~47.20_8.25",
+    "train_BLS_S77",
+    "train_BLS_S7",
+    "train_ZB_S55",
+    "train_SBB_S99",
+    "train_BLS_S6",
+    "train_ZB_S41"
+   ]
+  },
+  {
+   "name": "SBB Regionalplan RER Vaud (ab 14.12.2025)",
+   "_plan": "L-08, von Daniel",
+   "route": [
+    "train"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.2,
+    6.0,
+    47.2,
+    7.4
+   ],
+   "farben": {
+    "R1": "f39100",
+    "R2": "dd2f1e",
+    "R3": "24318a",
+    "R4": "6e9ed4",
+    "R7": "eed000",
+    "R8": "94c119",
+    "R9": "01681d",
+    "R13": "9184be",
+    "S30": "009098",
+    "S40": "009098",
+    "S41": "e95196",
+    "TER": "e0a5cb"
+   },
+   "linien": [
+    "train_SBB_R1",
+    "train_SBB_R9",
+    "train_SBB_R7",
+    "train_SBB_S30",
+    "train_SBB_R2",
+    "train_SBB_R8",
+    "train_SBB_R13",
+    "train_SBB_R4",
+    "train_SBB_R3"
+   ]
+  },
+  {
    "name": "Bernmobil/Libero (Liniennetzplan, Fahrplan 2027) – Ortslinien",
    "route": [
     "bus",
