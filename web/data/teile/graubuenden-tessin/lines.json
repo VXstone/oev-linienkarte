@@ -1846,45 +1846,6 @@
   ],
   "verlauf": "OSM"
  },
- "bus_STPS_561_A807": {
-  "id": "bus_STPS_561_A807",
-  "label": "561/A807",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "STPS",
-  "network": null,
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   46.4385,
-   9.3587
-  ],
-  "betreiber_osm": [
-   "STPS"
-  ],
-  "namen": [
-   "Bus 561: Splügen => Chiavenna",
-   "Bus 561: Chiavenna => Splügen"
-  ],
-  "relationen": [
-   2455321,
-   12270023
-  ],
-  "enden": [
-   [
-    46.5522,
-    9.3195,
-    "Splügen, Dorf"
-   ],
-   [
-    46.3202,
-    9.4052,
-    "Chiavenna Stazione"
-   ]
-  ],
-  "verlauf": "OSM"
- },
  "bus_PostAuto_AG_811": {
   "id": "bus_PostAuto_AG_811",
   "label": "811",
@@ -14312,11 +14273,11 @@
    "Bus 45: Disentis/Mustér, staziun/posta → Andermatt, Bahnhofplatz"
   ],
   "relationen": [
-   -1000108,
-   -1000109,
-   -1000110,
-   -1000111,
-   -1000112
+   -1000099,
+   -1000100,
+   -1000101,
+   -1000102,
+   -1000103
   ],
   "enden": [
    [
@@ -14364,8 +14325,8 @@
    "Bus 122: Laax GR, Bergbahnen → Laax GR, Cons"
   ],
   "relationen": [
-   -1000115,
-   -1000116
+   -1000106,
+   -1000107
   ],
   "enden": [
    [
@@ -14402,8 +14363,8 @@
    "Bus 191: Lenzerheide/Lai, Clavadoiras → Lenzerheide/Lai, Clavadoiras"
   ],
   "relationen": [
-   -1000123,
-   -1000124
+   -1000114,
+   -1000115
   ],
   "enden": [
    [
@@ -14438,10 +14399,10 @@
    "Bus 218: Schiers, Bahnhof → Pany, Börtji"
   ],
   "relationen": [
-   -1000133,
-   -1000134,
-   -1000135,
-   -1000136
+   -1000124,
+   -1000125,
+   -1000126,
+   -1000127
   ],
   "enden": [
    [
@@ -14491,10 +14452,10 @@
    "Bus 30: Untervaz, Dorf → Trimmis, Churweg"
   ],
   "relationen": [
-   -1000139,
-   -1000140,
-   -1000141,
-   -1000142
+   -1000130,
+   -1000131,
+   -1000132,
+   -1000133
   ],
   "enden": [
    [
@@ -14516,93 +14477,6 @@
     46.8971,
     9.5589,
     "Churweg"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_PostAuto_AG_308": {
-  "id": "bus_PostAuto_AG_308",
-  "label": "308",
-  "color": "ffcc00",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.7591,
-   9.8263
-  ],
-  "betreiber_osm": [
-   "PostAuto AG"
-  ],
-  "namen": [
-   "Bus 308: Davos Platz, Bahnhof → Sertig, Sand",
-   "Bus 308: Sertig, Sand → Davos Platz, Bahnhof",
-   "Bus 308: Davos Platz, Bahnhof → Davos Clavadel, Klinik",
-   "Bus 308: Davos Clavadel, Klinik → Davos Platz, Bahnhof"
-  ],
-  "relationen": [
-   -1000143,
-   -1000144,
-   -1000145,
-   -1000146
-  ],
-  "enden": [
-   [
-    46.7919,
-    9.8206,
-    "Bahnhof"
-   ],
-   [
-    46.7208,
-    9.8496,
-    "Sand"
-   ],
-   [
-    46.7689,
-    9.8147,
-    "Klinik"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_PostAuto_AG_310~46.73_9.77": {
-  "id": "bus_PostAuto_AG_310~46.73_9.77",
-  "label": "310",
-  "color": "ffcc00",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.7271,
-   9.7723
-  ],
-  "betreiber_osm": [
-   "PostAuto AG"
-  ],
-  "namen": [
-   "Bus 310: Davos Monstein, Dorf → Davos Glaris, Bahnhof",
-   "Bus 310: Davos Glaris, Bahnhof → Davos Monstein, Dorf"
-  ],
-  "relationen": [
-   -1000147,
-   -1000148
-  ],
-  "enden": [
-   [
-    46.7128,
-    9.7699,
-    "Dorf"
-   ],
-   [
-    46.7452,
-    9.7799,
-    "Bahnhof"
    ]
   ],
   "verlauf": "Fahrplan"
@@ -14631,13 +14505,13 @@
    "Bus 411: Flims Dorf, Wohnheim Plaids → Laax GR, Demvitg"
   ],
   "relationen": [
-   -1000175,
-   -1000176,
-   -1000177,
-   -1000178,
-   -1000179,
-   -1000180,
-   -1000181
+   -1000157,
+   -1000158,
+   -1000159,
+   -1000160,
+   -1000161,
+   -1000162,
+   -1000163
   ],
   "enden": [
    [
@@ -14692,11 +14566,11 @@
    "Bus 440: Carnago, Arbustello → Taverne-Torricella, Stazione"
   ],
   "relationen": [
-   -1000184,
-   -1000187,
-   -1000190,
-   -1000191,
-   -1000193
+   -1000166,
+   -1000169,
+   -1000172,
+   -1000173,
+   -1000175
   ],
   "enden": [
    [
@@ -14751,11 +14625,11 @@
    "Bus 443: Lugano, Autosilo Balestra → Comano, Chiesa"
   ],
   "relationen": [
-   -1000194,
-   -1000195,
-   -1000196,
-   -1000197,
-   -1000200
+   -1000176,
+   -1000177,
+   -1000178,
+   -1000179,
+   -1000182
   ],
   "enden": [
    [
@@ -14808,8 +14682,8 @@
    "Bus 443: Degen, vitg → Morissen, center communal"
   ],
   "relationen": [
-   -1000198,
-   -1000199
+   -1000180,
+   -1000181
   ],
   "enden": [
    [
@@ -14846,10 +14720,10 @@
    "Bus 462: Breil/Brigels, Plaun Rueun → Breil/Brigels, Plaun Rueun"
   ],
   "relationen": [
-   -1000209,
-   -1000210,
-   -1000211,
-   -1000212
+   -1000191,
+   -1000192,
+   -1000193,
+   -1000194
   ],
   "enden": [
    [
@@ -14881,11 +14755,11 @@
    "Bus 474: Rabius-Surrein, staziun → Rabius-Surrein, staziun"
   ],
   "relationen": [
-   -1000214,
-   -1000215,
-   -1000216,
-   -1000217,
-   -1000218
+   -1000196,
+   -1000197,
+   -1000198,
+   -1000199,
+   -1000200
   ],
   "enden": [
    [
@@ -14919,9 +14793,9 @@
    "Bus 571: Stierva, vischnanca → Alvaschein, vischnanca"
   ],
   "relationen": [
-   -1000268,
-   -1000269,
-   -1000270
+   -1000250,
+   -1000251,
+   -1000252
   ],
   "enden": [
    [
@@ -14964,8 +14838,8 @@
    "Bus 572: Filisur, Bahnhof → Churwalden, Witi"
   ],
   "relationen": [
-   -1000273,
-   -1000274
+   -1000255,
+   -1000256
   ],
   "enden": [
    [
@@ -15010,10 +14884,10 @@
    "Bus 577: Thusis, Bahnhof → Savognin, posta"
   ],
   "relationen": [
-   -1000276,
-   -1000277,
-   -1000278,
-   -1000279
+   -1000258,
+   -1000259,
+   -1000260,
+   -1000261
   ],
   "enden": [
    [
@@ -15061,8 +14935,8 @@
    "Bus 708: Li Curt, Selva → Poschiavo, Stazione"
   ],
   "relationen": [
-   -1000338,
-   -1000339
+   -1000320,
+   -1000321
   ],
   "enden": [
    [
@@ -15101,10 +14975,10 @@
    "Bus 709: S. Carlo GR, Privilasco → Poschiavo, Stazione"
   ],
   "relationen": [
-   -1000340,
-   -1000341,
-   -1000342,
-   -1000343
+   -1000322,
+   -1000323,
+   -1000324,
+   -1000325
   ],
   "enden": [
    [
@@ -15146,8 +15020,8 @@
    "Bus N1: Bellinzona, Stazione → Bellinzona, Stazione"
   ],
   "relationen": [
-   -1000373,
-   -1000374
+   -1000355,
+   -1000356
   ],
   "enden": [
    [
@@ -15181,9 +15055,9 @@
    "Bus N2: Giubiasco, Piazza → Bellinzona, Stazione"
   ],
   "relationen": [
-   -1000377,
-   -1000378,
-   -1000379
+   -1000359,
+   -1000360,
+   -1000361
   ],
   "enden": [
    [
@@ -15221,8 +15095,8 @@
    "Bus N3: Bellinzona, Stazione → Bellinzona, Stazione"
   ],
   "relationen": [
-   -1000407,
-   -1000408
+   -1000389,
+   -1000390
   ],
   "enden": [
    [
@@ -15259,7 +15133,7 @@
    "Bus S10: Mendrisio, Stazione → Lugano, Stazione Nord"
   ],
   "relationen": [
-   -1000438
+   -1000420
   ],
   "enden": [
    [

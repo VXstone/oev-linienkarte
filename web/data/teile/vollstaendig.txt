@@ -1,4 +1,4 @@
-Vollständigkeit: 3008 Linien geprüft, 47 mit fehlenden Haltestellen (245 Halte); 5.26 % des Wegs nicht gezeichnet
+Vollständigkeit: 2998 Linien geprüft, 44 mit fehlenden Haltestellen (242 Halte); 5.28 % des Wegs nicht gezeichnet
    bus_Tiroler_Linien_Bus_GmbH_210: 33 – Nauders Dorf, Nauders Mühle, Mühle, Pfunds Stuben Moosgasse, Pfunds Stuben Kirche, Pfunds Dorf
    bus_Tiroler_Linien_Bus_GmbH_273: 25 – Mals, Bahnhof - Malles Venosta, Stazione, Mals, Abzweigung Schleis - Malles, Bivio Clusio, Burgeis, Kreisverkehr - Burgusio, Rotatoria, Graun, Fischerhäuser - Curon Venosta, Case dei Pescatori, St. Valentin, Post - San Valentino, Posta, Sankt Valentin, Kabinenbahn - San Valentino, Cabinovia
    bus_ASF_Autolinee_N12: 24 – Como - Camerlata (Distributore), Como - Camerlata (ang. Scalabrini), Como - Gobbi (Camerlata), Como - Stazione Nord Camerlata, Como - Repubblica Romana, Como - Ca' Morta (V. Paoli)
@@ -29,13 +29,10 @@ Vollständigkeit: 3008 Linien geprüft, 47 mit fehlenden Haltestellen (245 Halte
    bus_Flixbus_474: 2 – Malpensa Aeroporto T1, Malpensa Aeroporto T2
    bus_ASF_Autolinee_N7: 2 – Como - Don Bosco (Lora Capolinea), Como - Majocchi (Lora)
    ferry_SBS_DLE: 1 – ?
-   bus_TPL_17: 1 – Scuole Fano
    bus_TMR_5: 1 – Sonalon
    bus_S_dbadenbus_7311: 1 – Wyhlen Rührberg
    bus_PostAuto_AG_921: 1 – Pfunds Kajetansbrücke
-   bus_PostAuto_AG_31_142: 1 – Isenfluh (Luftseilbahn)
    bus_PostAuto_AG_121~46.34_6.91: 1 – 16
-   bus_OBSM_609: 1 – Youth Hostel
    bus_Mobigo_LR_306: 1 – Morez Ville
    bus_Flixbus_N887: 1 – Titisee Badeparadies Schwarzwald
    bus_Flixbus_N405: 1 – Bergamo, Orio al Serio aeroporto

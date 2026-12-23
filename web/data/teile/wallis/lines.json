@@ -5574,45 +5574,6 @@
   ],
   "verlauf": "OSM"
  },
- "bus_CH_VS_Bus_S_dunois_411": {
-  "id": "bus_CH_VS_Bus_S_dunois_411",
-  "label": "411",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "CH-VS (Bus Sédunois)",
-  "network": "CH-VS (Bus Sédunois)",
-  "osm_farbe": null,
-  "mitte": [
-   46.2566,
-   7.4677
-  ],
-  "betreiber_osm": [
-   "CH-VS (Bus Sédunois)"
-  ],
-  "namen": [
-   "Bus 411: Sierre->Sion",
-   "Bus 411: Sion->Sierre"
-  ],
-  "relationen": [
-   18874461,
-   18877027
-  ],
-  "enden": [
-   [
-    46.2915,
-    7.5329,
-    "Sierre/Siders, Gare Routière G"
-   ],
-   [
-    46.2275,
-    7.3585,
-    "Sion Poste Gare"
-   ]
-  ],
-  "verlauf": "OSM"
- },
  "bus_BS_4": {
   "id": "bus_BS_4",
   "label": "4",
@@ -6506,8 +6467,8 @@
    "Bus 43: Fiesch, Bahnhof → Oberwald VS, Schulhaus"
   ],
   "relationen": [
-   -1000106,
-   -1000107
+   -1000097,
+   -1000098
   ],
   "enden": [
    [
@@ -6546,9 +6507,9 @@
    "Bus 314: Chamoson-St-Pierre-de-C., gare → Ovronnaz, Centre therm. Melley"
   ],
   "relationen": [
-   -1000157,
-   -1000158,
-   -1000159
+   -1000139,
+   -1000140,
+   -1000141
   ],
   "enden": [
    [
@@ -6591,8 +6552,8 @@
    "Bus 315: Vétroz, Botza → Châteauneuf-Conthey, gare"
   ],
   "relationen": [
-   -1000162,
-   -1000163
+   -1000144,
+   -1000145
   ],
   "enden": [
    [
@@ -6630,8 +6591,8 @@
    "Bus 411: Sion, poste/gare → Sierre/Siders, gare routière"
   ],
   "relationen": [
-   -1000173,
-   -1000174
+   -1000155,
+   -1000156
   ],
   "enden": [
    [
@@ -6669,8 +6630,8 @@
    "Bus 590: Fafleralp → Blatten (Lötschen),Weissenried"
   ],
   "relationen": [
-   -1000281,
-   -1000282
+   -1000263,
+   -1000264
   ],
   "enden": [
    [
@@ -6708,10 +6669,10 @@
    "Bus 592: Hohtenn, Dorf → Gampel-Steg, Bahnhof"
   ],
   "relationen": [
-   -1000283,
-   -1000284,
-   -1000285,
-   -1000286
+   -1000265,
+   -1000266,
+   -1000267,
+   -1000268
   ],
   "enden": [
    [
@@ -6749,8 +6710,8 @@
    "Bus 600: Salgesch, Bahnhof → Naters, Massegga"
   ],
   "relationen": [
-   -1000287,
-   -1000288
+   -1000269,
+   -1000270
   ],
   "enden": [
    [
@@ -6795,10 +6756,10 @@
    "Bus 643: Mattmark → Saas-Fee, Busterminal"
   ],
   "relationen": [
-   -1000311,
-   -1000312,
-   -1000313,
-   -1000314
+   -1000293,
+   -1000294,
+   -1000295,
+   -1000296
   ],
   "enden": [
    [
@@ -6846,10 +6807,10 @@
    "Bus 644: Saas-Fee, Parkplatz Nord → Saas-Fee, AlpinExpress"
   ],
   "relationen": [
-   -1000315,
-   -1000316,
-   -1000317,
-   -1000318
+   -1000297,
+   -1000298,
+   -1000299,
+   -1000300
   ],
   "enden": [
    [
@@ -6886,7 +6847,7 @@
    "Bus 692: Oberwald VS, Schulhaus → Münster VS, Schulhaus"
   ],
   "relationen": [
-   -1000337
+   -1000319
   ],
   "enden": [
    [
@@ -6926,10 +6887,10 @@
    "Bus 210: Orsières, gare → Le Grand-St-Bernard, Hospice"
   ],
   "relationen": [
-   -1000495,
-   -1000496,
-   -1000497,
-   -1000498
+   -1000477,
+   -1000478,
+   -1000479,
+   -1000480
   ],
   "enden": [
    [
@@ -6973,9 +6934,9 @@
    "Bus 256: Bonatchiesse → Lourtier, Cabane Brunet"
   ],
   "relationen": [
-   -1000510,
-   -1000511,
-   -1000512
+   -1000492,
+   -1000493,
+   -1000494
   ],
   "enden": [
    [
@@ -7018,8 +6979,8 @@
    "Bus 258: Le Châble VS, gare → Verbier, station poste"
   ],
   "relationen": [
-   -1000513,
-   -1000514
+   -1000495,
+   -1000496
   ],
   "enden": [
    [
@@ -7064,10 +7025,10 @@
    "Bus 274: Petit Vichères, Le Chapelet → Orsières, gare"
   ],
   "relationen": [
-   -1000515,
-   -1000516,
-   -1000517,
-   -1000518
+   -1000497,
+   -1000498,
+   -1000499,
+   -1000500
   ],
   "enden": [
    [
@@ -7110,8 +7071,8 @@
    "Bus 276: La Fouly VS, Télésiège → Praz-de-Fort, Branche d'en-Bas"
   ],
   "relationen": [
-   -1000519,
-   -1000520
+   -1000501,
+   -1000502
   ],
   "enden": [
    [
@@ -7150,9 +7111,9 @@
    "Bus 6: Verbier, Carrefour → Verbier, Mondzeu"
   ],
   "relationen": [
-   -1000521,
-   -1000522,
-   -1000523
+   -1000503,
+   -1000504,
+   -1000505
   ],
   "enden": [
    [
@@ -7196,9 +7157,9 @@
    "Bus 365: Veysonnaz, parking Magrappé → Veysonnaz, bif. Clèbes"
   ],
   "relationen": [
-   -1000574,
-   -1000575,
-   -1000576
+   -1000556,
+   -1000557,
+   -1000558
   ],
   "enden": [
    [

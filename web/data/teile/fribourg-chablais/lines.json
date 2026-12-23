@@ -4858,8 +4858,8 @@
    "Bus 122: Düdingen, Bahnhof → Kerzers, Bahnhof"
   ],
   "relationen": [
-   -1000113,
-   -1000114
+   -1000104,
+   -1000105
   ],
   "enden": [
    [
@@ -4899,10 +4899,10 @@
    "Bus 181: Lauenensee → Gstaad, Bahnhof"
   ],
   "relationen": [
-   -1000119,
-   -1000120,
-   -1000121,
-   -1000122
+   -1000110,
+   -1000111,
+   -1000112,
+   -1000113
   ],
   "enden": [
    [
@@ -4945,8 +4945,8 @@
    "Bus 191: Vérossaz, La Doey village → St-Maurice VS, gare"
   ],
   "relationen": [
-   -1000127,
-   -1000128
+   -1000118,
+   -1000119
   ],
   "enden": [
    [
@@ -4984,8 +4984,8 @@
    "Bus 270: Zweisimmen, Bahnhof Ost → Boltigen, Bahnhof"
   ],
   "relationen": [
-   -1000137,
-   -1000138
+   -1000128,
+   -1000129
   ],
   "enden": [
    [
@@ -5023,8 +5023,8 @@
    "Bus 384: St-Martin FR, village → Palézieux-Village, centre"
   ],
   "relationen": [
-   -1000171,
-   -1000172
+   -1000153,
+   -1000154
   ],
   "enden": [
    [
@@ -5071,12 +5071,12 @@
    "Bus 460: Sédeilles, village → Avry-Matran, gare"
   ],
   "relationen": [
-   -1000201,
-   -1000202,
-   -1000203,
-   -1000204,
-   -1000205,
-   -1000206
+   -1000183,
+   -1000184,
+   -1000185,
+   -1000186,
+   -1000187,
+   -1000188
   ],
   "enden": [
    [
@@ -5130,9 +5130,9 @@
    "Bus 462: Romont FR, Esplanade Arruffens → Torny-le-Grand, village"
   ],
   "relationen": [
-   -1000207,
-   -1000208,
-   -1000213
+   -1000189,
+   -1000190,
+   -1000195
   ],
   "enden": [
    [
@@ -5183,13 +5183,13 @@
    "Bus 538: Avenches, Collège Sous-Ville → Salavaux, école"
   ],
   "relationen": [
-   -1000229,
-   -1000230,
-   -1000231,
-   -1000232,
-   -1000233,
-   -1000234,
-   -1000235
+   -1000211,
+   -1000212,
+   -1000213,
+   -1000214,
+   -1000215,
+   -1000216,
+   -1000217
   ],
   "enden": [
    [
@@ -5242,8 +5242,8 @@
    "Bus 547: Murten/Morat, Bahnhof → Düdingen, Bahnhof"
   ],
   "relationen": [
-   -1000236,
-   -1000237
+   -1000218,
+   -1000219
   ],
   "enden": [
    [
@@ -5281,8 +5281,8 @@
    "Bus 560: Payerne, gare → Chevroux, port"
   ],
   "relationen": [
-   -1000238,
-   -1000239
+   -1000220,
+   -1000221
   ],
   "enden": [
    [
@@ -5320,8 +5320,8 @@
    "Bus 561: Payerne, gare → Romont FR, gare"
   ],
   "relationen": [
-   -1000246,
-   -1000247
+   -1000228,
+   -1000229
   ],
   "enden": [
    [
@@ -5359,8 +5359,8 @@
    "Bus 571: Payerne, Grandes Rayes → Fétigny, Pré de Ville"
   ],
   "relationen": [
-   -1000266,
-   -1000267
+   -1000248,
+   -1000249
   ],
   "enden": [
    [
@@ -5398,8 +5398,8 @@
    "Bus 572: Payerne, Aéropôle → Payerne, hôpital"
   ],
   "relationen": [
-   -1000271,
-   -1000272
+   -1000253,
+   -1000254
   ],
   "enden": [
    [
@@ -5437,9 +5437,9 @@
    "Bus 225: Salvan, Le Carre → Van-d'en-Haut, camping"
   ],
   "relationen": [
-   -1000499,
-   -1000500,
-   -1000501
+   -1000481,
+   -1000482,
+   -1000483
   ],
   "enden": [
    [
@@ -5478,10 +5478,10 @@
    "Bus 226: Les Marécottes, télécabine → Salvan, Le Carre"
   ],
   "relationen": [
-   -1000502,
-   -1000503,
-   -1000504,
-   -1000505
+   -1000484,
+   -1000485,
+   -1000486,
+   -1000487
   ],
   "enden": [
    [
@@ -5526,10 +5526,10 @@
    "Bus 230: Finhaut, gare → Col-de-la-Forclaz"
   ],
   "relationen": [
-   -1000506,
-   -1000507,
-   -1000508,
-   -1000509
+   -1000488,
+   -1000489,
+   -1000490,
+   -1000491
   ],
   "enden": [
    [
@@ -5575,11 +5575,11 @@
    "Bus 208: Blonay, gare → Vevey, Entre-Deux-Villes"
   ],
   "relationen": [
-   -1000658,
-   -1000659,
-   -1000660,
-   -1000661,
-   -1000662
+   -1000634,
+   -1000635,
+   -1000636,
+   -1000637,
+   -1000638
   ],
   "enden": [
    [
@@ -5644,10 +5644,10 @@
    "Bus N20: Villeneuve VD, gare → Vevey, gare"
   ],
   "relationen": [
-   -1000663,
-   -1000664,
-   -1000665,
-   -1000666
+   -1000639,
+   -1000640,
+   -1000641,
+   -1000642
   ],
   "enden": [
    [
@@ -5695,8 +5695,8 @@
    "Bus N21: Vevey, gare → Montreux, casino"
   ],
   "relationen": [
-   -1000667,
-   -1000668
+   -1000643,
+   -1000644
   ],
   "enden": [
    [
@@ -5734,8 +5734,8 @@
    "Bus 125: Schwarzsee, Campus → Düdingen, Bahnhof"
   ],
   "relationen": [
-   -1000705,
-   -1000706
+   -1000681,
+   -1000682
   ],
   "enden": [
    [
@@ -5773,8 +5773,8 @@
    "Bus 13: Düdingen, Gantrischweg → Düdingen, Warpel"
   ],
   "relationen": [
-   -1000707,
-   -1000708
+   -1000683,
+   -1000684
   ],
   "enden": [
    [
@@ -5812,8 +5812,8 @@
    "Bus 236: Fribourg/Freiburg, gare rout. → La Roche FR, La Berra"
   ],
   "relationen": [
-   -1000709,
-   -1000710
+   -1000685,
+   -1000686
   ],
   "enden": [
    [
@@ -5850,7 +5850,7 @@
    "Bus 237: Bulle, gare routière → La Roche FR, La Berra"
   ],
   "relationen": [
-   -1000711
+   -1000687
   ],
   "enden": [
    [
@@ -5889,9 +5889,9 @@
    "Bus 259: Boltigen, Bahnhof → Jaunpass, Restaurant"
   ],
   "relationen": [
-   -1000712,
-   -1000713,
-   -1000714
+   -1000688,
+   -1000689,
+   -1000690
   ],
   "enden": [
    [
@@ -5936,10 +5936,10 @@
    "Bus 263: Epagny, Prâ Dêrê → Epagny, Les Gottes"
   ],
   "relationen": [
-   -1000715,
-   -1000716,
-   -1000717,
-   -1000718
+   -1000691,
+   -1000692,
+   -1000693,
+   -1000694
   ],
   "enden": [
    [
@@ -5992,8 +5992,8 @@
    "Bus 267: Charmey (Gruyère), télécabine → Charmey (Gruyère),La Fulateyre"
   ],
   "relationen": [
-   -1000719,
-   -1000720
+   -1000695,
+   -1000696
   ],
   "enden": [
    [
@@ -6034,11 +6034,11 @@
    "Bus 455: Mézières FR, église → Romont FR, gare"
   ],
   "relationen": [
-   -1000721,
-   -1000722,
-   -1000723,
-   -1000724,
-   -1000725
+   -1000697,
+   -1000698,
+   -1000699,
+   -1000700,
+   -1000701
   ],
   "enden": [
    [
@@ -6086,8 +6086,8 @@
    "Bus 479: Romont FR, La Maula haut → Romont FR, poste"
   ],
   "relationen": [
-   -1000730,
-   -1000731
+   -1000706,
+   -1000707
   ],
   "enden": [
    [
@@ -6127,10 +6127,10 @@
    "Bus 480: Romont FR, école primaire → Berlens, village"
   ],
   "relationen": [
-   -1000732,
-   -1000733,
-   -1000734,
-   -1000735
+   -1000708,
+   -1000709,
+   -1000710,
+   -1000711
   ],
   "enden": [
    [
@@ -6173,9 +6173,9 @@
    "Bus 482: Sommentier, Abri PC → Estévenens, dessus"
   ],
   "relationen": [
-   -1000736,
-   -1000737,
-   -1000738
+   -1000712,
+   -1000713,
+   -1000714
   ],
   "enden": [
    [
@@ -6215,10 +6215,10 @@
    "Bus 491: Châtel-St-Denis, gare → Châtel-St-Denis, Artisans"
   ],
   "relationen": [
-   -1000739,
-   -1000740,
-   -1000741,
-   -1000742
+   -1000715,
+   -1000716,
+   -1000717,
+   -1000718
   ],
   "enden": [
    [
@@ -6268,10 +6268,10 @@
    "Bus 492: Châtel-St-Denis, centre → Les Paccots, Les Rosalys"
   ],
   "relationen": [
-   -1000743,
-   -1000744,
-   -1000745,
-   -1000746
+   -1000719,
+   -1000720,
+   -1000721,
+   -1000722
   ],
   "enden": [
    [
@@ -6319,8 +6319,8 @@
    "Bus 496: La Verrerie, gare → Châtel-St-Denis, gare"
   ],
   "relationen": [
-   -1000747,
-   -1000748
+   -1000723,
+   -1000724
   ],
   "enden": [
    [
@@ -6360,10 +6360,10 @@
    "Bus 520: Murten, Orientierungsschule → Gümmenen, Bahnhof"
   ],
   "relationen": [
-   -1000749,
-   -1000750,
-   -1000751,
-   -1000752
+   -1000725,
+   -1000726,
+   -1000727,
+   -1000728
   ],
   "enden": [
    [
@@ -6406,8 +6406,8 @@
    "Bus 549: Courtepin, gare → Gurmels, Dorf"
   ],
   "relationen": [
-   -1000757,
-   -1000758
+   -1000733,
+   -1000734
   ],
   "enden": [
    [
@@ -6446,12 +6446,12 @@
    "Bus 551: Rueyres-les-Prés, école → Estavayer-le-Lac, gare rout."
   ],
   "relationen": [
-   -1000759,
-   -1000760,
-   -1000761,
-   -1000762,
-   -1000763,
-   -1000764
+   -1000735,
+   -1000736,
+   -1000737,
+   -1000738,
+   -1000739,
+   -1000740
   ],
   "enden": [
    [
@@ -6501,12 +6501,12 @@
    "Bus 557: Domdidier, CO → Chandon, village"
   ],
   "relationen": [
-   -1000782,
-   -1000783,
-   -1000784,
-   -1000785,
-   -1000786,
-   -1000787
+   -1000758,
+   -1000759,
+   -1000760,
+   -1000761,
+   -1000762,
+   -1000763
   ],
   "enden": [
    [
@@ -6558,12 +6558,12 @@
    "Bus 558: Chandossel, village → Domdidier, CO"
   ],
   "relationen": [
-   -1000788,
-   -1000789,
-   -1000790,
-   -1000791,
-   -1000792,
-   -1000793
+   -1000764,
+   -1000765,
+   -1000766,
+   -1000767,
+   -1000768,
+   -1000769
   ],
   "enden": [
    [
@@ -6610,7 +6610,7 @@
    "Bus B50: Châtel-St-Denis, gare → Bulle, Château-d'en-Bas"
   ],
   "relationen": [
-   -1000794
+   -1000770
   ],
   "enden": [
    [
@@ -6648,8 +6648,8 @@
    "Bus N1: Fribourg/Freiburg, gare rout. → Belfaux, Laiterie"
   ],
   "relationen": [
-   -1000797,
-   -1000798
+   -1000773,
+   -1000774
   ],
   "enden": [
    [
@@ -6691,7 +6691,7 @@
    "Bus N11: Fribourg/Freiburg, gare rout. → Fribourg/Freiburg, gare rout."
   ],
   "relationen": [
-   -1000799
+   -1000775
   ],
   "enden": [
    [
@@ -6724,8 +6724,8 @@
    "Bus N12: Romont FR, gare → Fribourg/Freiburg, gare rout."
   ],
   "relationen": [
-   -1000800,
-   -1000801
+   -1000776,
+   -1000777
   ],
   "enden": [
    [
@@ -6762,7 +6762,7 @@
    "Bus N13: Vallon, Musée romain → Fribourg/Freiburg, gare rout."
   ],
   "relationen": [
-   -1000802
+   -1000778
   ],
   "enden": [
    [
@@ -6800,8 +6800,8 @@
    "Bus N14: Vallon, Musée romain → Fribourg/Freiburg, gare rout."
   ],
   "relationen": [
-   -1000803,
-   -1000804
+   -1000779,
+   -1000780
   ],
   "enden": [
    [
@@ -6839,8 +6839,8 @@
    "Bus N15: Sugiez, gare → Fribourg/Freiburg, gare rout."
   ],
   "relationen": [
-   -1000805,
-   -1000806
+   -1000781,
+   -1000782
   ],
   "enden": [
    [
@@ -6883,8 +6883,8 @@
    "Bus N16: Heitenried, Dorf → Fribourg/Freiburg, gare rout."
   ],
   "relationen": [
-   -1000807,
-   -1000808
+   -1000783,
+   -1000784
   ],
   "enden": [
    [
@@ -6922,9 +6922,9 @@
    "Bus N17: Fribourg/Freiburg, gare rout. → Bern, Bahnhof"
   ],
   "relationen": [
-   -1000809,
-   -1000810,
-   -1000811
+   -1000785,
+   -1000786,
+   -1000787
   ],
   "enden": [
    [
@@ -6967,8 +6967,8 @@
    "Bus N2: Fribourg/Freiburg, gare rout. → Corminboeuf, anc. poste"
   ],
   "relationen": [
-   -1000812,
-   -1000813
+   -1000788,
+   -1000789
   ],
   "enden": [
    [
@@ -7011,8 +7011,8 @@
    "Bus N21: Fribourg/Freiburg, gare rout. → Bulle, gare routière"
   ],
   "relationen": [
-   -1000814,
-   -1000815
+   -1000790,
+   -1000791
   ],
   "enden": [
    [
@@ -7055,8 +7055,8 @@
    "Bus N22: Charmey (Gruyère), village → Bulle, gare routière"
   ],
   "relationen": [
-   -1000816,
-   -1000817
+   -1000792,
+   -1000793
   ],
   "enden": [
    [
@@ -7099,8 +7099,8 @@
    "Bus N23: Palézieux, gare → Bulle, gare routière"
   ],
   "relationen": [
-   -1000818,
-   -1000819
+   -1000794,
+   -1000795
   ],
   "enden": [
    [
@@ -7143,8 +7143,8 @@
    "Bus N24: Palézieux, gare → Bulle, gare routière"
   ],
   "relationen": [
-   -1000820,
-   -1000821
+   -1000796,
+   -1000797
   ],
   "enden": [
    [
@@ -7187,8 +7187,8 @@
    "Bus N25: Bulle, gare routière → Fribourg/Freiburg, gare rout."
   ],
   "relationen": [
-   -1000822,
-   -1000823
+   -1000798,
+   -1000799
   ],
   "enden": [
    [
@@ -7231,8 +7231,8 @@
    "Bus N26: Montbovon, gare → Bulle, gare routière"
   ],
   "relationen": [
-   -1000824,
-   -1000825
+   -1000800,
+   -1000801
   ],
   "enden": [
    [
@@ -7277,10 +7277,10 @@
    "Bus N3: Onnens FR, église → Fribourg/Freiburg, gare rout."
   ],
   "relationen": [
-   -1000826,
-   -1000827,
-   -1000828,
-   -1000829
+   -1000802,
+   -1000803,
+   -1000804,
+   -1000805
   ],
   "enden": [
    [
@@ -7333,8 +7333,8 @@
    "Bus N5: Marly, Gérine → Fribourg/Freiburg, gare rout."
   ],
   "relationen": [
-   -1000830,
-   -1000831
+   -1000806,
+   -1000807
   ],
   "enden": [
    [

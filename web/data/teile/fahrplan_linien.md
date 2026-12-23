@@ -17,8 +17,6 @@ steht, gilt wieder OSM.
 | ARAG | 66 | ersetzt (OSM veraltet) | 14% | Sursee, Bahnhof – Willisau, Rossgassmoos |
 | ARAG | N60 | neu (fehlt in OSM) | 0% | Grosswangen, Post – Rothenburg Station, Bhf. West |
 | ARAG | N63 | neu (fehlt in OSM) | 0% | Sursee, Bahnhof – Willisau, Käppelimatt |
-| ASm | 5 | neu (fehlt in OSM) | 0% | Solothurn, Brühl – Herzogenbuchsee, Bahnhof |
-| ASm | 7 | neu (fehlt in OSM) | 0% | Herzogenbuchsee, Bahnhof – Solothurn, Brühl |
 | ASm | M12 | neu (fehlt in OSM) | 0% | Bern, Bahnhof – Langenthal, Tell/Kantonalbank |
 | BLAG | M14 | neu (fehlt in OSM) | 0% | Hasle-Rüegsau, Bahnhof – Sumiswald, Post |
 | BLAG | M20 | neu (fehlt in OSM) | 0% | Langnau i.E., Bahnhof – Trubschachen, Bahnhof |
@@ -35,7 +33,6 @@ steht, gilt wieder OSM.
 | BVB | EV21 | neu (fehlt in OSM) | 0% | Basel, Bahnhof St. Johann – Basel, Badischer Bahnhof |
 | Bernmobil | M15 | neu (fehlt in OSM) | 0% | Bern, Bahnhof – Münsingen, Bahnhof |
 | Bernmobil | M18 | neu (fehlt in OSM) | 0% | Bern, Bahnhof – Gümmenen, Bahnhof |
-| Bernmobil | M19 | neu (fehlt in OSM) | 0% | Belp, Bahnhof – Riggisberg, Post |
 | Bernmobil | M75 | neu (fehlt in OSM) | 0% | Bern, Bahnhof – Biglen, Kreisel/Bahnhof |
 | Bernmobil | M83 | neu (fehlt in OSM) | 0% | Bern, Bahnhof – Laupen BE, Bahnhof |
 | Bernmobil | M84 | neu (fehlt in OSM) | 0% | Bern, Brünnenstrasse – Bern, Bahnhof |
@@ -50,14 +47,12 @@ steht, gilt wieder OSM.
 | PostAuto AG | 218 | neu (fehlt in OSM) | 0% | Pany, Dorf – Schiers, Bahnhof |
 | PostAuto AG | 270 | neu (fehlt in OSM) | 0% | Boltigen, Bahnhof – Zweisimmen, Bahnhof Ost |
 | PostAuto AG | 30 | neu (fehlt in OSM) | 0% | Chur, Austrasse – Untervaz, Giesacker |
-| PostAuto AG | 308 | neu (fehlt in OSM) | 0% | Davos Platz, Bahnhof – Sertig, Sand |
-| PostAuto AG | 310 | ersetzt (OSM veraltet) | 40% | Davos Monstein, Dorf – Davos Glaris, Bahnhof |
 | PostAuto AG | 314 | ersetzt (OSM veraltet) | 16% | Stans, Bahnhof – Emmetten, Post |
 | PostAuto AG | 315 | neu (fehlt in OSM) | 0% | Stans, Bahnhof – Ennetbürgen, Dorf |
 | PostAuto AG | 316 | neu (fehlt in OSM) | 0% | Ennetbürgen, Dorf – Stans, Bahnhof |
 | PostAuto AG | 33 | ersetzt (OSM veraltet) | 36% | Kriens, Busschleife – Adligenswil, Widspüel |
 | PostAuto AG | 384 | neu (fehlt in OSM) | 0% | Palézieux-Village, centre – St-Martin FR, village |
-| PostAuto AG | 411 | ersetzt (OSM veraltet) | 7% | Sierre/Siders, gare routière – Sion, poste/gare |
+| PostAuto AG | 411 | ersetzt (OSM veraltet) | 42% | Sierre/Siders, gare routière – Sion, poste/gare |
 | PostAuto AG | 440 | ersetzt (OSM veraltet) | 49% | Echallens, gare – Moudon, gare |
 | PostAuto AG | 443 | ersetzt (OSM veraltet) | 29% | Lugano, Autosilo Balestra – Tesserete, Stazione |
 | PostAuto AG | 460 | neu (fehlt in OSM) | 0% | Villaz-St-Pierre, gare – Avry-Matran, gare |
@@ -69,7 +64,7 @@ steht, gilt wieder OSM.
 | PostAuto AG | 538 | neu (fehlt in OSM) | 0% | Mur, village – Avenches, gare |
 | PostAuto AG | 547 | neu (fehlt in OSM) | 0% | Düdingen, Bahnhof – Murten/Morat, Bahnhof |
 | PostAuto AG | 560 | ersetzt (OSM veraltet) | 39% | Chevroux, port – Payerne, gare |
-| PostAuto AG | 561 | neu (fehlt in OSM) | 0% | Romont FR, gare – Payerne, gare |
+| PostAuto AG | 561 | ersetzt (OSM veraltet) | 16% | Romont FR, gare – Payerne, gare |
 | PostAuto AG | 562 | neu (fehlt in OSM) | 0% | Combremont-le-Petit, poste – Payerne, gare |
 | PostAuto AG | 564 | neu (fehlt in OSM) | 0% | Granges-près-Marnand, gare – Sédeilles, village |
 | PostAuto AG | 565 | neu (fehlt in OSM) | 0% | Granges-près-Marnand, gare – Lucens, gare |
@@ -180,7 +175,6 @@ steht, gilt wieder OSM.
 | TRAVYS | 613 | ersetzt (OSM veraltet) | 15% | Le Brassus, gare – Yverdon-les-Bains, gare |
 | TRAVYS | 685 | ersetzt (OSM veraltet) | 2% | Arnex, gare – Vallorbe, grottes |
 | TSD-asdt | 365 | neu (fehlt in OSM) | 0% | Veysonnaz, bif. Clèbes – Veysonnaz, parking Magrappé |
-| VBG | E | neu (fehlt in OSM) | 0% | Zürich, ETH/Universitätsspital – Zürich, ETH Hönggerberg |
 | VBL | 10 | entfernt (im Fahrplan nicht mehr vorhanden) | – |  |
 | VBL | 12 | ersetzt (OSM veraltet) | 0% | Kriens, Busschleife – Emmenbrücke, Bahnhof Süd |
 | VBL | 16 | entfernt (im Fahrplan nicht mehr vorhanden) | – |  |
@@ -211,7 +205,6 @@ steht, gilt wieder OSM.
 | VBSH | 8R | neu (fehlt in OSM) | 0% | Schaffhausen, Bahnhof – Schaffhausen, Im Freien |
 | VBSH | N77 | ersetzt (OSM veraltet) | 44% | Schaffhausen, Bahnhof – Trasadingen, Langwis |
 | VBZ | 315 | neu (fehlt in OSM) | 0% | Spreitenbach, Glattler – Kindhausen AG |
-| VBZ | 430 | neu (fehlt in OSM) | 0% | Rümlang, Bahnhof – Dietikon, Bahnhof |
 | VBZ | E | neu (fehlt in OSM) | 0% | Zürich Oerlikon, Bahnhof Ost – Zürich, ETH/Universitätsspital |
 | VMCV | 208 | ersetzt (OSM veraltet) | 6% | Chailly-Montreux, Poneyre – La Tour-de-Peilz, centre |
 | VMCV | N20 | neu (fehlt in OSM) | 0% | Vevey, gare – Montreux, casino |

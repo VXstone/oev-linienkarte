@@ -24186,8 +24186,8 @@
    "Bus 533: Niederhasli, Nassenwil → Niederhasli, Bahnhof"
   ],
   "relationen": [
-   -1000219,
-   -1000220
+   -1000201,
+   -1000202
   ],
   "enden": [
    [
@@ -24225,8 +24225,8 @@
    "Bus 534: Oberhasli, Industrie → Niederhasli, Bahnhof"
   ],
   "relationen": [
-   -1000221,
-   -1000222
+   -1000203,
+   -1000204
   ],
   "enden": [
    [
@@ -24268,12 +24268,12 @@
    "Bus 536: Linthal, Bahnhof → Glarus, Bahnhof"
   ],
   "relationen": [
-   -1000223,
-   -1000224,
-   -1000225,
-   -1000226,
-   -1000227,
-   -1000228
+   -1000205,
+   -1000206,
+   -1000207,
+   -1000208,
+   -1000209,
+   -1000210
   ],
   "enden": [
    [
@@ -24326,8 +24326,8 @@
    "Bus 670: Flaach, Oberdorf → Winterthur, Museumstrasse/HB"
   ],
   "relationen": [
-   -1000327,
-   -1000328
+   -1000309,
+   -1000310
   ],
   "enden": [
    [
@@ -24370,8 +24370,8 @@
    "Bus 673: Flaach, Naturzentrum Thurauen → Andelfingen, Bahnhof"
   ],
   "relationen": [
-   -1000329,
-   -1000330
+   -1000311,
+   -1000312
   ],
   "enden": [
    [
@@ -24417,17 +24417,17 @@
    "Bus E: Kloten, Freienberg → Bülach, Kantonsschule"
   ],
   "relationen": [
-   -1000350,
-   -1000351,
-   -1000352,
-   -1000353,
-   -1000354,
-   -1000355,
-   -1000356,
-   -1000357,
-   -1000358,
-   -1000359,
-   -1000360
+   -1000332,
+   -1000333,
+   -1000334,
+   -1000335,
+   -1000336,
+   -1000337,
+   -1000338,
+   -1000339,
+   -1000340,
+   -1000341,
+   -1000342
   ],
   "enden": [
    [
@@ -24500,8 +24500,8 @@
    "Bus N22: Reichenburg, Bahnhof → Lachen SZ, Bahnhof"
   ],
   "relationen": [
-   -1000384,
-   -1000387
+   -1000366,
+   -1000369
   ],
   "enden": [
    [
@@ -24538,8 +24538,8 @@
    "Bus N22: Birmensdorf ZH, Bahnhof → Obfelden, Unterlunnern"
   ],
   "relationen": [
-   -1000388,
-   -1000389
+   -1000370,
+   -1000371
   ],
   "enden": [
    [
@@ -24576,8 +24576,8 @@
    "Bus N23: Bonstetten-Wettswil, Bahnhof → Bonstetten-Wettswil, Bahnhof"
   ],
   "relationen": [
-   -1000390,
-   -1000391
+   -1000372,
+   -1000373
   ],
   "enden": [
    [
@@ -24614,9 +24614,9 @@
    "Bus N24: Affoltern a.A., Bahnhof → Mettmenstetten, Rennweg"
   ],
   "relationen": [
-   -1000397,
-   -1000401,
-   -1000402
+   -1000379,
+   -1000383,
+   -1000384
   ],
   "enden": [
    [
@@ -24665,9 +24665,9 @@
    "Bus N72: Bremgarten AG, Obertorplatz → Baden, Postautostation"
   ],
   "relationen": [
-   -1000423,
-   -1000424,
-   -1000425
+   -1000405,
+   -1000406,
+   -1000407
   ],
   "enden": [
    [
@@ -24709,7 +24709,7 @@
    "Bus N73: Baden, Postautostation → Bad Zurzach, Bahnhof"
   ],
   "relationen": [
-   -1000426
+   -1000408
   ],
   "enden": [
    [
@@ -24750,11 +24750,11 @@
    "Bus E: Hirzel, Spitzen → Horgen, Bahnhof"
   ],
   "relationen": [
-   -1000478,
-   -1000479,
-   -1000480,
-   -1000481,
-   -1000482
+   -1000460,
+   -1000461,
+   -1000462,
+   -1000463,
+   -1000464
   ],
   "enden": [
    [
@@ -24790,84 +24790,6 @@
   ],
   "verlauf": "Fahrplan"
  },
- "bus_VBG_E": {
-  "id": "bus_VBG_E",
-  "label": "E",
-  "color": "82bfe7",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "VBG",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   47.3982,
-   8.5324
-  ],
-  "betreiber_osm": [
-   "VBG"
-  ],
-  "namen": [
-   "Bus E: Zürich, ETH/Universitätsspital → Zürich, ETH Hönggerberg",
-   "Bus E: Zürich, ETH Hönggerberg → Zürich, ETH/Universitätsspital"
-  ],
-  "relationen": [
-   -1000577,
-   -1000578
-  ],
-  "enden": [
-   [
-    47.376,
-    8.547,
-    "ETH/Universitätsspital"
-   ],
-   [
-    47.4087,
-    8.5077,
-    "ETH Hönggerberg"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_VBG_E~47.43_8.70": {
-  "id": "bus_VBG_E~47.43_8.70",
-  "label": "E",
-  "color": "82bfe7",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "VBG",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   47.4365,
-   8.6948
-  ],
-  "betreiber_osm": [
-   "VBG"
-  ],
-  "namen": [
-   "Bus E: Effretikon, Oberkempttal → Effretikon, Bahnhof",
-   "Bus E: Effretikon, Bahnhof → Effretikon, Oberkempttal"
-  ],
-  "relationen": [
-   -1000579,
-   -1000580
-  ],
-  "enden": [
-   [
-    47.4307,
-    8.7057,
-    "Oberkempttal"
-   ],
-   [
-    47.4255,
-    8.6863,
-    "Bahnhof"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
  "bus_VBZ_315": {
   "id": "bus_VBZ_315",
   "label": "315",
@@ -24890,8 +24812,8 @@
    "Bus 315: Kindhausen AG → Spreitenbach, Glattler"
   ],
   "relationen": [
-   -1000652,
-   -1000653
+   -1000630,
+   -1000631
   ],
   "enden": [
    [
@@ -24903,45 +24825,6 @@
     47.3942,
     8.376,
     "Kindhausen AG"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_VBZ_430": {
-  "id": "bus_VBZ_430",
-  "label": "430",
-  "color": "82bfe7",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "VBZ",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   47.4273,
-   8.4673
-  ],
-  "betreiber_osm": [
-   "VBZ"
-  ],
-  "namen": [
-   "Bus 430: Rümlang, Bahnhof → Dietikon, Bahnhof",
-   "Bus 430: Dietikon, Bahnhof → Rümlang, Bahnhof"
-  ],
-  "relationen": [
-   -1000654,
-   -1000655
-  ],
-  "enden": [
-   [
-    47.454,
-    8.5326,
-    "Bahnhof"
-   ],
-   [
-    47.406,
-    8.4043,
-    "Bahnhof"
    ]
   ],
   "verlauf": "Fahrplan"
@@ -24968,8 +24851,8 @@
    "Bus E: Zürich, ETH/Universitätsspital → Zürich Oerlikon, Bahnhof Ost"
   ],
   "relationen": [
-   -1000656,
-   -1000657
+   -1000632,
+   -1000633
   ],
   "enden": [
    [
@@ -25006,10 +24889,10 @@
    "Bus 871: Hinwil, Bahnhof → Hinwil, Bahnhof"
   ],
   "relationen": [
-   -1000669,
-   -1000670,
-   -1000671,
-   -1000672
+   -1000645,
+   -1000646,
+   -1000647,
+   -1000648
   ],
   "enden": [
    [
@@ -25046,7 +24929,7 @@
    "Bus 879: Bubikon, Bahnhof → Bubikon, Bahnhof"
   ],
   "relationen": [
-   -1000673
+   -1000649
   ],
   "enden": [
    [
@@ -25078,7 +24961,7 @@
    "Tram E: Zürich Oerlikon, Bahnhof Ost → Zürich, Universität Irchel"
   ],
   "relationen": [
-   -1000832
+   -1000808
   ],
   "enden": [
    [

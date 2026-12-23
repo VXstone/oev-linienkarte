@@ -12918,8 +12918,8 @@
    "Bus 435: Wangs, Talstation Pizolbahn → Heiligkreuz (Mels), Untergasse"
   ],
   "relationen": [
-   -1000050,
-   -1000051
+   -1000042,
+   -1000043
   ],
   "enden": [
    [
@@ -12967,18 +12967,18 @@
    "Bus 700: Wil SG, Neugruben → Wil SG, Bahnhof"
   ],
   "relationen": [
+   -1000044,
+   -1000045,
+   -1000046,
+   -1000047,
+   -1000048,
+   -1000049,
+   -1000050,
+   -1000051,
    -1000052,
    -1000053,
    -1000054,
-   -1000055,
-   -1000056,
-   -1000057,
-   -1000058,
-   -1000059,
-   -1000060,
-   -1000061,
-   -1000062,
-   -1000063
+   -1000055
   ],
   "enden": [
    [
@@ -13058,10 +13058,10 @@
    "Bus N32: Oberriet SG, Oberdorf → Heerbrugg, Bahnhof"
   ],
   "relationen": [
-   -1000064,
-   -1000065,
-   -1000066,
-   -1000067
+   -1000056,
+   -1000057,
+   -1000058,
+   -1000059
   ],
   "enden": [
    [
@@ -13114,8 +13114,8 @@
    "Bus N50: Sulgen, Bahnhof → Gossau SG, Bahnhof"
   ],
   "relationen": [
-   -1000068,
-   -1000069
+   -1000060,
+   -1000061
   ],
   "enden": [
    [
@@ -13155,10 +13155,10 @@
    "Bus N8: Kreuzlingen, Bahnhof → Mannenbach-Salenstein, Bahnhof"
   ],
   "relationen": [
-   -1000070,
-   -1000071,
-   -1000072,
-   -1000073
+   -1000062,
+   -1000063,
+   -1000064,
+   -1000065
   ],
   "enden": [
    [
@@ -13208,12 +13208,12 @@
    "Bus 191: Appenzell, Bahnhof → Eggerstanden, Kirche"
   ],
   "relationen": [
-   -1000125,
-   -1000126,
-   -1000129,
-   -1000130,
-   -1000131,
-   -1000132
+   -1000116,
+   -1000117,
+   -1000120,
+   -1000121,
+   -1000122,
+   -1000123
   ],
   "enden": [
    [
@@ -13255,7 +13255,7 @@
    "Bus 440: Flums, Bahnhof → Flums, Bahnhof"
   ],
   "relationen": [
-   -1000185
+   -1000167
   ],
   "enden": [
    [
@@ -13288,8 +13288,8 @@
    "Bus 936: Weinfelden, Muggenwinkel → Weinfelden, Bahnhof"
   ],
   "relationen": [
-   -1000348,
-   -1000349
+   -1000330,
+   -1000331
   ],
   "enden": [
    [
@@ -13329,10 +13329,10 @@
    "Bus N24: Rheineck, Bahnhof → St. Gallen, Bahnhof"
   ],
   "relationen": [
-   -1000396,
-   -1000398,
-   -1000399,
-   -1000400
+   -1000378,
+   -1000380,
+   -1000381,
+   -1000382
   ],
   "enden": [
    [
@@ -13375,8 +13375,8 @@
    "Bus N6: St. Gallen, Bach St. Georgen → St. Gallen, Bahnhof"
   ],
   "relationen": [
-   -1000415,
-   -1000416
+   -1000397,
+   -1000398
   ],
   "enden": [
    [
@@ -13413,8 +13413,8 @@
    "Bus 945: Arbon, Bahnhof Ost → Arbon, Bahnhof Ost"
   ],
   "relationen": [
-   -1000439,
-   -1000440
+   -1000421,
+   -1000422
   ],
   "enden": [
    [
@@ -13447,8 +13447,8 @@
    "Bus 23: Gossau SG, Bahnhof → Urnäsch, Bahnhof"
   ],
   "relationen": [
-   -1000447,
-   -1000448
+   -1000429,
+   -1000430
   ],
   "enden": [
    [
@@ -13486,8 +13486,8 @@
    "Bus 72: Uzwil, Bahnhof → Wil SG, Bahnhof"
   ],
   "relationen": [
-   -1000449,
-   -1000450
+   -1000431,
+   -1000432
   ],
   "enden": [
    [
@@ -13526,9 +13526,9 @@
    "Bus NT: Frauenfeld, Bahnhof → Frauenfeld, Marktplatz"
   ],
   "relationen": [
-   -1000451,
-   -1000452,
-   -1000453
+   -1000433,
+   -1000434,
+   -1000435
   ],
   "enden": [
    [
@@ -13576,8 +13576,8 @@
    "Bus 24R: Opfertshofen SH, Reiatstube → Thayngen, Bahnhof"
   ],
   "relationen": [
-   -1000640,
-   -1000641
+   -1000618,
+   -1000619
   ],
   "enden": [
    [
@@ -13615,8 +13615,8 @@
    "Bus 28R: Beringen, Bahnhof → Guntmadingen, Dorf"
   ],
   "relationen": [
-   -1000642,
-   -1000643
+   -1000620,
+   -1000621
   ],
   "enden": [
    [
@@ -13654,8 +13654,8 @@
    "Bus 41: Siblingen, Randenhaus → Siblingen, Am Stei"
   ],
   "relationen": [
-   -1000644,
-   -1000645
+   -1000622,
+   -1000623
   ],
   "enden": [
    [
@@ -13693,8 +13693,8 @@
    "Bus 42: Hemmental, Mäserich (Randen) → Hemmental, Dorfplatz"
   ],
   "relationen": [
-   -1000646,
-   -1000647
+   -1000624,
+   -1000625
   ],
   "enden": [
    [
@@ -13731,7 +13731,7 @@
    "Bus 8R: Schaffhausen, Bahnhof → Schaffhausen, Im Freien"
   ],
   "relationen": [
-   -1000648
+   -1000626
   ],
   "enden": [
    [
@@ -13769,9 +13769,9 @@
    "Bus N77: Trasadingen, Langwis → Schaffhausen, Bahnhof"
   ],
   "relationen": [
-   -1000649,
-   -1000650,
-   -1000651
+   -1000627,
+   -1000628,
+   -1000629
   ],
   "enden": [
    [
@@ -13810,9 +13810,9 @@
    "Bus 14: Vaduz, Post → Feldkirch, Bahnhof"
   ],
   "relationen": [
-   -1000674,
-   -1000675,
-   -1000676
+   -1000650,
+   -1000651,
+   -1000652
   ],
   "enden": [
    [
@@ -13864,7 +13864,7 @@
    "Bus B: Schaanwald, Zollamt → Vaduz, Post"
   ],
   "relationen": [
-   -1000677
+   -1000653
   ],
   "enden": [
    [
@@ -13901,7 +13901,7 @@
    "Bus C: Balzers, Schlossweg → Vaduz, Post"
   ],
   "relationen": [
-   -1000678
+   -1000654
   ],
   "enden": [
    [
@@ -13938,7 +13938,7 @@
    "Bus N1: Feldkirch, Busplatz → Balzers, Schlossweg"
   ],
   "relationen": [
-   -1000679
+   -1000655
   ],
   "enden": [
    [

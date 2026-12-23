@@ -714,7 +714,7 @@
   "bus_PostAuto_AG_3": [["graubuenden-tessin", 46.18, 9.006, 0], ["graubuenden-tessin", 46.889, 9.541, 0], ["wallis", 46.316, 7.991, 0]],
   "bus_PostAuto_AG_30": [["graubuenden-tessin", 46.89, 9.541, 0]],
   "bus_PostAuto_AG_308": [["graubuenden-tessin", 46.758, 9.828, 0]],
-  "bus_PostAuto_AG_310": [["graubuenden-tessin", 46.729, 9.774, 0], ["zentralschweiz", 46.942, 8.512, 0]],
+  "bus_PostAuto_AG_310": [["zentralschweiz", 46.94, 8.515, 0]],
   "bus_PostAuto_AG_311": [["graubuenden-tessin", 46.18, 8.912, 0], ["wallis", 46.174, 7.201, 0], ["zentralschweiz", 46.968, 8.46, 0]],
   "bus_PostAuto_AG_312": [["wallis", 46.192, 7.189, 0], ["zentralschweiz", 46.93, 8.308, 0]],
   "bus_PostAuto_AG_313": [["zentralschweiz", 46.938, 8.302, 0]],
