@@ -4,64 +4,64 @@
   {
    "id": "genf-waadt",
    "name": "Genf – Waadt",
-   "linien": 228,
-   "selten": 16,
+   "linien": 247,
+   "selten": 22,
    "fern": false
   },
   {
    "id": "fribourg-chablais",
    "name": "Fribourg – Chablais",
-   "linien": 111,
-   "selten": 2,
+   "linien": 139,
+   "selten": 21,
    "fern": false
   },
   {
    "id": "bern-jura",
    "name": "Bern – Biel – Jura",
-   "linien": 245,
-   "selten": 28,
+   "linien": 249,
+   "selten": 64,
    "fern": false
   },
   {
    "id": "wallis",
    "name": "Wallis",
-   "linien": 146,
+   "linien": 159,
    "selten": 11,
    "fern": false
   },
   {
    "id": "basel",
    "name": "Basel – Nordwestschweiz",
-   "linien": 134,
+   "linien": 135,
    "selten": 13,
    "fern": false
   },
   {
    "id": "zentralschweiz",
    "name": "Zentralschweiz – Berner Oberland",
-   "linien": 271,
-   "selten": 27,
+   "linien": 285,
+   "selten": 60,
    "fern": false
   },
   {
    "id": "zuerich-aargau",
    "name": "Zürich – Aargau",
-   "linien": 438,
-   "selten": 113,
+   "linien": 452,
+   "selten": 114,
    "fern": false
   },
   {
    "id": "ostschweiz",
    "name": "Ostschweiz",
-   "linien": 253,
-   "selten": 19,
+   "linien": 268,
+   "selten": 24,
    "fern": false
   },
   {
    "id": "graubuenden-tessin",
    "name": "Graubünden – Tessin",
-   "linien": 306,
-   "selten": 9,
+   "linien": 317,
+   "selten": 12,
    "fern": false
   },
   {
@@ -72,7 +72,7 @@
    "fern": true
   }
  ],
- "schnitt_promille": 2.9,
+ "schnitt_promille": 6.8,
  "grenzwerte": {
   "max_linien": 450,
   "max_schnitt_promille": 5
@@ -83,14 +83,42 @@
     "fribourg-chablais",
     "genf-waadt"
    ],
-   "zellen": 96
+   "zellen": 277
+  },
+  {
+   "zwischen": [
+    "zentralschweiz",
+    "zuerich-aargau"
+   ],
+   "zellen": 119
   },
   {
    "zwischen": [
     "bern-jura",
     "fribourg-chablais"
    ],
-   "zellen": 51
+   "zellen": 89
+  },
+  {
+   "zwischen": [
+    "wallis",
+    "zentralschweiz"
+   ],
+   "zellen": 68
+  },
+  {
+   "zwischen": [
+    "graubuenden-tessin",
+    "zentralschweiz"
+   ],
+   "zellen": 47
+  },
+  {
+   "zwischen": [
+    "ostschweiz",
+    "zuerich-aargau"
+   ],
+   "zellen": 46
   },
   {
    "zwischen": [
@@ -101,24 +129,10 @@
   },
   {
    "zwischen": [
-    "ostschweiz",
-    "zuerich-aargau"
+    "fribourg-chablais",
+    "wallis"
    ],
-   "zellen": 42
-  },
-  {
-   "zwischen": [
-    "zentralschweiz",
-    "zuerich-aargau"
-   ],
-   "zellen": 15
-  },
-  {
-   "zwischen": [
-    "graubuenden-tessin",
-    "zentralschweiz"
-   ],
-   "zellen": 12
+   "zellen": 40
   },
   {
    "zwischen": [
@@ -126,6 +140,13 @@
     "zentralschweiz"
    ],
    "zellen": 7
+  },
+  {
+   "zwischen": [
+    "fribourg-chablais",
+    "zentralschweiz"
+   ],
+   "zellen": 5
   },
   {
    "zwischen": [
@@ -149,7 +170,1841 @@
    "zellen": 2
   }
  ],
- "warnungen": [],
- "neu": [],
- "verschwunden": []
+ "warnungen": [
+  "Zürich – Aargau: 566 Linien (Grenze 450)",
+  "geschnittene gemeinsame Strecke 6.8 ‰ (Grenze 5 ‰)"
+ ],
+ "neu": [
+  {
+   "linie": "M16",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus M16: Bern, Bahnhof → Riggisberg, Post"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "N52",
+   "betreiber": "AAGR",
+   "name": [
+    "Bus N52: Beromünster, Post → Emmenbrücke, Sprengi"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "41",
+   "betreiber": "AAGS",
+   "name": [
+    "Bus 41: Lauerz, Dorf → Steinen, Rest. Löwen"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "555",
+   "betreiber": "AAGS",
+   "name": [
+    "Bus 555: Oberiberg, Tschalun → Unteriberg, Guggelstrasse"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N33",
+   "betreiber": "AAGS",
+   "name": [
+    "Bus N33: Küssnacht am Rigi, Bahnhof → Gersau, Schiffstation"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "241",
+   "betreiber": "AFA",
+   "name": [
+    "Bus 241: Kandersteg, Bahnhof → Kandersteg, Talstat. Sunnbüel"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "242",
+   "betreiber": "AFA",
+   "name": [
+    "Bus 242: Kandersteg, Bahnhof → Kandersteg, Talstat. Oeschinen"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "275",
+   "betreiber": "AFA",
+   "name": [
+    "Bus 275: Matten i.S., Dorf → St. Stephan, Lengebrand"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "M45",
+   "betreiber": "AFA",
+   "name": [
+    "Bus M45: Adelboden, Post → Spiez, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N60",
+   "betreiber": "ARAG",
+   "name": [
+    "Bus N60: Grosswangen, Post → Rothenburg Station, Bhf. West"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N63",
+   "betreiber": "ARAG",
+   "name": [
+    "Bus N63: Sursee, Bahnhof → Willisau, Käppelimatt"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "5",
+   "betreiber": "ASm",
+   "name": [
+    "Bus 5: Herzogenbuchsee, Bahnhof → Solothurn, Brühl"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "7",
+   "betreiber": "ASm",
+   "name": [
+    "Bus 7: Herzogenbuchsee, Bahnhof → Solothurn, Brühl"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M12",
+   "betreiber": "ASm",
+   "name": [
+    "Bus M12: Bern, Bahnhof → Langenthal, Tell/Kantonalbank"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M14",
+   "betreiber": "BLAG",
+   "name": [
+    "Bus M14: Bern, Bahnhof → Burgdorf, Bahnhof"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M20",
+   "betreiber": "BLAG",
+   "name": [
+    "Bus M20: Bern, Bahnhof → Langnau i.E., Bahnhof"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "435",
+   "betreiber": "BOS",
+   "name": [
+    "Bus 435: Heiligkreuz (Mels), Untergasse → Wangs, Talstation Pizolbahn"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "700",
+   "betreiber": "BOS",
+   "name": [
+    "Bus 700: Bronschhofen, Himmelrich → Wil SG, Bahnhof"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "N32",
+   "betreiber": "BOS",
+   "name": [
+    "Bus N32: Altstätten SG, Rathaus → Heerbrugg, Bahnhof"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "N50",
+   "betreiber": "BOS",
+   "name": [
+    "Bus N50: Gossau SG, Bahnhof → Sulgen, Bahnhof"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "N8",
+   "betreiber": "BOS",
+   "name": [
+    "Bus N8: Ermatingen, Bahnhof → Kreuzlingen, Bahnhof"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "M11",
+   "betreiber": "BSGU",
+   "name": [
+    "Bus M11: Bern, Bahnhof → Zuchwil, Kornfeld"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M30",
+   "betreiber": "BSGU",
+   "name": [
+    "Bus M30: Biel/Bienne, Bahnhof/Gare → Solothurn, Amthausplatz"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M52",
+   "betreiber": "BSGU",
+   "name": [
+    "Bus M52: Oensingen, Bahnhof → Oberbipp, Eintracht"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M53",
+   "betreiber": "BSGU",
+   "name": [
+    "Bus M53: Solothurn, Kofmehl → Aeschi SO, Kirche"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M54",
+   "betreiber": "BSGU",
+   "name": [
+    "Bus M54: Solothurn, Amthausplatz → Schnottwil, Post"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "EV21",
+   "betreiber": "BVB",
+   "name": [
+    "Bus EV21: Basel, Badischer Bahnhof → Basel, Bahnhof St. Johann"
+   ],
+   "teilregion": "basel"
+  },
+  {
+   "linie": "M15",
+   "betreiber": "Bernmobil",
+   "name": [
+    "Bus M15: Bern, Bahnhof → Münsingen, Bahnhof"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M18",
+   "betreiber": "Bernmobil",
+   "name": [
+    "Bus M18: Bern, Bahnhof → Gümmenen, Bahnhof"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M19",
+   "betreiber": "Bernmobil",
+   "name": [
+    "Bus M19: Belp, Bahnhof → Riggisberg, Post"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M75",
+   "betreiber": "Bernmobil",
+   "name": [
+    "Bus M75: Bern, Bahnhof → Biglen, Kreisel/Bahnhof"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M83",
+   "betreiber": "Bernmobil",
+   "name": [
+    "Bus M83: Bern, Bahnhof → Laupen BE, Bahnhof"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M84",
+   "betreiber": "Bernmobil",
+   "name": [
+    "Bus M84: Bern, Bahnhof → Bern, Brünnenstrasse"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M85",
+   "betreiber": "Bernmobil",
+   "name": [
+    "Bus M85: Bern, Bahnhof → Bern, Brünnenstrasse"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M87",
+   "betreiber": "Bernmobil",
+   "name": [
+    "Bus M87: Bern, Bahnhof → Wahlendorf, Wendeplatz"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "43",
+   "betreiber": "MGB",
+   "name": [
+    "Bus 43: Fiesch, Bahnhof → Oberwald VS, Schulhaus"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "45",
+   "betreiber": "MGB",
+   "name": [
+    "Bus 45: Andermatt, Bahnhofplatz → Disentis/Mustér, staziun/posta"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "122",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 122: Düdingen, Bahnhof → Kerzers, Bahnhof"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "156",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 156: La Chaux-de-Fonds, gare → Sonceboz-Sombeval, Couronne"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "181",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 181: Gstaad, Bahnhof → Lauenen b. Gstaad, Rohrbrücke"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "191",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 191: Lenzerheide/Lai, Clavadoiras → Lenzerheide/Lai, Clavadoiras"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "218",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 218: Pany, Börtji → Pany, Dorf"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "270",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 270: Boltigen, Bahnhof → Zweisimmen, Bahnhof Ost"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "30",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 30: Chur, Austrasse → Untervaz, Giesacker"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "308",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 308: Davos Clavadel, Klinik → Davos Platz, Bahnhof"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "310",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 310: Davos Glaris, Bahnhof → Davos Monstein, Dorf"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "314",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 314: Emmetten, Post → Stans, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "315",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 315: Ennetbürgen, Dorf → Stans, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "315",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 315: Châteauneuf-Conthey, gare → Vétroz, Botza"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "316",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 316: Ennetbürgen, Dorf → Stans, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "33",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 33: Adligenswil, Widspüel → Kriens, Busschleife"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "384",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 384: Palézieux-Village, centre → St-Martin FR, village"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "411",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 411: Sierre/Siders, gare routière → Sion, poste/gare"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "460",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 460: Avry-Matran, gare → Sédeilles, village"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "462",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 462: Avry-Matran, gare → Romont FR, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "474",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 474: Rabius-Surrein, staziun → Rabius-Surrein, staziun"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "533",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 533: Niederhasli, Bahnhof → Niederhasli, Nassenwil"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "534",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 534: Niederhasli, Bahnhof → Oberhasli, Industrie"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "536",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 536: Glarus, Bahnhof → Ziegelbrücke, Bahnhof Süd"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "538",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 538: Avenches, Collège Sous-Ville → Salavaux, école"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "547",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 547: Düdingen, Bahnhof → Murten/Morat, Bahnhof"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "560",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 560: Chevroux, port → Payerne, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "561",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 561: Payerne, gare → Romont FR, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "562",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 562: Combremont-le-Petit, poste → Payerne, gare"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "564",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 564: Granges-près-Marnand, gare → Sédeilles, village"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "565",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 565: Cugy FR, gare → Granges-près-Marnand, gare"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "57",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 57: Uetendorf, Bahnhof → Uetendorf, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "571",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 571: Fétigny, Pré de Ville → Payerne, Grandes Rayes"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "572",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 572: Payerne, Aéropôle → Payerne, hôpital"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "572",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 572: Trachslau, Kirche → Einsiedeln, Rüti-Säge"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "577",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 577: Savognin, pendicularas/Bahnen → Thusis, Bahnhof"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "58",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 58: Uetendorf, Bahnhof → Uetendorf, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "590",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 590: Blatten (Lötschen),Weissenried → Fafleralp"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "592",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 592: Gampel-Steg, Bahnhof → Hohtenn, Dorf"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "600",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 600: Naters, Marktplatz → Salgesch, Bahnhof"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "61",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 61: Aeschi b. Spiez, Post → Spiez, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "62",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 62: Aeschiried, Schulhaus → Spiez, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "643",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 643: Mattmark → Saas-Fee, Busterminal"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "644",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 644: Saas-Fee, AlpinExpress → Saas-Fee, Parkplatz Nord"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "673",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 673: Andelfingen, Bahnhof → Flaach, Naturzentrum Thurauen"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "692",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 692: Oberwald VS, Schulhaus → Münster VS, Schulhaus"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "708",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 708: Li Curt, Selva → Poschiavo, Stazione"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "709",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 709: Li Curt, Prada → S. Carlo GR, Privilasco"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "715",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 715: Allaman, gare → St-George, village"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "845",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 845: Gimel, La Vernette → Rolle, gare nord"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "936",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus 936: Weinfelden, Bahnhof → Weinfelden, Muggenwinkel"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "E",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus E: Bülach, Bahnhof → Bülach, Kantonsschule"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "M26",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus M26: Thun, Bahnhof → Oey-Diemtigen, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "M31",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus M31: Biel/Bienne, Bahnhof/Gare → Delémont, gare"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M32",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus M32: Biel/Bienne, Bahnhof/Gare → Erlach, Stedtli"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M42",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus M42: Innertkirchen, Grimseltor → Interlaken West, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "M55",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus M55: Solothurn, Amthausplatz → Balm b. Günsberg, Dorf"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M86",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus M86: Bern, Bahnhof → Innerberg BE, Dorf"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "N1",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N1: Bellinzona, Stazione → Bellinzona, Stazione"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "N10",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N10: Delémont, gare → Porrentruy, gare"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "N2",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N2: Bellinzona, Stazione → Giubiasco, Piazza"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "N21",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N21: Les Reussilles, gare → Saignelégier, gare"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "N22",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N22: La Chaux-de-Fonds, gare → Saignelégier, gare"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "N22",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N22: Lachen SZ, Bahnhof → Reichenburg, Bahnhof"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "N23",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N23: Glovelier, gare → Les Reussilles, gare"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "N24",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N24: Goldach, Bahnhof → Rheineck, Bahnhof"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "N26",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N26: Les Pommerats, village → Saignelégier, gare"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "N3",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N3: Bellinzona, Stazione → Bellinzona, Stazione"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "N44",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N44: Emmetten, Post → Stans, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N5",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N5: Luzern, Bahnhof → Sarnen, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N55",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N55: Sarnen, Bahnhof → Wilen (Sarnen), Dorf"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N6",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N6: St. Gallen, Bach St. Georgen → St. Gallen, Bahnhof"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "N66",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N66: Schangnau, Dorf → Wolhusen, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N72",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N72: Luzern, Bahnhof → Neuenkirch, Lippenrüti"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N73",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N73: Luzern, Bahnhof → Rotkreuz, Bahnhof Süd"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N80",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N80: Altishofen, Unterdorf → Sursee, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N84",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N84: Sempach Station → Sursee, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N85",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus N85: Sursee, Bahnhof → Triengen, Gisler"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "S10",
+   "betreiber": "PostAuto AG",
+   "name": [
+    "Bus S10: Mendrisio, Stazione → Lugano, Stazione Nord"
+   ],
+   "teilregion": "graubuenden-tessin"
+  },
+  {
+   "linie": "945",
+   "betreiber": "RBL",
+   "name": [
+    "Bus 945: Arbon, Bahnhof Ost → Arbon, Bahnhof Ost"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "M21",
+   "betreiber": "RBS",
+   "name": [
+    "Bus M21: Bern, Bahnhof → Grafenried, Rest. Kreuz"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M70",
+   "betreiber": "RBS",
+   "name": [
+    "Bus M70: Bern, Bahnhof → Münchenbuchsee, Hüslimoos"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M72",
+   "betreiber": "RBS",
+   "name": [
+    "Bus M72: Bern, Bahnhof → Boll-Utzigen, Bahnhof"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "23",
+   "betreiber": "REGO",
+   "name": [
+    "Bus 23: Gossau SG, Bahnhof → Urnäsch, Bahnhof"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "72",
+   "betreiber": "REGO",
+   "name": [
+    "Bus 72: Uzwil, Bahnhof → Wil SG, Bahnhof"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "NT",
+   "betreiber": "SBF",
+   "name": [
+    "Bus NT: Frauenfeld, Bahnhof → Frauenfeld, Langfeldkreisel"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "M13",
+   "betreiber": "STI",
+   "name": [
+    "Bus M13: Heimenschwand, Post → Kiesen, Dorf"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M15",
+   "betreiber": "STI",
+   "name": [
+    "Bus M15: Bern, Bahnhof → Thun, Bahnhof"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M23",
+   "betreiber": "STI",
+   "name": [
+    "Bus M23: Heimenschwand, Post → Thun, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "M24",
+   "betreiber": "STI",
+   "name": [
+    "Bus M24: Heiligenschwendi, Reha Zentrum → Thun, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "M25",
+   "betreiber": "STI",
+   "name": [
+    "Bus M25: Merligen, Beatus → Thun, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "M27",
+   "betreiber": "STI",
+   "name": [
+    "Bus M27: Blumenstein, Dorf → Thun, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "M28",
+   "betreiber": "STI",
+   "name": [
+    "Bus M28: Thun, Bahnhof → Thierachern, Wegweiser"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "M40",
+   "betreiber": "STI",
+   "name": [
+    "Bus M40: Interlaken West, Bahnhof → Thun, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "E",
+   "betreiber": "SZU",
+   "name": [
+    "Bus E: Hirzel, Spitzen → Horgen, Bahnhof"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "N1",
+   "betreiber": "TL",
+   "name": [
+    "Bus N1: Lausanne, St-François → Le Mont-sur-L., Grand-Mont"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "N2",
+   "betreiber": "TL",
+   "name": [
+    "Bus N2: Lausanne, St-François → Lausanne, Vers-chez-les-Blanc"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "N3",
+   "betreiber": "TL",
+   "name": [
+    "Bus N3: Lausanne, Praz-Séchaud → Lausanne, St-François"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "N4",
+   "betreiber": "TL",
+   "name": [
+    "Bus N4: Lausanne, St-François → Villars-Ste-Croix, En Coulaye"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "N5",
+   "betreiber": "TL",
+   "name": [
+    "Bus N5: Lausanne, St-François → St-Sulpice VD, Venoge sud"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "N6",
+   "betreiber": "TL",
+   "name": [
+    "Bus N6: Grandvaux, Pra Grana → Lausanne, St-François"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "226",
+   "betreiber": "TMR",
+   "name": [
+    "Bus 226: Les Marécottes, télécabine → Salvan, Le Carre"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "256",
+   "betreiber": "TMR",
+   "name": [
+    "Bus 256: Bonatchiesse → Lourtier, Cabane Brunet"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "258",
+   "betreiber": "TMR",
+   "name": [
+    "Bus 258: Le Châble VS, gare → Verbier, station poste"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "274",
+   "betreiber": "TMR",
+   "name": [
+    "Bus 274: Liddes → Petit Vichères, Le Chapelet"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "276",
+   "betreiber": "TMR",
+   "name": [
+    "Bus 276: La Fouly VS, Télésiège → Praz-de-Fort, Branche d'en-Bas"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "30+",
+   "betreiber": "TPG",
+   "name": [
+    "Bus 30+: Genève, gare Cornavin → Hermance, village"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "35+",
+   "betreiber": "TPG",
+   "name": [
+    "Bus 35+: Genève, gare Cornavin → Veigy, douane (F)"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "36",
+   "betreiber": "TPG",
+   "name": [
+    "Bus 36: Genève, Rive → Gy, temple"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "84",
+   "betreiber": "TPG",
+   "name": [
+    "Bus 84: Plan-les-Ouates, ZIPLO → Viry, église"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "A1",
+   "betreiber": "TPG",
+   "name": [
+    "Bus A1: Carouge GE, Rondeau → Grand-Saconnex, Fret"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "A2",
+   "betreiber": "TPG",
+   "name": [
+    "Bus A2: Genève, Nations → Genève-Aéroport, Terminal"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "A3",
+   "betreiber": "TPG",
+   "name": [
+    "Bus A3: Meyrin, Hôpital de La Tour → Grand-Saconnex, Fret"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "A4",
+   "betreiber": "TPG",
+   "name": [
+    "Bus A4: Bernex, P+R → Grand-Saconnex, Fret"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "A6",
+   "betreiber": "TPG",
+   "name": [
+    "Bus A6: Genève, Crêts-de-Champel → Grand-Saconnex, Fret"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "812",
+   "betreiber": "TPN",
+   "name": [
+    "Bus 812: Chavannes-des-Bois → Coppet, gare"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "817",
+   "betreiber": "TPN",
+   "name": [
+    "Bus 817: Gland, gare nord → Nyon, gare"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "365",
+   "betreiber": "TSD-asdt",
+   "name": [
+    "Bus 365: Veysonnaz, bif. Clèbes → Veysonnaz, parking Magrappé"
+   ],
+   "teilregion": "wallis"
+  },
+  {
+   "linie": "E",
+   "betreiber": "VBG",
+   "name": [
+    "Bus E: Zürich, ETH Hönggerberg → Zürich, ETH/Universitätsspital"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "E",
+   "betreiber": "VBG",
+   "name": [
+    "Bus E: Effretikon, Bahnhof → Effretikon, Oberkempttal"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "31",
+   "betreiber": "VBL",
+   "name": [
+    "Bus 31: Horw, Spitz → Kriens, Pilatusbahn"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "32",
+   "betreiber": "VBL",
+   "name": [
+    "Bus 32: Horw, Spitz → Luzern, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "9",
+   "betreiber": "VBL",
+   "name": [
+    "Bus 9: Luzern Littau, Bahnhof → Luzern, Matthof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N1",
+   "betreiber": "VBL",
+   "name": [
+    "Bus N1: Gisikon, Weitblick → Luzern, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N13",
+   "betreiber": "VBL",
+   "name": [
+    "Bus N13: Luzern, Bahnhof → Luzern, Gasshof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N2",
+   "betreiber": "VBL",
+   "name": [
+    "Bus N2: Emmen, Kasernenstrasse → Luzern, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N20",
+   "betreiber": "VBL",
+   "name": [
+    "Bus N20: Horw, Zentrum → Luzern, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N3",
+   "betreiber": "VBL",
+   "name": [
+    "Bus N3: Arth-Goldau, Bahnhof → Luzern, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N30",
+   "betreiber": "VBL",
+   "name": [
+    "Bus N30: Luzern, Bahnhof → Luzern, Büttenenhalde"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N32",
+   "betreiber": "VBL",
+   "name": [
+    "Bus N32: Horw, Zentrum → Luzern, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N4",
+   "betreiber": "VBL",
+   "name": [
+    "Bus N4: Luzern, Bahnhof → Stans, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N6",
+   "betreiber": "VBL",
+   "name": [
+    "Bus N6: Luzern, Bahnhof → Menznau, Bahnhof"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "24R",
+   "betreiber": "VBSH",
+   "name": [
+    "Bus 24R: Opfertshofen SH, Reiatstube → Thayngen, Bahnhof"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "28R",
+   "betreiber": "VBSH",
+   "name": [
+    "Bus 28R: Beringen, Bahnhof → Guntmadingen, Dorf"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "41",
+   "betreiber": "VBSH",
+   "name": [
+    "Bus 41: Siblingen, Am Stei → Siblingen, Randenhaus"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "42",
+   "betreiber": "VBSH",
+   "name": [
+    "Bus 42: Hemmental, Dorfplatz → Hemmental, Mäserich (Randen)"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "8R",
+   "betreiber": "VBSH",
+   "name": [
+    "Bus 8R: Schaffhausen, Bahnhof → Schaffhausen, Im Freien"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "315",
+   "betreiber": "VBZ",
+   "name": [
+    "Bus 315: Kindhausen AG → Spreitenbach, Glattler"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "430",
+   "betreiber": "VBZ",
+   "name": [
+    "Bus 430: Dietikon, Bahnhof → Rümlang, Bahnhof"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "E",
+   "betreiber": "VBZ",
+   "name": [
+    "Bus E: Zürich Oerlikon, Bahnhof Ost → Zürich, ETH/Universitätsspital"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "N20",
+   "betreiber": "VMCV",
+   "name": [
+    "Bus N20: Montreux, casino → Vevey, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N21",
+   "betreiber": "VMCV",
+   "name": [
+    "Bus N21: Montreux, casino → Vevey, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "871",
+   "betreiber": "VZO",
+   "name": [
+    "Bus 871: Hinwil, Bahnhof → Hinwil, Bahnhof"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "879",
+   "betreiber": "VZO",
+   "name": [
+    "Bus 879: Bubikon, Bahnhof → Bubikon, Bahnhof"
+   ],
+   "teilregion": "zuerich-aargau"
+  },
+  {
+   "linie": "14",
+   "betreiber": "Verkehrsbetrieb LIECHTENSTEINmobil",
+   "name": [
+    "Bus 14: Feldkirch, Bahnhof → Schaan, Bahnhof"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "B",
+   "betreiber": "Verkehrsbetrieb LIECHTENSTEINmobil",
+   "name": [
+    "Bus B: Schaanwald, Zollamt → Vaduz, Post"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "C",
+   "betreiber": "Verkehrsbetrieb LIECHTENSTEINmobil",
+   "name": [
+    "Bus C: Balzers, Schlossweg → Vaduz, Post"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "N1",
+   "betreiber": "Verkehrsbetrieb LIECHTENSTEINmobil",
+   "name": [
+    "Bus N1: Feldkirch, Busplatz → Balzers, Schlossweg"
+   ],
+   "teilregion": "ostschweiz"
+  },
+  {
+   "linie": "M31",
+   "betreiber": "Verkehrsbetriebe Biel",
+   "name": [
+    "Bus M31: Biel/Bienne, Bahnhof/Gare → Tavannes, Rue des Eaux"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M33",
+   "betreiber": "Verkehrsbetriebe Biel",
+   "name": [
+    "Bus M33: Biel/Bienne, Bahnhof/Gare → La Neuveville, poste"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M34",
+   "betreiber": "Verkehrsbetriebe Biel",
+   "name": [
+    "Bus M34: Biel/Bienne, Bahnhof/Gare → Arch, Arche"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "M35",
+   "betreiber": "Verkehrsbetriebe Biel",
+   "name": [
+    "Bus M35: Biel/Bienne, Bahnhof/Gare → Lyss, KUFA"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "619",
+   "betreiber": "ZVB",
+   "name": [
+    "Bus 619: Unterägeri, Chlösterli → Unterägeri, Zentrum"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N5",
+   "betreiber": "ZVB",
+   "name": [
+    "Bus N5: Brunnen, Bahnhof → Zug, Bahnhofplatz"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "N6",
+   "betreiber": "ZVB",
+   "name": [
+    "Bus N6: Hünenberg, Dorf → Zug, Bahnhofplatz"
+   ],
+   "teilregion": "zentralschweiz"
+  },
+  {
+   "linie": "125",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 125: Düdingen, Bahnhof → Schwarzsee, Campus"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "236",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 236: Fribourg/Freiburg, gare rout. → La Roche FR, La Berra"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "237",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 237: Bulle, gare routière → La Roche FR, La Berra"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "259",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 259: Boltigen, Bahnhof → Jaun, Bergbahnen"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "267",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 267: Charmey (Gruyère), télécabine → Charmey (Gruyère),La Fulateyre"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "480",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 480: Berlens, village → Romont FR, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "482",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 482: Estévenens, dessus → Sommentier, Abri PC"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "491",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 491: Châtel-St-Denis, Artisans → Châtel-St-Denis, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "492",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 492: Châtel-St-Denis, centre → Les Paccots, Les Rosalys"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "496",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 496: Châtel-St-Denis, gare → La Verrerie, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "520",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 520: Gümmenen, Bahnhof → Murten, Orientierungsschule"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "530",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 530: Ins, Bahnhof → Lugnorre, place du Pommeré"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "551",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 551: Estavayer-le-Lac, gare rout. → Gletterens, village"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "552",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 552: Cheiry, village → Estavayer-le-Lac, gare rout."
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "554",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 554: Estavayer-le-Lac, gare rout. → Payerne, gare"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "555",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 555: Estavayer-le-Lac, CO → Seiry, village"
+   ],
+   "teilregion": "genf-waadt"
+  },
+  {
+   "linie": "557",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 557: Chandon, village → Domdidier, CO"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "558",
+   "betreiber": "tpf",
+   "name": [
+    "Bus 558: Avenches, gare → Chandossel, village"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "B50",
+   "betreiber": "tpf",
+   "name": [
+    "Bus B50: Châtel-St-Denis, gare → Bulle, Château-d'en-Bas"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "M22",
+   "betreiber": "tpf",
+   "name": [
+    "Bus M22: Bern, Bahnhof → Galmiz, Käserei"
+   ],
+   "teilregion": "bern-jura"
+  },
+  {
+   "linie": "N1",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N1: Belfaux, Laiterie → Fribourg/Freiburg, gare rout."
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N11",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N11: Fribourg/Freiburg, gare rout. → Fribourg/Freiburg, gare rout."
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N12",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N12: Fribourg/Freiburg, gare rout. → Romont FR, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N13",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N13: Vallon, Musée romain → Fribourg/Freiburg, gare rout."
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N14",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N14: Fribourg/Freiburg, gare rout. → Vallon, Musée romain"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N15",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N15: Fribourg/Freiburg, gare rout. → Sugiez, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N16",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N16: Fribourg/Freiburg, gare rout. → Heitenried, Dorf"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N17",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N17: Bern, Bahnhof → Fribourg/Freiburg, gare rout."
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N2",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N2: Corminboeuf, anc. poste → Fribourg/Freiburg, gare rout."
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N21",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N21: Bulle, gare routière → Fribourg/Freiburg, gare rout."
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N22",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N22: Bulle, gare routière → Charmey (Gruyère), village"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N23",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N23: Bulle, gare routière → Palézieux, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N24",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N24: Bulle, gare routière → Palézieux, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N25",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N25: Bulle, gare routière → Fribourg/Freiburg, gare rout."
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N26",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N26: Bulle, gare routière → Montbovon, gare"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N3",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N3: Avry-Matran, gare → Fribourg/Freiburg, gare rout."
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "N5",
+   "betreiber": "tpf",
+   "name": [
+    "Bus N5: Fribourg/Freiburg, gare rout. → Marly, Gérine"
+   ],
+   "teilregion": "fribourg-chablais"
+  },
+  {
+   "linie": "E",
+   "betreiber": "VBZ",
+   "name": [
+    "Tram E: Zürich Oerlikon, Bahnhof Ost → Zürich, Universität Irchel"
+   ],
+   "teilregion": "zuerich-aargau"
+  }
+ ],
+ "verschwunden": [
+  "bus_TMR_243",
+  "bus_VBL_10",
+  "bus_VBL_16",
+  "bus_VBL_19",
+  "bus_VBL_24"
+ ]
 }

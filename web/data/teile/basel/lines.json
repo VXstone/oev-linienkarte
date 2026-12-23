@@ -54,7 +54,8 @@
     7.59,
     "Bahnhof SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BVB_2": {
   "id": "tram_BVB_2",
@@ -115,7 +116,8 @@
     7.6509,
     "Fondation Beyeler"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BVB_6": {
   "id": "tram_BVB_6",
@@ -167,7 +169,8 @@
     7.6509,
     "Fondation Beyeler"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BVB_3": {
   "id": "tram_BVB_3",
@@ -214,7 +217,8 @@
     7.5574,
     "Burgfelderhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BLT_11": {
   "id": "tram_BLT_11",
@@ -257,7 +261,8 @@
     7.5735,
     "St-Louis Grenze"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BLT_10": {
   "id": "tram_BLT_10",
@@ -318,7 +323,8 @@
     7.5457,
     "Ettingen Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BVB_14": {
   "id": "tram_BVB_14",
@@ -366,7 +372,8 @@
     7.5892,
     "Dreirosenbrücke"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BVB_16": {
   "id": "tram_BVB_16",
@@ -414,7 +421,8 @@
     7.5876,
     "Schifflände"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BVB_15": {
   "id": "tram_BVB_15",
@@ -457,7 +465,8 @@
     7.5939,
     "Bruderholz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BLT_17": {
   "id": "tram_BLT_17",
@@ -514,7 +523,8 @@
     7.5876,
     "Schifflände"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_30": {
   "id": "bus_BVB_30",
@@ -561,7 +571,8 @@
     7.5822,
     "Kinderspital UKBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_S_dbadenbus_7311": {
   "id": "bus_S_dbadenbus_7311",
@@ -597,7 +608,8 @@
     7.6797,
     "Wyhlen Schulzentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_S_dbadenbus_7312_2": {
   "id": "bus_S_dbadenbus_7312_2",
@@ -637,7 +649,8 @@
     7.8236,
     "Riedmatt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_S_dbadenbus_7312_3": {
   "id": "bus_S_dbadenbus_7312_3",
@@ -673,7 +686,8 @@
     7.7876,
     "Friedrichplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_S_dbadenbus_7335": {
   "id": "bus_S_dbadenbus_7335",
@@ -709,7 +723,8 @@
     7.9506,
     "Bahnhofplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_605": {
   "id": "bus_AVA_605",
@@ -747,7 +762,8 @@
     7.9429,
     "Brittnau Ausserdorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_611": {
   "id": "bus_AVA_611",
@@ -783,7 +799,8 @@
     7.9441,
     "Zofingen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_604": {
   "id": "bus_AVA_604",
@@ -826,7 +843,8 @@
     7.9576,
     "Brittnau-Wikon Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_606": {
   "id": "bus_AVA_606",
@@ -887,7 +905,8 @@
     7.9017,
     "Vordemwald Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_612": {
   "id": "bus_AVA_612",
@@ -953,7 +972,8 @@
     7.8704,
     "Oberwil"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_64": {
   "id": "bus_BLT_64",
@@ -996,7 +1016,8 @@
     7.5488,
     "Oberwil Gymnasium"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_37": {
   "id": "bus_BLT_37",
@@ -1048,7 +1069,8 @@
     7.6054,
     "Leimgrubenweg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_47": {
   "id": "bus_BLT_47",
@@ -1086,7 +1108,8 @@
     7.6478,
     "Muttenz Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_58": {
   "id": "bus_BLT_58",
@@ -1124,7 +1147,8 @@
     7.6292,
     "Schlossmatt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_60": {
   "id": "bus_BLT_60",
@@ -1185,7 +1209,8 @@
     7.5712,
     "Bottmingen Schloss"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_62": {
   "id": "bus_BLT_62",
@@ -1223,7 +1248,8 @@
     7.6109,
     "Dornach Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_65": {
   "id": "bus_BLT_65",
@@ -1261,7 +1287,8 @@
     7.5833,
     "Bergmattenweg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_130": {
   "id": "bus_PostAuto_AG_130",
@@ -1313,7 +1340,8 @@
     7.6609,
     "Ramiswil Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SWEG_6": {
   "id": "bus_SWEG_6",
@@ -1381,7 +1409,8 @@
     7.6659,
     "Lörrach Busbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SWEG_3": {
   "id": "bus_SWEG_3",
@@ -1419,7 +1448,8 @@
     7.66,
     "Lörrach Museum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_505": {
   "id": "bus_BOGG_505",
@@ -1481,7 +1511,8 @@
     7.9189,
     "Haslistrasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_84~47.54_7.75": {
   "id": "bus_PostAuto_AG_84~47.54_7.75",
@@ -1519,7 +1550,8 @@
     7.7916,
     "Rheinfelden Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BLT_19": {
   "id": "tram_BLT_19",
@@ -1562,7 +1594,8 @@
     7.7489,
     "Waldenburg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_34": {
   "id": "bus_BVB_34",
@@ -1613,7 +1646,8 @@
     7.6366,
     "Otto Wenk-Platz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_88~47.56_7.82": {
   "id": "bus_PostAuto_AG_88~47.56_7.82",
@@ -1651,7 +1685,8 @@
     7.7918,
     "Rheinfelden Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_38": {
   "id": "bus_BVB_38",
@@ -1707,7 +1742,8 @@
     7.594,
     "Claraplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_33": {
   "id": "bus_BVB_33",
@@ -1773,7 +1809,8 @@
     7.5619,
     "Wanderstrasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_61": {
   "id": "bus_BLT_61",
@@ -1821,7 +1858,8 @@
     7.5565,
     "Oberwil Zentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AAGL_80": {
   "id": "bus_AAGL_80",
@@ -1859,7 +1897,8 @@
     7.5971,
     "Aeschenplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_50": {
   "id": "bus_BVB_50",
@@ -1897,7 +1936,8 @@
     7.5895,
     "Bahnhof SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_48": {
   "id": "bus_BVB_48",
@@ -1949,7 +1989,8 @@
     7.5725,
     "Bahnhof St. Johann"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_68": {
   "id": "bus_PostAuto_AG_68",
@@ -1994,7 +2035,8 @@
     7.5461,
     "Ettingen Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AAGL_78": {
   "id": "bus_AAGL_78",
@@ -2041,7 +2083,8 @@
     7.7194,
     "Frenkendorf-Füllinsdorf Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Distribus_603": {
   "id": "bus_Distribus_603",
@@ -2088,7 +2131,8 @@
     7.5612,
     "Paix"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Distribus_604": {
   "id": "bus_Distribus_604",
@@ -2149,7 +2193,8 @@
     7.5276,
     "Professeur Coste"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AAGL_71": {
   "id": "bus_AAGL_71",
@@ -2199,7 +2244,8 @@
     7.692,
     "Reigoldswil Dorfplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AAGL_70": {
   "id": "bus_AAGL_70",
@@ -2256,7 +2302,8 @@
     7.7334,
     "Industrie Süd"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AAGL_72": {
   "id": "bus_AAGL_72",
@@ -2322,7 +2369,8 @@
     7.7314,
     "Liestal Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_507": {
   "id": "bus_BOGG_507",
@@ -2418,7 +2466,8 @@
     7.9707,
     "Jura"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SWEG_55": {
   "id": "bus_SWEG_55",
@@ -2470,7 +2519,8 @@
     7.6131,
     "Haltingen Zentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_282": {
   "id": "bus_PostAuto_AG_282",
@@ -2518,7 +2568,8 @@
     7.925,
     "Dreilindenplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_N55": {
   "id": "bus_BOGG_N55",
@@ -2556,7 +2607,8 @@
     7.9069,
     "Olten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BVB_8": {
   "id": "tram_BVB_8",
@@ -2608,7 +2660,8 @@
     7.5922,
     "Kleinhüningen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_32": {
   "id": "bus_BVB_32",
@@ -2673,7 +2726,8 @@
     7.648,
     "Bettingerstrasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_94": {
   "id": "bus_PostAuto_AG_94",
@@ -2716,7 +2770,8 @@
     7.7489,
     "Waldenburg Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_129": {
   "id": "bus_PostAuto_AG_129",
@@ -2813,7 +2868,8 @@
     7.5927,
     "Herbetswil Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_F_hri_Verein_Basel_Basler_F_hren": {
   "id": "ferry_F_hri_Verein_Basel_Basler_F_hren",
@@ -2838,7 +2894,8 @@
   "relationen": [
    6376741
   ],
-  "enden": []
+  "enden": [],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_N56": {
   "id": "bus_PostAuto_AG_N56",
@@ -2881,7 +2938,8 @@
     7.9069,
     "Olten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_127": {
   "id": "bus_PostAuto_AG_127",
@@ -2929,7 +2987,8 @@
     7.9071,
     "Olten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_125~47.29_7.72": {
   "id": "bus_PostAuto_AG_125~47.29_7.72",
@@ -2960,7 +3019,8 @@
     7.7102,
     "Oensingen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_124~47.30_7.72": {
   "id": "bus_PostAuto_AG_124~47.30_7.72",
@@ -3008,7 +3068,8 @@
     7.7102,
     "Oensingen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_501": {
   "id": "bus_BOGG_501",
@@ -3060,7 +3121,8 @@
     7.9069,
     "Olten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_502": {
   "id": "bus_BOGG_502",
@@ -3108,7 +3170,8 @@
     7.944,
     "Dulliken Zentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_503": {
   "id": "bus_BOGG_503",
@@ -3146,7 +3209,8 @@
     7.8932,
     "Bornfeld"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_509": {
   "id": "bus_BOGG_509",
@@ -3203,7 +3267,8 @@
     7.9442,
     "Dulliken Zentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_517": {
   "id": "bus_BOGG_517",
@@ -3246,7 +3311,8 @@
     7.9442,
     "Dulliken Zentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_555": {
   "id": "bus_BOGG_555",
@@ -3308,7 +3374,8 @@
     7.8307,
     "Gnöd"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_580": {
   "id": "bus_PostAuto_AG_580",
@@ -3344,7 +3411,8 @@
     7.9788,
     "Däniken Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_581~47.36_7.97": {
   "id": "bus_PostAuto_AG_581~47.36_7.97",
@@ -3382,7 +3450,8 @@
     7.9788,
     "Däniken Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Distribus_608": {
   "id": "bus_Distribus_608",
@@ -3425,7 +3494,8 @@
     7.4424,
     "Zone Commerciale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_131": {
   "id": "bus_PostAuto_AG_131",
@@ -3505,7 +3575,8 @@
     7.5576,
     "Mieschegg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_S_dbadenbus_7312": {
   "id": "bus_S_dbadenbus_7312",
@@ -3560,7 +3631,8 @@
     7.7959,
     "HPS"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_42": {
   "id": "bus_BVB_42",
@@ -3641,7 +3713,8 @@
     7.6125,
     "Tinguely Museum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_86~47.56_7.80": {
   "id": "bus_PostAuto_AG_86~47.56_7.80",
@@ -3672,7 +3745,8 @@
     7.7922,
     "Rheinfelden Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BVB_21": {
   "id": "tram_BVB_21",
@@ -3715,7 +3789,8 @@
     7.6074,
     "Badischer Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_46": {
   "id": "bus_BVB_46",
@@ -3767,7 +3842,8 @@
     7.6472,
     "Muttenz Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_36": {
   "id": "bus_BVB_36",
@@ -3814,7 +3890,8 @@
     7.5887,
     "Dreiländereck"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_31": {
   "id": "bus_BVB_31",
@@ -3857,7 +3934,8 @@
     7.5936,
     "Claraplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_35": {
   "id": "bus_BVB_35",
@@ -3895,7 +3973,8 @@
     7.6302,
     "Habermatten"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BVB_45": {
   "id": "bus_BVB_45",
@@ -3933,7 +4012,8 @@
     7.6302,
     "Habermatten"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AAGL_81": {
   "id": "bus_AAGL_81",
@@ -3971,7 +4051,8 @@
     7.5971,
     "Aeschenplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AAGL_82": {
   "id": "bus_AAGL_82",
@@ -4027,7 +4108,8 @@
     7.6908,
     "Pratteln Bahnhof Nord"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_59": {
   "id": "bus_BLT_59",
@@ -4065,7 +4147,8 @@
     7.5716,
     "Bottmingen Schloss"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_111": {
   "id": "bus_PostAuto_AG_111",
@@ -4116,7 +4199,8 @@
     7.6182,
     "Nunningen Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_73~47.46_7.68": {
   "id": "bus_PostAuto_AG_73~47.46_7.68",
@@ -4159,7 +4243,8 @@
     7.6397,
     "Hochwald Dorfzentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_66": {
   "id": "bus_BLT_66",
@@ -4192,7 +4277,8 @@
     7.6109,
     "Dornach Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_92": {
   "id": "bus_BLT_92",
@@ -4240,7 +4326,8 @@
     7.719,
     "Liedertswil Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_93": {
   "id": "bus_BLT_93",
@@ -4283,7 +4370,8 @@
     7.759,
     "Lampenberg Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AAGL_76": {
   "id": "bus_AAGL_76",
@@ -4330,7 +4418,8 @@
     7.7194,
     "Frenkendorf-Füllinsdorf Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_69": {
   "id": "bus_PostAuto_AG_69",
@@ -4395,7 +4484,8 @@
     7.5023,
     "Laufen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_67": {
   "id": "bus_PostAuto_AG_67",
@@ -4447,7 +4537,8 @@
     7.6401,
     "Hochwald Dorfzentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_117~47.42_7.59": {
   "id": "bus_PostAuto_AG_117~47.42_7.59",
@@ -4485,7 +4576,8 @@
     7.6182,
     "Nunningen Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_115": {
   "id": "bus_PostAuto_AG_115",
@@ -4528,7 +4620,8 @@
     7.542,
     "Erschwil Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_126": {
   "id": "bus_PostAuto_AG_126",
@@ -4571,7 +4664,8 @@
     7.7715,
     "Oberbuchsiten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_508": {
   "id": "bus_BOGG_508",
@@ -4620,7 +4714,8 @@
     7.907,
     "Olten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_513": {
   "id": "bus_BOGG_513",
@@ -4682,7 +4777,8 @@
     7.816,
     "Härkingen Briefzentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_N57": {
   "id": "bus_BOGG_N57",
@@ -4730,7 +4826,8 @@
     7.9951,
     "Jurastrasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_506": {
   "id": "bus_BOGG_506",
@@ -4777,7 +4874,8 @@
     7.9071,
     "Olten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_N51": {
   "id": "bus_BOGG_N51",
@@ -4825,7 +4923,8 @@
     7.907,
     "Olten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_613": {
   "id": "bus_AVA_613",
@@ -4881,7 +4980,8 @@
     7.9793,
     "Milchhüsli"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_609": {
   "id": "bus_AVA_609",
@@ -4928,7 +5028,8 @@
     7.9394,
     "Richenthal Kurhaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_608": {
   "id": "bus_AVA_608",
@@ -4985,7 +5086,8 @@
     7.8359,
     "St. Urban Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_601": {
   "id": "bus_AVA_601",
@@ -5041,7 +5143,8 @@
     7.9441,
     "Zofingen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_602": {
   "id": "bus_AVA_602",
@@ -5084,7 +5187,8 @@
     7.93,
     "Industrie Brühl"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_N60": {
   "id": "bus_AVA_N60",
@@ -5127,7 +5231,8 @@
     7.907,
     "Olten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVA_603": {
   "id": "bus_AVA_603",
@@ -5165,7 +5270,8 @@
     7.9444,
     "Zofingen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_85~47.55_7.78": {
   "id": "bus_PostAuto_AG_85~47.55_7.78",
@@ -5212,7 +5318,8 @@
     7.6912,
     "Pratteln Bahnhof Nord"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_90": {
   "id": "bus_PostAuto_AG_90",
@@ -5264,7 +5371,8 @@
     7.9042,
     "Wallbach Gemeindehaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_89": {
   "id": "bus_PostAuto_AG_89",
@@ -5350,7 +5458,8 @@
     7.8332,
     "Möhlin Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_99": {
   "id": "bus_PostAuto_AG_99",
@@ -5388,7 +5497,8 @@
     7.7476,
     "Giebenach Lindenplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_102": {
   "id": "bus_PostAuto_AG_102",
@@ -5453,7 +5563,8 @@
     7.9148,
     "Hirschengasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_104~47.44_7.88": {
   "id": "bus_PostAuto_AG_104~47.44_7.88",
@@ -5491,7 +5602,8 @@
     7.8488,
     "Gelterkinden Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_103": {
   "id": "bus_PostAuto_AG_103",
@@ -5529,7 +5641,8 @@
     7.8488,
     "Gelterkinden Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_101~47.48_7.87": {
   "id": "bus_PostAuto_AG_101~47.48_7.87",
@@ -5576,7 +5689,8 @@
     7.8484,
     "Gelterkinden Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_100": {
   "id": "bus_PostAuto_AG_100",
@@ -5618,7 +5732,8 @@
     7.7918,
     "Rheinfelden Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_116~47.43_7.37": {
   "id": "bus_PostAuto_AG_116~47.43_7.37",
@@ -5663,7 +5778,8 @@
     7.3277,
     "Neumühle"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_113": {
   "id": "bus_PostAuto_AG_113",
@@ -5711,7 +5827,8 @@
     7.4123,
     "Ölibächli"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_112": {
   "id": "bus_PostAuto_AG_112",
@@ -5768,7 +5885,8 @@
     7.6156,
     "See"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_114": {
   "id": "bus_PostAuto_AG_114",
@@ -5825,7 +5943,8 @@
     7.5225,
     "Laufenstrasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_118": {
   "id": "bus_PostAuto_AG_118",
@@ -5874,7 +5993,8 @@
     7.4669,
     "Hölzlirank"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_119~47.44_7.54": {
   "id": "bus_PostAuto_AG_119~47.44_7.54",
@@ -5921,7 +6041,8 @@
     7.5225,
     "Laufenstrasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_106": {
   "id": "bus_BLT_106",
@@ -5970,7 +6091,8 @@
     7.8252,
     "Blumatt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_108": {
   "id": "bus_BLT_108",
@@ -6032,7 +6154,8 @@
     7.8563,
     "Läufelfingen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_105": {
   "id": "bus_BLT_105",
@@ -6075,7 +6198,8 @@
     7.8318,
     "Langmatt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_107": {
   "id": "bus_BLT_107",
@@ -6108,7 +6232,8 @@
     7.8127,
     "Sissach Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_109": {
   "id": "bus_BLT_109",
@@ -6164,7 +6289,8 @@
     7.8479,
     "Buckten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_110": {
   "id": "bus_BLT_110",
@@ -6214,7 +6340,8 @@
     7.8479,
     "Buckten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_BLT_12": {
   "id": "tram_BLT_12",
@@ -6257,7 +6384,8 @@
     7.5917,
     "Reinach Süd"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_281": {
   "id": "bus_PostAuto_AG_281",
@@ -6322,7 +6450,8 @@
     7.8796,
     "Altbüron Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_N89": {
   "id": "bus_PostAuto_AG_N89",
@@ -6360,7 +6489,8 @@
     7.8335,
     "Möhlin Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AAGL_N53": {
   "id": "bus_AAGL_N53",
@@ -6403,7 +6533,8 @@
     7.7489,
     "Waldenburg Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AAGL_83": {
   "id": "bus_AAGL_83",
@@ -6446,7 +6577,8 @@
     7.7174,
     "Hülften"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BBA_N25": {
   "id": "bus_BBA_N25",
@@ -6496,7 +6628,8 @@
     8.0818,
     "Suhr Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_N23": {
   "id": "bus_BOGG_N23",
@@ -6539,7 +6672,8 @@
     7.9069,
     "Olten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_S23": {
   "id": "bus_BOGG_S23",
@@ -6575,7 +6709,8 @@
     7.9788,
     "Däniken Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SWEG_9": {
   "id": "bus_SWEG_9",
@@ -6618,7 +6753,8 @@
     7.6606,
     "Alter Markt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SWEG_16": {
   "id": "bus_SWEG_16",
@@ -6664,7 +6800,8 @@
     7.6901,
     "Tafelladen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_S_dbadenbus_7301": {
   "id": "bus_S_dbadenbus_7301",
@@ -6741,7 +6878,8 @@
     7.6659,
     "Lörrach Busbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_Rheinf_hre_Mumpf": {
   "id": "ferry_ohne_Betreiber_Rheinf_hre_Mumpf",
@@ -6777,7 +6915,8 @@
     7.9231,
     "Mumpfer Rheinfähre Nord"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_F_hre_Kaiseraugst_Herten": {
   "id": "ferry_ohne_Betreiber_F_hre_Kaiseraugst_Herten",
@@ -6802,7 +6941,8 @@
   "relationen": [
    13027656
   ],
-  "enden": []
+  "enden": [],
+  "verlauf": "OSM"
  },
  "bus_BOGG_519": {
   "id": "bus_BOGG_519",
@@ -6876,7 +7016,8 @@
     7.939,
     "Mineralquelle"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOGG_EV9": {
   "id": "bus_BOGG_EV9",
@@ -6914,7 +7055,8 @@
     7.9071,
     "Olten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_3700": {
   "id": "ferry_ohne_Betreiber_3700",
@@ -6945,7 +7087,8 @@
     7.5885,
     "Basel Schifflände"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_77~47.47_7.67": {
   "id": "bus_PostAuto_AG_77~47.47_7.67",
@@ -6983,7 +7126,8 @@
     7.7319,
     "Liestal Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_56": {
   "id": "bus_BLT_56",
@@ -7026,7 +7170,8 @@
     7.6109,
     "Dornach Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_63": {
   "id": "bus_BLT_63",
@@ -7064,7 +7209,8 @@
     7.6029,
     "Aesch Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BLT_49": {
   "id": "bus_BLT_49",
@@ -7102,6 +7248,46 @@
     7.5566,
     "Bachgraben"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
+ },
+ "bus_BVB_EV21": {
+  "id": "bus_BVB_EV21",
+  "label": "EV21",
+  "color": "009640",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BVB",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5707,
+   7.5947
+  ],
+  "betreiber_osm": [
+   "BVB"
+  ],
+  "namen": [
+   "Bus EV21: Basel, Bahnhof St. Johann → Basel, Badischer Bahnhof",
+   "Bus EV21: Basel, Badischer Bahnhof → Basel, Bahnhof St. Johann"
+  ],
+  "relationen": [
+   -1000085,
+   -1000086
+  ],
+  "enden": [
+   [
+    47.5703,
+    7.573,
+    "Bahnhof St. Johann"
+   ],
+   [
+    47.5663,
+    7.6066,
+    "Badischer Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
  }
 }

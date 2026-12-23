@@ -42,7 +42,8 @@
     9.0626,
     "Breil/Brigels, casa communala"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_7": {
   "id": "bus_TPL_7",
@@ -85,7 +86,8 @@
     8.9741,
     "Piazza di Giro"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_2": {
   "id": "bus_TPL_2",
@@ -128,7 +130,8 @@
     8.9413,
     "Carzo"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_5": {
   "id": "bus_TPL_5",
@@ -176,7 +179,8 @@
     8.9715,
     "San Siro"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_4": {
   "id": "bus_TPL_4",
@@ -233,7 +237,8 @@
     8.9522,
     "Studio TV"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SNL_439": {
   "id": "bus_SNL_439",
@@ -276,7 +281,8 @@
     8.9529,
     "Lugano Centro"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_431~45.96_8.93": {
   "id": "bus_PostAuto_AG_431~45.96_8.93",
@@ -333,7 +339,8 @@
     8.9535,
     "Autosilo Balestra"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_434~45.98_8.94": {
   "id": "bus_PostAuto_AG_434~45.98_8.94",
@@ -376,7 +383,8 @@
     8.9535,
     "Autosilo Balestra"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_447": {
   "id": "bus_PostAuto_AG_447",
@@ -419,7 +427,8 @@
     8.9891,
     "Sonvico Stazione ARL"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_448": {
   "id": "bus_PostAuto_AG_448",
@@ -460,7 +469,8 @@
     8.9663,
     "Tesserete Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_2": {
   "id": "bus_BuS_2",
@@ -507,7 +517,8 @@
     9.5464,
     "Kleinwaldegg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_3": {
   "id": "bus_PostAuto_AG_3",
@@ -563,7 +574,8 @@
     9.5552,
     "Cholplatzweg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_4": {
   "id": "bus_BuS_4",
@@ -601,7 +613,8 @@
     9.5156,
     "Austrasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ARL_441": {
   "id": "bus_ARL_441",
@@ -644,7 +657,8 @@
     8.9327,
     "Lamone-Cadempino Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ARL_461": {
   "id": "bus_ARL_461",
@@ -710,7 +724,8 @@
     8.9942,
     "Villa Luganese Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_9": {
   "id": "bus_TPL_9",
@@ -758,7 +773,8 @@
     8.9656,
     "Viganello Centro"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_442": {
   "id": "bus_PostAuto_AG_442",
@@ -806,7 +822,8 @@
     8.9535,
     "Autosilo Balestra"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_446": {
   "id": "bus_PostAuto_AG_446",
@@ -849,7 +866,8 @@
     8.966,
     "Tesserete Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_423": {
   "id": "bus_PostAuto_AG_423",
@@ -892,7 +910,8 @@
     8.9322,
     "Lamone-Cadempino Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_454~46.12_8.96": {
   "id": "bus_PostAuto_AG_454~46.12_8.96",
@@ -940,7 +959,8 @@
     8.9249,
     "Rivera-Bironico Posta/FFS"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_532": {
   "id": "bus_PostAuto_AG_532",
@@ -988,7 +1008,8 @@
     8.9794,
     "Capolago Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_445~46.02_8.93": {
   "id": "bus_PostAuto_AG_445~46.02_8.93",
@@ -1036,7 +1057,8 @@
     8.9322,
     "Lamone-Cadempino Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_427": {
   "id": "bus_PostAuto_AG_427",
@@ -1074,7 +1096,8 @@
     8.8901,
     "Cademario, Kurhaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_422": {
   "id": "bus_PostAuto_AG_422",
@@ -1117,7 +1140,8 @@
     8.9535,
     "Autosilo Balestra"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_424~46.00_8.88": {
   "id": "bus_PostAuto_AG_424~46.00_8.88",
@@ -1155,7 +1179,8 @@
     8.8901,
     "Cademario, Kurhaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_12": {
   "id": "bus_TPL_12",
@@ -1198,7 +1223,8 @@
     8.9959,
     "Brè Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_457~47.01_9.49": {
   "id": "bus_PostAuto_AG_457~47.01_9.49",
@@ -1241,7 +1267,8 @@
     9.4737,
     "Pizolbahn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_453~46.99_9.49": {
   "id": "bus_PostAuto_AG_453~46.99_9.49",
@@ -1289,7 +1316,8 @@
     9.4879,
     "Altes Bad"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_923~46.80_10.31": {
   "id": "bus_PostAuto_AG_923~46.80_10.31",
@@ -1365,7 +1393,8 @@
     10.3376,
     "Sent Plaz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_631": {
   "id": "bus_PostAuto_AG_631",
@@ -1403,7 +1432,8 @@
     9.8448,
     "St. Moritz Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ASF_Autolinee_N1": {
   "id": "bus_ASF_Autolinee_N1",
@@ -1446,7 +1476,8 @@
     9.0511,
     "San Fermo - Via Roma"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_606": {
   "id": "bus_BuS_606",
@@ -1494,7 +1525,8 @@
     9.9345,
     "Chamues-ch Plaz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_624~46.34_9.54": {
   "id": "bus_PostAuto_AG_624~46.34_9.54",
@@ -1542,7 +1574,8 @@
     9.5376,
     "Soglio Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BGB_592": {
   "id": "bus_BGB_592",
@@ -1580,7 +1613,8 @@
     9.8274,
     "Bergün/Bravuogn, Tuors Chants"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BGB_591": {
   "id": "bus_BGB_591",
@@ -1618,7 +1652,8 @@
     9.7313,
     "Stugl/Stuls, Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Tiroler_Linien_Bus_GmbH_210": {
   "id": "bus_Tiroler_Linien_Bus_GmbH_210",
@@ -1666,7 +1701,8 @@
     10.5011,
     "Mühle"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_81": {
   "id": "bus_PostAuto_AG_81",
@@ -1719,50 +1755,8 @@
     9.2321,
     "Falera, center"
    ]
-  ]
- },
- "bus_PostAuto_AG_443": {
-  "id": "bus_PostAuto_AG_443",
-  "label": "443",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": "Arcobaleno",
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   46.02,
-   8.9441
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 443: Lugano => Comano",
-   "Bus 443: Comano => Lugano"
-  ],
-  "relationen": [
-   2106462,
-   20743934
-  ],
-  "enden": [
-   [
-    46.0076,
-    8.9536,
-    "Autosilo Balestra"
-   ],
-   [
-    46.0369,
-    8.955,
-    "Comano, Chiesa"
-   ],
-   [
-    46.0076,
-    8.9535,
-    "Autosilo Balestra"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_701": {
   "id": "bus_PostAuto_AG_701",
@@ -1805,7 +1799,8 @@
     10.0782,
     "Le Prese Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_851": {
   "id": "bus_PostAuto_AG_851",
@@ -1848,7 +1843,8 @@
     10.1526,
     "Guarda Cumün"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_STPS_561_A807": {
   "id": "bus_STPS_561_A807",
@@ -1886,7 +1882,8 @@
     9.4052,
     "Chiavenna Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_811": {
   "id": "bus_PostAuto_AG_811",
@@ -1929,7 +1926,8 @@
     10.0901,
     "Zernez Staziun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ASL_815": {
   "id": "bus_ASL_815",
@@ -1977,7 +1975,8 @@
     10.0901,
     "Zernez Staziun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_832~46.61_10.38": {
   "id": "bus_PostAuto_AG_832~46.61_10.38",
@@ -2020,7 +2019,8 @@
     10.3727,
     "Fuldera Cumün"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_831~46.60_10.39": {
   "id": "bus_PostAuto_AG_831~46.60_10.39",
@@ -2068,7 +2068,8 @@
     10.3727,
     "Fuldera Cumün"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Tiroler_Linien_Bus_GmbH_273": {
   "id": "bus_Tiroler_Linien_Bus_GmbH_273",
@@ -2106,7 +2107,8 @@
     10.5783,
     "Landeck-Zams Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_921": {
   "id": "bus_PostAuto_AG_921",
@@ -2186,7 +2188,8 @@
     10.4638,
     "Martina"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_821": {
   "id": "bus_PostAuto_AG_821",
@@ -2229,7 +2232,8 @@
     10.4486,
     "Clostra Son Jon"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_431": {
   "id": "bus_PostAuto_AG_431",
@@ -2281,7 +2285,8 @@
     9.1806,
     "Vals, Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ASF_Autolinee_N12": {
   "id": "bus_ASF_Autolinee_N12",
@@ -2319,7 +2324,8 @@
     9.0643,
     "Como - Friuli (Tavernola)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_82~46.82_9.27": {
   "id": "bus_PostAuto_AG_82~46.82_9.27",
@@ -2357,7 +2363,8 @@
     9.2321,
     "Falera, center"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Ming_Bus_AG_621": {
   "id": "bus_Ming_Bus_AG_621",
@@ -2390,7 +2397,8 @@
     9.7727,
     "Furtschellasbahn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_183": {
   "id": "bus_PostAuto_AG_183",
@@ -2428,7 +2436,8 @@
     9.558,
     "Lenzerheide/Lai, Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_422~46.78_9.20": {
   "id": "bus_PostAuto_AG_422~46.78_9.20",
@@ -2466,7 +2475,8 @@
     9.2026,
     "Ladir, vitg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_421": {
   "id": "bus_PostAuto_AG_421",
@@ -2504,7 +2514,8 @@
     9.1632,
     "Siat, vitg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_913": {
   "id": "bus_PostAuto_AG_913",
@@ -2552,7 +2563,8 @@
     10.2874,
     "Scuol-Tarasp, staziun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBD_301": {
   "id": "bus_VBD_301",
@@ -2613,7 +2625,8 @@
     9.8535,
     "Davos Wolfgang"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_FART_1": {
   "id": "bus_FART_1",
@@ -2661,7 +2674,8 @@
     8.8657,
     "Centro Professionale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_552~46.51_9.48": {
   "id": "bus_PostAuto_AG_552~46.51_9.48",
@@ -2699,7 +2713,8 @@
     9.58,
     "Juf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_401": {
   "id": "bus_PostAuto_AG_401",
@@ -2767,7 +2782,8 @@
     9.3421,
     "Tenna, Solarskilift"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_901": {
   "id": "bus_PostAuto_AG_901",
@@ -2803,7 +2819,8 @@
     10.2874,
     "Scuol-Tarasp, staziun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_FART_7": {
   "id": "bus_FART_7",
@@ -2841,7 +2858,8 @@
     8.8005,
     "Piazza Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_FART_4": {
   "id": "bus_FART_4",
@@ -2891,7 +2909,8 @@
     8.8011,
     "Delta Maggia"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_FART_315": {
   "id": "bus_FART_315",
@@ -2934,7 +2953,8 @@
     8.6068,
     "Cavergno Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_FART_311": {
   "id": "bus_FART_311",
@@ -2972,7 +2992,8 @@
     9.0279,
     "Bellinzona Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_FART_312": {
   "id": "bus_FART_312",
@@ -3010,7 +3031,8 @@
     8.848,
     "Mergoscia Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_FART_314": {
   "id": "bus_FART_314",
@@ -3058,7 +3080,8 @@
     8.801,
     "Locarno Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_FART_316": {
   "id": "bus_FART_316",
@@ -3107,7 +3130,8 @@
     8.801,
     "Locarno Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_321~46.24_8.83": {
   "id": "bus_PostAuto_AG_321~46.24_8.83",
@@ -3164,7 +3188,8 @@
     8.801,
     "Locarno Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_324": {
   "id": "bus_PostAuto_AG_324",
@@ -3202,7 +3227,8 @@
     8.5682,
     "Spruga"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_325": {
   "id": "bus_PostAuto_AG_325",
@@ -3240,7 +3266,8 @@
     8.5674,
     "Funivia Salei"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_516": {
   "id": "bus_PostAuto_AG_516",
@@ -3283,7 +3310,8 @@
     9.0431,
     "Muggio Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_521~45.88_9.03": {
   "id": "bus_PostAuto_AG_521~45.88_9.03",
@@ -3331,7 +3359,8 @@
     9.009,
     "Castel San Pietro Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AMSA_504": {
   "id": "bus_AMSA_504",
@@ -3374,7 +3403,8 @@
     8.9855,
     "Cantine di Sotto"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_522~45.87_8.99": {
   "id": "bus_PostAuto_AG_522~45.87_8.99",
@@ -3417,7 +3447,8 @@
     8.9922,
     "Somazzo Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_531~45.88_8.98": {
   "id": "bus_PostAuto_AG_531~45.88_8.98",
@@ -3460,7 +3491,8 @@
     8.9795,
     "Capolago Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_608": {
   "id": "bus_BuS_608",
@@ -3522,7 +3554,8 @@
     10.0099,
     "Parc Naziunal"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_331~46.77_9.95": {
   "id": "bus_PostAuto_AG_331~46.77_9.95",
@@ -3555,7 +3588,8 @@
     9.8207,
     "Davos Platz, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_1~46.20_9.03": {
   "id": "bus_PostAuto_AG_1~46.20_9.03",
@@ -3598,7 +3632,8 @@
     9.0061,
     "Camorino Villaggio"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_3~46.18_9.01": {
   "id": "bus_PostAuto_AG_3~46.18_9.01",
@@ -3636,7 +3671,8 @@
     8.9622,
     "Centri Commerciali"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_2~46.19_9.01": {
   "id": "bus_PostAuto_AG_2~46.19_9.01",
@@ -3679,7 +3715,8 @@
     9.0034,
     "Giubiasco Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_4~46.19_9.03": {
   "id": "bus_PostAuto_AG_4~46.19_9.03",
@@ -3722,7 +3759,8 @@
     9.0288,
     "Castello Sasso Corbaro"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_5": {
   "id": "bus_PostAuto_AG_5",
@@ -3765,7 +3803,8 @@
     9.0282,
     "Madonna della Neve"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_212": {
   "id": "bus_PostAuto_AG_212",
@@ -3813,7 +3852,8 @@
     9.0034,
     "Giubiasco Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_222~46.27_9.00": {
   "id": "bus_PostAuto_AG_222~46.27_9.00",
@@ -3856,7 +3896,8 @@
     9.0146,
     "Espocentro"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_214": {
   "id": "bus_PostAuto_AG_214",
@@ -3903,7 +3944,8 @@
     9.0417,
     "Castione Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_222": {
   "id": "bus_PostAuto_AG_222",
@@ -3964,7 +4006,8 @@
     9.8478,
     "St. Antönien, Garstett Parkplatz P6"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_541~45.93_8.98": {
   "id": "bus_PostAuto_AG_541~45.93_8.98",
@@ -4007,7 +4050,8 @@
     8.9795,
     "Capolago Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_601": {
   "id": "bus_BuS_601",
@@ -4064,7 +4108,8 @@
     9.7651,
     "Sils/Segl Maria, Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AMSA_505": {
   "id": "bus_AMSA_505",
@@ -4102,7 +4147,8 @@
     9.0165,
     "Morbio Inferiore Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_515~45.87_9.03": {
   "id": "bus_PostAuto_AG_515~45.87_9.03",
@@ -4150,7 +4196,8 @@
     9.0139,
     "Serfontana"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AMSA_508": {
   "id": "bus_AMSA_508",
@@ -4188,7 +4235,8 @@
     9.014,
     "Serfontana"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AMSA_507": {
   "id": "bus_AMSA_507",
@@ -4231,7 +4279,8 @@
     9.0178,
     "Crocione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_514": {
   "id": "bus_PostAuto_AG_514",
@@ -4274,7 +4323,8 @@
     9.0043,
     "Balerna Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AMSA_502": {
   "id": "bus_AMSA_502",
@@ -4317,7 +4367,8 @@
     8.9855,
     "Cantine di Sotto"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AMSA_511": {
   "id": "bus_AMSA_511",
@@ -4365,7 +4416,8 @@
     9.0343,
     "Piazza"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AMSA_503": {
   "id": "bus_AMSA_503",
@@ -4408,7 +4460,8 @@
     8.9855,
     "Cantine di Sotto"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_513~45.85_9.02": {
   "id": "bus_PostAuto_AG_513~45.85_9.02",
@@ -4446,7 +4499,8 @@
     9.0325,
     "Chiasso Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_523~45.86_8.95": {
   "id": "bus_PostAuto_AG_523~45.86_8.95",
@@ -4489,7 +4543,8 @@
     8.9168,
     "Gaggiolo Confine"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_524": {
   "id": "bus_PostAuto_AG_524",
@@ -4541,7 +4596,8 @@
     8.9853,
     "Mendrisio Autosilo"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_525~45.87_8.96": {
   "id": "bus_PostAuto_AG_525~45.87_8.96",
@@ -4596,7 +4652,8 @@
     8.9515,
     "Meride Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_517": {
   "id": "bus_PostAuto_AG_517",
@@ -4634,7 +4691,8 @@
     8.9797,
     "Mendrisio Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_OBSM_609": {
   "id": "bus_OBSM_609",
@@ -4677,7 +4735,8 @@
     9.8447,
     "St. Moritz Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_125": {
   "id": "bus_PostAuto_AG_125",
@@ -4715,7 +4774,8 @@
     9.2307,
     "Laax GR, Nagens"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_27": {
   "id": "bus_PostAuto_AG_27",
@@ -4767,7 +4827,8 @@
     9.5283,
     "St. Luzisteig"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_182": {
   "id": "bus_PostAuto_AG_182",
@@ -4823,7 +4884,8 @@
     9.5722,
     "Tiefencastel, staziun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ohne_Betreiber_Rot": {
   "id": "bus_ohne_Betreiber_Rot",
@@ -4852,7 +4914,8 @@
     9.5578,
     "Lenzerheide/Lai, Tankstelle"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_6": {
   "id": "bus_BuS_6",
@@ -4895,7 +4958,8 @@
     9.5293,
     "Bahnhofplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_451": {
   "id": "bus_PostAuto_AG_451",
@@ -4966,7 +5030,8 @@
     9.4827,
     "Valens Klinik"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_604": {
   "id": "bus_PostAuto_AG_604",
@@ -5023,7 +5088,8 @@
     9.6953,
     "Maloja Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_119": {
   "id": "bus_PostAuto_AG_119",
@@ -5094,7 +5160,8 @@
     8.7967,
     "Predelp"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_902": {
   "id": "bus_PostAuto_AG_902",
@@ -5130,7 +5197,8 @@
     10.2874,
     "Scuol-Tarasp, staziun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_451~46.76_9.14": {
   "id": "bus_PostAuto_AG_451~46.76_9.14",
@@ -5163,54 +5231,8 @@
     9.0655,
     "Obersaxen, Friggahüs"
    ]
-  ]
- },
- "bus_PostAuto_AG_572": {
-  "id": "bus_PostAuto_AG_572",
-  "label": "572",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": null,
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   46.6671,
-   9.6239
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 572: Alvaneu Dorf => Tiefencastel",
-   "Bus 572: Tiefencastel => Alvaneu Dorf",
-   "Bus 572: Filisur => Tiefencastel",
-   "Bus 572: Tiefencastel => Filisur"
-  ],
-  "relationen": [
-   8370993,
-   8370994,
-   8370995,
-   12270154
-  ],
-  "enden": [
-   [
-    46.6788,
-    9.648,
-    "Alvaneu Dorf, Dorfplatz"
-   ],
-   [
-    46.6641,
-    9.5722,
-    "Tiefencastel, staziun"
-   ],
-   [
-    46.6751,
-    9.6821,
-    "Filisur, Bahnhof"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_ohne_Betreiber_TTL": {
   "id": "bus_ohne_Betreiber_TTL",
@@ -5246,7 +5268,8 @@
     8.9521,
     "Lugano Centrale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_Wanderland_Schweiz_52": {
   "id": "ferry_Wanderland_Schweiz_52",
@@ -5271,7 +5294,8 @@
   "relationen": [
    8728594
   ],
-  "enden": []
+  "enden": [],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_541": {
   "id": "bus_PostAuto_AG_541",
@@ -5330,7 +5354,8 @@
     9.4403,
     "Thusis, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_120~46.44_8.82": {
   "id": "bus_PostAuto_AG_120~46.44_8.82",
@@ -5378,7 +5403,8 @@
     8.9853,
     "Maestos"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_117": {
   "id": "bus_PostAuto_AG_117",
@@ -5439,7 +5465,8 @@
     8.8015,
     "Faido Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_116": {
   "id": "bus_PostAuto_AG_116",
@@ -5491,7 +5518,8 @@
     8.6898,
     "Ambrì-Piotta Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_118~46.49_8.79": {
   "id": "bus_PostAuto_AG_118~46.49_8.79",
@@ -5539,7 +5567,8 @@
     8.8016,
     "Faido Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_124": {
   "id": "bus_PostAuto_AG_124",
@@ -5596,7 +5625,8 @@
     8.7912,
     "Faido Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_123": {
   "id": "bus_PostAuto_AG_123",
@@ -5639,7 +5669,8 @@
     8.8451,
     "Grumo"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ABL_131": {
   "id": "bus_ABL_131",
@@ -5701,7 +5732,8 @@
     8.9358,
     "Olivone Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ABL_132": {
   "id": "bus_ABL_132",
@@ -5744,7 +5776,8 @@
     8.9713,
     "Motto-Ludiano"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ABL_133": {
   "id": "bus_ABL_133",
@@ -5793,7 +5826,8 @@
     8.9383,
     "Acquarossa-Comprovasco"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ABL_134": {
   "id": "bus_ABL_134",
@@ -5841,7 +5875,8 @@
     8.9383,
     "Acquarossa-Comprovasco"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ABL_135": {
   "id": "bus_ABL_135",
@@ -5917,7 +5952,8 @@
     8.9346,
     "Pian Geirett"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ABL_140": {
   "id": "bus_ABL_140",
@@ -5955,7 +5991,8 @@
     8.855,
     "Disentis/Mustér, staziun/posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_216": {
   "id": "bus_PostAuto_AG_216",
@@ -6003,7 +6040,8 @@
     9.1479,
     "Grono Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_217~46.26_9.15": {
   "id": "bus_PostAuto_AG_217~46.26_9.15",
@@ -6051,7 +6089,8 @@
     9.1479,
     "Grono Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_215~46.30_9.12": {
   "id": "bus_PostAuto_AG_215~46.30_9.12",
@@ -6099,7 +6138,8 @@
     9.1469,
     "Grono Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_140": {
   "id": "bus_PostAuto_AG_140",
@@ -6137,7 +6177,8 @@
     8.9739,
     "Biasca Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_9": {
   "id": "bus_BuS_9",
@@ -6175,7 +6216,8 @@
     9.5293,
     "Bahnhofplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_11": {
   "id": "bus_BuS_11",
@@ -6218,7 +6260,8 @@
     9.5293,
     "Bahnhofplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_16": {
   "id": "bus_TPL_16",
@@ -6273,7 +6316,8 @@
     8.9469,
     "Stazione/Via Basilea"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_6": {
   "id": "bus_TPL_6",
@@ -6325,7 +6369,8 @@
     8.9751,
     "Piano Stampa Capolinea"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_OGS_620": {
   "id": "bus_OGS_620",
@@ -6368,7 +6413,8 @@
     9.8142,
     "Corvatschbahn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_454": {
   "id": "bus_PostAuto_AG_454",
@@ -6418,7 +6464,8 @@
     9.5101,
     "St. Margrethenberg Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_21~46.97_9.55": {
   "id": "bus_PostAuto_AG_21~46.97_9.55",
@@ -6461,7 +6508,8 @@
     9.5421,
     "Tretsch"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_22~47.00_9.53": {
   "id": "bus_PostAuto_AG_22~47.00_9.53",
@@ -6499,7 +6547,8 @@
     9.5549,
     "Landquart Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_23": {
   "id": "bus_PostAuto_AG_23",
@@ -6541,7 +6590,8 @@
     9.559,
     "Untervaz Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_sterreichische_Postbus_AG_212": {
   "id": "bus_sterreichische_Postbus_AG_212",
@@ -6584,7 +6634,8 @@
     10.4306,
     "Spiss Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_456": {
   "id": "bus_PostAuto_AG_456",
@@ -6631,7 +6682,8 @@
     9.4736,
     "Pizolbahn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_605": {
   "id": "bus_BuS_605",
@@ -6674,7 +6726,8 @@
     9.845,
     "St. Moritz Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_812": {
   "id": "bus_PostAuto_AG_812",
@@ -6722,7 +6775,8 @@
     10.0215,
     "Cinuos-chel-Brail Staziun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_13": {
   "id": "bus_PostAuto_AG_13",
@@ -6765,7 +6819,8 @@
     9.5685,
     "Castaletweg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_25~46.90_9.57": {
   "id": "bus_PostAuto_AG_25~46.90_9.57",
@@ -6808,7 +6863,8 @@
     9.5589,
     "Churweg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_24": {
   "id": "bus_PostAuto_AG_24",
@@ -6851,7 +6907,8 @@
     9.5738,
     "Igis Dorfplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_41~46.84_9.54": {
   "id": "bus_PostAuto_AG_41~46.84_9.54",
@@ -6920,7 +6977,8 @@
     9.6732,
     "Peist, Schulhaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_42": {
   "id": "bus_PostAuto_AG_42",
@@ -6963,7 +7021,8 @@
     9.6067,
     "Tschiertschen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVB_62": {
   "id": "bus_AVB_62",
@@ -7001,7 +7060,8 @@
     9.675,
     "Arosa, Prätschli"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_AVB_61": {
   "id": "bus_AVB_61",
@@ -7039,7 +7099,8 @@
     9.6586,
     "Arosa, Hörnli"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_101": {
   "id": "bus_PostAuto_AG_101",
@@ -7121,7 +7182,8 @@
     9.2652,
     "Laax GR, Bergbahnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_1~46.83_9.45": {
   "id": "bus_PostAuto_AG_1~46.83_9.45",
@@ -7164,7 +7226,8 @@
     9.477,
     "Felsberg, Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_112~46.84_9.29": {
   "id": "bus_PostAuto_AG_112~46.84_9.29",
@@ -7207,7 +7270,8 @@
     9.2823,
     "Flims Dorf, Bergbahnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_113~46.84_9.29": {
   "id": "bus_PostAuto_AG_113~46.84_9.29",
@@ -7250,7 +7314,8 @@
     9.2823,
     "Flims Dorf, Bergbahnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_114~46.83_9.29": {
   "id": "bus_PostAuto_AG_114~46.83_9.29",
@@ -7302,7 +7367,8 @@
     9.2823,
     "Flims Dorf, Bergbahnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_115~46.83_9.29": {
   "id": "bus_PostAuto_AG_115~46.83_9.29",
@@ -7345,7 +7411,8 @@
     9.2823,
     "Flims Dorf, Bergbahnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_116~46.83_9.28": {
   "id": "bus_PostAuto_AG_116~46.83_9.28",
@@ -7388,7 +7455,8 @@
     9.2821,
     "Flims Dorf, Bergbahnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_117~46.84_9.28": {
   "id": "bus_PostAuto_AG_117~46.84_9.28",
@@ -7431,7 +7499,8 @@
     9.2823,
     "Flims Dorf, Bergbahnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_121~46.81_9.27": {
   "id": "bus_PostAuto_AG_121~46.81_9.27",
@@ -7469,45 +7538,8 @@
     9.2652,
     "Laax GR, Bergbahnen"
    ]
-  ]
- },
- "bus_PostAuto_AG_122": {
-  "id": "bus_PostAuto_AG_122",
-  "label": "122",
-  "color": "bf897b",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": "CH-GR",
-  "osm_farbe": "bf897b",
-  "mitte": [
-   46.8145,
-   9.2655
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 122: Cons => Laax, Bergbahnen",
-   "Bus 122: Laax, Bergbahnen => Cons"
-  ],
-  "relationen": [
-   12210870,
-   12210871
-  ],
-  "enden": [
-   [
-    46.8127,
-    9.2596,
-    "Laax GR, Cons"
-   ],
-   [
-    46.8202,
-    9.2652,
-    "Laax GR, Bergbahnen"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_124~46.82_9.26": {
   "id": "bus_PostAuto_AG_124~46.82_9.26",
@@ -7538,7 +7570,8 @@
     9.2652,
     "Laax GR, Bergbahnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_131~46.80_9.23": {
   "id": "bus_PostAuto_AG_131~46.80_9.23",
@@ -7586,7 +7619,8 @@
     9.2244,
     "Falera, Manduns"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_171": {
   "id": "bus_PostAuto_AG_171",
@@ -7628,7 +7662,8 @@
     9.0279,
     "Bellinzona Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_184~46.71_9.54": {
   "id": "bus_PostAuto_AG_184~46.71_9.54",
@@ -7666,7 +7701,8 @@
     9.558,
     "Lenzerheide/Lai, Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Gemeinde_Surses_188": {
   "id": "bus_Gemeinde_Surses_188",
@@ -7704,7 +7740,8 @@
     9.6554,
     "Sur GR Alp Flix, Tigias Hotel"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ohne_Betreiber_Blau": {
   "id": "bus_ohne_Betreiber_Blau",
@@ -7733,7 +7770,8 @@
     9.5578,
     "Lenzerheide/Lai, Tankstelle"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_201": {
   "id": "bus_PostAuto_AG_201",
@@ -7780,7 +7818,8 @@
     9.555,
     "Landquart Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_202": {
   "id": "bus_PostAuto_AG_202",
@@ -7818,7 +7857,8 @@
     9.646,
     "Grüsch Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_203": {
   "id": "bus_PostAuto_AG_203",
@@ -7856,7 +7896,8 @@
     9.646,
     "Grüsch Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_211~46.98_9.67": {
   "id": "bus_PostAuto_AG_211~46.98_9.67",
@@ -7894,7 +7935,8 @@
     9.6883,
     "Schiers, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_212~46.97_9.71": {
   "id": "bus_PostAuto_AG_212~46.97_9.71",
@@ -7932,7 +7974,8 @@
     9.6883,
     "Schiers, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_213~46.98_9.71": {
   "id": "bus_PostAuto_AG_213~46.98_9.71",
@@ -7979,7 +8022,8 @@
     9.7088,
     "Schiers, Unterpusserein"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_214~46.93_9.76": {
   "id": "bus_PostAuto_AG_214~46.93_9.76",
@@ -8026,7 +8070,8 @@
     9.6883,
     "Schiers, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_220": {
   "id": "bus_PostAuto_AG_220",
@@ -8066,7 +8111,8 @@
     9.6881,
     "Schiers, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_221": {
   "id": "bus_PostAuto_AG_221",
@@ -8115,7 +8161,8 @@
     9.7532,
     "Strahlegg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_223": {
   "id": "bus_PostAuto_AG_223",
@@ -8166,7 +8213,8 @@
     9.7986,
     "Conters im Prättigau, Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Heuberge_AG_225": {
   "id": "bus_Heuberge_AG_225",
@@ -8204,7 +8252,8 @@
     9.7256,
     "Fideris, Heuberg Arflina"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_226~46.98_9.81": {
   "id": "bus_PostAuto_AG_226~46.98_9.81",
@@ -8237,7 +8286,8 @@
     9.8192,
     "St. Antönien, Bärgli"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_227~46.99_9.85": {
   "id": "bus_PostAuto_AG_227~46.99_9.85",
@@ -8275,7 +8325,8 @@
     9.8478,
     "St. Antönien, Garstett Parkplatz P6"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_228~46.97_9.84": {
   "id": "bus_PostAuto_AG_228~46.97_9.84",
@@ -8313,7 +8364,8 @@
     9.8277,
     "St. Antönien, Rüti"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_231~46.90_9.83": {
   "id": "bus_PostAuto_AG_231~46.90_9.83",
@@ -8351,7 +8403,8 @@
     9.8812,
     "Klosters Platz, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_232~46.86_9.90": {
   "id": "bus_PostAuto_AG_232~46.86_9.90",
@@ -8391,7 +8444,8 @@
     9.8812,
     "Klosters Platz, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_234~46.86_9.88": {
   "id": "bus_PostAuto_AG_234~46.86_9.88",
@@ -8429,7 +8483,8 @@
     9.8812,
     "Klosters Platz, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_235~46.88_9.88": {
   "id": "bus_PostAuto_AG_235~46.88_9.88",
@@ -8467,7 +8522,8 @@
     9.8812,
     "Klosters Platz, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_237": {
   "id": "bus_PostAuto_AG_237",
@@ -8505,7 +8561,8 @@
     9.8812,
     "Klosters Platz, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBD_303": {
   "id": "bus_VBD_303",
@@ -8543,7 +8600,8 @@
     9.8532,
     "Stilli"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBD_304": {
   "id": "bus_VBD_304",
@@ -8586,7 +8644,8 @@
     9.8415,
     "Bahnhof Davos Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBD_308": {
   "id": "bus_VBD_308",
@@ -8638,7 +8697,8 @@
     9.8205,
     "Davos Platz, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBD_310": {
   "id": "bus_VBD_310",
@@ -8676,7 +8736,8 @@
     9.78,
     "Davos Glaris, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBD_312": {
   "id": "bus_VBD_312",
@@ -8714,7 +8775,8 @@
     9.8415,
     "Bahnhof Davos Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBD_313": {
   "id": "bus_VBD_313",
@@ -8761,7 +8823,8 @@
     9.8818,
     "Davos Dischma, Teufi"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_403": {
   "id": "bus_PostAuto_AG_403",
@@ -8794,7 +8857,8 @@
     9.337,
     "Versam Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_404": {
   "id": "bus_PostAuto_AG_404",
@@ -8832,7 +8896,8 @@
     9.2582,
     "Laax GR, posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_405": {
   "id": "bus_PostAuto_AG_405",
@@ -8865,60 +8930,8 @@
     9.2338,
     "Riein, vitg"
    ]
-  ]
- },
- "bus_PostAuto_AG_411": {
-  "id": "bus_PostAuto_AG_411",
-  "label": "411",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": null,
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   46.7905,
-   9.2549
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 411: Falera => Ilanz",
-   "Bus 411: Schluein Isla => Ilanz",
-   "Bus 411: Ilanz => Schluein Isla",
-   "Bus 411: Ilanz => Falera"
-  ],
-  "relationen": [
-   12239493,
-   12239494,
-   12239495,
-   12239496,
-   12239497
-  ],
-  "enden": [
-   [
-    46.8005,
-    9.2321,
-    "Falera, center"
-   ],
-   [
-    46.7783,
-    9.2227,
-    "Schluein, Isla"
-   ],
-   [
-    46.7752,
-    9.2071,
-    "Ilanz, Bahnhof/Post"
-   ],
-   [
-    46.7751,
-    9.21,
-    "Ilanz, Bahnhof/Post"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_423~46.78_9.16": {
   "id": "bus_PostAuto_AG_423~46.78_9.16",
@@ -8956,7 +8969,8 @@
     9.2071,
     "Ilanz, Bahnhof/Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_424~46.78_9.15": {
   "id": "bus_PostAuto_AG_424~46.78_9.15",
@@ -8994,7 +9008,8 @@
     9.2071,
     "Ilanz, Bahnhof/Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_432": {
   "id": "bus_PostAuto_AG_432",
@@ -9041,7 +9056,8 @@
     9.2117,
     "Duvin, vitg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_434~46.72_9.19": {
   "id": "bus_PostAuto_AG_434~46.72_9.19",
@@ -9088,7 +9104,8 @@
     9.1971,
     "Camuns, vitg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_441~46.71_9.16": {
   "id": "bus_PostAuto_AG_441~46.71_9.16",
@@ -9140,7 +9157,8 @@
     9.21,
     "Ilanz, Bahnhof/Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_442~46.77_9.20": {
   "id": "bus_PostAuto_AG_442~46.77_9.20",
@@ -9178,45 +9196,8 @@
     9.21,
     "Ilanz, Bahnhof/Post"
    ]
-  ]
- },
- "bus_PostAuto_AG_443~46.72_9.18": {
-  "id": "bus_PostAuto_AG_443~46.72_9.18",
-  "label": "443",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": "CH-GR",
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   46.7241,
-   9.1831
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 443: Morissen => Vella",
-   "Bus 443: Vella => Morissen"
-  ],
-  "relationen": [
-   12244652,
-   12244653
-  ],
-  "enden": [
-   [
-    46.7301,
-    9.1806,
-    "Morissen, center communal"
-   ],
-   [
-    46.7175,
-    9.1734,
-    "Vella, posta"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_444~46.71_9.17": {
   "id": "bus_PostAuto_AG_444~46.71_9.17",
@@ -9254,7 +9235,8 @@
     9.1734,
     "Vella, posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_452": {
   "id": "bus_PostAuto_AG_452",
@@ -9301,39 +9283,8 @@
     9.1003,
     "Obersaxen, Meierhof Post"
    ]
-  ]
- },
- "bus_PostAuto_AG_462": {
-  "id": "bus_PostAuto_AG_462",
-  "label": "462",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": null,
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   46.7718,
-   9.0537
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 462: Bus local Breil/Brigels"
-  ],
-  "relationen": [
-   12247583,
-   12248554
-  ],
-  "enden": [
-   [
-    46.7701,
-    9.067,
-    "Breil/Brigels, Plaun Rueun"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_471": {
   "id": "bus_PostAuto_AG_471",
@@ -9371,7 +9322,8 @@
     8.99,
     "Trun, staziun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_472~46.74_9.01": {
   "id": "bus_PostAuto_AG_472~46.74_9.01",
@@ -9418,7 +9370,8 @@
     8.9731,
     "Trun, Campliun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SUTU_475": {
   "id": "bus_SUTU_475",
@@ -9451,7 +9404,8 @@
     8.9569,
     "Rabius-Surrein, staziun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_482": {
   "id": "bus_PostAuto_AG_482",
@@ -9491,7 +9445,8 @@
     8.855,
     "Disentis/Mustér, staziun/posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_491": {
   "id": "bus_PostAuto_AG_491",
@@ -9548,7 +9503,8 @@
     8.855,
     "Disentis/Mustér, staziun/posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_501": {
   "id": "bus_PostAuto_AG_501",
@@ -9595,7 +9551,8 @@
     9.4309,
     "Feldis/Veulden, Schulhaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_511~46.72_9.44": {
   "id": "bus_PostAuto_AG_511~46.72_9.44",
@@ -9652,7 +9609,8 @@
     9.4403,
     "Thusis, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_512": {
   "id": "bus_PostAuto_AG_512",
@@ -9709,7 +9667,8 @@
     9.4404,
     "Thusis Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_521~46.68_9.49": {
   "id": "bus_PostAuto_AG_521~46.68_9.49",
@@ -9752,7 +9711,8 @@
     9.4401,
     "Thusis, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_522~46.69_9.44": {
   "id": "bus_PostAuto_AG_522~46.69_9.44",
@@ -9795,7 +9755,8 @@
     9.4401,
     "Thusis, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_531": {
   "id": "bus_PostAuto_AG_531",
@@ -9866,7 +9827,8 @@
     9.4009,
     "Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_532~46.72_9.42": {
   "id": "bus_PostAuto_AG_532~46.72_9.42",
@@ -9904,7 +9866,8 @@
     9.4404,
     "Thusis Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_551": {
   "id": "bus_PostAuto_AG_551",
@@ -9951,7 +9914,8 @@
     9.4079,
     "Wergenstein, Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VNB_553": {
   "id": "bus_VNB_553",
@@ -9989,45 +9953,8 @@
     9.4079,
     "Wergenstein, Dorf"
    ]
-  ]
- },
- "bus_PostAuto_AG_571": {
-  "id": "bus_PostAuto_AG_571",
-  "label": "571",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": null,
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   46.672,
-   9.5627
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 571: Alvaschein => Tiefencastel",
-   "Bus 571: Tiefencastel => Alvaschein"
-  ],
-  "relationen": [
-   12270041,
-   12270042
-  ],
-  "enden": [
-   [
-    46.6747,
-    9.5509,
-    "Alvaschein, vischnanca"
-   ],
-   [
-    46.6641,
-    9.5722,
-    "Tiefencastel, staziun"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_573": {
   "id": "bus_PostAuto_AG_573",
@@ -10065,7 +9992,8 @@
     9.5722,
     "Tiefencastel, staziun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_581": {
   "id": "bus_PostAuto_AG_581",
@@ -10117,7 +10045,8 @@
     9.5943,
     "Savognin, scola/Skischule"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_582": {
   "id": "bus_PostAuto_AG_582",
@@ -10149,7 +10078,8 @@
     9.6009,
     "Savognin, Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_LPF_593": {
   "id": "bus_LPF_593",
@@ -10192,7 +10122,8 @@
     9.9345,
     "Chamues-ch Plaz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_602": {
   "id": "bus_BuS_602",
@@ -10259,7 +10190,8 @@
     9.798,
     "Rundella Curtins"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_607": {
   "id": "bus_BuS_607",
@@ -10302,7 +10234,8 @@
     9.8962,
     "Pontresina Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_702": {
   "id": "bus_PostAuto_AG_702",
@@ -10350,7 +10283,8 @@
     10.1422,
     "Campocologno Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_703": {
   "id": "bus_PostAuto_AG_703",
@@ -10398,7 +10332,8 @@
     10.1187,
     "Alp Camp"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ASL_705": {
   "id": "bus_ASL_705",
@@ -10446,7 +10381,8 @@
     9.8446,
     "St. Moritz Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ASL_707": {
   "id": "bus_ASL_707",
@@ -10494,7 +10430,8 @@
     10.1671,
     "Tirano Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_711": {
   "id": "bus_PostAuto_AG_711",
@@ -10542,7 +10479,8 @@
     10.1406,
     "Viano Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_712": {
   "id": "bus_PostAuto_AG_712",
@@ -10590,7 +10528,8 @@
     10.1147,
     "Selvaplana"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_713": {
   "id": "bus_PostAuto_AG_713",
@@ -10628,7 +10567,8 @@
     10.1249,
     "Brusio Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_RhB_BE": {
   "id": "bus_RhB_BE",
@@ -10676,7 +10616,8 @@
     8.9473,
     "Lugano Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_822": {
   "id": "bus_PostAuto_AG_822",
@@ -10714,7 +10655,8 @@
     10.4577,
     "Müstair Cunfin"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_900": {
   "id": "bus_PostAuto_AG_900",
@@ -10750,7 +10692,8 @@
     10.2874,
     "Scuol-Tarasp, staziun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_922": {
   "id": "bus_PostAuto_AG_922",
@@ -10868,7 +10811,8 @@
     10.2471,
     "Ftan Cumün"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_951": {
   "id": "bus_PostAuto_AG_951",
@@ -10930,7 +10874,8 @@
     10.3597,
     "Pra Grond"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_925": {
   "id": "bus_PostAuto_AG_925",
@@ -10987,7 +10932,8 @@
     10.2952,
     "Scuol Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_931~46.84_10.37": {
   "id": "bus_PostAuto_AG_931~46.84_10.37",
@@ -11030,7 +10976,8 @@
     10.3654,
     "Jalmèr"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_941": {
   "id": "bus_PostAuto_AG_941",
@@ -11073,7 +11020,8 @@
     10.4231,
     "Tschlin Cumün"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_952": {
   "id": "bus_PostAuto_AG_952",
@@ -11134,7 +11082,8 @@
     10.3745,
     "Bergbahnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_334~46.38_8.64": {
   "id": "bus_PostAuto_AG_334~46.38_8.64",
@@ -11182,7 +11131,8 @@
     8.6076,
     "Bignasco Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TVS_270": {
   "id": "bus_TVS_270",
@@ -11225,7 +11175,8 @@
     10.5449,
     "Stilfs, Dorf - Stelvio, Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_3": {
   "id": "bus_TPL_3",
@@ -11273,7 +11224,8 @@
     8.9286,
     "Breganzona Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_428~45.99_8.85": {
   "id": "bus_PostAuto_AG_428~45.99_8.85",
@@ -11311,7 +11263,8 @@
     8.8521,
     "Purasca, Inferiore"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_429": {
   "id": "bus_PostAuto_AG_429",
@@ -11347,7 +11300,8 @@
     8.7428,
     "Luino, Piazza Libertà, Imbarcadero"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ARL_19": {
   "id": "bus_ARL_19",
@@ -11390,7 +11344,8 @@
     8.9942,
     "Villa Luganese Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_426": {
   "id": "bus_PostAuto_AG_426",
@@ -11426,7 +11381,8 @@
     8.8574,
     "Novaggio, Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_5": {
   "id": "bus_BuS_5",
@@ -11455,7 +11411,8 @@
     9.5296,
     "Bahnhofplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ABL_130": {
   "id": "bus_ABL_130",
@@ -11498,7 +11455,8 @@
     8.9668,
     "Centro Sportivo"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BPB_125": {
   "id": "bus_BPB_125",
@@ -11546,7 +11504,8 @@
     8.9184,
     "Personico Piazza"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_438": {
   "id": "bus_PostAuto_AG_438",
@@ -11589,7 +11548,8 @@
     8.9529,
     "Lugano Centro"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_18": {
   "id": "bus_TPL_18",
@@ -11625,7 +11585,8 @@
     8.933,
     "P+R Fornaci"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_1": {
   "id": "bus_TPL_1",
@@ -11668,7 +11629,8 @@
     8.933,
     "P+R Fornaci"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_332~46.29_8.52": {
   "id": "bus_PostAuto_AG_332~46.29_8.52",
@@ -11716,7 +11678,8 @@
     8.4904,
     "Cimalmotto"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_331~46.31_8.55": {
   "id": "bus_PostAuto_AG_331~46.31_8.55",
@@ -11764,7 +11727,8 @@
     8.4932,
     "Bosco/Gurin Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_8": {
   "id": "bus_TPL_8",
@@ -11802,7 +11766,8 @@
     8.9751,
     "Piano Stampa Capolinea"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_10": {
   "id": "bus_TPL_10",
@@ -11845,7 +11810,8 @@
     8.9749,
     "Albonago Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_15": {
   "id": "bus_TPL_15",
@@ -11900,7 +11866,8 @@
     8.9469,
     "Stazione/Via Basilea"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPL_17": {
   "id": "bus_TPL_17",
@@ -11943,7 +11910,8 @@
     8.933,
     "P+R Fornaci"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_213~46.16_8.99": {
   "id": "bus_PostAuto_AG_213~46.16_8.99",
@@ -11986,7 +11954,8 @@
     9.0042,
     "Giubiasco Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_231~46.15_8.94": {
   "id": "bus_PostAuto_AG_231~46.15_8.94",
@@ -12034,7 +12003,8 @@
     8.9439,
     "Robasacco Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_FART_3": {
   "id": "bus_FART_3",
@@ -12089,7 +12059,8 @@
     8.8144,
     "Brione Chiesa"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_323~46.18_8.85": {
   "id": "bus_PostAuto_AG_323~46.18_8.85",
@@ -12127,7 +12098,8 @@
     8.8396,
     "Contra Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_330": {
   "id": "bus_PostAuto_AG_330",
@@ -12165,7 +12137,8 @@
     8.856,
     "Casa Comunale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_221~46.27_9.01": {
   "id": "bus_PostAuto_AG_221~46.27_9.01",
@@ -12208,7 +12181,8 @@
     9.0279,
     "Bellinzona Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_455~46.13_8.92": {
   "id": "bus_PostAuto_AG_455~46.13_8.92",
@@ -12256,7 +12230,8 @@
     8.9247,
     "Rivera-Bironico Posta/FFS"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_453": {
   "id": "bus_PostAuto_AG_453",
@@ -12337,7 +12312,8 @@
     8.9245,
     "Vignascia"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_444": {
   "id": "bus_PostAuto_AG_444",
@@ -12389,7 +12365,8 @@
     8.9322,
     "Lamone-Cadempino Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_436": {
   "id": "bus_PostAuto_AG_436",
@@ -12427,7 +12404,8 @@
     8.9104,
     "Agra, Roncone"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_352": {
   "id": "bus_PostAuto_AG_352",
@@ -12488,7 +12466,8 @@
     8.8625,
     "Orgnana Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_350~46.14_8.86": {
   "id": "bus_PostAuto_AG_350~46.14_8.86",
@@ -12535,7 +12514,8 @@
     8.9416,
     "Cadenazzo, Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_358~46.11_8.77": {
   "id": "bus_PostAuto_AG_358~46.11_8.77",
@@ -12583,7 +12563,8 @@
     8.7702,
     "Ranzo, Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_357~46.11_8.77": {
   "id": "bus_PostAuto_AG_357~46.11_8.77",
@@ -12631,7 +12612,8 @@
     8.7727,
     "S. Abbondio Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_322~46.18_8.88": {
   "id": "bus_PostAuto_AG_322~46.18_8.88",
@@ -12679,7 +12661,8 @@
     8.9042,
     "Medoscio Paese"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_335~46.41_8.63": {
   "id": "bus_PostAuto_AG_335~46.41_8.63",
@@ -12722,7 +12705,8 @@
     8.6076,
     "Piano di Peccia"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_333": {
   "id": "bus_PostAuto_AG_333",
@@ -12770,7 +12754,8 @@
     8.6076,
     "Bignasco Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_3621": {
   "id": "ferry_SNL_3621",
@@ -12812,7 +12797,8 @@
     8.9517,
     "Lugano Centrale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_3624": {
   "id": "ferry_SNL_3624",
@@ -12882,7 +12868,8 @@
     8.9517,
     "Lugano Centrale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_3624": {
   "id": "ferry_ohne_Betreiber_3624",
@@ -12918,7 +12905,8 @@
     8.9009,
     "Porto Ceresio"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_Lt92_94": {
   "id": "ferry_SNL_Lt92_94",
@@ -12949,7 +12937,8 @@
     8.9517,
     "Lugano Centrale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_3623": {
   "id": "ferry_SNL_3623",
@@ -13011,7 +13000,8 @@
     8.9517,
     "Lugano Centrale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_3622": {
   "id": "ferry_SNL_3622",
@@ -13060,7 +13050,8 @@
     9.0039,
     "Gandria SNL"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_188": {
   "id": "ferry_SNL_188",
@@ -13091,7 +13082,8 @@
     8.9517,
     "Lugano Centrale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_Lt90": {
   "id": "ferry_SNL_Lt90",
@@ -13122,7 +13114,8 @@
     8.9517,
     "Lugano Centrale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_Lt93": {
   "id": "ferry_SNL_Lt93",
@@ -13153,7 +13146,8 @@
     8.9517,
     "Lugano Centrale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_Lt91": {
   "id": "ferry_SNL_Lt91",
@@ -13184,7 +13178,8 @@
     8.9517,
     "Lugano Centrale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_189": {
   "id": "ferry_SNL_189",
@@ -13215,7 +13210,8 @@
     8.9517,
     "Lugano Centrale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_3630": {
   "id": "ferry_SNL_3630",
@@ -13312,7 +13308,8 @@
     8.7269,
     "Porto Ronco"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SNL_351": {
   "id": "ferry_SNL_351",
@@ -13358,7 +13355,8 @@
     8.8545,
     "Magadino (lago)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_NLM_LA": {
   "id": "ferry_NLM_LA",
@@ -13430,7 +13428,8 @@
     8.5616,
     "Arona Molo 3"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_510~46.73_9.44": {
   "id": "bus_PostAuto_AG_510~46.73_9.44",
@@ -13468,7 +13467,8 @@
     9.4438,
     "Tumegl/Tomils, Curschiglias"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Gemeinde_Sedrun_BT": {
   "id": "bus_Gemeinde_Sedrun_BT",
@@ -13504,7 +13504,8 @@
     8.7697,
     "Staziun Sedrun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_420~46.73_8.97": {
   "id": "bus_PostAuto_AG_420~46.73_8.97",
@@ -13542,7 +13543,8 @@
     9.2071,
     "Ilanz, Bahnhof/Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_018": {
   "id": "bus_PostAuto_AG_018",
@@ -13580,7 +13582,8 @@
     9.4319,
     "Domat/Ems, Chemie"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_10": {
   "id": "bus_BuS_10",
@@ -13630,7 +13633,8 @@
     9.5293,
     "Bahnhofplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_542": {
   "id": "bus_PostAuto_AG_542",
@@ -13668,7 +13672,8 @@
     9.2011,
     "S. Bernardino, Du Lagh"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_FART_8": {
   "id": "bus_FART_8",
@@ -13743,7 +13748,8 @@
     8.7272,
     "Ronco sopra Ascona Posta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_FART_370": {
   "id": "bus_FART_370",
@@ -13781,7 +13787,8 @@
     8.801,
     "Locarno Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SNL_490": {
   "id": "bus_SNL_490",
@@ -13819,59 +13826,8 @@
     8.9523,
     "Lugano Centro"
    ]
-  ]
- },
- "bus_PostAuto_AG_440~46.06_8.94": {
-  "id": "bus_PostAuto_AG_440~46.06_8.94",
-  "label": "440",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": "Arcobaleno",
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   46.059,
-   8.9421
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 440: Taverne-Torricella → Carnago",
-   "Bus 440: Carnago → Taverne-Torricella",
-   "Bus 440: Lamone-Cadempino → Tesserete",
-   "Bus 440: Tesserete → Lamone-Cadempino"
-  ],
-  "relationen": [
-   20276582,
-   20276583,
-   20276584,
-   20276585
-  ],
-  "enden": [
-   [
-    46.0497,
-    8.95,
-    "Arbustello"
-   ],
-   [
-    46.0403,
-    8.9321,
-    "Lamone-Cadempino Stazione"
-   ],
-   [
-    46.0662,
-    8.966,
-    "Tesserete Stazione"
-   ],
-   [
-    46.0662,
-    8.9659,
-    "Tesserete Stazione"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_ARL_462": {
   "id": "bus_ARL_462",
@@ -13909,7 +13865,8 @@
     8.9525,
     "Lugano Centro"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_421~46.01_8.90": {
   "id": "bus_PostAuto_AG_421~46.01_8.90",
@@ -13947,7 +13904,8 @@
     8.915,
     "Bioggio Molinazzo Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_420~46.03_8.94": {
   "id": "bus_PostAuto_AG_420~46.03_8.94",
@@ -13995,7 +13953,8 @@
     8.9151,
     "Bioggio Molinazzo Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_8~46.24_9.03": {
   "id": "bus_PostAuto_AG_8~46.24_9.03",
@@ -14047,7 +14006,8 @@
     8.9946,
     "Moleno"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_449": {
   "id": "bus_PostAuto_AG_449",
@@ -14095,7 +14055,8 @@
     8.9151,
     "Bioggio Molinazzo Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_433": {
   "id": "bus_PostAuto_AG_433",
@@ -14152,7 +14113,8 @@
     8.9125,
     "Piodella, Zona Industriale"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_481": {
   "id": "bus_PostAuto_AG_481",
@@ -14195,7 +14157,8 @@
     8.8488,
     "Fuorns"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BuS_603": {
   "id": "bus_BuS_603",
@@ -14238,7 +14201,8 @@
     9.8736,
     "Porta Samedan"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_704": {
   "id": "bus_PostAuto_AG_704",
@@ -14281,7 +14245,8 @@
     10.068,
     "Cologna Fontana"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_311~46.18_8.91": {
   "id": "bus_PostAuto_AG_311~46.18_8.91",
@@ -14319,6 +14284,995 @@
     9.0279,
     "Bellinzona Stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
+ },
+ "bus_MGB_45": {
+  "id": "bus_MGB_45",
+  "label": "45",
+  "color": "c8102e",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MGB",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6809,
+   8.7938
+  ],
+  "betreiber_osm": [
+   "MGB"
+  ],
+  "namen": [
+   "Bus 45: Tschamut, Via Alpsu → Disentis/Mustér, staziun/posta",
+   "Bus 45: Disentis/Mustér, staziun/posta → Tschamut, Via Alpsu",
+   "Bus 45: Disentis/Mustér, staziun/posta → Camischolas, Zarcuns vitg",
+   "Bus 45: Andermatt, Bahnhofplatz → Disentis/Mustér, staziun/posta",
+   "Bus 45: Disentis/Mustér, staziun/posta → Andermatt, Bahnhofplatz"
+  ],
+  "relationen": [
+   -1000108,
+   -1000109,
+   -1000110,
+   -1000111,
+   -1000112
+  ],
+  "enden": [
+   [
+    46.6551,
+    8.7079,
+    "Via Alpsu"
+   ],
+   [
+    46.7051,
+    8.855,
+    "staziun/posta"
+   ],
+   [
+    46.6782,
+    8.7611,
+    "Zarcuns vitg"
+   ],
+   [
+    46.6375,
+    8.5929,
+    "Bahnhofplatz"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_122~46.82_9.26": {
+  "id": "bus_PostAuto_AG_122~46.82_9.26",
+  "label": "122",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8142,
+   9.2651
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 122: Laax GR, Cons → Laax GR, Bergbahnen",
+   "Bus 122: Laax GR, Bergbahnen → Laax GR, Cons"
+  ],
+  "relationen": [
+   -1000115,
+   -1000116
+  ],
+  "enden": [
+   [
+    46.8127,
+    9.2596,
+    "Cons"
+   ],
+   [
+    46.8199,
+    9.2652,
+    "Bergbahnen"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_191~46.73_9.55": {
+  "id": "bus_PostAuto_AG_191~46.73_9.55",
+  "label": "191",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7416,
+   9.5474
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 191: Lenzerheide/Lai, Clavadoiras → Lenzerheide/Lai, Clavadoiras"
+  ],
+  "relationen": [
+   -1000123,
+   -1000124
+  ],
+  "enden": [
+   [
+    46.722,
+    9.5588,
+    "Clavadoiras"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_218": {
+  "id": "bus_PostAuto_AG_218",
+  "label": "218",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.9395,
+   9.7206
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 218: Pany, Dorf → Schiers, Bahnhof",
+   "Bus 218: Pany, Börtji → Pany, Dorf",
+   "Bus 218: Pany, Dorf → Pany, Börtji",
+   "Bus 218: Schiers, Bahnhof → Pany, Börtji"
+  ],
+  "relationen": [
+   -1000133,
+   -1000134,
+   -1000135,
+   -1000136
+  ],
+  "enden": [
+   [
+    46.9286,
+    9.7721,
+    "Dorf"
+   ],
+   [
+    46.968,
+    9.6884,
+    "Bahnhof"
+   ],
+   [
+    46.9334,
+    9.7432,
+    "Börtji"
+   ],
+   [
+    46.9675,
+    9.6886,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_30": {
+  "id": "bus_PostAuto_AG_30",
+  "label": "30",
+  "color": "ed1b34",
+  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8957,
+   9.5535
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 30: Chur, Austrasse → Untervaz, Giesacker",
+   "Bus 30: Untervaz, Dorf → Chur, Austrasse",
+   "Bus 30: Trimmis, Churweg → Untervaz, Dorf",
+   "Bus 30: Untervaz, Dorf → Trimmis, Churweg"
+  ],
+  "relationen": [
+   -1000139,
+   -1000140,
+   -1000141,
+   -1000142
+  ],
+  "enden": [
+   [
+    46.8632,
+    9.5161,
+    "Austrasse"
+   ],
+   [
+    46.9307,
+    9.5371,
+    "Giesacker"
+   ],
+   [
+    46.9282,
+    9.5349,
+    "Dorf"
+   ],
+   [
+    46.8971,
+    9.5589,
+    "Churweg"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_308": {
+  "id": "bus_PostAuto_AG_308",
+  "label": "308",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7591,
+   9.8263
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 308: Davos Platz, Bahnhof → Sertig, Sand",
+   "Bus 308: Sertig, Sand → Davos Platz, Bahnhof",
+   "Bus 308: Davos Platz, Bahnhof → Davos Clavadel, Klinik",
+   "Bus 308: Davos Clavadel, Klinik → Davos Platz, Bahnhof"
+  ],
+  "relationen": [
+   -1000143,
+   -1000144,
+   -1000145,
+   -1000146
+  ],
+  "enden": [
+   [
+    46.7919,
+    9.8206,
+    "Bahnhof"
+   ],
+   [
+    46.7208,
+    9.8496,
+    "Sand"
+   ],
+   [
+    46.7689,
+    9.8147,
+    "Klinik"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_310~46.73_9.77": {
+  "id": "bus_PostAuto_AG_310~46.73_9.77",
+  "label": "310",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7271,
+   9.7723
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 310: Davos Monstein, Dorf → Davos Glaris, Bahnhof",
+   "Bus 310: Davos Glaris, Bahnhof → Davos Monstein, Dorf"
+  ],
+  "relationen": [
+   -1000147,
+   -1000148
+  ],
+  "enden": [
+   [
+    46.7128,
+    9.7699,
+    "Dorf"
+   ],
+   [
+    46.7452,
+    9.7799,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_411": {
+  "id": "bus_PostAuto_AG_411",
+  "label": "411",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8075,
+   9.2593
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 411: Ilanz, Bahnhof/Post → Fidaz, Pinut Milchseilbahn",
+   "Bus 411: Fidaz, Pinut Milchseilbahn → Ilanz, Bahnhof/Post",
+   "Bus 411: Laax GR, Demvitg → Flims Dorf, Wohnheim Plaids",
+   "Bus 411: Flims Dorf, Wohnheim Plaids → Laax GR, Demvitg"
+  ],
+  "relationen": [
+   -1000175,
+   -1000176,
+   -1000177,
+   -1000178,
+   -1000179,
+   -1000180,
+   -1000181
+  ],
+  "enden": [
+   [
+    46.7753,
+    9.2082,
+    "Bahnhof/Post"
+   ],
+   [
+    46.8417,
+    9.3119,
+    "Pinut Milchseilbahn"
+   ],
+   [
+    46.8026,
+    9.256,
+    "Demvitg"
+   ],
+   [
+    46.8375,
+    9.2902,
+    "Wohnheim Plaids"
+   ],
+   [
+    46.8024,
+    9.2561,
+    "Demvitg"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_440~46.05_8.94": {
+  "id": "bus_PostAuto_AG_440~46.05_8.94",
+  "label": "440",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0567,
+   8.9306
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 440: Lamone-Cadempino, Stazione → Tesserete, Stazione",
+   "Bus 440: Tesserete, Stazione → Lamone-Cadempino, Stazione",
+   "Bus 440: Taverne-Torricella, Stazione → Carnago, Arbustello",
+   "Bus 440: Carnago, Arbustello → Taverne-Torricella, Stazione"
+  ],
+  "relationen": [
+   -1000184,
+   -1000187,
+   -1000190,
+   -1000191,
+   -1000193
+  ],
+  "enden": [
+   [
+    46.0399,
+    8.9327,
+    "Stazione"
+   ],
+   [
+    46.0662,
+    8.9659,
+    "Stazione"
+   ],
+   [
+    46.0565,
+    8.9305,
+    "Stazione"
+   ],
+   [
+    46.0495,
+    8.9502,
+    "Arbustello"
+   ],
+   [
+    46.0568,
+    8.9306,
+    "Stazione"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_443": {
+  "id": "bus_PostAuto_AG_443",
+  "label": "443",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0359,
+   8.9447
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 443: Lugano, Autosilo Balestra → Tesserete, Stazione",
+   "Bus 443: Tesserete, Stazione → Lugano, Autosilo Balestra",
+   "Bus 443: Comano, Chiesa → Lugano, Autosilo Balestra",
+   "Bus 443: Lugano, Autosilo Balestra → Comano, Chiesa"
+  ],
+  "relationen": [
+   -1000194,
+   -1000195,
+   -1000196,
+   -1000197,
+   -1000200
+  ],
+  "enden": [
+   [
+    46.0076,
+    8.9535,
+    "Autosilo Balestra"
+   ],
+   [
+    46.0662,
+    8.9659,
+    "Stazione"
+   ],
+   [
+    46.0075,
+    8.9534,
+    "Autosilo Balestra"
+   ],
+   [
+    46.0369,
+    8.9548,
+    "Chiesa"
+   ],
+   [
+    46.0075,
+    8.9535,
+    "Autosilo Balestra"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_443~46.72_9.17": {
+  "id": "bus_PostAuto_AG_443~46.72_9.17",
+  "label": "443",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.717,
+   9.1717
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 443: Morissen, center communal → Degen, vitg",
+   "Bus 443: Degen, vitg → Morissen, center communal"
+  ],
+  "relationen": [
+   -1000198,
+   -1000199
+  ],
+  "enden": [
+   [
+    46.7302,
+    9.1807,
+    "center communal"
+   ],
+   [
+    46.7077,
+    9.1694,
+    "vitg"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_462": {
+  "id": "bus_PostAuto_AG_462",
+  "label": "462",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7709,
+   9.0545
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 462: Breil/Brigels, Plaun Rueun → Breil/Brigels, Plaun Rueun"
+  ],
+  "relationen": [
+   -1000209,
+   -1000210,
+   -1000211,
+   -1000212
+  ],
+  "enden": [
+   [
+    46.7706,
+    9.0678,
+    "Plaun Rueun"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_474": {
+  "id": "bus_PostAuto_AG_474",
+  "label": "474",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7235,
+   8.9193
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 474: Rabius-Surrein, staziun → Rabius-Surrein, staziun"
+  ],
+  "relationen": [
+   -1000214,
+   -1000215,
+   -1000216,
+   -1000217,
+   -1000218
+  ],
+  "enden": [
+   [
+    46.7327,
+    8.9568,
+    "staziun"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_571": {
+  "id": "bus_PostAuto_AG_571",
+  "label": "571",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6592,
+   9.5652
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 571: Alvaschein, vischnanca → Stierva, vischnanca",
+   "Bus 571: Stierva, vischnanca → Tiefencastel, staziun",
+   "Bus 571: Stierva, vischnanca → Alvaschein, vischnanca"
+  ],
+  "relationen": [
+   -1000268,
+   -1000269,
+   -1000270
+  ],
+  "enden": [
+   [
+    46.6748,
+    9.5509,
+    "vischnanca"
+   ],
+   [
+    46.6626,
+    9.542,
+    "vischnanca"
+   ],
+   [
+    46.6638,
+    9.5729,
+    "staziun"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_572": {
+  "id": "bus_PostAuto_AG_572",
+  "label": "572",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6618,
+   9.5799
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 572: Churwalden, Witi → Filisur, Bahnhof",
+   "Bus 572: Filisur, Bahnhof → Churwalden, Witi"
+  ],
+  "relationen": [
+   -1000273,
+   -1000274
+  ],
+  "enden": [
+   [
+    46.785,
+    9.5399,
+    "Witi"
+   ],
+   [
+    46.6751,
+    9.6821,
+    "Bahnhof"
+   ],
+   [
+    46.7856,
+    9.5381,
+    "Witi"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_577": {
+  "id": "bus_PostAuto_AG_577",
+  "label": "577",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6242,
+   9.5878
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 577: Thusis, Bahnhof → Bivio, posta",
+   "Bus 577: Savognin, posta → Thusis, Bahnhof",
+   "Bus 577: Savognin, pendicularas/Bahnen → Thusis, Bahnhof",
+   "Bus 577: Thusis, Bahnhof → Savognin, posta"
+  ],
+  "relationen": [
+   -1000276,
+   -1000277,
+   -1000278,
+   -1000279
+  ],
+  "enden": [
+   [
+    46.6984,
+    9.4401,
+    "Bahnhof"
+   ],
+   [
+    46.47,
+    9.6498,
+    "posta"
+   ],
+   [
+    46.5955,
+    9.6009,
+    "posta"
+   ],
+   [
+    46.596,
+    9.5925,
+    "pendicularas/Bahnen"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_708": {
+  "id": "bus_PostAuto_AG_708",
+  "label": "708",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2989,
+   10.0687
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 708: Poschiavo, Stazione → Li Curt, Selva",
+   "Bus 708: Li Curt, Selva → Poschiavo, Stazione"
+  ],
+  "relationen": [
+   -1000338,
+   -1000339
+  ],
+  "enden": [
+   [
+    46.3241,
+    10.0545,
+    "Stazione"
+   ],
+   [
+    46.3004,
+    10.0508,
+    "Selva"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_709": {
+  "id": "bus_PostAuto_AG_709",
+  "label": "709",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.3192,
+   10.0568
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 709: Li Curt, Prada → S. Carlo GR, Privilasco",
+   "Bus 709: Poschiavo, Stazione → Li Curt, Prada",
+   "Bus 709: S. Carlo GR, Privilasco → Poschiavo, Stazione"
+  ],
+  "relationen": [
+   -1000340,
+   -1000341,
+   -1000342,
+   -1000343
+  ],
+  "enden": [
+   [
+    46.309,
+    10.0723,
+    "Prada"
+   ],
+   [
+    46.3338,
+    10.0579,
+    "Privilasco"
+   ],
+   [
+    46.3241,
+    10.0545,
+    "Stazione"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_N1": {
+  "id": "bus_PostAuto_AG_N1",
+  "label": "N1",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2478,
+   9.0238
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus N1: Bellinzona, Stazione → Bellinzona, Stazione"
+  ],
+  "relationen": [
+   -1000373,
+   -1000374
+  ],
+  "enden": [
+   [
+    46.1949,
+    9.0281,
+    "Stazione"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_N2": {
+  "id": "bus_PostAuto_AG_N2",
+  "label": "N2",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.169,
+   9.0281
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus N2: Giubiasco, Piazza → Giubiasco, Piazza",
+   "Bus N2: Bellinzona, Stazione → Giubiasco, Piazza",
+   "Bus N2: Giubiasco, Piazza → Bellinzona, Stazione"
+  ],
+  "relationen": [
+   -1000377,
+   -1000378,
+   -1000379
+  ],
+  "enden": [
+   [
+    46.1724,
+    9.0099,
+    "Piazza"
+   ],
+   [
+    46.1949,
+    9.0281,
+    "Stazione"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_N3": {
+  "id": "bus_PostAuto_AG_N3",
+  "label": "N3",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1854,
+   9.0133
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus N3: Bellinzona, Stazione → Giubiasco, Stazione",
+   "Bus N3: Bellinzona, Stazione → Bellinzona, Stazione"
+  ],
+  "relationen": [
+   -1000407,
+   -1000408
+  ],
+  "enden": [
+   [
+    46.1949,
+    9.0281,
+    "Stazione"
+   ],
+   [
+    46.174,
+    9.0042,
+    "Stazione"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_S10": {
+  "id": "bus_PostAuto_AG_S10",
+  "label": "S10",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.946,
+   8.966
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus S10: Mendrisio, Stazione → Lugano, Stazione Nord"
+  ],
+  "relationen": [
+   -1000438
+  ],
+  "enden": [
+   [
+    45.8698,
+    8.9795,
+    "Stazione"
+   ],
+   [
+    46.0073,
+    8.9463,
+    "Stazione Nord"
+   ]
+  ],
+  "verlauf": "Fahrplan"
  }
 }

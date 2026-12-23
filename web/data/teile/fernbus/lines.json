@@ -40,7 +40,8 @@
     7.6656,
     "Lörrach, Busbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N76": {
   "id": "bus_Flixbus_N76",
@@ -83,7 +84,8 @@
     9.073,
     "Como - Stazione S.Giovanni"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_076": {
   "id": "bus_Flixbus_076",
@@ -126,7 +128,8 @@
     8.9637,
     "Lugano, Via Ciani"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N831": {
   "id": "bus_Flixbus_N831",
@@ -164,7 +167,8 @@
     7.5317,
     "FlixBus EuroAirport"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_283": {
   "id": "bus_Flixbus_283",
@@ -197,7 +201,8 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Albus_M_nchen_Dr_Richard_X06": {
   "id": "bus_Albus_M_nchen_Dr_Richard_X06",
@@ -240,7 +245,8 @@
     9.3667,
     "St. Gallen, Fernbushaltestelle"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Gr_ner_Omnibusse_GmbH_076": {
   "id": "bus_Gr_ner_Omnibusse_GmbH_076",
@@ -288,7 +294,8 @@
     9.7087,
     "Lindau (Blaukreuzstraße)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Josy_Transport_108": {
   "id": "bus_Josy_Transport_108",
@@ -331,7 +338,8 @@
     7.3418,
     "Mulhouse Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Weiherer_Reisen_141": {
   "id": "bus_Weiherer_Reisen_141",
@@ -374,7 +382,8 @@
     9.7087,
     "Lindau (Blaukreuzstraße)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Stiefvater_Fernreisen_GmbH_206": {
   "id": "bus_Stiefvater_Fernreisen_GmbH_206",
@@ -422,7 +431,8 @@
     9.7087,
     "Lindau (Blaukreuzstraße)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N106": {
   "id": "bus_Flixbus_N106",
@@ -465,7 +475,8 @@
     9.7087,
     "Lindau (Blaukreuzstraße)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_106": {
   "id": "bus_Flixbus_106",
@@ -508,7 +519,8 @@
     9.7087,
     "Lindau (Blaukreuzstraße)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Umbrella_Coach_Buses_N391": {
   "id": "bus_Umbrella_Coach_Buses_N391",
@@ -551,7 +563,8 @@
     9.3667,
     "St. Gallen, Fernbushaltestelle"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_1725": {
   "id": "bus_Flixbus_1725",
@@ -589,7 +602,8 @@
     6.1204,
     "Annecy Gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_1739": {
   "id": "bus_Flixbus_1739",
@@ -622,7 +636,8 @@
     6.623,
     "Lausanne P+R Vélodrome"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_405": {
   "id": "bus_Flixbus_405",
@@ -660,7 +675,8 @@
     6.1467,
     "Genève - Gare Routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N405": {
   "id": "bus_Flixbus_N405",
@@ -707,7 +723,8 @@
     6.623,
     "Lausanne P+R Vélodrome"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Tourismo_Baranzelli_472": {
   "id": "bus_Tourismo_Baranzelli_472",
@@ -745,7 +762,8 @@
     6.1467,
     "Genève - Gare Routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Dibiasi_Bus_N507": {
   "id": "bus_Dibiasi_Bus_N507",
@@ -776,7 +794,8 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_401": {
   "id": "bus_Flixbus_401",
@@ -814,7 +833,8 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N401": {
   "id": "bus_Flixbus_N401",
@@ -857,7 +877,8 @@
     8.3158,
     "Luzern Landenberg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_417": {
   "id": "bus_Flixbus_417",
@@ -900,7 +921,8 @@
     9.073,
     "Como - Stazione S.Giovanni"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_437": {
   "id": "bus_Flixbus_437",
@@ -943,7 +965,8 @@
     9.0731,
     "Como - Stazione S.Giovanni"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_306": {
   "id": "bus_Flixbus_306",
@@ -981,7 +1004,8 @@
     6.1467,
     "Genève - Gare Routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N887": {
   "id": "bus_Flixbus_N887",
@@ -1024,7 +1048,8 @@
     9.4732,
     "Friedrichshafen Stadt, Platz 8"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Gruppo_STAT_Turismo_492": {
   "id": "bus_Gruppo_STAT_Turismo_492",
@@ -1051,7 +1076,8 @@
    9716793,
    9716794
   ],
-  "enden": []
+  "enden": [],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_477": {
   "id": "bus_Flixbus_477",
@@ -1094,7 +1120,8 @@
     9.073,
     "Como - Stazione S.Giovanni"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_497": {
   "id": "bus_Flixbus_497",
@@ -1137,7 +1164,8 @@
     7.3418,
     "Mulhouse Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Eurobus_K188_E03": {
   "id": "bus_Eurobus_K188_E03",
@@ -1175,7 +1203,8 @@
     7.5907,
     "Flixbus Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Eurobus_K188": {
   "id": "bus_Eurobus_K188",
@@ -1218,7 +1247,8 @@
     8.9637,
     "Lugano, Via Ciani"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Morandi_Tour_470": {
   "id": "bus_Morandi_Tour_470",
@@ -1261,7 +1291,8 @@
     8.7224,
     "Malpensa Aeroporto T2"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_506": {
   "id": "bus_Flixbus_506",
@@ -1304,7 +1335,8 @@
     8.3158,
     "Luzern Landenberg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_STAV_Vigevano_SPA_421": {
   "id": "bus_STAV_Vigevano_SPA_421",
@@ -1337,7 +1369,8 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Stiefvater_Fernreisen_GmbH_107": {
   "id": "bus_Stiefvater_Fernreisen_GmbH_107",
@@ -1380,7 +1413,8 @@
     7.6658,
     "Lörrach, Busbahnhof (ZOB)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Gruppo_STAT_Turismo_N728": {
   "id": "bus_Gruppo_STAT_Turismo_N728",
@@ -1405,7 +1439,8 @@
   "relationen": [
    9850347
   ],
-  "enden": []
+  "enden": [],
+  "verlauf": "OSM"
  },
  "bus_Eurobus_475": {
   "id": "bus_Eurobus_475",
@@ -1443,7 +1478,8 @@
     6.6418,
     "Yverdon-les-Bains, Avenue de la Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_479": {
   "id": "bus_Flixbus_479",
@@ -1486,7 +1522,8 @@
     6.6231,
     "Lausanne P+R Vélodrome"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_495": {
   "id": "bus_Flixbus_495",
@@ -1524,7 +1561,8 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_474": {
   "id": "bus_Flixbus_474",
@@ -1567,7 +1605,8 @@
     8.9636,
     "Lugano, Via Ciani"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Garbellini_s_r_l_507": {
   "id": "bus_Garbellini_s_r_l_507",
@@ -1610,7 +1649,8 @@
     7.3245,
     "Aosta Autostazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N788": {
   "id": "bus_Flixbus_N788",
@@ -1643,7 +1683,8 @@
     6.1467,
     "Genève - Gare Routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_STAV_Vigevano_SPA_N177": {
   "id": "bus_STAV_Vigevano_SPA_N177",
@@ -1676,7 +1717,8 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N33": {
   "id": "bus_Flixbus_N33",
@@ -1714,7 +1756,8 @@
     8.3158,
     "Luzern, Landenberg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N24": {
   "id": "bus_Flixbus_N24",
@@ -1752,7 +1795,8 @@
     8.7919,
     "Grub/ McDonald's (Fernbushaltestelle)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_024": {
   "id": "bus_Flixbus_024",
@@ -1785,7 +1829,8 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_775": {
   "id": "bus_Flixbus_775",
@@ -1828,7 +1873,8 @@
     7.3418,
     "Mulhouse Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N706": {
   "id": "bus_Flixbus_N706",
@@ -1866,7 +1912,8 @@
     6.1467,
     "Genève - Gare Routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_1789": {
   "id": "bus_Flixbus_1789",
@@ -1899,7 +1946,8 @@
     6.1467,
     "Genève - Gare Routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Sit_s_r_l_519": {
   "id": "bus_Sit_s_r_l_519",
@@ -1932,7 +1980,8 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Autoservizi_Troiani_s_r_l_N524": {
   "id": "bus_Autoservizi_Troiani_s_r_l_N524",
@@ -1970,7 +2019,8 @@
     7.5907,
     "Flixbus Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Schr_der_Reisen_124": {
   "id": "bus_Schr_der_Reisen_124",
@@ -2003,7 +2053,8 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_1524": {
   "id": "bus_Flixbus_1524",
@@ -2046,7 +2097,8 @@
     9.0731,
     "Como - Stazione S.Giovanni"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Dr_Richard_006": {
   "id": "bus_Dr_Richard_006",
@@ -2089,7 +2141,8 @@
     9.2116,
     "Autofähre Staad - Meersburg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Lubina_Bus_K997": {
   "id": "bus_Lubina_Bus_K997",
@@ -2132,7 +2185,8 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N99": {
   "id": "bus_Flixbus_N99",
@@ -2170,7 +2224,8 @@
     7.5907,
     "Flixbus Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_476": {
   "id": "bus_Flixbus_476",
@@ -2218,7 +2273,8 @@
     9.073,
     "Como - Stazione S.Giovanni"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N07": {
   "id": "bus_Flixbus_N07",
@@ -2261,7 +2317,8 @@
     7.6656,
     "Lörrach, Busbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N474": {
   "id": "bus_Flixbus_N474",
@@ -2299,7 +2356,8 @@
     7.5907,
     "Flixbus Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_122": {
   "id": "bus_Flixbus_122",
@@ -2337,7 +2395,8 @@
     6.1467,
     "Genève - Gare Routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N122": {
   "id": "bus_Flixbus_N122",
@@ -2380,7 +2439,8 @@
     5.7948,
     "Bellegarde-sur-Valserine - Autoroute"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N1156": {
   "id": "bus_Flixbus_N1156",
@@ -2416,7 +2476,8 @@
     6.1214,
     "Gare Quai Sud"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_027": {
   "id": "bus_Flixbus_027",
@@ -2449,7 +2510,8 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N728": {
   "id": "bus_Flixbus_N728",
@@ -2474,7 +2536,8 @@
   "relationen": [
    21057134
   ],
-  "enden": []
+  "enden": [],
+  "verlauf": "OSM"
  },
  "bus_Flixbus_N507": {
   "id": "bus_Flixbus_N507",
@@ -2507,6 +2570,7 @@
     8.5375,
     "Zürich Bus Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  }
 }

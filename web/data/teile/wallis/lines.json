@@ -39,7 +39,8 @@
     7.7415,
     "Matterhorn Glacier Paradise"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_633~46.18_8.13": {
   "id": "bus_PostAuto_AG_633~46.18_8.13",
@@ -82,7 +83,8 @@
     8.1408,
     "Gondo, Kirche"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_551~46.19_7.82": {
   "id": "bus_PostAuto_AG_551~46.19_7.82",
@@ -120,7 +122,8 @@
     7.8399,
     "Grächen, Zentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_252": {
   "id": "bus_TMR_252",
@@ -163,7 +166,8 @@
     7.2147,
     "Le Châble VS, gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_251": {
   "id": "bus_TMR_251",
@@ -206,7 +210,8 @@
     7.2147,
     "Le Châble VS, gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_242": {
   "id": "bus_TMR_242",
@@ -244,7 +249,8 @@
     7.1629,
     "Levron"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_272": {
   "id": "bus_TMR_272",
@@ -277,7 +283,8 @@
     7.1051,
     "Ferret"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_253": {
   "id": "bus_TMR_253",
@@ -320,7 +327,8 @@
     7.2147,
     "Le Châble VS, gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_241": {
   "id": "bus_TMR_241",
@@ -358,7 +366,8 @@
     7.1273,
     "Vens, Centre"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_215": {
   "id": "bus_PostAuto_AG_215",
@@ -410,7 +419,8 @@
     7.0799,
     "Martigny Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_651": {
   "id": "bus_PostAuto_AG_651",
@@ -448,7 +458,8 @@
     8.1344,
     "Fiesch Bahnhof (Bus)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_451~46.27_7.56": {
   "id": "bus_PostAuto_AG_451~46.27_7.56",
@@ -486,7 +497,8 @@
     7.5854,
     "Vissoie, poste"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_453~46.17_7.61": {
   "id": "bus_PostAuto_AG_453~46.17_7.61",
@@ -524,7 +536,8 @@
     7.6291,
     "Zinal, village de vacances"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_1": {
   "id": "bus_TMR_1",
@@ -555,7 +568,8 @@
     7.2293,
     "Brunet"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_624": {
   "id": "bus_PostAuto_AG_624",
@@ -598,7 +612,8 @@
     7.9839,
     "Blatten Luftseilbahn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_623": {
   "id": "bus_PostAuto_AG_623",
@@ -636,7 +651,8 @@
     7.9415,
     "Mund, Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SMC_431": {
   "id": "bus_SMC_431",
@@ -669,7 +685,8 @@
     7.5253,
     "Aminona"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SMC_432": {
   "id": "bus_SMC_432",
@@ -707,7 +724,8 @@
     7.493,
     "Crans-Montana, Vermala Cervin"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SMC_434": {
   "id": "bus_SMC_434",
@@ -745,7 +763,8 @@
     7.4611,
     "Crans-Montana, Plans Mayens"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SMC_421": {
   "id": "bus_SMC_421",
@@ -783,7 +802,8 @@
     7.5253,
     "Aminona"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_E_Bus_Zermatt_572": {
   "id": "bus_E_Bus_Zermatt_572",
@@ -820,7 +840,8 @@
     7.7451,
     "Kapelle Winkelmatten"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_LLB_471": {
   "id": "bus_LLB_471",
@@ -859,7 +880,8 @@
     7.6263,
     "Leukerbad, Busterminal"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Office_du_Tourisme_de_Chandolin_NAV": {
   "id": "bus_Office_du_Tourisme_de_Chandolin_NAV",
@@ -895,7 +917,8 @@
     7.5977,
     "Office de Tourisme"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_383~46.08_7.52": {
   "id": "bus_PostAuto_AG_383~46.08_7.52",
@@ -933,7 +956,8 @@
     7.5091,
     "Les Haudères, centre"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_452~46.18_7.58": {
   "id": "bus_PostAuto_AG_452~46.18_7.58",
@@ -971,7 +995,8 @@
     7.5737,
     "Moiry VS, barrage"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_211": {
   "id": "bus_TMR_211",
@@ -1009,7 +1034,8 @@
     7.1708,
     "Le Grand-St-Bernard, Hospice"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Bus_navettes_1": {
   "id": "bus_Bus_navettes_1",
@@ -1047,7 +1073,8 @@
     7.2917,
     "Télécabine Stop 1"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Bus_navettes_6": {
   "id": "bus_Bus_navettes_6",
@@ -1085,7 +1112,8 @@
     7.316,
     "Siviez (Super-Nendaz)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Bus_navettes_2": {
   "id": "bus_Bus_navettes_2",
@@ -1121,7 +1149,8 @@
     7.2788,
     "Les Veillaz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Bus_navettes_5": {
   "id": "bus_Bus_navettes_5",
@@ -1159,7 +1188,8 @@
     7.2822,
     "Pracondu"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Bus_navettes_3": {
   "id": "bus_Bus_navettes_3",
@@ -1195,7 +1225,8 @@
     7.2974,
     "Bernoud"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_362": {
   "id": "bus_PostAuto_AG_362",
@@ -1238,7 +1269,8 @@
     7.3584,
     "Sion Poste Gare (362,363)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_11~46.23_7.36": {
   "id": "bus_PostAuto_AG_11~46.23_7.36",
@@ -1282,7 +1314,8 @@
     7.387,
     "Sion, SUVA"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_361~46.20_7.30": {
   "id": "bus_PostAuto_AG_361~46.20_7.30",
@@ -1320,7 +1353,8 @@
     7.3132,
     "Basse-Nendaz, village"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_364": {
   "id": "bus_PostAuto_AG_364",
@@ -1363,7 +1397,8 @@
     7.3585,
     "Sion, Gare Bus Sédunois"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_12~46.22_7.34": {
   "id": "bus_PostAuto_AG_12~46.22_7.34",
@@ -1411,7 +1446,8 @@
     7.3594,
     "Sion, gare sud"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_14": {
   "id": "bus_PostAuto_AG_14",
@@ -1454,7 +1490,8 @@
     7.3688,
     "Sion, Centre Funéraire"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_341~46.24_7.35": {
   "id": "bus_PostAuto_AG_341~46.24_7.35",
@@ -1485,7 +1522,8 @@
     7.3584,
     "Sion Poste Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_363": {
   "id": "bus_PostAuto_AG_363",
@@ -1537,7 +1575,8 @@
     7.3584,
     "Sion Poste Gare (362,363)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_331": {
   "id": "bus_PostAuto_AG_331",
@@ -1597,7 +1636,8 @@
     7.2921,
     "Erde, centre"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_343~46.26_7.34": {
   "id": "bus_PostAuto_AG_343~46.26_7.34",
@@ -1635,7 +1675,8 @@
     7.357,
     "Mayens-de-la-Zour"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_342": {
   "id": "bus_PostAuto_AG_342",
@@ -1673,7 +1714,8 @@
     7.3948,
     "Anzère, télécabine"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_428~46.27_7.45": {
   "id": "bus_PostAuto_AG_428~46.27_7.45",
@@ -1713,7 +1755,8 @@
     7.4466,
     "Lens, poste"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_392": {
   "id": "bus_PostAuto_AG_392",
@@ -1764,7 +1807,8 @@
     7.2428,
     "Maison de la Forêt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_386": {
   "id": "bus_PostAuto_AG_386",
@@ -1854,7 +1898,8 @@
     7.4406,
     "St-Martin VS, poste"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BUM_201": {
   "id": "bus_BUM_201",
@@ -1891,7 +1936,8 @@
     7.0799,
     "Martigny Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ohne_Betreiber_NAV_TL": {
   "id": "bus_ohne_Betreiber_NAV_TL",
@@ -1934,7 +1980,8 @@
     7.5298,
     "Lavioz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ohne_Betreiber_NAV_LMT": {
   "id": "bus_ohne_Betreiber_NAV_LMT",
@@ -1970,7 +2017,8 @@
     7.5335,
     "Télécabine"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ohne_Betreiber_NAV_TT": {
   "id": "bus_ohne_Betreiber_NAV_TT",
@@ -2008,7 +2056,8 @@
     7.5335,
     "Télécabine"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_214~46.09_7.05": {
   "id": "bus_PostAuto_AG_214~46.09_7.05",
@@ -2046,7 +2095,8 @@
     7.0477,
     "Ravoire, Le Feylet"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_220~46.14_7.05": {
   "id": "bus_PostAuto_AG_220~46.14_7.05",
@@ -2084,7 +2134,8 @@
     7.0254,
     "Evionnaz, grande salle"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_213": {
   "id": "bus_PostAuto_AG_213",
@@ -2131,7 +2182,8 @@
     7.075,
     "Place de Rome"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SMC_422": {
   "id": "bus_SMC_422",
@@ -2174,7 +2226,8 @@
     7.5326,
     "Hôtel de Ville - CFF"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_455": {
   "id": "bus_PostAuto_AG_455",
@@ -2212,7 +2265,8 @@
     7.6291,
     "Zinal, village de vacances"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_LLB_476": {
   "id": "bus_LLB_476",
@@ -2250,7 +2304,8 @@
     7.6379,
     "Albinen, Tschäss"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SMC_435": {
   "id": "bus_SMC_435",
@@ -2279,7 +2334,8 @@
     7.4996,
     "Crans-Montana, télé Violettes"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SMC_433": {
   "id": "bus_SMC_433",
@@ -2317,7 +2373,8 @@
     7.4801,
     "Crans-Montana, Centre Valaisan"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_591": {
   "id": "bus_PostAuto_AG_591",
@@ -2370,7 +2427,8 @@
     7.7743,
     "Wiler (Lötschen), Lauchernalp"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_OSF_2": {
   "id": "bus_OSF_2",
@@ -2408,7 +2466,8 @@
     7.9326,
     "Saas-Fee, Grosses Moos"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_OSF_4": {
   "id": "bus_OSF_4",
@@ -2451,7 +2510,8 @@
     7.9324,
     "Saas-Fee, Alphitta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_OSF_3": {
   "id": "bus_OSF_3",
@@ -2487,7 +2547,8 @@
     7.9324,
     "Saas-Fee, Alphitta"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_OSF_1": {
   "id": "bus_OSF_1",
@@ -2525,7 +2586,8 @@
     7.9252,
     "Saas-Fee, Gletscherbrücke"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_OSF_5": {
   "id": "bus_OSF_5",
@@ -2568,7 +2630,8 @@
     7.9312,
     "Saas-Fee, Parkhaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_332~46.26_7.24": {
   "id": "bus_PostAuto_AG_332~46.26_7.24",
@@ -2606,7 +2669,8 @@
     7.2184,
     "Derborence"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_344~46.30_7.32": {
   "id": "bus_PostAuto_AG_344~46.30_7.32",
@@ -2649,7 +2713,8 @@
     7.3499,
     "Savièse, St-Germain centre"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_312": {
   "id": "bus_PostAuto_AG_312",
@@ -2691,45 +2756,8 @@
     7.1761,
     "Ovronnaz, Plein soleil"
    ]
-  ]
- },
- "bus_PostAuto_AG_314": {
-  "id": "bus_PostAuto_AG_314",
-  "label": "314",
-  "color": "ffcc00",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.2063,
-   7.2069
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 314: Chamoson-St-Pierre-de-C.,gare - Ovronnaz, Centre therm. Melley",
-   "Bus 314: Centre therm. Melley - Chamoson-St-Pierre-de-C.,gare"
-  ],
-  "relationen": [
-   9684556,
-   18899171
-  ],
-  "enden": [
-   [
-    46.1884,
-    7.24,
-    "Chamoson-St-Pierre-de-C., gare"
-   ],
-   [
-    46.1967,
-    7.1741,
-    "Morthey, centre"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_13~46.23_7.35": {
   "id": "bus_PostAuto_AG_13~46.23_7.35",
@@ -2772,7 +2800,8 @@
     7.3462,
     "Sion, EMS Gravelone"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_1~46.33_8.00": {
   "id": "bus_PostAuto_AG_1~46.33_8.00",
@@ -2815,7 +2844,8 @@
     7.988,
     "Brig Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_3~46.32_7.99": {
   "id": "bus_PostAuto_AG_3~46.32_7.99",
@@ -2863,7 +2893,8 @@
     7.9883,
     "Brig Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_2~46.31_7.98": {
   "id": "bus_PostAuto_AG_2~46.31_7.98",
@@ -2911,7 +2942,8 @@
     7.9885,
     "Brig Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_4": {
   "id": "bus_PostAuto_AG_4",
@@ -2959,7 +2991,8 @@
     7.9883,
     "Brig Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_621": {
   "id": "bus_PostAuto_AG_621",
@@ -2997,7 +3030,8 @@
     7.8812,
     "Visp Bahnhof Süd"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_631~46.24_8.09": {
   "id": "bus_PostAuto_AG_631~46.24_8.09",
@@ -3035,7 +3069,8 @@
     8.296,
     "Domodossola, stazione"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_632~46.32_8.01": {
   "id": "bus_PostAuto_AG_632~46.32_8.01",
@@ -3077,7 +3112,8 @@
     8.0256,
     "Ried-Brig, Talstation LRR"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_522~46.31_7.86": {
   "id": "bus_PostAuto_AG_522~46.31_7.86",
@@ -3129,7 +3165,8 @@
     7.8806,
     "Visp Bahnhof Süd"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_523": {
   "id": "bus_PostAuto_AG_523",
@@ -3190,7 +3227,8 @@
     7.8792,
     "Eggerberg, Eggen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_511": {
   "id": "bus_PostAuto_AG_511",
@@ -3235,7 +3273,8 @@
     7.9295,
     "Saas-Fee, Busterminal"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_524~46.27_7.89": {
   "id": "bus_PostAuto_AG_524~46.27_7.89",
@@ -3273,7 +3312,8 @@
     7.9029,
     "Visperterminen, Busterminal"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_528": {
   "id": "bus_PostAuto_AG_528",
@@ -3320,7 +3360,8 @@
     7.828,
     "Bürchen, Station"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_527": {
   "id": "bus_PostAuto_AG_527",
@@ -3367,7 +3408,8 @@
     7.8618,
     "Zeneggen, Gstei"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_552": {
   "id": "bus_PostAuto_AG_552",
@@ -3414,7 +3456,8 @@
     7.8399,
     "Grächen, Zentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_513~46.08_7.95": {
   "id": "bus_PostAuto_AG_513~46.08_7.95",
@@ -3452,7 +3495,8 @@
     7.9548,
     "Mattmark"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_652": {
   "id": "bus_PostAuto_AG_652",
@@ -3495,7 +3539,8 @@
     8.1344,
     "Fiesch Bahnhof (Bus)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_518": {
   "id": "bus_PostAuto_AG_518",
@@ -3533,7 +3578,8 @@
     7.8297,
     "Moosalp"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_611~46.34_8.01": {
   "id": "bus_PostAuto_AG_611~46.34_8.01",
@@ -3576,7 +3622,8 @@
     8.0157,
     "Bitsch, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_653": {
   "id": "bus_PostAuto_AG_653",
@@ -3614,7 +3661,8 @@
     8.1831,
     "Binn Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_655": {
   "id": "bus_PostAuto_AG_655",
@@ -3652,7 +3700,8 @@
     8.1459,
     "Dorfplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_553": {
   "id": "bus_PostAuto_AG_553",
@@ -3704,7 +3753,8 @@
     7.8277,
     "Niedergrächen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_554~46.15_7.80": {
   "id": "bus_PostAuto_AG_554~46.15_7.80",
@@ -3742,7 +3792,8 @@
     7.7885,
     "Herbriggen, Breitmatten"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_2": {
   "id": "bus_TMR_2",
@@ -3773,7 +3824,8 @@
     7.2331,
     "Médran"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_3": {
   "id": "bus_TMR_3",
@@ -3804,7 +3856,8 @@
     7.2331,
     "Médran"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_4": {
   "id": "bus_TMR_4",
@@ -3841,44 +3894,8 @@
     7.2202,
     "Les colonnes"
    ]
-  ]
- },
- "bus_TMR_6": {
-  "id": "bus_TMR_6",
-  "label": "6",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "TMR",
-  "network": "TVB",
-  "osm_farbe": null,
-  "mitte": [
-   46.1087,
-   7.2295
   ],
-  "betreiber_osm": [
-   "TMR"
-  ],
-  "namen": [
-   "Ligne bleu claire"
-  ],
-  "relationen": [
-   12159771,
-   20827149
-  ],
-  "enden": [
-   [
-    46.1036,
-    7.2246,
-    "Savoleyres"
-   ],
-   [
-    46.1014,
-    7.2421,
-    "Carrefour"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_TMR_5": {
   "id": "bus_TMR_5",
@@ -3915,7 +3932,8 @@
     7.2421,
     "Carrefour"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_7": {
   "id": "bus_TMR_7",
@@ -3947,7 +3965,8 @@
     7.2331,
     "Médran"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Buchard_1": {
   "id": "bus_Buchard_1",
@@ -3978,7 +3997,8 @@
     7.161,
     "Ovronnaz (télésiège)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Buchard_2": {
   "id": "bus_Buchard_2",
@@ -4016,7 +4036,8 @@
     7.1857,
     "Temps de Vivre"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Buchard_3": {
   "id": "bus_Buchard_3",
@@ -4054,7 +4075,8 @@
     7.1748,
     "Mayen-Blanc"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_454~46.23_7.59": {
   "id": "bus_PostAuto_AG_454~46.23_7.59",
@@ -4092,7 +4114,8 @@
     7.5971,
     "Chandolin, poste"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_311~46.18_7.21": {
   "id": "bus_PostAuto_AG_311~46.18_7.21",
@@ -4146,7 +4169,8 @@
     7.2114,
     "Riddes, Les Babioux"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BUM_203": {
   "id": "bus_BUM_203",
@@ -4189,7 +4213,8 @@
     7.0704,
     "Bassin du Manoir"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TSD_asdt_372": {
   "id": "bus_TSD_asdt_372",
@@ -4256,7 +4281,8 @@
     7.3915,
     "Mâche"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TSD_asdt_371": {
   "id": "bus_TSD_asdt_371",
@@ -4304,7 +4330,8 @@
     7.3725,
     "Thyon 2000"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_351": {
   "id": "bus_PostAuto_AG_351",
@@ -4347,7 +4374,8 @@
     7.3956,
     "Anzère, télécabine"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_353~46.27_7.41": {
   "id": "bus_PostAuto_AG_353~46.27_7.41",
@@ -4390,7 +4418,8 @@
     7.4661,
     "Crans-Montana, Le Mèrignou"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_352~46.31_7.43": {
   "id": "bus_PostAuto_AG_352~46.31_7.43",
@@ -4452,7 +4481,8 @@
     7.4061,
     "Botyre (Ayent), centre"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_354~46.25_7.39": {
   "id": "bus_PostAuto_AG_354~46.25_7.39",
@@ -4497,7 +4527,8 @@
     7.4127,
     "St-Romain (Ayent), centre"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TSD_asdt_373": {
   "id": "bus_TSD_asdt_373",
@@ -4574,7 +4605,8 @@
     7.4045,
     "Hérémence"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TSD_asdt_374": {
   "id": "bus_TSD_asdt_374",
@@ -4643,7 +4675,8 @@
     7.4045,
     "Hérémence"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_388": {
   "id": "bus_PostAuto_AG_388",
@@ -4691,7 +4724,8 @@
     7.4355,
     "Nax, Espace Mont-Noble"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_382~46.06_7.49": {
   "id": "bus_PostAuto_AG_382~46.06_7.49",
@@ -4739,7 +4773,8 @@
     7.4813,
     "Arolla, poste"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_381~46.17_7.43": {
   "id": "bus_PostAuto_AG_381~46.17_7.43",
@@ -4782,7 +4817,8 @@
     7.5091,
     "Les Haudères, centre"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_LLB_481": {
   "id": "bus_LLB_481",
@@ -4818,7 +4854,8 @@
     7.6261,
     "Therme/Rehazentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_273": {
   "id": "bus_TMR_273",
@@ -4845,7 +4882,8 @@
    14619756,
    14619758
   ],
-  "enden": []
+  "enden": [],
+  "verlauf": "OSM"
  },
  "bus_TMR_271": {
   "id": "bus_TMR_271",
@@ -4878,73 +4916,8 @@
     7.1067,
     "Champex, télé"
    ]
-  ]
- },
- "bus_TMR_243": {
-  "id": "bus_TMR_243",
-  "label": "243",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "TMR",
-  "network": "CH-VS",
-  "osm_farbe": null,
-  "mitte": [
-   46.0742,
-   7.1596
   ],
-  "betreiber_osm": [
-   "TMR"
-  ],
-  "namen": [
-   "Bus 243: La Garde (Sembrancher) => Sembrancher, gare",
-   "Bus 243: Sembrancher, gare => Chamoille (Sembrancher)"
-  ],
-  "relationen": [
-   15031178,
-   15031179
-  ],
-  "enden": [
-   [
-    46.0773,
-    7.146,
-    "Sembrancher, gare"
-   ]
-  ]
- },
- "bus_TMR_210": {
-  "id": "bus_TMR_210",
-  "label": "210",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "TMR",
-  "network": "CH-VS",
-  "osm_farbe": null,
-  "mitte": [
-   45.9601,
-   7.2088
-  ],
-  "betreiber_osm": [
-   "TMR"
-  ],
-  "namen": [
-   "Bus 210: Le Grand-St-Bernard, Hospice => Orsières, gare",
-   "Bus 210: Orsières, gare => Le Grand-St-Bernard, Hospice"
-  ],
-  "relationen": [
-   15031180,
-   15031181
-  ],
-  "enden": [
-   [
-    45.8689,
-    7.1708,
-    "Le Grand-St-Bernard, Hospice"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_642": {
   "id": "bus_PostAuto_AG_642",
@@ -4974,7 +4947,8 @@
     7.9276,
     "Saas-Fee, AlpinExpress"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_LLB_475": {
   "id": "bus_LLB_475",
@@ -5012,7 +4986,8 @@
     7.606,
     "Varen, Frayen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_LLB_472": {
   "id": "bus_LLB_472",
@@ -5050,7 +5025,8 @@
     7.6356,
     "Albinen, Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_LLB_474": {
   "id": "bus_LLB_474",
@@ -5088,7 +5064,8 @@
     7.6915,
     "Erschmatt, Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_LLB_461": {
   "id": "bus_LLB_461",
@@ -5126,7 +5103,8 @@
     7.5324,
     "Sierre/Siders, Gare Routière D"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BS_3": {
   "id": "bus_BS_3",
@@ -5173,7 +5151,8 @@
     7.5274,
     "Residence Beaulieu"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BS_1": {
   "id": "bus_BS_1",
@@ -5230,7 +5209,8 @@
     7.5181,
     "Ecoparc de Daval"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BS_2": {
   "id": "bus_BS_2",
@@ -5268,7 +5248,8 @@
     7.5444,
     "Signèse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_RegionAlps_492": {
   "id": "bus_RegionAlps_492",
@@ -5307,7 +5288,8 @@
     7.7477,
     "Gampel-Steg, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_RegionAlps_491": {
   "id": "bus_RegionAlps_491",
@@ -5346,7 +5328,8 @@
     7.886,
     "Visp, Lonzawerke"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_RegionAlps_483": {
   "id": "bus_RegionAlps_483",
@@ -5384,7 +5367,8 @@
     7.7153,
     "Ergisch, Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_RegionAlps_494": {
   "id": "bus_RegionAlps_494",
@@ -5423,7 +5407,8 @@
     7.8225,
     "St. German, Dorfplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_RegionAlps_493": {
   "id": "bus_RegionAlps_493",
@@ -5462,7 +5447,8 @@
     7.886,
     "Visp, Lonzawerke"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_412": {
   "id": "bus_PostAuto_AG_412",
@@ -5507,7 +5493,8 @@
     7.5329,
     "Sierre/Siders, Gare Routière H"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_LLB_473": {
   "id": "bus_LLB_473",
@@ -5545,7 +5532,8 @@
     7.644,
     "Leuk, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_441~46.27_7.52": {
   "id": "bus_PostAuto_AG_441~46.27_7.52",
@@ -5583,7 +5571,8 @@
     7.5316,
     "Sierre/Siders, Gare Routière B"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_CH_VS_Bus_S_dunois_411": {
   "id": "bus_CH_VS_Bus_S_dunois_411",
@@ -5621,7 +5610,8 @@
     7.3585,
     "Sion Poste Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BS_4": {
   "id": "bus_BS_4",
@@ -5663,7 +5653,8 @@
     7.5321,
     "Sierre/Siders, Gare Routière B"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ohne_Betreiber_NAV_TLM": {
   "id": "bus_ohne_Betreiber_NAV_TLM",
@@ -5699,7 +5690,8 @@
     7.5354,
     "Le Mont"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ohne_Betreiber_NAV_LT": {
   "id": "bus_ohne_Betreiber_NAV_LT",
@@ -5749,7 +5741,8 @@
     7.5267,
     "Téléphérique"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ohne_Betreiber_NAV_JTLT": {
   "id": "bus_ohne_Betreiber_NAV_JTLT",
@@ -5785,7 +5778,8 @@
     7.5267,
     "Téléphérique"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_ohne_Betreiber_NAV_TLTJ": {
   "id": "bus_ohne_Betreiber_NAV_TLTJ",
@@ -5821,7 +5815,8 @@
     7.5377,
     "Jardins"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_413": {
   "id": "bus_PostAuto_AG_413",
@@ -5865,7 +5860,8 @@
     7.4631,
     "Grône, Daillet"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Commune_de_riddes_394": {
   "id": "bus_Commune_de_riddes_394",
@@ -5903,7 +5899,8 @@
     7.2334,
     "La Tzoumaz, télécabine"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Commune_de_riddes_393": {
   "id": "bus_Commune_de_riddes_393",
@@ -5946,7 +5943,8 @@
     7.2228,
     "La Tzoumaz, Som de Proz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Commune_d_Anniviers_DFBD": {
   "id": "bus_Commune_d_Anniviers_DFBD",
@@ -5977,7 +5975,8 @@
     7.577,
     "La Duit"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Commune_d_Anniviers_PBP": {
   "id": "bus_Commune_d_Anniviers_PBP",
@@ -6015,7 +6014,8 @@
     7.5763,
     "Poste"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Commune_d_Anniviers_DFD": {
   "id": "bus_Commune_d_Anniviers_DFD",
@@ -6053,7 +6053,8 @@
     7.5781,
     "Route de Roua"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_belalp_blatten_SbBl": {
   "id": "bus_belalp_blatten_SbBl",
@@ -6091,7 +6092,8 @@
     7.9803,
     "Soll"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_maxexcursions_NAV": {
   "id": "bus_maxexcursions_NAV",
@@ -6134,7 +6136,8 @@
     7.4613,
     "Mayens-de-Nax, télésiège"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_MGB_142": {
   "id": "bus_MGB_142",
@@ -6186,7 +6189,8 @@
     8.1344,
     "Fiesch Bahnhof (Bus)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_LTUO_LTUO": {
   "id": "bus_LTUO_LTUO",
@@ -6224,7 +6228,8 @@
     7.7063,
     "Gruben, Turtmanntal"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Funiculaire_St_Luc_Chandolin_NAV_A": {
   "id": "bus_Funiculaire_St_Luc_Chandolin_NAV_A",
@@ -6255,7 +6260,8 @@
     7.6025,
     "Funiculaire"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Funiculaire_St_Luc_Chandolin_NAV_M": {
   "id": "bus_Funiculaire_St_Luc_Chandolin_NAV_M",
@@ -6286,7 +6292,8 @@
     7.6025,
     "Funiculaire"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_456~46.16_7.61": {
   "id": "bus_PostAuto_AG_456~46.16_7.61",
@@ -6319,7 +6326,8 @@
     7.5714,
     "Grimentz, Le Boccard"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_457": {
   "id": "bus_PostAuto_AG_457",
@@ -6357,7 +6365,8 @@
     7.5854,
     "Vissoie, poste"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SMC_436": {
   "id": "bus_SMC_436",
@@ -6395,7 +6404,8 @@
     7.4906,
     "Crans-Montana, Marigny"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "tram_ohne_Betreiber_Riffelalptram": {
   "id": "tram_ohne_Betreiber_Riffelalptram",
@@ -6432,7 +6442,8 @@
     7.7509,
     "Riffelalp - Resort"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Aletsch_Express_Riederalp_Bettmeralp_641": {
   "id": "bus_Aletsch_Express_Riederalp_Bettmeralp_641",
@@ -6470,6 +6481,747 @@
     8.0645,
     "Gondelbahn Bettmerhorn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
+ },
+ "bus_MGB_43": {
+  "id": "bus_MGB_43",
+  "label": "43",
+  "color": "c8102e",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "MGB",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.468,
+   8.2399
+  ],
+  "betreiber_osm": [
+   "MGB"
+  ],
+  "namen": [
+   "Bus 43: Oberwald VS, Schulhaus → Fiesch, Bahnhof",
+   "Bus 43: Fiesch, Bahnhof → Oberwald VS, Schulhaus"
+  ],
+  "relationen": [
+   -1000106,
+   -1000107
+  ],
+  "enden": [
+   [
+    46.5337,
+    8.3506,
+    "Schulhaus"
+   ],
+   [
+    46.4062,
+    8.1344,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_314~46.19_7.23": {
+  "id": "bus_PostAuto_AG_314~46.19_7.23",
+  "label": "314",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1948,
+   7.2324
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 314: Chamoson-St-Pierre-de-C., gare → Chamoson, église",
+   "Bus 314: Ovronnaz, Centre therm. Melley → Chamoson-St-Pierre-de-C., gare",
+   "Bus 314: Chamoson-St-Pierre-de-C., gare → Ovronnaz, Centre therm. Melley"
+  ],
+  "relationen": [
+   -1000157,
+   -1000158,
+   -1000159
+  ],
+  "enden": [
+   [
+    46.1884,
+    7.24,
+    "gare"
+   ],
+   [
+    46.2017,
+    7.2257,
+    "église"
+   ],
+   [
+    46.1981,
+    7.1745,
+    "Centre therm. Melley"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_315~46.21_7.29": {
+  "id": "bus_PostAuto_AG_315~46.21_7.29",
+  "label": "315",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2101,
+   7.2924
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 315: Châteauneuf-Conthey, gare → Vétroz, Botza",
+   "Bus 315: Vétroz, Botza → Châteauneuf-Conthey, gare"
+  ],
+  "relationen": [
+   -1000162,
+   -1000163
+  ],
+  "enden": [
+   [
+    46.2164,
+    7.304,
+    "gare"
+   ],
+   [
+    46.2085,
+    7.2782,
+    "Botza"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_411~46.25_7.46": {
+  "id": "bus_PostAuto_AG_411~46.25_7.46",
+  "label": "411",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2545,
+   7.4664
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 411: Sierre/Siders, gare routière → Sion, poste/gare",
+   "Bus 411: Sion, poste/gare → Sierre/Siders, gare routière"
+  ],
+  "relationen": [
+   -1000173,
+   -1000174
+  ],
+  "enden": [
+   [
+    46.2914,
+    7.5326,
+    "gare routière"
+   ],
+   [
+    46.2276,
+    7.3585,
+    "poste/gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_590": {
+  "id": "bus_PostAuto_AG_590",
+  "label": "590",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.4239,
+   7.8275
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 590: Blatten (Lötschen),Weissenried → Fafleralp",
+   "Bus 590: Fafleralp → Blatten (Lötschen),Weissenried"
+  ],
+  "relationen": [
+   -1000281,
+   -1000282
+  ],
+  "enden": [
+   [
+    46.4176,
+    7.8048,
+    "Blatten (Lötschen),Weissenried"
+   ],
+   [
+    46.4344,
+    7.8623,
+    "Fafleralp"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_592": {
+  "id": "bus_PostAuto_AG_592",
+  "label": "592",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.3176,
+   7.7466
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 592: Gampel-Steg, Bahnhof → Hohtenn, Dorf",
+   "Bus 592: Hohtenn, Dorf → Gampel-Steg, Bahnhof"
+  ],
+  "relationen": [
+   -1000283,
+   -1000284,
+   -1000285,
+   -1000286
+  ],
+  "enden": [
+   [
+    46.3064,
+    7.7479,
+    "Bahnhof"
+   ],
+   [
+    46.3186,
+    7.7558,
+    "Dorf"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_600": {
+  "id": "bus_PostAuto_AG_600",
+  "label": "600",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.3141,
+   7.7693
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 600: Naters, Marktplatz → Salgesch, Bahnhof",
+   "Bus 600: Salgesch, Bahnhof → Naters, Massegga"
+  ],
+  "relationen": [
+   -1000287,
+   -1000288
+  ],
+  "enden": [
+   [
+    46.3257,
+    7.9891,
+    "Marktplatz"
+   ],
+   [
+    46.3091,
+    7.5789,
+    "Bahnhof"
+   ],
+   [
+    46.3277,
+    8.0096,
+    "Massegga"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_643": {
+  "id": "bus_PostAuto_AG_643",
+  "label": "643",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1218,
+   7.9379
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 643: Saas-Almagell, Sportplatz → Saas-Fee, AlpinExpress",
+   "Bus 643: Saas-Fee, AlpinExpress → Saas-Almagell, Sportplatz",
+   "Bus 643: Saas-Fee, Busterminal → Mattmark",
+   "Bus 643: Mattmark → Saas-Fee, Busterminal"
+  ],
+  "relationen": [
+   -1000311,
+   -1000312,
+   -1000313,
+   -1000314
+  ],
+  "enden": [
+   [
+    46.0905,
+    7.957,
+    "Sportplatz"
+   ],
+   [
+    46.1056,
+    7.9276,
+    "AlpinExpress"
+   ],
+   [
+    46.109,
+    7.9296,
+    "Busterminal"
+   ],
+   [
+    46.0483,
+    7.9549,
+    "Mattmark"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_644": {
+  "id": "bus_PostAuto_AG_644",
+  "label": "644",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1088,
+   7.9292
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 644: Saas-Fee, AlpinExpress → Saas-Fee, Parkplatz Nord",
+   "Bus 644: Saas-Fee, Parkplatz Nord → Saas-Fee, AlpinExpress"
+  ],
+  "relationen": [
+   -1000315,
+   -1000316,
+   -1000317,
+   -1000318
+  ],
+  "enden": [
+   [
+    46.1056,
+    7.9276,
+    "AlpinExpress"
+   ],
+   [
+    46.1118,
+    7.9326,
+    "Parkplatz Nord"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_692": {
+  "id": "bus_PostAuto_AG_692",
+  "label": "692",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5094,
+   8.3107
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 692: Oberwald VS, Schulhaus → Münster VS, Schulhaus"
+  ],
+  "relationen": [
+   -1000337
+  ],
+  "enden": [
+   [
+    46.5337,
+    8.3506,
+    "Schulhaus"
+   ],
+   [
+    46.4876,
+    8.2675,
+    "Schulhaus"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_TMR_210": {
+  "id": "bus_TMR_210",
+  "label": "210",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0032,
+   7.1736
+  ],
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 210: Orsières, gare → Bourg-St-Pierre, Commune",
+   "Bus 210: Bourg-St-Pierre, Commune → Orsières, gare",
+   "Bus 210: Le Grand-St-Bernard, Hospice → Orsières, gare",
+   "Bus 210: Orsières, gare → Le Grand-St-Bernard, Hospice"
+  ],
+  "relationen": [
+   -1000495,
+   -1000496,
+   -1000497,
+   -1000498
+  ],
+  "enden": [
+   [
+    46.0274,
+    7.1439,
+    "gare"
+   ],
+   [
+    45.9522,
+    7.2078,
+    "Commune"
+   ],
+   [
+    45.8689,
+    7.1709,
+    "Hospice"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_TMR_256": {
+  "id": "bus_TMR_256",
+  "label": "256",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0299,
+   7.2691
+  ],
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 256: Lourtier, Cabane Brunet → Lourtier, La Barmasse",
+   "Bus 256: Lourtier, La Barmasse → Lourtier, Cabane Brunet",
+   "Bus 256: Bonatchiesse → Lourtier, Cabane Brunet"
+  ],
+  "relationen": [
+   -1000510,
+   -1000511,
+   -1000512
+  ],
+  "enden": [
+   [
+    46.0312,
+    7.2745,
+    "Cabane Brunet"
+   ],
+   [
+    46.0421,
+    7.2748,
+    "La Barmasse"
+   ],
+   [
+    46.0211,
+    7.3287,
+    "Bonatchiesse"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_TMR_258": {
+  "id": "bus_TMR_258",
+  "label": "258",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0865,
+   7.1712
+  ],
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 258: Verbier, station poste → Lourtier, village",
+   "Bus 258: Le Châble VS, gare → Verbier, station poste"
+  ],
+  "relationen": [
+   -1000513,
+   -1000514
+  ],
+  "enden": [
+   [
+    46.0967,
+    7.2283,
+    "station poste"
+   ],
+   [
+    46.0514,
+    7.2643,
+    "village"
+   ],
+   [
+    46.079,
+    7.2144,
+    "gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_TMR_274": {
+  "id": "bus_TMR_274",
+  "label": "274",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9916,
+   7.168
+  ],
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 274: Liddes → Petit Vichères, Le Chapelet",
+   "Bus 274: Petit Vichères, Le Chapelet → Liddes",
+   "Bus 274: Orsières, gare → Petit Vichères, Le Chapelet",
+   "Bus 274: Petit Vichères, Le Chapelet → Orsières, gare"
+  ],
+  "relationen": [
+   -1000515,
+   -1000516,
+   -1000517,
+   -1000518
+  ],
+  "enden": [
+   [
+    45.9928,
+    7.184,
+    "Liddes"
+   ],
+   [
+    45.9921,
+    7.1624,
+    "Le Chapelet"
+   ],
+   [
+    46.0274,
+    7.1439,
+    "gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_TMR_276": {
+  "id": "bus_TMR_276",
+  "label": "276",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9511,
+   7.1047
+  ],
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 276: Praz-de-Fort, Branche d'en-Bas → La Fouly VS, Télésiège",
+   "Bus 276: La Fouly VS, Télésiège → Praz-de-Fort, Branche d'en-Bas"
+  ],
+  "relationen": [
+   -1000519,
+   -1000520
+  ],
+  "enden": [
+   [
+    45.9669,
+    7.1129,
+    "Branche d'en-Bas"
+   ],
+   [
+    45.9319,
+    7.0988,
+    "Télésiège"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_TMR_6": {
+  "id": "bus_TMR_6",
+  "label": "6",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1057,
+   7.2252
+  ],
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 6: Verbier, Médran → Verbier, Carrefour",
+   "Bus 6: Verbier, Carrefour → Verbier, Médran",
+   "Bus 6: Verbier, Carrefour → Verbier, Mondzeu"
+  ],
+  "relationen": [
+   -1000521,
+   -1000522,
+   -1000523
+  ],
+  "enden": [
+   [
+    46.0936,
+    7.2332,
+    "Médran"
+   ],
+   [
+    46.1014,
+    7.2421,
+    "Carrefour"
+   ],
+   [
+    46.0964,
+    7.2282,
+    "Mondzeu"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_TSD_asdt_365": {
+  "id": "bus_TSD_asdt_365",
+  "label": "365",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TSD-asdt",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1939,
+   7.3387
+  ],
+  "betreiber_osm": [
+   "TSD-asdt"
+  ],
+  "namen": [
+   "Bus 365: Veysonnaz, bif. Clèbes → Veysonnaz, parking Magrappé",
+   "Bus 365: Veysonnaz, parking Magrappé → Veysonnaz, station",
+   "Bus 365: Veysonnaz, parking Magrappé → Veysonnaz, bif. Clèbes"
+  ],
+  "relationen": [
+   -1000574,
+   -1000575,
+   -1000576
+  ],
+  "enden": [
+   [
+    46.1947,
+    7.3349,
+    "bif. Clèbes"
+   ],
+   [
+    46.196,
+    7.3521,
+    "parking Magrappé"
+   ],
+   [
+    46.1951,
+    7.341,
+    "station"
+   ],
+   [
+    46.1945,
+    7.3349,
+    "bif. Clèbes"
+   ]
+  ],
+  "verlauf": "Fahrplan"
  }
 }

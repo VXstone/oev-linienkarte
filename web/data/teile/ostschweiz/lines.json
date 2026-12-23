@@ -49,7 +49,8 @@
     8.8822,
     "Sonnmatt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Stadtwerke_Konstanz_9A": {
   "id": "bus_Stadtwerke_Konstanz_9A",
@@ -80,7 +81,8 @@
     9.1862,
     "Universität"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Stadtwerke_Konstanz_1": {
   "id": "bus_Stadtwerke_Konstanz_1",
@@ -116,7 +118,8 @@
     9.1771,
     "Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_941": {
   "id": "bus_BOS_941",
@@ -159,7 +162,8 @@
     9.4321,
     "Arbon Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_766": {
   "id": "bus_PostAuto_AG_766",
@@ -249,7 +253,8 @@
     8.9325,
     "Steg Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_765~47.35_9.05": {
   "id": "bus_PostAuto_AG_765~47.35_9.05",
@@ -298,7 +303,8 @@
     9.075,
     "Bütschwil Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_9": {
   "id": "bus_VBSG_9",
@@ -369,7 +375,8 @@
     9.3707,
     "St. Gallen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_185": {
   "id": "bus_PostAuto_AG_185",
@@ -412,7 +419,8 @@
     9.1739,
     "St. Peterzell Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Landbus_Unterland_140": {
   "id": "bus_Landbus_Unterland_140",
@@ -455,7 +463,8 @@
     9.5927,
     "Gaißau Kesslerplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Landbus_Unterland_141": {
   "id": "bus_Landbus_Unterland_141",
@@ -498,7 +507,8 @@
     9.6645,
     "Lustenau Bahnhofstraße"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_5": {
   "id": "bus_VBSG_5",
@@ -546,7 +556,8 @@
     9.377,
     "Rotmonten"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_1": {
   "id": "bus_VBSG_1",
@@ -594,7 +605,8 @@
     9.4083,
     "Stephanshorn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_3": {
   "id": "bus_VBSG_3",
@@ -651,7 +663,8 @@
     9.3881,
     "Wittenbach Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_6": {
   "id": "bus_VBSG_6",
@@ -694,7 +707,8 @@
     9.3972,
     "Bach St. Georgen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_8": {
   "id": "bus_VBSG_8",
@@ -737,7 +751,8 @@
     9.4057,
     "Neudorf/Rorschacher Strasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_726": {
   "id": "bus_PostAuto_AG_726",
@@ -803,7 +818,8 @@
     9.1119,
     "Zuzwil Industrie"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_182~47.34_9.22": {
   "id": "bus_PostAuto_AG_182~47.34_9.22",
@@ -860,7 +876,8 @@
     9.1735,
     "St. Peterzell Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Landbus_Unterland_164": {
   "id": "bus_Landbus_Unterland_164",
@@ -908,7 +925,8 @@
     9.6453,
     "Viscose-Park"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_12E": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_12E",
@@ -951,7 +969,8 @@
     9.5211,
     "Vaduz Städtle"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_13": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_13",
@@ -994,7 +1013,8 @@
     9.5685,
     "Schaanwald Zollamt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_825": {
   "id": "bus_PostAuto_AG_825",
@@ -1032,7 +1052,8 @@
     8.8963,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Landbus_Unterland_160": {
   "id": "bus_Landbus_Unterland_160",
@@ -1080,7 +1101,8 @@
     9.7383,
     "Dornbirn Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Landbus_Unterland_163": {
   "id": "bus_Landbus_Unterland_163",
@@ -1128,7 +1150,8 @@
     9.7386,
     "Dornbirn Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_323": {
   "id": "bus_BOS_323",
@@ -1185,7 +1208,8 @@
     9.6554,
     "Diepoldsau Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_335": {
   "id": "bus_BOS_335",
@@ -1261,7 +1285,8 @@
     9.5712,
     "Oberriet Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_411": {
   "id": "bus_BOS_411",
@@ -1318,7 +1343,8 @@
     9.5045,
     "Sennwald Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_412": {
   "id": "bus_BOS_412",
@@ -1370,7 +1396,8 @@
     9.4221,
     "Lehn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_441": {
   "id": "bus_PostAuto_AG_441",
@@ -1426,38 +1453,8 @@
     9.3478,
     "Flums Bahnhof"
    ]
-  ]
- },
- "bus_PostAuto_AG_440~47.08_9.35": {
-  "id": "bus_PostAuto_AG_440~47.08_9.35",
-  "label": "440",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": "Ostwind",
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   47.0759,
-   9.3478
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 440: Flums, Bahnhof → Flumserberg Portels → Flums, Bahnhof"
-  ],
-  "relationen": [
-   2531674
-  ],
-  "enden": [
-   [
-    47.0965,
-    9.3478,
-    "Flums Bahnhof"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_725": {
   "id": "bus_PostAuto_AG_725",
@@ -1514,7 +1511,8 @@
     9.1621,
     "Zuckenriet Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_740": {
   "id": "bus_PostAuto_AG_740",
@@ -1557,7 +1555,8 @@
     9.2419,
     "Bischofszell Stadt Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_741": {
   "id": "bus_PostAuto_AG_741",
@@ -1613,7 +1612,8 @@
     9.1307,
     "Uzwil Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_940": {
   "id": "bus_BOS_940",
@@ -1680,7 +1680,8 @@
     9.3791,
     "Romanshorn Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_183~47.36_9.26": {
   "id": "bus_PostAuto_AG_183~47.36_9.26",
@@ -1723,7 +1724,8 @@
     9.2765,
     "Herisau Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_1": {
   "id": "bus_VBSH_1",
@@ -1761,7 +1763,8 @@
     8.6513,
     "Waldfriedhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_605": {
   "id": "bus_PostAuto_AG_605",
@@ -1799,7 +1802,8 @@
     8.6781,
     "Andelfingen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_621~47.63_8.70": {
   "id": "bus_PostAuto_AG_621~47.63_8.70",
@@ -1847,7 +1851,8 @@
     8.6562,
     "Marthalen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_806": {
   "id": "bus_PostAuto_AG_806",
@@ -1894,7 +1899,8 @@
     8.8935,
     "Neubrunn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_630~47.67_8.64": {
   "id": "bus_PostAuto_AG_630~47.67_8.64",
@@ -1939,7 +1945,8 @@
     8.6336,
     "Schaffhausen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_632~47.69_8.64": {
   "id": "bus_PostAuto_AG_632~47.69_8.64",
@@ -1977,7 +1984,8 @@
     8.654,
     "Lindenbuck"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_847": {
   "id": "bus_PostAuto_AG_847",
@@ -2020,7 +2028,8 @@
     8.7527,
     "Diessenhofen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_3": {
   "id": "bus_VBSH_3",
@@ -2060,7 +2069,8 @@
     8.6187,
     "Sommerwies"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_4": {
   "id": "bus_VBSH_4",
@@ -2100,7 +2110,8 @@
     8.6495,
     "Gruben"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_5": {
   "id": "bus_VBSH_5",
@@ -2143,7 +2154,8 @@
     8.6324,
     "Schaffhausen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_7": {
   "id": "bus_VBSH_7",
@@ -2200,7 +2212,8 @@
     8.6328,
     "Schaffhausen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_8": {
   "id": "bus_VBSH_8",
@@ -2243,7 +2256,8 @@
     8.6334,
     "Schaffhausen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_22": {
   "id": "bus_VBSH_22",
@@ -2293,7 +2307,8 @@
     8.6315,
     "Schaffhausen Bahnhof Nord"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_23": {
   "id": "bus_VBSH_23",
@@ -2365,7 +2380,8 @@
     8.6334,
     "Schaffhausen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_21": {
   "id": "bus_VBSH_21",
@@ -2443,7 +2459,8 @@
     8.4861,
     "Schleitheim Gemeindehaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_24": {
   "id": "bus_VBSH_24",
@@ -2518,7 +2535,8 @@
     8.6333,
     "Schaffhausen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_25": {
   "id": "bus_VBSH_25",
@@ -2584,7 +2602,8 @@
     8.7222,
     "Dörflingen Kirche"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SBF_803": {
   "id": "bus_SBF_803",
@@ -2643,7 +2662,8 @@
     8.897,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SBF_802": {
   "id": "bus_SBF_802",
@@ -2695,7 +2715,8 @@
     8.8626,
     "Sandbüel"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SBF_804": {
   "id": "bus_SBF_804",
@@ -2738,7 +2759,8 @@
     8.9215,
     "Obholz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SBF_805": {
   "id": "bus_SBF_805",
@@ -2803,7 +2825,8 @@
     8.8931,
     "Walzmühle"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_442": {
   "id": "bus_BOS_442",
@@ -2841,7 +2864,8 @@
     9.3478,
     "Flums Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_443": {
   "id": "bus_BOS_443",
@@ -2884,7 +2908,8 @@
     9.2845,
     "Reha-Klinik"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Landbus_Unterland_186": {
   "id": "bus_Landbus_Unterland_186",
@@ -2917,7 +2942,8 @@
     9.6811,
     "Hohenems Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VSK_902": {
   "id": "bus_VSK_902",
@@ -2999,7 +3025,8 @@
     9.1755,
     "Bärenplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_190": {
   "id": "bus_PostAuto_AG_190",
@@ -3060,7 +3087,8 @@
     9.406,
     "Neudorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Stadtbus_Tuttlingen_Klink_GmbH_200_H_ribus": {
   "id": "bus_Stadtbus_Tuttlingen_Klink_GmbH_200_H_ribus",
@@ -3108,7 +3136,8 @@
     8.8573,
     "Stein am Rhein Untertor"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_REGO_729": {
   "id": "bus_REGO_729",
@@ -3148,7 +3177,8 @@
     9.0413,
     "Wil Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_121": {
   "id": "bus_PostAuto_AG_121",
@@ -3221,7 +3251,8 @@
     9.3707,
     "St. Gallen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_727": {
   "id": "bus_PostAuto_AG_727",
@@ -3292,64 +3323,8 @@
     9.1988,
     "Niederwil Dorf"
    ]
-  ]
- },
- "bus_PostAuto_AG_181": {
-  "id": "bus_PostAuto_AG_181",
-  "label": "181",
-  "color": "91b6d4",
-  "farbquelle": "Postauto – liniennetzplan appenzell 27 (13. Dezember 2026)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": "Ostwind",
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   47.3881,
-   9.3453
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 181: Herisau → Trogen",
-   "Bus 181: Trogen → Herisau",
-   "Bus 181: Trogen → Reutenen → Herisau",
-   "Bus 181: Lustmühle → Trogen"
-  ],
-  "relationen": [
-   3434931,
-   3434932,
-   11920524,
-   11920526
-  ],
-  "enden": [
-   [
-    47.3898,
-    9.2764,
-    "Herisau Bahnhof"
-   ],
-   [
-    47.4073,
-    9.4616,
-    "Trogen Bahnhof"
-   ],
-   [
-    47.4073,
-    9.4617,
-    "Trogen Bahnhof"
-   ],
-   [
-    47.3897,
-    9.2765,
-    "Herisau Bahnhof"
-   ],
-   [
-    47.4,
-    9.3592,
-    "Lustmühle Bahnhof"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_730": {
   "id": "bus_PostAuto_AG_730",
@@ -3392,7 +3367,8 @@
     9.1306,
     "Uzwil Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_180~47.38_9.33": {
   "id": "bus_PostAuto_AG_180~47.38_9.33",
@@ -3444,7 +3420,8 @@
     9.2765,
     "Herisau Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_230": {
   "id": "bus_PostAuto_AG_230",
@@ -3494,7 +3471,8 @@
     9.5352,
     "Heiden Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_229": {
   "id": "bus_PostAuto_AG_229",
@@ -3542,7 +3520,8 @@
     9.5352,
     "Heiden Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Landbus_Unterland_166": {
   "id": "bus_Landbus_Unterland_166",
@@ -3585,7 +3564,8 @@
     9.6578,
     "Lustenau Raiffeisenstraße"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Landbus_Unterland_174": {
   "id": "bus_Landbus_Unterland_174",
@@ -3628,7 +3608,8 @@
     9.6545,
     "Hohenems Rheinauen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Landbus_Oberes_Rheintal_461": {
   "id": "bus_Landbus_Oberes_Rheintal_461",
@@ -3676,7 +3657,8 @@
     9.6375,
     "Götzis Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_120": {
   "id": "bus_PostAuto_AG_120",
@@ -3748,68 +3730,8 @@
     9.3709,
     "St. Gallen Bahnhof"
    ]
-  ]
- },
- "bus_PostAuto_AG_191": {
-  "id": "bus_PostAuto_AG_191",
-  "label": "191",
-  "color": "91b6d4",
-  "farbquelle": "Postauto – liniennetzplan appenzell 27 (13. Dezember 2026)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": "Ostwind",
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   47.3306,
-   9.4361
   ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 191: Eggerstanden → Moren → Appenzell",
-   "Bus 191: Appenzell → Moren → Eggerstanden",
-   "Bus 191: Eggerstanden → Bleichenwald → Appenzell",
-   "Bus 191: Appenzell → Bleichenwald → Eggerstanden",
-   "Bus 191: Appenzell → Teufen AR",
-   "Bus 191: Teufen AR → Appenzell"
-  ],
-  "relationen": [
-   3496174,
-   3496175,
-   3506190,
-   3508521,
-   11928304,
-   11928305
-  ],
-  "enden": [
-   [
-    47.3313,
-    9.4669,
-    "Eggerstanden Kirche"
-   ],
-   [
-    47.3288,
-    9.4094,
-    "Appenzell Bahnhof"
-   ],
-   [
-    47.3288,
-    9.4095,
-    "Appenzell Bahnhof"
-   ],
-   [
-    47.3313,
-    9.467,
-    "Eggerstanden Kirche"
-   ],
-   [
-    47.3902,
-    9.39,
-    "Teufen Bahnhof"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_192~47.30_9.44": {
   "id": "bus_PostAuto_AG_192~47.30_9.44",
@@ -3852,7 +3774,8 @@
     9.4568,
     "Kastenbahn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_222~47.46_9.56": {
   "id": "bus_PostAuto_AG_222~47.46_9.56",
@@ -3900,7 +3823,8 @@
     9.5352,
     "Heiden Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_223~47.46_9.57": {
   "id": "bus_PostAuto_AG_223~47.46_9.57",
@@ -3947,7 +3871,8 @@
     9.59,
     "Rheineck Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_224": {
   "id": "bus_PostAuto_AG_224",
@@ -4004,7 +3929,8 @@
     9.6512,
     "Rheinpark"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_225": {
   "id": "bus_PostAuto_AG_225",
@@ -4061,7 +3987,8 @@
     9.6512,
     "Rheinpark"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_226": {
   "id": "bus_PostAuto_AG_226",
@@ -4104,7 +4031,8 @@
     9.6359,
     "Rosenbergsaustrasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_333": {
   "id": "bus_BOS_333",
@@ -4171,7 +4099,8 @@
     9.5102,
     "Landmark"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_REGO_152": {
   "id": "bus_REGO_152",
@@ -4221,7 +4150,8 @@
     9.276,
     "Herisau Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBH_174": {
   "id": "bus_VBH_174",
@@ -4264,7 +4194,8 @@
     9.282,
     "Säge"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBH_175": {
   "id": "bus_VBH_175",
@@ -4307,7 +4238,8 @@
     9.2516,
     "Ramsen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBH_176": {
   "id": "bus_VBH_176",
@@ -4345,7 +4277,8 @@
     9.2989,
     "Rohren"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBH_172": {
   "id": "bus_VBH_172",
@@ -4388,7 +4321,8 @@
     9.3069,
     "Saum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBH_173": {
   "id": "bus_VBH_173",
@@ -4436,7 +4370,8 @@
     9.276,
     "Herisau Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_REGO_158": {
   "id": "bus_REGO_158",
@@ -4488,7 +4423,8 @@
     9.3151,
     "Säntispark"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_REGO_171": {
   "id": "bus_REGO_171",
@@ -4551,7 +4487,8 @@
     9.2637,
     "Ifang"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_228": {
   "id": "bus_PostAuto_AG_228",
@@ -4608,7 +4545,8 @@
     9.5727,
     "Mohren"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_10": {
   "id": "bus_VBSG_10",
@@ -4660,7 +4598,8 @@
     9.3712,
     "St. Gallen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VSK_901": {
   "id": "bus_VSK_901",
@@ -4710,7 +4649,8 @@
     9.1754,
     "Bärenplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_REGO_151": {
   "id": "bus_REGO_151",
@@ -4780,7 +4720,8 @@
     9.37,
     "St. Gallen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VSK_903": {
   "id": "bus_VSK_903",
@@ -4837,7 +4778,8 @@
     9.1686,
     "Konstanzerstrasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VSK_905": {
   "id": "bus_VSK_905",
@@ -4868,7 +4810,8 @@
     9.1698,
     "Kreuzlingen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_823": {
   "id": "bus_PostAuto_AG_823",
@@ -4932,7 +4875,8 @@
     8.827,
     "Nussbaumen Schulhaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_834": {
   "id": "bus_PostAuto_AG_834",
@@ -4975,7 +4919,8 @@
     8.896,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_836": {
   "id": "bus_PostAuto_AG_836",
@@ -5025,7 +4970,8 @@
     8.8483,
     "Katholische Kirche"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_837": {
   "id": "bus_PostAuto_AG_837",
@@ -5072,7 +5018,8 @@
     9.0333,
     "Tobel-Affeltrangen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_838": {
   "id": "bus_PostAuto_AG_838",
@@ -5122,7 +5069,8 @@
     9.0092,
     "Wolfikon"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_822~47.58_8.84": {
   "id": "bus_PostAuto_AG_822~47.58_8.84",
@@ -5165,7 +5113,8 @@
     8.8955,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_733": {
   "id": "bus_BOS_733",
@@ -5217,7 +5166,8 @@
     9.0414,
     "Wil Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_734": {
   "id": "bus_BOS_734",
@@ -5269,7 +5219,8 @@
     9.0089,
     "Littenheid Klinik"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_432": {
   "id": "bus_BOS_432",
@@ -5325,7 +5276,8 @@
     9.4182,
     "Fabrik"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Stadtwerke_Konstanz_5": {
   "id": "bus_Stadtwerke_Konstanz_5",
@@ -5361,7 +5313,8 @@
     9.2084,
     "Bodensee-Therme Konstanz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_S_dbadenbus_33": {
   "id": "bus_S_dbadenbus_33",
@@ -5413,7 +5366,8 @@
     8.821,
     "Petersburg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Stadtbus_Tuttlingen_Klink_GmbH_403": {
   "id": "bus_Stadtbus_Tuttlingen_Klink_GmbH_403",
@@ -5475,7 +5429,8 @@
     8.8375,
     "Rielasingen Kirche"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Stadtbus_Tuttlingen_Klink_GmbH_301": {
   "id": "bus_Stadtbus_Tuttlingen_Klink_GmbH_301",
@@ -5510,7 +5465,8 @@
     8.773,
     "2"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_URh_3820": {
   "id": "ferry_URh_3820",
@@ -5560,7 +5516,8 @@
     8.9689,
     "Hemmenhofen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_BSB_1": {
   "id": "ferry_BSB_1",
@@ -5596,7 +5553,8 @@
     9.2008,
     "Mainau (Bodensee)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_200": {
   "id": "bus_PostAuto_AG_200",
@@ -5653,7 +5611,8 @@
     9.4316,
     "Arbon Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_201~47.46_9.42": {
   "id": "bus_PostAuto_AG_201~47.46_9.42",
@@ -5701,7 +5660,8 @@
     9.4324,
     "Arbon Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_932": {
   "id": "bus_PostAuto_AG_932",
@@ -5744,7 +5704,8 @@
     9.1724,
     "Neukirch Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_732": {
   "id": "bus_BOS_732",
@@ -5796,7 +5757,8 @@
     9.0399,
     "Kirchberg Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_735": {
   "id": "bus_BOS_735",
@@ -5839,7 +5801,8 @@
     8.9223,
     "Bichelsee Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_908": {
   "id": "bus_PostAuto_AG_908",
@@ -5896,7 +5859,8 @@
     9.1767,
     "Schweizer Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_184": {
   "id": "bus_PostAuto_AG_184",
@@ -5944,7 +5908,8 @@
     9.2005,
     "Degersheim Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_768": {
   "id": "bus_PostAuto_AG_768",
@@ -6008,7 +5973,8 @@
     9.091,
     "Ganterschwil Alte Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_767": {
   "id": "bus_PostAuto_AG_767",
@@ -6051,7 +6017,8 @@
     9.091,
     "Ganterschwil Alte Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_750": {
   "id": "bus_PostAuto_AG_750",
@@ -6099,7 +6066,8 @@
     9.1838,
     "Isnyplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_751": {
   "id": "bus_PostAuto_AG_751",
@@ -6156,7 +6124,8 @@
     9.1898,
     "Flawil Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_27": {
   "id": "bus_VBSH_27",
@@ -6194,7 +6163,8 @@
     8.4841,
     "Osterfingen Lindenhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_301": {
   "id": "bus_BOS_301",
@@ -6232,7 +6202,8 @@
     9.6278,
     "Heerbrugg Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_321": {
   "id": "bus_BOS_321",
@@ -6294,7 +6265,8 @@
     9.6888,
     "Hohenems Schlossplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_920": {
   "id": "bus_PostAuto_AG_920",
@@ -6356,7 +6328,8 @@
     9.0103,
     "Müllheim Kirche"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_921~47.61_9.13": {
   "id": "bus_PostAuto_AG_921~47.61_9.13",
@@ -6401,7 +6374,8 @@
     9.1541,
     "Alterswilen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_924": {
   "id": "bus_PostAuto_AG_924",
@@ -6434,7 +6408,8 @@
     9.106,
     "Weinfelden Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_722": {
   "id": "bus_BOS_722",
@@ -6495,7 +6470,8 @@
     9.108,
     "Wuppenau Gemeindehaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_31": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_31",
@@ -6538,7 +6514,8 @@
     9.5249,
     "Ruggell Rathaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_36": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_36",
@@ -6600,7 +6577,8 @@
     9.5086,
     "Schaan Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_24": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_24",
@@ -6643,7 +6621,8 @@
     9.5216,
     "Vaduz Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_12": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_12",
@@ -6709,7 +6688,8 @@
     9.4423,
     "Gams Zentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_702": {
   "id": "bus_BOS_702",
@@ -6752,7 +6732,8 @@
     9.0629,
     "Rossrüti Schule"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_833": {
   "id": "bus_PostAuto_AG_833",
@@ -6790,7 +6771,8 @@
     9.0857,
     "Ermatingen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_706": {
   "id": "bus_BOS_706",
@@ -6852,7 +6834,8 @@
     9.0364,
     "Bronschhofen Gemeindehaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_420": {
   "id": "bus_BOS_420",
@@ -6914,7 +6897,8 @@
     9.4424,
     "Scheidweg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_400": {
   "id": "bus_BOS_400",
@@ -6961,7 +6945,8 @@
     9.4444,
     "Sargans Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_705": {
   "id": "bus_BOS_705",
@@ -7004,7 +6989,8 @@
     9.0348,
     "Himmelrich"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_11": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_11",
@@ -7063,7 +7049,8 @@
     9.5685,
     "Schaanwald Zollamt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_831": {
   "id": "bus_PostAuto_AG_831",
@@ -7106,7 +7093,8 @@
     9.0052,
     "Homburg Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_832": {
   "id": "bus_PostAuto_AG_832",
@@ -7163,7 +7151,8 @@
     9.044,
     "Raperswilen Schulhaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_736": {
   "id": "bus_BOS_736",
@@ -7220,7 +7209,8 @@
     8.9569,
     "Wallenwil Schulhaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_4": {
   "id": "bus_VBSG_4",
@@ -7270,7 +7260,8 @@
     9.3881,
     "Wittenbach Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_826": {
   "id": "bus_PostAuto_AG_826",
@@ -7322,7 +7313,8 @@
     8.8958,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_11": {
   "id": "bus_VBSG_11",
@@ -7376,7 +7368,8 @@
     9.3713,
     "St. Gallen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_9": {
   "id": "bus_VBSH_9",
@@ -7423,7 +7416,8 @@
     8.6568,
     "Kinepolis"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_6": {
   "id": "bus_VBSH_6",
@@ -7461,7 +7455,8 @@
     8.6574,
     "Buchthalen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_848": {
   "id": "bus_PostAuto_AG_848",
@@ -7504,7 +7499,8 @@
     8.7527,
     "Diessenhofen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_623~47.62_8.69": {
   "id": "bus_PostAuto_AG_623~47.62_8.69",
@@ -7547,7 +7543,8 @@
     8.7243,
     "Ossingen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_724": {
   "id": "bus_PostAuto_AG_724",
@@ -7613,7 +7610,8 @@
     9.1119,
     "Zuzwil Industrie"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_703": {
   "id": "bus_BOS_703",
@@ -7656,7 +7654,8 @@
     9.0543,
     "Neugruben"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_704": {
   "id": "bus_BOS_704",
@@ -7694,7 +7693,8 @@
     9.0418,
     "Wil Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_701": {
   "id": "bus_BOS_701",
@@ -7756,7 +7756,8 @@
     9.0567,
     "Wil Spital"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_REGO_155": {
   "id": "bus_REGO_155",
@@ -7807,7 +7808,8 @@
     9.2533,
     "Gossau Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_REGO_159": {
   "id": "bus_REGO_159",
@@ -7855,7 +7857,8 @@
     9.2533,
     "Gossau Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_761": {
   "id": "bus_BOS_761",
@@ -7917,7 +7920,8 @@
     9.04,
     "Kirchberg Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_728": {
   "id": "bus_PostAuto_AG_728",
@@ -7979,7 +7983,8 @@
     9.1621,
     "Zuckenriet Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_210": {
   "id": "bus_PostAuto_AG_210",
@@ -8029,7 +8034,8 @@
     9.4319,
     "Arbon Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_211~47.47_9.43": {
   "id": "bus_PostAuto_AG_211~47.47_9.43",
@@ -8077,7 +8083,8 @@
     9.3705,
     "St. Gallen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_681~47.50_8.88": {
   "id": "bus_PostAuto_AG_681~47.50_8.88",
@@ -8115,7 +8122,8 @@
     8.8633,
     "Elgg Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_829": {
   "id": "bus_PostAuto_AG_829",
@@ -8158,7 +8166,8 @@
     8.8963,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_242": {
   "id": "bus_PostAuto_AG_242",
@@ -8206,7 +8215,8 @@
     9.4198,
     "Schuppis"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_N65": {
   "id": "bus_PostAuto_AG_N65",
@@ -8242,7 +8252,8 @@
     8.7949,
     "Rietweg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_N69": {
   "id": "bus_PostAuto_AG_N69",
@@ -8280,7 +8291,8 @@
     8.6563,
     "Marthalen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_254": {
   "id": "bus_PostAuto_AG_254",
@@ -8337,7 +8349,8 @@
     9.3815,
     "Kantonsschule"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_722": {
   "id": "bus_PostAuto_AG_722",
@@ -8398,7 +8411,8 @@
     9.0413,
     "Wil Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_305": {
   "id": "bus_BOS_305",
@@ -8441,7 +8455,8 @@
     9.6513,
     "Rheinpark"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_819": {
   "id": "bus_PostAuto_AG_819",
@@ -8484,7 +8499,8 @@
     8.8963,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_251": {
   "id": "bus_BOS_251",
@@ -8532,7 +8548,8 @@
     9.4662,
     "Goldach Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_252": {
   "id": "bus_BOS_252",
@@ -8565,7 +8582,8 @@
     9.4659,
     "Goldach Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_253": {
   "id": "bus_BOS_253",
@@ -8617,7 +8635,8 @@
     9.4662,
     "Goldach Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SBF_814": {
   "id": "bus_SBF_814",
@@ -8648,7 +8667,8 @@
     8.897,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SBF_815": {
   "id": "bus_SBF_815",
@@ -8679,7 +8699,8 @@
     8.897,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SBF_813": {
   "id": "bus_SBF_813",
@@ -8710,7 +8731,8 @@
     8.8968,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SBF_812": {
   "id": "bus_SBF_812",
@@ -8753,7 +8775,8 @@
     8.8968,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_SBF_811": {
   "id": "bus_SBF_811",
@@ -8791,7 +8814,8 @@
     8.8968,
     "Frauenfeld Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_12": {
   "id": "bus_VBSG_12",
@@ -8848,7 +8872,8 @@
     9.3812,
     "Theater"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_2": {
   "id": "bus_VBSG_2",
@@ -8891,7 +8916,8 @@
     9.3325,
     "Wolfganghof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_7": {
   "id": "bus_VBSG_7",
@@ -8934,7 +8960,8 @@
     9.4057,
     "Neudorf/Rorschacher Strasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VSK_907": {
   "id": "bus_VSK_907",
@@ -8991,7 +9018,8 @@
     9.1277,
     "Hertler"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VSK_906": {
   "id": "bus_VSK_906",
@@ -9027,7 +9055,8 @@
     9.17,
     "Kreuzlingen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_923": {
   "id": "bus_PostAuto_AG_923",
@@ -9088,7 +9117,8 @@
     9.2575,
     "Altnau Kirche"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_925~47.63_9.22": {
   "id": "bus_PostAuto_AG_925~47.63_9.22",
@@ -9131,7 +9161,8 @@
     9.1767,
     "Schweizer Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_944": {
   "id": "bus_PostAuto_AG_944",
@@ -9169,7 +9200,8 @@
     9.2833,
     "Obersommeri Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_931": {
   "id": "bus_PostAuto_AG_931",
@@ -9207,7 +9239,8 @@
     9.2364,
     "Münsterlingen Spitaleingang"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_943": {
   "id": "bus_BOS_943",
@@ -9256,7 +9289,8 @@
     9.259,
     "Zihlschlacht Mitteldorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_942": {
   "id": "bus_BOS_942",
@@ -9303,7 +9337,8 @@
     9.278,
     "Strassenverkehrsamt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_950": {
   "id": "bus_PostAuto_AG_950",
@@ -9355,7 +9390,8 @@
     9.2421,
     "Bischofszell Stadt Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_302": {
   "id": "bus_BOS_302",
@@ -9398,7 +9434,8 @@
     9.6086,
     "Berneck Rathaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_353": {
   "id": "bus_BOS_353",
@@ -9434,7 +9471,8 @@
     9.6281,
     "Heerbrugg Bahnhof Ost"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_304": {
   "id": "bus_BOS_304",
@@ -9486,7 +9524,8 @@
     9.6281,
     "Heerbrugg Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_28": {
   "id": "bus_VBSH_28",
@@ -9529,7 +9568,8 @@
     8.5845,
     "Belvedere"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_429": {
   "id": "bus_BOS_429",
@@ -9560,7 +9600,8 @@
     9.4449,
     "Sargans Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_N76": {
   "id": "bus_VBSH_N76",
@@ -9600,45 +9641,8 @@
     8.6338,
     "Schaffhausen Bahnhof"
    ]
-  ]
- },
- "bus_VBSH_N77": {
-  "id": "bus_VBSH_N77",
-  "label": "N77",
-  "color": "000000",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "VBSH",
-  "network": "Ostwind",
-  "osm_farbe": "000000",
-  "mitte": [
-   47.6843,
-   8.518
   ],
-  "betreiber_osm": [
-   "VBSH"
-  ],
-  "namen": [
-   "Bus N77: Osterfingen → Schaffhausen",
-   "Bus N77: Schaffhausen → Osterfingen"
-  ],
-  "relationen": [
-   10949828,
-   10949829
-  ],
-  "enden": [
-   [
-    47.6621,
-    8.4841,
-    "Osterfingen Lindenhof"
-   ],
-   [
-    47.6989,
-    8.6334,
-    "Schaffhausen Bahnhof"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_BOS_431": {
   "id": "bus_BOS_431",
@@ -9681,7 +9685,8 @@
     9.4198,
     "Verrucano"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_430": {
   "id": "bus_BOS_430",
@@ -9712,7 +9717,8 @@
     9.4451,
     "Sargans Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_433": {
   "id": "bus_BOS_433",
@@ -9769,7 +9775,8 @@
     9.4199,
     "Verrucano"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_227~47.40_9.56": {
   "id": "bus_PostAuto_AG_227~47.40_9.56",
@@ -9817,7 +9824,8 @@
     9.5733,
     "Reute Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_205": {
   "id": "bus_PostAuto_AG_205",
@@ -9865,7 +9873,8 @@
     9.3585,
     "Häggenschwil-Winden Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_332": {
   "id": "bus_BOS_332",
@@ -9913,7 +9922,8 @@
     9.5564,
     "Altstätten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_331": {
   "id": "bus_BOS_331",
@@ -9968,7 +9978,8 @@
     9.5419,
     "Altstätten Rathaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_132~47.47_9.33": {
   "id": "bus_PostAuto_AG_132~47.47_9.33",
@@ -10003,7 +10014,8 @@
     9.3405,
     "Engelburg Dorfplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_154": {
   "id": "bus_PostAuto_AG_154",
@@ -10051,7 +10063,8 @@
     9.2525,
     "Arnegg Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_634": {
   "id": "bus_PostAuto_AG_634",
@@ -10094,7 +10107,8 @@
     8.6141,
     "Dachsen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_186": {
   "id": "bus_PostAuto_AG_186",
@@ -10144,7 +10158,8 @@
     9.1305,
     "Brunnadern-Neckertal Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_445": {
   "id": "bus_BOS_445",
@@ -10187,7 +10202,8 @@
     9.2555,
     "Unterterzen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_444": {
   "id": "bus_BOS_444",
@@ -10230,7 +10246,8 @@
     9.2152,
     "Murg Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_403": {
   "id": "bus_BOS_403",
@@ -10273,7 +10290,8 @@
     9.4349,
     "Berghaus"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_410": {
   "id": "bus_BOS_410",
@@ -10325,7 +10343,8 @@
     9.4424,
     "Gams Zentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_401": {
   "id": "bus_BOS_401",
@@ -10368,7 +10387,8 @@
     9.4849,
     "Bäckereistrasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_300": {
   "id": "bus_BOS_300",
@@ -10411,7 +10431,8 @@
     9.5381,
     "Altstätten Stadt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_797": {
   "id": "bus_PostAuto_AG_797",
@@ -10468,7 +10489,8 @@
     9.4423,
     "Gams Zentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_737": {
   "id": "bus_BOS_737",
@@ -10506,7 +10528,8 @@
     9.0414,
     "Wil Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_738": {
   "id": "bus_BOS_738",
@@ -10558,7 +10581,8 @@
     9.137,
     "Bichwil Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_44": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_44",
@@ -10594,7 +10618,8 @@
     9.5063,
     "Vaduz Schulzentrum"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_37": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_37",
@@ -10637,7 +10662,8 @@
     9.5028,
     "Bendern Post"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSG_B_derbus": {
   "id": "bus_VBSG_B_derbus",
@@ -10685,7 +10711,8 @@
     9.3909,
     "Dreilinden"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_739": {
   "id": "bus_BOS_739",
@@ -10728,7 +10755,8 @@
     8.9928,
     "Ebnet"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_REGO_731": {
   "id": "bus_REGO_731",
@@ -10766,7 +10794,8 @@
     9.0416,
     "Wil Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_N3": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_N3",
@@ -10802,7 +10831,8 @@
     9.5491,
     "Triesenberg Guferwald"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_N2": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_N2",
@@ -10838,7 +10868,8 @@
     9.5961,
     "Feldkirch Busplatz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_BSB_3": {
   "id": "ferry_BSB_3",
@@ -10874,7 +10905,8 @@
     9.1791,
     "Anlegestelle-BSB-Konstanz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Landbus_Unterland_165": {
   "id": "bus_Landbus_Unterland_165",
@@ -10917,7 +10949,8 @@
     9.599,
     "Gaißau Kirche"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_BSB_3820": {
   "id": "ferry_BSB_3820",
@@ -10955,7 +10988,8 @@
     9.0543,
     "Reichenau"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_1_101": {
   "id": "ferry_ohne_Betreiber_1_101",
@@ -10991,7 +11025,8 @@
     9.3015,
     "Walenstadt (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_Schiffsbetrieb_Walensee_AG_5": {
   "id": "ferry_Schiffsbetrieb_Walensee_AG_5",
@@ -11027,7 +11062,8 @@
     9.2533,
     "Unterterzen (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_Schiffsbetrieb_Walensee_AG_9": {
   "id": "ferry_Schiffsbetrieb_Walensee_AG_9",
@@ -11063,7 +11099,8 @@
     9.3015,
     "Walenstadt (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_19": {
   "id": "ferry_ohne_Betreiber_19",
@@ -11099,7 +11136,8 @@
     9.3015,
     "Walenstadt (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_125": {
   "id": "ferry_ohne_Betreiber_125",
@@ -11135,7 +11173,8 @@
     9.3015,
     "Walenstadt (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_15_105_109_115_119": {
   "id": "ferry_ohne_Betreiber_15_105_109_115_119",
@@ -11171,7 +11210,8 @@
     9.3015,
     "Walenstadt (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_Schiffsbetrieb_Walensee_AG_2_102": {
   "id": "ferry_Schiffsbetrieb_Walensee_AG_2_102",
@@ -11207,7 +11247,8 @@
     9.0991,
     "Weesen (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_Schiffsbetrieb_Walensee_AG_10": {
   "id": "ferry_Schiffsbetrieb_Walensee_AG_10",
@@ -11243,7 +11284,8 @@
     9.0991,
     "Weesen (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_Schiffsbetrieb_Walensee_AG_6": {
   "id": "ferry_Schiffsbetrieb_Walensee_AG_6",
@@ -11279,7 +11321,8 @@
     9.2161,
     "Quinten"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_106_110": {
   "id": "ferry_ohne_Betreiber_106_110",
@@ -11315,7 +11358,8 @@
     9.0991,
     "Weesen (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_116_126": {
   "id": "ferry_ohne_Betreiber_116_126",
@@ -11351,7 +11395,8 @@
     9.0991,
     "Weesen (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_16_20_120": {
   "id": "ferry_ohne_Betreiber_16_20_120",
@@ -11387,7 +11432,8 @@
     9.0991,
     "Weesen (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_205_210_215_225_230_250_260_265_270_275": {
   "id": "ferry_ohne_Betreiber_205_210_215_225_230_250_260_265_270_275",
@@ -11418,7 +11464,8 @@
     9.2112,
     "Murg West (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_410_415_425_430_440_450_465_470_480_485": {
   "id": "ferry_ohne_Betreiber_410_415_425_430_440_450_465_470_480_485",
@@ -11449,7 +11496,8 @@
     9.2112,
     "Murg West (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_207": {
   "id": "bus_PostAuto_AG_207",
@@ -11492,7 +11540,8 @@
     9.4319,
     "Arbon Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_N3": {
   "id": "bus_VBSH_N3",
@@ -11530,7 +11579,8 @@
     8.6324,
     "Schaffhausen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_N4": {
   "id": "bus_VBSH_N4",
@@ -11568,7 +11618,8 @@
     8.6328,
     "Schaffhausen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_N2": {
   "id": "bus_VBSH_N2",
@@ -11611,7 +11662,8 @@
     8.6333,
     "Schaffhausen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_N1": {
   "id": "bus_VBSH_N1",
@@ -11649,7 +11701,8 @@
     8.6333,
     "Schaffhausen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_352": {
   "id": "bus_BOS_352",
@@ -11685,7 +11738,8 @@
     9.6281,
     "Heerbrugg Bahnhof Ost"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_3801_Hagnau_Immenstaad_Immenstaad": {
   "id": "ferry_ohne_Betreiber_3801_Hagnau_Immenstaad_Immenstaad",
@@ -11716,7 +11770,8 @@
     9.3676,
     "Immenstaad"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SBS_3800_Rorschach_Wasserburg_Lindau": {
   "id": "ferry_SBS_3800_Rorschach_Wasserburg_Lindau",
@@ -11747,7 +11802,8 @@
     9.4936,
     "Rorschach Hafen (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_3810": {
   "id": "ferry_ohne_Betreiber_3810",
@@ -11783,7 +11839,8 @@
     9.4842,
     "Friedrichshafen Fähre"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SBS_3810": {
   "id": "ferry_SBS_3810",
@@ -11819,7 +11876,8 @@
     9.3811,
     "Romanshorn Autoquai"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SBS_3830": {
   "id": "ferry_SBS_3830",
@@ -11859,7 +11917,8 @@
     9.4936,
     "Rorschach Hafen (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SBS_3800": {
   "id": "ferry_SBS_3800",
@@ -11947,7 +12006,8 @@
     9.1824,
     "Kreuzlingen Platz 1"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SBS_DLE": {
   "id": "ferry_SBS_DLE",
@@ -11989,7 +12049,8 @@
     9.3803,
     "Romanshorn (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SBS_LA": {
   "id": "ferry_SBS_LA",
@@ -12027,7 +12088,8 @@
     9.3803,
     "Romanshorn (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_LA": {
   "id": "ferry_ohne_Betreiber_LA",
@@ -12063,7 +12125,8 @@
     9.4402,
     "Arbon (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SBS_3801": {
   "id": "ferry_SBS_3801",
@@ -12101,7 +12164,8 @@
     9.3676,
     "Immenstaad"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_SBS_MA": {
   "id": "ferry_SBS_MA",
@@ -12134,7 +12198,8 @@
     9.3803,
     "Romanshorn (See)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_Personenschiffahrt_Wilfried_Griess_M": {
   "id": "ferry_Personenschiffahrt_Wilfried_Griess_M",
@@ -12165,7 +12230,8 @@
     9.1799,
     "Anlegestelle-Möwe-Hafen-Konstanz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_Katamaran_Reederei_Bodensee_Kat": {
   "id": "ferry_Katamaran_Reederei_Bodensee_Kat",
@@ -12204,7 +12270,8 @@
     9.4828,
     "Anlegestelle-Katamaran-Friedrichshafen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_Schifffahrt_Lang_SeeS": {
   "id": "ferry_Schifffahrt_Lang_SeeS",
@@ -12235,7 +12302,8 @@
     9.002,
     "Horn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_ohne_Betreiber_SAE_SOL": {
   "id": "ferry_ohne_Betreiber_SAE_SOL",
@@ -12271,7 +12339,8 @@
     9.0474,
     "Solarfähre Mannenbach"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_https_am4962_wixsite_com_solarfaehre_rau_SAE_SOL": {
   "id": "ferry_https_am4962_wixsite_com_solarfaehre_rau_SAE_SOL",
@@ -12307,7 +12376,8 @@
     9.0474,
     "Solarfähre Mannenbach"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_322": {
   "id": "bus_BOS_322",
@@ -12350,7 +12420,8 @@
     9.5564,
     "Altstätten Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_BSB_3804": {
   "id": "ferry_BSB_3804",
@@ -12405,7 +12476,8 @@
     9.2712,
     "Meersburg Platz 1"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_BSB_3802": {
   "id": "ferry_BSB_3802",
@@ -12467,7 +12539,8 @@
     9.4835,
     "Friedrichshafen 6"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_415": {
   "id": "bus_BOS_415",
@@ -12510,7 +12583,8 @@
     9.4912,
     "Industriestrasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_REGO_150": {
   "id": "bus_REGO_150",
@@ -12558,7 +12632,8 @@
     9.2533,
     "Gossau Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VBSH_10": {
   "id": "bus_VBSH_10",
@@ -12601,7 +12676,8 @@
     8.632,
     "Schaffhausen Bahnhof Nord"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_820": {
   "id": "bus_BOS_820",
@@ -12653,7 +12729,8 @@
     8.9809,
     "Steckborn Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_38": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_38",
@@ -12689,7 +12766,8 @@
     9.5417,
     "Nendeln Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_N90": {
   "id": "bus_BOS_N90",
@@ -12732,7 +12810,8 @@
     9.0833,
     "Lichtensteig Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_REGO_N72": {
   "id": "bus_REGO_N72",
@@ -12770,7 +12849,8 @@
     9.0415,
     "Wil Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_BOS_N31": {
   "id": "bus_BOS_N31",
@@ -12813,6 +12893,1065 @@
     9.628,
     "Heerbrugg Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
+ },
+ "bus_BOS_435": {
+  "id": "bus_BOS_435",
+  "label": "435",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BOS",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0465,
+   9.4197
+  ],
+  "betreiber_osm": [
+   "BOS"
+  ],
+  "namen": [
+   "Bus 435: Heiligkreuz (Mels), Untergasse → Wangs, Talstation Pizolbahn",
+   "Bus 435: Wangs, Talstation Pizolbahn → Heiligkreuz (Mels), Untergasse"
+  ],
+  "relationen": [
+   -1000050,
+   -1000051
+  ],
+  "enden": [
+   [
+    47.0595,
+    9.4106,
+    "Untergasse"
+   ],
+   [
+    47.0287,
+    9.4323,
+    "Talstation Pizolbahn"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_BOS_700": {
+  "id": "bus_BOS_700",
+  "label": "700",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BOS",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4709,
+   9.0466
+  ],
+  "betreiber_osm": [
+   "BOS"
+  ],
+  "namen": [
+   "Bus 700: Wil SG, Bahnhof → Wil SG, Gruben",
+   "Bus 700: Wil SG, Bahnhof → Wil SG, Wilerwald",
+   "Bus 700: Wil SG, Bahnhof → Wilen bei Wil, Gemeindezentrum",
+   "Bus 700: Wil SG, Bahnhof → Bronschhofen, Himmelrich",
+   "Bus 700: Wil SG, Bahnhof → Wil SG, Reuttistrasse",
+   "Bus 700: Wil SG, Bahnhof → Wil SG, Neulanden",
+   "Bus 700: Wil SG, Bahnhof → Rossrüti, Altersheim",
+   "Bus 700: Wil SG, Reuttistrasse → Wil SG, Bahnhof",
+   "Bus 700: Wil SG, Wilerwald → Wil SG, Bahnhof",
+   "Bus 700: Bronschhofen, Himmelrich → Wil SG, Bahnhof",
+   "Bus 700: Wilen bei Wil, Gemeindezentrum → Wil SG, Bahnhof",
+   "Bus 700: Wil SG, Neugruben → Wil SG, Bahnhof"
+  ],
+  "relationen": [
+   -1000052,
+   -1000053,
+   -1000054,
+   -1000055,
+   -1000056,
+   -1000057,
+   -1000058,
+   -1000059,
+   -1000060,
+   -1000061,
+   -1000062,
+   -1000063
+  ],
+  "enden": [
+   [
+    47.4627,
+    9.0417,
+    "Bahnhof"
+   ],
+   [
+    47.4732,
+    9.0508,
+    "Gruben"
+   ],
+   [
+    47.4648,
+    9.0672,
+    "Wilerwald"
+   ],
+   [
+    47.4522,
+    9.033,
+    "Gemeindezentrum"
+   ],
+   [
+    47.4832,
+    9.0347,
+    "Himmelrich"
+   ],
+   [
+    47.4592,
+    9.0558,
+    "Reuttistrasse"
+   ],
+   [
+    47.4682,
+    9.0587,
+    "Neulanden"
+   ],
+   [
+    47.4737,
+    9.0606,
+    "Altersheim"
+   ],
+   [
+    47.4627,
+    9.0413,
+    "Bahnhof"
+   ],
+   [
+    47.4754,
+    9.0542,
+    "Neugruben"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_BOS_N32": {
+  "id": "bus_BOS_N32",
+  "label": "N32",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BOS",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3653,
+   9.6061
+  ],
+  "betreiber_osm": [
+   "BOS"
+  ],
+  "namen": [
+   "Bus N32: Heerbrugg, Bahnhof → Sennwald, Post",
+   "Bus N32: Heerbrugg, Bahnhof → Oberriet SG, Oberdorf",
+   "Bus N32: Altstätten SG, Rathaus → Heerbrugg, Bahnhof",
+   "Bus N32: Oberriet SG, Oberdorf → Heerbrugg, Bahnhof"
+  ],
+  "relationen": [
+   -1000064,
+   -1000065,
+   -1000066,
+   -1000067
+  ],
+  "enden": [
+   [
+    47.4109,
+    9.6279,
+    "Bahnhof"
+   ],
+   [
+    47.2615,
+    9.5045,
+    "Post"
+   ],
+   [
+    47.3156,
+    9.5632,
+    "Oberdorf"
+   ],
+   [
+    47.378,
+    9.5418,
+    "Rathaus"
+   ],
+   [
+    47.3139,
+    9.5626,
+    "Oberdorf"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_BOS_N50": {
+  "id": "bus_BOS_N50",
+  "label": "N50",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BOS",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4808,
+   9.2542
+  ],
+  "betreiber_osm": [
+   "BOS"
+  ],
+  "namen": [
+   "Bus N50: Gossau SG, Bahnhof → Sulgen, Bahnhof",
+   "Bus N50: Sulgen, Bahnhof → Gossau SG, Bahnhof"
+  ],
+  "relationen": [
+   -1000068,
+   -1000069
+  ],
+  "enden": [
+   [
+    47.412,
+    9.2535,
+    "Bahnhof"
+   ],
+   [
+    47.5389,
+    9.184,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_BOS_N8": {
+  "id": "bus_BOS_N8",
+  "label": "N8",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BOS",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.6578,
+   9.1277
+  ],
+  "betreiber_osm": [
+   "BOS"
+  ],
+  "namen": [
+   "Bus N8: Ermatingen, Bahnhof → Kreuzlingen, Bahnhof",
+   "Bus N8: Kreuzlingen, Bahnhof → Ermatingen, Bahnhof",
+   "Bus N8: Steckborn, Bahnhof → Kreuzlingen, Bahnhof",
+   "Bus N8: Kreuzlingen, Bahnhof → Mannenbach-Salenstein, Bahnhof"
+  ],
+  "relationen": [
+   -1000070,
+   -1000071,
+   -1000072,
+   -1000073
+  ],
+  "enden": [
+   [
+    47.6698,
+    9.0857,
+    "Bahnhof"
+   ],
+   [
+    47.6523,
+    9.1697,
+    "Bahnhof"
+   ],
+   [
+    47.6647,
+    8.9809,
+    "Bahnhof"
+   ],
+   [
+    47.6735,
+    9.0526,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_191": {
+  "id": "bus_PostAuto_AG_191",
+  "label": "191",
+  "color": "91b6d4",
+  "farbquelle": "Postauto – liniennetzplan appenzell 27 (13. Dezember 2026)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3568,
+   9.3745
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 191: Teufen AR, Bahnhof → Appenzell, Bahnhof",
+   "Bus 191: Appenzell, Bahnhof → Teufen AR, Bahnhof",
+   "Bus 191: Eggerstanden, Kirche → Appenzell, Bahnhof",
+   "Bus 191: Appenzell, Bahnhof → Eggerstanden, Kirche"
+  ],
+  "relationen": [
+   -1000125,
+   -1000126,
+   -1000129,
+   -1000130,
+   -1000131,
+   -1000132
+  ],
+  "enden": [
+   [
+    47.3903,
+    9.3899,
+    "Bahnhof"
+   ],
+   [
+    47.3289,
+    9.4094,
+    "Bahnhof"
+   ],
+   [
+    47.3314,
+    9.4667,
+    "Kirche"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_440~47.08_9.35": {
+  "id": "bus_PostAuto_AG_440~47.08_9.35",
+  "label": "440",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0759,
+   9.3479
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 440: Flums, Bahnhof → Flums, Bahnhof"
+  ],
+  "relationen": [
+   -1000185
+  ],
+  "enden": [
+   [
+    47.0964,
+    9.3479,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_936": {
+  "id": "bus_PostAuto_AG_936",
+  "label": "936",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5657,
+   9.1219
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 936: Weinfelden, Bahnhof → Weinfelden, Muggenwinkel",
+   "Bus 936: Weinfelden, Muggenwinkel → Weinfelden, Bahnhof"
+  ],
+  "relationen": [
+   -1000348,
+   -1000349
+  ],
+  "enden": [
+   [
+    47.5666,
+    9.106,
+    "Bahnhof"
+   ],
+   [
+    47.5605,
+    9.113,
+    "Muggenwinkel"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_N24": {
+  "id": "bus_PostAuto_AG_N24",
+  "label": "N24",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4769,
+   9.5304
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus N24: Goldach, Bahnhof → Rheineck, Bahnhof",
+   "Bus N24: St. Gallen, Bahnhof → Rheineck, Bahnhof",
+   "Bus N24: Rheineck, Bahnhof → Goldach, Bahnhof",
+   "Bus N24: Rheineck, Bahnhof → St. Gallen, Bahnhof"
+  ],
+  "relationen": [
+   -1000396,
+   -1000398,
+   -1000399,
+   -1000400
+  ],
+  "enden": [
+   [
+    47.4738,
+    9.4659,
+    "Bahnhof"
+   ],
+   [
+    47.468,
+    9.5899,
+    "Bahnhof"
+   ],
+   [
+    47.4234,
+    9.3703,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_N6": {
+  "id": "bus_PostAuto_AG_N6",
+  "label": "N6",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4194,
+   9.3793
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus N6: St. Gallen, Bahnhof → St. Gallen, Bach St. Georgen",
+   "Bus N6: St. Gallen, Bach St. Georgen → St. Gallen, Bahnhof"
+  ],
+  "relationen": [
+   -1000415,
+   -1000416
+  ],
+  "enden": [
+   [
+    47.4234,
+    9.3703,
+    "Bahnhof"
+   ],
+   [
+    47.4146,
+    9.3973,
+    "Bach St. Georgen"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_RBL_945": {
+  "id": "bus_RBL_945",
+  "label": "945",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "RBL",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5183,
+   9.4353
+  ],
+  "betreiber_osm": [
+   "RBL"
+  ],
+  "namen": [
+   "Bus 945: Arbon, Bahnhof Ost → Arbon, Bahnhof Ost"
+  ],
+  "relationen": [
+   -1000439,
+   -1000440
+  ],
+  "enden": [
+   [
+    47.5114,
+    9.4333,
+    "Bahnhof Ost"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_REGO_23": {
+  "id": "bus_REGO_23",
+  "label": "23",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "REGO",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.365,
+   9.286
+  ],
+  "betreiber_osm": [
+   "REGO"
+  ],
+  "namen": [
+   "Bus 23: Urnäsch, Bahnhof → Gossau SG, Bahnhof",
+   "Bus 23: Gossau SG, Bahnhof → Urnäsch, Bahnhof"
+  ],
+  "relationen": [
+   -1000447,
+   -1000448
+  ],
+  "enden": [
+   [
+    47.3176,
+    9.2851,
+    "Bahnhof"
+   ],
+   [
+    47.4121,
+    9.2536,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_REGO_72": {
+  "id": "bus_REGO_72",
+  "label": "72",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "REGO",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.427,
+   9.083
+  ],
+  "betreiber_osm": [
+   "REGO"
+  ],
+  "namen": [
+   "Bus 72: Wil SG, Bahnhof → Uzwil, Bahnhof",
+   "Bus 72: Uzwil, Bahnhof → Wil SG, Bahnhof"
+  ],
+  "relationen": [
+   -1000449,
+   -1000450
+  ],
+  "enden": [
+   [
+    47.4627,
+    9.0413,
+    "Bahnhof"
+   ],
+   [
+    47.4359,
+    9.1307,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_SBF_NT": {
+  "id": "bus_SBF_NT",
+  "label": "NT",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SBF",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5604,
+   8.913
+  ],
+  "betreiber_osm": [
+   "SBF"
+  ],
+  "namen": [
+   "Bus NT: Frauenfeld, Bahnhof → Frauenfeld, Langfeldkreisel",
+   "Bus NT: Frauenfeld, Bahnhof → Gerlikon, Dorf",
+   "Bus NT: Frauenfeld, Bahnhof → Frauenfeld, Marktplatz"
+  ],
+  "relationen": [
+   -1000451,
+   -1000452,
+   -1000453
+  ],
+  "enden": [
+   [
+    47.558,
+    8.8969,
+    "Bahnhof"
+   ],
+   [
+    47.5666,
+    8.9083,
+    "Langfeldkreisel"
+   ],
+   [
+    47.5376,
+    8.878,
+    "Dorf"
+   ],
+   [
+    47.5545,
+    8.899,
+    "Marktplatz"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_VBSH_24R": {
+  "id": "bus_VBSH_24R",
+  "label": "24R",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBSH",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.7648,
+   8.6862
+  ],
+  "betreiber_osm": [
+   "VBSH"
+  ],
+  "namen": [
+   "Bus 24R: Thayngen, Bahnhof → Opfertshofen SH, Reiatstube",
+   "Bus 24R: Opfertshofen SH, Reiatstube → Thayngen, Bahnhof"
+  ],
+  "relationen": [
+   -1000640,
+   -1000641
+  ],
+  "enden": [
+   [
+    47.7457,
+    8.7044,
+    "Bahnhof"
+   ],
+   [
+    47.7746,
+    8.6588,
+    "Reiatstube"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_VBSH_28R": {
+  "id": "bus_VBSH_28R",
+  "label": "28R",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBSH",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.6917,
+   8.5648
+  ],
+  "betreiber_osm": [
+   "VBSH"
+  ],
+  "namen": [
+   "Bus 28R: Guntmadingen, Dorf → Beringen, Bahnhof",
+   "Bus 28R: Beringen, Bahnhof → Guntmadingen, Dorf"
+  ],
+  "relationen": [
+   -1000642,
+   -1000643
+  ],
+  "enden": [
+   [
+    47.6865,
+    8.5572,
+    "Dorf"
+   ],
+   [
+    47.6948,
+    8.5758,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_VBSH_41": {
+  "id": "bus_VBSH_41",
+  "label": "41",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBSH",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.7179,
+   8.5347
+  ],
+  "betreiber_osm": [
+   "VBSH"
+  ],
+  "namen": [
+   "Bus 41: Siblingen, Am Stei → Siblingen, Randenhaus",
+   "Bus 41: Siblingen, Randenhaus → Siblingen, Am Stei"
+  ],
+  "relationen": [
+   -1000644,
+   -1000645
+  ],
+  "enden": [
+   [
+    47.7144,
+    8.5171,
+    "Am Stei"
+   ],
+   [
+    47.7299,
+    8.5379,
+    "Randenhaus"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_VBSH_42": {
+  "id": "bus_VBSH_42",
+  "label": "42",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBSH",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.7417,
+   8.5894
+  ],
+  "betreiber_osm": [
+   "VBSH"
+  ],
+  "namen": [
+   "Bus 42: Hemmental, Dorfplatz → Hemmental, Mäserich (Randen)",
+   "Bus 42: Hemmental, Mäserich (Randen) → Hemmental, Dorfplatz"
+  ],
+  "relationen": [
+   -1000646,
+   -1000647
+  ],
+  "enden": [
+   [
+    47.7343,
+    8.5804,
+    "Dorfplatz"
+   ],
+   [
+    47.7469,
+    8.5618,
+    "Mäserich (Randen)"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_VBSH_8R": {
+  "id": "bus_VBSH_8R",
+  "label": "8R",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBSH",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.6952,
+   8.6443
+  ],
+  "betreiber_osm": [
+   "VBSH"
+  ],
+  "namen": [
+   "Bus 8R: Schaffhausen, Bahnhof → Schaffhausen, Im Freien"
+  ],
+  "relationen": [
+   -1000648
+  ],
+  "enden": [
+   [
+    47.698,
+    8.6328,
+    "Bahnhof"
+   ],
+   [
+    47.6916,
+    8.6612,
+    "Im Freien"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_VBSH_N77": {
+  "id": "bus_VBSH_N77",
+  "label": "N77",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBSH",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.7011,
+   8.4814
+  ],
+  "betreiber_osm": [
+   "VBSH"
+  ],
+  "namen": [
+   "Bus N77: Schaffhausen, Bahnhof → Trasadingen, Langwis",
+   "Bus N77: Trasadingen, Langwis → Schaffhausen, Bahnhof"
+  ],
+  "relationen": [
+   -1000649,
+   -1000650,
+   -1000651
+  ],
+  "enden": [
+   [
+    47.6992,
+    8.6338,
+    "Bahnhof"
+   ],
+   [
+    47.666,
+    8.4341,
+    "Langwis"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_14": {
+  "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_14",
+  "label": "14",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Verkehrsbetrieb LIECHTENSTEINmobil",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2008,
+   9.5446
+  ],
+  "betreiber_osm": [
+   "Verkehrsbetrieb LIECHTENSTEINmobil"
+  ],
+  "namen": [
+   "Bus 14: Schaan, Bahnhof → Feldkirch, Bahnhof",
+   "Bus 14: Feldkirch, Bahnhof → Schaan, Bahnhof",
+   "Bus 14: Vaduz, Post → Feldkirch, Bahnhof"
+  ],
+  "relationen": [
+   -1000674,
+   -1000675,
+   -1000676
+  ],
+  "enden": [
+   [
+    47.1683,
+    9.5084,
+    "Bahnhof"
+   ],
+   [
+    47.2414,
+    9.6039,
+    "Bahnhof"
+   ],
+   [
+    47.2416,
+    9.6036,
+    "Bahnhof"
+   ],
+   [
+    47.1685,
+    9.5086,
+    "Bahnhof"
+   ],
+   [
+    47.1388,
+    9.5217,
+    "Post"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_B": {
+  "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_B",
+  "label": "B",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Verkehrsbetrieb LIECHTENSTEINmobil",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2097,
+   9.5024
+  ],
+  "betreiber_osm": [
+   "Verkehrsbetrieb LIECHTENSTEINmobil"
+  ],
+  "namen": [
+   "Bus B: Schaanwald, Zollamt → Vaduz, Post"
+  ],
+  "relationen": [
+   -1000677
+  ],
+  "enden": [
+   [
+    47.2175,
+    9.5685,
+    "Zollamt"
+   ],
+   [
+    47.1381,
+    9.5217,
+    "Post"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_C": {
+  "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_C",
+  "label": "C",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Verkehrsbetrieb LIECHTENSTEINmobil",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0911,
+   9.5222
+  ],
+  "betreiber_osm": [
+   "Verkehrsbetrieb LIECHTENSTEINmobil"
+  ],
+  "namen": [
+   "Bus C: Balzers, Schlossweg → Vaduz, Post"
+  ],
+  "relationen": [
+   -1000678
+  ],
+  "enden": [
+   [
+    47.0667,
+    9.4973,
+    "Schlossweg"
+   ],
+   [
+    47.1381,
+    9.5217,
+    "Post"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_N1": {
+  "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_N1",
+  "label": "N1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Verkehrsbetrieb LIECHTENSTEINmobil",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1766,
+   9.5084
+  ],
+  "betreiber_osm": [
+   "Verkehrsbetrieb LIECHTENSTEINmobil"
+  ],
+  "namen": [
+   "Bus N1: Feldkirch, Busplatz → Balzers, Schlossweg"
+  ],
+  "relationen": [
+   -1000679
+  ],
+  "enden": [
+   [
+    47.2385,
+    9.5965,
+    "Busplatz"
+   ],
+   [
+    47.0665,
+    9.4975,
+    "Schlossweg"
+   ]
+  ],
+  "verlauf": "Fahrplan"
  }
 }

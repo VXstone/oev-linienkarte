@@ -59,7 +59,8 @@
     7.158,
     "Treyvaux, Le Pratzey"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_5": {
   "id": "bus_tpf_5",
@@ -102,7 +103,8 @@
     7.1182,
     "Villars-sur-Glâne, gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_129": {
   "id": "bus_tpf_129",
@@ -145,7 +147,8 @@
     7.1507,
     "Fribourg/Freiburg, gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_130": {
   "id": "bus_tpf_130",
@@ -175,7 +178,8 @@
     7.1976,
     "Tentlingen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_162": {
   "id": "bus_TPC_162",
@@ -206,7 +210,8 @@
     7.056,
     "Villars-sur-Ollon, Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_161": {
   "id": "bus_TPC_161",
@@ -241,7 +246,8 @@
     7.1371,
     "Solalex"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_164": {
   "id": "bus_TPC_164",
@@ -276,7 +282,8 @@
     7.0936,
     "Alpe des Chaux, Combe du Scex"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_12_180": {
   "id": "bus_PostAuto_AG_12_180",
@@ -336,7 +343,8 @@
     7.2837,
     "Gstaad Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_123": {
   "id": "bus_tpf_123",
@@ -374,7 +382,8 @@
     7.1507,
     "Fribourg/Freiburg, gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_127": {
   "id": "bus_tpf_127",
@@ -417,7 +426,8 @@
     7.1507,
     "Fribourg/Freiburg, gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_124": {
   "id": "bus_tpf_124",
@@ -474,7 +484,8 @@
     7.1507,
     "Fribourg/Freiburg, gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_120": {
   "id": "bus_tpf_120",
@@ -531,7 +542,8 @@
     7.2176,
     "Am Kreuz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_182": {
   "id": "bus_tpf_182",
@@ -592,7 +604,8 @@
     7.3022,
     "Heitenried, Dorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_181": {
   "id": "bus_tpf_181",
@@ -635,7 +648,8 @@
     7.1507,
     "Fribourg/Freiburg, gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_231": {
   "id": "bus_tpf_231",
@@ -673,7 +687,8 @@
     7.2001,
     "Bonnefontaine Village"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_172": {
   "id": "bus_TPC_172",
@@ -711,7 +726,8 @@
     7.0674,
     "La Forclaz village"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_143": {
   "id": "bus_TPC_143",
@@ -759,7 +775,8 @@
     6.9646,
     "E"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_145": {
   "id": "bus_TPC_145",
@@ -790,7 +807,8 @@
     6.9934,
     "Ollon VD, Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_144": {
   "id": "bus_TPC_144",
@@ -833,7 +851,8 @@
     6.9644,
     "Aigle Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_111": {
   "id": "bus_TPC_111",
@@ -881,7 +900,8 @@
     6.9643,
     "B"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_142~46.31_6.90": {
   "id": "bus_PostAuto_AG_142~46.31_6.90",
@@ -919,7 +939,8 @@
     6.8684,
     "Torgon, La Jorette"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_542": {
   "id": "bus_tpf_542",
@@ -962,7 +983,8 @@
     7.1028,
     "Corminboeuf, village"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_3": {
   "id": "bus_tpf_3",
@@ -1024,7 +1046,8 @@
     7.152,
     "Place de la Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_544": {
   "id": "bus_tpf_544",
@@ -1074,7 +1097,8 @@
     7.1507,
     "Fribourg/Freiburg, gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_192": {
   "id": "bus_PostAuto_AG_192",
@@ -1107,7 +1131,8 @@
     7.0024,
     "Saint-Maurice Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_4": {
   "id": "bus_tpf_4",
@@ -1150,7 +1175,8 @@
     7.1507,
     "Fribourg/Freiburg, gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_2": {
   "id": "bus_tpf_2",
@@ -1188,7 +1214,8 @@
     7.1784,
     "Schönberg Dunant"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_234": {
   "id": "bus_tpf_234",
@@ -1236,7 +1263,8 @@
     7.1507,
     "Fribourg/Freiburg, gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_1": {
   "id": "bus_tpf_1",
@@ -1274,7 +1302,8 @@
     7.1458,
     "Granges-Paccot, Portes de-Fribourg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_336": {
   "id": "bus_tpf_336",
@@ -1326,7 +1355,8 @@
     7.1508,
     "Fribourg/Freiburg, gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_361": {
   "id": "bus_tpf_361",
@@ -1364,7 +1394,8 @@
     7.1513,
     "Place de la Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_245": {
   "id": "bus_tpf_245",
@@ -1402,7 +1433,8 @@
     7.2875,
     "Jaun, Bergbahnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_6": {
   "id": "bus_tpf_6",
@@ -1445,7 +1477,8 @@
     7.1752,
     "Musy 4"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_339": {
   "id": "bus_tpf_339",
@@ -1495,7 +1528,8 @@
     7.0607,
     "Rosé Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_Transdev_10": {
   "id": "bus_Transdev_10",
@@ -1547,7 +1581,8 @@
     6.5775,
     "Gare SNCF"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_212": {
   "id": "bus_VMCV_212",
@@ -1590,7 +1625,8 @@
     6.8698,
     "Fenil Vieille Route"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_213": {
   "id": "bus_VMCV_213",
@@ -1638,7 +1674,8 @@
     6.8413,
     "Vevey Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_152": {
   "id": "bus_TPC_152",
@@ -1680,7 +1717,8 @@
     7.1106,
     "Pont de Nant"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_211": {
   "id": "bus_VMCV_211",
@@ -1723,7 +1761,8 @@
     6.8956,
     "Blonay Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TMR_Navette": {
   "id": "bus_TMR_Navette",
@@ -1761,45 +1800,8 @@
     6.9132,
     "Collecteur Ouest"
    ]
-  ]
- },
- "bus_TMR_230": {
-  "id": "bus_TMR_230",
-  "label": "230",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "TMR",
-  "network": "CH-VS",
-  "osm_farbe": null,
-  "mitte": [
-   46.073,
-   6.9567
   ],
-  "betreiber_osm": [
-   "TMR"
-  ],
-  "namen": [
-   "Bus 230: Lac d'Emosson => Finhaut, gare",
-   "Bus 230: Finhaut, gare => Lac d'Emosson"
-  ],
-  "relationen": [
-   5477305,
-   5477306
-  ],
-  "enden": [
-   [
-    46.068,
-    6.9364,
-    "Lac d'Émosson"
-   ],
-   [
-    46.0825,
-    6.9766,
-    "Finhaut"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_tpf_556": {
   "id": "bus_tpf_556",
@@ -1830,7 +1832,8 @@
     7.0117,
     "Domdidier Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_131~46.34_6.87": {
   "id": "bus_PostAuto_AG_131~46.34_6.87",
@@ -1878,7 +1881,8 @@
     6.8975,
     "Vouvry Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_216": {
   "id": "bus_VMCV_216",
@@ -1926,7 +1930,8 @@
     6.8413,
     "Vevey Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_382": {
   "id": "bus_PostAuto_AG_382",
@@ -1987,7 +1992,8 @@
     6.7655,
     "Puidoux Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_201": {
   "id": "bus_tpf_201",
@@ -2030,7 +2036,8 @@
     7.0739,
     "Le Closalet"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_201": {
   "id": "bus_VMCV_201",
@@ -2068,7 +2075,8 @@
     6.8362,
     "Vevey Funiculaire"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_202": {
   "id": "bus_VMCV_202",
@@ -2106,7 +2114,8 @@
     6.8475,
     "Charmontey"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_210": {
   "id": "bus_VMCV_210",
@@ -2154,7 +2163,8 @@
     6.9269,
     "Villeneuve Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_206": {
   "id": "bus_VMCV_206",
@@ -2197,7 +2207,8 @@
     6.9119,
     "Rue de la Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_204": {
   "id": "bus_VMCV_204",
@@ -2254,7 +2265,8 @@
     6.8941,
     "Chailly P+R"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_202": {
   "id": "bus_tpf_202",
@@ -2292,7 +2304,8 @@
     7.0112,
     "Le Maupas"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_203": {
   "id": "bus_tpf_203",
@@ -2330,7 +2343,8 @@
     7.0325,
     "Bulle Industrie"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_116": {
   "id": "bus_TPC_116",
@@ -2378,7 +2392,8 @@
     6.9645,
     "D"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_118": {
   "id": "bus_TPC_118",
@@ -2421,7 +2436,8 @@
     6.9643,
     "16"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_115": {
   "id": "bus_TPC_115",
@@ -2457,7 +2473,8 @@
     6.9933,
     "Ollon VD, Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_550": {
   "id": "bus_PostAuto_AG_550",
@@ -2500,7 +2517,8 @@
     7.2349,
     "Gümmenen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_551~46.96_7.22": {
   "id": "bus_PostAuto_AG_551~46.96_7.22",
@@ -2538,7 +2556,8 @@
     7.193,
     "Kerzers Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_12": {
   "id": "bus_tpf_12",
@@ -2581,7 +2600,8 @@
     7.2006,
     "Düdingen, Warpel"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_11": {
   "id": "bus_tpf_11",
@@ -2624,7 +2644,8 @@
     7.1501,
     "Fribourg/Freiburg, gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_8": {
   "id": "bus_tpf_8",
@@ -2671,7 +2692,8 @@
     7.0973,
     "Corminboeuf ancienne Poste"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_205": {
   "id": "bus_VMCV_205",
@@ -2726,7 +2748,8 @@
     6.9129,
     "Le Taux"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_215": {
   "id": "bus_VMCV_215",
@@ -2764,55 +2787,8 @@
     6.8333,
     "Corseaux Plage"
    ]
-  ]
- },
- "bus_VMCV_208": {
-  "id": "bus_VMCV_208",
-  "label": "208",
-  "color": "302f8a",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "VMCV",
-  "network": "Mobilis",
-  "osm_farbe": "302f8a",
-  "mitte": [
-   46.4513,
-   6.8891
   ],
-  "betreiber_osm": [
-   "VMCV"
-  ],
-  "namen": [
-   "Bus 208: Blonay, Gare → Vevey, Entre-Deux-Villes",
-   "Bus 208: Vevey, Entre-Deux-Villes → Blonay, Gare"
-  ],
-  "relationen": [
-   12483498,
-   12483499
-  ],
-  "enden": [
-   [
-    46.4656,
-    6.8956,
-    "Blonay Gare"
-   ],
-   [
-    46.4574,
-    6.8524,
-    "Entre-deux-Villes"
-   ],
-   [
-    46.4574,
-    6.8525,
-    "Entre-deux-Villes"
-   ],
-   [
-    46.4656,
-    6.8957,
-    "Blonay Gare"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_VMCV_203": {
   "id": "bus_VMCV_203",
@@ -2855,7 +2831,8 @@
     6.8536,
     "Nant"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_220~46.46_6.92": {
   "id": "bus_PostAuto_AG_220~46.46_6.92",
@@ -2900,7 +2877,8 @@
     6.9271,
     "Bains-de-l'Alliaz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_217": {
   "id": "bus_VMCV_217",
@@ -2948,7 +2926,8 @@
     6.8377,
     "Palézieux Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_291": {
   "id": "bus_VMCV_291",
@@ -2991,7 +2970,8 @@
     6.9126,
     "Casino"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_9": {
   "id": "bus_tpf_9",
@@ -3049,7 +3029,8 @@
     7.1271,
     "Givisiez, La Faye"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_381": {
   "id": "bus_PostAuto_AG_381",
@@ -3135,7 +3116,8 @@
     6.7268,
     "Cully Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_385": {
   "id": "bus_PostAuto_AG_385",
@@ -3186,7 +3168,8 @@
     6.8377,
     "Palézieux Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_235": {
   "id": "bus_tpf_235",
@@ -3223,7 +3206,8 @@
     7.1107,
     "Pont-la-Ville"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_337": {
   "id": "bus_tpf_337",
@@ -3266,7 +3250,8 @@
     7.0694,
     "Farvagny-le-Grand, CO Gibloux"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_260": {
   "id": "bus_tpf_260",
@@ -3313,7 +3298,8 @@
     7.0538,
     "Place du Taureau"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_256": {
   "id": "bus_tpf_256",
@@ -3361,64 +3347,8 @@
     7.1087,
     "Broc-Fabrique Gare"
    ]
-  ]
- },
- "bus_tpf_263": {
-  "id": "bus_tpf_263",
-  "label": "263",
-  "color": "8c1d40",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "tpf",
-  "network": "Frimobil",
-  "osm_farbe": null,
-  "mitte": [
-   46.5797,
-   7.0696
   ],
-  "betreiber_osm": [
-   "TPF Auto"
-  ],
-  "namen": [
-   "Bus 263: Epagny → Moléson-sur-Gruyères",
-   "Bus 263: Moléson-sur-Gruyères → Epagny",
-   "Bus 263: Gruyères → Moléson-sur-Gruyères",
-   "Bus 263: Moléson-sur-Gruyères → Gruyères"
-  ],
-  "relationen": [
-   12637057,
-   12637058,
-   12637059,
-   12637060
-  ],
-  "enden": [
-   [
-    46.5904,
-    7.0842,
-    "Epagny Centre"
-   ],
-   [
-    46.5613,
-    7.0381,
-    "Moléson-sur-Gruyères"
-   ],
-   [
-    46.5612,
-    7.0382,
-    "Moléson-sur-Gruyères"
-   ],
-   [
-    46.5823,
-    7.0804,
-    "Gruyères Ville"
-   ],
-   [
-    46.5828,
-    7.0729,
-    "Gruyères Gare"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_tpf_266": {
   "id": "bus_tpf_266",
@@ -3461,7 +3391,8 @@
     7.0431,
     "Montbovon, gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_264": {
   "id": "bus_tpf_264",
@@ -3504,7 +3435,8 @@
     7.0538,
     "Place du Taureau"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_262": {
   "id": "bus_tpf_262",
@@ -3547,7 +3479,8 @@
     7.0537,
     "Place du Taureau"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_290": {
   "id": "bus_VMCV_290",
@@ -3609,7 +3542,8 @@
     6.8362,
     "Vevey Funiculaire"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_340": {
   "id": "bus_tpf_340",
@@ -3651,7 +3585,8 @@
     7.0655,
     "Grolley Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_290": {
   "id": "bus_PostAuto_AG_290",
@@ -3689,7 +3624,8 @@
     7.1881,
     "La Valsainte Couvent"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_481": {
   "id": "bus_tpf_481",
@@ -3745,7 +3681,8 @@
     6.853,
     "Bossonnens Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_473": {
   "id": "bus_tpf_473",
@@ -3802,7 +3739,8 @@
     6.8377,
     "Palézieux Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_472": {
   "id": "bus_tpf_472",
@@ -3845,7 +3783,8 @@
     6.8376,
     "Palézieux, gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_474": {
   "id": "bus_tpf_474",
@@ -3883,7 +3822,8 @@
     6.9124,
     "Romont Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_471": {
   "id": "bus_tpf_471",
@@ -3916,7 +3856,8 @@
     6.9124,
     "Romont Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_476": {
   "id": "bus_tpf_476",
@@ -3949,50 +3890,8 @@
     6.9124,
     "Romont Gare"
    ]
-  ]
- },
- "bus_tpf_479": {
-  "id": "bus_tpf_479",
-  "label": "479",
-  "color": "8c1d40",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "tpf",
-  "network": "Frimobil",
-  "osm_farbe": null,
-  "mitte": [
-   46.6872,
-   6.912
   ],
-  "betreiber_osm": [
-   "TPF Auto"
-  ],
-  "namen": [
-   "Bus 479: Romont FR, Poste => Romont FR, Gare",
-   "Bus 479: Romont FR, Gare => Romont FR, Poste"
-  ],
-  "relationen": [
-   12665099,
-   12665100
-  ],
-  "enden": [
-   [
-    46.6964,
-    6.9189,
-    "Romont Poste"
-   ],
-   [
-    46.6934,
-    6.9124,
-    "Romont Gare"
-   ],
-   [
-    46.6964,
-    6.919,
-    "Romont Poste"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_tpf_470": {
   "id": "bus_tpf_470",
@@ -4049,7 +3948,8 @@
     7.1507,
     "Fribourg/Freiburg, gare routière"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_258": {
   "id": "bus_tpf_258",
@@ -4087,45 +3987,8 @@
     7.0538,
     "Place du Taureau"
    ]
-  ]
- },
- "bus_tpf_455": {
-  "id": "bus_tpf_455",
-  "label": "455",
-  "color": "8c1d40",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "tpf",
-  "network": "Frimobil",
-  "osm_farbe": null,
-  "mitte": [
-   46.6252,
-   6.9326
   ],
-  "betreiber_osm": [
-   "TPF Auto"
-  ],
-  "namen": [
-   "Bus 455: La Verrerie => Romont FR",
-   "Bus 455: Romont FR => La Verrerie"
-  ],
-  "relationen": [
-   12667371,
-   12667372
-  ],
-  "enden": [
-   [
-    46.5876,
-    6.9249,
-    "La Verrerie Gare"
-   ],
-   [
-    46.6934,
-    6.9124,
-    "Romont Gare"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_tpf_454": {
   "id": "bus_tpf_454",
@@ -4167,55 +4030,8 @@
     6.9397,
     "Forge"
    ]
-  ]
- },
- "bus_tpf_549": {
-  "id": "bus_tpf_549",
-  "label": "549",
-  "color": "4a1404",
-  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "tpf",
-  "network": "Frimobil",
-  "osm_farbe": null,
-  "mitte": [
-   46.8772,
-   7.1451
   ],
-  "betreiber_osm": [
-   "TPF Auto"
-  ],
-  "namen": [
-   "Bus 549: Courtepin => Gurmels",
-   "Bus 549: Gurmels => Courtepin"
-  ],
-  "relationen": [
-   12706409,
-   12706410
-  ],
-  "enden": [
-   [
-    46.8683,
-    7.1225,
-    "Courtepin Gare"
-   ],
-   [
-    46.8936,
-    7.1746,
-    "Gurmels Dorf"
-   ],
-   [
-    46.8935,
-    7.1746,
-    "Gurmels Dorf"
-   ],
-   [
-    46.8684,
-    7.1225,
-    "Courtepin Gare"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_tpf_546": {
   "id": "bus_tpf_546",
@@ -4258,7 +4074,8 @@
     7.1147,
     "Murten/Morat, Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_545": {
   "id": "bus_tpf_545",
@@ -4306,7 +4123,8 @@
     7.1225,
     "Courtepin Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "ferry_CGN_3100": {
   "id": "ferry_CGN_3100",
@@ -4422,7 +4240,8 @@
     6.8515,
     "Le Bouveret"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_175": {
   "id": "bus_TPC_175",
@@ -4469,7 +4288,8 @@
     7.0526,
     "Le Sépey gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_61": {
   "id": "bus_TPC_61",
@@ -4516,7 +4336,8 @@
     6.9476,
     "Collombey Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_63": {
   "id": "bus_TPC_63",
@@ -4559,7 +4380,8 @@
     6.9545,
     "Monthey Gare CFF"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_82": {
   "id": "bus_TPC_82",
@@ -4602,7 +4424,8 @@
     6.893,
     "Val-d'Illiez Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_81": {
   "id": "bus_TPC_81",
@@ -4650,73 +4473,8 @@
     6.8352,
     "Les Crosets-Télésièges"
    ]
-  ]
- },
- "bus_TMR_225": {
-  "id": "bus_TMR_225",
-  "label": "225",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "TMR",
-  "network": "CH-VS",
-  "osm_farbe": null,
-  "mitte": [
-   46.1328,
-   7.0186
   ],
-  "betreiber_osm": [
-   "TMR"
-  ],
-  "namen": [
-   "Bus 225: Salvan, Le Carre => Van-d'en-Haut, camping",
-   "Bus 225: Van-d'en-Haut, camping => Salvan, Le Carre"
-  ],
-  "relationen": [
-   14619753,
-   14619754
-  ],
-  "enden": [
-   [
-    46.1404,
-    6.9928,
-    "Van-d'en-Haut, camping"
-   ]
-  ]
- },
- "bus_PostAuto_AG_191~46.23_6.99": {
-  "id": "bus_PostAuto_AG_191~46.23_6.99",
-  "label": "191",
-  "color": "ffcc00",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": "CH-VS",
-  "osm_farbe": "ffcc00",
-  "mitte": [
-   46.2291,
-   6.9866
-  ],
-  "betreiber_osm": [
-   "PAG"
-  ],
-  "namen": [
-   "Bus 191: St-Maurice VS => Vérossaz",
-   "Bus 191: Vérossaz => St-Maurice VS"
-  ],
-  "relationen": [
-   14622509,
-   14622510
-  ],
-  "enden": [
-   [
-    46.2116,
-    6.9811,
-    "Vérossaz, La Doey place"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_193": {
   "id": "bus_PostAuto_AG_193",
@@ -4758,7 +4516,8 @@
     7.0083,
     "Les Emonnets, d'en haut"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_64": {
   "id": "bus_PostAuto_AG_64",
@@ -4815,7 +4574,8 @@
     6.9544,
     "Monthey Gare CFF"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_RegionAlps_130": {
   "id": "bus_RegionAlps_130",
@@ -4858,7 +4618,8 @@
     6.8974,
     "Vouvry Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_69~46.33_6.89": {
   "id": "bus_PostAuto_AG_69~46.33_6.89",
@@ -4908,45 +4669,8 @@
     6.9474,
     "Monthey-Ville Gare"
    ]
-  ]
- },
- "bus_tpf_13": {
-  "id": "bus_tpf_13",
-  "label": "13",
-  "color": "e1212e",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "tpf",
-  "network": "Frimobil",
-  "osm_farbe": "e1212e",
-  "mitte": [
-   46.846,
-   7.1926
   ],
-  "betreiber_osm": [
-   "TPF Auto"
-  ],
-  "namen": [
-   "Bus 13: Düdingen, Bahnhof → Düdingen, Leimacker",
-   "Bus 13: Düdingen, Leimacker → Düdingen, Bahnhof"
-  ],
-  "relationen": [
-   15062023,
-   15062025
-  ],
-  "enden": [
-   [
-    46.8504,
-    7.1897,
-    "Düdingen Bahnhof"
-   ],
-   [
-    46.8447,
-    7.1998,
-    "Düdingen, Leimacker"
-   ]
-  ]
+  "verlauf": "OSM"
  },
  "bus_PostAuto_AG_121~46.34_6.91": {
   "id": "bus_PostAuto_AG_121~46.34_6.91",
@@ -4989,7 +4713,8 @@
     6.9643,
     "16"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_tpf_548": {
   "id": "bus_tpf_548",
@@ -5025,7 +4750,8 @@
     7.2349,
     "Gümmenen Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_TPC_110": {
   "id": "bus_TPC_110",
@@ -5068,7 +4794,8 @@
     6.9544,
     "Monthey Gare CFF"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "bus_VMCV_218": {
   "id": "bus_VMCV_218",
@@ -5106,6 +4833,2526 @@
     6.8417,
     "Vevey Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
+ },
+ "bus_PostAuto_AG_122": {
+  "id": "bus_PostAuto_AG_122",
+  "label": "122",
+  "color": "da471f",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.9076,
+   7.1925
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 122: Kerzers, Bahnhof → Düdingen, Bahnhof",
+   "Bus 122: Düdingen, Bahnhof → Kerzers, Bahnhof"
+  ],
+  "relationen": [
+   -1000113,
+   -1000114
+  ],
+  "enden": [
+   [
+    46.9749,
+    7.1929,
+    "Bahnhof"
+   ],
+   [
+    46.8505,
+    7.1897,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_181": {
+  "id": "bus_PostAuto_AG_181",
+  "label": "181",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.4565,
+   7.3073
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 181: Gstaad, Bahnhof → Lauenen b. Gstaad, Rohrbrücke",
+   "Bus 181: Lauenen b. Gstaad, Rohrbrücke → Gstaad, Bahnhof",
+   "Bus 181: Gstaad, Bahnhof → Lauenensee",
+   "Bus 181: Lauenensee → Gstaad, Bahnhof"
+  ],
+  "relationen": [
+   -1000119,
+   -1000120,
+   -1000121,
+   -1000122
+  ],
+  "enden": [
+   [
+    46.4755,
+    7.2836,
+    "Bahnhof"
+   ],
+   [
+    46.4187,
+    7.3251,
+    "Rohrbrücke"
+   ],
+   [
+    46.3939,
+    7.3413,
+    "Lauenensee"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_191~46.23_6.99": {
+  "id": "bus_PostAuto_AG_191~46.23_6.99",
+  "label": "191",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2286,
+   6.986
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 191: St-Maurice VS, gare → Vérossaz, La Doey village",
+   "Bus 191: Vérossaz, La Doey village → St-Maurice VS, gare"
+  ],
+  "relationen": [
+   -1000127,
+   -1000128
+  ],
+  "enden": [
+   [
+    46.2162,
+    7.0024,
+    "gare"
+   ],
+   [
+    46.2138,
+    6.9813,
+    "La Doey village"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_270": {
+  "id": "bus_PostAuto_AG_270",
+  "label": "270",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5896,
+   7.3814
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 270: Boltigen, Bahnhof → Zweisimmen, Bahnhof Ost",
+   "Bus 270: Zweisimmen, Bahnhof Ost → Boltigen, Bahnhof"
+  ],
+  "relationen": [
+   -1000137,
+   -1000138
+  ],
+  "enden": [
+   [
+    46.6274,
+    7.3899,
+    "Bahnhof"
+   ],
+   [
+    46.5532,
+    7.3758,
+    "Bahnhof Ost"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_384": {
+  "id": "bus_PostAuto_AG_384",
+  "label": "384",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5731,
+   6.8351
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 384: Palézieux-Village, centre → St-Martin FR, village",
+   "Bus 384: St-Martin FR, village → Palézieux-Village, centre"
+  ],
+  "relationen": [
+   -1000171,
+   -1000172
+  ],
+  "enden": [
+   [
+    46.5564,
+    6.8305,
+    "centre"
+   ],
+   [
+    46.5765,
+    6.8684,
+    "village"
+   ],
+   [
+    46.5551,
+    6.8299,
+    "centre"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_460": {
+  "id": "bus_PostAuto_AG_460",
+  "label": "460",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7717,
+   6.9761
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 460: Villaz-St-Pierre, gare → Avry-Matran, gare",
+   "Bus 460: Avry-Matran, gare → Villaz-St-Pierre, gare",
+   "Bus 460: Avry-Matran, gare → Sédeilles, village",
+   "Bus 460: Romont FR, Esplanade Arruffens → Avry-Matran, gare",
+   "Bus 460: Sédeilles, village → Villaz-St-Pierre, gare",
+   "Bus 460: Sédeilles, village → Avry-Matran, gare"
+  ],
+  "relationen": [
+   -1000201,
+   -1000202,
+   -1000203,
+   -1000204,
+   -1000205,
+   -1000206
+  ],
+  "enden": [
+   [
+    46.721,
+    6.9603,
+    "gare"
+   ],
+   [
+    46.7861,
+    7.0777,
+    "gare"
+   ],
+   [
+    46.7207,
+    6.961,
+    "gare"
+   ],
+   [
+    46.7489,
+    6.9326,
+    "village"
+   ],
+   [
+    46.687,
+    6.91,
+    "Esplanade Arruffens"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_462~46.76_6.98": {
+  "id": "bus_PostAuto_AG_462~46.76_6.98",
+  "label": "462",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7706,
+   6.9674
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 462: Romont FR, gare → Avry-Matran, gare",
+   "Bus 462: Avry-Matran, gare → Romont FR, gare",
+   "Bus 462: Romont FR, Esplanade Arruffens → Torny-le-Grand, village"
+  ],
+  "relationen": [
+   -1000207,
+   -1000208,
+   -1000213
+  ],
+  "enden": [
+   [
+    46.6932,
+    6.912,
+    "gare"
+   ],
+   [
+    46.7861,
+    7.0777,
+    "gare"
+   ],
+   [
+    46.687,
+    6.91,
+    "Esplanade Arruffens"
+   ],
+   [
+    46.7705,
+    6.9676,
+    "village"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_538": {
+  "id": "bus_PostAuto_AG_538",
+  "label": "538",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.9139,
+   7.027
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 538: Mur, village → Avenches, gare",
+   "Bus 538: Avenches, gare → Mur, village",
+   "Bus 538: Salavaux, école → Mur, village",
+   "Bus 538: Avenches, gare → Avenches, Collège Sous-Ville",
+   "Bus 538: Avenches, Collège Sous-Ville → Salavaux, école"
+  ],
+  "relationen": [
+   -1000229,
+   -1000230,
+   -1000231,
+   -1000232,
+   -1000233,
+   -1000234,
+   -1000235
+  ],
+  "enden": [
+   [
+    46.9443,
+    7.0614,
+    "village"
+   ],
+   [
+    46.8846,
+    7.0412,
+    "gare"
+   ],
+   [
+    46.9144,
+    7.0279,
+    "école"
+   ],
+   [
+    46.8795,
+    7.0372,
+    "Collège Sous-Ville"
+   ],
+   [
+    46.8794,
+    7.0373,
+    "Collège Sous-Ville"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_547": {
+  "id": "bus_PostAuto_AG_547",
+  "label": "547",
+  "color": "a5a322",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.9082,
+   7.1539
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 547: Düdingen, Bahnhof → Murten/Morat, Bahnhof",
+   "Bus 547: Murten/Morat, Bahnhof → Düdingen, Bahnhof"
+  ],
+  "relationen": [
+   -1000236,
+   -1000237
+  ],
+  "enden": [
+   [
+    46.8505,
+    7.1897,
+    "Bahnhof"
+   ],
+   [
+    46.9254,
+    7.1147,
+    "Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_560~46.86_6.92": {
+  "id": "bus_PostAuto_AG_560~46.86_6.92",
+  "label": "560",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8643,
+   6.9144
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 560: Chevroux, port → Payerne, gare",
+   "Bus 560: Payerne, gare → Chevroux, port"
+  ],
+  "relationen": [
+   -1000238,
+   -1000239
+  ],
+  "enden": [
+   [
+    46.891,
+    6.9036,
+    "port"
+   ],
+   [
+    46.8201,
+    6.9403,
+    "gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_561": {
+  "id": "bus_PostAuto_AG_561",
+  "label": "561",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7388,
+   6.9204
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 561: Romont FR, gare → Payerne, gare",
+   "Bus 561: Payerne, gare → Romont FR, gare"
+  ],
+  "relationen": [
+   -1000246,
+   -1000247
+  ],
+  "enden": [
+   [
+    46.6932,
+    6.912,
+    "gare"
+   ],
+   [
+    46.8201,
+    6.9403,
+    "gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_571~46.81_6.93": {
+  "id": "bus_PostAuto_AG_571~46.81_6.93",
+  "label": "571",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8175,
+   6.9285
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 571: Fétigny, Pré de Ville → Payerne, Grandes Rayes",
+   "Bus 571: Payerne, Grandes Rayes → Fétigny, Pré de Ville"
+  ],
+  "relationen": [
+   -1000266,
+   -1000267
+  ],
+  "enden": [
+   [
+    46.7958,
+    6.9151,
+    "Pré de Ville"
+   ],
+   [
+    46.8257,
+    6.9408,
+    "Grandes Rayes"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_PostAuto_AG_572~46.83_6.93": {
+  "id": "bus_PostAuto_AG_572~46.83_6.93",
+  "label": "572",
+  "color": "ffcc00",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8238,
+   6.9322
+  ],
+  "betreiber_osm": [
+   "PostAuto AG"
+  ],
+  "namen": [
+   "Bus 572: Payerne, hôpital → Payerne, Aéropôle",
+   "Bus 572: Payerne, Aéropôle → Payerne, hôpital"
+  ],
+  "relationen": [
+   -1000271,
+   -1000272
+  ],
+  "enden": [
+   [
+    46.8195,
+    6.9471,
+    "hôpital"
+   ],
+   [
+    46.8389,
+    6.9165,
+    "Aéropôle"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_TMR_225": {
+  "id": "bus_TMR_225",
+  "label": "225",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1196,
+   7.0152
+  ],
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 225: Van-d'en-Haut, camping → Salvan, Le Carre",
+   "Bus 225: Salvan, Le Carre → Van-d'en-Haut, camping"
+  ],
+  "relationen": [
+   -1000499,
+   -1000500,
+   -1000501
+  ],
+  "enden": [
+   [
+    46.1405,
+    6.9928,
+    "camping"
+   ],
+   [
+    46.1187,
+    7.0211,
+    "Le Carre"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_TMR_226": {
+  "id": "bus_TMR_226",
+  "label": "226",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1229,
+   7.0186
+  ],
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 226: Salvan, Le Tinderet → Les Marécottes, télécabine",
+   "Bus 226: Les Marécottes, télécabine → Salvan, Le Tinderet",
+   "Bus 226: Les Marécottes, télécabine → Salvan, Le Carre"
+  ],
+  "relationen": [
+   -1000502,
+   -1000503,
+   -1000504,
+   -1000505
+  ],
+  "enden": [
+   [
+    46.1158,
+    7.0186,
+    "Le Tinderet"
+   ],
+   [
+    46.1107,
+    7.0069,
+    "télécabine"
+   ],
+   [
+    46.1187,
+    7.0211,
+    "Le Carre"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_TMR_230": {
+  "id": "bus_TMR_230",
+  "label": "230",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "TMR",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0666,
+   6.9853
+  ],
+  "betreiber_osm": [
+   "TMR"
+  ],
+  "namen": [
+   "Bus 230: Col-de-la-Forclaz → Le Châtelard VS, Frontière",
+   "Bus 230: Col-de-la-Forclaz → Finhaut, gare",
+   "Bus 230: Le Châtelard VS, Frontière → Col-de-la-Forclaz",
+   "Bus 230: Finhaut, gare → Col-de-la-Forclaz"
+  ],
+  "relationen": [
+   -1000506,
+   -1000507,
+   -1000508,
+   -1000509
+  ],
+  "enden": [
+   [
+    46.0578,
+    7.0011,
+    "Col-de-la-Forclaz"
+   ],
+   [
+    46.0532,
+    6.9503,
+    "Frontière"
+   ],
+   [
+    46.0825,
+    6.9763,
+    "gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_VMCV_208": {
+  "id": "bus_VMCV_208",
+  "label": "208",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.4538,
+   6.8689
+  ],
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus 208: Chailly-Montreux, Poneyre → La Tour-de-Peilz, centre",
+   "Bus 208: La Tour-de-Peilz, centre → La Tour-de-Peilz, Vallon",
+   "Bus 208: Vevey, Entre-Deux-Villes → Blonay, gare",
+   "Bus 208: Blonay, gare → La Tour-de-Peilz, centre",
+   "Bus 208: Blonay, gare → Vevey, Entre-Deux-Villes"
+  ],
+  "relationen": [
+   -1000658,
+   -1000659,
+   -1000660,
+   -1000661,
+   -1000662
+  ],
+  "enden": [
+   [
+    46.452,
+    6.8884,
+    "Poneyre"
+   ],
+   [
+    46.4536,
+    6.8564,
+    "centre"
+   ],
+   [
+    46.4534,
+    6.8563,
+    "centre"
+   ],
+   [
+    46.4518,
+    6.8839,
+    "Vallon"
+   ],
+   [
+    46.4574,
+    6.8525,
+    "Entre-Deux-Villes"
+   ],
+   [
+    46.4645,
+    6.8968,
+    "gare"
+   ],
+   [
+    46.4656,
+    6.8957,
+    "gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_VMCV_N20": {
+  "id": "bus_VMCV_N20",
+  "label": "N20",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.4459,
+   6.8787
+  ],
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus N20: Vevey, gare → Montreux, casino",
+   "Bus N20: Vevey, funiculaire → Villeneuve VD, gare",
+   "Bus N20: Montreux, casino → Vevey, gare",
+   "Bus N20: Villeneuve VD, gare → Vevey, gare"
+  ],
+  "relationen": [
+   -1000663,
+   -1000664,
+   -1000665,
+   -1000666
+  ],
+  "enden": [
+   [
+    46.4623,
+    6.8423,
+    "gare"
+   ],
+   [
+    46.4303,
+    6.9124,
+    "casino"
+   ],
+   [
+    46.4686,
+    6.8362,
+    "funiculaire"
+   ],
+   [
+    46.3984,
+    6.926,
+    "gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_VMCV_N21": {
+  "id": "bus_VMCV_N21",
+  "label": "N21",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VMCV",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.4597,
+   6.8995
+  ],
+  "betreiber_osm": [
+   "VMCV"
+  ],
+  "namen": [
+   "Bus N21: Montreux, casino → Vevey, gare",
+   "Bus N21: Vevey, gare → Montreux, casino"
+  ],
+  "relationen": [
+   -1000667,
+   -1000668
+  ],
+  "enden": [
+   [
+    46.4303,
+    6.9124,
+    "casino"
+   ],
+   [
+    46.4631,
+    6.8418,
+    "gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_125": {
+  "id": "bus_tpf_125",
+  "label": "125",
+  "color": "5e5913",
+  "farbquelle": "Libero Liniennetz Längenberg/Schwarzenburg (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7674,
+   7.286
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 125: Düdingen, Bahnhof → Schwarzsee, Campus",
+   "Bus 125: Schwarzsee, Campus → Düdingen, Bahnhof"
+  ],
+  "relationen": [
+   -1000705,
+   -1000706
+  ],
+  "enden": [
+   [
+    46.8505,
+    7.1897,
+    "Bahnhof"
+   ],
+   [
+    46.6647,
+    7.274,
+    "Campus"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_13": {
+  "id": "bus_tpf_13",
+  "label": "13",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8461,
+   7.1918
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 13: Düdingen, Warpel → Düdingen, Gantrischweg",
+   "Bus 13: Düdingen, Gantrischweg → Düdingen, Warpel"
+  ],
+  "relationen": [
+   -1000707,
+   -1000708
+  ],
+  "enden": [
+   [
+    46.8582,
+    7.2005,
+    "Warpel"
+   ],
+   [
+    46.8409,
+    7.1898,
+    "Gantrischweg"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_236": {
+  "id": "bus_tpf_236",
+  "label": "236",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.736,
+   7.1686
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 236: La Roche FR, La Berra → Fribourg/Freiburg, gare rout.",
+   "Bus 236: Fribourg/Freiburg, gare rout. → La Roche FR, La Berra"
+  ],
+  "relationen": [
+   -1000709,
+   -1000710
+  ],
+  "enden": [
+   [
+    46.6871,
+    7.1553,
+    "La Berra"
+   ],
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_237": {
+  "id": "bus_tpf_237",
+  "label": "237",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6655,
+   7.1082
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 237: Bulle, gare routière → La Roche FR, La Berra"
+  ],
+  "relationen": [
+   -1000711
+  ],
+  "enden": [
+   [
+    46.6198,
+    7.0527,
+    "gare routière"
+   ],
+   [
+    46.6871,
+    7.1553,
+    "La Berra"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_259": {
+  "id": "bus_tpf_259",
+  "label": "259",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5928,
+   7.3507
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 259: Jaun, Bergbahnen → Boltigen, Bahnhof",
+   "Bus 259: Boltigen, Bahnhof → Jaun, Bergbahnen",
+   "Bus 259: Boltigen, Bahnhof → Jaunpass, Restaurant"
+  ],
+  "relationen": [
+   -1000712,
+   -1000713,
+   -1000714
+  ],
+  "enden": [
+   [
+    46.6102,
+    7.2875,
+    "Bergbahnen"
+   ],
+   [
+    46.6274,
+    7.3899,
+    "Bahnhof"
+   ],
+   [
+    46.5914,
+    7.3378,
+    "Restaurant"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_263": {
+  "id": "bus_tpf_263",
+  "label": "263",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5839,
+   7.0711
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 263: Moléson-sur-Gruyères → Bulle, gare routière",
+   "Bus 263: Bulle, gare routière → Moléson-sur-Gruyères",
+   "Bus 263: Moléson-sur-Gruyères → Epagny, Les Gottes",
+   "Bus 263: Epagny, Prâ Dêrê → Epagny, Les Gottes"
+  ],
+  "relationen": [
+   -1000715,
+   -1000716,
+   -1000717,
+   -1000718
+  ],
+  "enden": [
+   [
+    46.5613,
+    7.0381,
+    "Moléson-sur-Gruyères"
+   ],
+   [
+    46.6178,
+    7.054,
+    "gare routière"
+   ],
+   [
+    46.6198,
+    7.0527,
+    "gare routière"
+   ],
+   [
+    46.5904,
+    7.0842,
+    "Les Gottes"
+   ],
+   [
+    46.6022,
+    7.0922,
+    "Prâ Dêrê"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_267": {
+  "id": "bus_tpf_267",
+  "label": "267",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6128,
+   7.1711
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 267: Charmey (Gruyère),La Fulateyre → Charmey (Gruyère), télécabine",
+   "Bus 267: Charmey (Gruyère), télécabine → Charmey (Gruyère),La Fulateyre"
+  ],
+  "relationen": [
+   -1000719,
+   -1000720
+  ],
+  "enden": [
+   [
+    46.611,
+    7.1794,
+    "Charmey (Gruyère),La Fulateyre"
+   ],
+   [
+    46.6187,
+    7.1686,
+    "télécabine"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_455": {
+  "id": "bus_tpf_455",
+  "label": "455",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6325,
+   6.9406
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 455: La Verrerie, gare → Romont FR, gare",
+   "Bus 455: Romont FR, gare → La Verrerie, gare",
+   "Bus 455: Romont FR, gare → Mézières FR, église",
+   "Bus 455: Romont FR, gare → Les Ecasseys",
+   "Bus 455: Mézières FR, église → Romont FR, gare"
+  ],
+  "relationen": [
+   -1000721,
+   -1000722,
+   -1000723,
+   -1000724,
+   -1000725
+  ],
+  "enden": [
+   [
+    46.5875,
+    6.9248,
+    "gare"
+   ],
+   [
+    46.6932,
+    6.912,
+    "gare"
+   ],
+   [
+    46.679,
+    6.9261,
+    "église"
+   ],
+   [
+    46.6207,
+    6.9104,
+    "Les Ecasseys"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_479": {
+  "id": "bus_tpf_479",
+  "label": "479",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6924,
+   6.9117
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 479: Romont FR, poste → Romont FR, La Maula haut",
+   "Bus 479: Romont FR, La Maula haut → Romont FR, poste"
+  ],
+  "relationen": [
+   -1000730,
+   -1000731
+  ],
+  "enden": [
+   [
+    46.6964,
+    6.9189,
+    "poste"
+   ],
+   [
+    46.7,
+    6.9013,
+    "La Maula haut"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_480": {
+  "id": "bus_tpf_480",
+  "label": "480",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6962,
+   6.9301
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 480: Berlens, village → Romont FR, gare",
+   "Bus 480: Romont FR, gare → Berlens, village",
+   "Bus 480: Berlens, village → Romont FR, école primaire",
+   "Bus 480: Romont FR, école primaire → Berlens, village"
+  ],
+  "relationen": [
+   -1000732,
+   -1000733,
+   -1000734,
+   -1000735
+  ],
+  "enden": [
+   [
+    46.6937,
+    6.9537,
+    "village"
+   ],
+   [
+    46.6932,
+    6.912,
+    "gare"
+   ],
+   [
+    46.6956,
+    6.9188,
+    "école primaire"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_482": {
+  "id": "bus_tpf_482",
+  "label": "482",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6605,
+   6.9395
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 482: Estévenens, dessus → Sommentier, Abri PC",
+   "Bus 482: Sommentier, Abri PC → Estévenens, dessus"
+  ],
+  "relationen": [
+   -1000736,
+   -1000737,
+   -1000738
+  ],
+  "enden": [
+   [
+    46.6692,
+    6.9633,
+    "dessus"
+   ],
+   [
+    46.6388,
+    6.9119,
+    "Abri PC"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_491": {
+  "id": "bus_tpf_491",
+  "label": "491",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5244,
+   6.8618
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 491: Palézieux, gare → Châtel-St-Denis, gare",
+   "Bus 491: Châtel-St-Denis, gare → Palézieux, gare",
+   "Bus 491: Châtel-St-Denis, Artisans → Châtel-St-Denis, gare",
+   "Bus 491: Châtel-St-Denis, gare → Châtel-St-Denis, Artisans"
+  ],
+  "relationen": [
+   -1000739,
+   -1000740,
+   -1000741,
+   -1000742
+  ],
+  "enden": [
+   [
+    46.5422,
+    6.8375,
+    "gare"
+   ],
+   [
+    46.5279,
+    6.8957,
+    "gare"
+   ],
+   [
+    46.528,
+    6.8953,
+    "gare"
+   ],
+   [
+    46.53,
+    6.9079,
+    "Artisans"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_492": {
+  "id": "bus_tpf_492",
+  "label": "492",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5253,
+   6.9158
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 492: Les Paccots, Les Rosalys → Châtel-St-Denis, gare",
+   "Bus 492: Châtel-St-Denis, gare → Les Paccots, Les Rosalys",
+   "Bus 492: Les Paccots, Les Rosalys → Châtel-St-Denis, centre",
+   "Bus 492: Châtel-St-Denis, centre → Les Paccots, Les Rosalys"
+  ],
+  "relationen": [
+   -1000743,
+   -1000744,
+   -1000745,
+   -1000746
+  ],
+  "enden": [
+   [
+    46.5188,
+    6.9596,
+    "Les Rosalys"
+   ],
+   [
+    46.5279,
+    6.8957,
+    "gare"
+   ],
+   [
+    46.528,
+    6.8953,
+    "gare"
+   ],
+   [
+    46.5254,
+    6.8979,
+    "centre"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_496": {
+  "id": "bus_tpf_496",
+  "label": "496",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5764,
+   6.8567
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 496: Châtel-St-Denis, gare → La Verrerie, gare",
+   "Bus 496: La Verrerie, gare → Châtel-St-Denis, gare"
+  ],
+  "relationen": [
+   -1000747,
+   -1000748
+  ],
+  "enden": [
+   [
+    46.5279,
+    6.8957,
+    "gare"
+   ],
+   [
+    46.5875,
+    6.9248,
+    "gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_520": {
+  "id": "bus_tpf_520",
+  "label": "520",
+  "color": "4bc0ad",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.9437,
+   7.163
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 520: Murten/Morat, Bahnhof → Gümmenen, Bahnhof",
+   "Bus 520: Gümmenen, Bahnhof → Murten/Morat, Bahnhof",
+   "Bus 520: Gümmenen, Bahnhof → Murten, Orientierungsschule",
+   "Bus 520: Murten, Orientierungsschule → Gümmenen, Bahnhof"
+  ],
+  "relationen": [
+   -1000749,
+   -1000750,
+   -1000751,
+   -1000752
+  ],
+  "enden": [
+   [
+    46.9254,
+    7.1147,
+    "Bahnhof"
+   ],
+   [
+    46.9422,
+    7.2348,
+    "Bahnhof"
+   ],
+   [
+    46.9231,
+    7.1209,
+    "Orientierungsschule"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_549": {
+  "id": "bus_tpf_549",
+  "label": "549",
+  "color": "4a1404",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8783,
+   7.1397
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 549: Gurmels, Dorf → Courtepin, gare",
+   "Bus 549: Courtepin, gare → Gurmels, Dorf"
+  ],
+  "relationen": [
+   -1000757,
+   -1000758
+  ],
+  "enden": [
+   [
+    46.8935,
+    7.1746,
+    "Dorf"
+   ],
+   [
+    46.8683,
+    7.1224,
+    "gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_551": {
+  "id": "bus_tpf_551",
+  "label": "551",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8719,
+   6.9032
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 551: Gletterens, village → Estavayer-le-Lac, gare rout.",
+   "Bus 551: Estavayer-le-Lac, gare rout. → Gletterens, village",
+   "Bus 551: Rueyres-les-Prés, école → Estavayer-le-Lac, gare rout."
+  ],
+  "relationen": [
+   -1000759,
+   -1000760,
+   -1000761,
+   -1000762,
+   -1000763,
+   -1000764
+  ],
+  "enden": [
+   [
+    46.8952,
+    6.9385,
+    "village"
+   ],
+   [
+    46.8453,
+    6.8442,
+    "gare rout."
+   ],
+   [
+    46.8455,
+    6.8449,
+    "gare rout."
+   ],
+   [
+    46.8572,
+    6.9193,
+    "école"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_557": {
+  "id": "bus_tpf_557",
+  "label": "557",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8475,
+   6.9929
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 557: Domdidier, CO → Léchelles, village",
+   "Bus 557: Léchelles, village → Domdidier, CO",
+   "Bus 557: Chandon, village → Domdidier, CO",
+   "Bus 557: Domdidier, CO → Chandon, village"
+  ],
+  "relationen": [
+   -1000782,
+   -1000783,
+   -1000784,
+   -1000785,
+   -1000786,
+   -1000787
+  ],
+  "enden": [
+   [
+    46.8662,
+    7.0171,
+    "CO"
+   ],
+   [
+    46.8301,
+    7.0179,
+    "village"
+   ],
+   [
+    46.8299,
+    7.0173,
+    "village"
+   ],
+   [
+    46.8386,
+    7.047,
+    "village"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_558": {
+  "id": "bus_tpf_558",
+  "label": "558",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8755,
+   7.0526
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus 558: Villarepos, centre → Avenches, gare",
+   "Bus 558: Avenches, gare → Villarepos, centre",
+   "Bus 558: Avenches, gare → Chandossel, village",
+   "Bus 558: Chandossel, village → Avenches, gare",
+   "Bus 558: Domdidier, CO → Chandossel, village",
+   "Bus 558: Chandossel, village → Domdidier, CO"
+  ],
+  "relationen": [
+   -1000788,
+   -1000789,
+   -1000790,
+   -1000791,
+   -1000792,
+   -1000793
+  ],
+  "enden": [
+   [
+    46.8832,
+    7.0722,
+    "centre"
+   ],
+   [
+    46.8846,
+    7.0412,
+    "gare"
+   ],
+   [
+    46.8874,
+    7.084,
+    "village"
+   ],
+   [
+    46.8662,
+    7.0171,
+    "CO"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_B50": {
+  "id": "bus_tpf_B50",
+  "label": "B50",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6046,
+   6.9618
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus B50: Châtel-St-Denis, gare → Bulle, Château-d'en-Bas"
+  ],
+  "relationen": [
+   -1000794
+  ],
+  "enden": [
+   [
+    46.528,
+    6.8953,
+    "gare"
+   ],
+   [
+    46.6228,
+    7.057,
+    "Château-d'en-Bas"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N1": {
+  "id": "bus_tpf_N1",
+  "label": "N1",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8152,
+   7.1272
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N1: Belfaux, Laiterie → Fribourg/Freiburg, gare rout.",
+   "Bus N1: Fribourg/Freiburg, gare rout. → Belfaux, Laiterie"
+  ],
+  "relationen": [
+   -1000797,
+   -1000798
+  ],
+  "enden": [
+   [
+    46.8225,
+    7.1034,
+    "Laiterie"
+   ],
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ],
+   [
+    46.8032,
+    7.1501,
+    "gare rout."
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N11": {
+  "id": "bus_tpf_N11",
+  "label": "N11",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7358,
+   7.2539
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N11: Fribourg/Freiburg, gare rout. → Fribourg/Freiburg, gare rout."
+  ],
+  "relationen": [
+   -1000799
+  ],
+  "enden": [
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N12": {
+  "id": "bus_tpf_N12",
+  "label": "N12",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7499,
+   7.0301
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N12: Fribourg/Freiburg, gare rout. → Romont FR, gare",
+   "Bus N12: Romont FR, gare → Fribourg/Freiburg, gare rout."
+  ],
+  "relationen": [
+   -1000800,
+   -1000801
+  ],
+  "enden": [
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ],
+   [
+    46.6932,
+    6.912,
+    "gare"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N13": {
+  "id": "bus_tpf_N13",
+  "label": "N13",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8151,
+   6.9313
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N13: Vallon, Musée romain → Fribourg/Freiburg, gare rout."
+  ],
+  "relationen": [
+   -1000802
+  ],
+  "enden": [
+   [
+    46.8765,
+    6.9556,
+    "Musée romain"
+   ],
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N14": {
+  "id": "bus_tpf_N14",
+  "label": "N14",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8759,
+   7.0554
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N14: Fribourg/Freiburg, gare rout. → Vallon, Musée romain",
+   "Bus N14: Vallon, Musée romain → Fribourg/Freiburg, gare rout."
+  ],
+  "relationen": [
+   -1000803,
+   -1000804
+  ],
+  "enden": [
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ],
+   [
+    46.8765,
+    6.9556,
+    "Musée romain"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N15": {
+  "id": "bus_tpf_N15",
+  "label": "N15",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8935,
+   7.174
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N15: Fribourg/Freiburg, gare rout. → Sugiez, gare",
+   "Bus N15: Sugiez, gare → Fribourg/Freiburg, gare rout."
+  ],
+  "relationen": [
+   -1000805,
+   -1000806
+  ],
+  "enden": [
+   [
+    46.8032,
+    7.1501,
+    "gare rout."
+   ],
+   [
+    46.9647,
+    7.1186,
+    "gare"
+   ],
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N16": {
+  "id": "bus_tpf_N16",
+  "label": "N16",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7965,
+   7.2577
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N16: Fribourg/Freiburg, gare rout. → Heitenried, Dorf",
+   "Bus N16: Heitenried, Dorf → Fribourg/Freiburg, gare rout."
+  ],
+  "relationen": [
+   -1000807,
+   -1000808
+  ],
+  "enden": [
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ],
+   [
+    46.8255,
+    7.302,
+    "Dorf"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N17": {
+  "id": "bus_tpf_N17",
+  "label": "N17",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8648,
+   7.2489
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N17: Bern, Bahnhof → Fribourg/Freiburg, gare rout.",
+   "Bus N17: Fribourg/Freiburg, gare rout. → Bern, Bahnhof"
+  ],
+  "relationen": [
+   -1000809,
+   -1000810,
+   -1000811
+  ],
+  "enden": [
+   [
+    46.9486,
+    7.4404,
+    "Bahnhof"
+   ],
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ],
+   [
+    46.8032,
+    7.1501,
+    "gare rout."
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N2": {
+  "id": "bus_tpf_N2",
+  "label": "N2",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8154,
+   7.1293
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N2: Corminboeuf, anc. poste → Fribourg/Freiburg, gare rout.",
+   "Bus N2: Fribourg/Freiburg, gare rout. → Corminboeuf, anc. poste"
+  ],
+  "relationen": [
+   -1000812,
+   -1000813
+  ],
+  "enden": [
+   [
+    46.8062,
+    7.0973,
+    "anc. poste"
+   ],
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ],
+   [
+    46.8032,
+    7.1501,
+    "gare rout."
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N21": {
+  "id": "bus_tpf_N21",
+  "label": "N21",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7262,
+   7.1405
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N21: Bulle, gare routière → Fribourg/Freiburg, gare rout.",
+   "Bus N21: Fribourg/Freiburg, gare rout. → Bulle, gare routière"
+  ],
+  "relationen": [
+   -1000814,
+   -1000815
+  ],
+  "enden": [
+   [
+    46.6198,
+    7.0527,
+    "gare routière"
+   ],
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ],
+   [
+    46.6178,
+    7.054,
+    "gare routière"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N22": {
+  "id": "bus_tpf_N22",
+  "label": "N22",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6022,
+   7.0924
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N22: Bulle, gare routière → Charmey (Gruyère), village",
+   "Bus N22: Charmey (Gruyère), village → Bulle, gare routière"
+  ],
+  "relationen": [
+   -1000816,
+   -1000817
+  ],
+  "enden": [
+   [
+    46.6198,
+    7.0527,
+    "gare routière"
+   ],
+   [
+    46.6184,
+    7.1657,
+    "village"
+   ],
+   [
+    46.6178,
+    7.054,
+    "gare routière"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N23": {
+  "id": "bus_tpf_N23",
+  "label": "N23",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5661,
+   6.9215
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N23: Bulle, gare routière → Palézieux, gare",
+   "Bus N23: Palézieux, gare → Bulle, gare routière"
+  ],
+  "relationen": [
+   -1000818,
+   -1000819
+  ],
+  "enden": [
+   [
+    46.6198,
+    7.0527,
+    "gare routière"
+   ],
+   [
+    46.5422,
+    6.8375,
+    "gare"
+   ],
+   [
+    46.6178,
+    7.054,
+    "gare routière"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N24": {
+  "id": "bus_tpf_N24",
+  "label": "N24",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6897,
+   6.9093
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N24: Bulle, gare routière → Palézieux, gare",
+   "Bus N24: Palézieux, gare → Bulle, gare routière"
+  ],
+  "relationen": [
+   -1000820,
+   -1000821
+  ],
+  "enden": [
+   [
+    46.6198,
+    7.0527,
+    "gare routière"
+   ],
+   [
+    46.5422,
+    6.8375,
+    "gare"
+   ],
+   [
+    46.6178,
+    7.054,
+    "gare routière"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N25": {
+  "id": "bus_tpf_N25",
+  "label": "N25",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.719,
+   7.0636
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N25: Fribourg/Freiburg, gare rout. → Bulle, gare routière",
+   "Bus N25: Bulle, gare routière → Fribourg/Freiburg, gare rout."
+  ],
+  "relationen": [
+   -1000822,
+   -1000823
+  ],
+  "enden": [
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ],
+   [
+    46.6178,
+    7.054,
+    "gare routière"
+   ],
+   [
+    46.6198,
+    7.0527,
+    "gare routière"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N26": {
+  "id": "bus_tpf_N26",
+  "label": "N26",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5549,
+   7.0986
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N26: Bulle, gare routière → Montbovon, gare",
+   "Bus N26: Montbovon, gare → Bulle, gare routière"
+  ],
+  "relationen": [
+   -1000824,
+   -1000825
+  ],
+  "enden": [
+   [
+    46.6198,
+    7.0527,
+    "gare routière"
+   ],
+   [
+    46.4859,
+    7.0431,
+    "gare"
+   ],
+   [
+    46.6178,
+    7.054,
+    "gare routière"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N3": {
+  "id": "bus_tpf_N3",
+  "label": "N3",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7882,
+   7.1028
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N3: Fribourg/Freiburg, gare rout. → Avry-Matran, gare",
+   "Bus N3: Avry-Matran, gare → Fribourg/Freiburg, gare rout.",
+   "Bus N3: Fribourg/Freiburg, gare rout. → Onnens FR, église",
+   "Bus N3: Onnens FR, église → Fribourg/Freiburg, gare rout."
+  ],
+  "relationen": [
+   -1000826,
+   -1000827,
+   -1000828,
+   -1000829
+  ],
+  "enden": [
+   [
+    46.8032,
+    7.1501,
+    "gare rout."
+   ],
+   [
+    46.7861,
+    7.0777,
+    "gare"
+   ],
+   [
+    46.786,
+    7.0773,
+    "gare"
+   ],
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ],
+   [
+    46.7755,
+    7.0392,
+    "église"
+   ]
+  ],
+  "verlauf": "Fahrplan"
+ },
+ "bus_tpf_N5": {
+  "id": "bus_tpf_N5",
+  "label": "N5",
+  "color": "8c1d40",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "tpf",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.787,
+   7.1538
+  ],
+  "betreiber_osm": [
+   "tpf"
+  ],
+  "namen": [
+   "Bus N5: Fribourg/Freiburg, gare rout. → Marly, Gérine",
+   "Bus N5: Marly, Gérine → Fribourg/Freiburg, gare rout."
+  ],
+  "relationen": [
+   -1000830,
+   -1000831
+  ],
+  "enden": [
+   [
+    46.8032,
+    7.1501,
+    "gare rout."
+   ],
+   [
+    46.7719,
+    7.1621,
+    "Gérine"
+   ],
+   [
+    46.8039,
+    7.151,
+    "gare rout."
+   ]
+  ],
+  "verlauf": "Fahrplan"
  }
 }

@@ -35,7 +35,8 @@
     7.2412,
     "Laupen BE"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S44": {
   "id": "train_BLS_S44",
@@ -82,7 +83,8 @@
     7.7367,
     "Sumiswald-Grünen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DBZ_25": {
   "id": "train_DBZ_25",
@@ -120,7 +122,8 @@
     8.5746,
     "Bergstation Dolderbahn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S7": {
   "id": "train_SBB_S7",
@@ -158,7 +161,8 @@
     8.8169,
     "Rapperswil SG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S5": {
   "id": "train_SBB_S5",
@@ -196,7 +200,8 @@
     8.7782,
     "Pfäffikon SZ"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S14": {
   "id": "train_SBB_S14",
@@ -234,7 +239,8 @@
     8.4465,
     "Affoltern am Albis"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S15": {
   "id": "train_SBB_S15",
@@ -277,7 +283,8 @@
     8.8169,
     "Rapperswil SG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S2~47.26_8.73": {
   "id": "train_SBB_S2~47.26_8.73",
@@ -320,7 +327,8 @@
     8.5619,
     "Zürich Flughafen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S5": {
   "id": "train_THURBO_S5",
@@ -358,7 +366,8 @@
     9.1054,
     "Weinfelden"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SOB_S13": {
   "id": "train_SOB_S13",
@@ -401,7 +410,8 @@
     8.7444,
     "Einsiedeln"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RBS_S8": {
   "id": "train_RBS_S8",
@@ -448,13 +458,14 @@
     7.5345,
     "Bätterkinden"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S23": {
   "id": "train_SBB_S23",
   "label": "S23",
-  "color": "eb0000",
-  "farbquelle": "Hausfarbe",
+  "color": "ffcf01",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -500,13 +511,14 @@
     7.9081,
     "Olten"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S26": {
   "id": "train_SBB_S26",
   "label": "S26",
-  "color": "c89f3b",
-  "farbquelle": "OSM",
+  "color": "b79962",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -558,13 +570,14 @@
     8.3397,
     "Muri AG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S36": {
   "id": "train_THURBO_S36",
   "label": "S36",
   "color": "cb7eb5",
-  "farbquelle": "OSM",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "THURBO",
@@ -605,7 +618,8 @@
     8.2272,
     "Koblenz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "metro_TL_m1": {
   "id": "metro_TL_m1",
@@ -653,7 +667,8 @@
     6.6296,
     "Lausanne-Flon"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "metro_TL_m2": {
   "id": "metro_TL_m2",
@@ -720,13 +735,14 @@
     6.6462,
     "Sallaz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S1": {
   "id": "train_SBB_S1",
   "label": "S1",
-  "color": "00ab4d",
-  "farbquelle": "OSM",
+  "color": "00ab4e",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -774,13 +790,14 @@
     8.4307,
     "Rotkreuz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S3~47.05_8.47": {
   "id": "train_SBB_S3~47.05_8.47",
   "label": "S3",
-  "color": "f48220",
-  "farbquelle": "OSM",
+  "color": "f5821f",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -812,13 +829,14 @@
     8.6104,
     "Brunnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S2": {
   "id": "train_SBB_S2",
   "label": "S2",
-  "color": "e33a2b",
-  "farbquelle": "OSM",
+  "color": "e33d2d",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -859,13 +877,14 @@
     8.5172,
     "Walchwil"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SOB_S31": {
   "id": "train_SOB_S31",
   "label": "S31",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "ffc708",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SOB",
@@ -897,13 +916,14 @@
     8.7224,
     "Biberbrugg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_AVA_S17": {
   "id": "train_AVA_S17",
   "label": "S17",
-  "color": "198ea3",
-  "farbquelle": "OSM",
+  "color": "00abbd",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "AVA",
@@ -949,7 +969,8 @@
     8.3371,
     "Bremgarten West"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_R_16": {
   "id": "train_RhB_R_16",
@@ -987,7 +1008,8 @@
     9.6793,
     "Arosa"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_RE7": {
   "id": "train_RhB_RE7",
@@ -1030,7 +1052,8 @@
     9.5291,
     "Chur"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_RE24_RE4": {
   "id": "train_RhB_RE24_RE4",
@@ -1068,7 +1091,8 @@
     9.5547,
     "Landquart"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_S1": {
   "id": "train_RhB_S1",
@@ -1106,7 +1130,8 @@
     9.6883,
     "Schiers"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_S2": {
   "id": "train_RhB_S2",
@@ -1144,7 +1169,8 @@
     9.3993,
     "Rhäzüns"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_IR38": {
   "id": "train_RhB_IR38",
@@ -1182,7 +1208,8 @@
     9.8455,
     "St. Moritz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_RE24_RE2": {
   "id": "train_RhB_RE24_RE2",
@@ -1220,7 +1247,8 @@
     9.8208,
     "Davos Platz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_RE13_RE1_R1": {
   "id": "train_RhB_RE13_RE1_R1",
@@ -1258,7 +1286,8 @@
     9.6823,
     "Filisur"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_915": {
   "id": "train_RhB_915",
@@ -1296,7 +1325,8 @@
     9.6823,
     "Filisur"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_R15": {
   "id": "train_RhB_R15",
@@ -1334,13 +1364,14 @@
     9.896,
     "Pontresina"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ZB_S4": {
   "id": "train_ZB_S4",
   "label": "S4",
   "color": "a62b48",
-  "farbquelle": "OSM",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "ZB",
@@ -1381,13 +1412,14 @@
     8.3666,
     "Stans"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ZB_S5": {
   "id": "train_ZB_S5",
   "label": "S5",
-  "color": "ed3895",
-  "farbquelle": "OSM",
+  "color": "ee3c96",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "ZB",
@@ -1419,7 +1451,8 @@
     8.1863,
     "Giswil"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S35": {
   "id": "train_THURBO_S35",
@@ -1457,7 +1490,8 @@
     9.0403,
     "Wil SG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S26": {
   "id": "train_THURBO_S26",
@@ -1504,7 +1538,8 @@
     8.8783,
     "Bauma"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S29": {
   "id": "train_THURBO_S29",
@@ -1542,7 +1577,8 @@
     8.8546,
     "Stein am Rhein"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S30": {
   "id": "train_THURBO_S30",
@@ -1580,7 +1616,8 @@
     9.1054,
     "Weinfelden"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SOB_S40": {
   "id": "train_SOB_S40",
@@ -1623,7 +1660,8 @@
     8.7443,
     "Einsiedeln"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BOB_R62": {
   "id": "train_BOB_R62",
@@ -1661,7 +1699,8 @@
     7.908,
     "Lauterbrunnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MGB_R45": {
   "id": "train_MGB_R45",
@@ -1699,7 +1738,8 @@
     8.593,
     "Andermatt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_FLP_S60": {
   "id": "train_FLP_S60",
@@ -1737,7 +1777,8 @@
     8.8598,
     "Ponte Tresa"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Treni_Regionali_Ticino_Lombardia_S20": {
   "id": "train_Treni_Regionali_Ticino_Lombardia_S20",
@@ -1780,7 +1821,8 @@
     8.8014,
     "Locarno"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Treni_Regionali_Ticino_Lombardia_S30": {
   "id": "train_Treni_Regionali_Ticino_Lombardia_S30",
@@ -1818,7 +1860,8 @@
     8.7985,
     "Gallarate"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S1": {
   "id": "train_BLS_S1",
@@ -1856,7 +1899,8 @@
     7.1509,
     "Fribourg/Freiburg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_GmbH_S6": {
   "id": "train_SBB_GmbH_S6",
@@ -1908,13 +1952,14 @@
     7.5908,
     "Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S1~47.55_7.83": {
   "id": "train_SBB_S1~47.55_7.83",
   "label": "S1",
-  "color": "81cd7b",
-  "farbquelle": "OSM",
+  "color": "87c879",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -1955,7 +2000,8 @@
     8.0128,
     "Frick"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TGV_Lyria_612E": {
   "id": "train_TGV_Lyria_612E",
@@ -2003,7 +2049,8 @@
     5.8007,
     "Quai 2"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S6~46.89_7.39": {
   "id": "train_BLS_S6~46.89_7.39",
@@ -2041,7 +2088,8 @@
     7.4381,
     "Bern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S5": {
   "id": "train_BLS_S5",
@@ -2093,7 +2141,8 @@
     7.0408,
     "Avenches"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S51": {
   "id": "train_BLS_S51",
@@ -2136,7 +2185,8 @@
     7.4382,
     "Bern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S52": {
   "id": "train_BLS_S52",
@@ -2174,7 +2224,8 @@
     7.4381,
     "Bern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RBS_S7": {
   "id": "train_RBS_S7",
@@ -2226,7 +2277,8 @@
     7.4399,
     "Bern RBS"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RBS_S9": {
   "id": "train_RBS_S9",
@@ -2264,13 +2316,14 @@
     7.4399,
     "Bern RBS"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S28": {
   "id": "train_SBB_S28",
   "label": "S28",
-  "color": "8c86bf",
-  "farbquelle": "OSM",
+  "color": "8781bd",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -2302,7 +2355,8 @@
     7.9424,
     "Zofingen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_LEB_R20": {
   "id": "train_LEB_R20",
@@ -2354,13 +2408,14 @@
     6.6304,
     "Lausanne-Flon"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_AVA_S14": {
   "id": "train_AVA_S14",
   "label": "S14",
-  "color": "13ae99",
-  "farbquelle": "OSM",
+  "color": "06ad99",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "AVA",
@@ -2406,13 +2461,14 @@
     8.1893,
     "Menziken"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R1": {
   "id": "train_SBB_R1",
   "label": "R1",
   "color": "f39100",
-  "farbquelle": "OSM",
+  "farbquelle": "SBB Regionalplan RER Vaud (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -2444,13 +2500,14 @@
     7.0005,
     "Bex"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R9": {
   "id": "train_SBB_R9",
   "label": "R9",
-  "color": "02671c",
-  "farbquelle": "OSM",
+  "color": "01681d",
+  "farbquelle": "SBB Regionalplan RER Vaud (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -2487,13 +2544,14 @@
     7.1155,
     "Murten/Morat"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R7": {
   "id": "train_SBB_R7",
   "label": "R7",
-  "color": "fecc00",
-  "farbquelle": "OSM",
+  "color": "eed000",
+  "farbquelle": "SBB Regionalplan RER Vaud (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -2525,7 +2583,8 @@
     6.8376,
     "Palézieux"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S7": {
   "id": "train_THURBO_S7",
@@ -2577,7 +2636,8 @@
     9.3794,
     "Romanshorn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_transN_R15": {
   "id": "train_transN_R15",
@@ -2615,7 +2675,8 @@
     6.839,
     "Boudry"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_tpf_S20": {
   "id": "train_tpf_S20",
@@ -2658,7 +2719,8 @@
     7.1507,
     "Fribourg/Freiburg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Fernverkehr_ICE_20": {
   "id": "train_DB_Fernverkehr_ICE_20",
@@ -2701,7 +2763,8 @@
     7.6077,
     "Basel Badischer Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Fernverkehr_ICE_12": {
   "id": "train_DB_Fernverkehr_ICE_12",
@@ -2744,7 +2807,8 @@
     7.6077,
     "Basel Badischer Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR70": {
   "id": "train_SBB_IR70",
@@ -2787,7 +2851,8 @@
     8.5391,
     "Zürich Hauptbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BRB_475": {
   "id": "train_BRB_475",
@@ -2825,7 +2890,8 @@
     8.0393,
     "Brienzer Rothorn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_PB_CC83": {
   "id": "train_PB_CC83",
@@ -2873,7 +2939,8 @@
     8.277,
     "Alpnachstad"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MG_CC87": {
   "id": "train_MG_CC87",
@@ -2911,7 +2978,8 @@
     8.981,
     "Capolago Lago"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SOB_IR32": {
   "id": "train_SOB_IR32",
@@ -2949,7 +3017,8 @@
     8.3098,
     "Luzern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SOB_S6": {
   "id": "train_SOB_S6",
@@ -3001,7 +3070,8 @@
     9.0776,
     "Schwanden GL"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IC1": {
   "id": "train_SBB_IC1",
@@ -3039,7 +3109,8 @@
     9.3693,
     "St. Gallen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IC5": {
   "id": "train_SBB_IC5",
@@ -3077,7 +3148,8 @@
     9.5053,
     "Rorschach"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR13": {
   "id": "train_SBB_IR13",
@@ -3120,7 +3192,8 @@
     8.539,
     "Zürich Hauptbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_AB_S25": {
   "id": "train_AB_S25",
@@ -3158,7 +3231,8 @@
     9.5366,
     "Heiden"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_AB_S26": {
   "id": "train_AB_S26",
@@ -3196,7 +3270,8 @@
     9.6013,
     "Walzenhausen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S3": {
   "id": "train_SBB_S3",
@@ -3248,7 +3323,8 @@
     8.5174,
     "Zürich Hardbrücke"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SZU_S10": {
   "id": "train_SZU_S10",
@@ -3295,7 +3371,8 @@
     8.4954,
     "Zürich Triemli"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SZU_S4": {
   "id": "train_SZU_S4",
@@ -3349,7 +3426,8 @@
     8.544,
     "Langnau-Gattikon"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S24": {
   "id": "train_SBB_S24",
@@ -3457,13 +3535,14 @@
     8.5151,
     "Zug"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S11": {
   "id": "train_SBB_S11",
   "label": "S11",
-  "color": "ccaaff",
-  "farbquelle": "OSM",
+  "color": "ad99c9",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -3504,13 +3583,14 @@
     8.7605,
     "Sennhof-Kyburg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S29": {
   "id": "train_SBB_S29",
   "label": "S29",
-  "color": "eb0000",
-  "farbquelle": "Hausfarbe",
+  "color": "14b3e9",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -3551,13 +3631,14 @@
     7.9431,
     "Zofingen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S6": {
   "id": "train_SBB_S6",
   "label": "S6",
-  "color": "7751a1",
-  "farbquelle": "OSM",
+  "color": "8552a1",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -3589,7 +3670,8 @@
     8.6793,
     "Uetikon am See"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_RE33": {
   "id": "train_SBB_RE33",
@@ -3627,13 +3709,14 @@
     7.0791,
     "Martigny"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S12": {
   "id": "train_SBB_S12",
   "label": "S12",
-  "color": "d8242b",
-  "farbquelle": "OSM",
+  "color": "da2128",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -3684,13 +3767,14 @@
     8.6327,
     "Schaffhausen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S9~47.20_8.25": {
   "id": "train_SBB_S9~47.20_8.25",
   "label": "S9",
   "color": "a6ce38",
-  "farbquelle": "OSM",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -3722,7 +3806,8 @@
     8.1705,
     "Lenzburg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S16": {
   "id": "train_SBB_S16",
@@ -3770,7 +3855,8 @@
     8.6133,
     "Herrliberg-Feldmeilen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S33~47.60_8.67": {
   "id": "train_SBB_S33~47.60_8.67",
@@ -3813,7 +3899,8 @@
     8.6327,
     "Schaffhausen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S9": {
   "id": "train_SBB_S9",
@@ -3861,7 +3948,8 @@
     8.5434,
     "Rafz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLM_R66": {
   "id": "train_BLM_R66",
@@ -3899,7 +3987,8 @@
     7.8972,
     "Mürren"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RB_CC81": {
   "id": "train_RB_CC81",
@@ -3942,7 +4031,8 @@
     8.5478,
     "Arth-Goldau Rigibahn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RB_CC82": {
   "id": "train_RB_CC82",
@@ -3980,7 +4070,8 @@
     8.4852,
     "Rigi Kulm"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Lemanis_L3": {
   "id": "train_Lemanis_L3",
@@ -4018,7 +4109,8 @@
     6.1877,
     "Coppet"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_R11": {
   "id": "train_BLS_R11",
@@ -4056,7 +4148,8 @@
     7.3754,
     "Zweisimmen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S1": {
   "id": "train_THURBO_S1",
@@ -4096,7 +4189,8 @@
     8.633,
     "Schaffhausen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR36": {
   "id": "train_SBB_IR36",
@@ -4163,13 +4257,14 @@
     8.5619,
     "Zürich Flughafen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S27": {
   "id": "train_SBB_S27",
   "label": "S27",
-  "color": "eb0000",
-  "farbquelle": "Hausfarbe",
+  "color": "76593b",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -4219,7 +4314,8 @@
     8.2274,
     "Koblenz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SOB_S9": {
   "id": "train_SOB_S9",
@@ -4257,7 +4353,8 @@
     9.0403,
     "Wil SG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ZB_PE82": {
   "id": "train_ZB_PE82",
@@ -4296,7 +4393,8 @@
     7.8698,
     "Interlaken Ost"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DIH_2360": {
   "id": "train_DIH_2360",
@@ -4331,7 +4429,8 @@
     7.8512,
     "Heimwehfluhbahn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ZB_R71": {
   "id": "train_ZB_R71",
@@ -4378,7 +4477,8 @@
     8.2326,
     "Innertkirchen Kraftwerk"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_RE9": {
   "id": "train_BLS_RE9",
@@ -4416,7 +4516,8 @@
     7.8697,
     "Interlaken Ost"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Dampfbahn_Z_rcher_Oberland_DVZO_Hinwil_Bauma": {
   "id": "train_Dampfbahn_Z_rcher_Oberland_DVZO_Hinwil_Bauma",
@@ -4452,7 +4553,8 @@
     8.8786,
     "Bauma"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_Autoverlad_Vereina_RhB_Autoverlad_Vereina": {
   "id": "train_RhB_Autoverlad_Vereina_RhB_Autoverlad_Vereina",
@@ -4477,7 +4579,8 @@
   "relationen": [
    2713059
   ],
-  "enden": []
+  "enden": [],
+  "verlauf": "OSM"
  },
  "metro_FB_S18": {
   "id": "metro_FB_S18",
@@ -4524,7 +4627,8 @@
     8.6492,
     "Forch Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Fernverkehr_ICE_60": {
   "id": "train_DB_Fernverkehr_ICE_60",
@@ -4572,7 +4676,8 @@
     7.6074,
     "Basel Badischer Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BOB_R61": {
   "id": "train_BOB_R61",
@@ -4610,7 +4715,8 @@
     7.869,
     "Interlaken Ost"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BOB_68": {
   "id": "train_BOB_68",
@@ -4648,7 +4754,8 @@
     7.8695,
     "Wilderswil"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR55": {
   "id": "train_SBB_IR55",
@@ -4696,7 +4803,8 @@
     7.2427,
     "Biel/Bienne"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_WAB_CC64": {
   "id": "train_WAB_CC64",
@@ -4739,7 +4847,8 @@
     7.9601,
     "Kleine Scheidegg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_WAB_CC63": {
   "id": "train_WAB_CC63",
@@ -4777,7 +4886,8 @@
     7.9081,
     "Lauterbrunnen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_JB_CC65": {
   "id": "train_JB_CC65",
@@ -4815,7 +4925,8 @@
     7.9609,
     "Kleine Scheidegg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TGV_Lyria_622E": {
   "id": "train_TGV_Lyria_622E",
@@ -4863,7 +4974,8 @@
     5.8257,
     "Bellegarde"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TGV_Lyria_612B": {
   "id": "train_TGV_Lyria_612B",
@@ -4906,7 +5018,8 @@
     6.8975,
     "Belfort - Montbéliard TGV"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SOB_S4": {
   "id": "train_SOB_S4",
@@ -4944,7 +5057,8 @@
     8.8169,
     "Rapperswil SG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Fernverkehr_ICE_43": {
   "id": "train_DB_Fernverkehr_ICE_43",
@@ -4998,7 +5112,8 @@
     7.6077,
     "Basel Badischer Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_AB_S24": {
   "id": "train_AB_S24",
@@ -5036,7 +5151,8 @@
     9.5375,
     "Altstätten Stadt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S2": {
   "id": "train_THURBO_S2",
@@ -5074,7 +5190,8 @@
     9.1975,
     "Nesslau-Neu St. Johann"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_VB_bm_22": {
   "id": "train_VB_bm_22",
@@ -5111,7 +5228,8 @@
     7.2144,
     "Magglingen/Macolin"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_VB_be_23": {
   "id": "train_VB_be_23",
@@ -5149,7 +5267,8 @@
     7.2392,
     "Evilard/Leubringen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BB_Personenverkehr_AG_RJ": {
   "id": "train_BB_Personenverkehr_AG_RJ",
@@ -5192,7 +5311,8 @@
     10.5786,
     "Landeck-Zams"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_FART_PE72": {
   "id": "train_FART_PE72",
@@ -5230,7 +5350,8 @@
     8.8043,
     "Locarno"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SMC_2225": {
   "id": "train_SMC_2225",
@@ -5268,7 +5389,8 @@
     7.4893,
     "Crans-Montana Gare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SNCF_Voyageurs_TGV_750": {
   "id": "train_SNCF_Voyageurs_TGV_750",
@@ -5304,7 +5426,8 @@
     5.7788,
     "Culoz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BB_Personenverkehr_AG_S2": {
   "id": "train_BB_Personenverkehr_AG_S2",
@@ -5342,7 +5465,8 @@
     9.6041,
     "Feldkirch"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SNCF_Voyageurs_TGV_519": {
   "id": "train_SNCF_Voyageurs_TGV_519",
@@ -5378,7 +5502,8 @@
     6.583,
     "Cluses"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SNCF_Voyageurs_TGV_521": {
   "id": "train_SNCF_Voyageurs_TGV_521",
@@ -5414,13 +5539,14 @@
     6.4816,
     "Thonon-les-Bains"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S25": {
   "id": "train_SBB_S25",
   "label": "S25",
-  "color": "b41e8e",
-  "farbquelle": "OSM",
+  "color": "f27179",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -5452,7 +5578,8 @@
     8.539,
     "Zürich Hauptbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IC8": {
   "id": "train_SBB_IC8",
@@ -5490,7 +5617,8 @@
     9.3795,
     "Romanshorn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ZB_R70": {
   "id": "train_ZB_R70",
@@ -5528,7 +5656,8 @@
     8.1842,
     "Meiringen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_GmbH_S5": {
   "id": "train_SBB_GmbH_S5",
@@ -5566,7 +5695,8 @@
     7.6089,
     "Weil am Rhein"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_151": {
   "id": "train_SBB_151",
@@ -5600,7 +5730,8 @@
     6.1426,
     "Genève"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Regio_AG_Baden_W_rttemberg_RE_7": {
   "id": "train_DB_Regio_AG_Baden_W_rttemberg_RE_7",
@@ -5676,7 +5807,8 @@
     7.5908,
     "Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_tpf_S21": {
   "id": "train_tpf_S21",
@@ -5719,7 +5851,8 @@
     7.1505,
     "Fribourg/Freiburg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Verticalp_Emosson_Funiculaire": {
   "id": "train_Verticalp_Emosson_Funiculaire",
@@ -5761,7 +5894,8 @@
     6.9581,
     "Le Châtelard VS"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Parc_d_Attractions_du_Ch_telard_R": {
   "id": "train_Parc_d_Attractions_du_Ch_telard_R",
@@ -5799,7 +5933,8 @@
     6.9465,
     "Les Montuires"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Verticalp_Emosson_Minifunic": {
   "id": "train_Verticalp_Emosson_Minifunic",
@@ -5846,7 +5981,8 @@
     6.9355,
     "Lac d'Émosson"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RBS_RE5": {
   "id": "train_RBS_RE5",
@@ -5888,7 +6024,8 @@
     7.5431,
     "Solothurn RBS"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IC51": {
   "id": "train_SBB_IC51",
@@ -5926,7 +6063,8 @@
     7.5855,
     "IWB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SNCF_Voyageurs_C12": {
   "id": "train_SNCF_Voyageurs_C12",
@@ -5974,7 +6112,8 @@
     7.5874,
     "Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S9~47.40_7.86": {
   "id": "train_SBB_S9~47.40_7.86",
@@ -6012,7 +6151,8 @@
     7.9075,
     "Olten"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S3": {
   "id": "train_BLS_S3",
@@ -6050,7 +6190,8 @@
     7.4985,
     "Belp"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S4": {
   "id": "train_BLS_S4",
@@ -6088,13 +6229,14 @@
     7.7843,
     "Langnau i.E."
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S30": {
   "id": "train_SBB_S30",
   "label": "S30",
-  "color": "18969e",
-  "farbquelle": "OSM",
+  "color": "009098",
+  "farbquelle": "SBB Regionalplan RER Vaud (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -6126,7 +6268,8 @@
     6.6308,
     "Lausanne"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SNCF_Voyageurs_K200": {
   "id": "train_SNCF_Voyageurs_K200",
@@ -6174,7 +6317,8 @@
     7.3427,
     "Quai Voie 1"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TGV_Lyria_Lyria": {
   "id": "train_TGV_Lyria_Lyria",
@@ -6210,7 +6354,8 @@
     6.1426,
     "Genève"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SNCF_Voyageurs_P29": {
   "id": "train_SNCF_Voyageurs_P29",
@@ -6267,7 +6412,8 @@
     6.6047,
     "Morteau"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Fernverkehr_EC_99": {
   "id": "train_DB_Fernverkehr_EC_99",
@@ -6303,7 +6449,8 @@
     8.5372,
     "Zürich Hauptbahnhof (Löwenstrasse)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Fernverkehr_EC_98": {
   "id": "train_DB_Fernverkehr_EC_98",
@@ -6339,7 +6486,8 @@
     9.7031,
     "Lindau-Reutin"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IC3": {
   "id": "train_SBB_IC3",
@@ -6387,7 +6535,8 @@
     9.5294,
     "Chur"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TMR_MBX": {
   "id": "train_TMR_MBX",
@@ -6425,7 +6574,8 @@
     6.9331,
     "Vallorcine"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S25~47.37_8.25": {
   "id": "train_SBB_S25~47.37_8.25",
@@ -6463,7 +6613,8 @@
     8.2094,
     "Brugg AG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IC_21": {
   "id": "train_SBB_IC_21",
@@ -6511,7 +6662,8 @@
     7.5894,
     "Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IC_2": {
   "id": "train_SBB_IC_2",
@@ -6559,13 +6711,14 @@
     8.5391,
     "Zürich Hauptbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R2": {
   "id": "train_SBB_R2",
   "label": "R2",
-  "color": "dd2e1d",
-  "farbquelle": "OSM",
+  "color": "dd2f1e",
+  "farbquelle": "SBB Regionalplan RER Vaud (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -6597,7 +6750,8 @@
     7.0005,
     "Bex"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Fernverkehr_IC_4": {
   "id": "train_DB_Fernverkehr_IC_4",
@@ -6639,7 +6793,8 @@
     8.6325,
     "Schaffhausen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR_26": {
   "id": "train_SBB_IR_26",
@@ -6682,7 +6837,8 @@
     7.5894,
     "Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR_27": {
   "id": "train_SBB_IR_27",
@@ -6725,7 +6881,8 @@
     7.5895,
     "Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR75": {
   "id": "train_SBB_IR75",
@@ -6763,7 +6920,8 @@
     8.3099,
     "Luzern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR_46": {
   "id": "train_SBB_IR_46",
@@ -6806,7 +6964,8 @@
     8.539,
     "Zürich Hauptbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IC_6": {
   "id": "train_SBB_IC_6",
@@ -6849,7 +7008,8 @@
     7.5895,
     "Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IC_61": {
   "id": "train_SBB_IC_61",
@@ -6892,7 +7052,8 @@
     7.5895,
     "Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR15": {
   "id": "train_SBB_IR15",
@@ -6930,7 +7091,8 @@
     6.1118,
     "Genève-Aéroport"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR37": {
   "id": "train_SBB_IR37",
@@ -6978,7 +7140,8 @@
     8.5393,
     "Zürich Hauptbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR_16": {
   "id": "train_SBB_IR_16",
@@ -7026,7 +7189,8 @@
     8.5393,
     "Zürich Hauptbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_IR_17": {
   "id": "train_BLS_IR_17",
@@ -7071,7 +7235,8 @@
     7.4386,
     "Bern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR90": {
   "id": "train_SBB_IR90",
@@ -7114,13 +7279,14 @@
     7.9882,
     "Brig"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R8": {
   "id": "train_SBB_R8",
   "label": "R8",
-  "color": "94c01a",
-  "farbquelle": "OSM",
+  "color": "94c119",
+  "farbquelle": "SBB Regionalplan RER Vaud (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -7152,7 +7318,8 @@
     6.3996,
     "Allaman"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_RE9": {
   "id": "train_RhB_RE9",
@@ -7190,13 +7357,14 @@
     10.1661,
     "Tirano"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S19": {
   "id": "train_SBB_S19",
   "label": "S19",
-  "color": "f58220",
-  "farbquelle": "OSM",
+  "color": "f5821f",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -7242,7 +7410,8 @@
     8.6874,
     "Effretikon"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S21": {
   "id": "train_SBB_S21",
@@ -7292,7 +7461,8 @@
     8.4713,
     "Regensdorf-Watt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S41": {
   "id": "train_THURBO_S41",
@@ -7330,7 +7500,8 @@
     8.7231,
     "Winterthur"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S8": {
   "id": "train_SBB_S8",
@@ -7368,7 +7539,8 @@
     8.7802,
     "Pfäffikon SZ"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_EC_151": {
   "id": "train_SBB_EC_151",
@@ -7404,7 +7576,8 @@
     9.0727,
     "Como San Giovanni"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_EuroNight_EN_40462": {
   "id": "train_EuroNight_EN_40462",
@@ -7440,7 +7613,8 @@
     8.5389,
     "Zürich Hauptbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_EuroNight_EN_40467": {
   "id": "train_EuroNight_EN_40467",
@@ -7476,7 +7650,8 @@
     9.8148,
     "Bludenz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_EuroNight_EN_40465": {
   "id": "train_EuroNight_EN_40465",
@@ -7512,7 +7687,8 @@
     10.5786,
     "Landeck-Zams"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_EuroNight_EN_414": {
   "id": "train_EuroNight_EN_414",
@@ -7548,7 +7724,8 @@
     8.5389,
     "Zürich Hauptbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S20~47.29_8.63": {
   "id": "train_SBB_S20~47.29_8.63",
@@ -7596,7 +7773,8 @@
     8.7525,
     "Uerikon"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SNCF_Voyageurs_K11": {
   "id": "train_SNCF_Voyageurs_K11",
@@ -7639,7 +7817,8 @@
     5.9091,
     "Aix-les-Bains - Le Revard"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Regio_AG_Baden_W_rttemberg_RB_27": {
   "id": "train_DB_Regio_AG_Baden_W_rttemberg_RB_27",
@@ -7682,7 +7861,8 @@
     7.7264,
     "Norsingen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Regio_AG_Baden_W_rttemberg_RB_30": {
   "id": "train_DB_Regio_AG_Baden_W_rttemberg_RB_30",
@@ -7734,7 +7914,8 @@
     7.6082,
     "Basel Badischer Bahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Lemanis_L5": {
   "id": "train_Lemanis_L5",
@@ -7772,7 +7953,8 @@
     6.0001,
     "La Plaine"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Lemanis_L6": {
   "id": "train_Lemanis_L6",
@@ -7815,7 +7997,8 @@
     5.824,
     "Bellegarde"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Lemanis_L4": {
   "id": "train_Lemanis_L4",
@@ -7853,7 +8036,8 @@
     6.2359,
     "Annemasse"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Lemanis_L2": {
   "id": "train_Lemanis_L2",
@@ -7891,7 +8075,8 @@
     6.1204,
     "Annecy"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Lemanis_L1": {
   "id": "train_Lemanis_L1",
@@ -7929,7 +8114,8 @@
     6.5777,
     "Évian-les-Bains"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_IR_65": {
   "id": "train_BLS_IR_65",
@@ -7972,7 +8158,8 @@
     7.2425,
     "Biel/Bienne"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_tpf_S50": {
   "id": "train_tpf_S50",
@@ -8010,7 +8197,8 @@
     6.8377,
     "Palézieux TPF"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_tpf_S51": {
   "id": "train_tpf_S51",
@@ -8048,7 +8236,8 @@
     6.8377,
     "Palézieux TPF"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_AB_S15": {
   "id": "train_AB_S15",
@@ -8086,7 +8275,8 @@
     9.0405,
     "Wil FW"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S10": {
   "id": "train_THURBO_S10",
@@ -8131,7 +8321,8 @@
     9.3794,
     "Romanshorn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_AB_S22": {
   "id": "train_AB_S22",
@@ -8174,7 +8365,8 @@
     9.3903,
     "Teufen AR"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S14": {
   "id": "train_THURBO_S14",
@@ -8226,7 +8418,8 @@
     9.169,
     "Kreuzlingen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_GmbH_S64": {
   "id": "train_SBB_GmbH_S64",
@@ -8264,7 +8457,8 @@
     8.4304,
     "Erzingen (Baden)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S12": {
   "id": "train_THURBO_S12",
@@ -8309,7 +8503,8 @@
     9.4451,
     "Sargans"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_AB_S21": {
   "id": "train_AB_S21",
@@ -8347,7 +8542,8 @@
     9.4099,
     "Appenzell"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Fernverkehr_RE_3": {
   "id": "train_DB_Fernverkehr_RE_3",
@@ -8390,7 +8586,8 @@
     9.6061,
     "Ravensburg"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Fernverkehr_730": {
   "id": "train_DB_Fernverkehr_730",
@@ -8426,7 +8623,8 @@
     8.8407,
     "Singen (Hohentwiel)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SOB_S27": {
   "id": "train_SOB_S27",
@@ -8474,13 +8672,14 @@
     8.9005,
     "Siebnen-Wangen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S42": {
   "id": "train_SBB_S42",
   "label": "S42",
-  "color": "9a6b31",
-  "farbquelle": "OSM",
+  "color": "95632f",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -8517,7 +8716,8 @@
     8.5395,
     "Zürich Hauptbahnhof"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S81": {
   "id": "train_THURBO_S81",
@@ -8555,7 +8755,8 @@
     9.2766,
     "Herisau"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S82": {
   "id": "train_THURBO_S82",
@@ -8593,7 +8794,8 @@
     9.3888,
     "Wittenbach"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_RE1": {
   "id": "train_BLS_RE1",
@@ -8631,13 +8833,14 @@
     7.4387,
     "Bern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S77": {
   "id": "train_BLS_S77",
   "label": "S77",
-  "color": "9ab800",
-  "farbquelle": "Hausfarbe",
+  "color": "8781bd",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "BLS",
@@ -8669,7 +8872,8 @@
     8.3098,
     "Luzern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RegionAlps_R91": {
   "id": "train_RegionAlps_R91",
@@ -8712,13 +8916,14 @@
     7.9882,
     "Brig"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S7": {
   "id": "train_BLS_S7",
   "label": "S7",
-  "color": "f68a39",
-  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "color": "78b6e4",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "BLS",
@@ -8770,7 +8975,8 @@
     7.9974,
     "Willisau"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "metro_ohne_Betreiber_Skymetro": {
   "id": "metro_ohne_Betreiber_Skymetro",
@@ -8817,7 +9023,8 @@
     8.5548,
     "Dock E (Abflug, West)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S3~47.47_7.71": {
   "id": "train_SBB_S3~47.47_7.71",
@@ -8855,7 +9062,8 @@
     7.9083,
     "Olten"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_DB_Regio_AG_Baden_W_rttemberg_RB_37": {
   "id": "train_DB_Regio_AG_Baden_W_rttemberg_RB_37",
@@ -8893,13 +9101,14 @@
     8.2193,
     "Waldshut"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ZB_S55": {
   "id": "train_ZB_S55",
   "label": "S55",
-  "color": "f287b5",
-  "farbquelle": "OSM",
+  "color": "f287b6",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "ZB",
@@ -8931,7 +9140,8 @@
     8.2382,
     "Sachseln"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Dampfbahn_Furka_Bergstrecke_1": {
   "id": "train_Dampfbahn_Furka_Bergstrecke_1",
@@ -8969,7 +9179,8 @@
     8.3438,
     "Oberwald"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_EC": {
   "id": "train_SBB_EC",
@@ -9031,13 +9242,14 @@
     8.2966,
     "Domodossola SSIF"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S99": {
   "id": "train_SBB_S99",
   "label": "S99",
-  "color": "99ab5d",
-  "farbquelle": "OSM",
+  "color": "9aad5d",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -9074,13 +9286,14 @@
     8.2883,
     "Hochdorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S6": {
   "id": "train_BLS_S6",
   "label": "S6",
-  "color": "ea5a5b",
-  "farbquelle": "S-Bahn Bern (Liniennetzplan, Fahrplan 2027)",
+  "color": "0066b3",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "BLS",
@@ -9134,7 +9347,8 @@
     8.3099,
     "Luzern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MGB_R44": {
   "id": "train_MGB_R44",
@@ -9181,7 +9395,8 @@
     8.5035,
     "Realp"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MGB_R40": {
   "id": "train_MGB_R40",
@@ -9224,7 +9439,8 @@
     7.7748,
     "Täsch"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MGB_RE42": {
   "id": "train_MGB_RE42",
@@ -9262,7 +9478,8 @@
     8.1339,
     "Fiesch"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MGB_R43": {
   "id": "train_MGB_R43",
@@ -9300,7 +9517,8 @@
     8.5929,
     "Andermatt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Gornergratbahn_R48": {
   "id": "train_Gornergratbahn_R48",
@@ -9343,7 +9561,8 @@
     7.7488,
     "Zermatt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RegionAlps_R81": {
   "id": "train_RegionAlps_R81",
@@ -9385,7 +9604,8 @@
     7.08,
     "Martigny"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR_35": {
   "id": "train_SBB_IR_35",
@@ -9428,7 +9648,8 @@
     7.4384,
     "Bern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BB_Personenverkehr_AG_R5_S5": {
   "id": "train_BB_Personenverkehr_AG_R5_S5",
@@ -9471,7 +9692,8 @@
     9.6383,
     "St. Margrethen SG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_AB_S23": {
   "id": "train_AB_S23",
@@ -9509,7 +9731,8 @@
     9.2525,
     "Gossau SG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_AB_S20": {
   "id": "train_AB_S20",
@@ -9547,7 +9770,8 @@
     9.4099,
     "Appenzell"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_RE1": {
   "id": "train_THURBO_RE1",
@@ -9585,7 +9809,8 @@
     9.2766,
     "Herisau"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_IR_66": {
   "id": "train_BLS_IR_66",
@@ -9628,7 +9853,8 @@
     7.4337,
     "Bern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Treni_Regionali_Ticino_Lombardia_RE80": {
   "id": "train_Treni_Regionali_Ticino_Lombardia_RE80",
@@ -9675,7 +9901,8 @@
     9.0315,
     "Chiasso"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Treni_Regionali_Ticino_Lombardia_S90": {
   "id": "train_Treni_Regionali_Ticino_Lombardia_S90",
@@ -9722,7 +9949,8 @@
     8.9785,
     "Mendrisio"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TILO_S10": {
   "id": "train_TILO_S10",
@@ -9758,7 +9986,8 @@
     8.9749,
     "Biasca"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Treni_Regionali_Ticino_Lombardia_S10": {
   "id": "train_Treni_Regionali_Ticino_Lombardia_S10",
@@ -9794,7 +10023,8 @@
     9.0804,
     "Como Camerlata"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Treni_Regionali_Ticino_Lombardia_S50": {
   "id": "train_Treni_Regionali_Ticino_Lombardia_S50",
@@ -9832,7 +10062,8 @@
     8.7204,
     "Malpensa Aeroporto T2"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Treni_Regionali_Ticino_Lombardia_S40": {
   "id": "train_Treni_Regionali_Ticino_Lombardia_S40",
@@ -9875,7 +10106,8 @@
     9.0725,
     "Como San Giovanni"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MGB_PE": {
   "id": "train_MGB_PE",
@@ -9913,7 +10145,8 @@
     7.748,
     "Zermatt"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S44": {
   "id": "train_THURBO_S44",
@@ -9951,7 +10184,8 @@
     9.1055,
     "Weinfelden"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BB_Personenverkehr_AG_REX7_S7": {
   "id": "train_BB_Personenverkehr_AG_REX7_S7",
@@ -9999,7 +10233,8 @@
     9.6383,
     "St. Margrethen SG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_CJ_R36": {
   "id": "train_CJ_R36",
@@ -10046,7 +10281,8 @@
     6.9942,
     "Saignelégier"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_CJ_R37": {
   "id": "train_CJ_R37",
@@ -10093,7 +10329,8 @@
     7.1043,
     "Tramelan"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_tpf_RE3": {
   "id": "train_tpf_RE3",
@@ -10131,7 +10368,8 @@
     7.1096,
     "Broc-Chocolaterie"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_tpf_RE2": {
   "id": "train_tpf_RE2",
@@ -10169,7 +10407,8 @@
     7.1096,
     "Broc-Chocolaterie"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S31": {
   "id": "train_BLS_S31",
@@ -10207,7 +10446,8 @@
     7.2424,
     "Biel/Bienne"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_OeBB_S22": {
   "id": "train_OeBB_S22",
@@ -10245,7 +10485,8 @@
     7.695,
     "Balsthal"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SNCF_Voyageurs_P28": {
   "id": "train_SNCF_Voyageurs_P28",
@@ -10283,7 +10524,8 @@
     6.3533,
     "Pontarlier"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BB_Personenverkehr_AG_R2": {
   "id": "train_BB_Personenverkehr_AG_R2",
@@ -10319,7 +10561,8 @@
     9.4788,
     "Buchs SG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RegionAlps_R82": {
   "id": "train_RegionAlps_R82",
@@ -10357,7 +10600,8 @@
     7.1436,
     "Orsières"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SOB_S17": {
   "id": "train_SOB_S17",
@@ -10400,7 +10644,8 @@
     8.8169,
     "Rapperswil SG"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S65": {
   "id": "train_THURBO_S65",
@@ -10438,7 +10683,8 @@
     8.6325,
     "Schaffhausen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_GmbH_S62": {
   "id": "train_SBB_GmbH_S62",
@@ -10490,7 +10736,8 @@
     8.8407,
     "Singen (Hohentwiel)"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R22": {
   "id": "train_SBB_R22",
@@ -10528,7 +10775,8 @@
     7.0803,
     "Porrentruy"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S21~47.25_7.47": {
   "id": "train_SBB_S21~47.25_7.47",
@@ -10566,7 +10814,8 @@
     7.5432,
     "Solothurn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ASm_S11": {
   "id": "train_ASm_S11",
@@ -10618,7 +10867,8 @@
     7.5437,
     "Solothurn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S20": {
   "id": "train_SBB_S20",
@@ -10684,7 +10934,8 @@
     7.5133,
     "Langendorf"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ASm_S12": {
   "id": "train_ASm_S12",
@@ -10722,7 +10973,8 @@
     7.7846,
     "Langenthal"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R23": {
   "id": "train_SBB_R23",
@@ -10765,13 +11017,14 @@
     6.9356,
     "Neuchâtel"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R13": {
   "id": "train_SBB_R13",
   "label": "R13",
-  "color": "eb0000",
-  "farbquelle": "Hausfarbe",
+  "color": "9184be",
+  "farbquelle": "SBB Regionalplan RER Vaud (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -10803,13 +11056,14 @@
     7.2424,
     "Biel/Bienne"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ZB_S41": {
   "id": "train_ZB_S41",
   "label": "S41",
-  "color": "006181",
-  "farbquelle": "OSM",
+  "color": "006180",
+  "farbquelle": "SBB Regionalplan S-Bahn Luzern, Stadtbahn Zug (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "ZB",
@@ -10841,7 +11095,8 @@
     8.3112,
     "Luzern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ZB_IR42": {
   "id": "train_ZB_IR42",
@@ -10879,7 +11134,8 @@
     8.3107,
     "Luzern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S35": {
   "id": "train_BLS_S35",
@@ -10917,7 +11173,8 @@
     7.3066,
     "Lyss"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S36": {
   "id": "train_BLS_S36",
@@ -10955,7 +11212,8 @@
     7.3712,
     "Büren an der Aare"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S41": {
   "id": "train_BLS_S41",
@@ -10998,7 +11256,8 @@
     7.6287,
     "Thun"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ASm_S37": {
   "id": "train_ASm_S37",
@@ -11036,7 +11295,8 @@
     7.2432,
     "Biel/Bienne ASM"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S45": {
   "id": "train_BLS_S45",
@@ -11074,7 +11334,8 @@
     7.7367,
     "Sumiswald-Grünen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S42": {
   "id": "train_BLS_S42",
@@ -11112,7 +11373,8 @@
     7.6557,
     "Hasle-Rüegsau"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S43": {
   "id": "train_BLS_S43",
@@ -11150,7 +11412,8 @@
     7.6216,
     "Konolfingen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S21": {
   "id": "train_BLS_S21",
@@ -11188,7 +11451,8 @@
     7.6216,
     "Konolfingen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S46": {
   "id": "train_BLS_S46",
@@ -11224,7 +11488,8 @@
     7.4817,
     "Ostermundigen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S11": {
   "id": "train_BLS_S11",
@@ -11260,7 +11525,8 @@
     7.4388,
     "Bern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_S22": {
   "id": "train_BLS_S22",
@@ -11303,7 +11569,8 @@
     7.4381,
     "Bern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_GPX": {
   "id": "train_BLS_GPX",
@@ -11341,7 +11608,8 @@
     7.3749,
     "Zweisimmen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MVR_R37": {
   "id": "train_MVR_R37",
@@ -11388,13 +11656,14 @@
     6.9476,
     "Haut-de-Caux"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R4": {
   "id": "train_SBB_R4",
   "label": "R4",
-  "color": "6d9dd3",
-  "farbquelle": "OSM",
+  "color": "6e9ed4",
+  "farbquelle": "SBB Regionalplan RER Vaud (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -11444,7 +11713,8 @@
     6.3709,
     "Vallorbe"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S31": {
   "id": "train_SBB_S31",
@@ -11482,13 +11752,14 @@
     6.6308,
     "Lausanne"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R3": {
   "id": "train_SBB_R3",
   "label": "R3",
-  "color": "233189",
-  "farbquelle": "OSM",
+  "color": "24318a",
+  "farbquelle": "SBB Regionalplan RER Vaud (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -11520,7 +11791,8 @@
     6.3707,
     "Vallorbe"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TRAVYS_R12": {
   "id": "train_TRAVYS_R12",
@@ -11558,7 +11830,8 @@
     6.6397,
     "Yverdon-les-Bains"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_NStCM_R55": {
   "id": "train_NStCM_R55",
@@ -11619,7 +11892,8 @@
     6.0736,
     "La Cure"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MBC_R56": {
   "id": "train_MBC_R56",
@@ -11657,7 +11931,8 @@
     6.4938,
     "Morges"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MBC_R57": {
   "id": "train_MBC_R57",
@@ -11695,7 +11970,8 @@
     6.4234,
     "Apples"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MOB_R34": {
   "id": "train_MOB_R34",
@@ -11733,7 +12009,8 @@
     6.9108,
     "Montreux MOB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_transN_R21": {
   "id": "train_transN_R21",
@@ -11780,7 +12057,8 @@
     6.9358,
     "Neuchâtel"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TPC_R70": {
   "id": "train_TPC_R70",
@@ -11818,7 +12096,8 @@
     6.9646,
     "16"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TPC_R71": {
   "id": "train_TPC_R71",
@@ -11856,7 +12135,8 @@
     6.9641,
     "Aigle TPC"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TPC_R74": {
   "id": "train_TPC_R74",
@@ -11908,7 +12188,8 @@
     7.001,
     "Bex TPC"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MVR_R35": {
   "id": "train_MVR_R35",
@@ -11955,7 +12236,8 @@
     6.9098,
     "Les Pléiades"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TPC_R72": {
   "id": "train_TPC_R72",
@@ -12002,7 +12284,8 @@
     6.8714,
     "Champéry"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_transN_R24": {
   "id": "train_transN_R24",
@@ -12040,7 +12323,8 @@
     6.7457,
     "Le Locle"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R20": {
   "id": "train_SBB_R20",
@@ -12083,7 +12367,8 @@
     6.8256,
     "La Chaux-de-Fonds"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_transN_R22": {
   "id": "train_transN_R22",
@@ -12121,7 +12406,8 @@
     6.7352,
     "Les Ponts-de-Martel"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_RE6~47.02_6.86": {
   "id": "train_SBB_RE6~47.02_6.86",
@@ -12169,7 +12455,8 @@
     6.8256,
     "La Chaux-de-Fonds"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R16": {
   "id": "train_SBB_R16",
@@ -12207,7 +12494,8 @@
     6.9356,
     "Neuchâtel"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R41": {
   "id": "train_SBB_R41",
@@ -12254,7 +12542,8 @@
     7.2428,
     "Biel/Bienne"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R42": {
   "id": "train_SBB_R42",
@@ -12292,7 +12581,8 @@
     7.3812,
     "Moutier"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_RE_24": {
   "id": "train_SBB_RE_24",
@@ -12330,7 +12620,8 @@
     7.9083,
     "Olten"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR95": {
   "id": "train_SBB_IR95",
@@ -12373,7 +12664,8 @@
     7.9882,
     "Brig"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SOB_IR13": {
   "id": "train_SOB_IR13",
@@ -12411,7 +12703,8 @@
     9.5295,
     "Chur"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IR_57": {
   "id": "train_SBB_IR_57",
@@ -12454,7 +12747,8 @@
     6.9357,
     "Neuchâtel"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_R28": {
   "id": "train_RhB_R28",
@@ -12492,7 +12786,8 @@
     9.6823,
     "Filisur"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_IC81": {
   "id": "train_SBB_IC81",
@@ -12530,7 +12825,8 @@
     9.3795,
     "Romanshorn"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_RE8": {
   "id": "train_RhB_RE8",
@@ -12573,7 +12869,8 @@
     9.529,
     "Chur"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_RE13_RE3": {
   "id": "train_RhB_RE13_RE3",
@@ -12611,7 +12908,8 @@
     9.8456,
     "St. Moritz"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MGB_RE41": {
   "id": "train_MGB_RE41",
@@ -12654,7 +12952,8 @@
     7.8817,
     "Visp"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_RE4": {
   "id": "train_SBB_RE4",
@@ -12692,7 +12991,8 @@
     7.2428,
     "Biel/Bienne"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MOB_R30": {
   "id": "train_MOB_R30",
@@ -12730,7 +13030,8 @@
     7.3748,
     "Zweisimmen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MOB_R31": {
   "id": "train_MOB_R31",
@@ -12768,7 +13069,8 @@
     7.3751,
     "Zweisimmen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MOB_R32": {
   "id": "train_MOB_R32",
@@ -12806,7 +13108,8 @@
     7.4438,
     "Lenk im Simmental"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_MOB_GPX": {
   "id": "train_MOB_GPX",
@@ -12844,7 +13147,8 @@
     7.3749,
     "Zweisimmen"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_RE8": {
   "id": "train_BLS_RE8",
@@ -12882,7 +13186,8 @@
     7.6795,
     "Spiez"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_RE7": {
   "id": "train_BLS_RE7",
@@ -12920,7 +13225,8 @@
     7.4387,
     "Bern"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_R12": {
   "id": "train_BLS_R12",
@@ -12963,7 +13269,8 @@
     7.6797,
     "Spiez"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S31~47.47_7.58": {
   "id": "train_SBB_S31~47.47_7.58",
@@ -12999,7 +13306,8 @@
     7.5888,
     "Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_BLS_IR_56": {
   "id": "train_BLS_IR_56",
@@ -13042,7 +13350,8 @@
     7.2427,
     "Biel/Bienne"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Lemanis_L7": {
   "id": "train_Lemanis_L7",
@@ -13094,7 +13403,8 @@
     6.0947,
     "Vernier"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S33": {
   "id": "train_SBB_S33",
@@ -13146,7 +13456,8 @@
     7.7307,
     "Liestal"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R1~47.39_7.16": {
   "id": "train_SBB_R1~47.39_7.16",
@@ -13184,7 +13495,8 @@
     7.3501,
     "Delémont"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R11": {
   "id": "train_SBB_R11",
@@ -13222,7 +13534,8 @@
     7.0803,
     "Porrentruy"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_R2~47.38_7.19": {
   "id": "train_SBB_R2~47.38_7.19",
@@ -13260,13 +13573,14 @@
     7.3501,
     "Delémont"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S11~47.55_7.77": {
   "id": "train_SBB_S11~47.55_7.77",
   "label": "S11",
-  "color": "c3dca5",
-  "farbquelle": "OSM",
+  "color": "b7dba4",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025) – S11 Basel",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -13303,7 +13617,8 @@
     7.5909,
     "Basel SBB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_S32": {
   "id": "train_SBB_S32",
@@ -13339,13 +13654,14 @@
     7.5852,
     "IWB"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_RE12": {
   "id": "train_SBB_RE12",
   "label": "RE12",
-  "color": "eb0000",
-  "farbquelle": "Hausfarbe",
+  "color": "f47920",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -13377,7 +13693,8 @@
     7.9073,
     "Olten"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SZU_SN4": {
   "id": "train_SZU_SN4",
@@ -13420,7 +13737,8 @@
     8.5318,
     "Zürich Selnau"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_RE_6": {
   "id": "train_RhB_RE_6",
@@ -13458,7 +13776,8 @@
     9.6793,
     "Arosa"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_RE5": {
   "id": "train_RhB_RE5",
@@ -13506,13 +13825,14 @@
     9.2079,
     "Ilanz/Glion"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_RE6": {
   "id": "train_SBB_RE6",
   "label": "RE6",
-  "color": "eb0000",
-  "farbquelle": "Hausfarbe",
+  "color": "568d9f",
+  "farbquelle": "SBB Regionalplan S-Bahnen Aargau (ab 14.12.2025)",
   "mode": "train",
   "route": "train",
   "betreiber": "SBB",
@@ -13554,7 +13874,8 @@
     8.5495,
     "Arth-Goldau"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_R19": {
   "id": "train_RhB_R19",
@@ -13592,7 +13913,8 @@
     10.1661,
     "Tirano"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_RhB_PE_BEX": {
   "id": "train_RhB_PE_BEX",
@@ -13644,7 +13966,8 @@
     9.529,
     "Chur"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_FART_RE73": {
   "id": "train_FART_RE73",
@@ -13682,7 +14005,8 @@
     8.8043,
     "Locarno"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_FART_R70": {
   "id": "train_FART_R70",
@@ -13720,7 +14044,8 @@
     8.6109,
     "Camedo"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_European_Sleeper_ES": {
   "id": "train_European_Sleeper_ES",
@@ -13756,7 +14081,8 @@
     9.0727,
     "Como San Giovanni"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_TRAVYS_R22": {
   "id": "train_TRAVYS_R22",
@@ -13794,7 +14120,8 @@
     6.6397,
     "Yverdon-les-Bains"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SNCF_Voyageurs_K1": {
   "id": "train_SNCF_Voyageurs_K1",
@@ -13832,7 +14159,8 @@
     6.1419,
     "Genève-Cornavin"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SNCF_Voyageurs_C33": {
   "id": "train_SNCF_Voyageurs_C33",
@@ -13870,7 +14198,8 @@
     5.824,
     "Bellegarde"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SNCF_Voyageurs_C43": {
   "id": "train_SNCF_Voyageurs_C43",
@@ -13908,7 +14237,8 @@
     6.7015,
     "Saint-Gervais-les-Bains - Le Fayet"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_Dampfbahn_Z_rcher_Oberland_DVZO_Bauma_Hinwil": {
   "id": "train_Dampfbahn_Z_rcher_Oberland_DVZO_Bauma_Hinwil",
@@ -13944,7 +14274,8 @@
     8.8399,
     "Hinwil"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_THURBO_S3": {
   "id": "train_THURBO_S3",
@@ -13982,7 +14313,8 @@
     9.1054,
     "Weinfelden"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_SBB_RE34": {
   "id": "train_SBB_RE34",
@@ -14020,7 +14352,8 @@
     7.0791,
     "Martigny"
    ]
-  ]
+  ],
+  "verlauf": "OSM"
  },
  "train_ZB_RE44": {
   "id": "train_ZB_RE44",
@@ -14058,1143 +14391,7 @@
     8.4024,
     "Engelberg"
    ]
-  ]
- },
- "nacht_SBB_N1": {
-  "id": "nacht_SBB_N1",
-  "label": "N1",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   46.3745,
-   6.3642
   ],
-  "betreiber_osm": [],
-  "namen": [
-   "N1: Lausanne – Genève-Aéroport"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    46.5165,
-    6.629,
-    "Lausanne"
-   ],
-   [
-    46.2327,
-    6.112,
-    "Genève-Aéroport"
-   ]
-  ]
- },
- "nacht_SBB_N1_2": {
-  "id": "nacht_SBB_N1_2",
-  "label": "N1",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   46.6466,
-   6.89
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "N1: Fribourg/Freiburg – Lausanne",
-   "N1: Lausanne – Fribourg/Freiburg",
-   "N1: Lausanne – Fribourg/Freiburg"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    46.5165,
-    6.629,
-    "Lausanne"
-   ],
-   [
-    46.8026,
-    7.1504,
-    "Fribourg/Freiburg"
-   ],
-   [
-    46.5167,
-    6.6291,
-    "Lausanne"
-   ],
-   [
-    46.5168,
-    6.6295,
-    "Lausanne"
-   ]
-  ]
- },
- "nacht_SBB_N1_3": {
-  "id": "nacht_SBB_N1_3",
-  "label": "N1",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   47.1992,
-   8.0002
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "N1: Bern – Zürich Flughafen",
-   "N1: Zürich HB – Bern",
-   "N1: Bern – Zürich Flughafen",
-   "N1: Zürich HB – Bern",
-   "N1: Zürich HB – Bern"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    46.9491,
-    7.4378,
-    "Bern"
-   ],
-   [
-    47.3785,
-    8.5367,
-    "Zürich HB"
-   ],
-   [
-    47.4498,
-    8.5614,
-    "Zürich Flughafen"
-   ],
-   [
-    46.948,
-    7.4355,
-    "Bern"
-   ],
-   [
-    46.9486,
-    7.4368,
-    "Bern"
-   ]
-  ]
- },
- "nacht_Schweizerische_S_dostbahn_sob__N3": {
-  "id": "nacht_Schweizerische_S_dostbahn_sob__N3",
-  "label": "N3",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "Schweizerische Südostbahn (sob)",
-  "network": null,
-  "mitte": [
-   47.1161,
-   9.045
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "N3: Chur – Zürich HB",
-   "N3: Zürich HB – Chur",
-   "N3: Zürich HB – Chur"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.3785,
-    8.5363,
-    "Zürich HB"
-   ],
-   [
-    46.8537,
-    9.5296,
-    "Chur"
-   ],
-   [
-    47.3787,
-    8.5364,
-    "Zürich HB"
-   ],
-   [
-    47.3793,
-    8.5369,
-    "Zürich HB"
-   ]
-  ]
- },
- "nacht_SBB_N5": {
-  "id": "nacht_SBB_N5",
-  "label": "N5",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   46.8259,
-   6.8802
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "N5: Biel/Bienne – Lausanne",
-   "N5: Lausanne – Biel/Bienne",
-   "N5: Lausanne – Biel/Bienne"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.1326,
-    7.2433,
-    "Biel/Bienne"
-   ],
-   [
-    47.1325,
-    7.2427,
-    "Biel/Bienne"
-   ],
-   [
-    46.5167,
-    6.6291,
-    "Lausanne"
-   ]
-  ]
- },
- "nacht_SBB_N7": {
-  "id": "nacht_SBB_N7",
-  "label": "N7",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   47.2107,
-   8.4399
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "N7: Luzern – Zürich HB",
-   "N7: Zürich HB – Luzern",
-   "N7: Zürich HB – Luzern",
-   "N7: Zürich HB – Luzern",
-   "N7: Luzern – Zürich HB"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.0483,
-    8.3101,
-    "Luzern"
-   ],
-   [
-    47.3787,
-    8.5364,
-    "Zürich HB"
-   ],
-   [
-    47.3793,
-    8.5369,
-    "Zürich HB"
-   ],
-   [
-    47.0485,
-    8.3106,
-    "Luzern"
-   ]
-  ]
- },
- "nacht_SBB_N9": {
-  "id": "nacht_SBB_N9",
-  "label": "N9",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   46.3248,
-   6.7291
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "N9: Sion – Lausanne",
-   "N9: Villeneuve VD – Sion",
-   "N9: Villeneuve VD – Genève",
-   "N9: Lausanne – Genève",
-   "N9: Genève-Aéroport – Villeneuve VD",
-   "N9: Genève – Villeneuve VD"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    46.5167,
-    6.6291,
-    "Lausanne"
-   ],
-   [
-    46.2106,
-    6.1423,
-    "Genève"
-   ],
-   [
-    46.5165,
-    6.629,
-    "Lausanne"
-   ],
-   [
-    46.399,
-    6.927,
-    "Villeneuve VD"
-   ],
-   [
-    46.2272,
-    7.3589,
-    "Sion"
-   ]
-  ]
- },
- "nacht_SBB_SN": {
-  "id": "nacht_SBB_SN",
-  "label": "SN",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   46.5112,
-   6.6869
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN: St-Maurice – Grandson",
-   "SN: Grandson – St-Maurice",
-   "SN: Lausanne – Vallorbe",
-   "SN: Lausanne – Allaman",
-   "SN: Allaman – Lausanne",
-   "SN: Vallorbe – Lausanne"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    46.5167,
-    6.6291,
-    "Lausanne"
-   ],
-   [
-    46.8058,
-    6.6405,
-    "Grandson"
-   ],
-   [
-    46.2162,
-    7.0016,
-    "St-Maurice"
-   ],
-   [
-    46.4755,
-    6.3991,
-    "Allaman"
-   ],
-   [
-    46.7132,
-    6.3715,
-    "Vallorbe"
-   ]
-  ]
- },
- "nacht_SBB_SN_2": {
-  "id": "nacht_SBB_SN_2",
-  "label": "SN",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   46.7074,
-   6.8917
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN: Yverdon-les-Bains – Payerne",
-   "SN: Murten/Morat – Lausanne",
-   "SN: Lausanne – Fribourg/Freiburg",
-   "SN: Lausanne – Fribourg/Freiburg",
-   "SN: Yverdon-les-Bains – Fribourg/Freiburg",
-   "SN: Fribourg/Freiburg – Yverdon-les-Bains"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    46.7818,
-    6.6408,
-    "Yverdon-les-Bains"
-   ],
-   [
-    46.5163,
-    6.6318,
-    "Lausanne"
-   ],
-   [
-    46.8198,
-    6.9406,
-    "Payerne"
-   ],
-   [
-    46.925,
-    7.1151,
-    "Murten/Morat"
-   ],
-   [
-    46.8026,
-    7.1504,
-    "Fribourg/Freiburg"
-   ],
-   [
-    46.5168,
-    6.6295,
-    "Lausanne"
-   ]
-  ]
- },
- "nacht_SBB_SN1": {
-  "id": "nacht_SBB_SN1",
-  "label": "SN1",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   47.4363,
-   8.4057
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN1: Winterthur – Aarau",
-   "SN1: Aarau – Winterthur",
-   "SN1: Aarau – Oberwinterthur",
-   "SN1: Zürich HB – Winterthur"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.379,
-    8.5389,
-    "Zürich HB"
-   ],
-   [
-    47.5005,
-    8.7238,
-    "Winterthur"
-   ],
-   [
-    47.3911,
-    8.0516,
-    "Aarau"
-   ],
-   [
-    47.5071,
-    8.7599,
-    "Oberwinterthur"
-   ]
-  ]
- },
- "nacht_SBB_SN1_2": {
-  "id": "nacht_SBB_SN1_2",
-  "label": "SN1",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   47.1975,
-   8.107
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN1: Sursee – Luzern",
-   "SN1: Luzern – Olten",
-   "SN1: Olten – Sursee",
-   "SN1: Luzern – Sursee",
-   "SN1: Olten – Luzern",
-   "SN1: Olten – Luzern"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.3525,
-    7.9083,
-    "Olten"
-   ],
-   [
-    47.1701,
-    8.0983,
-    "Sursee"
-   ],
-   [
-    47.0485,
-    8.3106,
-    "Luzern"
-   ]
-  ]
- },
- "nacht_SBB_SN11": {
-  "id": "nacht_SBB_SN11",
-  "label": "SN11",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   47.4254,
-   8.3157
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN11: Winterthur – Olten",
-   "SN11: Olten – Zürich HB",
-   "SN11: Olten – Zürich HB"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.379,
-    8.5389,
-    "Zürich HB"
-   ],
-   [
-    47.5005,
-    8.7238,
-    "Winterthur"
-   ],
-   [
-    47.3522,
-    7.9079,
-    "Olten"
-   ],
-   [
-    47.3793,
-    8.5369,
-    "Zürich HB"
-   ]
-  ]
- },
- "nacht_THURBO_SN14": {
-  "id": "nacht_THURBO_SN14",
-  "label": "SN14",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "THURBO",
-  "network": null,
-  "mitte": [
-   47.611,
-   9.1486
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN14: Weinfelden – Kreuzlingen",
-   "SN14: Kreuzlingen – Weinfelden",
-   "SN14: Kreuzlingen – Weinfelden",
-   "SN14: Weinfelden – Kreuzlingen",
-   "SN14: Konstanz – Weinfelden"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.5666,
-    9.105,
-    "Weinfelden"
-   ],
-   [
-    47.6529,
-    9.1686,
-    "Kreuzlingen"
-   ],
-   [
-    47.6528,
-    9.1684,
-    "Kreuzlingen"
-   ]
-  ]
- },
- "nacht_Forchbahn_SN18": {
-  "id": "nacht_Forchbahn_SN18",
-  "label": "SN18",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "Forchbahn",
-  "network": null,
-  "mitte": [
-   47.3339,
-   8.6187
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN18: Zürich Stadelhofen, Bahnhof – Egg",
-   "SN18: Egg – Zürich Stadelhofen, Bahnhof"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.3015,
-    8.6896,
-    "Egg"
-   ],
-   [
-    47.366,
-    8.5479,
-    "Zürich Stadelhofen, Bahnhof"
-   ]
-  ]
- },
- "nacht_THURBO_SN21": {
-  "id": "nacht_THURBO_SN21",
-  "label": "SN21",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "THURBO",
-  "network": null,
-  "mitte": [
-   47.4551,
-   9.0463
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN21: St. Gallen – Winterthur",
-   "SN21: Winterthur – St. Gallen",
-   "SN21: Winterthur – Wil SG",
-   "SN21: Wil SG – Winterthur",
-   "SN21: Wil SG – St. Gallen"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.4621,
-    9.0409,
-    "Wil SG"
-   ],
-   [
-    47.5017,
-    8.7249,
-    "Winterthur"
-   ],
-   [
-    47.423,
-    9.369,
-    "St. Gallen"
-   ]
-  ]
- },
- "nacht_THURBO_SN22": {
-  "id": "nacht_THURBO_SN22",
-  "label": "SN22",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "THURBO",
-  "network": null,
-  "mitte": [
-   47.4551,
-   9.1873
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN22: Winterthur – Heerbrugg",
-   "SN22: Heerbrugg – Winterthur",
-   "SN22: Heerbrugg – Wil SG",
-   "SN22: St. Gallen – Winterthur",
-   "SN22: Winterthur – Rorschach",
-   "SN22: Winterthur – Rorschach"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.4621,
-    9.0409,
-    "Wil SG"
-   ],
-   [
-    47.5017,
-    8.7249,
-    "Winterthur"
-   ],
-   [
-    47.4107,
-    9.6278,
-    "Heerbrugg"
-   ],
-   [
-    47.423,
-    9.369,
-    "St. Gallen"
-   ]
-  ]
- },
- "nacht_THURBO_SN3": {
-  "id": "nacht_THURBO_SN3",
-  "label": "SN3",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "THURBO",
-  "network": null,
-  "mitte": [
-   47.6009,
-   8.7331
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN3: Stein am Rhein – Winterthur",
-   "SN3: Winterthur – Stein am Rhein",
-   "SN3: Schaffhausen – Winterthur",
-   "SN3: Winterthur – Schaffhausen",
-   "SN3: Winterthur – Schaffhausen"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.5006,
-    8.7232,
-    "Winterthur"
-   ],
-   [
-    47.6558,
-    8.855,
-    "Stein am Rhein"
-   ],
-   [
-    47.6972,
-    8.6315,
-    "Schaffhausen"
-   ],
-   [
-    47.6985,
-    8.6327,
-    "Schaffhausen"
-   ]
-  ]
- },
- "nacht_THURBO_SN30": {
-  "id": "nacht_THURBO_SN30",
-  "label": "SN30",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "THURBO",
-  "network": null,
-  "mitte": [
-   47.5443,
-   9.0515
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN30: Winterthur – Romanshorn",
-   "SN30: Romanshorn – Winterthur",
-   "SN30: Weinfelden – Winterthur",
-   "SN30: Romanshorn – Weinfelden"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.5005,
-    8.7236,
-    "Winterthur"
-   ],
-   [
-    47.5635,
-    9.3795,
-    "Romanshorn"
-   ],
-   [
-    47.5666,
-    9.105,
-    "Weinfelden"
-   ]
-  ]
- },
- "nacht_SBB_SN5": {
-  "id": "nacht_SBB_SN5",
-  "label": "SN5",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   47.3041,
-   8.6467
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN5: Knonau – Pfäffikon SZ",
-   "SN5: Pfäffikon SZ – Knonau",
-   "SN5: Rapperswil SG – Knonau",
-   "SN5: Pfäffikon SZ – Rapperswil SG",
-   "SN5: Zürich HB – Pfäffikon SZ"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.2031,
-    8.779,
-    "Pfäffikon SZ"
-   ],
-   [
-    47.2207,
-    8.4666,
-    "Knonau"
-   ],
-   [
-    47.2246,
-    8.8165,
-    "Rapperswil SG"
-   ]
-  ]
- },
- "nacht_SBB_SN6": {
-  "id": "nacht_SBB_SN6",
-  "label": "SN6",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   47.433,
-   8.5407
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN6: Würenlos – Winterthur",
-   "SN6: Zürich HB – Würenlos",
-   "SN6: Würenlos – Zürich HB",
-   "SN6: Winterthur – Würenlos"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.379,
-    8.5389,
-    "Zürich HB"
-   ],
-   [
-    47.5005,
-    8.7238,
-    "Winterthur"
-   ],
-   [
-    47.4459,
-    8.3574,
-    "Würenlos"
-   ],
-   [
-    47.3793,
-    8.5369,
-    "Zürich HB"
-   ]
-  ]
- },
- "nacht_SBB_GmbH_Grenzverkehr__SN6": {
-  "id": "nacht_SBB_GmbH_Grenzverkehr__SN6",
-  "label": "SN6",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB GmbH (Grenzverkehr)",
-  "network": null,
-  "mitte": [
-   47.5561,
-   7.6028
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN6: Basel SBB – Basel Bad Bf",
-   "SN6: Basel Bad Bf – Basel SBB"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.5466,
-    7.5921,
-    "Basel SBB"
-   ],
-   [
-    47.5673,
-    7.6069,
-    "Basel Bad Bf"
-   ]
-  ]
- },
- "nacht_THURBO_SN65": {
-  "id": "nacht_THURBO_SN65",
-  "label": "SN65",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "THURBO",
-  "network": null,
-  "mitte": [
-   47.6112,
-   8.5711
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN65: Schaffhausen – Bülach",
-   "SN65: Bülach – Schaffhausen",
-   "SN65: Bülach – Schaffhausen"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.5242,
-    8.5365,
-    "Bülach"
-   ],
-   [
-    47.6972,
-    8.6315,
-    "Schaffhausen"
-   ],
-   [
-    47.6985,
-    8.6327,
-    "Schaffhausen"
-   ]
-  ]
- },
- "nacht_SBB_SN7": {
-  "id": "nacht_SBB_SN7",
-  "label": "SN7",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   47.3449,
-   8.6199
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN7: Stäfa – Bassersdorf",
-   "SN7: Bassersdorf – Stäfa",
-   "SN7: Bassersdorf – Stäfa",
-   "SN7: Zürich HB – Stäfa",
-   "SN7: Zürich HB – Bassersdorf"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.379,
-    8.5389,
-    "Zürich HB"
-   ],
-   [
-    47.2405,
-    8.7226,
-    "Stäfa"
-   ],
-   [
-    47.4385,
-    8.6263,
-    "Bassersdorf"
-   ],
-   [
-    47.2405,
-    8.7226,
-    "Stäfa"
-   ]
-  ]
- },
- "nacht_THURBO_SN71": {
-  "id": "nacht_THURBO_SN71",
-  "label": "SN71",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "THURBO",
-  "network": null,
-  "mitte": [
-   47.6086,
-   9.2743
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN71: Romanshorn – Kreuzlingen",
-   "SN71: Kreuzlingen – Romanshorn",
-   "SN71: Kreuzlingen – Romanshorn"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.6529,
-    9.1686,
-    "Kreuzlingen"
-   ],
-   [
-    47.6528,
-    9.1684,
-    "Kreuzlingen"
-   ],
-   [
-    47.5644,
-    9.3795,
-    "Romanshorn"
-   ]
-  ]
- },
- "nacht_THURBO_SN72": {
-  "id": "nacht_THURBO_SN72",
-  "label": "SN72",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "THURBO",
-  "network": null,
-  "mitte": [
-   47.4419,
-   9.2417
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN72: Romanshorn – Lichtensteig",
-   "SN72: Lichtensteig – Romanshorn",
-   "SN72: Lichtensteig – Romanshorn",
-   "SN72: St. Gallen – Lichtensteig",
-   "SN72: St. Gallen – Romanshorn",
-   "SN72: Lichtensteig – St. Gallen"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.5635,
-    9.3795,
-    "Romanshorn"
-   ],
-   [
-    47.3195,
-    9.0833,
-    "Lichtensteig"
-   ],
-   [
-    47.4228,
-    9.3683,
-    "St. Gallen"
-   ],
-   [
-    47.5644,
-    9.3795,
-    "Romanshorn"
-   ]
-  ]
- },
- "nacht_SBB_SN8": {
-  "id": "nacht_SBB_SN8",
-  "label": "SN8",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   47.3104,
-   8.6867
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN8: Pfäffikon ZH – Lachen SZ",
-   "SN8: Lachen SZ – Pfäffikon ZH",
-   "SN8: Effretikon – Lachen SZ",
-   "SN8: Rapperswil SG – Pfäffikon ZH"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.1899,
-    8.8527,
-    "Lachen SZ"
-   ],
-   [
-    47.3667,
-    8.7854,
-    "Pfäffikon ZH"
-   ],
-   [
-    47.426,
-    8.6873,
-    "Effretikon"
-   ],
-   [
-    47.2246,
-    8.8165,
-    "Rapperswil SG"
-   ]
-  ]
- },
- "nacht_SBB_SN9": {
-  "id": "nacht_SBB_SN9",
-  "label": "SN9",
-  "color": "33406b",
-  "farbquelle": "Hausfarbe",
-  "mode": "train",
-  "route": "train",
-  "betreiber": "SBB",
-  "network": null,
-  "mitte": [
-   47.4375,
-   8.6094
-  ],
-  "betreiber_osm": [],
-  "namen": [
-   "SN9: Uster – Bülach",
-   "SN9: Bülach – Uster"
-  ],
-  "relationen": [],
-  "enden": [
-   [
-    47.5242,
-    8.5365,
-    "Bülach"
-   ],
-   [
-    47.351,
-    8.7178,
-    "Uster"
-   ]
-  ]
+  "verlauf": "OSM"
  }
 }
