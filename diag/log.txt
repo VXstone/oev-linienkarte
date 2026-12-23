@@ -1,24 +1,26 @@
-Bezugstage: {'w': ['2027-01-18', '2027-01-25', '2027-03-01'], 's': ['2027-08-23', '2027-08-30', '2027-09-06']}
-4562 Linien, 755344 Kurse an den Bezugstagen
-26286 Muster, 43254 Halte; {'tram': 626, 'train': 4977, 'metro': 12, 'bus': 19602, 'funi': 119, 'seil': 624, 'ferry': 326}
+Bezugstage: {'w': ['2027-01-11', '2027-01-18', '2027-01-25', '2027-02-01', '2027-02-08', '2027-02-15', '2027-02-22', '2027-03-01', '2027-03-08', '2027-03-15'], 's': ['2027-08-16', '2027-08-23', '2027-08-30', '2027-09-06', '2027-09-13', '2027-09-20', '2027-09-27', '2027-10-04']}
+4562 Linien, 871639 Kurse an den Bezugstagen
+('IR15', 'train', 'Schweizerische Bundesbahnen SBB') {'w-mf': [407, 407, 407, 407, 406, 407, 407, 407, 408, 408], 'w-sa': [416, 416, 288, 416, 387, 281, 281, 420, 281, 405], 'w-so': [409, 409, 289, 410, 379, 282, 282, 418, 283, 402], 'w-nfr': [4, 4, 4, 4, 4, 4, 4, 6, 4, 4], 'w-nsa': [4, 4, 4, 4, 4, 4, 4, 6, 4, 4], 's-mf': [426, 426, 426, 426, 426, 426, 426, 426], 's-sa': [424, 424, 424, 424, 424, 424, 424, 424], 's-so': [420, 420, 420, 420, 420, 420, 420, 420], 's-nfr': [4, 4, 4, 4, 4, 4, 4, 4], 's-nsa': [4, 4, 4, 4, 4, 4, 4, 4]}
+('IC1', 'train', 'Schweizerische Bundesbahnen SBB') {'w-mf': [532, 532, 533, 533, 532, 533, 533, 533, 533, 533], 'w-sa': [387, 387, 429, 387, 387, 429, 429, 411, 429, 394], 'w-so': [385, 385, 425, 384, 384, 425, 425, 409, 425, 392], 'w-nfr': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'w-nsa': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 's-mf': [533, 533, 533, 533, 533, 533, 532, 532], 's-sa': [387, 387, 387, 387, 387, 387, 387, 387], 's-so': [385, 385, 385, 385, 385, 384, 384, 385], 's-nfr': [0, 0, 0, 0, 0, 0, 0, 0], 's-nsa': [0, 0, 0, 0, 0, 0, 0, 0]}
+26643 Muster, 43352 Halte; {'tram': 653, 'train': 5286, 'metro': 12, 'bus': 19618, 'funi': 119, 'seil': 627, 'ferry': 328}
 	Command being timed: "python3 pipeline/gtfs_muster.py data/raw/gtfs.zip diag/muster.json.gz"
-	User time (seconds): 48.06
-	System time (seconds): 1.19
-	Percent of CPU this job got: 99%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:49.37
+	User time (seconds): 47.40
+	System time (seconds): 1.65
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:49.67
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 2762364
+	Maximum resident set size (kbytes): 3568628
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 0
-	Minor (reclaiming a frame) page faults: 696621
-	Voluntary context switches: 184
-	Involuntary context switches: 329
+	Minor (reclaiming a frame) page faults: 898229
+	Voluntary context switches: 211
+	Involuntary context switches: 431
 	Swaps: 0
 	File system inputs: 16
-	File system outputs: 2192
+	File system outputs: 2200
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
