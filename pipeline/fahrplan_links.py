@@ -25,6 +25,10 @@ import zipfile
 
 UA = {"User-Agent": "oev-linienkarte (github.com/VXstone/oev-linienkarte)"}
 CKAN = "https://ckan.opendata.swiss/api/3/action/package_show?id=fahrplanfeldnummern-v2"
+DIREKT = ("https://data.opentransportdata.swiss/dataset/15775155-6ccb-4dd6-9cc4-01b8b98f6bd1/resource/"
+          "1bd73a68-eb0e-4ef0-85b3-1d19e2accc7e/download/actual-date-timetable-field-number.csv")
+KOPIE = pathlib.Path("config/fahrplanfelder.csv")
+SPALTEN = ["number", "businessOrganisation", "meanOfTransport", "status", "descriptionOutwardLine1", "descriptionOutwardLine2", "descriptionOutwardLine3"]
 ART = {"BUS": "bus", "TRAM": "tram", "BOAT": "ferry", "TRAIN": "train", "RACK_RAILWAY": "train", "METRO": "metro"}
 FUELL = {"bahnhof", "bhf", "bf", "gare", "stazione", "station", "dorf", "post", "linie", "ligne", "linea", "linien", "lignes", "nachtbus",
          "ortsbus", "stadtbus", "rundkurs", "via", "und", "der", "les", "des", "zug", "schulbus", "sbb", "cff", "ffs", "platz", "place",
@@ -58,13 +62,33 @@ def nummern(feld):
     return n
 
 
-def felder_lesen(pfad):
-    if pfad:
-        roh = pathlib.Path(pfad).read_bytes()
-    else:
-        hol = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
+def felder_holen():
+    """Datensatz laden; ist er gerade nicht erreichbar, die letzte gute Kopie aus dem Repo nehmen."""
+    hol = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
+
+    def ueber_katalog():
         res = json.loads(hol(CKAN))["result"]["resources"]
-        roh = hol(next(r["url"] for r in res if "actual-date" in r["url"]))
+        return hol(next(r["url"] for r in res if "actual-date" in r["url"]))
+
+    for name, weg in (("Katalog", ueber_katalog), ("Direktadresse", lambda: hol(DIREKT))):
+        try:
+            roh = weg()
+            zeilen = list(csv.DictReader(io.StringIO(roh.decode("utf-8-sig")), delimiter=";"))
+            if len(zeilen) < 1500 or not set(SPALTEN) <= set(zeilen[0]):
+                raise ValueError(f"unerwarteter Inhalt ({len(zeilen)} Zeilen)")
+            with open(KOPIE, "w", encoding="utf-8", newline="") as f:
+                w = csv.DictWriter(f, SPALTEN, delimiter=";", extrasaction="ignore", lineterminator="\n")
+                w.writeheader()
+                w.writerows(sorted(zeilen, key=lambda r: r["number"]))
+            return roh
+        except Exception as e:
+            print(f"::warning::Fahrplanfeldnummern über {name} nicht geladen: {e}")
+    print("Letzte gute Kopie wird verwendet")
+    return KOPIE.read_bytes()
+
+
+def felder_lesen(pfad):
+    roh = pathlib.Path(pfad).read_bytes() if pfad else felder_holen()
     out = []
     for r in csv.DictReader(io.StringIO(roh.decode("utf-8-sig")), delimiter=";"):
         art = ART.get(r["meanOfTransport"])

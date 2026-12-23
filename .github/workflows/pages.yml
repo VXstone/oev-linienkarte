@@ -18,13 +18,13 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: pages
-  cancel-in-progress: true
-
 jobs:
   deploy:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    # am Job, nicht am Workflow: sonst bricht ein übersprungener Lauf die laufende Veröffentlichung ab
+    concurrency:
+      group: pages
+      cancel-in-progress: true
     runs-on: ubuntu-24.04
     environment:
       name: github-pages
