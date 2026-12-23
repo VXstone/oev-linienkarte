@@ -16,6 +16,7 @@ import datetime as dt
 import gzip
 import io
 import json
+import re
 import sys
 import zipfile
 
@@ -93,7 +94,7 @@ def main():
     print(len(linie), "Linien,", len(trips), "Kurse an den Bezugstagen")
     halt, eltern = {}, {}
     for r in rd("stops.txt"):
-        halt[r["stop_id"]] = (r["stop_name"], round(float(r["stop_lat"]), 5), round(float(r["stop_lon"]), 5))
+        halt[r["stop_id"]] = (r["stop_name"], round(float(r["stop_lat"]), 5), round(float(r["stop_lon"]), 5), int(bool(re.match(r"(Parent)?85\d{5}|ch:1:", r["stop_id"]))))
         if r.get("parent_station"):
             eltern[r["stop_id"]] = r["parent_station"]
     muster = collections.defaultdict(lambda: [[0, 0] for _ in faelle])

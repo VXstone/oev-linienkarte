@@ -28,7 +28,16 @@ jobs:
           key: pbf-ch-keiner
           restore-keys: pbf-ch-
       - run: |
-          mkdir -p diag; ( /usr/bin/time -v python3 pipeline/gtfs_muster.py data/raw/gtfs.zip diag/muster.json.gz ) > diag/log.txt 2>&1 || true
+          rm -rf diag; mkdir -p diag
+          python3 pipeline/gtfs_muster.py data/raw/gtfs.zip diag/muster.json.gz > diag/log.txt 2>&1 || true
+          sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
+          curl -fL --retry 3 -o /tmp/ch.osm.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
+          osmium fileinfo /tmp/ch.osm.pbf >> diag/log.txt
+          osmium extract -b 8.14,46.96,8.50,47.18 -s complete_ways /tmp/ch.osm.pbf -o /tmp/lu0.osm.pbf
+          osmium tags-filter /tmp/lu0.osm.pbf w/highway w/public_transport n/public_transport n/highway=bus_stop r/route=bus,trolleybus -o diag/luzern.osm.pbf
+          osmium tags-filter -R /tmp/ch.osm.pbf r/route=bus,trolleybus -f opl -o /tmp/r.opl
+          grep -iE "operator=[^ ]*(VBL|Verkehrsbetriebe%20%Luzern)" /tmp/r.opl | sed -E 's/ M.*//' > diag/vbl.txt || true
+          for u in https://www.luzern-faehrt-neu.ch/busnetz https://www.vbl.ch/fahren/fahrplan/liniennetz/ https://passepartout.ch/liniennetz/ https://www.vvl.ch/; do echo "== $u" >> diag/web.txt; curl -sL -m 30 -A Mozilla/5.0 "$u" -o /tmp/x.html; wc -c /tmp/x.html >> diag/web.txt; grep -oE '(href|src)="[^"]+(pdf|js|css|svg)[^"]*"' /tmp/x.html | sort -u | head -80 >> diag/web.txt; grep -oE '.{60}#[0-9a-fA-F]{6}.{20}' /tmp/x.html | head -80 >> diag/web.txt; done
           ls -l diag; date > diag/status.txt
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f diag && git commit -qm "Diagnose: Muster" && git push
+          git add -f -A diag && git commit -qm "Diagnose: Luzern" && git push
