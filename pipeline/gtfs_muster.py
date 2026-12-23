@@ -2,10 +2,11 @@
 
 Aufruf: python pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz
 
-Tagesarten: Mo–Fr (Di–Do als Bezug), Sa, So jeweils Tag (Betriebstag bis 0.30 Uhr), dazu die Nächte Fr/Sa und Sa/So
-(0.30–4.30 Uhr, alle Linien, die dann fahren – auch Taglinien). Saisons: Winter (Januar–März), Sommer (Ende August–September,
-nach den Schulferien, wenn die Bergbahnen noch fahren). Je Fall der Median aus drei Bezugstagen, damit einzelne
-Sonderfahrpläne nicht durchschlagen.
+Tagesarten: Mo–Fr (Di–Do als Bezug), Sa, So jeweils Tag (Betriebstag bis 1 Uhr), dazu die Nächte Fr/Sa und Sa/So
+(1.00–4.30 Uhr nach der Fahrtmitte, alle Linien, die dann fahren – auch Taglinien). Saisons: Winter (Januar–März), Sommer (Mitte August–Anfang Oktober,
+nach den Schulferien, wenn die Bergbahnen noch fahren). Bezug ist je Linie und Fall der Tag mit dem drittgrössten Angebot
+aus rund zehn Wochen: So zählt das normale Angebot, auch wenn die Strecke an vielen Wochenenden wegen Bauarbeiten gesperrt
+ist, und einzelne Tage mit Zusatzkursen (Fasnacht, Fussball) schlagen nicht durch.
 
 Zahlen je Muster, je Saison: [Mo–Fr 7–19 Uhr, Mo–Fr ganzer Tag, Sa 7–19, Sa ganz, So 7–19, So ganz, Nacht Fr/Sa, Nacht Sa/So]
 """
@@ -29,13 +30,13 @@ def art(rt):
 
 
 def bezugstage(von, bis):
-    """Je Saison drei Wochen: {saison: [(di, sa, so), …]} – aus dem Fahrplanjahr der Datei."""
+    """Montage der Bezugswochen je Saison aus dem Fahrplanjahr der Datei."""
     j = bis.year
     out = {}
-    for s, montage in (("w", [(j, 1, 18), (j, 1, 25), (j, 3, 1)]), ("s", [(j, 8, 23), (j, 8, 30), (j, 9, 6)])):
+    for s, montage in (("w", (j, 1, 11)), ("s", (j, 8, 16))):
         w = []
-        for m in montage:
-            mo = dt.date(*m)
+        for n in range(10 if s == "w" else 8):
+            mo = dt.date(*montage) + dt.timedelta(weeks=n)
             mo -= dt.timedelta(days=mo.weekday())
             if von <= mo and mo + dt.timedelta(days=7) <= bis:
                 w.append(mo)
@@ -51,7 +52,7 @@ def main():
     kal = list(rd("calendar.txt"))
     von, bis = d(min(r["start_date"] for r in kal)), d(max(r["end_date"] for r in kal))
     wochen = bezugstage(von, bis)
-    # (saison, fall, woche) -> Betriebstage, von denen Kurse zählen: Nacht = Vortag ab 24.30 und Folgetag bis 4.30 Uhr
+    # (saison, fall, woche) -> Betriebstage, von denen Kurse zählen: Nacht = Vortag ab 25.00 und Folgetag bis 4.30 Uhr
     tage = collections.defaultdict(list)      # datum -> [(index, art)]  art: tag | nacht_ab | nacht_frueh
     faelle = []
     for s, ws in wochen.items():
@@ -106,10 +107,10 @@ def main():
         h = (folge[0][2] + folge[-1][2]) / 2      # Mitte der Fahrt
         m = muster[linie[rid], stops]
         for _, i, wie in aktiv[sid]:
-            if wie == "tag" and 4.5 <= h < 24.5:
+            if wie == "tag" and 4.5 <= h < 25:
                 m[i][1] += 1
                 m[i][0] += 7 <= h < 19
-            elif wie == "ab" and 24.5 <= h < 28.5 or wie == "frueh" and .5 <= h < 4.5:
+            elif wie == "ab" and 25 <= h < 28.5 or wie == "frueh" and 1 <= h < 4.5:
                 m[i][1] += 1
 
     std = lambda t: int(t[:-6]) + int(t[-5:-3]) / 60
@@ -132,9 +133,8 @@ def main():
             offen.setdefault(akt, []).extend(folge)
     for t, f in offen.items():
         fertig(t, f)
-    # Median über die Wochen, Muster mit gleichen Haltestellen-Namen zusammenfassen
+    # Bezugstag je Linie und Fall wählen, Muster mit gleichen Haltestellen-Namen zusammenfassen
     hid, hl, out = {}, [], collections.defaultdict(lambda: [0] * 16)
-    med = lambda v: sorted(v)[len(v) // 2] if v else 0
     summe = {}
     for (l, stops), m in muster.items():
         folge = []
@@ -151,15 +151,21 @@ def main():
         for i, (a, b) in enumerate(m):
             summe[key][i][0] += a
             summe[key][i][1] += b
+    angebot = collections.defaultdict(lambda: [0] * len(faelle))      # Linie -> je Fall und Woche bediente Halte
+    for (l, folge), m in summe.items():
+        for i, (_, b) in enumerate(m):
+            angebot[l[:3]][i] += b * len(folge)
+    bezug = {}
+    for l, v in angebot.items():
+        bezug[l] = [sorted(ix, key=lambda i: -v[i])[min(2, len(ix) - 1)] if ix else None
+                    for ix in ([i for i, (a, b, _) in enumerate(faelle) if (a, b) == (s, f)] for s in ("w", "s") for f in FAELLE)]
+        if l[0] in ("IC1", "IR15") and l[1] == "train":
+            print(l, {f"{s}-{f}": [v[i] for i, (a, b, _) in enumerate(faelle) if (a, b) == (s, f)] for s in ("w", "s") for f in FAELLE})
     for key, m in summe.items():
         w = []
-        for s in ("w", "s"):
-            for f in FAELLE:
-                ix = [i for i, (a, b, _) in enumerate(faelle) if a == s and b == f]
-                if f in ("mf", "sa", "so"):
-                    w += [med([m[i][0] for i in ix]), med([m[i][1] for i in ix])]
-                else:
-                    w.append(med([m[i][1] for i in ix]))
+        for n, i in enumerate(bezug[key[0][:3]]):
+            a, b = m[i] if i is not None else (0, 0)
+            w += [a, b] if n % 5 < 3 else [b]
         if any(w):
             out[key] = w
     erg = {"wochen": {s: [str(m) for m in ws] for s, ws in wochen.items()}, "halte": hl,
