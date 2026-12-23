@@ -564,7 +564,7 @@ def main():
         L = lines.setdefault(lid, {"id": lid, "label": ref, "color": col, "farbquelle": src, "mode": mode,
                                    "route": r.route_type, "betreiber": who, "network": r.network,
                                    "osm_farbe": osm, "mitte": [round(mid.y, 4), round(mid.x, 4)],
-                                   "betreiber_osm": [], "namen": [], "relationen": []})
+                                   "betreiber_osm": [], "namen": [], "relationen": [], "enden": []})
         raw = (r.operator or r.network or "ohne Betreiber").split(";")[0].strip()
         if raw not in L["betreiber_osm"]:
             L["betreiber_osm"].append(raw)   # Originalname(n) aus OSM, für die Anzeige der Zusammenlegung
@@ -574,6 +574,11 @@ def main():
         if r.name and r.name not in L["namen"]:
             L["namen"].append(r.name)
         L["relationen"].append(rid)
+        # erster und letzter Halt: bei Wendeschlaufen ist die Endstation im Graph nicht als Ende erkennbar
+        for st in {id(x): x for x in (r.stops or [])[:1] + (r.stops or [])[-1:]}.values():
+            e = [round(st.lat, 4), round(st.lon, 4), (st.name or "").strip()]
+            if e[2] and e not in L["enden"]:
+                L["enden"].append(e)
 
         # topo verlangt, dass jede Linie an Haltestellen endet (sonst «orphan
         # line» und gelöscht). Darum: Linie an ihren Haltestellen zerlegen,

@@ -114,6 +114,9 @@ gehen vor. Bericht: `web/data/teile/plaene_auto.json`.
 **Vollständigkeit:** `pipeline/vollstaendig.py` prüft nach jedem Lauf, ob jede Haltestelle auf der
 gezeichneten Linie liegt (`web/data/teile/vollstaendig.txt`).
 
+**Link teilen:** Ausschnitt, ausgeblendete Gruppen, Betreiber und Linien sowie die hervorgehobene Linie stehen
+in der Adresse (`#region=…&k=zoom/lat/lon&ohne=night,coach&aus=…`), Aufbau siehe `adresse()` in `linienkarte.html`.
+
 **Klick auf Linie oder Haltestelle:** `pipeline/fahrplan_links.py` (Workflow *Fahrplan-Links*, läuft nach
 jedem Rechenlauf) ordnet jeder Linie ihr Fahrplanfeld zu (Datensatz «Fahrplanfeldnummern» von atlas, Ergebnis
 `web/data/teile/fahrplanfelder.json`) und jeder Haltestelle den amtlichen Namen aus dem GTFS-Fahrplan

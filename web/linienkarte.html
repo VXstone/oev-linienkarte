@@ -56,9 +56,6 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
 #handle{display:none}
 #mapwrap{position:relative;height:100%}
 #set>summary{cursor:pointer;font-size:13px;color:var(--mute);margin-top:8px}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.seg button{border:0;border-radius:0;background:#fff}
-.seg button[aria-pressed=true]{background:#1d1d1b;color:#fff}
 #hits{padding:8px 16px;border-bottom:1px solid var(--line)}
 #hits:empty{display:none}
 #hits h2{font-size:13px;margin:0 0 4px}
@@ -99,7 +96,7 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
       <input type="search" id="filt" placeholder="Linie suchen" aria-label="Linie suchen" autocomplete="off">
     </div>
     <div class="row">
-      <label class="opt" style="gap:8px">Linie antippen: <span class="seg" id="act"><button data-a="toggle" aria-pressed="true">ein/aus</button><button data-a="jump" aria-pressed="false">hinspringen</button></span></label>
+      <label class="opt"><input type="checkbox" id="act"> Antippen blendet Linien ein/aus</label><button class="mini" id="teilen">Link teilen</button>
     </div>
     <div class="row">
       <label class="opt"><input type="checkbox" id="inview" checked> nur Linien im Ausschnitt</label>
@@ -166,6 +163,8 @@ const loaded=new Map();
 const noneNet=new Set(),noneMode=new Set();   // «keine» gilt auch für Linien, die erst später geladen werden
 let edges=[],nodes=new Map(),lines={};   // edges: {id,from,to,ll:[[lat,lon]],order:[lineId]}
 const off=new Set(),modeOff=new Set(),netOff=new Set();
+const an=new Set();   // Linien, die trotz «keine» einzeln eingeschaltet sind (auch in noch nicht geladenen Teilen)
+function schalte(id,ein){if(ein){off.delete(id);an.add(id)}else{off.add(id);an.delete(id)}}
 let F="";
 function parse(graph,meta,px){
   const E=[],N=new Map(),LN=meta||{};
@@ -192,10 +191,10 @@ function merge(){
   edges=[];nodes=new Map();lines={};
   for(const t of loaded.values()){for(const e of t.edges)edges.push(e);for(const [k,v] of t.nodes)nodes.set(k,v);Object.assign(lines,t.lines)}
   assignNets();
-  for(const l of Object.values(lines))if(!had.has(l.id)&&(noneMode.has(l.mode)||noneNet.has(l.mode+"|"+l.net)))off.add(l.id);
+  for(const l of Object.values(lines))if(!had.has(l.id)&&!an.has(l.id)&&(noneMode.has(l.mode)||noneNet.has(l.mode+"|"+l.net)))off.add(l.id);
   showMapping();buildStations();refresh(true);
 }
-function reset(){gen++;loaded.clear();loading.clear();edges=[];nodes=new Map();lines={};off.clear();modeOff.clear();netOff.clear();noneNet.clear();noneMode.clear();keepT=null;setHl(null)}
+function reset(){gen++;loaded.clear();loading.clear();edges=[];nodes=new Map();lines={};off.clear();an.clear();modeOff.clear();netOff.clear();noneNet.clear();noneMode.clear();keepT=null;setHl(null)}
 function ingest(graph,meta){
   reset();teile=null;loaded.set("datei",parse(graph,meta,""));
   const b=L.latLngBounds([]);for(const e of loaded.get("datei").edges){b.extend([e.bb[0],e.bb[1]]);b.extend([e.bb[2],e.bb[3]])}
@@ -360,7 +359,7 @@ function refresh(force){
   if($("inview").checked||force)render();
   sayCount();
 }
-map.on("moveend",()=>{loadNeeded();refresh(false)});
+map.on("moveend",()=>{loadNeeded();refresh(false);merke()});
 $("inview").addEventListener("change",()=>render());
 ["stops","names"].forEach(k=>$(k).addEventListener("change",drawStations));
 ["w","gap"].forEach(k=>$(k).addEventListener("input",draw));
@@ -390,20 +389,43 @@ function buildStations(){
   // Bedeutung einer Haltestelle: Bahnhof, Endstationen, Anzahl Linien und ob sie im Umkreis von rund 700 m die
   // wichtigste ist (Umsteigehaltestelle im Dorf). Nacht- und Fernbusse zählen nicht mit.
   const tag=id=>{const m=lines[id].mode;return m!=="night"&&m!=="coach"},GR=.0065,grid=new Map(),key=(a,b)=>a+"_"+b;
+  const ende=new Map();   // Name -> [lat, lon, Linie]: erster und letzter Halt laut Relation (auch bei Wendeschlaufen)
+  for(const l of Object.values(lines))for(const [la,lo,n] of l.enden||[]){if(!ende.has(n))ende.set(n,[]);ende.get(n).push([la,lo,l.id])}
   for(const st of stations){
     const ls=[...st.lines].filter(tag);st.nl=ls.length;st.rail=ls.filter(id=>lines[id].mode==="train"||lines[id].mode==="metro").length;
+    for(const [la,lo,id] of ende.get(st.name)||[])if(st.lines.has(id)&&Math.hypot((la-st.lat)*111,(lo-st.lon)*76)<.15)st.ends.add(id);
     st.ne=[...st.ends].filter(tag).length;
     const k=key(Math.floor(st.lat/GR),Math.floor(st.lon/(GR*1.45)));if(!grid.has(k))grid.set(k,[]);grid.get(k).push(st);
   }
   for(const st of stations){
     st.top=st.nl>=3;const a=Math.floor(st.lat/GR),b=Math.floor(st.lon/(GR*1.45));
     if(st.top)for(let i=-1;i<2&&st.top;i++)for(let j=-1;j<2&&st.top;j++)for(const o of grid.get(key(a+i,b+j))||[])
-      if(o!==st&&o.nl>st.nl&&Math.hypot((o.lat-st.lat)*111,(o.lon-st.lon)*76)<.7){st.top=false;break}
+      if(o!==st&&(o.nl>st.nl||(o.nl===st.nl&&o.ne>st.ne))&&Math.hypot((o.lat-st.lat)*111,(o.lon-st.lon)*76)<.7){st.top=false;break}
     st.score=(st.rail?30+3*st.rail:0)+4*Math.min(st.ne,5)+Math.min(st.nl,20)+(st.top?6:0);
     st.hub=st.rail>0||st.ne>0||st.top;
   }
+  // Bushalt «…, Bahnhof» gleich neben dem Bahnhof: Der Bahnhof trägt den Namen schon
+  const bhf=stations.filter(s=>s.rail);
+  for(const st of stations)st.dopp=!st.rail&&/\b(bahnhof|bhf|gare|stazione|staziun|bushof)\b/i.test(st.name)&&bhf.some(o=>Math.hypot((o.lat-st.lat)*111,(o.lon-st.lon)*76)<.25);
+  // Dorfhalte: Wo im Umkreis von 1,5 km sonst nichts Wichtiges ist, der beste Halt mit 1–2 Linien («Beispielhausen, Post»)
+  const DG=.0135,dg=new Map(),dk=st=>[Math.floor(st.lat/DG),Math.floor(st.lon/(DG*1.45))],rein=st=>{const k=key(...dk(st));if(!dg.has(k))dg.set(k,[]);dg.get(k).push(st)};
+  for(const st of stations)if(st.hub)rein(st);
+  const rang=st=>2*st.nl+(ORTSKERN.test(st.name)?3:0)-(/\b(abzweigung|abzw|bivio|bifurcation)\b/i.test(st.name)?3:0);
+  for(const st of stations.filter(s=>!s.hub&&s.nl>0).sort((a,b)=>rang(b)-rang(a))){
+    const [a,b]=dk(st);let frei=true;
+    for(let i=-1;i<2&&frei;i++)for(let j=-1;j<2&&frei;j++)for(const o of dg.get(key(a+i,b+j))||[])if(Math.hypot((o.lat-st.lat)*111,(o.lon-st.lon)*76)<1.5){frei=false;break}
+    if(frei){st.hub=true;st.score=5+st.nl*.5;rein(st)}
+  }
   stations.sort((a,b)=>b.score-a.score);
+  amtlich();
   drawStations();
+}
+// Amtliche Namen («Neuenhof, Kirchfeld») je geladenem Teil nachladen: weiter weg sagt «Kirchfeld» allein zu wenig
+const halte=new Map();
+function amtlich(){
+  for(const st of stations){st.voll=null;let bd=.3;
+    for(const t of loaded.keys())for(const [la,lo,n] of (halte.get(t)||{})[st.name]||[]){const d=Math.hypot((la-st.lat)*111,(lo-st.lon)*76);if(d<bd){bd=d;st.voll=n}}}
+  if(teile)for(const t of loaded.keys())if(!halte.has(t)){halte.set(t,null);einmal(`data/teile/${t}/halte.json`).then(h=>{halte.set(t,h);amtlich();drawStations()})}
 }
 let stLayers=[];
 function drawStations(){
@@ -420,10 +442,14 @@ function drawStations(){
     if(!any)continue;
     const big=st.lines.size>=6||(z<15&&st.hub);
     let label=null;
-    if(labels&&(z>=15||st.hub)&&!named.has(st.name)){   // jeden Namen nur einmal beschriften (wichtigster Haltepunkt)
-      const pt=map.latLngToContainerPoint([st.lat,st.lon]),w=st.name.length*6.6+8,h=16;
-      const bx={x:pt.x+r+3,y:pt.y-h/2,w,h};
-      if(!boxes.some(b=>bx.x-luft<b.x+b.w&&b.x<bx.x+bx.w+luft&&bx.y-luft<b.y+b.h&&b.y<bx.y+bx.h+luft)){boxes.push(bx);named.add(st.name);label=1}
+    const text=z<15&&st.voll||st.name;
+    if(labels&&(z>=15||st.hub&&!st.dopp)&&!named.has(text)){   // jeden Namen nur einmal beschriften (wichtigster Haltepunkt)
+      const pt=map.latLngToContainerPoint([st.lat,st.lon]),w=text.length*6.6+8,h=16,d=r+3;
+      // rechts, sonst links, unten oder oben vom Punkt – je nachdem, wo Platz ist
+      for(const [x,y] of [[d,-h/2],[-d-w,-h/2],[-w/2,d],[-w/2,-d-h]]){
+        const bx={x:pt.x+x,y:pt.y+y,w,h};
+        if(!boxes.some(b=>bx.x-luft<b.x+b.w&&b.x<bx.x+bx.w+luft&&bx.y-luft<b.y+b.h&&b.y<bx.y+bx.h+luft)){boxes.push(bx);named.add(text);label={x,y,w};break}
+      }
     }
     if(!alle&&labels&&!label)continue;
     const m=L.circleMarker([st.lat,st.lon],{renderer:SR,radius:big?r*1.25:r,weight:big?2:1.5,color:"#1d1d1b",fillColor:"#fff",fillOpacity:1});
@@ -431,12 +457,13 @@ function drawStations(){
     m.on("click",e=>{L.DomEvent.stopPropagation(e);m.closeTooltip();stopInfo(st)});
     m.addTo(map);stLayers.push(m);
     if(label){
-      const t=L.marker([st.lat,st.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"stlabel",html:`<span>${esc(st.name)}</span>`,iconSize:[0,0],iconAnchor:[-(r+3),8]})});
+      const t=L.marker([st.lat,st.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"stlabel",html:`<span style="${label.x<0?`display:inline-block;transform:translateX(${label.x===-label.w/2?-50:-100}%)`:""}">${esc(text)}</span>`,iconSize:[0,0],iconAnchor:[label.x>0?-label.x:label.x===-label.w/2?0:r+3,-label.y]})});
       t.addTo(map);stLayers.push(t);
     }
   }
 }
 // ---------- Liste ----------
+const ORTSKERN=/\b(post|poste|posta|dorf|village|gemeindehaus|zentrum|centre|centro|dorfplatz|place|piazza|kirche|église|chiesa)\b/i;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const light=c=>{const v=[1,3,5].map(i=>parseInt(c.substr(i,2),16));return v[0]*.299+v[1]*.587+v[2]*.114>170};
 const num=s=>{const m=String(s).match(/\d+/);return m?+m[0]:1e9};
@@ -458,16 +485,16 @@ $("groups").addEventListener("toggle",e=>{const d=e.target;if(d.dataset&&d.datas
 $("groups").addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;const d=b.dataset;
   if(b.closest("summary"))e.preventDefault();   // Knopf in der Kopfzeile klappt die Gruppe nicht zu
-  if(d.k&&action==="jump"){jump(d.k,partOf(d.k));return}
+  if(d.k&&!$("act").checked){jump(d.k,partOf(d.k));return}
   if(d.mall){noneMode.delete(d.mall);for(const k of [...noneNet])if(k.startsWith(d.mall+"|"))noneNet.delete(k);modeOff.delete(d.mall);inMode(d.mall).forEach(l=>{off.delete(l.id);netOff.delete(l.mode+"|"+l.net)})}
-  else if(d.mnone){noneMode.add(d.mnone);inMode(d.mnone).forEach(l=>off.add(l.id))}
+  else if(d.mnone){noneMode.add(d.mnone);inMode(d.mnone).forEach(l=>schalte(l.id,false))}
   else if(d.all){noneNet.delete(d.all);noneMode.delete(d.all.split("|")[0]);netOff.delete(d.all);inNet(d.all).forEach(l=>off.delete(l.id))}
-  else if(d.none){noneNet.add(d.none);inNet(d.none).forEach(l=>off.add(l.id))}
-  else if(d.k){off.has(d.k)?off.delete(d.k):off.add(d.k)}
+  else if(d.none){noneNet.add(d.none);inNet(d.none).forEach(l=>schalte(l.id,false))}
+  else if(d.k)schalte(d.k,off.has(d.k))
   else return;
-  render();draw();
+  render();draw();merke();
 });
-$("groups").addEventListener("change",e=>{const t=e.target;if(t.dataset.mode)t.checked?modeOff.delete(t.dataset.mode):modeOff.add(t.dataset.mode);else if(t.dataset.net)t.checked?netOff.delete(t.dataset.net):netOff.add(t.dataset.net);draw()});
+$("groups").addEventListener("change",e=>{const t=e.target;if(t.dataset.mode)t.checked?modeOff.delete(t.dataset.mode):modeOff.add(t.dataset.mode);else if(t.dataset.net)t.checked?netOff.delete(t.dataset.net):netOff.add(t.dataset.net);draw();merke()});
 let ft=0;
 $("filt").addEventListener("input",e=>{clearTimeout(ft);ft=setTimeout(()=>{F=e.target.value.trim().toLowerCase();render();draw();searchAll()},150)});
 
@@ -483,7 +510,7 @@ function popup(ll,html){pop=L.popup({maxWidth:300,autoPanPadding:[12,60]}).setLa
 async function lineInfo(id,ll){
   const l=lines[id];if(!l)return;
   const kopf=`<div class="pk">${chip(l)}<b>${esc(l.betreiber)}</b></div>${(l.namen||[]).slice(0,2).map(n=>`<div>${esc(n.replace(/^[^:]{1,20}:\s*/,""))}</div>`).join("")}`,
-    fuss=`<button class="zeig" data-jump="${esc(id)}">Ganze Linie zeigen</button>`;
+    fuss=`<button class="zeig" data-jump="${esc(id)}">Ganze Linie zeigen</button> <button class="zeig" data-weg="${esc(id)}">Ausblenden</button>`;
   const p=popup(ll,kopf+"<h3>Fahrplanfeld</h3><small>lädt …</small>"+fuss);
   const f=(await einmal("data/teile/fahrplanfelder.json"))[id]||[];
   if(pop!==p)return;
@@ -501,15 +528,15 @@ async function stopInfo(st){
 map.getPane("popupPane").addEventListener("click",e=>{
   const c=e.target.closest("[data-copy]"),j=e.target.closest("[data-jump]");
   if(c)try{navigator.clipboard.writeText(c.dataset.copy).catch(()=>{})}catch(x){}
+  const w=e.target.closest("[data-weg]");
+  if(w){map.closePopup();schalte(w.dataset.weg,false);if(hl===w.dataset.weg)setHl(null);render();draw()}
   if(j){map.closePopup();jump(j.dataset.jump,partOf(j.dataset.jump))}
 });
 
 // ---------- Hinspringen und landesweite Suche ----------
-let action="toggle";
-$("act").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;e.preventDefault();action=b.dataset.a;for(const x of $("act").children)x.setAttribute("aria-pressed",x===b)});
 const partOf=id=>{for(const [k,t] of loaded)if(t.lines[id])return k;return null};
 function setHl(id){
-  hl=id;const l=id&&lines[id];$("hl").hidden=!l;
+  hl=id;const l=id&&lines[id];$("hl").hidden=!l;merke();
   if(l){const c=$("hlc");c.textContent=l.label;c.style.backgroundColor=l.css;c.className="chip"+(light(l.css)?" light":"");$("hlt").textContent=(l.namen||[])[0]||l.betreiber}
 }
 function sheet(open){$("side").classList.toggle("open",open);$("handle").setAttribute("aria-expanded",open);$("harr").textContent=open?"▼":"▲";if(!open)$("side").scrollTop=0}
@@ -518,7 +545,7 @@ $("hlx").onclick=()=>{setHl(null);keepT=null;draw();render();sayCount()};
 async function jump(id,part){
   if(teile&&part){keepT=part;try{await loadPart(part)}catch(e){return}}
   const l=lines[id];if(!l)return;
-  off.delete(id);modeOff.delete(l.mode);netOff.delete(l.mode+"|"+l.net);
+  schalte(id,true);modeOff.delete(l.mode);netOff.delete(l.mode+"|"+l.net);
   const b=L.latLngBounds([]);for(const e of edges)if(e.order.includes(id)){b.extend([e.bb[0],e.bb[1]]);b.extend([e.bb[2],e.bb[3]])}
   if(!b.isValid())return;
   setHl(id);sheet(false);
@@ -537,6 +564,39 @@ async function searchAll(){
   box.innerHTML=res.length?`<h2>Hinspringen (${res.length})</h2>`+res.slice(0,30).map(x=>{const c="#"+String(x.c).replace(/^#/,"");return`<button class="hit" data-id="${esc(x.id)}" data-t="${esc(x.t)}"><span class="chip${light(c)?" light":""}" style="background-color:${esc(c)}">${esc(x.l)}</span><span>${esc(x.b)} · ${esc(x.n.replace(/^[^:]{1,20}:\s*/,""))}</span></button>`}).join("")+(res.length>30?`<small>… und ${res.length-30} weitere, Suche verfeinern</small>`:""):"";
 }
 $("hits").addEventListener("click",e=>{const b=e.target.closest(".hit");if(!b)return;$("filt").value="";F="";$("hits").innerHTML="";jump(b.dataset.id,b.dataset.t)});
+
+// ---------- Zustand in der Adresse: Ausschnitt, ausgeblendete Gruppen, Betreiber und Linien, hervorgehobene Linie ----------
+// #region=teile&k=<zoom>/<lat>/<lon>&ohne=night,coach&ohnenetz=bus|Flixbus&keine=…&keinnetz=…&nur=<ids>&aus=<ids>&linie=<id>@<teil>
+let bereit=false,mt=0;
+function adresse(){
+  const c=map.getCenter(),q=["region="+$("region").value,`k=${map.getZoom()}/${c.lat.toFixed(4)}/${c.lng.toFixed(4)}`],li=(k,s)=>{const a=[...s];if(a.length)q.push(k+"="+a.map(encodeURIComponent).join(","))};
+  const unter=id=>{const l=lines[id];return l&&(noneMode.has(l.mode)||noneNet.has(l.mode+"|"+l.net))};
+  li("ohne",modeOff);li("ohnenetz",netOff);li("keine",noneMode);li("keinnetz",noneNet);
+  if(noneMode.size||noneNet.size)li("nur",[...an].filter(id=>!lines[id]||unter(id)));
+  li("aus",[...off].filter(id=>!unter(id)));
+  if(hl)q.push("linie="+encodeURIComponent(hl)+"@"+(partOf(hl)||""));
+  return "#"+q.join("&");
+}
+function merke(){if(!bereit)return;clearTimeout(mt);mt=setTimeout(()=>{try{history.replaceState(null,"",adresse())}catch(e){}},300)}
+function lies(){
+  const o={};for(const t of location.hash.slice(1).split("&")){const i=t.indexOf("=");if(i>0)o[t.slice(0,i)]=t.slice(i+1)}
+  const li=k=>(o[k]||"").split(",").filter(Boolean).map(x=>{try{return decodeURIComponent(x)}catch(e){return x}});
+  const k=(o.k||"").split("/").map(Number);
+  let linie=null;if(o.linie){const [id,t]=o.linie.split("@");try{linie=[decodeURIComponent(id),t]}catch(e){}}
+  return {region:o.region,k:k.length===3&&k.every(Number.isFinite)?k:null,li,linie};
+}
+async function anwenden(z){
+  for(const [n,s] of [["ohne",modeOff],["ohnenetz",netOff],["keine",noneMode],["keinnetz",noneNet],["nur",an],["aus",off]])for(const x of z.li(n))s.add(x);
+  for(const l of Object.values(lines))if(!an.has(l.id)&&(noneMode.has(l.mode)||noneNet.has(l.mode+"|"+l.net)))off.add(l.id);
+  if(z.k)map.setView([z.k[1],z.k[2]],z.k[0],{animate:false});
+  if(z.linie){const [id,t]=z.linie;if(teile&&t&&teile.byId.has(t)){keepT=t;try{await loadPart(t)}catch(e){}}if(lines[id])setHl(id)}
+  loadNeeded();refresh(true);
+}
+$("teilen").onclick=async()=>{
+  const u=location.href.split("#")[0]+adresse(),b=$("teilen"),sag=t=>{b.textContent=t;setTimeout(()=>b.textContent="Link teilen",2200)};
+  if(navigator.share&&matchMedia("(pointer:coarse)").matches){try{await navigator.share({title:"ÖV-Linienkarte",url:u});return}catch(e){if(e.name==="AbortError")return}}
+  try{await navigator.clipboard.writeText(u);sag("Link kopiert")}catch(e){history.replaceState(null,"",u);sag("Steht in der Adresszeile")}
+};
 
 // ---------- Laden ----------
 // Prüfliste (Abgleich OSM gegen Fahrplan), falls für die Region vorhanden
@@ -565,7 +625,7 @@ async function loadRegion(id){
     ingest(g,m);
   }catch(err){say("Region nicht geladen ("+err.message+"). Lokal geöffnet? Dann loom.json und lines.json über «Datei» wählen.",true)}
 }
-$("region").onchange=e=>{history.replaceState(null,"","#region="+e.target.value);loadRegion(e.target.value)};
+$("region").onchange=async e=>{await loadRegion(e.target.value);merke()};
 $("file").addEventListener("change",async e=>{
   let g=null,m={};
   for(const f of e.target.files){const d=JSON.parse(await f.text());if(d.type==="FeatureCollection")g=d;else m=d}
@@ -575,9 +635,14 @@ $("file").addEventListener("change",async e=>{
   try{const r=await fetch("data/index.json");if(r.ok){const d=await r.json();if(d.regionen&&d.regionen.length)REGIONS=d.regionen}}catch(e){}
   try{const r=await fetch("data/teile/index.json",{method:"HEAD"});if(r.ok)REGIONS.unshift({id:TEILE,name:"Ganze Schweiz"})}catch(e){}
   fillRegions();
-  const want=(location.hash.match(/region=([\w-]+)/)||[])[1];
-  const first=REGIONS.find(r=>r.id===want)||REGIONS[0];
-  $("region").value=first.id;loadRegion(first.id);
+  const start=async()=>{
+    const z=lies(),first=REGIONS.find(r=>r.id===z.region)||REGIONS[0];
+    bereit=false;$("region").value=first.id;
+    if(first.id===TEILE&&z.k)[START.c,START.z]=[[z.k[1],z.k[2]],z.k[0]];
+    await loadRegion(first.id);await anwenden(z);bereit=true;
+  };
+  start();
+  window.addEventListener("hashchange",start);   // neuer Link in derselben Seite geöffnet
 })();
 })();
 </script>
