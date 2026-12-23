@@ -2924,7 +2924,7 @@
    },
    "linien": [
     "bus_AAGR_52",
-    "bus_BSF_109"
+    "bus_ZVB_109"
    ]
   },
   {
@@ -2983,12 +2983,6 @@
     "bus_ARAG_62",
     "bus_ARAG_65",
     "bus_ARAG_66",
-    "bus_BSF_101",
-    "bus_BSF_105",
-    "bus_BSF_106",
-    "bus_BSF_107",
-    "bus_BSF_347",
-    "bus_BSF_348",
     "bus_PostAuto_AG_110~47.14_8.36",
     "bus_PostAuto_AG_398",
     "bus_PostAuto_AG_399",
@@ -3001,6 +2995,12 @@
     "bus_PostAuto_AG_89~47.15_8.18",
     "bus_VBL_22",
     "bus_VBL_23",
+    "bus_ZVB_101",
+    "bus_ZVB_105",
+    "bus_ZVB_106",
+    "bus_ZVB_107",
+    "bus_ZVB_347",
+    "bus_ZVB_348",
     "bus_ZVB_525",
     "bus_ZVB_526",
     "bus_ZVB_641",

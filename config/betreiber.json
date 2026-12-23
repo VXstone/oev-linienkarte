@@ -117,6 +117,11 @@
     "DB Regio AG Baden-Württemberg": "DB Regio AG Baden-Württemberg",
     "Landbus Oberes Rheintal": "Landbus Oberes Rheintal",
     "Landbus Unterland": "Landbus Unterland",
-    "Verkehrsverbund Vorarlberg": "Verkehrsverbund Vorarlberg"
+    "Verkehrsverbund Vorarlberg": "Verkehrsverbund Vorarlberg",
+    "BCS": "PostAuto AG",
+    "CH-VS": "PostAuto AG",
+    "BSF": "ZVB",
+    "AVG": "STI",
+    "GWB": "STI"
   }
 }
