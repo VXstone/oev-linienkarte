@@ -3,7 +3,7 @@
 Aufruf: python pipeline/takt.py data/work/muster.json.gz [--teile web/data/teile]
 
 Ergebnis je Teil: takt.json = {"n": Anzahl Abschnitte, "profile": [[16 Zahlen], …], "kanten": [[Profil je Linie in
-LOOM-Reihenfolge], …]}; -1 = Linie ohne passenden Fahrplan. Zahlen: Kurse je Richtung, wie in gtfs_muster.py
+LOOM-Reihenfolge], …], "einweg": {Abschnitt: [Richtung je Linie]}}; -1 = Linie ohne passenden Fahrplan. Zahlen: Kurse je Richtung, wie in gtfs_muster.py
 (Winter, dann Sommer: Mo–Fr 7–19, Mo–Fr ganz, Sa 7–19, Sa ganz, So 7–19, So ganz, Nacht Fr/Sa, Nacht Sa/So).
 """
 import argparse
@@ -200,6 +200,7 @@ def main():
           + ", ".join(f"{b} ({a}) {n}" for (a, b), n in fehl.most_common(12)))
     print("Nachtzüge ohne Linie auf der Karte: " + ", ".join(f"{b} ({a}) {n}" for (a, b), n in nachts.most_common(40)))
     for t, (ka, li) in teile.items():
+        einweg = {}
         prof, liste, kanten, nl = {}, [], [], sum(bool(x.n) for x in li.values())
         for k, ids in enumerate(ka):
             z = []
@@ -215,7 +216,12 @@ def main():
                     liste.append(v)
                 z.append(prof[v])
             kanten.append(z)
-        json.dump({"n": len(ka), "profile": liste, "kanten": kanten}, open(base / t / "takt.json", "w"), separators=(",", ":"))
+            # 1 = nur von «from» nach «to», 2 = nur umgekehrt, 0 = beide Richtungen (für die Pfeile bei Schlaufen)
+            hin_her = [[sum(li[i].n.get(k, {}).get(r, NULL)) if i in li else 0 for r in (0, 1)] for i in ids]
+            e = [1 if h > 10 * r else 2 if r > 10 * h else 0 for h, r in hin_her]
+            if any(e):
+                einweg[k] = e
+        json.dump({"n": len(ka), "profile": liste, "kanten": kanten, "einweg": einweg}, open(base / t / "takt.json", "w"), separators=(",", ":"))
         leer = sum(1 for x in li.values() if x.n for k in x.kanten if k not in x.n)
         print(f"  {t}: {nl} von {len(li)} Linien mit Fahrplan, {leer} von {sum(len(x.kanten) for x in li.values() if x.n)} Abschnitten ohne Kurs, {len(liste)} Profile")
 

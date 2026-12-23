@@ -52,6 +52,8 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
 .leaflet-popup-content small{color:#6b6b66}
 .leaflet-popup-content .zeig{margin-top:8px;padding:5px 10px;border:1px solid #c9c9c4;border-radius:6px;background:#fff;font:inherit;cursor:pointer}
 .leaflet-tooltip{font:13px "Source Sans 3",sans-serif}
+.lnr span{position:absolute;transform:translate(-50%,-50%);font:700 10px/13px "Source Sans 3",sans-serif;padding:0 3px;border-radius:3px;color:#fff;white-space:nowrap;box-shadow:0 0 0 1px #fff}.lnr span.light{color:#1d1d1b}.lnr,.stlabel,.pfeil{pointer-events:none}
+.pfeil svg{position:absolute;left:-7px;top:-7px;overflow:visible}
 .stlabel span{display:inline-block;white-space:nowrap;font:600 11.5px/16px "Source Sans 3",sans-serif;color:#1d1d1b;padding:0 3px;background:rgba(255,255,255,.82);border-radius:3px}
 #handle{display:none}
 #mapwrap{position:relative;height:100%}
@@ -119,6 +121,7 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
       <div class="row">
         <label class="opt"><input type="checkbox" id="stops" checked> Haltestellen</label>
         <label class="opt"><input type="checkbox" id="names" checked> Namen</label>
+        <label class="opt"><input type="checkbox" id="nums" checked> Liniennummern und Richtungspfeile</label>
       </div>
       <div class="row">
         <select id="base" aria-label="Hintergrundkarte">
@@ -272,6 +275,7 @@ const matchF=l=>{if(!F)return true;const h=(l.label+" "+l.betreiber+" "+(l.namen
 
 // ---------- Angebot (freiwillig einschaltbar): Kurse je Abschnitt, Tagesart und Saison ----------
 // data/teile/<id>/takt.json aus pipeline/takt.py: je Abschnitt und Linie ein Profil mit 16 Zahlen (Kurse je Richtung).
+const NRZ=13.5;   // ab hier Liniennummern auf den Linien
 let ang=null;   // {t: Tagesart, s: Saison}
 const TAGE={mf:[0,1],sa:[2,3],so:[4,5],nfr:[6,6],nsa:[7,7]},TNAME={mf:"Mo–Fr",sa:"Samstag",so:"Sonntag",nfr:"Nacht Fr/Sa",nsa:"Nacht Sa/So"},SNAME={w:"Winter",s:"Sommer"};
 // Klasse: 5 dicht … 1 einzelne Kurse, 0 ohne Fahrplandaten, -1 fährt nicht
@@ -295,13 +299,14 @@ function zaehle(){
   for(const e of edges)if(e.tk)e.order.forEach((id,i)=>{if(fahrten.get(id)!==true)fahrten.set(id,klasse(e,i,lines[id])>=0)});
 }
 function ladeTakt(){
-  if(!ang||!teile)return;
+  if(!teile||!(ang||map.getZoom()>=NRZ))return;   // die Richtungspfeile brauchen die Daten auch ohne Angebot
   for(const [k,t] of loaded)if(!t.takt){
     t.takt=true;
     einmal(`data/teile/${k}/takt.json`).then(d=>{
       if(!d.kanten||d.n!==t.edges.length)return;   // passt nicht zum Stand des Liniengraphen
       for(const p of d.profile)p.leer=!p.some(x=>x>0);
-      t.edges.forEach((e,i)=>{if(d.kanten[i].length===e.order.length){e.tk=d.kanten[i];e.tp=d.profile}});
+      t.edges.forEach((e,i)=>{if(d.kanten[i].length===e.order.length){e.tk=d.kanten[i];e.tp=d.profile;e.ew=(d.einweg||{})[i]}});
+      if(!ang&&loaded.get(k)===t)drawStations();
       if(ang&&loaded.get(k)===t){zaehle();refresh(true)}
     });
   }
@@ -361,8 +366,9 @@ function bezier(p0,t0,p3,t3){
   return o;
 }
 let drawn=[],drawnB=null,drawnZ=null;
+let stuecke=[];   // gezeichnete Stücke je Linie, für Nummern und Pfeile
 function draw(){
-  for(const l of drawn)map.removeLayer(l);drawn=[];
+  for(const l of drawn)map.removeLayer(l);drawn=[];stuecke=[];
   const z=map.getZoom(),area=map.getBounds().pad(.5);drawnB=area;drawnZ=z;
   const s=Math.min(1.2,Math.max(.28,Math.pow(2,(z-15)*.75)));     // Massstab der Linienbreite
   const W=+$("w").value*s,G=+$("gap").value*s;
@@ -389,6 +395,7 @@ function draw(){
     vis.forEach((id,i)=>{
       const w=ws[i],d=total/2-acc-w/2;acc+=w+G;
       const op=offsetLine(tp,d);push(id,kl[i],op);
+      if(z>=NRZ)stuecke.push({id,e,op,n:vis.length,w,l:op.slice(1).reduce((a,q,j)=>a+len(sub(q,op[j])),0)});
       for(const [nid,p,t] of [[e.from,op[0],tStart],[e.to,op[op.length-1],tEnd]]){
         if(!ends.has(nid))ends.set(nid,new Map());const m=ends.get(nid);
         if(!m.has(id))m.set(id,[]);m.get(id).push({p,t,k:kl[i]});
@@ -434,12 +441,13 @@ function draw(){
 // nach jeder Bewegung: fehlende Teile laden, Liste nachführen, neu zeichnen nur wenn nötig
 function refresh(force){
   if(force||map.getZoom()!==drawnZ||!drawnB||!drawnB.contains(map.getBounds()))draw();else drawStations();
+  ladeTakt();
   if($("inview").checked||force)render();
   sayCount();
 }
 map.on("moveend",()=>{loadNeeded();refresh(false);merke()});
 $("inview").addEventListener("change",()=>render());
-["stops","names"].forEach(k=>$(k).addEventListener("change",drawStations));
+["stops","names","nums"].forEach(k=>$(k).addEventListener("change",drawStations));
 ["w","gap"].forEach(k=>$(k).addEventListener("input",draw));
 
 // ---------- Haltestellen ----------
@@ -510,11 +518,15 @@ function amtlich(){
 let stLayers=[];
 function drawStations(){
   for(const l of stLayers)map.removeLayer(l);stLayers=[];
-  if(!$("stops").checked)return;
+  const boxes=[];
+  if($("stops").checked)drawHalte(boxes);
+  drawNummern(boxes);
+}
+function drawHalte(boxes){
   const z=map.getZoom(),alle=z>=12.5;   // weiter weg: nur Knoten, für deren Namen Platz ist
   const mind=alle?0:z>=10.5?5:z>=9?39:51,luft=z>=15?0:z>=12.5?10:18;
   const r=z>=16?5:z>=15?4:z>=14?3:2.2;
-  const view=map.getBounds().pad(.1),labels=$("names").checked,boxes=[],named=new Set();
+  const view=map.getBounds().pad(.1),labels=$("names").checked,named=new Set();
   for(const st of stations){
     if(!alle&&(!st.hub||st.score<mind))continue;
     if(!view.contains([st.lat,st.lon]))continue;
@@ -536,9 +548,41 @@ function drawStations(){
     m.bindTooltip(()=>`<b>${esc(st.name)}</b><br>${[...st.lines].filter(visible).map(id=>esc(lines[id].label)).sort((a,b)=>num(a)-num(b)).join(" · ")}`);
     m.on("click",e=>{L.DomEvent.stopPropagation(e);m.closeTooltip();stopInfo(st)});
     m.addTo(map);stLayers.push(m);
+    if(z>=NRZ){const c=map.latLngToContainerPoint([st.lat,st.lon]);boxes.push({x:c.x-r,y:c.y-r,w:2*r,h:2*r})}
     if(label){
       const t=L.marker([st.lat,st.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"stlabel",html:`<span style="${label.x<0?`display:inline-block;transform:translateX(${label.x===-label.w/2?-50:-100}%)`:""}">${esc(text)}</span>`,iconSize:[0,0],iconAnchor:[label.x>0?-label.x:label.x===-label.w/2?0:r+3,-label.y]})});
       t.addTo(map);stLayers.push(t);
+    }
+  }
+}
+// Liniennummer klein auf der Linie, alle paar hundert Pixel. Wo eine Linie nur in einer Richtung fährt (Schlaufe), dazu ein Pfeil.
+function drawNummern(boxes){
+  if(map.getZoom()<NRZ||!$("nums").checked)return;
+  const gr=map.getSize(),da=new Map(),pf=new Map(),html=(p,c,h)=>{const m=L.marker(map.containerPointToLatLng(p),{interactive:false,keyboard:false,icon:L.divIcon({className:c,html:h,iconSize:[0,0]})});m.addTo(map);stLayers.push(m)};
+  const punkt=(s,t)=>{let d=s.l*t;for(let i=1;i<s.op.length;i++){const v=sub(s.op[i],s.op[i-1]),g=len(v);if(d<=g||i===s.op.length-1){const q=map.layerPointToContainerPoint(L.point(s.op[i-1].x+v.x*d/(g||1),s.op[i-1].y+v.y*d/(g||1)));return{x:q.x,y:q.y,w:Math.atan2(v.y,v.x)*180/Math.PI}}d-=g}};
+  const frei=(b,luft)=>!boxes.some(o=>b.x-luft<o.x+o.w&&o.x<b.x+b.w+luft&&b.y-luft<o.y+o.h&&o.y<b.y+b.h+luft),fern=(m,id,p,d)=>!(m.get(id)||[]).some(q=>Math.hypot(q.x-p.x,q.y-p.y)<d),merk=(m,id,p)=>{if(!m.has(id))m.set(id,[]);m.get(id).push(p)};
+  const im=p=>p&&p.x>8&&p.y>8&&p.x<gr.x-8&&p.y<gr.y-8;
+  const S=stuecke.filter(s=>s.l>16&&visible(s.id)).sort((a,b)=>a.n-b.n||b.l-a.l);
+  let n=0;
+  for(const s of S){   // Pfeile zuerst: sie sind seltener und brauchen wenig Platz
+    const l=lines[s.id],r=s.e.ew&&s.e.ew[s.e.order.indexOf(s.id)];
+    if(!r||n>150||l.mode==="train"||l.zug||kabel(l))continue;
+    for(const t of[.5,.3,.7]){
+      const p=punkt(s,t);if(!im(p)||!fern(pf,s.id,p,130))continue;
+      const b={x:p.x-6,y:p.y-6,w:12,h:12};if(!frei(b,0))continue;
+      boxes.push(b);merk(pf,s.id,p);n++;
+      html(p,"pfeil",`<svg width="14" height="14" viewBox="-7 -7 14 14"><path d="M6 0L-4.5 5.2L-2.5 0L-4.5 -5.2Z" transform="rotate(${Math.round(p.w+(r===2?180:0))})" fill="${esc(l.strich)}" stroke="#fff" stroke-width="1.4" paint-order="stroke"/></svg>`);break;
+    }
+  }
+  n=0;
+  for(const s of S){
+    if(n>260)break;
+    const l=lines[s.id],text=String(l.label);if(text.length>7)continue;
+    for(const t of[.5,.35,.65,.2,.8]){
+      const p=punkt(s,t);if(!im(p)||!fern(da,s.id,p,280))continue;
+      const w=text.length*5.6+7,b={x:p.x-w/2,y:p.y-7,w,h:14};if(!frei(b,1))continue;
+      boxes.push(b);merk(da,s.id,p);n++;
+      html(p,"lnr",`<span class="${light(l.css)?"light":""}" style="background:${esc(l.css)}">${esc(text)}</span>`);break;
     }
   }
 }
