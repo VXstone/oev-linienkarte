@@ -308,7 +308,7 @@ def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_day
         mode = MODES_OSM.get(r.route_type)
         if mode not in modes:
             continue
-        ost = [st for st in (r.stops or []) if inb(st.lat, st.lon)]
+        ost = [st for st in (r.stops or []) if inb(st.lat, st.lon) and st.role != "ende"]   # «ende»: von uns ergänzt, nicht in der Relation
         if len(ost) < 2:
             continue
         ref = (r.ref or "").strip()
@@ -363,12 +363,17 @@ def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_day
         osm_keys = set(k2 for k2 in keys if k2)
         fehlt, teilweise, seen = [], [], set()
         pjs = sorted(pj)
-        for i1, i2 in zip(pjs, pjs[1:]):
-            a, b = pat[i1], pat[i2]
+        # None = vor dem ersten bzw. nach dem letzten OSM-Halt (Linie endet in OSM zu früh)
+        for i1, i2 in [(None, pjs[0])] + list(zip(pjs, pjs[1:])) + [(pjs[-1], None)]:
+            a, b = (None if x is None else pat[x] for x in (i1, i2))
             den, cnt, prev, with_k, order = 0, Counter(), {}, defaultdict(list), []
             for p2, c2 in sorted(patterns[k].items(), key=lambda x: x[0] != pat):
-                if a in p2 and b in p2:
-                    ia, ib = p2.index(a), p2.index(b)
+                if len(pjs) > 1 and (a is None or b is None):   # Richtung über die anderen OSM-Halte sichern
+                    x, y = (pat[pjs[0]], pat[pjs[1]]) if a is None else (pat[pjs[-2]], pat[pjs[-1]])
+                    if x not in p2 or y not in p2 or p2.index(x) >= p2.index(y):
+                        continue
+                if (a is None or a in p2) and (b is None or b in p2):
+                    ia, ib = -1 if a is None else p2.index(a), len(p2) if b is None else p2.index(b)
                     if ia < ib:
                         den += c2
                         for jj in range(ia + 1, ib):
@@ -377,7 +382,7 @@ def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_day
                                 continue
                             if kk not in cnt:
                                 order.append(kk)
-                                prev[kk] = p2[jj - 1]
+                                prev[kk] = p2[jj - 1] if jj else None
                             cnt[kk] += c2
                             with_k[kk].append(p2)
             for kk in order:
@@ -388,7 +393,8 @@ def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_day
                 g = by_key.get(kk, {"name": kk, "lat": None, "lon": None})
                 item = {"name": g["name"], "nach": by_key.get(prev[kk], {}).get("name"),
                         "lat": g["lat"], "lon": g["lon"], "anteil_kurse": round(share, 2) if share is not None else None,
-                        "kurse": cnt[kk], "tage": days_label(days_of(with_k[kk]))}
+                        "kurse": cnt[kk], "tage": days_label(days_of(with_k[kk])),
+                        **({"_ende": kk} if a is None or b is None else {})}
                 (fehlt if share is None or share >= TEILWEISE else teilweise).append(item)
         nicht, ohne = [], []
         for st, kk in zip(ost, keys):
@@ -404,7 +410,20 @@ def check_region(reg, net, st_station, patterns, aliases, pat_days=None, ref_day
                       "kurse_linie": line_trips, "variante_tage": days_label(days_of([pat])),
                       "prioritaet": "niedrig" if low_priority(ref, who, r.name, line_trips) else "normal",
                       "status": "abweichung" if (fehlt or nicht or ohne) else ("teilweise" if teilweise else "ok")})
+        entry["_k"], entry["_keys"] = k, osm_keys
         rows.append(entry)
+
+    # Fehlende Halte am Linienende nur melden, wenn sie in keiner Relation der Linie stehen:
+    # Kurzkurse haben oft eine eigene Relation, die richtigerweise früher endet
+    je_linie = defaultdict(set)
+    for e in rows:
+        je_linie[e["_k"]] |= e["_keys"]
+    for e in rows:
+        k = e.pop("_k")
+        e.pop("_keys")
+        for f in ("fehlt_in_osm", "teilweise"):
+            e[f] = [x for x in e[f] if x.pop("_ende", None) not in je_linie[k]]
+        e["status"] = "abweichung" if (e["fehlt_in_osm"] or e["nicht_im_fahrplan"] or e["ohne_zuordnung"]) else ("teilweise" if e["teilweise"] else "ok")
 
     # Fahrplan-Linien mit vielen Kursen in der Region, die in OSM fehlen
     osm_lines = {(v, e["mode"]) for e in rows + unmatched_osm for v in e.pop("_rv", [nref(e["linie"])])}
@@ -453,7 +472,7 @@ def write_md(path, reg, rows, unmatched, gtfs_only, stand, ref_dates=()):
          f"{len(tw)} nur mit Halten, die ein Teil der Kurse bedient. "
          f"{len(unmatched)} ohne Fahrplan-Gegenstück; {len(gtfs_only)} Fahrplan-Linien ohne OSM-Relation.", "",
          "Lesehilfe:",
-         "- **Fehlt in OSM**: Auf diesem Abschnitt hält mindestens die Hälfte der Kurse in dieser Richtung dort, "
+         "- **Fehlt in OSM**: Auf diesem Abschnitt (oder am Linienende) hält mindestens die Hälfte der Kurse in dieser Richtung dort, "
          "die Relation führt die Haltestelle aber nicht. Prozent = Anteil der Kurse auf dem Abschnitt "
          "(Kurse zwischen den beiden benachbarten OSM-Haltestellen, gleiche Richtung).",
          "- **Nur Teil der Kurse**: weniger als die Hälfte der Kurse hält dort (z. B. Randzeiten, andere "

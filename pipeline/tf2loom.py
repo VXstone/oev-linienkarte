@@ -22,6 +22,8 @@ import math
 import re
 import sys
 
+import numpy as np
+from shapely import STRtree
 from shapely.geometry import LineString, MultiLineString, Point, box
 from shapely.ops import substring, unary_union
 try:
@@ -37,6 +39,7 @@ MODES = {
     "ferry": "ferry",
 }
 GREY = "8f8f8a"
+NAMENLOS_NAH = 0.0005   # ca. 45 m
 
 
 def read_colours(pbf):
@@ -164,7 +167,12 @@ def farbe_bestimmen(rules, hausfarben, route, mode, center, who, osm, lid=None):
 def load_aliases(path):
     if not path:
         return {}
-    return {k.strip().lower(): v for k, v in json.load(open(path, encoding="utf-8"))["namen"].items()}
+    hand = {k.strip().lower(): v for k, v in json.load(open(path, encoding="utf-8"))["namen"].items()}
+    auto = pathlib.Path(path).with_name("betreiber_auto.json")   # aus dem Fahrplan abgeleitet, Einträge von Hand gehen vor
+    if auto.exists():
+        for k, v in json.load(open(auto, encoding="utf-8"))["namen"].items():
+            hand.setdefault(k.strip().lower(), hand.get(v.lower(), v))
+    return hand
 
 
 def canonical(name, aliases):
@@ -240,6 +248,25 @@ def zuschneiden(line, S, W, N, E):
     return out
 
 
+def luecken_lesen(network):
+    """Stellen, an denen build_network.py zwei Wege über eine Lücke hinweg aneinandergehängt hat."""
+    p = pathlib.Path(str(network) + ".luecken.json")
+    return {(tuple(a), tuple(b)) for a, b in json.load(open(p))} if p.exists() else set()
+
+
+def an_luecken_trennen(line, luecken):
+    """Fehlt in OSM ein Stück Weg, wird die Linie unterbrochen statt mit einer Geraden überbrückt."""
+    cs = [c[:2] for c in line.coords]
+    out, akt = [], [cs[0]]
+    for a, b in zip(cs, cs[1:]):
+        if (a, b) in luecken:
+            out.append(akt)
+            akt = []
+        akt.append(b)
+    out.append(akt)
+    return [LineString(x) for x in out if len(x) >= 2]
+
+
 def einfach(seg):
     """Abschnitt, der sich selbst kreuzt oder zweimal über dieselbe Strasse führt -> einfache Teilstücke,
     jedes nur einmal. An den Kreuzungen hängen sie zusammen."""
@@ -257,34 +284,77 @@ def einfach(seg):
     return out
 
 
+def durchfahrten(line, xy, kum, pt):
+    """Alle Stellen, an denen die Linie an der Haltestelle vorbeifährt: [(distanz entlang, abstand)]"""
+    a, d = xy[:-1], xy[1:] - xy[:-1]
+    n2 = (d * d).sum(1)
+    t = np.clip(((pt - a) * d).sum(1) / np.where(n2 > 0, n2, 1), 0, 1)
+    ab = np.hypot(*(a + t[:, None] * d - pt).T)
+    nah = np.flatnonzero(ab <= MAX_STOP_DIST)
+    out = []
+    for lauf in np.split(nah, np.flatnonzero(np.diff(nah) > 1) + 1) if len(nah) else []:
+        # innerhalb eines Laufs jedes örtliche Minimum (Wende: hin und zurück liegen im selben Lauf)
+        for j, i in enumerate(lauf):
+            if (j == 0 or ab[i] <= ab[lauf[j - 1]]) and (j == len(lauf) - 1 or ab[i] < ab[lauf[j + 1]]):
+                out.append((float(kum[i] + t[i] * np.sqrt(n2[i])), float(ab[i])))
+    best = min((x[1] for x in out), default=0)
+    return [x for x in out if x[1] <= best + 0.0003]   # Umwege nebenan (> ca. 30 m weiter weg) zählen nicht
+
+
 def stop_cuts(line, stops):
-    """Haltestellen auf die Linie projizieren -> [(distanz, station_id, name)],
-    in Fahrtrichtung, ohne Rückwärtssprünge. station_id = Name, damit beide
-    Richtungen und alle Kanten derselben Haltestelle zusammenfallen."""
-    out, last = [], -1.0
+    """Haltestellen auf die Linie legen -> [(distanz, station_id, name)] in Fahrtrichtung. station_id = Name,
+    damit beide Richtungen und alle Kanten derselben Haltestelle zusammenfallen.
+
+    Fährt die Linie mehrmals an einer Haltestelle vorbei (Rundfahrt, Stichfahrt, Wende), ist die nächstgelegene
+    Stelle nicht unbedingt die richtige. Darum die Zuordnung, die in der Reihenfolge der Relation am meisten
+    Haltestellen trifft, bei Gleichstand mit dem kleinsten Abstand (Postauto 321 Riggisberg–Rüeggisberg)."""
+    xy = np.asarray(line.coords, dtype=float)[:, :2]
+    kum = np.concatenate([[0.0], np.cumsum(np.hypot(*np.diff(xy, axis=0).T))])
+    kand = []       # (distanz, abstand, stop)
+    pos, wert, vor = np.empty(0), np.empty(0), []
     for s in stops or []:
-        pt = Point(s.lon, s.lat)
-        if line.distance(pt) > MAX_STOP_DIST:
-            continue
-        d = line.project(pt)
-        if d <= last:   # Linie kommt mehrmals vorbei (Stichfahrt, Schlaufe): im restlichen Verlauf suchen
-            if last >= line.length - 1e-9:
-                continue
-            rest = substring(line, max(last, 0.0) + 1e-9, line.length)
-            if not isinstance(rest, LineString) or rest.distance(pt) > MAX_STOP_DIST:
-                continue
-            d = max(last, 0.0) + 1e-9 + rest.project(pt)
-            if d <= last + 1e-6:
-                continue
+        neu = []
+        for d, ab in durchfahrten(line, xy, kum, np.array([s.lon, s.lat])):
+            w, v = 1 - ab * 10, -1        # 1 Punkt je Halt, höchstens 0,012 Abzug für den Abstand
+            erlaubt = np.flatnonzero(pos < d - 1e-6)
+            if len(erlaubt):
+                k = int(erlaubt[np.argmax(wert[erlaubt])])
+                if wert[k] > 0:
+                    w, v = w + wert[k], k
+            neu.append((d, w, v, s))
+        for d, w, v, s in neu:
+            kand.append((d, s))
+            vor.append(v)
+        if neu:
+            pos, wert = np.concatenate([pos, [x[0] for x in neu]]), np.concatenate([wert, [x[1] for x in neu]])
+    out, k = [], int(np.argmax(wert)) if len(wert) else -1
+    while k >= 0:
+        d, s = kand[k]
         name = (s.name or "").strip()
-        out.append((d, slug(name) if name else f"stop{s.osm_id}", name or str(s.osm_id)))
-        last = d
-    return out
+        out.append((min(d, line.length), slug(name) if name else f"stop{s.osm_id}", name))
+        k = vor[k]
+    return out[::-1]
 
 
 def station(nid, coord, sid, label):
     return {"type": "Feature", "geometry": {"type": "Point", "coordinates": coord},
             "properties": {"id": nid, "station_id": sid, "station_label": label}}
+
+
+def namen_uebernehmen(feats, radius_m=30):
+    """Namenloser Endpunkt auf einer Haltestelle: Name übernehmen, sonst verdrängt er ihn (Genève-Cornavin)."""
+    st = [f for f in feats if f["geometry"]["type"] == "Point" and "station_id" in f["properties"]]
+    mit = [f for f in st if f["properties"].get("station_label")]
+    if not mit:
+        return
+    baum = STRtree([Point(f["geometry"]["coordinates"]) for f in mit])
+    for f in st:
+        if not f["properties"].get("station_label"):
+            x, y = f["geometry"]["coordinates"]
+            h = mit[baum.nearest(Point(x, y))]
+            a, b = h["geometry"]["coordinates"]
+            if math.hypot((a - x) * 111320 * math.cos(math.radians(y)), (b - y) * 110540) < radius_m:
+                f["properties"].update(station_id=h["properties"]["station_id"], station_label=h["properties"]["station_label"])
 
 
 def merge_nodes(feats, radius_m=10):
@@ -445,6 +515,7 @@ def main():
     rules = load_rules(a.farben)
     hausfarben = load_betreiberfarben(a.farben)
     aliases = load_aliases(a.betreiber)
+    luecken = luecken_lesen(a.network)
     modes = set(a.modes.split(","))
     nur = set(json.load(open(a.nur_linien, encoding="utf-8"))) if a.nur_linien else None
     clip = None
@@ -470,6 +541,12 @@ def main():
         if nur is not None and lid not in nur:
             continue
         g = r.geometry
+        teile = [t for q in ([g] if isinstance(g, LineString) else g.geoms) for t in an_luecken_trennen(q, luecken)]
+        if len(teile) > 1:   # kurze Reste ohne Haltestelle zwischen zwei Lücken weglassen
+            teile = [t for t in teile if len(stop_cuts(t, r.stops)) >= 2 or t.length > .02] or [max(teile, key=lambda t: t.length)]
+        if not teile:
+            continue
+        g = teile[0] if len(teile) == 1 else MultiLineString(teile)
         if clip is not None:
             if not g.intersects(clip):
                 continue
@@ -487,7 +564,7 @@ def main():
         L = lines.setdefault(lid, {"id": lid, "label": ref, "color": col, "farbquelle": src, "mode": mode,
                                    "route": r.route_type, "betreiber": who, "network": r.network,
                                    "osm_farbe": osm, "mitte": [round(mid.y, 4), round(mid.x, 4)],
-                                   "betreiber_osm": [], "namen": [], "relationen": []})
+                                   "betreiber_osm": [], "namen": [], "relationen": [], "enden": []})
         raw = (r.operator or r.network or "ohne Betreiber").split(";")[0].strip()
         if raw not in L["betreiber_osm"]:
             L["betreiber_osm"].append(raw)   # Originalname(n) aus OSM, für die Anzeige der Zusammenlegung
@@ -497,6 +574,11 @@ def main():
         if r.name and r.name not in L["namen"]:
             L["namen"].append(r.name)
         L["relationen"].append(rid)
+        # erster und letzter Halt: bei Wendeschlaufen ist die Endstation im Graph nicht als Ende erkennbar
+        for st in {id(h): h for h in (r.stops or [])[:1] + (r.stops or [])[-1:]}.values():
+            endhalt = [round(st.lat, 4), round(st.lon, 4), (st.name or "").strip()]
+            if endhalt[2] and endhalt not in L["enden"]:
+                L["enden"].append(endhalt)
 
         # topo verlangt, dass jede Linie an Haltestellen endet (sonst «orphan
         # line» und gelöscht). Darum: Linie an ihren Haltestellen zerlegen,
@@ -507,6 +589,12 @@ def main():
                 p, moved = snap_through_stations(p, r.stops, stations)
                 stops = [_Stop(st, moved.get((st.name or "").strip())) for st in (r.stops or [])]
             cuts = stop_cuts(p, stops)
+            # Namenlose Halte nur am Linienende: unterwegs verdrängen sie den Namen des Bahnhofs auf demselben Knoten
+            cuts = [c for k, c in enumerate(cuts) if c[2] or k in (0, len(cuts) - 1)]
+            while len(cuts) > 2 and not cuts[0][2] and cuts[1][2] and cuts[1][0] - cuts[0][0] < NAMENLOS_NAH:
+                cuts.pop(0)
+            while len(cuts) > 2 and not cuts[-1][2] and cuts[-2][2] and cuts[-1][0] - cuts[-2][0] < NAMENLOS_NAH:
+                cuts.pop()
             if len(cuts) < 2:
                 # ohne brauchbare Haltestellen: Endpunkte als Haltestellen
                 # Name leer lassen: der Start-/Zielname der Linie stimmt am zugeschnittenen Ende nicht
@@ -543,6 +631,7 @@ def main():
         for ln in f["properties"].get("lines", []):
             ln["color"] = lines[ln["id"]]["color"]
 
+    namen_uebernehmen(feats)
     feats = merge_nodes(feats, a.halt_radius)
     # topo fasst beim Wiedereinfügen alle Haltestellen mit gleichem Namen im ganzen Graphen
     # zu einer Gruppe zusammen und fügt je Gruppe höchstens 3 wieder ein (StatInserter,

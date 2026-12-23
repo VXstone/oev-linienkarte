@@ -27,32 +27,24 @@ jobs:
           path: data/raw/switzerland.osm.pbf
           key: pbf-ch-keiner
           restore-keys: pbf-ch-
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
       - run: |
-          curl -sL -m 30 -A Mozilla/5.0 https://www.luzern-faehrt-neu.ch/busnetz -o /tmp/x.html
-          python3 - > diag/farben.txt <<'PY'
-          import re,collections
-          h=open('/tmp/x.html').read()
-          print(len(h)); 
-          t=re.findall(r'<(?!line )[a-zA-Z][^>]*>',h)
-          c=collections.Counter(re.sub(r'#[0-9a-fA-F]{3,6}|[0-9.,-]+','N',re.sub(r' d="[^"]*"',' d',x))[:140] for x in t)
-          for k,v in c.most_common(60): print(v,k)
-          print(collections.Counter(re.findall(r'(?:stroke|fill|color|background)[=:]"?\s*(#[0-9a-fA-F]{3,6})',h)))
-          for m in list(re.finditer(r'data-line|data-linie|line-badge|id="[Ll]in[^"]*"',h))[:60]: print(repr(h[max(0,m.start()-120):m.end()+200]))
-          PY
-          pip install -q pdfplumber || true
-          curl -sL -m 60 -A Mozilla/5.0 https://www.luzern-faehrt-neu.ch/flyer/infoflyer-neues-busnetz.pdf -o /tmp/f.pdf; ls -l /tmp/f.pdf >> diag/farben.txt
-          python3 - >> diag/farben.txt <<'PY' || true
-          import pdfplumber
-          p=pdfplumber.open('/tmp/f.pdf')
-          for i,s in enumerate(p.pages):
-              print('SEITE',i,s.width,s.height,len(s.chars),len(s.rects),len(s.curves))
-              for w in s.extract_words(extra_attrs=['non_stroking_color'])[:0]: pass
-              import re
-              for w in s.extract_words():
-                  if re.fullmatch(r'N?\d{1,2}',w['text']):
-                      f=[r['non_stroking_color'] for r in s.rects+s.curves if r.get('fill') and r['x0']<=w['x0']+1 and r['x1']>=w['x1']-1 and r['top']<=w['top']+3 and r['bottom']>=w['bottom']-3 and r['x1']-r['x0']<60]
-                      if f: print(w['text'],round(w['x0']),round(w['top']),f[-1])
-          PY
-          date > diag/status2.txt
+          rm -rf diag; mkdir -p diag tools
+          git clone -q https://github.com/EPFL-LASUR/transitforge.git tools/transitforge
+          git -C tools/transitforge checkout -q 582bd36e750c7ced06a74f91c5534e6ac86d7f79
+          (cd tools/transitforge && uv sync --frozen -q)
+          curl -fL --retry 3 -o data/raw/ch.osm.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
+          python3 pipeline/gtfs_muster.py data/raw/gtfs.zip /tmp/muster.json.gz
+          { uv run -q --project tools/transitforge python pipeline/build_network.py data/raw/ch.osm.pbf /tmp/n.pkl
+          time uv run -q --project tools/transitforge python pipeline/fahrplan_linien.py /tmp/n.pkl /tmp/muster.json.gz data/raw/ch.osm.pbf --bericht diag/bericht.md
+          uv run -q --project tools/transitforge python diag_umweg.py /tmp/n.pkl; } > diag/log.txt 2>&1 || true
+          pip install -q pymupdf
+          curl -sL -m 60 -A Mozilla/5.0 https://www.luzern-faehrt-neu.ch/flyer/infoflyer-neues-busnetz.pdf -o /tmp/f.pdf
+          (cd pipeline && python3 -c "
+          import json,farben_aus_plan as f
+          print(json.dumps(f.analyse('/tmp/f.pdf',True)))") > diag/vblfarben.json || true
+          date > diag/status3.txt; rm -rf tools
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f -A diag && git commit -qm "Diagnose: Farben Luzern" && git push
+          git add -f -A diag && git commit -qm "Diagnose: Probelauf" && git push
