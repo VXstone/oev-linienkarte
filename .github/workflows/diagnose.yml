@@ -29,10 +29,6 @@ jobs:
           restore-keys: pbf-ch-
       - run: |
           mkdir -p diag; ( /usr/bin/time -v python3 pipeline/gtfs_muster.py data/raw/gtfs.zip diag/muster.json.gz ) > diag/log.txt 2>&1 || true
-          sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
-          osmium tags-filter data/raw/switzerland.osm.pbf w/railway=funicular w/aerialway=cable_car,gondola,mixed_lift,chair_lift -o /tmp/s.osm.pbf
-          osmium export /tmp/s.osm.pbf --geometry-types=linestring -o diag/seil.geojson
-          osmium tags-filter data/raw/switzerland.osm.pbf r/route=funicular,aerialway -R -f opl -o diag/seil_rel.opl
           ls -l diag; date > diag/status.txt
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
           git add -f diag && git commit -qm "Diagnose: Muster" && git push
