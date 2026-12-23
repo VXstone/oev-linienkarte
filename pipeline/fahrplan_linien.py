@@ -248,6 +248,11 @@ def main():
         art = MODES.get(r.route_type)
         if art in ("bus", "tram") and r.geometry is not None:
             osm[art, canonical(r.operator or r.network or "", alias)].append((rid, nummern_osm(r), [(s.lon, s.lat, worte(s.name)) for s in r.stops or [] if s.role != "ende"]))
+    je_nr = collections.defaultdict(list)
+    for (art, _), xs in osm.items():
+        for x in xs:
+            for n in x[1]:
+                je_nr[art, n].append(x)
     fpl = collections.defaultdict(list)
     for nr, art, wer, _, _, folge, w in M["muster"]:
         if art in ("bus", "tram") and nummer(nr):
@@ -262,6 +267,11 @@ def main():
             continue
         # Dieselbe Nummer gibt es bei einem Betreiber mehrmals (Postauto 631): nur Varianten in der Nähe
         rel = [x for x in osm[art, wer] if nummer(nr) in x[1] and any(m(s, H[h][0]) < 3000 for s in x[2][::3] for h in set(folgen[::5]))]
+        # Dieselbe Linie unter einem anderen Betreibernamen (M19: OSM «Moonliner», Fahrplan Bernmobil): gleiche Nummer, gleiche Halte
+        orte = [H[h][0] for h in set(folgen)]
+        for x in je_nr.get((art, nummer(nr)), ()):
+            if x not in rel and x[2] and sum(any(m(s, p) < 200 for p in orte) for s in x[2]) >= .6 * len(x[2]):
+                rel.append(x)
         ges = sum(k for _, k in ms) or 1
         gut = 0
         weglinie = unary_union([net.routes[x[0]].geometry for x in rel]) if rel else None
