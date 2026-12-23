@@ -1,4 +1,4 @@
-# Fahrplanfeld je Linie und amtlicher Name je Haltestelle nachführen (für die Links in der Karte).
+# Aus dem Fahrplan nachführen: Seilbahnen, Takt je Abschnitt, Fahrplanfeld je Linie, amtlicher Name je Haltestelle.
 name: Fahrplan-Links
 on:
   workflow_dispatch:
@@ -13,7 +13,7 @@ jobs:
   links:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,10 +31,16 @@ jobs:
           key: ${{ steps.gtfs.outputs.key }}
       - if: steps.c.outputs.cache-hit != 'true'
         run: mkdir -p data/raw && curl -fL --retry 3 -m 900 -o data/raw/gtfs.zip "${{ steps.gtfs.outputs.url }}"
+      - name: Fahrtmuster, Seilbahnen und Takt je Abschnitt
+        run: |
+          mkdir -p data/work
+          python3 pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz
+          python3 pipeline/seilbahnen.py data/work/muster.json.gz
+          python3 pipeline/takt.py data/work/muster.json.gz
       - run: python3 pipeline/fahrplan_links.py --gtfs data/raw/gtfs.zip
       - run: |
           git config user.name "linienkarte-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add web/data/teile config/fahrplanfelder.csv
+          git add web/data/teile config/fahrplanfelder.csv config/seilachsen.json
           git diff --cached --quiet || git commit -m "Fahrplan-Links nachgeführt ($(date -u +%F))"
           git pull --rebase && git push

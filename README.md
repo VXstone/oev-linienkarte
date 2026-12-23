@@ -117,6 +117,16 @@ gezeichneten Linie liegt (`web/data/teile/vollstaendig.txt`).
 **Link teilen:** Ausschnitt, ausgeblendete Gruppen, Betreiber und Linien sowie die hervorgehobene Linie stehen
 in der Adresse (`#region=…&k=zoom/lat/lon&ohne=night,coach&aus=…`), Aufbau siehe `adresse()` in `linienkarte.html`.
 
+**Seilbahnen:** `pipeline/seilbahnen.py` macht aus dem Fahrplan einen eigenen Teil `web/data/teile/seil` (Standseilbahnen,
+Luftseilbahnen, Gondeln, Sessellifte), ohne LOOM. Der Verlauf kommt aus OSM (`config/seilachsen.json`, neu erzeugen mit
+`--achsen seil.geojson`), sonst eine Gerade.
+
+**Angebot (in der Karte einschaltbar):** `pipeline/gtfs_muster.py` zählt die Kurse je Haltefolge, `pipeline/takt.py` legt sie
+auf die Abschnitte (`web/data/teile/<teil>/takt.json`). Tagesarten: Mo–Fr, Sa, So, Nacht Fr/Sa und Nacht Sa/So (1.00–4.30 Uhr,
+alle Linien, die dann fahren); Saisons: Winter (Bezugswochen Januar–März) und Sommer (August–September), jeweils Median aus
+drei Wochen. Die Strichstärke zeigt die Kurse je Richtung und Stunde von 7 bis 19 Uhr, nachts von 1.00 bis 4.30 Uhr.
+Beides läuft im Workflow *Fahrplan-Links* mit.
+
 **Klick auf Linie oder Haltestelle:** `pipeline/fahrplan_links.py` (Workflow *Fahrplan-Links*, läuft nach
 jedem Rechenlauf) ordnet jeder Linie ihr Fahrplanfeld zu (Datensatz «Fahrplanfeldnummern» von atlas, Ergebnis
 `web/data/teile/fahrplanfelder.json`) und jeder Haltestelle den amtlichen Namen aus dem GTFS-Fahrplan

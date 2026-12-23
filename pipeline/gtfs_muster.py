@@ -1,0 +1,173 @@
+"""Fasst den Fahrplan (GTFS) zu Fahrtmustern zusammen: je Linie und Haltefolge die Anzahl Kurse je Tagesart und Saison.
+
+Aufruf: python pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz
+
+Tagesarten: Mo–Fr (Di–Do als Bezug), Sa, So jeweils Tag (Betriebstag bis 1 Uhr), dazu die Nächte Fr/Sa und Sa/So
+(1.00–4.30 Uhr nach der Fahrtmitte, alle Linien, die dann fahren – auch Taglinien). Saisons: Winter (Januar–März), Sommer (Ende August–September,
+nach den Schulferien, wenn die Bergbahnen noch fahren). Je Fall der Median aus drei Bezugstagen, damit einzelne
+Sonderfahrpläne nicht durchschlagen.
+
+Zahlen je Muster, je Saison: [Mo–Fr 7–19 Uhr, Mo–Fr ganzer Tag, Sa 7–19, Sa ganz, So 7–19, So ganz, Nacht Fr/Sa, Nacht Sa/So]
+"""
+import collections
+import csv
+import datetime as dt
+import gzip
+import io
+import json
+import sys
+import zipfile
+
+ART = [((0, 0), "tram"), ((900, 999), "tram"), ((1, 1), "metro"), ((400, 499), "metro"), ((2, 2), "train"), ((100, 199), "train"),
+       ((3, 3), "bus"), ((11, 11), "bus"), ((200, 299), "bus"), ((700, 799), "bus"), ((4, 4), "ferry"), ((1000, 1099), "ferry"), ((1200, 1200), "ferry"),
+       ((5, 5), "funi"), ((7, 7), "funi"), ((1400, 1499), "funi"), ((6, 6), "seil"), ((1300, 1399), "seil")]
+FAELLE = ("mf", "sa", "so", "nfr", "nsa")
+
+
+def art(rt):
+    return next((m for (a, b), m in ART if a <= int(rt) <= b), None)
+
+
+def bezugstage(von, bis):
+    """Je Saison drei Wochen: {saison: [(di, sa, so), …]} – aus dem Fahrplanjahr der Datei."""
+    j = bis.year
+    out = {}
+    for s, montage in (("w", [(j, 1, 18), (j, 1, 25), (j, 3, 1)]), ("s", [(j, 8, 23), (j, 8, 30), (j, 9, 6)])):
+        w = []
+        for m in montage:
+            mo = dt.date(*m)
+            mo -= dt.timedelta(days=mo.weekday())
+            if von <= mo and mo + dt.timedelta(days=7) <= bis:
+                w.append(mo)
+        out[s] = w
+    return out
+
+
+def main():
+    gtfs, ziel = sys.argv[1:3]
+    z = zipfile.ZipFile(gtfs)
+    rd = lambda n: csv.DictReader(io.TextIOWrapper(z.open(n), "utf-8-sig"))
+    d = lambda x: dt.date(int(x[:4]), int(x[4:6]), int(x[6:8]))
+    kal = list(rd("calendar.txt"))
+    von, bis = d(min(r["start_date"] for r in kal)), d(max(r["end_date"] for r in kal))
+    wochen = bezugstage(von, bis)
+    # (saison, fall, woche) -> Betriebstage, von denen Kurse zählen: Nacht = Vortag ab 25.00 und Folgetag bis 4.30 Uhr
+    tage = collections.defaultdict(list)      # datum -> [(index, art)]  art: tag | nacht_ab | nacht_frueh
+    faelle = []
+    for s, ws in wochen.items():
+        for k, mo in enumerate(ws):
+            for f, plus, wie in (("mf", 1 + k % 3, "tag"), ("sa", 5, "tag"), ("so", 6, "tag"), ("nfr", 4, "nacht"), ("nsa", 5, "nacht")):
+                i = len(faelle)
+                faelle.append((s, f, k))
+                t = mo + dt.timedelta(days=plus)
+                if wie == "tag":
+                    tage[t].append((i, "tag"))
+                else:
+                    tage[t].append((i, "ab"))
+                    tage[t + dt.timedelta(days=1)].append((i, "frueh"))
+    print("Bezugstage:", {s: [str(m) for m in ws] for s, ws in wochen.items()})
+    aktiv = collections.defaultdict(set)      # service_id -> {(fall, art)}
+    wt = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+    for r in kal:
+        a, b = d(r["start_date"]), d(r["end_date"])
+        for t, l in tage.items():
+            if a <= t <= b and r[wt[t.weekday()]] == "1":
+                aktiv[r["service_id"]].update((t, *x) for x in l)
+    if "calendar_dates.txt" in z.namelist():
+        for r in rd("calendar_dates.txt"):
+            t = d(r["date"])
+            if t in tage:
+                e = {(t, *x) for x in tage[t]}
+                if r["exception_type"] == "1":
+                    aktiv[r["service_id"]] |= e
+                else:
+                    aktiv[r["service_id"]] -= e
+    agen = {r["agency_id"]: r["agency_name"] for r in rd("agency.txt")}
+    linie = {}
+    for r in rd("routes.txt"):
+        a = art(r["route_type"])
+        if a:
+            linie[r["route_id"]] = (r["route_short_name"].strip(), a, agen.get(r["agency_id"], ""), r.get("route_desc", "").strip(), r.get("route_long_name", "").strip())
+    trips = {r["trip_id"]: (r["route_id"], r["service_id"]) for r in rd("trips.txt") if r["route_id"] in linie and aktiv.get(r["service_id"])}
+    print(len(linie), "Linien,", len(trips), "Kurse an den Bezugstagen")
+    halt, eltern = {}, {}
+    for r in rd("stops.txt"):
+        halt[r["stop_id"]] = (r["stop_name"], round(float(r["stop_lat"]), 5), round(float(r["stop_lon"]), 5))
+        if r.get("parent_station"):
+            eltern[r["stop_id"]] = r["parent_station"]
+    muster = collections.defaultdict(lambda: [[0, 0] for _ in faelle])
+
+    def fertig(trip, folge):
+        folge.sort()
+        rid, sid = trips[trip]
+        stops = tuple(x[1] for x in folge)
+        if len(stops) < 2:
+            return
+        h = (folge[0][2] + folge[-1][2]) / 2      # Mitte der Fahrt
+        m = muster[linie[rid], stops]
+        for _, i, wie in aktiv[sid]:
+            if wie == "tag" and 4.5 <= h < 25:
+                m[i][1] += 1
+                m[i][0] += 7 <= h < 19
+            elif wie == "ab" and 25 <= h < 28.5 or wie == "frueh" and 1 <= h < 4.5:
+                m[i][1] += 1
+
+    std = lambda t: int(t[:-6]) + int(t[-5:-3]) / 60
+    akt, folge = None, []
+    with z.open("stop_times.txt") as fh:
+        r = csv.reader(io.TextIOWrapper(fh, "utf-8-sig"))
+        k = {n: i for i, n in enumerate(next(r))}
+        it, ist, isq, idp, iar = k["trip_id"], k["stop_id"], k["stop_sequence"], k["departure_time"], k["arrival_time"]
+        offen = {}
+        for x in r:
+            t = x[it]
+            if t not in trips:
+                continue
+            if t != akt:
+                if akt is not None:
+                    offen.setdefault(akt, []).extend(folge)
+                akt, folge = t, []
+            folge.append((int(x[isq]), x[ist], std(x[idp] or x[iar])))
+        if akt is not None:
+            offen.setdefault(akt, []).extend(folge)
+    for t, f in offen.items():
+        fertig(t, f)
+    # Median über die Wochen, Muster mit gleichen Haltestellen-Namen zusammenfassen
+    hid, hl, out = {}, [], collections.defaultdict(lambda: [0] * 16)
+    med = lambda v: sorted(v)[len(v) // 2] if v else 0
+    summe = {}
+    for (l, stops), m in muster.items():
+        folge = []
+        for s in stops:
+            h = halt[s]
+            key = (h[0], round(h[1], 3), round(h[2], 3))
+            if key not in hid:
+                hid[key] = len(hl)
+                hl.append(h)
+            folge.append(hid[key])
+        key = (l, tuple(folge))
+        if key not in summe:
+            summe[key] = [[0, 0] for _ in faelle]
+        for i, (a, b) in enumerate(m):
+            summe[key][i][0] += a
+            summe[key][i][1] += b
+    for key, m in summe.items():
+        w = []
+        for s in ("w", "s"):
+            for f in FAELLE:
+                ix = [i for i, (a, b, _) in enumerate(faelle) if a == s and b == f]
+                if f in ("mf", "sa", "so"):
+                    w += [med([m[i][0] for i in ix]), med([m[i][1] for i in ix])]
+                else:
+                    w.append(med([m[i][1] for i in ix]))
+        if any(w):
+            out[key] = w
+    erg = {"wochen": {s: [str(m) for m in ws] for s, ws in wochen.items()}, "halte": hl,
+           "muster": [[*l, list(f), w] for (l, f), w in out.items()]}
+    with gzip.open(ziel, "wt", encoding="utf-8") as fh:
+        json.dump(erg, fh, ensure_ascii=False, separators=(",", ":"))
+    print(len(erg["muster"]), "Muster,", len(hl), "Halte;", dict(collections.Counter(x[1] for x in erg["muster"])))
+
+
+if __name__ == "__main__":
+    main()

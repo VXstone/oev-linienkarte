@@ -29,7 +29,8 @@ DIREKT = ("https://data.opentransportdata.swiss/dataset/15775155-6ccb-4dd6-9cc4-
           "1bd73a68-eb0e-4ef0-85b3-1d19e2accc7e/download/actual-date-timetable-field-number.csv")
 KOPIE = pathlib.Path("config/fahrplanfelder.csv")
 SPALTEN = ["number", "businessOrganisation", "meanOfTransport", "status", "descriptionOutwardLine1", "descriptionOutwardLine2", "descriptionOutwardLine3"]
-ART = {"BUS": "bus", "TRAM": "tram", "BOAT": "ferry", "TRAIN": "train", "RACK_RAILWAY": "train", "METRO": "metro"}
+ART = {"BUS": "bus", "TRAM": "tram", "BOAT": "ferry", "TRAIN": "train", "RACK_RAILWAY": "train", "METRO": "metro",
+       "CABLE_RAILWAY": "funi", "CABLE_CAR": "seil", "CHAIRLIFT": "seil", "ELEVATOR": "seil"}
 FUELL = {"bahnhof", "bhf", "bf", "gare", "stazione", "station", "dorf", "post", "linie", "ligne", "linea", "linien", "lignes", "nachtbus",
          "ortsbus", "stadtbus", "rundkurs", "via", "und", "der", "les", "des", "zug", "schulbus", "sbb", "cff", "ffs", "platz", "place",
          "village", "zentrum", "centre", "nord", "sud", "ost", "west", "kirche", "schulhaus", "spital", "hopital"}
@@ -179,6 +180,13 @@ def zuordnen(linien, felder):
         k.sort(key=lambda x: (-x[0], -x[1]))
         if k and (len(k) == 1 or k[0][:2] > k[1][:2]):
             erg[l["id"]] = [k[0][2]]
+    # Seilbahnen: Die Liniennummer im Fahrplan ist meist gleich die Nummer des Fahrplanfelds, sonst müssen alle Orte passen
+    for l in linien.values():
+        if l["art"] in ("funi", "seil"):
+            k = [f for f in felder if f["art"] in ("funi", "seil") and f["number"] == l["nr"]] or \
+                [f for f in felder if f["art"] in ("funi", "seil") and len(f["orte"]) >= 2 and treffer(l, f)[1] == 1]
+            if len(k) == 1:
+                erg[l["id"]] = k
     # Bahn und Schiff: alle Felder, von deren Orten mindestens zwei aufeinanderfolgende an der Linie liegen.
     # Nennt ein Feld andere S-Bahn-Nummern, gehört eine S-Bahn nicht hinein; reine S-Bahn-Felder (Zürich, 800.xx) auch kein IR/IC.
     for l in linien.values():

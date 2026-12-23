@@ -163,7 +163,7 @@ def teile_rechnen(a, out, work, binp, nur):
             if lid in bb:
                 suche.append({"id": lid, "t": t["id"], "l": L["label"], "b": L["betreiber"], "m": L["mode"], "c": L["color"],
                               "n": (L["namen"] or [""])[0], "bb": [round(v, 4) for v in bb[lid]]})
-    ids = [t["id"] for t in alle]
+    ids = [t["id"] for t in alle] + ["seil"]   # Seilbahnen: aus dem Fahrplan, siehe seilbahnen.py
     json.dump({"stand": dt.date.today().isoformat(), "kachel": KACHEL,
                "teile": [eintraege[i] for i in ids if i in eintraege]},
               open(base / "index.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

@@ -56,6 +56,8 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
 #handle{display:none}
 #mapwrap{position:relative;height:100%}
 #set>summary{cursor:pointer;font-size:13px;color:var(--mute);margin-top:8px}
+#ang{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px}#ang[hidden],#angrow[hidden]{display:none}
+#leg{flex-basis:100%;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:12px;color:var(--mute)}#leg span{display:inline-flex;gap:5px;align-items:center}
 #hits{padding:8px 16px;border-bottom:1px solid var(--line)}
 #hits:empty{display:none}
 #hits h2{font-size:13px;margin:0 0 4px}
@@ -101,6 +103,14 @@ footer{padding:12px 16px;font-size:12px;color:var(--mute)}
     <div class="row">
       <label class="opt"><input type="checkbox" id="inview" checked> nur Linien im Ausschnitt</label>
     </div>
+    <div class="row" id="angrow">
+      <label class="opt"><input type="checkbox" id="angon"> Angebot: Takt als Strichstärke</label>
+      <div id="ang" hidden>
+        <select id="angt" aria-label="Tagesart"><option value="mf">Mo–Fr</option><option value="sa">Samstag</option><option value="so">Sonntag</option><option value="nfr">Nacht Fr/Sa</option><option value="nsa">Nacht Sa/So</option></select>
+        <select id="angs" aria-label="Saison"><option value="w">Wintersaison</option><option value="s">Sommersaison</option></select>
+        <div id="leg"></div>
+      </div>
+    </div>
     <details id="set"><summary>Darstellung</summary>
       <div class="row">
         <label class="opt">Linienbreite <input type="range" id="w" min="2" max="8" step="0.5" value="4"></label>
@@ -138,7 +148,7 @@ if(typeof L==="undefined"){status.textContent="Leaflet konnte nicht geladen werd
 let REGIONS=[{id:"bern",name:"Bern",center:[46.948,7.44],zoom:14}];
 function fillRegions(){$("region").innerHTML=REGIONS.map(r=>`<option value="${esc(r.id)}">${esc(r.name)}${r.stand?" · Stand "+esc(r.stand):""}</option>`).join("")}
 
-const MODES=[{id:"train",name:"Zug / S-Bahn",w:1.15},{id:"metro",name:"U-Bahn / Stadtbahn",w:1.1},{id:"tram",name:"Tram",w:1},{id:"bus",name:"Bus (Tag)",w:.8},{id:"night",name:"Nachtlinien",w:.8},{id:"coach",name:"Fernbusse",w:.7},{id:"ferry",name:"Schiff / Fähre",w:.8}];
+const MODES=[{id:"train",name:"Zug / S-Bahn",w:1.15},{id:"metro",name:"U-Bahn / Stadtbahn",w:1.1},{id:"tram",name:"Tram",w:1},{id:"funi",name:"Standseilbahn",w:.95},{id:"seil",name:"Luftseilbahn / Gondel / Sessellift",w:.6},{id:"bus",name:"Bus (Tag)",w:.8},{id:"night",name:"Nachtlinien",w:.8},{id:"coach",name:"Fernbusse",w:.7},{id:"ferry",name:"Schiff / Fähre",w:.8}];
 const MW=Object.fromEntries(MODES.map(m=>[m.id,m.w]));
 
 const map=L.map("map",{zoomSnap:.5}).setView([46.948,7.44],13);
@@ -192,7 +202,7 @@ function merge(){
   for(const t of loaded.values()){for(const e of t.edges)edges.push(e);for(const [k,v] of t.nodes)nodes.set(k,v);Object.assign(lines,t.lines)}
   assignNets();
   for(const l of Object.values(lines))if(!had.has(l.id)&&!an.has(l.id)&&(noneMode.has(l.mode)||noneNet.has(l.mode+"|"+l.net)))off.add(l.id);
-  showMapping();buildStations();refresh(true);
+  zaehle();ladeTakt();showMapping();buildStations();refresh(true);
 }
 function reset(){gen++;loaded.clear();loading.clear();edges=[];nodes=new Map();lines={};off.clear();an.clear();modeOff.clear();netOff.clear();noneNet.clear();noneMode.clear();keepT=null;setHl(null)}
 function ingest(graph,meta){
@@ -232,7 +242,7 @@ function loadPart(id){
 function loadNeeded(){if(teile)for(const id of needed())loadPart(id).catch(()=>{})}
 // Linien mit einem Abschnitt im Ausschnitt
 const hits=(bb,b)=>bb[0]<=b.getNorth()&&bb[2]>=b.getSouth()&&bb[1]<=b.getEast()&&bb[3]>=b.getWest();
-const shown=l=>!teile||map.getZoom()>=ROADZ||l.mode==="train"||l.mode==="metro"||l.id===hl;
+const shown=l=>l.id===hl||((!teile||map.getZoom()>=ROADZ||l.mode==="train"||l.mode==="metro")&&(!ang||faehrt(l)));
 function inViewIds(){const b=map.getBounds(),o=new Set();for(const e of edges)if(hits(e.bb,b))for(const id of e.order)if(shown(lines[id]))o.add(id);return o}
 const visible=id=>{const l=lines[id];return l&&!modeOff.has(l.mode)&&!netOff.has(l.mode+"|"+l.net)&&!off.has(id)&&(matchF(l)||id===hl)&&shown(l)};
 // Nachtlinien: eigene Gruppe. Bus/Tram mit Nummer M… (Moonliner) oder N…, Nacht-S-Bahn SN…, sonst wenn alle
@@ -252,6 +262,60 @@ function showMapping(){
 }
 function assignNets(){for(const l of Object.values(lines))l.net=l.mode==="coach"?marke(l):l.betreiber}
 const matchF=l=>{if(!F)return true;const h=(l.label+" "+l.betreiber+" "+(l.namen||[]).join(" ")).toLowerCase();return F.split(/\s+/).every(t=>h.includes(t))};
+
+// ---------- Angebot (freiwillig einschaltbar): Kurse je Abschnitt, Tagesart und Saison ----------
+// data/teile/<id>/takt.json aus pipeline/takt.py: je Abschnitt und Linie ein Profil mit 16 Zahlen (Kurse je Richtung).
+let ang=null;   // {t: Tagesart, s: Saison}
+const TAGE={mf:[0,1],sa:[2,3],so:[4,5],nfr:[6,6],nsa:[7,7]},TNAME={mf:"Mo–Fr",sa:"Samstag",so:"Sonntag",nfr:"Nacht Fr/Sa",nsa:"Nacht Sa/So"},SNAME={w:"Winter",s:"Sommer"};
+// Klasse: 5 dicht … 1 einzelne Kurse, 0 ohne Fahrplandaten, -1 fährt nicht
+const KWT=[.3,.4,.7,1,1.45,2],KWN=[.3,.65,1,1.35,1.7,2.1],KT=["ohne Fahrplandaten","einzelne Kurse","etwa stündlich","etwa halbstündlich","etwa alle 10–15 Min.","alle 8 Min. oder dichter"];
+const nacht=()=>!!ang&&ang.t[0]==="n",kw=k=>(nacht()?KWN:KWT)[k],   // nachts sind schon stündliche Kurse viel
+  kabel=l=>l.mode==="funi"||l.mode==="seil";
+function klasse(e,i,l){
+  if(!ang||!e.tk)return 3;                        // aus oder noch nicht geladen: normale Breite
+  const p=e.tk[i]<0?null:e.tp[e.tk[i]];
+  if(!p||p.leer)return nacht()?-1:0;               // in der Nachtansicht nur, was im Fahrplan steht
+  const o=ang.s==="s"?8:0,[a,b]=TAGE[ang.t],n=p[o+a],g=p[o+b];
+  if(!g)return-1;
+  if(kabel(l)&&g<6)return 3;                       // Bahnen, die laufend fahren, stehen mit einem einzigen Kurs im Fahrplan
+  const h=n/(nacht()?3.5:12);
+  return h>=7?5:h>=3.3?4:h>=1.6?3:h>=.7?2:1;
+}
+const fahrten=new Map();   // Linie -> fährt sie in der gewählten Tagesart irgendwo? (fehlt: Daten noch nicht geladen)
+const faehrt=l=>fahrten.get(l.id)!==false;
+function zaehle(){
+  fahrten.clear();if(!ang)return;
+  for(const e of edges)if(e.tk)e.order.forEach((id,i)=>{if(fahrten.get(id)!==true)fahrten.set(id,klasse(e,i,lines[id])>=0)});
+}
+function ladeTakt(){
+  if(!ang||!teile)return;
+  for(const [k,t] of loaded)if(!t.takt){
+    t.takt=true;
+    einmal(`data/teile/${k}/takt.json`).then(d=>{
+      if(!d.kanten||d.n!==t.edges.length)return;   // passt nicht zum Stand des Liniengraphen
+      for(const p of d.profile)p.leer=!p.some(x=>x>0);
+      t.edges.forEach((e,i)=>{if(d.kanten[i].length===e.order.length){e.tk=d.kanten[i];e.tp=d.profile}});
+      if(ang&&loaded.get(k)===t){zaehle();refresh(true)}
+    });
+  }
+}
+// übliche Kurszahl einer Linie: Median über ihre Abschnitte, nach Länge gewichtet
+function kurse(id){
+  const v=[];for(const e of edges){const i=e.tk?e.order.indexOf(id):-1;if(i>=0&&e.tk[i]>=0&&!e.tp[e.tk[i]].leer)v.push([e.tp[e.tk[i]],(e.bb[2]-e.bb[0])*1.45+e.bb[3]-e.bb[1]])}
+  if(!v.length)return null;
+  const o=ang.s==="s"?8:0,ges=v.reduce((a,x)=>a+x[1],0);
+  return Object.keys(TAGE).map(t=>{const j=o+TAGE[t][1];v.sort((a,b)=>a[0][j]-b[0][j]);let a=0;for(const x of v){a+=x[1];if(a>=ges/2)return x[0][j]}return v[v.length-1][0][j]});
+}
+function angZeigen(){
+  $("angon").checked=!!ang;$("ang").hidden=!ang;if(ang){$("angt").value=ang.t;$("angs").value=ang.s}
+  $("leg").innerHTML=ang?[5,4,3,2,1,...(nacht()?[]:[0])].map(k=>`<span><svg width="26" height="10" aria-hidden="true"><line x1="0" x2="26" y1="5" y2="5" stroke="#1d1d1b" stroke-width="${4*kw(k)}" ${k===1?'stroke-dasharray="6 4"':""} opacity="${k?1:.4}"/></svg>${KT[k]}</span>`).join(""):"";
+}
+function angSetzen(){
+  const m=new Date().getMonth();
+  ang=$("angon").checked?{t:$("angt").value,s:$("ang").hidden?(m>3&&m<10?"s":"w"):$("angs").value}:null;
+  angZeigen();zaehle();ladeTakt();refresh(true);merke();
+}
+["angon","angt","angs"].forEach(k=>$(k).addEventListener("change",angSetzen));
 
 // ---------- Zeichnen ----------
 // Reihenfolge nach LOOM (transitmap SvgRenderer): Position 0 liegt in Richtung from->to ganz rechts.
@@ -295,15 +359,18 @@ function draw(){
   const z=map.getZoom(),area=map.getBounds().pad(.5);drawnB=area;drawnZ=z;
   const s=Math.min(1.2,Math.max(.28,Math.pow(2,(z-15)*.75)));     // Massstab der Linienbreite
   const W=+$("w").value*s,G=+$("gap").value*s;
-  const parts=new Map();   // Linie -> [[latlng...],...]
+  const parts=new Map();   // Linie -> Klasse des Takts (ohne Angebot immer 3) -> [[latlng...],...]
   const ends=new Map();    // Knoten -> Linie -> [{p, t}]  (t: Richtung vom Abschnitt in den Knoten hinein)
-  const push=(id,pts)=>{if(!parts.has(id))parts.set(id,[]);parts.get(id).push(pts.map(q=>map.layerPointToLatLng(L.point(q.x,q.y))))};
+  const breite=(id,k)=>Math.max(k<2?.6:.8,W*(MW[lines[id].mode]||1)*kw(k));
+  const push=(id,k,pts)=>{if(!parts.has(id))parts.set(id,new Map());const m=parts.get(id);if(!m.has(k))m.set(k,[]);m.get(k).push(pts.map(q=>map.layerPointToLatLng(L.point(q.x,q.y))))};
   for(const e of edges){
     if(!hits(e.bb,area))continue;
-    const vis=e.order.filter(visible);if(!vis.length)continue;
+    const vis=[],kl=[];
+    e.order.forEach((id,i)=>{if(!visible(id))return;let k=klasse(e,i,lines[id]);if(k<0){if(id!==hl)return;k=0}vis.push(id);kl.push(k)});
+    if(!vis.length)continue;
     let pts=L.LineUtil.simplify(e.ll.map(p=>map.latLngToLayerPoint(p)),1.2).map(q=>P(q.x,q.y));
     if(pts.length<2)continue;
-    const ws=vis.map(id=>Math.max(.8,W*(MW[lines[id].mode]||1)));
+    const ws=vis.map((id,i)=>breite(id,kl[i]));
     const total=ws.reduce((a,w)=>a+w,0)+G*(vis.length-1);
     // vor dem Knoten Platz für den Bogen lassen (höchstens ein Drittel des Abschnitts)
     let tl=0;for(let i=0;i<pts.length-1;i++)tl+=len(sub(pts[i+1],pts[i]));
@@ -314,10 +381,10 @@ function draw(){
     let acc=0;
     vis.forEach((id,i)=>{
       const w=ws[i],d=total/2-acc-w/2;acc+=w+G;
-      const op=offsetLine(tp,d);push(id,op);
+      const op=offsetLine(tp,d);push(id,kl[i],op);
       for(const [nid,p,t] of [[e.from,op[0],tStart],[e.to,op[op.length-1],tEnd]]){
         if(!ends.has(nid))ends.set(nid,new Map());const m=ends.get(nid);
-        if(!m.has(id))m.set(id,[]);m.get(id).push({p,t});
+        if(!m.has(id))m.set(id,[]);m.get(id).push({p,t,k:kl[i]});
       }
     });
   }
@@ -327,29 +394,33 @@ function draw(){
     const used=new Set(),pairs=[];
     for(let i=0;i<arr.length;i++)for(let j=i+1;j<arr.length;j++)pairs.push([arr[i].t.x*arr[j].t.x+arr[i].t.y*arr[j].t.y,i,j]);
     pairs.sort((a,b)=>a[0]-b[0]);
-    for(const [dot,i,j] of pairs){if(used.has(i)||used.has(j)||dot>0.5)continue;used.add(i);used.add(j);push(id,bezier(arr[i].p,arr[i].t,arr[j].p,arr[j].t))}
+    for(const [dot,i,j] of pairs){if(used.has(i)||used.has(j)||dot>0.5)continue;used.add(i);used.add(j);push(id,Math.min(arr[i].k,arr[j].k),bezier(arr[i].p,arr[i].t,arr[j].p,arr[j].t))}
     // Verzweigung derselben Linie (drittes Ende) oder enge Kehre: übrige Enden mit dem passendsten anderen verbinden
     for(let i=0;i<arr.length;i++){
       if(used.has(i))continue;used.add(i);
       const best=pairs.find(q=>q[1]===i||q[2]===i),j=best[1]===i?best[2]:best[1];
-      if(best[0]>0.5)push(id,[arr[i].p,arr[j].p]);else push(id,bezier(arr[i].p,arr[i].t,arr[j].p,arr[j].t));
+      const k=Math.min(arr[i].k,arr[j].k);
+      if(best[0]>0.5)push(id,k,[arr[i].p,arr[j].p]);else push(id,k,bezier(arr[i].p,arr[i].t,arr[j].p,arr[j].t));
     }
   }
   // eine Leaflet-Linie je ÖV-Linie, Reihenfolge der Verkehrsmittel: Bahn obenauf
-  const rank={ferry:0,coach:.5,night:.8,bus:1,tram:2,metro:3,train:4};
+  const rank={ferry:0,seil:.3,coach:.5,night:.8,bus:1,tram:2,funi:2.5,metro:3,train:4};
   const ids=[...parts.keys()].sort((a,b)=>(rank[lines[a].mode]??1)-(rank[lines[b].mode]??1));
   if(hl&&parts.has(hl)){   // hervorgehobene Linie zuoberst, mit hellem Rand
     ids.splice(ids.indexOf(hl),1);ids.push(hl);
   }
   for(const id of ids){
-    const l=lines[id];
-    if(id===hl){const h=L.polyline(parts.get(id),{renderer:R,interactive:false,color:"#1d1d1b",weight:Math.max(.8,W*(MW[l.mode]||1))+7,opacity:.85,lineCap:"round",lineJoin:"round"});h.addTo(map);drawn.push(h)}
-    const pl=L.polyline(parts.get(id),{renderer:R,color:l.css,weight:Math.max(id===hl?3:.8,W*(MW[l.mode]||1)),opacity:hl&&id!==hl?.3:.95,lineCap:"round",lineJoin:"round"});
-    pl.bindTooltip(()=>`<b>${esc(l.label)}</b> · ${esc(l.betreiber)}<br>${(l.namen||[]).slice(0,2).map(esc).join("<br>")}`,{sticky:true});
-    pl.on("click",e=>{L.DomEvent.stopPropagation(e);pl.closeTooltip();lineInfo(id,e.latlng)});
-    pl.on("mouseover",()=>pl.setStyle({weight:Math.max(.8,W*(MW[l.mode]||1))+2}));
-    pl.on("mouseout",()=>pl.setStyle({weight:Math.max(.8,W*(MW[l.mode]||1))}));
-    pl.addTo(map);drawn.push(pl);
+    const l=lines[id],kl=[...parts.get(id)].sort((a,b)=>a[0]-b[0]);
+    if(id===hl)for(const [k,g] of kl){const h=L.polyline(g,{renderer:R,interactive:false,color:"#1d1d1b",weight:breite(id,k)+7,opacity:.85,lineCap:"round",lineJoin:"round"});h.addTo(map);drawn.push(h)}
+    for(const [k,g] of kl){
+      const w=breite(id,k),dash=k===1?"7 5":l.mode==="seil"?"9 4":null;
+      const pl=L.polyline(g,{renderer:R,color:l.css,weight:Math.max(id===hl?3:0,w),opacity:hl&&id!==hl?.3:k?.95:.4,lineCap:dash?"butt":"round",lineJoin:"round",dashArray:dash});
+      pl.bindTooltip(()=>`<b>${esc(l.label)}</b> · ${esc(l.betreiber)}<br>${(l.namen||[]).slice(0,2).map(esc).join("<br>")}${ang?`<br>${TNAME[ang.t]}, ${SNAME[ang.s]}: ${kabel(l)&&k===3?"in Betrieb":KT[k]}`:""}`,{sticky:true});
+      pl.on("click",e=>{L.DomEvent.stopPropagation(e);pl.closeTooltip();lineInfo(id,e.latlng)});
+      pl.on("mouseover",()=>pl.setStyle({weight:w+2}));
+      pl.on("mouseout",()=>pl.setStyle({weight:Math.max(id===hl?3:0,w)}));
+      pl.addTo(map);drawn.push(pl);
+    }
   }
   drawStations();
 }
@@ -371,24 +442,24 @@ $("inview").addEventListener("change",()=>render());
 let stations=[];
 const SR=R;   // gleiche Zeichenfläche wie die Linien: eine zweite darüber würde deren Mouseover abfangen
 function buildStations(){
-  const serve=new Map();  // Knoten -> Linien, die dort halten
-  for(const e of edges)for(const nid of [e.from,e.to]){const n=nodes.get(nid);if(!n||!n.name)continue;if(!serve.has(nid))serve.set(nid,new Set());for(const id of e.order)if(!n.ns.has(id))serve.get(nid).add(id)}
+  const serve=new Map(),anl=new Map();  // Knoten -> Linien, die dort halten; Knoten -> [Abschnitt, Platz der Linie]
+  for(const e of edges)for(const nid of [e.from,e.to]){const n=nodes.get(nid);if(!n||!n.name)continue;if(!serve.has(nid))serve.set(nid,new Set());e.order.forEach((id,i)=>{if(n.ns.has(id))return;serve.get(nid).add(id);if(!anl.has(nid))anl.set(nid,[]);anl.get(nid).push([e,i])})}
   // Endstationen: Knoten, an dem genau ein Abschnitt einer Linie hängt
   const deg=new Map();
   for(const e of edges)for(const nid of [e.from,e.to])for(const id of e.order){const k=nid+"\n"+id;deg.set(k,(deg.get(k)||0)+1)}
   const byName=new Map();
-  for(const [nid,set] of serve){const n=nodes.get(nid);if(!byName.has(n.name))byName.set(n.name,[]);byName.get(n.name).push({ll:n.ll,lines:set,end:[...set].filter(id=>deg.get(nid+"\n"+id)===1)})}
+  for(const [nid,set] of serve){const n=nodes.get(nid);if(!byName.has(n.name))byName.set(n.name,[]);byName.get(n.name).push({ll:n.ll,lines:set,anl:anl.get(nid)||[],end:[...set].filter(id=>deg.get(nid+"\n"+id)===1)})}
   stations=[];
   for(const [name,arr] of byName){
     const cl=[];
     for(const a of arr){let c=cl.find(c=>Math.abs(c.lat-a.ll[0])<.00045&&Math.abs(c.lon-a.ll[1])<.00065);   // ca. 50 m
-      if(!c){c={name,lat:0,lon:0,n:0,lines:new Set(),ends:new Set()};cl.push(c)}
-      c.lat=(c.lat*c.n+a.ll[0])/(c.n+1);c.lon=(c.lon*c.n+a.ll[1])/(c.n+1);c.n++;a.lines.forEach(x=>c.lines.add(x));a.end.forEach(x=>c.ends.add(x))}
+      if(!c){c={name,lat:0,lon:0,n:0,lines:new Set(),ends:new Set(),anl:[]};cl.push(c)}
+      c.lat=(c.lat*c.n+a.ll[0])/(c.n+1);c.lon=(c.lon*c.n+a.ll[1])/(c.n+1);c.n++;c.anl.push(...a.anl);a.lines.forEach(x=>c.lines.add(x));a.end.forEach(x=>c.ends.add(x))}
     stations.push(...cl);
   }
   // Bedeutung einer Haltestelle: Bahnhof, Endstationen, Anzahl Linien und ob sie im Umkreis von rund 700 m die
   // wichtigste ist (Umsteigehaltestelle im Dorf). Nacht- und Fernbusse zählen nicht mit.
-  const tag=id=>{const m=lines[id].mode;return m!=="night"&&m!=="coach"},GR=.0065,grid=new Map(),key=(a,b)=>a+"_"+b;
+  const tag=id=>{const m=lines[id].mode;return m!=="night"&&m!=="coach"&&m!=="seil"},GR=.0065,grid=new Map(),key=(a,b)=>a+"_"+b;
   const ende=new Map();   // Name -> [lat, lon, Linie]: erster und letzter Halt laut Relation (auch bei Wendeschlaufen)
   for(const l of Object.values(lines))for(const [la,lo,n] of l.enden||[]){if(!ende.has(n))ende.set(n,[]);ende.get(n).push([la,lo,l.id])}
   for(const st of stations){
@@ -416,6 +487,8 @@ function buildStations(){
     for(let i=-1;i<2&&frei;i++)for(let j=-1;j<2&&frei;j++)for(const o of dg.get(key(a+i,b+j))||[])if(Math.hypot((o.lat-st.lat)*111,(o.lon-st.lon)*76)<1.5){frei=false;break}
     if(frei){st.hub=true;st.score=5+st.nl*.5;rein(st)}
   }
+  // Stationen der Luftseilbahnen: beschriftet, wo Platz bleibt
+  for(const st of stations)if(!st.hub&&[...st.lines].some(id=>lines[id].mode==="seil")){st.hub=true;st.score=3}
   stations.sort((a,b)=>b.score-a.score);
   amtlich();
   drawStations();
@@ -438,7 +511,7 @@ function drawStations(){
   for(const st of stations){
     if(!alle&&(!st.hub||st.score<mind))continue;
     if(!view.contains([st.lat,st.lon]))continue;
-    let any=false;for(const id of st.lines)if(visible(id)){any=true;break}
+    const any=ang?st.anl.some(([e,i])=>{const id=e.order[i];return visible(id)&&(id===hl||klasse(e,i,lines[id])>=0)}):[...st.lines].some(visible);
     if(!any)continue;
     const big=st.lines.size>=6||(z<15&&st.hub);
     let label=null;
@@ -509,8 +582,10 @@ let pop=null;
 function popup(ll,html){pop=L.popup({maxWidth:300,autoPanPadding:[12,60]}).setLatLng(ll).setContent(html).openOn(map);return pop}
 async function lineInfo(id,ll){
   const l=lines[id];if(!l)return;
-  const kopf=`<div class="pk">${chip(l)}<b>${esc(l.betreiber)}</b></div>${(l.namen||[]).slice(0,2).map(n=>`<div>${esc(n.replace(/^[^:]{1,20}:\s*/,""))}</div>`).join("")}`,
-    fuss=`<button class="zeig" data-jump="${esc(id)}">Ganze Linie zeigen</button> <button class="zeig" data-weg="${esc(id)}">Ausblenden</button>`;
+  let kopf=`<div class="pk">${chip(l)}<b>${esc(l.betreiber)}</b></div>${(l.namen||[]).slice(0,2).map(n=>`<div>${esc(n.replace(/^[^:]{1,20}:\s*/,""))}</div>`).join("")}`;
+  const fuss=`<button class="zeig" data-jump="${esc(id)}">Ganze Linie zeigen</button> <button class="zeig" data-weg="${esc(id)}">Ausblenden</button>`;
+  const ku=ang&&kurse(id);
+  if(ku)kopf+=`<h3>Kurse je Richtung, ${SNAME[ang.s]}</h3><small>${kabel(l)&&Math.max(...ku)<6?"Fährt laufend, ohne feste Zeiten im Fahrplan":Object.keys(TAGE).map((t,i)=>`${TNAME[t]} <b>${ku[i]}</b>`).join(" · ")}</small>`;
   const p=popup(ll,kopf+"<h3>Fahrplanfeld</h3><small>lädt …</small>"+fuss);
   const f=(await einmal("data/teile/fahrplanfelder.json"))[id]||[];
   if(pop!==p)return;
@@ -574,6 +649,7 @@ function adresse(){
   li("ohne",modeOff);li("ohnenetz",netOff);li("keine",noneMode);li("keinnetz",noneNet);
   if(noneMode.size||noneNet.size)li("nur",[...an].filter(id=>!lines[id]||unter(id)));
   li("aus",[...off].filter(id=>!unter(id)));
+  if(ang)q.push("angebot="+ang.t+","+ang.s);
   if(hl)q.push("linie="+encodeURIComponent(hl)+"@"+(partOf(hl)||""));
   return "#"+q.join("&");
 }
@@ -583,9 +659,11 @@ function lies(){
   const li=k=>(o[k]||"").split(",").filter(Boolean).map(x=>{try{return decodeURIComponent(x)}catch(e){return x}});
   const k=(o.k||"").split("/").map(Number);
   let linie=null;if(o.linie){const [id,t]=o.linie.split("@");try{linie=[decodeURIComponent(id),t]}catch(e){}}
-  return {region:o.region,k:k.length===3&&k.every(Number.isFinite)?k:null,li,linie};
+  const [at,as]=(o.angebot||"").split(",");
+  return {ang:TAGE[at]?{t:at,s:as==="s"?"s":"w"}:null,region:o.region,k:k.length===3&&k.every(Number.isFinite)?k:null,li,linie};
 }
 async function anwenden(z){
+  ang=teile?z.ang:null;$("angrow").hidden=!teile;angZeigen();zaehle();ladeTakt();
   for(const [n,s] of [["ohne",modeOff],["ohnenetz",netOff],["keine",noneMode],["keinnetz",noneNet],["nur",an],["aus",off]])for(const x of z.li(n))s.add(x);
   for(const l of Object.values(lines))if(!an.has(l.id)&&(noneMode.has(l.mode)||noneNet.has(l.mode+"|"+l.net)))off.add(l.id);
   if(z.k)map.setView([z.k[1],z.k[2]],z.k[0],{animate:false});
@@ -625,7 +703,7 @@ async function loadRegion(id){
     ingest(g,m);
   }catch(err){say("Region nicht geladen ("+err.message+"). Lokal geöffnet? Dann loom.json und lines.json über «Datei» wählen.",true)}
 }
-$("region").onchange=async e=>{await loadRegion(e.target.value);merke()};
+$("region").onchange=async e=>{await loadRegion(e.target.value);$("angrow").hidden=!teile;if(!teile){ang=null;angZeigen()}zaehle();refresh(true);merke()};
 $("file").addEventListener("change",async e=>{
   let g=null,m={};
   for(const f of e.target.files){const d=JSON.parse(await f.text());if(d.type==="FeatureCollection")g=d;else m=d}
