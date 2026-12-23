@@ -22,6 +22,23 @@
   "relationen": [
    549060,
    20823805
+  ],
+  "enden": [
+   [
+    46.0151,
+    7.7416,
+    "Matterhorn Glacier Paradise"
+   ],
+   [
+    46.0272,
+    7.7528,
+    "Spiss"
+   ],
+   [
+    46.0152,
+    7.7415,
+    "Matterhorn Glacier Paradise"
+   ]
   ]
  },
  "bus_PostAuto_AG_633~46.18_8.13": {
@@ -48,6 +65,23 @@
   "relationen": [
    1066779,
    11547604
+  ],
+  "enden": [
+   [
+    46.1959,
+    8.1407,
+    "Gondo, Kirche"
+   ],
+   [
+    46.1626,
+    8.1145,
+    "Zwischbergen, Bord"
+   ],
+   [
+    46.1958,
+    8.1408,
+    "Gondo, Kirche"
+   ]
   ]
  },
  "bus_PostAuto_AG_551~46.19_7.82": {
@@ -74,6 +108,18 @@
   "relationen": [
    1149525,
    1149590
+  ],
+  "enden": [
+   [
+    46.1779,
+    7.8029,
+    "St. Niklaus VS, Bahnhof"
+   ],
+   [
+    46.1964,
+    7.8399,
+    "Grächen, Zentrum"
+   ]
   ]
  },
  "bus_TMR_252": {
@@ -100,6 +146,23 @@
   "relationen": [
    1325788,
    14639830
+  ],
+  "enden": [
+   [
+    46.0791,
+    7.2147,
+    "Le Châble"
+   ],
+   [
+    46.0633,
+    7.2155,
+    "Bruson, Valbord"
+   ],
+   [
+    46.0791,
+    7.2147,
+    "Le Châble VS, gare"
+   ]
   ]
  },
  "bus_TMR_251": {
@@ -126,6 +189,23 @@
   "relationen": [
    1325789,
    14639827
+  ],
+  "enden": [
+   [
+    46.0791,
+    7.2147,
+    "Le Châble"
+   ],
+   [
+    46.0965,
+    7.2285,
+    "Verbier, station poste"
+   ],
+   [
+    46.0791,
+    7.2147,
+    "Le Châble VS, gare"
+   ]
   ]
  },
  "bus_TMR_242": {
@@ -152,6 +232,18 @@
   "relationen": [
    1525744,
    14639826
+  ],
+  "enden": [
+   [
+    46.0773,
+    7.146,
+    "Sembrancher, gare"
+   ],
+   [
+    46.0973,
+    7.1629,
+    "Levron"
+   ]
   ]
  },
  "bus_TMR_272": {
@@ -178,6 +270,13 @@
   "relationen": [
    1528749,
    14646151
+  ],
+  "enden": [
+   [
+    45.9152,
+    7.1051,
+    "Ferret"
+   ]
   ]
  },
  "bus_TMR_253": {
@@ -204,6 +303,23 @@
   "relationen": [
    1555815,
    14639831
+  ],
+  "enden": [
+   [
+    46.0791,
+    7.2147,
+    "Le Châble"
+   ],
+   [
+    46.003,
+    7.3425,
+    "Mauvoisin"
+   ],
+   [
+    46.0791,
+    7.2147,
+    "Le Châble VS, gare"
+   ]
   ]
  },
  "bus_TMR_241": {
@@ -230,6 +346,18 @@
   "relationen": [
    1561341,
    14639824
+  ],
+  "enden": [
+   [
+    46.0773,
+    7.146,
+    "Sembrancher, gare"
+   ],
+   [
+    46.0882,
+    7.1273,
+    "Vens, Centre"
+   ]
   ]
  },
  "bus_PostAuto_AG_215": {
@@ -260,6 +388,28 @@
    14646153,
    14646154,
    14646155
+  ],
+  "enden": [
+   [
+    46.1053,
+    7.08,
+    "Martigny Gare"
+   ],
+   [
+    46.0966,
+    7.1242,
+    "Col-des-Planches"
+   ],
+   [
+    46.0917,
+    7.0996,
+    "Chemin, sommet village"
+   ],
+   [
+    46.1055,
+    7.0799,
+    "Martigny Gare"
+   ]
   ]
  },
  "bus_PostAuto_AG_651": {
@@ -286,6 +436,18 @@
   "relationen": [
    1585988,
    11623351
+  ],
+  "enden": [
+   [
+    46.406,
+    8.1345,
+    "Fiesch Bahnhof (Bus)"
+   ],
+   [
+    46.4062,
+    8.1344,
+    "Fiesch Bahnhof (Bus)"
+   ]
   ]
  },
  "bus_PostAuto_AG_451~46.27_7.56": {
@@ -312,6 +474,18 @@
   "relationen": [
    1996317,
    18975931
+  ],
+  "enden": [
+   [
+    46.2915,
+    7.5326,
+    "Sierre/Siders, Gare Routière F"
+   ],
+   [
+    46.2154,
+    7.5854,
+    "Vissoie, poste"
+   ]
   ]
  },
  "bus_PostAuto_AG_453~46.17_7.61": {
@@ -338,6 +512,18 @@
   "relationen": [
    1996467,
    18975448
+  ],
+  "enden": [
+   [
+    46.2154,
+    7.5854,
+    "Vissoie, poste"
+   ],
+   [
+    46.1308,
+    7.6291,
+    "Zinal, village de vacances"
+   ]
   ]
  },
  "bus_TMR_1": {
@@ -362,6 +548,13 @@
   ],
   "relationen": [
    2165537
+  ],
+  "enden": [
+   [
+    46.1009,
+    7.2293,
+    "Brunet"
+   ]
   ]
  },
  "bus_PostAuto_AG_624": {
@@ -388,6 +581,23 @@
   "relationen": [
    2361546,
    2361610
+  ],
+  "enden": [
+   [
+    46.3191,
+    7.9876,
+    "Brig Bahnhof"
+   ],
+   [
+    46.3592,
+    7.9839,
+    "Blatten Luftseilbahn"
+   ],
+   [
+    46.3591,
+    7.9839,
+    "Blatten Luftseilbahn"
+   ]
   ]
  },
  "bus_PostAuto_AG_623": {
@@ -414,6 +624,18 @@
   "relationen": [
    2379898,
    2379942
+  ],
+  "enden": [
+   [
+    46.3193,
+    7.9869,
+    "Brig Bahnhof"
+   ],
+   [
+    46.3148,
+    7.9415,
+    "Mund, Dorf"
+   ]
   ]
  },
  "bus_SMC_431": {
@@ -440,6 +662,13 @@
   "relationen": [
    2652909,
    20784967
+  ],
+  "enden": [
+   [
+    46.3323,
+    7.5253,
+    "Aminona"
+   ]
   ]
  },
  "bus_SMC_432": {
@@ -466,6 +695,18 @@
   "relationen": [
    2669588,
    20736351
+  ],
+  "enden": [
+   [
+    46.2979,
+    7.4511,
+    "Crans-Montana, Les Ehripis"
+   ],
+   [
+    46.3205,
+    7.493,
+    "Crans-Montana, Vermala Cervin"
+   ]
   ]
  },
  "bus_SMC_434": {
@@ -492,6 +733,18 @@
   "relationen": [
    2681625,
    20736458
+  ],
+  "enden": [
+   [
+    46.3125,
+    7.4806,
+    "Crans-Montana, Ycoor"
+   ],
+   [
+    46.3147,
+    7.4611,
+    "Crans-Montana, Plans Mayens"
+   ]
   ]
  },
  "bus_SMC_421": {
@@ -518,6 +771,18 @@
   "relationen": [
    2696214,
    20796553
+  ],
+  "enden": [
+   [
+    46.2918,
+    7.5316,
+    "Sierre/Siders,Place de la gare"
+   ],
+   [
+    46.3323,
+    7.5253,
+    "Aminona"
+   ]
   ]
  },
  "bus_E_Bus_Zermatt_572": {
@@ -543,6 +808,18 @@
   "relationen": [
    2703237,
    20823807
+  ],
+  "enden": [
+   [
+    46.0242,
+    7.7485,
+    "Bahnhof"
+   ],
+   [
+    46.0131,
+    7.7451,
+    "Kapelle Winkelmatten"
+   ]
   ]
  },
  "bus_LLB_471": {
@@ -570,6 +847,18 @@
   "relationen": [
    2790089,
    18869720
+  ],
+  "enden": [
+   [
+    46.3118,
+    7.644,
+    "Leuk, Bahnhof"
+   ],
+   [
+    46.3797,
+    7.6263,
+    "Leukerbad, Busterminal"
+   ]
   ]
  },
  "bus_Office_du_Tourisme_de_Chandolin_NAV": {
@@ -594,6 +883,18 @@
   ],
   "relationen": [
    3106762
+  ],
+  "enden": [
+   [
+    46.2485,
+    7.6039,
+    "Télésiège"
+   ],
+   [
+    46.252,
+    7.5977,
+    "Office de Tourisme"
+   ]
   ]
  },
  "bus_PostAuto_AG_383~46.08_7.52": {
@@ -620,6 +921,18 @@
   "relationen": [
    3288039,
    20730574
+  ],
+  "enden": [
+   [
+    46.0816,
+    7.509,
+    "Les Haudères, centre"
+   ],
+   [
+    46.0816,
+    7.5091,
+    "Les Haudères, centre"
+   ]
   ]
  },
  "bus_PostAuto_AG_452~46.18_7.58": {
@@ -646,6 +959,18 @@
   "relationen": [
    3293113,
    18975349
+  ],
+  "enden": [
+   [
+    46.2154,
+    7.5854,
+    "Vissoie, poste"
+   ],
+   [
+    46.1385,
+    7.5737,
+    "Moiry VS, barrage"
+   ]
   ]
  },
  "bus_TMR_211": {
@@ -672,6 +997,18 @@
   "relationen": [
    3361513,
    14639820
+  ],
+  "enden": [
+   [
+    46.1055,
+    7.0799,
+    "Martigny Gare"
+   ],
+   [
+    45.8689,
+    7.1708,
+    "Le Grand-St-Bernard, Hospice"
+   ]
   ]
  },
  "bus_Bus_navettes_1": {
@@ -698,6 +1035,18 @@
   "relationen": [
    3609683,
    18901000
+  ],
+  "enden": [
+   [
+    46.1808,
+    7.2856,
+    "Le Chaédo"
+   ],
+   [
+    46.1804,
+    7.2917,
+    "Télécabine Stop 1"
+   ]
   ]
  },
  "bus_Bus_navettes_6": {
@@ -724,6 +1073,18 @@
   "relationen": [
    3613237,
    18899249
+  ],
+  "enden": [
+   [
+    46.1804,
+    7.2917,
+    "Télécabine Stop 1"
+   ],
+   [
+    46.1361,
+    7.316,
+    "Siviez (Super-Nendaz)"
+   ]
   ]
  },
  "bus_Bus_navettes_2": {
@@ -748,6 +1109,18 @@
   ],
   "relationen": [
    3613275
+  ],
+  "enden": [
+   [
+    46.1756,
+    7.2738,
+    "Haute-Nendaz, La Péroua"
+   ],
+   [
+    46.1772,
+    7.2788,
+    "Les Veillaz"
+   ]
   ]
  },
  "bus_Bus_navettes_5": {
@@ -774,6 +1147,18 @@
   "relationen": [
    3613277,
    18900999
+  ],
+  "enden": [
+   [
+    46.1835,
+    7.2946,
+    "Haute-Nendaz, Tourism"
+   ],
+   [
+    46.1723,
+    7.2822,
+    "Pracondu"
+   ]
   ]
  },
  "bus_Bus_navettes_3": {
@@ -798,6 +1183,18 @@
   ],
   "relationen": [
    3613309
+  ],
+  "enden": [
+   [
+    46.1804,
+    7.2917,
+    "Télécabine Stop 1"
+   ],
+   [
+    46.18,
+    7.2974,
+    "Bernoud"
+   ]
   ]
  },
  "bus_PostAuto_AG_362": {
@@ -824,6 +1221,23 @@
   "relationen": [
    3615263,
    20733578
+  ],
+  "enden": [
+   [
+    46.2278,
+    7.3584,
+    "Sion Poste Gare"
+   ],
+   [
+    46.1361,
+    7.316,
+    "Siviez (Super-Nendaz)"
+   ],
+   [
+    46.2278,
+    7.3584,
+    "Sion Poste Gare (362,363)"
+   ]
   ]
  },
  "bus_PostAuto_AG_11~46.23_7.36": {
@@ -851,6 +1265,23 @@
   "relationen": [
    4296847,
    13187625
+  ],
+  "enden": [
+   [
+    46.2199,
+    7.3216,
+    "Sion, Garenne"
+   ],
+   [
+    46.2361,
+    7.3868,
+    "Sion, SUVA"
+   ],
+   [
+    46.2362,
+    7.387,
+    "Sion, SUVA"
+   ]
   ]
  },
  "bus_PostAuto_AG_361~46.20_7.30": {
@@ -877,6 +1308,18 @@
   "relationen": [
    4297209,
    15054970
+  ],
+  "enden": [
+   [
+    46.2278,
+    7.3584,
+    "Sion Poste Gare"
+   ],
+   [
+    46.1893,
+    7.3132,
+    "Basse-Nendaz, village"
+   ]
   ]
  },
  "bus_PostAuto_AG_364": {
@@ -903,6 +1346,23 @@
   "relationen": [
    4297947,
    20734278
+  ],
+  "enden": [
+   [
+    46.2279,
+    7.3584,
+    "Sion Poste Gare"
+   ],
+   [
+    46.1863,
+    7.3367,
+    "Clèbe"
+   ],
+   [
+    46.2279,
+    7.3585,
+    "Sion, Gare Bus Sédunois"
+   ]
   ]
  },
  "bus_PostAuto_AG_12~46.22_7.34": {
@@ -929,6 +1389,28 @@
   "relationen": [
    4307906,
    14091919
+  ],
+  "enden": [
+   [
+    46.2261,
+    7.3594,
+    "Sion, gare sud"
+   ],
+   [
+    46.2067,
+    7.316,
+    "Aproz, village"
+   ],
+   [
+    46.2072,
+    7.3156,
+    "Aproz"
+   ],
+   [
+    46.2262,
+    7.3594,
+    "Sion, gare sud"
+   ]
   ]
  },
  "bus_PostAuto_AG_14": {
@@ -955,6 +1437,23 @@
   "relationen": [
    4308000,
    14094816
+  ],
+  "enden": [
+   [
+    46.229,
+    7.4013,
+    "Bramois, Pont de Bramois"
+   ],
+   [
+    46.2397,
+    7.3694,
+    "Sion, Centre Funéraire"
+   ],
+   [
+    46.2397,
+    7.3688,
+    "Sion, Centre Funéraire"
+   ]
   ]
  },
  "bus_PostAuto_AG_341~46.24_7.35": {
@@ -979,6 +1478,13 @@
   ],
   "relationen": [
    4308817
+  ],
+  "enden": [
+   [
+    46.2277,
+    7.3584,
+    "Sion Poste Gare"
+   ]
   ]
  },
  "bus_PostAuto_AG_363": {
@@ -1009,6 +1515,28 @@
    4374655,
    20734424,
    20734724
+  ],
+  "enden": [
+   [
+    46.2278,
+    7.3584,
+    "Sion Poste Gare"
+   ],
+   [
+    46.1951,
+    7.3409,
+    "Veysonnaz, Station"
+   ],
+   [
+    46.1951,
+    7.341,
+    "Veysonnaz, Station"
+   ],
+   [
+    46.2278,
+    7.3584,
+    "Sion Poste Gare (362,363)"
+   ]
   ]
  },
  "bus_PostAuto_AG_331": {
@@ -1047,6 +1575,28 @@
    20826942,
    20826943,
    20826944
+  ],
+  "enden": [
+   [
+    46.2278,
+    7.3584,
+    "Sion Poste Gare"
+   ],
+   [
+    46.2364,
+    7.2713,
+    "Aven, village"
+   ],
+   [
+    46.2383,
+    7.2919,
+    "Erde, centre"
+   ],
+   [
+    46.2384,
+    7.2921,
+    "Erde, centre"
+   ]
   ]
  },
  "bus_PostAuto_AG_343~46.26_7.34": {
@@ -1073,6 +1623,18 @@
   "relationen": [
    4456425,
    20810672
+  ],
+  "enden": [
+   [
+    46.25,
+    7.35,
+    "Savièse, St-Germain centre"
+   ],
+   [
+    46.2737,
+    7.357,
+    "Mayens-de-la-Zour"
+   ]
   ]
  },
  "bus_PostAuto_AG_342": {
@@ -1099,6 +1661,18 @@
   "relationen": [
    4460479,
    20810609
+  ],
+  "enden": [
+   [
+    46.2277,
+    7.3584,
+    "Sion Poste Gare"
+   ],
+   [
+    46.2947,
+    7.3948,
+    "Anzère, télécabine"
+   ]
   ]
  },
  "bus_PostAuto_AG_428~46.27_7.45": {
@@ -1122,6 +1696,23 @@
   "relationen": [
    4461274,
    20826927
+  ],
+  "enden": [
+   [
+    46.2795,
+    7.4465,
+    "Lens, poste"
+   ],
+   [
+    46.2636,
+    7.4619,
+    "Granges VS, Grand Canal"
+   ],
+   [
+    46.2795,
+    7.4466,
+    "Lens, poste"
+   ]
   ]
  },
  "bus_PostAuto_AG_392": {
@@ -1156,6 +1747,23 @@
    18897525,
    18897526,
    18897527
+  ],
+  "enden": [
+   [
+    46.1449,
+    7.2334,
+    "La Tzoumaz, télécabine"
+   ],
+   [
+    46.1729,
+    7.2184,
+    "Riddes, gare"
+   ],
+   [
+    46.1364,
+    7.2428,
+    "Maison de la Forêt"
+   ]
   ]
  },
  "bus_PostAuto_AG_386": {
@@ -1194,6 +1802,58 @@
    20731079,
    20731080,
    20731081
+  ],
+  "enden": [
+   [
+    46.1758,
+    7.4407,
+    "St-Martin VS, poste"
+   ],
+   [
+    46.1463,
+    7.4612,
+    "Praz-Jean VS, Stand Mourty"
+   ],
+   [
+    46.1732,
+    7.4434,
+    "St-Martin VS, centre"
+   ],
+   [
+    46.2104,
+    7.4255,
+    "Fontany"
+   ],
+   [
+    46.2275,
+    7.3585,
+    "Sion Poste Gare"
+   ],
+   [
+    46.1511,
+    7.4709,
+    "Eison, La Crettaz"
+   ],
+   [
+    46.2276,
+    7.3585,
+    "Sion Poste Gare"
+   ],
+   [
+    46.1511,
+    7.4708,
+    "Eison, La Crettaz"
+   ],
+   [
+    46.1502,
+    7.4546,
+    "Praz-Jean VS, village"
+   ],
+   [
+    46.1758,
+    7.4406,
+    "St-Martin VS, poste"
+   ]
   ]
  },
  "bus_BUM_201": {
@@ -1224,6 +1884,13 @@
    4653649,
    11669184,
    13894080
+  ],
+  "enden": [
+   [
+    46.1055,
+    7.0799,
+    "Martigny Gare"
+   ]
   ]
  },
  "bus_ohne_Betreiber_NAV_TL": {
@@ -1250,6 +1917,23 @@
   "relationen": [
    4624662,
    18887305
+  ],
+  "enden": [
+   [
+    46.2542,
+    7.5335,
+    "Télécabine"
+   ],
+   [
+    46.2515,
+    7.5235,
+    "Bisse"
+   ],
+   [
+    46.2543,
+    7.5298,
+    "Lavioz"
+   ]
   ]
  },
  "bus_ohne_Betreiber_NAV_LMT": {
@@ -1274,6 +1958,18 @@
   ],
   "relationen": [
    4629648
+  ],
+  "enden": [
+   [
+    46.2599,
+    7.5354,
+    "Le Mont"
+   ],
+   [
+    46.2542,
+    7.5335,
+    "Télécabine"
+   ]
   ]
  },
  "bus_ohne_Betreiber_NAV_TT": {
@@ -1300,6 +1996,18 @@
   "relationen": [
    4629667,
    18886347
+  ],
+  "enden": [
+   [
+    46.2569,
+    7.5267,
+    "Téléphérique"
+   ],
+   [
+    46.2542,
+    7.5335,
+    "Télécabine"
+   ]
   ]
  },
  "bus_PostAuto_AG_214~46.09_7.05": {
@@ -1326,6 +2034,18 @@
   "relationen": [
    4648275,
    14639821
+  ],
+  "enden": [
+   [
+    46.1055,
+    7.0799,
+    "Martigny Gare"
+   ],
+   [
+    46.1018,
+    7.0477,
+    "Ravoire, Le Feylet"
+   ]
   ]
  },
  "bus_PostAuto_AG_220~46.14_7.05": {
@@ -1352,6 +2072,18 @@
   "relationen": [
    4648498,
    14646157
+  ],
+  "enden": [
+   [
+    46.1055,
+    7.0799,
+    "Martigny Gare"
+   ],
+   [
+    46.1778,
+    7.0254,
+    "Evionnaz, grande salle"
+   ]
   ]
  },
  "bus_PostAuto_AG_213": {
@@ -1382,6 +2114,23 @@
    5479282,
    5479283,
    5479284
+  ],
+  "enden": [
+   [
+    46.053,
+    6.9503,
+    "Le Châtelard Frontière"
+   ],
+   [
+    46.1055,
+    7.0799,
+    "Martigny Gare"
+   ],
+   [
+    46.1047,
+    7.075,
+    "Place de Rome"
+   ]
   ]
  },
  "bus_SMC_422": {
@@ -1408,6 +2157,23 @@
   "relationen": [
    5823981,
    20785406
+  ],
+  "enden": [
+   [
+    46.2918,
+    7.5316,
+    "Sierre/Siders,Place de la gare"
+   ],
+   [
+    46.3231,
+    7.502,
+    "Crans-Montana, Barzettes"
+   ],
+   [
+    46.2923,
+    7.5326,
+    "Hôtel de Ville - CFF"
+   ]
   ]
  },
  "bus_PostAuto_AG_455": {
@@ -1434,6 +2200,18 @@
   "relationen": [
    5824378,
    18973828
+  ],
+  "enden": [
+   [
+    46.1065,
+    7.5791,
+    "Moiry VS, glacier"
+   ],
+   [
+    46.1308,
+    7.6291,
+    "Zinal, village de vacances"
+   ]
   ]
  },
  "bus_LLB_476": {
@@ -1460,6 +2238,18 @@
   "relationen": [
    5978279,
    18869593
+  ],
+  "enden": [
+   [
+    46.3797,
+    7.6263,
+    "Leukerbad, Busterminal"
+   ],
+   [
+    46.3351,
+    7.6379,
+    "Albinen, Tschäss"
+   ]
   ]
  },
  "bus_SMC_435": {
@@ -1482,6 +2272,13 @@
   "namen": [],
   "relationen": [
    6798621
+  ],
+  "enden": [
+   [
+    46.3201,
+    7.4996,
+    "Crans-Montana, télé Violettes"
+   ]
   ]
  },
  "bus_SMC_433": {
@@ -1508,6 +2305,18 @@
   "relationen": [
    6799161,
    20736427
+  ],
+  "enden": [
+   [
+    46.2979,
+    7.4511,
+    "Crans-Montana, Les Ehripis"
+   ],
+   [
+    46.2988,
+    7.4801,
+    "Crans-Montana, Centre Valaisan"
+   ]
   ]
  },
  "bus_PostAuto_AG_591": {
@@ -1539,6 +2348,28 @@
    7011219,
    21040802,
    21040803
+  ],
+  "enden": [
+   [
+    46.3064,
+    7.7477,
+    "Gampel-Steg, Bahnhof"
+   ],
+   [
+    46.4045,
+    7.7868,
+    "Wiler, Gschteinät"
+   ],
+   [
+    46.4343,
+    7.8623,
+    "Fafleralp"
+   ],
+   [
+    46.4112,
+    7.7743,
+    "Wiler (Lötschen), Lauchernalp"
+   ]
   ]
  },
  "bus_OSF_2": {
@@ -1565,6 +2396,18 @@
   "relationen": [
    8064874,
    8064914
+  ],
+  "enden": [
+   [
+    46.1044,
+    7.9252,
+    "Saas-Fee, Gletscherbrücke"
+   ],
+   [
+    46.1122,
+    7.9326,
+    "Saas-Fee, Grosses Moos"
+   ]
   ]
  },
  "bus_OSF_4": {
@@ -1591,6 +2434,23 @@
   "relationen": [
    8065012,
    8065853
+  ],
+  "enden": [
+   [
+    46.1138,
+    7.9308,
+    "Saas-Fee, All In"
+   ],
+   [
+    46.1044,
+    7.9252,
+    "Saas-Fee, Gletscherbrücke"
+   ],
+   [
+    46.116,
+    7.9324,
+    "Saas-Fee, Alphitta"
+   ]
   ]
  },
  "bus_OSF_3": {
@@ -1615,6 +2475,18 @@
   ],
   "relationen": [
    8065013
+  ],
+  "enden": [
+   [
+    46.1044,
+    7.9252,
+    "Saas-Fee, Gletscherbrücke"
+   ],
+   [
+    46.116,
+    7.9324,
+    "Saas-Fee, Alphitta"
+   ]
   ]
  },
  "bus_OSF_1": {
@@ -1641,6 +2513,18 @@
   "relationen": [
    8065705,
    8065706
+  ],
+  "enden": [
+   [
+    46.1122,
+    7.9306,
+    "Saas-Fee, Royal"
+   ],
+   [
+    46.1044,
+    7.9252,
+    "Saas-Fee, Gletscherbrücke"
+   ]
   ]
  },
  "bus_OSF_5": {
@@ -1667,6 +2551,23 @@
   "relationen": [
    8065807,
    8065808
+  ],
+  "enden": [
+   [
+    46.1057,
+    7.9276,
+    "Saas-Fee, AlpinExpress"
+   ],
+   [
+    46.1097,
+    7.9312,
+    "Saas-Fee, Parkhaus"
+   ],
+   [
+    46.1098,
+    7.9312,
+    "Saas-Fee, Parkhaus"
+   ]
   ]
  },
  "bus_PostAuto_AG_332~46.26_7.24": {
@@ -1693,6 +2594,18 @@
   "relationen": [
    9675839,
    20798502
+  ],
+  "enden": [
+   [
+    46.2364,
+    7.2713,
+    "Aven, village"
+   ],
+   [
+    46.2829,
+    7.2184,
+    "Derborence"
+   ]
   ]
  },
  "bus_PostAuto_AG_344~46.30_7.32": {
@@ -1719,6 +2632,23 @@
   "relationen": [
    9677261,
    20798383
+  ],
+  "enden": [
+   [
+    46.25,
+    7.35,
+    "Savièse, St-Germain centre"
+   ],
+   [
+    46.3596,
+    7.2953,
+    "Sanetsch, barrage"
+   ],
+   [
+    46.25,
+    7.3499,
+    "Savièse, St-Germain centre"
+   ]
   ]
  },
  "bus_PostAuto_AG_312": {
@@ -1749,6 +2679,18 @@
    18898999,
    18899000,
    18899001
+  ],
+  "enden": [
+   [
+    46.1729,
+    7.2184,
+    "Riddes, gare"
+   ],
+   [
+    46.2008,
+    7.1761,
+    "Ovronnaz, Plein soleil"
+   ]
   ]
  },
  "bus_PostAuto_AG_314": {
@@ -1775,6 +2717,18 @@
   "relationen": [
    9684556,
    18899171
+  ],
+  "enden": [
+   [
+    46.1884,
+    7.24,
+    "Chamoson-St-Pierre-de-C., gare"
+   ],
+   [
+    46.1967,
+    7.1741,
+    "Morthey, centre"
+   ]
   ]
  },
  "bus_PostAuto_AG_13~46.23_7.35": {
@@ -1801,6 +2755,23 @@
   "relationen": [
    9752325,
    14093394
+  ],
+  "enden": [
+   [
+    46.2279,
+    7.3585,
+    "Sion, Gare Bus Sédunois"
+   ],
+   [
+    46.2354,
+    7.3538,
+    "Sion, Gravelone"
+   ],
+   [
+    46.2329,
+    7.3462,
+    "Sion, EMS Gravelone"
+   ]
   ]
  },
  "bus_PostAuto_AG_1~46.33_8.00": {
@@ -1827,6 +2798,23 @@
   "relationen": [
    9771004,
    11611902
+  ],
+  "enden": [
+   [
+    46.3191,
+    7.9884,
+    "Brig Bahnhof"
+   ],
+   [
+    46.3391,
+    8.0215,
+    "Bitsch, Z'Matt"
+   ],
+   [
+    46.3191,
+    7.988,
+    "Brig Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_3~46.32_7.99": {
@@ -1853,6 +2841,28 @@
   "relationen": [
    9771005,
    11611960
+  ],
+  "enden": [
+   [
+    46.3191,
+    7.9883,
+    "Brig Bahnhof"
+   ],
+   [
+    46.3204,
+    8.0016,
+    "Biela"
+   ],
+   [
+    46.3204,
+    8.0015,
+    "Brig, Biela"
+   ],
+   [
+    46.3192,
+    7.9883,
+    "Brig Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_2~46.31_7.98": {
@@ -1879,6 +2889,28 @@
   "relationen": [
    9771006,
    11612004
+  ],
+  "enden": [
+   [
+    46.3191,
+    7.988,
+    "Brig Bahnhof"
+   ],
+   [
+    46.3052,
+    7.9826,
+    "Holzji"
+   ],
+   [
+    46.3053,
+    7.9825,
+    "Glis, Holzji"
+   ],
+   [
+    46.3192,
+    7.9885,
+    "Brig Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_4": {
@@ -1905,6 +2937,28 @@
   "relationen": [
    9771007,
    11611795
+  ],
+  "enden": [
+   [
+    46.3191,
+    7.988,
+    "Brig Bahnhof"
+   ],
+   [
+    46.3086,
+    7.9703,
+    "Holowistutz"
+   ],
+   [
+    46.3086,
+    7.9709,
+    "Holowistutz"
+   ],
+   [
+    46.3192,
+    7.9883,
+    "Brig Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_621": {
@@ -1931,6 +2985,18 @@
   "relationen": [
    9771009,
    9773169
+  ],
+  "enden": [
+   [
+    46.3191,
+    7.9878,
+    "Brig Bahnhof"
+   ],
+   [
+    46.2936,
+    7.8812,
+    "Visp Bahnhof Süd"
+   ]
   ]
  },
  "bus_PostAuto_AG_631~46.24_8.09": {
@@ -1957,6 +3023,18 @@
   "relationen": [
    9771010,
    9771011
+  ],
+  "enden": [
+   [
+    46.3191,
+    7.9872,
+    "Brig Bahnhof"
+   ],
+   [
+    46.1147,
+    8.296,
+    "Domodossola, stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_632~46.32_8.01": {
@@ -1982,6 +3060,23 @@
   "relationen": [
    9771012,
    11612061
+  ],
+  "enden": [
+   [
+    46.3191,
+    7.9874,
+    "Brig Bahnhof"
+   ],
+   [
+    46.3132,
+    8.0257,
+    "Rosswald Talstation"
+   ],
+   [
+    46.3133,
+    8.0256,
+    "Ried-Brig, Talstation LRR"
+   ]
   ]
  },
  "bus_PostAuto_AG_522~46.31_7.86": {
@@ -2012,6 +3107,28 @@
    9771227,
    9773171,
    9773178
+  ],
+  "enden": [
+   [
+    46.2881,
+    7.8843,
+    "Spital"
+   ],
+   [
+    46.3146,
+    7.8512,
+    "Ausserberg, Dorf"
+   ],
+   [
+    46.3086,
+    7.8591,
+    "Baltschieder, Hofmatte"
+   ],
+   [
+    46.2936,
+    7.8806,
+    "Visp Bahnhof Süd"
+   ]
   ]
  },
  "bus_PostAuto_AG_523": {
@@ -2046,6 +3163,33 @@
    11628361,
    11628377,
    11645382
+  ],
+  "enden": [
+   [
+    46.2936,
+    7.8808,
+    "Visp Bahnhof Süd"
+   ],
+   [
+    46.3156,
+    7.8952,
+    "Eggerberg, Finnen"
+   ],
+   [
+    46.2881,
+    7.8843,
+    "Spital"
+   ],
+   [
+    46.3106,
+    7.8793,
+    "Eggerberg, Eggen"
+   ],
+   [
+    46.3106,
+    7.8792,
+    "Eggerberg, Eggen"
+   ]
   ]
  },
  "bus_PostAuto_AG_511": {
@@ -2074,6 +3218,23 @@
    10764618,
    11578765,
    11578766
+  ],
+  "enden": [
+   [
+    46.3191,
+    7.9878,
+    "Brig Bahnhof"
+   ],
+   [
+    46.1088,
+    7.9297,
+    "Saas-Fee, Busterminal"
+   ],
+   [
+    46.1089,
+    7.9295,
+    "Saas-Fee, Busterminal"
+   ]
   ]
  },
  "bus_PostAuto_AG_524~46.27_7.89": {
@@ -2100,6 +3261,18 @@
   "relationen": [
    9773170,
    11627828
+  ],
+  "enden": [
+   [
+    46.2936,
+    7.8812,
+    "Visp Bahnhof Süd"
+   ],
+   [
+    46.2581,
+    7.9029,
+    "Visperterminen, Busterminal"
+   ]
   ]
  },
  "bus_PostAuto_AG_528": {
@@ -2130,6 +3303,23 @@
    9773174,
    11627724,
    11627749
+  ],
+  "enden": [
+   [
+    46.2936,
+    7.881,
+    "Visp Bahnhof Süd"
+   ],
+   [
+    46.2513,
+    7.8297,
+    "Moosalp"
+   ],
+   [
+    46.2705,
+    7.828,
+    "Bürchen, Station"
+   ]
   ]
  },
  "bus_PostAuto_AG_527": {
@@ -2160,6 +3350,23 @@
    9773176,
    11645278,
    11645316
+  ],
+  "enden": [
+   [
+    46.2936,
+    7.8809,
+    "Visp Bahnhof Süd"
+   ],
+   [
+    46.2725,
+    7.8321,
+    "Bürchen, Egga"
+   ],
+   [
+    46.2633,
+    7.8618,
+    "Zeneggen, Gstei"
+   ]
   ]
  },
  "bus_PostAuto_AG_552": {
@@ -2190,6 +3397,23 @@
    9773433,
    11670467,
    11670546
+  ],
+  "enden": [
+   [
+    46.2949,
+    7.886,
+    "Visp, Lonzawerke"
+   ],
+   [
+    46.2936,
+    7.8803,
+    "Visp Bahnhof Süd"
+   ],
+   [
+    46.1964,
+    7.8399,
+    "Grächen, Zentrum"
+   ]
   ]
  },
  "bus_PostAuto_AG_513~46.08_7.95": {
@@ -2216,6 +3440,18 @@
   "relationen": [
    10765294,
    10765398
+  ],
+  "enden": [
+   [
+    46.1281,
+    7.9384,
+    "Parkplatz Bergbahn"
+   ],
+   [
+    46.0482,
+    7.9548,
+    "Mattmark"
+   ]
   ]
  },
  "bus_PostAuto_AG_652": {
@@ -2242,6 +3478,23 @@
   "relationen": [
    11623380,
    11623398
+  ],
+  "enden": [
+   [
+    46.4066,
+    8.1348,
+    "Fiesch Bahnhof (Bus)"
+   ],
+   [
+    46.3641,
+    8.1831,
+    "Binn Dorf"
+   ],
+   [
+    46.4062,
+    8.1344,
+    "Fiesch Bahnhof (Bus)"
+   ]
   ]
  },
  "bus_PostAuto_AG_518": {
@@ -2268,6 +3521,18 @@
   "relationen": [
    11623838,
    11623856
+  ],
+  "enden": [
+   [
+    46.2319,
+    7.8703,
+    "Stalden-Saas, Bahnhof"
+   ],
+   [
+    46.2513,
+    7.8297,
+    "Moosalp"
+   ]
   ]
  },
  "bus_PostAuto_AG_611~46.34_8.01": {
@@ -2294,6 +3559,23 @@
   "relationen": [
    11684037,
    11684038
+  ],
+  "enden": [
+   [
+    46.3402,
+    8.0055,
+    "Bitsch, Eiche"
+   ],
+   [
+    46.3359,
+    8.0158,
+    "Bitsch, Bahnhof"
+   ],
+   [
+    46.3359,
+    8.0157,
+    "Bitsch, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_653": {
@@ -2320,6 +3602,18 @@
   "relationen": [
    11687887,
    11687888
+  ],
+  "enden": [
+   [
+    46.3753,
+    8.2402,
+    "Binn, Brunnebiel"
+   ],
+   [
+    46.3641,
+    8.1831,
+    "Binn Dorf"
+   ]
   ]
  },
  "bus_PostAuto_AG_655": {
@@ -2346,6 +3640,18 @@
   "relationen": [
    11687909,
    11687910
+  ],
+  "enden": [
+   [
+    46.4225,
+    8.1775,
+    "Steinhaus Dorfplatz"
+   ],
+   [
+    46.3987,
+    8.1459,
+    "Dorfplatz"
+   ]
   ]
  },
  "bus_PostAuto_AG_553": {
@@ -2376,6 +3682,28 @@
    11741096,
    20796866,
    20796867
+  ],
+  "enden": [
+   [
+    46.1779,
+    7.8029,
+    "St. Niklaus VS, Bahnhof"
+   ],
+   [
+    46.1786,
+    7.8246,
+    "Gasenried, Dorfplatz"
+   ],
+   [
+    46.1918,
+    7.8277,
+    "Niedergrächen"
+   ],
+   [
+    46.1917,
+    7.8277,
+    "Niedergrächen"
+   ]
   ]
  },
  "bus_PostAuto_AG_554~46.15_7.80": {
@@ -2402,6 +3730,18 @@
   "relationen": [
    11741161,
    11741201
+  ],
+  "enden": [
+   [
+    46.1779,
+    7.8029,
+    "St. Niklaus VS, Bahnhof"
+   ],
+   [
+    46.1224,
+    7.7885,
+    "Herbriggen, Breitmatten"
+   ]
   ]
  },
  "bus_TMR_2": {
@@ -2426,6 +3766,13 @@
   ],
   "relationen": [
    12121058
+  ],
+  "enden": [
+   [
+    46.0937,
+    7.2331,
+    "Médran"
+   ]
   ]
  },
  "bus_TMR_3": {
@@ -2450,6 +3797,13 @@
   ],
   "relationen": [
    12159694
+  ],
+  "enden": [
+   [
+    46.0937,
+    7.2331,
+    "Médran"
+   ]
   ]
  },
  "bus_TMR_4": {
@@ -2475,6 +3829,18 @@
   "relationen": [
    12159770,
    20827103
+  ],
+  "enden": [
+   [
+    46.0937,
+    7.2331,
+    "Médran"
+   ],
+   [
+    46.0927,
+    7.2202,
+    "Les colonnes"
+   ]
   ]
  },
  "bus_TMR_6": {
@@ -2500,6 +3866,18 @@
   "relationen": [
    12159771,
    20827149
+  ],
+  "enden": [
+   [
+    46.1036,
+    7.2246,
+    "Savoleyres"
+   ],
+   [
+    46.1014,
+    7.2421,
+    "Carrefour"
+   ]
   ]
  },
  "bus_TMR_5": {
@@ -2525,6 +3903,18 @@
   "relationen": [
    12159772,
    20827140
+  ],
+  "enden": [
+   [
+    46.1084,
+    7.2235,
+    "Sonalon"
+   ],
+   [
+    46.1014,
+    7.2421,
+    "Carrefour"
+   ]
   ]
  },
  "bus_TMR_7": {
@@ -2550,6 +3940,13 @@
   "relationen": [
    12160060,
    20827154
+  ],
+  "enden": [
+   [
+    46.0937,
+    7.2331,
+    "Médran"
+   ]
   ]
  },
  "bus_Buchard_1": {
@@ -2574,6 +3971,13 @@
   ],
   "relationen": [
    12471480
+  ],
+  "enden": [
+   [
+    46.2045,
+    7.161,
+    "Ovronnaz (télésiège)"
+   ]
   ]
  },
  "bus_Buchard_2": {
@@ -2600,6 +4004,18 @@
   "relationen": [
    12477718,
    12477719
+  ],
+  "enden": [
+   [
+    46.2045,
+    7.161,
+    "Ovronnaz (télésiège)"
+   ],
+   [
+    46.2069,
+    7.1857,
+    "Temps de Vivre"
+   ]
   ]
  },
  "bus_Buchard_3": {
@@ -2626,6 +4042,18 @@
   "relationen": [
    12477854,
    12478305
+  ],
+  "enden": [
+   [
+    46.2045,
+    7.161,
+    "Ovronnaz (télésiège)"
+   ],
+   [
+    46.1999,
+    7.1748,
+    "Mayen-Blanc"
+   ]
   ]
  },
  "bus_PostAuto_AG_454~46.23_7.59": {
@@ -2652,6 +4080,18 @@
   "relationen": [
    13799664,
    18975688
+  ],
+  "enden": [
+   [
+    46.2154,
+    7.5854,
+    "Vissoie, poste"
+   ],
+   [
+    46.2522,
+    7.5971,
+    "Chandolin, poste"
+   ]
   ]
  },
  "bus_PostAuto_AG_311~46.18_7.21": {
@@ -2684,6 +4124,28 @@
    13890779,
    13890781,
    18897653
+  ],
+  "enden": [
+   [
+    46.1055,
+    7.0799,
+    "Martigny Gare"
+   ],
+   [
+    46.2275,
+    7.3585,
+    "Sion Poste Gare"
+   ],
+   [
+    46.1729,
+    7.2184,
+    "Riddes, gare"
+   ],
+   [
+    46.1668,
+    7.2114,
+    "Riddes, Les Babioux"
+   ]
   ]
  },
  "bus_BUM_203": {
@@ -2710,6 +4172,23 @@
   "relationen": [
    13894079,
    18077492
+  ],
+  "enden": [
+   [
+    46.1028,
+    7.0706,
+    "Bassin du Manoir"
+   ],
+   [
+    46.1086,
+    7.0844,
+    "Grandes Maresches"
+   ],
+   [
+    46.1029,
+    7.0704,
+    "Bassin du Manoir"
+   ]
   ]
  },
  "bus_TSD_asdt_372": {
@@ -2740,6 +4219,43 @@
    14115982,
    14116003,
    14116004
+  ],
+  "enden": [
+   [
+    46.2304,
+    7.3608,
+    "Sion, Les Cèdres"
+   ],
+   [
+    46.0841,
+    7.4034,
+    "Dixence, Le Chargeur"
+   ],
+   [
+    46.2304,
+    7.3609,
+    "Sion, Les Cèdres"
+   ],
+   [
+    46.1554,
+    7.3917,
+    "Mâche"
+   ],
+   [
+    46.2275,
+    7.3585,
+    "Sion Poste Gare"
+   ],
+   [
+    46.2276,
+    7.3585,
+    "Sion Poste Gare"
+   ],
+   [
+    46.1551,
+    7.3915,
+    "Mâche"
+   ]
   ]
  },
  "bus_TSD_asdt_371": {
@@ -2766,6 +4282,28 @@
   "relationen": [
    14116280,
    14116281
+  ],
+  "enden": [
+   [
+    46.182,
+    7.3724,
+    "Thyon 2000"
+   ],
+   [
+    46.2304,
+    7.3609,
+    "Sion, Les Cèdres"
+   ],
+   [
+    46.2304,
+    7.3608,
+    "Sion, Les Cèdres"
+   ],
+   [
+    46.182,
+    7.3725,
+    "Thyon 2000"
+   ]
   ]
  },
  "bus_PostAuto_AG_351": {
@@ -2792,6 +4330,23 @@
   "relationen": [
    14117095,
    14117214
+  ],
+  "enden": [
+   [
+    46.2276,
+    7.3585,
+    "Sion Poste Gare"
+   ],
+   [
+    46.2947,
+    7.3948,
+    "Anzère, télécabine"
+   ],
+   [
+    46.2942,
+    7.3956,
+    "Anzère, télécabine"
+   ]
   ]
  },
  "bus_PostAuto_AG_353~46.27_7.41": {
@@ -2818,6 +4373,23 @@
   "relationen": [
    14117296,
    14117297
+  ],
+  "enden": [
+   [
+    46.3073,
+    7.4667,
+    "Crans-Montana, Le Mèrignou"
+   ],
+   [
+    46.2276,
+    7.3585,
+    "Sion Poste Gare"
+   ],
+   [
+    46.3072,
+    7.4661,
+    "Crans-Montana, Le Mèrignou"
+   ]
   ]
  },
  "bus_PostAuto_AG_352~46.31_7.43": {
@@ -2848,6 +4420,38 @@
    14118419,
    14118420,
    14118421
+  ],
+  "enden": [
+   [
+    46.2837,
+    7.413,
+    "St-Romain (Ayent), centre"
+   ],
+   [
+    46.3464,
+    7.4352,
+    "Anzère, Barrage de Tseuzier"
+   ],
+   [
+    46.3463,
+    7.4352,
+    "Anzère, Barrage de Tseuzier"
+   ],
+   [
+    46.2776,
+    7.4089,
+    "Botyre (Ayent), Le Creux"
+   ],
+   [
+    46.2768,
+    7.4065,
+    "Botyre (Ayent), centre"
+   ],
+   [
+    46.2766,
+    7.4061,
+    "Botyre (Ayent), centre"
+   ]
   ]
  },
  "bus_PostAuto_AG_354~46.25_7.39": {
@@ -2876,6 +4480,23 @@
    14118577,
    14118578,
    14118579
+  ],
+  "enden": [
+   [
+    46.2276,
+    7.3585,
+    "Sion Poste Gare"
+   ],
+   [
+    46.2839,
+    7.4128,
+    "St-Romain (Ayent), centre"
+   ],
+   [
+    46.2838,
+    7.4127,
+    "St-Romain (Ayent), centre"
+   ]
   ]
  },
  "bus_TSD_asdt_373": {
@@ -2911,6 +4532,48 @@
    14121663,
    14121664,
    14121665
+  ],
+  "enden": [
+   [
+    46.1833,
+    7.3892,
+    "Les Collons, Les Plans Verneys"
+   ],
+   [
+    46.182,
+    7.3725,
+    "Thyon 2000"
+   ],
+   [
+    46.182,
+    7.3724,
+    "Thyon 2000"
+   ],
+   [
+    46.1833,
+    7.3891,
+    "Les Collons, Les Plans Verneys"
+   ],
+   [
+    46.1802,
+    7.3849,
+    "Les Collons, Sporting"
+   ],
+   [
+    46.1802,
+    7.3848,
+    "Les Collons, Sporting"
+   ],
+   [
+    46.1812,
+    7.4046,
+    "Hérémence"
+   ],
+   [
+    46.1812,
+    7.4045,
+    "Hérémence"
+   ]
   ]
  },
  "bus_TSD_asdt_374": {
@@ -2943,6 +4606,43 @@
    14122161,
    14122162,
    14122163
+  ],
+  "enden": [
+   [
+    46.1128,
+    7.397,
+    "Pralong, (Val d'Hérémence)"
+   ],
+   [
+    46.1781,
+    7.3958,
+    "Les Masses, télésiège"
+   ],
+   [
+    46.1857,
+    7.3862,
+    "Les Collons, Office Tourisme"
+   ],
+   [
+    46.1853,
+    7.3861,
+    "Les Collons, Office Tourisme"
+   ],
+   [
+    46.1128,
+    7.3969,
+    "Pralong, (Val d'Hérémence)"
+   ],
+   [
+    46.1812,
+    7.4046,
+    "Hérémence"
+   ],
+   [
+    46.1812,
+    7.4045,
+    "Hérémence"
+   ]
   ]
  },
  "bus_PostAuto_AG_388": {
@@ -2969,6 +4669,28 @@
   "relationen": [
    14136887,
    14136888
+  ],
+  "enden": [
+   [
+    46.2282,
+    7.4281,
+    "Nax, centre"
+   ],
+   [
+    46.2275,
+    7.3585,
+    "Sion Poste Gare"
+   ],
+   [
+    46.2276,
+    7.3585,
+    "Sion Poste Gare"
+   ],
+   [
+    46.2287,
+    7.4355,
+    "Nax, Espace Mont-Noble"
+   ]
   ]
  },
  "bus_PostAuto_AG_382~46.06_7.49": {
@@ -2995,6 +4717,28 @@
   "relationen": [
    14141141,
    14141142
+  ],
+  "enden": [
+   [
+    46.0258,
+    7.4812,
+    "Arolla, poste"
+   ],
+   [
+    46.0816,
+    7.5091,
+    "Les Haudères, centre"
+   ],
+   [
+    46.0816,
+    7.509,
+    "Les Haudères, centre"
+   ],
+   [
+    46.0257,
+    7.4813,
+    "Arolla, poste"
+   ]
   ]
  },
  "bus_PostAuto_AG_381~46.17_7.43": {
@@ -3021,6 +4765,23 @@
   "relationen": [
    14141304,
    14141305
+  ],
+  "enden": [
+   [
+    46.0816,
+    7.509,
+    "Les Haudères, centre"
+   ],
+   [
+    46.2279,
+    7.3584,
+    "Sion Poste Gare"
+   ],
+   [
+    46.0816,
+    7.5091,
+    "Les Haudères, centre"
+   ]
   ]
  },
  "bus_LLB_481": {
@@ -3045,6 +4806,18 @@
   ],
   "relationen": [
    14551379
+  ],
+  "enden": [
+   [
+    46.3798,
+    7.6263,
+    "Leukerbad, Busterminal"
+   ],
+   [
+    46.3779,
+    7.6261,
+    "Therme/Rehazentrum"
+   ]
   ]
  },
  "bus_TMR_273": {
@@ -3071,7 +4844,8 @@
   "relationen": [
    14619756,
    14619758
-  ]
+  ],
+  "enden": []
  },
  "bus_TMR_271": {
   "id": "bus_TMR_271",
@@ -3097,6 +4871,13 @@
   "relationen": [
    14646149,
    20803002
+  ],
+  "enden": [
+   [
+    46.0317,
+    7.1067,
+    "Champex, télé"
+   ]
   ]
  },
  "bus_TMR_243": {
@@ -3123,6 +4904,13 @@
   "relationen": [
    15031178,
    15031179
+  ],
+  "enden": [
+   [
+    46.0773,
+    7.146,
+    "Sembrancher, gare"
+   ]
   ]
  },
  "bus_TMR_210": {
@@ -3149,6 +4937,13 @@
   "relationen": [
    15031180,
    15031181
+  ],
+  "enden": [
+   [
+    45.8689,
+    7.1708,
+    "Le Grand-St-Bernard, Hospice"
+   ]
   ]
  },
  "bus_PostAuto_AG_642": {
@@ -3172,6 +4967,13 @@
   "relationen": [
    17062076,
    20823763
+  ],
+  "enden": [
+   [
+    46.1057,
+    7.9276,
+    "Saas-Fee, AlpinExpress"
+   ]
   ]
  },
  "bus_LLB_475": {
@@ -3198,6 +5000,18 @@
   "relationen": [
    18209829,
    18870859
+  ],
+  "enden": [
+   [
+    46.2976,
+    7.6638,
+    "Agarn Dorf"
+   ],
+   [
+    46.3176,
+    7.606,
+    "Varen, Frayen"
+   ]
   ]
  },
  "bus_LLB_472": {
@@ -3224,6 +5038,18 @@
   "relationen": [
    18209982,
    18870696
+  ],
+  "enden": [
+   [
+    46.3118,
+    7.644,
+    "Leuk, Bahnhof"
+   ],
+   [
+    46.3402,
+    7.6356,
+    "Albinen, Dorf"
+   ]
   ]
  },
  "bus_LLB_474": {
@@ -3250,6 +5076,18 @@
   "relationen": [
    18211960,
    18869800
+  ],
+  "enden": [
+   [
+    46.3118,
+    7.644,
+    "Leuk, Bahnhof"
+   ],
+   [
+    46.3214,
+    7.6915,
+    "Erschmatt, Dorf"
+   ]
   ]
  },
  "bus_LLB_461": {
@@ -3276,6 +5114,18 @@
   "relationen": [
    18213034,
    18867574
+  ],
+  "enden": [
+   [
+    46.3176,
+    7.606,
+    "Varen, Frayen"
+   ],
+   [
+    46.2914,
+    7.5324,
+    "Sierre/Siders, Gare Routière D"
+   ]
   ]
  },
  "bus_BS_3": {
@@ -3306,6 +5156,23 @@
    18882403,
    18882404,
    18882405
+  ],
+  "enden": [
+   [
+    46.2928,
+    7.5322,
+    "Hôtel de Ville - CFF"
+   ],
+   [
+    46.2913,
+    7.5321,
+    "Sierre/Siders, Gare Routière B"
+   ],
+   [
+    46.2907,
+    7.5274,
+    "Residence Beaulieu"
+   ]
   ]
  },
  "bus_BS_1": {
@@ -3336,6 +5203,33 @@
    18873928,
    18873989,
    18873990
+  ],
+  "enden": [
+   [
+    46.2923,
+    7.5517,
+    "Ile Falcon"
+   ],
+   [
+    46.2685,
+    7.5119,
+    "Chalais, téléphérique"
+   ],
+   [
+    46.2686,
+    7.5119,
+    "Chalais, téléphérique"
+   ],
+   [
+    46.2894,
+    7.5506,
+    "Manège"
+   ],
+   [
+    46.2737,
+    7.5181,
+    "Ecoparc de Daval"
+   ]
   ]
  },
  "bus_BS_2": {
@@ -3362,6 +5256,18 @@
   "relationen": [
    18220391,
    18873467
+  ],
+  "enden": [
+   [
+    46.2928,
+    7.5322,
+    "Hôtel de Ville - CFF"
+   ],
+   [
+    46.2975,
+    7.5444,
+    "Signèse"
+   ]
   ]
  },
  "bus_RegionAlps_492": {
@@ -3389,6 +5295,18 @@
   "relationen": [
    18386679,
    18387055
+  ],
+  "enden": [
+   [
+    46.3118,
+    7.644,
+    "Leuk, Bahnhof"
+   ],
+   [
+    46.3064,
+    7.7477,
+    "Gampel-Steg, Bahnhof"
+   ]
   ]
  },
  "bus_RegionAlps_491": {
@@ -3416,6 +5334,18 @@
   "relationen": [
    18390924,
    18409895
+  ],
+  "enden": [
+   [
+    46.3118,
+    7.644,
+    "Leuk, Bahnhof"
+   ],
+   [
+    46.2949,
+    7.886,
+    "Visp, Lonzawerke"
+   ]
   ]
  },
  "bus_RegionAlps_483": {
@@ -3442,6 +5372,18 @@
   "relationen": [
    18391771,
    18392025
+  ],
+  "enden": [
+   [
+    46.3093,
+    7.6997,
+    "Bahnhof Turtmann"
+   ],
+   [
+    46.2937,
+    7.7153,
+    "Ergisch, Dorf"
+   ]
   ]
  },
  "bus_RegionAlps_494": {
@@ -3469,6 +5411,18 @@
   "relationen": [
    18392202,
    18404765
+  ],
+  "enden": [
+   [
+    46.3155,
+    7.7394,
+    "Gampel, Talstation LGJ"
+   ],
+   [
+    46.3123,
+    7.8225,
+    "St. German, Dorfplatz"
+   ]
   ]
  },
  "bus_RegionAlps_493": {
@@ -3496,6 +5450,18 @@
   "relationen": [
    18418882,
    18419018
+  ],
+  "enden": [
+   [
+    46.3155,
+    7.7394,
+    "Gampel, Talstation LGJ"
+   ],
+   [
+    46.2949,
+    7.886,
+    "Visp, Lonzawerke"
+   ]
   ]
  },
  "bus_PostAuto_AG_412": {
@@ -3524,6 +5490,23 @@
    18756813,
    18760609,
    18884746
+  ],
+  "enden": [
+   [
+    46.2275,
+    7.3585,
+    "Sion Poste Gare"
+   ],
+   [
+    46.2533,
+    7.4164,
+    "Uvrier, Le Pont"
+   ],
+   [
+    46.2916,
+    7.5329,
+    "Sierre/Siders, Gare Routière H"
+   ]
   ]
  },
  "bus_LLB_473": {
@@ -3550,6 +5533,18 @@
   "relationen": [
    18859709,
    18859710
+  ],
+  "enden": [
+   [
+    46.3246,
+    7.6635,
+    "Guttet, Dorf"
+   ],
+   [
+    46.3118,
+    7.644,
+    "Leuk, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_441~46.27_7.52": {
@@ -3576,6 +5571,18 @@
   "relationen": [
    18874256,
    18874257
+  ],
+  "enden": [
+   [
+    46.256,
+    7.5296,
+    "Vercorin Poste"
+   ],
+   [
+    46.2908,
+    7.5316,
+    "Sierre/Siders, Gare Routière B"
+   ]
   ]
  },
  "bus_CH_VS_Bus_S_dunois_411": {
@@ -3602,6 +5609,18 @@
   "relationen": [
    18874461,
    18877027
+  ],
+  "enden": [
+   [
+    46.2915,
+    7.5329,
+    "Sierre/Siders, Gare Routière G"
+   ],
+   [
+    46.2275,
+    7.3585,
+    "Sion Poste Gare"
+   ]
   ]
  },
  "bus_BS_4": {
@@ -3632,6 +5651,18 @@
    18882211,
    18882212,
    18882213
+  ],
+  "enden": [
+   [
+    46.2847,
+    7.5389,
+    "Sous-Géronde"
+   ],
+   [
+    46.2913,
+    7.5321,
+    "Sierre/Siders, Gare Routière B"
+   ]
   ]
  },
  "bus_ohne_Betreiber_NAV_TLM": {
@@ -3656,6 +5687,18 @@
   ],
   "relationen": [
    18886346
+  ],
+  "enden": [
+   [
+    46.2542,
+    7.5335,
+    "Télécabine"
+   ],
+   [
+    46.2599,
+    7.5354,
+    "Le Mont"
+   ]
   ]
  },
  "bus_ohne_Betreiber_NAV_LT": {
@@ -3684,6 +5727,28 @@
    18886472,
    18887306,
    18887309
+  ],
+  "enden": [
+   [
+    46.2515,
+    7.5235,
+    "Bisse"
+   ],
+   [
+    46.2542,
+    7.5335,
+    "Télécabine"
+   ],
+   [
+    46.2543,
+    7.5298,
+    "Lavioz"
+   ],
+   [
+    46.2569,
+    7.5267,
+    "Téléphérique"
+   ]
   ]
  },
  "bus_ohne_Betreiber_NAV_JTLT": {
@@ -3708,6 +5773,18 @@
   ],
   "relationen": [
    18887307
+  ],
+  "enden": [
+   [
+    46.2561,
+    7.5377,
+    "Jardins"
+   ],
+   [
+    46.2569,
+    7.5267,
+    "Téléphérique"
+   ]
   ]
  },
  "bus_ohne_Betreiber_NAV_TLTJ": {
@@ -3732,6 +5809,18 @@
   ],
   "relationen": [
    18887308
+  ],
+  "enden": [
+   [
+    46.2569,
+    7.5267,
+    "Téléphérique"
+   ],
+   [
+    46.2561,
+    7.5377,
+    "Jardins"
+   ]
   ]
  },
  "bus_PostAuto_AG_413": {
@@ -3764,6 +5853,18 @@
    18889088,
    18889089,
    18889090
+  ],
+  "enden": [
+   [
+    46.2521,
+    7.4646,
+    "Grône, écoles"
+   ],
+   [
+    46.2423,
+    7.4631,
+    "Grône, Daillet"
+   ]
   ]
  },
  "bus_Commune_de_riddes_394": {
@@ -3790,6 +5891,18 @@
   "relationen": [
    18894413,
    18894414
+  ],
+  "enden": [
+   [
+    46.1403,
+    7.236,
+    "Baby Lift"
+   ],
+   [
+    46.1449,
+    7.2334,
+    "La Tzoumaz, télécabine"
+   ]
   ]
  },
  "bus_Commune_de_riddes_393": {
@@ -3816,6 +5929,23 @@
   "relationen": [
    18895868,
    18895869
+  ],
+  "enden": [
+   [
+    46.1449,
+    7.2334,
+    "La Tzoumaz, télécabine"
+   ],
+   [
+    46.1444,
+    7.2334,
+    "La Tzoumaz, télécabine"
+   ],
+   [
+    46.147,
+    7.2228,
+    "La Tzoumaz, Som de Proz"
+   ]
   ]
  },
  "bus_Commune_d_Anniviers_DFBD": {
@@ -3840,6 +5970,13 @@
   ],
   "relationen": [
    18906350
+  ],
+  "enden": [
+   [
+    46.1814,
+    7.577,
+    "La Duit"
+   ]
   ]
  },
  "bus_Commune_d_Anniviers_PBP": {
@@ -3866,6 +6003,18 @@
   "relationen": [
    18906351,
    18906352
+  ],
+  "enden": [
+   [
+    46.186,
+    7.5775,
+    "Rte de Beauregard"
+   ],
+   [
+    46.1785,
+    7.5763,
+    "Poste"
+   ]
   ]
  },
  "bus_Commune_d_Anniviers_DFD": {
@@ -3892,6 +6041,18 @@
   "relationen": [
    18906353,
    18906354
+  ],
+  "enden": [
+   [
+    46.1879,
+    7.5796,
+    "Les Flives"
+   ],
+   [
+    46.1825,
+    7.5781,
+    "Route de Roua"
+   ]
   ]
  },
  "bus_belalp_blatten_SbBl": {
@@ -3918,6 +6079,18 @@
   "relationen": [
    18906555,
    18906556
+  ],
+  "enden": [
+   [
+    46.3653,
+    7.9935,
+    "Stalden Parkplatz"
+   ],
+   [
+    46.3559,
+    7.9803,
+    "Soll"
+   ]
   ]
  },
  "bus_maxexcursions_NAV": {
@@ -3944,6 +6117,23 @@
   "relationen": [
    18909746,
    18909747
+  ],
+  "enden": [
+   [
+    46.2247,
+    7.4614,
+    "Mayens-de-Nax, télésiège"
+   ],
+   [
+    46.1734,
+    7.4432,
+    "St-Martin VS, centre"
+   ],
+   [
+    46.2247,
+    7.4613,
+    "Mayens-de-Nax, télésiège"
+   ]
   ]
  },
  "bus_MGB_142": {
@@ -3974,6 +6164,28 @@
    18918621,
    18918622,
    18918623
+  ],
+  "enden": [
+   [
+    46.4065,
+    8.1345,
+    "Fiesch Bahnhof (Bus)"
+   ],
+   [
+    46.3191,
+    7.9872,
+    "Brig Bahnhof"
+   ],
+   [
+    46.5336,
+    8.3509,
+    "Oberwald, Schulhaus"
+   ],
+   [
+    46.4062,
+    8.1344,
+    "Fiesch Bahnhof (Bus)"
+   ]
   ]
  },
  "bus_LTUO_LTUO": {
@@ -4000,6 +6212,18 @@
   "relationen": [
    18950126,
    18950127
+  ],
+  "enden": [
+   [
+    46.2828,
+    7.6954,
+    "Oberems, Seilbahn"
+   ],
+   [
+    46.2119,
+    7.7063,
+    "Gruben, Turtmanntal"
+   ]
   ]
  },
  "bus_Funiculaire_St_Luc_Chandolin_NAV_A": {
@@ -4024,6 +6248,13 @@
   ],
   "relationen": [
    18950280
+  ],
+  "enden": [
+   [
+    46.2196,
+    7.6025,
+    "Funiculaire"
+   ]
   ]
  },
  "bus_Funiculaire_St_Luc_Chandolin_NAV_M": {
@@ -4048,6 +6279,13 @@
   ],
   "relationen": [
    18950281
+  ],
+  "enden": [
+   [
+    46.2196,
+    7.6025,
+    "Funiculaire"
+   ]
   ]
  },
  "bus_PostAuto_AG_456~46.16_7.61": {
@@ -4074,6 +6312,13 @@
   "relationen": [
    18973826,
    18973827
+  ],
+  "enden": [
+   [
+    46.1736,
+    7.5714,
+    "Grimentz, Le Boccard"
+   ]
   ]
  },
  "bus_PostAuto_AG_457": {
@@ -4100,6 +6345,18 @@
   "relationen": [
    18975254,
    18975255
+  ],
+  "enden": [
+   [
+    46.256,
+    7.5296,
+    "Vercorin Poste"
+   ],
+   [
+    46.2154,
+    7.5854,
+    "Vissoie, poste"
+   ]
   ]
  },
  "bus_SMC_436": {
@@ -4126,6 +6383,18 @@
   "relationen": [
    19437390,
    20784675
+  ],
+  "enden": [
+   [
+    46.3132,
+    7.4894,
+    "Crans-Montana, gare"
+   ],
+   [
+    46.3118,
+    7.4906,
+    "Crans-Montana, Marigny"
+   ]
   ]
  },
  "tram_ohne_Betreiber_Riffelalptram": {
@@ -4151,6 +6420,18 @@
   "relationen": [
    20355768,
    20823879
+  ],
+  "enden": [
+   [
+    46.0048,
+    7.7543,
+    "Riffelalp"
+   ],
+   [
+    46.0019,
+    7.7509,
+    "Riffelalp - Resort"
+   ]
   ]
  },
  "bus_Aletsch_Express_Riederalp_Bettmeralp_641": {
@@ -4177,6 +6458,18 @@
   "relationen": [
    21297796,
    21297797
+  ],
+  "enden": [
+   [
+    46.3761,
+    8.0261,
+    "Riederalp West"
+   ],
+   [
+    46.3926,
+    8.0645,
+    "Gondelbahn Bettmerhorn"
+   ]
   ]
  }
 }

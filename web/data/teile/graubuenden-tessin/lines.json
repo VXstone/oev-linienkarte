@@ -25,6 +25,23 @@
    12245252,
    12245253,
    12245254
+  ],
+  "enden": [
+   [
+    46.7546,
+    9.0625,
+    "Tavanasa-Breil/Brigels,staziun"
+   ],
+   [
+    46.769,
+    9.0568,
+    "Breil/Brigels, S. Giacun"
+   ],
+   [
+    46.7675,
+    9.0626,
+    "Breil/Brigels, casa communala"
+   ]
   ]
  },
  "bus_TPL_7": {
@@ -51,6 +68,23 @@
   "relationen": [
    147472,
    17014567
+  ],
+  "enden": [
+   [
+    46.0059,
+    8.9525,
+    "Lugano Centro"
+   ],
+   [
+    46.0196,
+    8.974,
+    "Piazza di Giro"
+   ],
+   [
+    46.0195,
+    8.9741,
+    "Piazza di Giro"
+   ]
   ]
  },
  "bus_TPL_2": {
@@ -77,6 +111,23 @@
   "relationen": [
    147477,
    147538
+  ],
+  "enden": [
+   [
+    45.9885,
+    8.9413,
+    "Carzo"
+   ],
+   [
+    46.0016,
+    8.9751,
+    "Castagnola Capolinea"
+   ],
+   [
+    45.9884,
+    8.9413,
+    "Carzo"
+   ]
   ]
  },
  "bus_TPL_5": {
@@ -103,6 +154,28 @@
   "relationen": [
    147489,
    17006155
+  ],
+  "enden": [
+   [
+    46.0158,
+    8.9715,
+    "San Siro"
+   ],
+   [
+    46.0361,
+    8.9244,
+    "Uovo di Manno"
+   ],
+   [
+    46.0361,
+    8.9245,
+    "Uovo di Manno"
+   ],
+   [
+    46.0159,
+    8.9715,
+    "San Siro"
+   ]
   ]
  },
  "bus_TPL_4": {
@@ -133,6 +206,33 @@
    17005720,
    17006097,
    17006098
+  ],
+  "enden": [
+   [
+    46.0058,
+    8.9523,
+    "Lugano Centro"
+   ],
+   [
+    46.0407,
+    8.9672,
+    "Ganna"
+   ],
+   [
+    46.041,
+    8.9674,
+    "Ganna"
+   ],
+   [
+    46.0329,
+    8.9521,
+    "Studio TV"
+   ],
+   [
+    46.0329,
+    8.9522,
+    "Studio TV"
+   ]
   ]
  },
  "bus_SNL_439": {
@@ -159,6 +259,23 @@
   "relationen": [
    152495,
    20277232
+  ],
+  "enden": [
+   [
+    46.0055,
+    8.9528,
+    "Lugano Centro"
+   ],
+   [
+    45.9705,
+    8.9705,
+    "Campione Casino"
+   ],
+   [
+    46.0055,
+    8.9529,
+    "Lugano Centro"
+   ]
   ]
  },
  "bus_PostAuto_AG_431~45.96_8.93": {
@@ -189,6 +306,33 @@
    20822363,
    20822364,
    20822365
+  ],
+  "enden": [
+   [
+    46.0076,
+    8.9536,
+    "Autosilo Balestra"
+   ],
+   [
+    45.9529,
+    8.9651,
+    "Autostrada"
+   ],
+   [
+    45.9526,
+    8.9085,
+    "Casoro, Paese"
+   ],
+   [
+    45.9694,
+    8.9257,
+    "Grancia, Centro Commerciale 2"
+   ],
+   [
+    46.0076,
+    8.9535,
+    "Autosilo Balestra"
+   ]
   ]
  },
  "bus_PostAuto_AG_434~45.98_8.94": {
@@ -215,6 +359,23 @@
   "relationen": [
    152737,
    16898337
+  ],
+  "enden": [
+   [
+    46.0076,
+    8.9536,
+    "Autosilo Balestra"
+   ],
+   [
+    45.9574,
+    8.936,
+    "Carona Paese"
+   ],
+   [
+    46.0076,
+    8.9535,
+    "Autosilo Balestra"
+   ]
   ]
  },
  "bus_PostAuto_AG_447": {
@@ -241,6 +402,23 @@
   "relationen": [
    152739,
    18440333
+  ],
+  "enden": [
+   [
+    46.0577,
+    8.9892,
+    "Sonvico Stazione ARL"
+   ],
+   [
+    46.0662,
+    8.966,
+    "Tesserete Stazione"
+   ],
+   [
+    46.0577,
+    8.9891,
+    "Sonvico Stazione ARL"
+   ]
   ]
  },
  "bus_PostAuto_AG_448": {
@@ -270,6 +448,18 @@
    152742,
    18437687,
    18437701
+  ],
+  "enden": [
+   [
+    46.0882,
+    9.0491,
+    "Maglio di Colla, Paese"
+   ],
+   [
+    46.0667,
+    8.9663,
+    "Tesserete Paese"
+   ]
   ]
  },
  "bus_BuS_2": {
@@ -300,6 +490,23 @@
    9065062,
    9065063,
    9065064
+  ],
+  "enden": [
+   [
+    46.8705,
+    9.5441,
+    "Fürstenwald"
+   ],
+   [
+    46.8581,
+    9.5063,
+    "Obere Au"
+   ],
+   [
+    46.8604,
+    9.5464,
+    "Kleinwaldegg"
+   ]
   ]
  },
  "bus_PostAuto_AG_3": {
@@ -334,6 +541,28 @@
    9168540,
    12190675,
    12190676
+  ],
+  "enden": [
+   [
+    46.8629,
+    9.5156,
+    "Austrasse"
+   ],
+   [
+    46.9281,
+    9.535,
+    "Untervaz, Dorf"
+   ],
+   [
+    46.8756,
+    9.5235,
+    "Haldenstein, Usserdorfstrasse"
+   ],
+   [
+    46.9018,
+    9.5552,
+    "Cholplatzweg"
+   ]
   ]
  },
  "bus_BuS_4": {
@@ -360,6 +589,18 @@
   "relationen": [
    157110,
    9062177
+  ],
+  "enden": [
+   [
+    46.8722,
+    9.5385,
+    "Seniorenzentrum Cadonau"
+   ],
+   [
+    46.863,
+    9.5156,
+    "Austrasse"
+   ]
   ]
  },
  "bus_ARL_441": {
@@ -386,6 +627,23 @@
   "relationen": [
    158836,
    20276596
+  ],
+  "enden": [
+   [
+    46.0059,
+    8.9525,
+    "Lugano Centro"
+   ],
+   [
+    46.0399,
+    8.9326,
+    "Lamone-Cadempino Stazione"
+   ],
+   [
+    46.0399,
+    8.9327,
+    "Lamone-Cadempino Stazione"
+   ]
   ]
  },
  "bus_ARL_461": {
@@ -420,6 +678,38 @@
    20276590,
    20276591,
    20276593
+  ],
+  "enden": [
+   [
+    46.0542,
+    8.9941,
+    "Villa Luganese Paese"
+   ],
+   [
+    46.0662,
+    8.966,
+    "Tesserete Stazione"
+   ],
+   [
+    46.0662,
+    8.9659,
+    "Tesserete Stazione"
+   ],
+   [
+    46.0059,
+    8.9525,
+    "Lugano Centro"
+   ],
+   [
+    46.0059,
+    8.9523,
+    "Lugano Centro"
+   ],
+   [
+    46.0542,
+    8.9942,
+    "Villa Luganese Paese"
+   ]
   ]
  },
  "bus_TPL_9": {
@@ -446,6 +736,28 @@
   "relationen": [
    172431,
    17058982
+  ],
+  "enden": [
+   [
+    46.0128,
+    8.9664,
+    "Viganello Centro"
+   ],
+   [
+    46.0196,
+    8.9841,
+    "Cureggia Paese"
+   ],
+   [
+    46.0197,
+    8.9841,
+    "Cureggia Paese"
+   ],
+   [
+    46.0123,
+    8.9656,
+    "Viganello Centro"
+   ]
   ]
  },
  "bus_PostAuto_AG_442": {
@@ -472,6 +784,28 @@
   "relationen": [
    172741,
    20743937
+  ],
+  "enden": [
+   [
+    46.0076,
+    8.9536,
+    "Autosilo Balestra"
+   ],
+   [
+    46.0662,
+    8.966,
+    "Tesserete Stazione"
+   ],
+   [
+    46.0662,
+    8.9659,
+    "Tesserete Stazione"
+   ],
+   [
+    46.0076,
+    8.9535,
+    "Autosilo Balestra"
+   ]
   ]
  },
  "bus_PostAuto_AG_446": {
@@ -498,6 +832,23 @@
   "relationen": [
    172816,
    20824631
+  ],
+  "enden": [
+   [
+    46.0662,
+    8.9659,
+    "Tesserete Stazione"
+   ],
+   [
+    46.0845,
+    8.9721,
+    "Lelgio, Paese"
+   ],
+   [
+    46.0662,
+    8.966,
+    "Tesserete Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_423": {
@@ -524,6 +875,23 @@
   "relationen": [
    180423,
    20825551
+  ],
+  "enden": [
+   [
+    45.9817,
+    8.8838,
+    "Magliaso, Stazione"
+   ],
+   [
+    46.0448,
+    8.9335,
+    "Lamone Paese"
+   ],
+   [
+    46.0404,
+    8.9322,
+    "Lamone-Cadempino Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_454~46.12_8.96": {
@@ -550,6 +918,28 @@
   "relationen": [
    180480,
    18442677
+  ],
+  "enden": [
+   [
+    46.1241,
+    8.9247,
+    "Rivera-Bironico Posta/FFS"
+   ],
+   [
+    46.1319,
+    8.9908,
+    "Piazzale"
+   ],
+   [
+    46.132,
+    8.9906,
+    "Piazzale"
+   ],
+   [
+    46.1241,
+    8.9249,
+    "Rivera-Bironico Posta/FFS"
+   ]
   ]
  },
  "bus_PostAuto_AG_532": {
@@ -576,6 +966,28 @@
   "relationen": [
    181036,
    5754134
+  ],
+  "enden": [
+   [
+    45.9041,
+    8.9795,
+    "Capolago Stazione"
+   ],
+   [
+    45.9039,
+    8.9005,
+    "Porto Ceresio Stazione"
+   ],
+   [
+    45.9039,
+    8.9006,
+    "Porto Ceresio Stazione"
+   ],
+   [
+    45.904,
+    8.9794,
+    "Capolago Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_445~46.02_8.93": {
@@ -602,6 +1014,28 @@
   "relationen": [
    181043,
    20743938
+  ],
+  "enden": [
+   [
+    46.0403,
+    8.9321,
+    "Lamone-Cadempino Stazione"
+   ],
+   [
+    46.0076,
+    8.9535,
+    "Autosilo Balestra"
+   ],
+   [
+    46.0076,
+    8.9536,
+    "Autosilo Balestra"
+   ],
+   [
+    46.0404,
+    8.9322,
+    "Lamone-Cadempino Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_427": {
@@ -628,6 +1062,18 @@
   "relationen": [
    181785,
    20825062
+  ],
+  "enden": [
+   [
+    45.9817,
+    8.8838,
+    "Magliaso, Stazione"
+   ],
+   [
+    46.0214,
+    8.8901,
+    "Cademario, Kurhaus"
+   ]
   ]
  },
  "bus_PostAuto_AG_422": {
@@ -654,6 +1100,23 @@
   "relationen": [
    191366,
    20704734
+  ],
+  "enden": [
+   [
+    46.0076,
+    8.9536,
+    "Autosilo Balestra"
+   ],
+   [
+    46.0214,
+    8.8901,
+    "Cademario, Kurhaus"
+   ],
+   [
+    46.0076,
+    8.9535,
+    "Autosilo Balestra"
+   ]
   ]
  },
  "bus_PostAuto_AG_424~46.00_8.88": {
@@ -680,6 +1143,18 @@
   "relationen": [
    192619,
    20825829
+  ],
+  "enden": [
+   [
+    45.9964,
+    8.9011,
+    "Agno, Stazione"
+   ],
+   [
+    46.0214,
+    8.8901,
+    "Cademario, Kurhaus"
+   ]
   ]
  },
  "bus_TPL_12": {
@@ -706,6 +1181,23 @@
   "relationen": [
    281133,
    15792561
+  ],
+  "enden": [
+   [
+    46.0059,
+    8.9525,
+    "Lugano Centro"
+   ],
+   [
+    46.0107,
+    8.9959,
+    "Brè Paese"
+   ],
+   [
+    46.0108,
+    8.9959,
+    "Brè Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_457~47.01_9.49": {
@@ -732,6 +1224,23 @@
   "relationen": [
    313459,
    12007218
+  ],
+  "enden": [
+   [
+    47.0099,
+    9.5053,
+    "Bad Ragaz Bahnhof"
+   ],
+   [
+    47.0171,
+    9.4736,
+    "Pizolbahn"
+   ],
+   [
+    47.0171,
+    9.4737,
+    "Pizolbahn"
+   ]
   ]
  },
  "bus_PostAuto_AG_453~46.99_9.49": {
@@ -758,6 +1267,28 @@
   "relationen": [
    313461,
    11999929
+  ],
+  "enden": [
+   [
+    46.9743,
+    9.4878,
+    "Altes Bad"
+   ],
+   [
+    47.0103,
+    9.5048,
+    "Bad Ragaz Bahnhof"
+   ],
+   [
+    47.0102,
+    9.5048,
+    "Bad Ragaz Bahnhof"
+   ],
+   [
+    46.9743,
+    9.4879,
+    "Altes Bad"
+   ]
   ]
  },
  "bus_PostAuto_AG_923~46.80_10.31": {
@@ -792,6 +1323,48 @@
    12293265,
    12293266,
    12293267
+  ],
+  "enden": [
+   [
+    46.8163,
+    10.3634,
+    "Sur En"
+   ],
+   [
+    46.7774,
+    10.2603,
+    "Fontana"
+   ],
+   [
+    46.7941,
+    10.2875,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.8169,
+    10.3375,
+    "Sent Plaz"
+   ],
+   [
+    46.7773,
+    10.2604,
+    "Fontana"
+   ],
+   [
+    46.7941,
+    10.2874,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.8163,
+    10.3635,
+    "Sur En"
+   ],
+   [
+    46.8169,
+    10.3376,
+    "Sent Plaz"
+   ]
   ]
  },
  "bus_PostAuto_AG_631": {
@@ -818,6 +1391,18 @@
   "relationen": [
    1126984,
    12278732
+  ],
+  "enden": [
+   [
+    46.0075,
+    8.9465,
+    "Lugano Stazione Nord"
+   ],
+   [
+    46.4976,
+    9.8448,
+    "St. Moritz Bahnhof"
+   ]
   ]
  },
  "bus_ASF_Autolinee_N1": {
@@ -844,6 +1429,23 @@
   "relationen": [
    1359298,
    5509810
+  ],
+  "enden": [
+   [
+    45.8073,
+    9.0511,
+    "San Fermo - Via Roma"
+   ],
+   [
+    45.8321,
+    9.0325,
+    "Chiasso Stazione"
+   ],
+   [
+    45.8072,
+    9.0511,
+    "San Fermo - Via Roma"
+   ]
   ]
  },
  "bus_BuS_606": {
@@ -870,6 +1472,28 @@
   "relationen": [
    1389951,
    12182196
+  ],
+  "enden": [
+   [
+    46.5731,
+    9.9345,
+    "Chamues-ch Plaz"
+   ],
+   [
+    46.4977,
+    9.8452,
+    "St. Moritz Bahnhof"
+   ],
+   [
+    46.4976,
+    9.8448,
+    "St. Moritz Bahnhof"
+   ],
+   [
+    46.573,
+    9.9345,
+    "Chamues-ch Plaz"
+   ]
   ]
  },
  "bus_PostAuto_AG_624~46.34_9.54": {
@@ -896,6 +1520,28 @@
   "relationen": [
    1656135,
    12278858
+  ],
+  "enden": [
+   [
+    46.3413,
+    9.5377,
+    "Soglio Paese"
+   ],
+   [
+    46.3383,
+    9.5564,
+    "Promontogno Posta"
+   ],
+   [
+    46.3382,
+    9.5564,
+    "Promontogno Posta"
+   ],
+   [
+    46.3413,
+    9.5376,
+    "Soglio Paese"
+   ]
   ]
  },
  "bus_BGB_592": {
@@ -922,6 +1568,18 @@
   "relationen": [
    1749747,
    12270491
+  ],
+  "enden": [
+   [
+    46.6314,
+    9.7462,
+    "Bergün/Bravuogn, staziun"
+   ],
+   [
+    46.6456,
+    9.8274,
+    "Bergün/Bravuogn, Tuors Chants"
+   ]
   ]
  },
  "bus_BGB_591": {
@@ -948,6 +1606,18 @@
   "relationen": [
    1752173,
    12270476
+  ],
+  "enden": [
+   [
+    46.6288,
+    9.7468,
+    "Bergün/Bravuogn, posta"
+   ],
+   [
+    46.651,
+    9.7313,
+    "Stugl/Stuls, Dorf"
+   ]
   ]
  },
  "bus_Tiroler_Linien_Bus_GmbH_210": {
@@ -974,6 +1644,28 @@
   "relationen": [
    1766396,
    1766506
+  ],
+  "enden": [
+   [
+    46.8947,
+    10.4988,
+    "Nauders Unterdorf"
+   ],
+   [
+    47.1486,
+    10.5781,
+    "Landeck-Zams Bahnhof (Busbahnhof)"
+   ],
+   [
+    47.1487,
+    10.5783,
+    "Landeck-Zams Bahnhof"
+   ],
+   [
+    46.888,
+    10.5011,
+    "Mühle"
+   ]
   ]
  },
  "bus_PostAuto_AG_81": {
@@ -1010,6 +1702,23 @@
    12209606,
    18850007,
    18850008
+  ],
+  "enden": [
+   [
+    46.8529,
+    9.5274,
+    "Chur, Postautostation"
+   ],
+   [
+    46.8064,
+    9.2582,
+    "Laax GR, posta"
+   ],
+   [
+    46.8005,
+    9.2321,
+    "Falera, center"
+   ]
   ]
  },
  "bus_PostAuto_AG_443": {
@@ -1036,6 +1745,23 @@
   "relationen": [
    2106462,
    20743934
+  ],
+  "enden": [
+   [
+    46.0076,
+    8.9536,
+    "Autosilo Balestra"
+   ],
+   [
+    46.0369,
+    8.955,
+    "Comano, Chiesa"
+   ],
+   [
+    46.0076,
+    8.9535,
+    "Autosilo Balestra"
+   ]
   ]
  },
  "bus_PostAuto_AG_701": {
@@ -1062,6 +1788,23 @@
   "relationen": [
    2257824,
    12285472
+  ],
+  "enden": [
+   [
+    46.5338,
+    9.8731,
+    "Samedan Bahnhof"
+   ],
+   [
+    46.2912,
+    10.0782,
+    "Le Prese Stazione"
+   ],
+   [
+    46.2911,
+    10.0782,
+    "Le Prese Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_851": {
@@ -1088,6 +1831,23 @@
   "relationen": [
    2423958,
    12290083
+  ],
+  "enden": [
+   [
+    46.7716,
+    10.1507,
+    "Guarda Staziun"
+   ],
+   [
+    46.7755,
+    10.1526,
+    "Guarda Cumün"
+   ],
+   [
+    46.7756,
+    10.1526,
+    "Guarda Cumün"
+   ]
   ]
  },
  "bus_STPS_561_A807": {
@@ -1114,6 +1874,18 @@
   "relationen": [
    2455321,
    12270023
+  ],
+  "enden": [
+   [
+    46.5522,
+    9.3195,
+    "Splügen, Dorf"
+   ],
+   [
+    46.3202,
+    9.4052,
+    "Chiavenna Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_811": {
@@ -1140,6 +1912,23 @@
   "relationen": [
    2458019,
    12289360
+  ],
+  "enden": [
+   [
+    46.6981,
+    10.0902,
+    "Zernez Staziun"
+   ],
+   [
+    46.6841,
+    10.5487,
+    "Mals, Bahnhof - Malles Venosta, Stazione"
+   ],
+   [
+    46.6981,
+    10.0901,
+    "Zernez Staziun"
+   ]
   ]
  },
  "bus_ASL_815": {
@@ -1166,6 +1955,28 @@
   "relationen": [
    2458020,
    12289515
+  ],
+  "enden": [
+   [
+    46.6981,
+    10.0902,
+    "Zernez Staziun"
+   ],
+   [
+    46.5368,
+    10.1365,
+    "Bus Station, Isola/Prestefan"
+   ],
+   [
+    46.5367,
+    10.1366,
+    "Centro Bus Station"
+   ],
+   [
+    46.6981,
+    10.0901,
+    "Zernez Staziun"
+   ]
   ]
  },
  "bus_PostAuto_AG_832~46.61_10.38": {
@@ -1192,6 +2003,23 @@
   "relationen": [
    2458041,
    12290070
+  ],
+  "enden": [
+   [
+    46.6083,
+    10.3727,
+    "Fuldera Cumün"
+   ],
+   [
+    46.6233,
+    10.3688,
+    "Lü Cumün"
+   ],
+   [
+    46.6082,
+    10.3727,
+    "Fuldera Cumün"
+   ]
   ]
  },
  "bus_PostAuto_AG_831~46.60_10.39": {
@@ -1218,6 +2046,28 @@
   "relationen": [
    2458042,
    12290066
+  ],
+  "enden": [
+   [
+    46.6083,
+    10.3727,
+    "Fuldera Cumün"
+   ],
+   [
+    46.5823,
+    10.3898,
+    "Pra da Vau"
+   ],
+   [
+    46.5822,
+    10.3898,
+    "Pra da Vau"
+   ],
+   [
+    46.6082,
+    10.3727,
+    "Fuldera Cumün"
+   ]
   ]
  },
  "bus_Tiroler_Linien_Bus_GmbH_273": {
@@ -1244,6 +2094,18 @@
   "relationen": [
    2459150,
    9346448
+  ],
+  "enden": [
+   [
+    46.6841,
+    10.5487,
+    "Mals, Bahnhof - Malles Venosta, Stazione"
+   ],
+   [
+    47.1487,
+    10.5783,
+    "Landeck-Zams Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_921": {
@@ -1282,6 +2144,48 @@
    12293174,
    12293175,
    12293418
+  ],
+  "enden": [
+   [
+    46.7928,
+    10.2471,
+    "Ftan Cumün"
+   ],
+   [
+    46.9451,
+    10.3622,
+    "Samnaun-Dorf Post"
+   ],
+   [
+    46.7941,
+    10.2874,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.7941,
+    10.2875,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.8843,
+    10.4639,
+    "Martina"
+   ],
+   [
+    46.9451,
+    10.362,
+    "Samnaun-Dorf Post"
+   ],
+   [
+    46.7929,
+    10.2471,
+    "Ftan Cumün"
+   ],
+   [
+    46.8843,
+    10.4638,
+    "Martina"
+   ]
   ]
  },
  "bus_PostAuto_AG_821": {
@@ -1308,6 +2212,23 @@
   "relationen": [
    2462307,
    12289916
+  ],
+  "enden": [
+   [
+    46.2147,
+    10.1671,
+    "Tirano Stazione"
+   ],
+   [
+    46.2146,
+    10.1671,
+    "Tirano Stazione"
+   ],
+   [
+    46.6293,
+    10.4486,
+    "Clostra Son Jon"
+   ]
   ]
  },
  "bus_PostAuto_AG_431": {
@@ -1338,6 +2259,28 @@
    12243426,
    12243427,
    12243428
+  ],
+  "enden": [
+   [
+    46.5776,
+    9.123,
+    "Vals, Zervreila"
+   ],
+   [
+    46.7752,
+    9.208,
+    "Ilanz, Bahnhof/Post"
+   ],
+   [
+    46.7752,
+    9.2071,
+    "Ilanz, Bahnhof/Post"
+   ],
+   [
+    46.6189,
+    9.1806,
+    "Vals, Post"
+   ]
   ]
  },
  "bus_ASF_Autolinee_N12": {
@@ -1364,6 +2307,18 @@
   "relationen": [
    2597079,
    6389981
+  ],
+  "enden": [
+   [
+    45.7904,
+    9.0842,
+    "Como - Camerlata (Distributore)"
+   ],
+   [
+    45.8351,
+    9.0643,
+    "Como - Friuli (Tavernola)"
+   ]
   ]
  },
  "bus_PostAuto_AG_82~46.82_9.27": {
@@ -1390,6 +2345,18 @@
   "relationen": [
    2620947,
    10927278
+  ],
+  "enden": [
+   [
+    46.8398,
+    9.308,
+    "Fidaz, Dorf"
+   ],
+   [
+    46.8005,
+    9.2321,
+    "Falera, center"
+   ]
   ]
  },
  "bus_Ming_Bus_AG_621": {
@@ -1416,6 +2383,13 @@
   "relationen": [
    2660653,
    12278107
+  ],
+  "enden": [
+   [
+    46.4325,
+    9.7727,
+    "Furtschellasbahn"
+   ]
   ]
  },
  "bus_PostAuto_AG_183": {
@@ -1442,6 +2416,18 @@
   "relationen": [
    2682945,
    12216688
+  ],
+  "enden": [
+   [
+    46.7919,
+    9.8207,
+    "Davos Platz, Bahnhof"
+   ],
+   [
+    46.7274,
+    9.558,
+    "Lenzerheide/Lai, Post"
+   ]
   ]
  },
  "bus_PostAuto_AG_422~46.78_9.20": {
@@ -1468,6 +2454,18 @@
   "relationen": [
    2690081,
    12241380
+  ],
+  "enden": [
+   [
+    46.7752,
+    9.2071,
+    "Ilanz, Bahnhof/Post"
+   ],
+   [
+    46.7901,
+    9.2026,
+    "Ladir, vitg"
+   ]
   ]
  },
  "bus_PostAuto_AG_421": {
@@ -1494,6 +2492,18 @@
   "relationen": [
    2690158,
    12241332
+  ],
+  "enden": [
+   [
+    46.7752,
+    9.2071,
+    "Ilanz, Bahnhof/Post"
+   ],
+   [
+    46.7909,
+    9.1632,
+    "Siat, vitg"
+   ]
   ]
  },
  "bus_PostAuto_AG_913": {
@@ -1520,6 +2530,28 @@
   "relationen": [
    2695617,
    12290212
+  ],
+  "enden": [
+   [
+    46.7941,
+    10.2875,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.7154,
+    10.3346,
+    "S-charl"
+   ],
+   [
+    46.7155,
+    10.3347,
+    "S-charl"
+   ],
+   [
+    46.7941,
+    10.2874,
+    "Scuol-Tarasp, staziun"
+   ]
   ]
  },
  "bus_VBD_301": {
@@ -1554,6 +2586,33 @@
    12236124,
    12236125,
    12236126
+  ],
+  "enden": [
+   [
+    46.8397,
+    9.8707,
+    "Landhaus Laret"
+   ],
+   [
+    46.7407,
+    9.7779,
+    "Davos Glaris, Ortolfi"
+   ],
+   [
+    46.7881,
+    9.8144,
+    "Davos Platz, Spital"
+   ],
+   [
+    46.8096,
+    9.8415,
+    "Bahnhof Davos Dorf"
+   ],
+   [
+    46.8324,
+    9.8535,
+    "Davos Wolfgang"
+   ]
   ]
  },
  "bus_FART_1": {
@@ -1580,6 +2639,28 @@
   "relationen": [
    3136622,
    17909194
+  ],
+  "enden": [
+   [
+    46.1707,
+    8.8656,
+    "Centro Professionale"
+   ],
+   [
+    46.1695,
+    8.7605,
+    "Sottochiesa"
+   ],
+   [
+    46.1695,
+    8.7604,
+    "Sottochiesa"
+   ],
+   [
+    46.1707,
+    8.8657,
+    "Centro Professionale"
+   ]
   ]
  },
  "bus_PostAuto_AG_552~46.51_9.48": {
@@ -1606,6 +2687,18 @@
   "relationen": [
    3252501,
    12269312
+  ],
+  "enden": [
+   [
+    46.6051,
+    9.4268,
+    "Andeer, Heilbad"
+   ],
+   [
+    46.4454,
+    9.58,
+    "Juf"
+   ]
   ]
  },
  "bus_PostAuto_AG_401": {
@@ -1642,6 +2735,38 @@
    12236831,
    12236832,
    12236896
+  ],
+  "enden": [
+   [
+    46.6248,
+    9.2766,
+    "Thalkirch, Turrahus"
+   ],
+   [
+    46.8073,
+    9.3101,
+    "Versam-Safien, Bahnhof"
+   ],
+   [
+    46.7925,
+    9.337,
+    "Versam Post"
+   ],
+   [
+    46.7466,
+    9.3385,
+    "Tenna, Post"
+   ],
+   [
+    46.7445,
+    9.3499,
+    "Tenna, Abzweigung"
+   ],
+   [
+    46.7514,
+    9.3421,
+    "Tenna, Solarskilift"
+   ]
   ]
  },
  "bus_PostAuto_AG_901": {
@@ -1666,6 +2791,18 @@
   ],
   "relationen": [
    3258125
+  ],
+  "enden": [
+   [
+    46.7941,
+    10.2875,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.7941,
+    10.2874,
+    "Scuol-Tarasp, staziun"
+   ]
   ]
  },
  "bus_FART_7": {
@@ -1692,6 +2829,18 @@
   "relationen": [
    3326710,
    17909193
+  ],
+  "enden": [
+   [
+    46.1721,
+    8.8004,
+    "Piazza Stazione"
+   ],
+   [
+    46.1722,
+    8.8005,
+    "Piazza Stazione"
+   ]
   ]
  },
  "bus_FART_4": {
@@ -1720,6 +2869,28 @@
    3326735,
    17902638,
    17902639
+  ],
+  "enden": [
+   [
+    46.1622,
+    8.8002,
+    "Residenza Lido"
+   ],
+   [
+    46.1829,
+    8.8142,
+    "Brione Chiesa"
+   ],
+   [
+    46.1829,
+    8.8144,
+    "Brione Chiesa"
+   ],
+   [
+    46.1567,
+    8.8011,
+    "Delta Maggia"
+   ]
   ]
  },
  "bus_FART_315": {
@@ -1746,6 +2917,23 @@
   "relationen": [
    3326943,
    17902864
+  ],
+  "enden": [
+   [
+    46.1726,
+    8.801,
+    "Locarno Stazione"
+   ],
+   [
+    46.3448,
+    8.6069,
+    "Cavergno Paese"
+   ],
+   [
+    46.3448,
+    8.6068,
+    "Cavergno Paese"
+   ]
   ]
  },
  "bus_FART_311": {
@@ -1772,6 +2960,18 @@
   "relationen": [
    3326983,
    9629334
+  ],
+  "enden": [
+   [
+    46.1661,
+    8.7933,
+    "Rotonda"
+   ],
+   [
+    46.1945,
+    9.0279,
+    "Bellinzona Stazione"
+   ]
   ]
  },
  "bus_FART_312": {
@@ -1798,6 +2998,18 @@
   "relationen": [
    3327025,
    17902866
+  ],
+  "enden": [
+   [
+    46.1661,
+    8.7933,
+    "Rotonda"
+   ],
+   [
+    46.2108,
+    8.848,
+    "Mergoscia Posta"
+   ]
   ]
  },
  "bus_FART_314": {
@@ -1824,6 +3036,28 @@
   "relationen": [
    3327043,
    17909192
+  ],
+  "enden": [
+   [
+    46.1727,
+    8.801,
+    "Locarno Stazione"
+   ],
+   [
+    46.144,
+    8.7277,
+    "Ronco sopra Ascona Chiesa"
+   ],
+   [
+    46.144,
+    8.7278,
+    "Ronco sopra Ascona Chiesa"
+   ],
+   [
+    46.1726,
+    8.801,
+    "Locarno Stazione"
+   ]
   ]
  },
  "bus_FART_316": {
@@ -1851,6 +3085,28 @@
    3327056,
    17902862,
    17902863
+  ],
+  "enden": [
+   [
+    46.1727,
+    8.801,
+    "Locarno Stazione"
+   ],
+   [
+    46.107,
+    8.7001,
+    "Co' di Campo"
+   ],
+   [
+    46.107,
+    8.7002,
+    "Co' di Campo"
+   ],
+   [
+    46.1726,
+    8.801,
+    "Locarno Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_321~46.24_8.83": {
@@ -1881,6 +3137,33 @@
    20672443,
    20672444,
    20672445
+  ],
+  "enden": [
+   [
+    46.1727,
+    8.801,
+    "Locarno Stazione"
+   ],
+   [
+    46.3499,
+    8.7889,
+    "Sonogno"
+   ],
+   [
+    46.3499,
+    8.7887,
+    "Sonogno"
+   ],
+   [
+    46.1709,
+    8.8561,
+    "Brere"
+   ],
+   [
+    46.1726,
+    8.801,
+    "Locarno Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_324": {
@@ -1907,6 +3190,18 @@
   "relationen": [
    3331774,
    17909191
+  ],
+  "enden": [
+   [
+    46.1726,
+    8.801,
+    "Locarno Stazione"
+   ],
+   [
+    46.2004,
+    8.5682,
+    "Spruga"
+   ]
   ]
  },
  "bus_PostAuto_AG_325": {
@@ -1933,6 +3228,18 @@
   "relationen": [
    3331792,
    17909190
+  ],
+  "enden": [
+   [
+    46.2018,
+    8.6225,
+    "Russo"
+   ],
+   [
+    46.2333,
+    8.5674,
+    "Funivia Salei"
+   ]
   ]
  },
  "bus_PostAuto_AG_516": {
@@ -1959,6 +3266,23 @@
   "relationen": [
    4110035,
    16901472
+  ],
+  "enden": [
+   [
+    45.9014,
+    9.0431,
+    "Muggio Paese"
+   ],
+   [
+    45.9148,
+    9.0327,
+    "Roncapiano Paese"
+   ],
+   [
+    45.9013,
+    9.0431,
+    "Muggio Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_521~45.88_9.03": {
@@ -1985,6 +3309,28 @@
   "relationen": [
    4110201,
    16914417
+  ],
+  "enden": [
+   [
+    45.8618,
+    9.0091,
+    "Castel San Pietro Posta"
+   ],
+   [
+    45.9015,
+    9.0431,
+    "Muggio Paese"
+   ],
+   [
+    45.9012,
+    9.0432,
+    "Muggio Paese"
+   ],
+   [
+    45.8618,
+    9.009,
+    "Castel San Pietro Posta"
+   ]
   ]
  },
  "bus_AMSA_504": {
@@ -2011,6 +3357,23 @@
   "relationen": [
    4118583,
    5739444
+  ],
+  "enden": [
+   [
+    45.8323,
+    9.0319,
+    "Chiasso Stazione"
+   ],
+   [
+    45.8795,
+    8.9854,
+    "Cantine di Sotto"
+   ],
+   [
+    45.8794,
+    8.9855,
+    "Cantine di Sotto"
+   ]
   ]
  },
  "bus_PostAuto_AG_522~45.87_8.99": {
@@ -2037,6 +3400,23 @@
   "relationen": [
    4118912,
    5745320
+  ],
+  "enden": [
+   [
+    45.8695,
+    8.9793,
+    "Mendrisio Stazione"
+   ],
+   [
+    45.8774,
+    8.9921,
+    "Somazzo Paese"
+   ],
+   [
+    45.8775,
+    8.9922,
+    "Somazzo Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_531~45.88_8.98": {
@@ -2063,6 +3443,23 @@
   "relationen": [
    4126024,
    5752527
+  ],
+  "enden": [
+   [
+    45.8629,
+    8.9756,
+    "OSC"
+   ],
+   [
+    45.904,
+    8.9794,
+    "Capolago Stazione"
+   ],
+   [
+    45.9041,
+    8.9795,
+    "Capolago Stazione"
+   ]
   ]
  },
  "bus_BuS_608": {
@@ -2093,6 +3490,38 @@
    12183190,
    12273411,
    12273412
+  ],
+  "enden": [
+   [
+    46.5731,
+    9.9345,
+    "Chamues-ch Plaz"
+   ],
+   [
+    46.6382,
+    10.0215,
+    "Cinuos-chel-Brail Staziun"
+   ],
+   [
+    46.6381,
+    10.0214,
+    "Cinuos-chel-Brail Staziun"
+   ],
+   [
+    46.573,
+    9.9345,
+    "Chamues-ch Plaz"
+   ],
+   [
+    46.618,
+    10.0099,
+    "Parc Naziunal"
+   ],
+   [
+    46.6179,
+    10.0099,
+    "Parc Naziunal"
+   ]
   ]
  },
  "bus_PostAuto_AG_331~46.77_9.95": {
@@ -2119,6 +3548,13 @@
   "relationen": [
    4165078,
    12236740
+  ],
+  "enden": [
+   [
+    46.7919,
+    9.8207,
+    "Davos Platz, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_1~46.20_9.03": {
@@ -2145,6 +3581,23 @@
   "relationen": [
    5400338,
    8964003
+  ],
+  "enden": [
+   [
+    46.1638,
+    9.0061,
+    "Camorino Villaggio"
+   ],
+   [
+    46.2246,
+    9.0417,
+    "Castione Stazione"
+   ],
+   [
+    46.1639,
+    9.0061,
+    "Camorino Villaggio"
+   ]
   ]
  },
  "bus_PostAuto_AG_3~46.18_9.01": {
@@ -2171,6 +3624,18 @@
   "relationen": [
    5400361,
    20706107
+  ],
+  "enden": [
+   [
+    46.1552,
+    8.9623,
+    "Centri Commerciali"
+   ],
+   [
+    46.1551,
+    8.9622,
+    "Centri Commerciali"
+   ]
   ]
  },
  "bus_PostAuto_AG_2~46.19_9.01": {
@@ -2197,6 +3662,23 @@
   "relationen": [
    5400493,
    20684339
+  ],
+  "enden": [
+   [
+    46.1945,
+    9.0279,
+    "Bellinzona Stazione"
+   ],
+   [
+    46.174,
+    9.0042,
+    "Giubiasco Stazione"
+   ],
+   [
+    46.1734,
+    9.0034,
+    "Giubiasco Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_4~46.19_9.03": {
@@ -2223,6 +3705,23 @@
   "relationen": [
    5400495,
    20684336
+  ],
+  "enden": [
+   [
+    46.1945,
+    9.0279,
+    "Bellinzona Stazione"
+   ],
+   [
+    46.1881,
+    9.0288,
+    "Castello Sasso Corbaro"
+   ],
+   [
+    46.188,
+    9.0288,
+    "Castello Sasso Corbaro"
+   ]
   ]
  },
  "bus_PostAuto_AG_5": {
@@ -2249,6 +3748,23 @@
   "relationen": [
    5400510,
    20684370
+  ],
+  "enden": [
+   [
+    46.185,
+    9.0282,
+    "Madonna della Neve"
+   ],
+   [
+    46.1945,
+    9.0279,
+    "Bellinzona Stazione"
+   ],
+   [
+    46.1849,
+    9.0282,
+    "Madonna della Neve"
+   ]
   ]
  },
  "bus_PostAuto_AG_212": {
@@ -2275,6 +3791,28 @@
   "relationen": [
    5401694,
    20680354
+  ],
+  "enden": [
+   [
+    46.174,
+    9.0042,
+    "Giubiasco Stazione"
+   ],
+   [
+    46.1683,
+    9.0862,
+    "Carena"
+   ],
+   [
+    46.1683,
+    9.0863,
+    "Carena"
+   ],
+   [
+    46.1734,
+    9.0034,
+    "Giubiasco Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_222~46.27_9.00": {
@@ -2301,6 +3839,23 @@
   "relationen": [
    5401865,
    8997047
+  ],
+  "enden": [
+   [
+    46.3522,
+    8.9739,
+    "Biasca Stazione"
+   ],
+   [
+    46.1938,
+    9.0152,
+    "Espocentro"
+   ],
+   [
+    46.1938,
+    9.0146,
+    "Espocentro"
+   ]
   ]
  },
  "bus_PostAuto_AG_214": {
@@ -2331,6 +3886,23 @@
    8965856,
    17890380,
    17890381
+  ],
+  "enden": [
+   [
+    46.1942,
+    9.0279,
+    "Bellinzona Stazione"
+   ],
+   [
+    46.3898,
+    9.2337,
+    "Mesocco Stazione"
+   ],
+   [
+    46.2246,
+    9.0417,
+    "Castione Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_222": {
@@ -2365,6 +3937,33 @@
    12221000,
    12221001,
    12221002
+  ],
+  "enden": [
+   [
+    46.9141,
+    9.7713,
+    "Küblis, Bahnhof"
+   ],
+   [
+    46.9694,
+    9.8148,
+    "St. Antönien, Platz"
+   ],
+   [
+    46.9715,
+    9.804,
+    "St. Antönien, Bord"
+   ],
+   [
+    46.9264,
+    9.7662,
+    "Pany, Schulhaus"
+   ],
+   [
+    46.9878,
+    9.8478,
+    "St. Antönien, Garstett Parkplatz P6"
+   ]
   ]
  },
  "bus_PostAuto_AG_541~45.93_8.98": {
@@ -2391,6 +3990,23 @@
   "relationen": [
    5662401,
    5754216
+  ],
+  "enden": [
+   [
+    45.904,
+    8.9794,
+    "Capolago Stazione"
+   ],
+   [
+    45.9585,
+    8.9877,
+    "Arogno Paese"
+   ],
+   [
+    45.9041,
+    8.9795,
+    "Capolago Stazione"
+   ]
   ]
  },
  "bus_BuS_601": {
@@ -2421,6 +4037,33 @@
    12173387,
    12273375,
    12273376
+  ],
+  "enden": [
+   [
+    46.4975,
+    9.8449,
+    "St. Moritz Bahnhof"
+   ],
+   [
+    46.4551,
+    9.8142,
+    "Corvatschbahn"
+   ],
+   [
+    46.4552,
+    9.8143,
+    "Corvatschbahn"
+   ],
+   [
+    46.4975,
+    9.845,
+    "St. Moritz Bahnhof"
+   ],
+   [
+    46.4303,
+    9.7651,
+    "Sils/Segl Maria, Posta"
+   ]
   ]
  },
  "bus_AMSA_505": {
@@ -2447,6 +4090,18 @@
   "relationen": [
    5737222,
    5738318
+  ],
+  "enden": [
+   [
+    45.8321,
+    9.0325,
+    "Chiasso Stazione"
+   ],
+   [
+    45.8521,
+    9.0165,
+    "Morbio Inferiore Posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_515~45.87_9.03": {
@@ -2473,6 +4128,28 @@
   "relationen": [
    5737335,
    5738377
+  ],
+  "enden": [
+   [
+    45.8457,
+    9.014,
+    "Serfontana"
+   ],
+   [
+    45.9015,
+    9.0431,
+    "Muggio Paese"
+   ],
+   [
+    45.9012,
+    9.0432,
+    "Muggio Paese"
+   ],
+   [
+    45.8458,
+    9.0139,
+    "Serfontana"
+   ]
   ]
  },
  "bus_AMSA_508": {
@@ -2499,6 +4176,18 @@
   "relationen": [
    5737395,
    5738340
+  ],
+  "enden": [
+   [
+    45.8321,
+    9.0325,
+    "Chiasso Stazione"
+   ],
+   [
+    45.8457,
+    9.014,
+    "Serfontana"
+   ]
   ]
  },
  "bus_AMSA_507": {
@@ -2525,6 +4214,23 @@
   "relationen": [
    5738540,
    5738541
+  ],
+  "enden": [
+   [
+    45.8343,
+    9.0179,
+    "Crocione"
+   ],
+   [
+    45.8457,
+    9.014,
+    "Serfontana"
+   ],
+   [
+    45.8344,
+    9.0178,
+    "Crocione"
+   ]
   ]
  },
  "bus_PostAuto_AG_514": {
@@ -2551,6 +4257,23 @@
   "relationen": [
    5738694,
    5738695
+  ],
+  "enden": [
+   [
+    45.8573,
+    9.038,
+    "Sagno Paese"
+   ],
+   [
+    45.8464,
+    9.0043,
+    "Balerna Stazione"
+   ],
+   [
+    45.8463,
+    9.0043,
+    "Balerna Stazione"
+   ]
   ]
  },
  "bus_AMSA_502": {
@@ -2577,6 +4300,23 @@
   "relationen": [
    5738820,
    5739477
+  ],
+  "enden": [
+   [
+    45.8323,
+    9.0319,
+    "Chiasso Stazione"
+   ],
+   [
+    45.8795,
+    8.9854,
+    "Cantine di Sotto"
+   ],
+   [
+    45.8794,
+    8.9855,
+    "Cantine di Sotto"
+   ]
   ]
  },
  "bus_AMSA_511": {
@@ -2603,6 +4343,28 @@
   "relationen": [
    5739903,
    5739904
+  ],
+  "enden": [
+   [
+    45.8475,
+    9.0341,
+    "Piazza"
+   ],
+   [
+    45.8302,
+    8.9979,
+    "Centro sportivo"
+   ],
+   [
+    45.8301,
+    8.998,
+    "Centro sportivo"
+   ],
+   [
+    45.8477,
+    9.0343,
+    "Piazza"
+   ]
   ]
  },
  "bus_AMSA_503": {
@@ -2629,6 +4391,23 @@
   "relationen": [
    5744937,
    5744938
+  ],
+  "enden": [
+   [
+    45.8521,
+    9.0165,
+    "Morbio Inferiore Posta"
+   ],
+   [
+    45.8795,
+    8.9854,
+    "Cantine di Sotto"
+   ],
+   [
+    45.8794,
+    8.9855,
+    "Cantine di Sotto"
+   ]
   ]
  },
  "bus_PostAuto_AG_513~45.85_9.02": {
@@ -2655,6 +4434,18 @@
   "relationen": [
    5745038,
    5745083
+  ],
+  "enden": [
+   [
+    45.8695,
+    8.9793,
+    "Mendrisio Stazione"
+   ],
+   [
+    45.8321,
+    9.0325,
+    "Chiasso Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_523~45.86_8.95": {
@@ -2681,6 +4472,23 @@
   "relationen": [
    5747235,
    5747241
+  ],
+  "enden": [
+   [
+    45.87,
+    8.9797,
+    "Mendrisio Stazione"
+   ],
+   [
+    45.8419,
+    8.9167,
+    "Gaggiolo Confine"
+   ],
+   [
+    45.842,
+    8.9168,
+    "Gaggiolo Confine"
+   ]
   ]
  },
  "bus_PostAuto_AG_524": {
@@ -2711,6 +4519,28 @@
    5747609,
    20797985,
    20797986
+  ],
+  "enden": [
+   [
+    45.8712,
+    8.9854,
+    "Mendrisio Autosilo"
+   ],
+   [
+    45.8906,
+    8.9515,
+    "Meride Paese"
+   ],
+   [
+    45.8907,
+    8.9515,
+    "Meride Paese"
+   ],
+   [
+    45.8711,
+    8.9853,
+    "Mendrisio Autosilo"
+   ]
   ]
  },
  "bus_PostAuto_AG_525~45.87_8.96": {
@@ -2739,6 +4569,33 @@
    5752400,
    5752427,
    20797987
+  ],
+  "enden": [
+   [
+    45.8712,
+    8.9854,
+    "Mendrisio Autosilo"
+   ],
+   [
+    45.8787,
+    8.9491,
+    "Bagno Spiaggia"
+   ],
+   [
+    45.8788,
+    8.9491,
+    "Bagno Spiaggia"
+   ],
+   [
+    45.8711,
+    8.9853,
+    "Mendrisio Autosilo"
+   ],
+   [
+    45.8907,
+    8.9515,
+    "Meride Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_517": {
@@ -2765,6 +4622,18 @@
   "relationen": [
    5753601,
    5754054
+  ],
+  "enden": [
+   [
+    45.8325,
+    9.0316,
+    "Chiasso Stazione"
+   ],
+   [
+    45.87,
+    8.9797,
+    "Mendrisio Stazione"
+   ]
   ]
  },
  "bus_OBSM_609": {
@@ -2791,6 +4660,23 @@
   "relationen": [
    6034434,
    12175242
+  ],
+  "enden": [
+   [
+    46.4977,
+    9.8452,
+    "St. Moritz Bahnhof"
+   ],
+   [
+    46.4895,
+    9.846,
+    "Youth Hostel"
+   ],
+   [
+    46.4975,
+    9.8447,
+    "St. Moritz Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_125": {
@@ -2817,6 +4703,18 @@
   "relationen": [
    6141367,
    12210945
+  ],
+  "enden": [
+   [
+    46.8064,
+    9.2582,
+    "Laax GR, posta"
+   ],
+   [
+    46.8616,
+    9.2307,
+    "Laax GR, Nagens"
+   ]
   ]
  },
  "bus_PostAuto_AG_27": {
@@ -2847,6 +4745,28 @@
    6519733,
    6519734,
    6519735
+  ],
+  "enden": [
+   [
+    47.0041,
+    9.529,
+    "Maienfeld Bahnhof"
+   ],
+   [
+    47.0041,
+    9.5289,
+    "Maienfeld Bahnhof"
+   ],
+   [
+    47.0295,
+    9.5282,
+    "St. Luzisteig"
+   ],
+   [
+    47.0295,
+    9.5283,
+    "St. Luzisteig"
+   ]
   ]
  },
  "bus_PostAuto_AG_182": {
@@ -2881,6 +4801,28 @@
    12214208,
    12214393,
    12214394
+  ],
+  "enden": [
+   [
+    46.8529,
+    9.5274,
+    "Chur, Postautostation"
+   ],
+   [
+    46.4976,
+    9.8448,
+    "St. Moritz Bahnhof"
+   ],
+   [
+    46.47,
+    9.6499,
+    "Bivio, Posta"
+   ],
+   [
+    46.6641,
+    9.5722,
+    "Tiefencastel, staziun"
+   ]
   ]
  },
  "bus_ohne_Betreiber_Rot": {
@@ -2903,6 +4845,13 @@
   "namen": [],
   "relationen": [
    6792423
+  ],
+  "enden": [
+   [
+    46.7243,
+    9.5578,
+    "Lenzerheide/Lai, Tankstelle"
+   ]
   ]
  },
  "bus_BuS_6": {
@@ -2929,6 +4878,23 @@
   "relationen": [
    6866269,
    9177708
+  ],
+  "enden": [
+   [
+    46.8531,
+    9.5294,
+    "Bahnhofplatz"
+   ],
+   [
+    46.847,
+    9.509,
+    "City West"
+   ],
+   [
+    46.8531,
+    9.5293,
+    "Bahnhofplatz"
+   ]
   ]
  },
  "bus_PostAuto_AG_451": {
@@ -2963,6 +4929,43 @@
    11999926,
    11999927,
    11999928
+  ],
+  "enden": [
+   [
+    47.0101,
+    9.5053,
+    "Bad Ragaz Bahnhof"
+   ],
+   [
+    46.9111,
+    9.3924,
+    "Gigerwald Staudamm"
+   ],
+   [
+    46.9091,
+    9.4403,
+    "Vättis Dorf"
+   ],
+   [
+    46.9091,
+    9.4404,
+    "Vättis Dorf"
+   ],
+   [
+    46.9697,
+    9.4827,
+    "Valens Klinik"
+   ],
+   [
+    47.01,
+    9.5053,
+    "Bad Ragaz Bahnhof"
+   ],
+   [
+    46.9696,
+    9.4827,
+    "Valens Klinik"
+   ]
   ]
  },
  "bus_PostAuto_AG_604": {
@@ -2993,6 +4996,33 @@
    12271498,
    12271585,
    12271637
+  ],
+  "enden": [
+   [
+    46.4882,
+    9.9065,
+    "Pontresina Post"
+   ],
+   [
+    46.3202,
+    9.4052,
+    "Chiavenna Stazione"
+   ],
+   [
+    46.4037,
+    9.6952,
+    "Maloja Posta"
+   ],
+   [
+    46.4882,
+    9.9066,
+    "Pontresina Post"
+   ],
+   [
+    46.4036,
+    9.6953,
+    "Maloja Posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_119": {
@@ -3027,6 +5057,43 @@
    7424694,
    7424696,
    7424701
+  ],
+  "enden": [
+   [
+    46.483,
+    8.7912,
+    "Faido Stazione"
+   ],
+   [
+    46.5038,
+    8.7966,
+    "Predelp"
+   ],
+   [
+    46.4831,
+    8.7912,
+    "Faido Stazione"
+   ],
+   [
+    46.4782,
+    8.8058,
+    "Ospedale Distrettuale"
+   ],
+   [
+    46.4935,
+    8.8174,
+    "Carì"
+   ],
+   [
+    46.4781,
+    8.8059,
+    "Ospedale Distrettuale"
+   ],
+   [
+    46.5038,
+    8.7967,
+    "Predelp"
+   ]
   ]
  },
  "bus_PostAuto_AG_902": {
@@ -3051,6 +5118,18 @@
   ],
   "relationen": [
    7933483
+  ],
+  "enden": [
+   [
+    46.7941,
+    10.2875,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.7941,
+    10.2874,
+    "Scuol-Tarasp, staziun"
+   ]
   ]
  },
  "bus_PostAuto_AG_451~46.76_9.14": {
@@ -3077,6 +5156,13 @@
   "relationen": [
    8173035,
    12244956
+  ],
+  "enden": [
+   [
+    46.7425,
+    9.0655,
+    "Obersaxen, Friggahüs"
+   ]
   ]
  },
  "bus_PostAuto_AG_572": {
@@ -3107,6 +5193,23 @@
    8370994,
    8370995,
    12270154
+  ],
+  "enden": [
+   [
+    46.6788,
+    9.648,
+    "Alvaneu Dorf, Dorfplatz"
+   ],
+   [
+    46.6641,
+    9.5722,
+    "Tiefencastel, staziun"
+   ],
+   [
+    46.6751,
+    9.6821,
+    "Filisur, Bahnhof"
+   ]
   ]
  },
  "bus_ohne_Betreiber_TTL": {
@@ -3131,6 +5234,18 @@
   ],
   "relationen": [
    8542738
+  ],
+  "enden": [
+   [
+    46.0033,
+    8.9521,
+    "Lugano Centrale"
+   ],
+   [
+    46.0034,
+    8.9521,
+    "Lugano Centrale"
+   ]
   ]
  },
  "ferry_Wanderland_Schweiz_52": {
@@ -3155,7 +5270,8 @@
   ],
   "relationen": [
    8728594
-  ]
+  ],
+  "enden": []
  },
  "bus_PostAuto_AG_541": {
   "id": "bus_PostAuto_AG_541",
@@ -3187,6 +5303,33 @@
    12267247,
    12267248,
    12267909
+  ],
+  "enden": [
+   [
+    46.6983,
+    9.4402,
+    "Thusis Bahnhof"
+   ],
+   [
+    46.3898,
+    9.2337,
+    "Mesocco Stazione"
+   ],
+   [
+    46.5256,
+    9.1867,
+    "Hinterrhein, Tunnel Nordportal"
+   ],
+   [
+    46.4618,
+    9.19,
+    "S. Bernardino, Villaggio"
+   ],
+   [
+    46.6983,
+    9.4403,
+    "Thusis, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_120~46.44_8.82": {
@@ -3213,6 +5356,28 @@
   "relationen": [
    8960792,
    8960793
+  ],
+  "enden": [
+   [
+    46.3084,
+    8.9883,
+    "Toboga"
+   ],
+   [
+    46.5277,
+    8.6084,
+    "Airolo Stazione"
+   ],
+   [
+    46.5277,
+    8.6085,
+    "Airolo Stazione"
+   ],
+   [
+    46.3109,
+    8.9853,
+    "Maestos"
+   ]
   ]
  },
  "bus_PostAuto_AG_117": {
@@ -3247,6 +5412,33 @@
    20775607,
    20775610,
    20775611
+  ],
+  "enden": [
+   [
+    46.5277,
+    8.6085,
+    "Airolo Stazione"
+   ],
+   [
+    46.4741,
+    8.7752,
+    "Dalpe Villaggio"
+   ],
+   [
+    46.5277,
+    8.6084,
+    "Airolo Stazione"
+   ],
+   [
+    46.4778,
+    8.8016,
+    "Faido Posta"
+   ],
+   [
+    46.4777,
+    8.8015,
+    "Faido Posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_116": {
@@ -3277,6 +5469,28 @@
    8973047,
    20775608,
    20775609
+  ],
+  "enden": [
+   [
+    46.5106,
+    8.6898,
+    "Ambrì-Piotta Stazione"
+   ],
+   [
+    46.5062,
+    8.7372,
+    "Lurengo"
+   ],
+   [
+    46.5063,
+    8.7373,
+    "Lurengo"
+   ],
+   [
+    46.5107,
+    8.6898,
+    "Ambrì-Piotta Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_118~46.49_8.79": {
@@ -3303,6 +5517,28 @@
   "relationen": [
    8973944,
    8973972
+  ],
+  "enden": [
+   [
+    46.4777,
+    8.8015,
+    "Faido Posta"
+   ],
+   [
+    46.4935,
+    8.7815,
+    "Osco Paese"
+   ],
+   [
+    46.4935,
+    8.7817,
+    "Osco Paese"
+   ],
+   [
+    46.4778,
+    8.8016,
+    "Faido Posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_124": {
@@ -3333,6 +5569,33 @@
    8974022,
    20779429,
    20779430
+  ],
+  "enden": [
+   [
+    46.4411,
+    8.8396,
+    "Lavorgo Stazione"
+   ],
+   [
+    46.3997,
+    8.902,
+    "Sobrio Paese"
+   ],
+   [
+    46.3996,
+    8.9019,
+    "Sobrio Paese"
+   ],
+   [
+    46.483,
+    8.7912,
+    "Faido Stazione"
+   ],
+   [
+    46.4831,
+    8.7912,
+    "Faido Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_123": {
@@ -3359,6 +5622,23 @@
   "relationen": [
    8974119,
    8974123
+  ],
+  "enden": [
+   [
+    46.4411,
+    8.8396,
+    "Lavorgo Stazione"
+   ],
+   [
+    46.4184,
+    8.8452,
+    "Grumo"
+   ],
+   [
+    46.4184,
+    8.8451,
+    "Grumo"
+   ]
   ]
  },
  "bus_ABL_131": {
@@ -3389,6 +5669,38 @@
    8993391,
    15473588,
    15473589
+  ],
+  "enden": [
+   [
+    46.3522,
+    8.9739,
+    "Biasca Stazione"
+   ],
+   [
+    46.5279,
+    8.9244,
+    "Petullo"
+   ],
+   [
+    46.5293,
+    8.9359,
+    "Olivone Posta"
+   ],
+   [
+    46.5187,
+    8.8829,
+    "Centro Nordico"
+   ],
+   [
+    46.5186,
+    8.8828,
+    "Centro Nordico"
+   ],
+   [
+    46.5292,
+    8.9358,
+    "Olivone Posta"
+   ]
   ]
  },
  "bus_ABL_132": {
@@ -3415,6 +5727,23 @@
   "relationen": [
    8994192,
    8994370
+  ],
+  "enden": [
+   [
+    46.3522,
+    8.9739,
+    "Biasca Stazione"
+   ],
+   [
+    46.4277,
+    8.9712,
+    "Motto-Ludiano"
+   ],
+   [
+    46.4277,
+    8.9713,
+    "Motto-Ludiano"
+   ]
   ]
  },
  "bus_ABL_133": {
@@ -3442,6 +5771,28 @@
    8996704,
    8996711,
    20979748
+  ],
+  "enden": [
+   [
+    46.4551,
+    8.9384,
+    "Acquarossa-Comprovasco"
+   ],
+   [
+    46.4563,
+    8.9236,
+    "Leontica Chiesa"
+   ],
+   [
+    46.4563,
+    8.9237,
+    "Leontica Chiesa"
+   ],
+   [
+    46.4552,
+    8.9383,
+    "Acquarossa-Comprovasco"
+   ]
   ]
  },
  "bus_ABL_134": {
@@ -3468,6 +5819,28 @@
   "relationen": [
    8996831,
    8996924
+  ],
+  "enden": [
+   [
+    46.4551,
+    8.9384,
+    "Acquarossa-Comprovasco"
+   ],
+   [
+    46.4828,
+    8.9358,
+    "Ponto Valentino Paese"
+   ],
+   [
+    46.4829,
+    8.9358,
+    "Ponto Valentino Paese"
+   ],
+   [
+    46.4552,
+    8.9383,
+    "Acquarossa-Comprovasco"
+   ]
   ]
  },
  "bus_ABL_135": {
@@ -3502,6 +5875,48 @@
    18459587,
    18459588,
    18459589
+  ],
+  "enden": [
+   [
+    46.5293,
+    8.9359,
+    "Olivone Posta"
+   ],
+   [
+    46.5594,
+    8.9434,
+    "Aquilesco"
+   ],
+   [
+    46.5597,
+    8.9436,
+    "Aquilesco"
+   ],
+   [
+    46.5293,
+    8.9358,
+    "Olivone Posta"
+   ],
+   [
+    46.5629,
+    8.9722,
+    "Lago di Luzzone"
+   ],
+   [
+    46.5628,
+    8.9723,
+    "Lago di Luzzone"
+   ],
+   [
+    46.6045,
+    8.9344,
+    "Pian Geirett"
+   ],
+   [
+    46.6044,
+    8.9346,
+    "Pian Geirett"
+   ]
   ]
  },
  "bus_ABL_140": {
@@ -3528,6 +5943,18 @@
   "relationen": [
    8996954,
    8996955
+  ],
+  "enden": [
+   [
+    46.3522,
+    8.9739,
+    "Biasca Stazione"
+   ],
+   [
+    46.7051,
+    8.855,
+    "Disentis/Mustér, staziun/posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_216": {
@@ -3554,6 +5981,28 @@
   "relationen": [
    9037543,
    9037568
+  ],
+  "enden": [
+   [
+    46.248,
+    9.1469,
+    "Grono Paese"
+   ],
+   [
+    46.2633,
+    9.1451,
+    "Santa Maria Paese"
+   ],
+   [
+    46.2632,
+    9.1451,
+    "Santa Maria Paese"
+   ],
+   [
+    46.2484,
+    9.1479,
+    "Grono Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_217~46.26_9.15": {
@@ -3580,6 +6029,28 @@
   "relationen": [
    9037727,
    9037728
+  ],
+  "enden": [
+   [
+    46.2484,
+    9.1478,
+    "Grono Paese"
+   ],
+   [
+    46.2684,
+    9.1579,
+    "Verdabbio Piazza"
+   ],
+   [
+    46.2684,
+    9.1578,
+    "Verdabbio Piazza"
+   ],
+   [
+    46.2484,
+    9.1479,
+    "Grono Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_215~46.30_9.12": {
@@ -3606,6 +6077,28 @@
   "relationen": [
    9037768,
    9037790
+  ],
+  "enden": [
+   [
+    46.248,
+    9.1469,
+    "Grono Paese"
+   ],
+   [
+    46.3728,
+    9.1257,
+    "Rossa Villaggio"
+   ],
+   [
+    46.3728,
+    9.1258,
+    "Rossa Villaggio"
+   ],
+   [
+    46.2481,
+    9.1469,
+    "Grono Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_140": {
@@ -3632,6 +6125,18 @@
   "relationen": [
    9040569,
    9040650
+  ],
+  "enden": [
+   [
+    46.7051,
+    8.855,
+    "Disentis/Mustér, staziun/posta"
+   ],
+   [
+    46.3522,
+    8.9739,
+    "Biasca Stazione"
+   ]
   ]
  },
  "bus_BuS_9": {
@@ -3658,6 +6163,18 @@
   "relationen": [
    9169299,
    9170636
+  ],
+  "enden": [
+   [
+    46.8332,
+    9.5477,
+    "Meiersboden"
+   ],
+   [
+    46.8529,
+    9.5293,
+    "Bahnhofplatz"
+   ]
   ]
  },
  "bus_BuS_11": {
@@ -3684,6 +6201,23 @@
   "relationen": [
    9181946,
    18851080
+  ],
+  "enden": [
+   [
+    46.8531,
+    9.5294,
+    "Bahnhofplatz"
+   ],
+   [
+    46.8427,
+    9.4646,
+    "Felsberg, Rjterstutz/Aeuli"
+   ],
+   [
+    46.8531,
+    9.5293,
+    "Bahnhofplatz"
+   ]
   ]
  },
  "bus_TPL_16": {
@@ -3712,6 +6246,33 @@
    9611096,
    17969838,
    17969839
+  ],
+  "enden": [
+   [
+    46.0032,
+    8.947,
+    "Stazione/Via Basilea"
+   ],
+   [
+    45.9984,
+    8.9237,
+    "Muzzano Paese"
+   ],
+   [
+    45.9984,
+    8.9236,
+    "Muzzano Paese"
+   ],
+   [
+    46.0058,
+    8.9525,
+    "Lugano Centro"
+   ],
+   [
+    46.0032,
+    8.9469,
+    "Stazione/Via Basilea"
+   ]
   ]
  },
  "bus_TPL_6": {
@@ -3742,6 +6303,28 @@
    17014180,
    20271087,
    20271088
+  ],
+  "enden": [
+   [
+    46.0057,
+    8.9471,
+    "Lugano Stazione"
+   ],
+   [
+    46.0229,
+    8.9598,
+    "Cornaredo"
+   ],
+   [
+    46.0048,
+    8.9473,
+    "Lugano Stazione"
+   ],
+   [
+    46.0454,
+    8.9751,
+    "Piano Stampa Capolinea"
+   ]
   ]
  },
  "bus_OGS_620": {
@@ -3768,6 +6351,23 @@
   "relationen": [
    10739914,
    21014191
+  ],
+  "enden": [
+   [
+    46.4552,
+    9.8143,
+    "Corvatschbahn"
+   ],
+   [
+    46.4577,
+    9.7928,
+    "Mandra"
+   ],
+   [
+    46.4551,
+    9.8142,
+    "Corvatschbahn"
+   ]
   ]
  },
  "bus_PostAuto_AG_454": {
@@ -3796,6 +6396,28 @@
    10976047,
    11999930,
    11999931
+  ],
+  "enden": [
+   [
+    46.9801,
+    9.5101,
+    "St. Margrethenberg Dorf"
+   ],
+   [
+    46.9887,
+    9.499,
+    "Pfäfers Postplatz"
+   ],
+   [
+    46.9886,
+    9.4989,
+    "Pfäfers Postplatz"
+   ],
+   [
+    46.9802,
+    9.5101,
+    "St. Margrethenberg Dorf"
+   ]
   ]
  },
  "bus_PostAuto_AG_21~46.97_9.55": {
@@ -3822,6 +6444,23 @@
   "relationen": [
    11923646,
    11923647
+  ],
+  "enden": [
+   [
+    46.9663,
+    9.5422,
+    "Tretsch"
+   ],
+   [
+    46.9676,
+    9.555,
+    "Landquart Bahnhof"
+   ],
+   [
+    46.9663,
+    9.5421,
+    "Tretsch"
+   ]
   ]
  },
  "bus_PostAuto_AG_22~47.00_9.53": {
@@ -3848,6 +6487,18 @@
   "relationen": [
    11924297,
    12204232
+  ],
+  "enden": [
+   [
+    47.0099,
+    9.5052,
+    "Bad Ragaz Bahnhof"
+   ],
+   [
+    46.9676,
+    9.5549,
+    "Landquart Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_23": {
@@ -3878,6 +6529,18 @@
    12204356,
    12204358,
    12204360
+  ],
+  "enden": [
+   [
+    46.9676,
+    9.5549,
+    "Landquart Bahnhof"
+   ],
+   [
+    46.9187,
+    9.559,
+    "Untervaz Bahnhof"
+   ]
   ]
  },
  "bus_sterreichische_Postbus_AG_212": {
@@ -3904,6 +6567,23 @@
   "relationen": [
    11972354,
    11972356
+  ],
+  "enden": [
+   [
+    46.9595,
+    10.4307,
+    "Spiss Dorf"
+   ],
+   [
+    46.9689,
+    10.5364,
+    "Pfunds Stuben Kirche"
+   ],
+   [
+    46.9595,
+    10.4306,
+    "Spiss Dorf"
+   ]
   ]
  },
  "bus_PostAuto_AG_456": {
@@ -3934,6 +6614,23 @@
    12007220,
    12007221,
    12007222
+  ],
+  "enden": [
+   [
+    47.0099,
+    9.5053,
+    "Bad Ragaz Bahnhof"
+   ],
+   [
+    47.0171,
+    9.4737,
+    "Pizolbahn"
+   ],
+   [
+    47.0171,
+    9.4736,
+    "Pizolbahn"
+   ]
   ]
  },
  "bus_BuS_605": {
@@ -3960,6 +6657,23 @@
   "relationen": [
    12173963,
    12174198
+  ],
+  "enden": [
+   [
+    46.4975,
+    9.8449,
+    "St. Moritz Bahnhof"
+   ],
+   [
+    46.4303,
+    9.7651,
+    "Sils/Segl Maria, Posta"
+   ],
+   [
+    46.4975,
+    9.845,
+    "St. Moritz Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_812": {
@@ -3986,6 +6700,28 @@
   "relationen": [
    12182493,
    12182591
+  ],
+  "enden": [
+   [
+    46.6381,
+    10.0214,
+    "Cinuos-chel-Brail Staziun"
+   ],
+   [
+    46.6996,
+    10.0944,
+    "Zernez Scoula"
+   ],
+   [
+    46.6996,
+    10.0943,
+    "Zernez Scoula"
+   ],
+   [
+    46.6382,
+    10.0215,
+    "Cinuos-chel-Brail Staziun"
+   ]
   ]
  },
  "bus_PostAuto_AG_13": {
@@ -4012,6 +6748,23 @@
   "relationen": [
    12191539,
    12191702
+  ],
+  "enden": [
+   [
+    46.8535,
+    9.5304,
+    "Bahnhofplatz"
+   ],
+   [
+    46.948,
+    9.5686,
+    "Castaletweg"
+   ],
+   [
+    46.9479,
+    9.5685,
+    "Castaletweg"
+   ]
   ]
  },
  "bus_PostAuto_AG_25~46.90_9.57": {
@@ -4038,6 +6791,23 @@
   "relationen": [
    12204357,
    12204387
+  ],
+  "enden": [
+   [
+    46.897,
+    9.5587,
+    "Churweg"
+   ],
+   [
+    46.9069,
+    9.5823,
+    "Obersays"
+   ],
+   [
+    46.8971,
+    9.5589,
+    "Churweg"
+   ]
   ]
  },
  "bus_PostAuto_AG_24": {
@@ -4064,6 +6834,23 @@
   "relationen": [
    12204359,
    12273703
+  ],
+  "enden": [
+   [
+    46.9676,
+    9.5549,
+    "Landquart Bahnhof"
+   ],
+   [
+    46.9461,
+    9.5739,
+    "Igis Dorfplatz"
+   ],
+   [
+    46.9461,
+    9.5738,
+    "Igis Dorfplatz"
+   ]
   ]
  },
  "bus_PostAuto_AG_41~46.84_9.54": {
@@ -4096,6 +6883,43 @@
    12205513,
    12205514,
    12205515
+  ],
+  "enden": [
+   [
+    46.8359,
+    9.559,
+    "Maladers, Dorf"
+   ],
+   [
+    46.8529,
+    9.5274,
+    "Chur, Postautostation"
+   ],
+   [
+    46.8328,
+    9.6731,
+    "Peist, Schulhaus"
+   ],
+   [
+    46.8399,
+    9.5925,
+    "Calfreisen, Abzw."
+   ],
+   [
+    46.8398,
+    9.6052,
+    "Castiel, Dorf"
+   ],
+   [
+    46.8358,
+    9.5589,
+    "Maladers, Dorf"
+   ],
+   [
+    46.8328,
+    9.6732,
+    "Peist, Schulhaus"
+   ]
   ]
  },
  "bus_PostAuto_AG_42": {
@@ -4122,6 +6946,23 @@
   "relationen": [
    12205891,
    12205892
+  ],
+  "enden": [
+   [
+    46.8183,
+    9.6068,
+    "Tschiertschen"
+   ],
+   [
+    46.8529,
+    9.5274,
+    "Chur, Postautostation"
+   ],
+   [
+    46.8183,
+    9.6067,
+    "Tschiertschen"
+   ]
   ]
  },
  "bus_AVB_62": {
@@ -4148,6 +6989,18 @@
   "relationen": [
    12206036,
    12208379
+  ],
+  "enden": [
+   [
+    46.7728,
+    9.6586,
+    "Arosa, Hörnli"
+   ],
+   [
+    46.7907,
+    9.675,
+    "Arosa, Prätschli"
+   ]
   ]
  },
  "bus_AVB_61": {
@@ -4174,6 +7027,18 @@
   "relationen": [
    12208377,
    12208378
+  ],
+  "enden": [
+   [
+    46.779,
+    9.6841,
+    "Arosa, Untersee"
+   ],
+   [
+    46.7728,
+    9.6586,
+    "Arosa, Hörnli"
+   ]
   ]
  },
  "bus_PostAuto_AG_101": {
@@ -4214,6 +7079,48 @@
    12210197,
    12210198,
    12210199
+  ],
+  "enden": [
+   [
+    46.8398,
+    9.308,
+    "Fidaz, Dorf"
+   ],
+   [
+    46.8005,
+    9.2321,
+    "Falera, center"
+   ],
+   [
+    46.8198,
+    9.2654,
+    "Laax GR, Bergbahnen"
+   ],
+   [
+    46.8064,
+    9.2582,
+    "Laax GR, posta"
+   ],
+   [
+    46.8541,
+    9.3265,
+    "Fidaz, Bargis"
+   ],
+   [
+    46.8366,
+    9.2876,
+    "Flims Dorf, Post"
+   ],
+   [
+    46.8364,
+    9.293,
+    "Flims Dorf, Denter Vias"
+   ],
+   [
+    46.8199,
+    9.2652,
+    "Laax GR, Bergbahnen"
+   ]
   ]
  },
  "bus_PostAuto_AG_1~46.83_9.45": {
@@ -4240,6 +7147,23 @@
   "relationen": [
    12210412,
    12210440
+  ],
+  "enden": [
+   [
+    46.8276,
+    9.4085,
+    "Tamins, Unterdorf"
+   ],
+   [
+    46.8446,
+    9.4774,
+    "Felsberg, Post"
+   ],
+   [
+    46.8445,
+    9.477,
+    "Felsberg, Post"
+   ]
   ]
  },
  "bus_PostAuto_AG_112~46.84_9.29": {
@@ -4266,6 +7190,23 @@
   "relationen": [
    12210483,
    12210484
+  ],
+  "enden": [
+   [
+    46.8363,
+    9.3009,
+    "Flims Dorf, Pleuncas"
+   ],
+   [
+    46.834,
+    9.2821,
+    "Flims Dorf, Bergbahnen"
+   ],
+   [
+    46.8342,
+    9.2823,
+    "Flims Dorf, Bergbahnen"
+   ]
   ]
  },
  "bus_PostAuto_AG_113~46.84_9.29": {
@@ -4292,6 +7233,23 @@
   "relationen": [
    12210509,
    12210510
+  ],
+  "enden": [
+   [
+    46.8354,
+    9.3017,
+    "Flims Dorf, Caglims"
+   ],
+   [
+    46.834,
+    9.2821,
+    "Flims Dorf, Bergbahnen"
+   ],
+   [
+    46.8342,
+    9.2823,
+    "Flims Dorf, Bergbahnen"
+   ]
   ]
  },
  "bus_PostAuto_AG_114~46.83_9.29": {
@@ -4322,6 +7280,28 @@
    12210619,
    12210620,
    12210658
+  ],
+  "enden": [
+   [
+    46.8311,
+    9.2965,
+    "Flims Waldhaus, Lieptgas"
+   ],
+   [
+    46.834,
+    9.2821,
+    "Flims Dorf, Bergbahnen"
+   ],
+   [
+    46.8322,
+    9.2912,
+    "Flims Waldhaus, Surpunt"
+   ],
+   [
+    46.8342,
+    9.2823,
+    "Flims Dorf, Bergbahnen"
+   ]
   ]
  },
  "bus_PostAuto_AG_115~46.83_9.29": {
@@ -4348,6 +7328,23 @@
   "relationen": [
    12210609,
    12210659
+  ],
+  "enden": [
+   [
+    46.834,
+    9.2821,
+    "Flims Dorf, Bergbahnen"
+   ],
+   [
+    46.8288,
+    9.2912,
+    "Flims Waldhaus, Kath. Kirche"
+   ],
+   [
+    46.8342,
+    9.2823,
+    "Flims Dorf, Bergbahnen"
+   ]
   ]
  },
  "bus_PostAuto_AG_116~46.83_9.28": {
@@ -4374,6 +7371,23 @@
   "relationen": [
    12210684,
    12210685
+  ],
+  "enden": [
+   [
+    46.8232,
+    9.2776,
+    "Flims Waldhaus, Prau la Selva"
+   ],
+   [
+    46.8342,
+    9.2823,
+    "Flims Dorf, Bergbahnen"
+   ],
+   [
+    46.834,
+    9.2821,
+    "Flims Dorf, Bergbahnen"
+   ]
   ]
  },
  "bus_PostAuto_AG_117~46.84_9.28": {
@@ -4400,6 +7414,23 @@
   "relationen": [
    12210701,
    12210702
+  ],
+  "enden": [
+   [
+    46.8404,
+    9.2816,
+    "Flims Dorf, Fischeisch Wendeplatz"
+   ],
+   [
+    46.834,
+    9.2821,
+    "Flims Dorf, Bergbahnen"
+   ],
+   [
+    46.8342,
+    9.2823,
+    "Flims Dorf, Bergbahnen"
+   ]
   ]
  },
  "bus_PostAuto_AG_121~46.81_9.27": {
@@ -4426,6 +7457,18 @@
   "relationen": [
    12210859,
    12210860
+  ],
+  "enden": [
+   [
+    46.8059,
+    9.2737,
+    "Laax GR, Salums sura"
+   ],
+   [
+    46.8202,
+    9.2652,
+    "Laax GR, Bergbahnen"
+   ]
   ]
  },
  "bus_PostAuto_AG_122": {
@@ -4452,6 +7495,18 @@
   "relationen": [
    12210870,
    12210871
+  ],
+  "enden": [
+   [
+    46.8127,
+    9.2596,
+    "Laax GR, Cons"
+   ],
+   [
+    46.8202,
+    9.2652,
+    "Laax GR, Bergbahnen"
+   ]
   ]
  },
  "bus_PostAuto_AG_124~46.82_9.26": {
@@ -4476,6 +7531,13 @@
   ],
   "relationen": [
    12210946
+  ],
+  "enden": [
+   [
+    46.8202,
+    9.2652,
+    "Laax GR, Bergbahnen"
+   ]
   ]
  },
  "bus_PostAuto_AG_131~46.80_9.23": {
@@ -4507,6 +7569,23 @@
    12211570,
    12212447,
    12212448
+  ],
+  "enden": [
+   [
+    46.801,
+    9.2356,
+    "Falera, Parcadi"
+   ],
+   [
+    46.8028,
+    9.2239,
+    "Falera, Ponylift"
+   ],
+   [
+    46.8019,
+    9.2244,
+    "Falera, Manduns"
+   ]
   ]
  },
  "bus_PostAuto_AG_171": {
@@ -4537,6 +7616,18 @@
    12212925,
    12213202,
    12213339
+  ],
+  "enden": [
+   [
+    46.8529,
+    9.5274,
+    "Chur, Postautostation"
+   ],
+   [
+    46.1942,
+    9.0279,
+    "Bellinzona Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_184~46.71_9.54": {
@@ -4563,6 +7654,18 @@
   "relationen": [
    12216730,
    12216731
+  ],
+  "enden": [
+   [
+    46.6958,
+    9.5346,
+    "Vaz/Obervaz, Zorten"
+   ],
+   [
+    46.7274,
+    9.558,
+    "Lenzerheide/Lai, Post"
+   ]
   ]
  },
  "bus_Gemeinde_Surses_188": {
@@ -4589,6 +7692,18 @@
   "relationen": [
    12216818,
    12217048
+  ],
+  "enden": [
+   [
+    46.5199,
+    9.6294,
+    "Sur, plazza dalla posta"
+   ],
+   [
+    46.5216,
+    9.6554,
+    "Sur GR Alp Flix, Tigias Hotel"
+   ]
   ]
  },
  "bus_ohne_Betreiber_Blau": {
@@ -4611,6 +7726,13 @@
   "namen": [],
   "relationen": [
    12217094
+  ],
+  "enden": [
+   [
+    46.7243,
+    9.5578,
+    "Lenzerheide/Lai, Tankstelle"
+   ]
   ]
  },
  "bus_PostAuto_AG_201": {
@@ -4641,6 +7763,23 @@
    12217525,
    12217571,
    12217572
+  ],
+  "enden": [
+   [
+    46.9806,
+    9.646,
+    "Grüsch Bahnhof"
+   ],
+   [
+    46.9903,
+    9.6393,
+    "Seewis Dorf, Bühelstrasse"
+   ],
+   [
+    46.9676,
+    9.555,
+    "Landquart Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_202": {
@@ -4667,6 +7806,18 @@
   "relationen": [
    12217613,
    12217614
+  ],
+  "enden": [
+   [
+    46.9507,
+    9.603,
+    "Valzeina, Kirche"
+   ],
+   [
+    46.9806,
+    9.646,
+    "Grüsch Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_203": {
@@ -4693,6 +7844,18 @@
   "relationen": [
    12217625,
    12217626
+  ],
+  "enden": [
+   [
+    46.9847,
+    9.6664,
+    "Fanas, Kirche"
+   ],
+   [
+    46.9806,
+    9.646,
+    "Grüsch Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_211~46.98_9.67": {
@@ -4719,6 +7882,18 @@
   "relationen": [
    12217646,
    12217647
+  ],
+  "enden": [
+   [
+    46.9862,
+    9.6624,
+    "Fanas, Seilbahn"
+   ],
+   [
+    46.968,
+    9.6883,
+    "Schiers, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_212~46.97_9.71": {
@@ -4745,6 +7920,18 @@
   "relationen": [
    12217993,
    12217994
+  ],
+  "enden": [
+   [
+    46.9622,
+    9.7261,
+    "Stels, Mottis"
+   ],
+   [
+    46.968,
+    9.6883,
+    "Schiers, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_213~46.98_9.71": {
@@ -4775,6 +7962,23 @@
    12218097,
    12218098,
    12218099
+  ],
+  "enden": [
+   [
+    46.9912,
+    9.737,
+    "Schuders, Dorf"
+   ],
+   [
+    46.968,
+    9.6883,
+    "Schiers, Bahnhof"
+   ],
+   [
+    46.98,
+    9.7088,
+    "Schiers, Unterpusserein"
+   ]
   ]
  },
  "bus_PostAuto_AG_214~46.93_9.76": {
@@ -4805,6 +8009,23 @@
    12219894,
    12219895,
    12219896
+  ],
+  "enden": [
+   [
+    46.9334,
+    9.7432,
+    "Pany, Börtji"
+   ],
+   [
+    46.9286,
+    9.772,
+    "Pany, Dorf"
+   ],
+   [
+    46.968,
+    9.6883,
+    "Schiers, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_220": {
@@ -4833,6 +8054,18 @@
    12220166,
    12220167,
    12220168
+  ],
+  "enden": [
+   [
+    46.925,
+    9.6635,
+    "Furna, Hinterberg"
+   ],
+   [
+    46.9682,
+    9.6881,
+    "Schiers, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_221": {
@@ -4865,6 +8098,23 @@
    12220349,
    12220350,
    12220351
+  ],
+  "enden": [
+   [
+    46.9141,
+    9.7713,
+    "Küblis, Bahnhof"
+   ],
+   [
+    46.9682,
+    9.6881,
+    "Schiers, Bahnhof"
+   ],
+   [
+    46.914,
+    9.7532,
+    "Strahlegg"
+   ]
   ]
  },
  "bus_PostAuto_AG_223": {
@@ -4899,6 +8149,23 @@
    12230974,
    12230976,
    12230977
+  ],
+  "enden": [
+   [
+    46.9187,
+    9.7787,
+    "Küblis, Tälfsch"
+   ],
+   [
+    46.9141,
+    9.7713,
+    "Küblis, Bahnhof"
+   ],
+   [
+    46.9017,
+    9.7986,
+    "Conters im Prättigau, Dorf"
+   ]
   ]
  },
  "bus_Heuberge_AG_225": {
@@ -4925,6 +8192,18 @@
   "relationen": [
    12231001,
    12231003
+  ],
+  "enden": [
+   [
+    46.9141,
+    9.7713,
+    "Küblis, Bahnhof"
+   ],
+   [
+    46.8664,
+    9.7256,
+    "Fideris, Heuberg Arflina"
+   ]
   ]
  },
  "bus_PostAuto_AG_226~46.98_9.81": {
@@ -4951,6 +8230,13 @@
   "relationen": [
    12231042,
    12231043
+  ],
+  "enden": [
+   [
+    46.9844,
+    9.8192,
+    "St. Antönien, Bärgli"
+   ]
   ]
  },
  "bus_PostAuto_AG_227~46.99_9.85": {
@@ -4977,6 +8263,18 @@
   "relationen": [
    12231065,
    12231066
+  ],
+  "enden": [
+   [
+    46.9982,
+    9.858,
+    "St. Antönien, Partnun Alpenrösli"
+   ],
+   [
+    46.9878,
+    9.8478,
+    "St. Antönien, Garstett Parkplatz P6"
+   ]
   ]
  },
  "bus_PostAuto_AG_228~46.97_9.84": {
@@ -5003,6 +8301,18 @@
   "relationen": [
    12231081,
    12231082
+  ],
+  "enden": [
+   [
+    46.9578,
+    9.8537,
+    "St. Antönien, Gafia Edelweiss"
+   ],
+   [
+    46.9727,
+    9.8277,
+    "St. Antönien, Rüti"
+   ]
   ]
  },
  "bus_PostAuto_AG_231~46.90_9.83": {
@@ -5029,6 +8339,18 @@
   "relationen": [
    12232221,
    12232308
+  ],
+  "enden": [
+   [
+    46.9141,
+    9.7713,
+    "Küblis, Bahnhof"
+   ],
+   [
+    46.869,
+    9.8812,
+    "Klosters Platz, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_232~46.86_9.90": {
@@ -5057,6 +8379,18 @@
    12232922,
    12232923,
    12232924
+  ],
+  "enden": [
+   [
+    46.861,
+    9.9223,
+    "Monbiel Parkplatz"
+   ],
+   [
+    46.869,
+    9.8812,
+    "Klosters Platz, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_234~46.86_9.88": {
@@ -5083,6 +8417,18 @@
   "relationen": [
    12232967,
    12232968
+  ],
+  "enden": [
+   [
+    46.8587,
+    9.8847,
+    "Klosters, Oberselfranga"
+   ],
+   [
+    46.869,
+    9.8812,
+    "Klosters Platz, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_235~46.88_9.88": {
@@ -5109,6 +8455,18 @@
   "relationen": [
    12233099,
    12233100
+  ],
+  "enden": [
+   [
+    46.8844,
+    9.8759,
+    "Madrisabahn"
+   ],
+   [
+    46.869,
+    9.8812,
+    "Klosters Platz, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_237": {
@@ -5135,6 +8493,18 @@
   "relationen": [
    12235614,
    12235615
+  ],
+  "enden": [
+   [
+    46.8728,
+    9.8931,
+    "Klosters, Russna"
+   ],
+   [
+    46.869,
+    9.8812,
+    "Klosters Platz, Bahnhof"
+   ]
   ]
  },
  "bus_VBD_303": {
@@ -5161,6 +8531,18 @@
   "relationen": [
    12236200,
    12236201
+  ],
+  "enden": [
+   [
+    46.792,
+    9.8211,
+    "Davos Platz, Bahnhof"
+   ],
+   [
+    46.8109,
+    9.8532,
+    "Stilli"
+   ]
   ]
  },
  "bus_VBD_304": {
@@ -5187,6 +8569,23 @@
   "relationen": [
    12236268,
    12236269
+  ],
+  "enden": [
+   [
+    46.7919,
+    9.8207,
+    "Davos Platz, Bahnhof"
+   ],
+   [
+    46.8109,
+    9.8532,
+    "Stilli"
+   ],
+   [
+    46.8096,
+    9.8415,
+    "Bahnhof Davos Dorf"
+   ]
   ]
  },
  "bus_VBD_308": {
@@ -5217,6 +8616,28 @@
    12236335,
    12236336,
    12236337
+  ],
+  "enden": [
+   [
+    46.7208,
+    9.8496,
+    "Sertig, Sand"
+   ],
+   [
+    46.7919,
+    9.8207,
+    "Davos Platz, Bahnhof"
+   ],
+   [
+    46.7688,
+    9.814,
+    "Davos Clavadel, Klinik"
+   ],
+   [
+    46.7918,
+    9.8205,
+    "Davos Platz, Bahnhof"
+   ]
   ]
  },
  "bus_VBD_310": {
@@ -5243,6 +8664,18 @@
   "relationen": [
    12236383,
    12236384
+  ],
+  "enden": [
+   [
+    46.7129,
+    9.7698,
+    "Davos Monstein, Dorf"
+   ],
+   [
+    46.7455,
+    9.78,
+    "Davos Glaris, Bahnhof"
+   ]
   ]
  },
  "bus_VBD_312": {
@@ -5269,6 +8702,18 @@
   "relationen": [
    12236524,
    12236525
+  ],
+  "enden": [
+   [
+    46.721,
+    9.9218,
+    "Davos Dischma, Dürrboden"
+   ],
+   [
+    46.8096,
+    9.8415,
+    "Bahnhof Davos Dorf"
+   ]
   ]
  },
  "bus_VBD_313": {
@@ -5299,6 +8744,23 @@
    12236550,
    12236551,
    12236552
+  ],
+  "enden": [
+   [
+    46.7971,
+    9.8497,
+    "Davos Dorf, Duchli"
+   ],
+   [
+    46.8096,
+    9.8415,
+    "Bahnhof Davos Dorf"
+   ],
+   [
+    46.772,
+    9.8818,
+    "Davos Dischma, Teufi"
+   ]
   ]
  },
  "bus_PostAuto_AG_403": {
@@ -5325,6 +8787,13 @@
   "relationen": [
    12236827,
    12236865
+  ],
+  "enden": [
+   [
+    46.7925,
+    9.337,
+    "Versam Post"
+   ]
   ]
  },
  "bus_PostAuto_AG_404": {
@@ -5351,6 +8820,18 @@
   "relationen": [
    12237424,
    12237425
+  ],
+  "enden": [
+   [
+    46.7772,
+    9.3171,
+    "Valendas, Imschlacht"
+   ],
+   [
+    46.8064,
+    9.2582,
+    "Laax GR, posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_405": {
@@ -5377,6 +8858,13 @@
   "relationen": [
    12237736,
    12239417
+  ],
+  "enden": [
+   [
+    46.7445,
+    9.2338,
+    "Riein, vitg"
+   ]
   ]
  },
  "bus_PostAuto_AG_411": {
@@ -5408,6 +8896,28 @@
    12239495,
    12239496,
    12239497
+  ],
+  "enden": [
+   [
+    46.8005,
+    9.2321,
+    "Falera, center"
+   ],
+   [
+    46.7783,
+    9.2227,
+    "Schluein, Isla"
+   ],
+   [
+    46.7752,
+    9.2071,
+    "Ilanz, Bahnhof/Post"
+   ],
+   [
+    46.7751,
+    9.21,
+    "Ilanz, Bahnhof/Post"
+   ]
   ]
  },
  "bus_PostAuto_AG_423~46.78_9.16": {
@@ -5434,6 +8944,18 @@
   "relationen": [
    12242490,
    12242491
+  ],
+  "enden": [
+   [
+    46.8086,
+    9.1187,
+    "Pigniu"
+   ],
+   [
+    46.7752,
+    9.2071,
+    "Ilanz, Bahnhof/Post"
+   ]
   ]
  },
  "bus_PostAuto_AG_424~46.78_9.15": {
@@ -5460,6 +8982,18 @@
   "relationen": [
    12242526,
    12242527
+  ],
+  "enden": [
+   [
+    46.7844,
+    9.114,
+    "Andiast, vitg"
+   ],
+   [
+    46.7752,
+    9.2071,
+    "Ilanz, Bahnhof/Post"
+   ]
   ]
  },
  "bus_PostAuto_AG_432": {
@@ -5490,6 +9024,23 @@
    12243452,
    12243453,
    12243454
+  ],
+  "enden": [
+   [
+    46.7291,
+    9.2092,
+    "Pitasch, Mulin da Pitasch"
+   ],
+   [
+    46.7315,
+    9.2173,
+    "Pitasch, vitg"
+   ],
+   [
+    46.7151,
+    9.2117,
+    "Duvin, vitg"
+   ]
   ]
  },
  "bus_PostAuto_AG_434~46.72_9.19": {
@@ -5520,6 +9071,23 @@
    12244390,
    12244391,
    12244392
+  ],
+  "enden": [
+   [
+    46.7175,
+    9.1734,
+    "Vella, posta"
+   ],
+   [
+    46.7,
+    9.1837,
+    "Uors, vitg"
+   ],
+   [
+    46.7034,
+    9.1971,
+    "Camuns, vitg"
+   ]
   ]
  },
  "bus_PostAuto_AG_441~46.71_9.16": {
@@ -5550,6 +9118,28 @@
    12244531,
    12244532,
    12244533
+  ],
+  "enden": [
+   [
+    46.6552,
+    9.0987,
+    "Vrin, vitg"
+   ],
+   [
+    46.7752,
+    9.208,
+    "Ilanz, Bahnhof/Post"
+   ],
+   [
+    46.6396,
+    9.0703,
+    "Vrin, Puzzatsch"
+   ],
+   [
+    46.7751,
+    9.21,
+    "Ilanz, Bahnhof/Post"
+   ]
   ]
  },
  "bus_PostAuto_AG_442~46.77_9.20": {
@@ -5576,6 +9166,18 @@
   "relationen": [
    12244599,
    12244600
+  ],
+  "enden": [
+   [
+    46.7617,
+    9.1995,
+    "Luven, vitg"
+   ],
+   [
+    46.7751,
+    9.21,
+    "Ilanz, Bahnhof/Post"
+   ]
   ]
  },
  "bus_PostAuto_AG_443~46.72_9.18": {
@@ -5602,6 +9204,18 @@
   "relationen": [
    12244652,
    12244653
+  ],
+  "enden": [
+   [
+    46.7301,
+    9.1806,
+    "Morissen, center communal"
+   ],
+   [
+    46.7175,
+    9.1734,
+    "Vella, posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_444~46.71_9.17": {
@@ -5628,6 +9242,18 @@
   "relationen": [
    12244810,
    12244811
+  ],
+  "enden": [
+   [
+    46.7075,
+    9.1695,
+    "Degen, vitg"
+   ],
+   [
+    46.7175,
+    9.1734,
+    "Vella, posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_452": {
@@ -5658,6 +9284,23 @@
    12245138,
    12245139,
    12245140
+  ],
+  "enden": [
+   [
+    46.7572,
+    9.1213,
+    "Obersaxen, Affeier Kehrplatz"
+   ],
+   [
+    46.7417,
+    9.0616,
+    "Obersaxen, St. Martin"
+   ],
+   [
+    46.7489,
+    9.1003,
+    "Obersaxen, Meierhof Post"
+   ]
   ]
  },
  "bus_PostAuto_AG_462": {
@@ -5683,6 +9326,13 @@
   "relationen": [
    12247583,
    12248554
+  ],
+  "enden": [
+   [
+    46.7701,
+    9.067,
+    "Breil/Brigels, Plaun Rueun"
+   ]
   ]
  },
  "bus_PostAuto_AG_471": {
@@ -5709,6 +9359,18 @@
   "relationen": [
    12249216,
    12249217
+  ],
+  "enden": [
+   [
+    46.7528,
+    9.014,
+    "Schlans, vitg"
+   ],
+   [
+    46.7425,
+    8.99,
+    "Trun, staziun"
+   ]
   ]
  },
  "bus_PostAuto_AG_472~46.74_9.01": {
@@ -5739,6 +9401,23 @@
    12249267,
    12249268,
    12249269
+  ],
+  "enden": [
+   [
+    46.7419,
+    9.0062,
+    "Zignau, vitg"
+   ],
+   [
+    46.7425,
+    8.99,
+    "Trun, staziun"
+   ],
+   [
+    46.7389,
+    8.9731,
+    "Trun, Campliun"
+   ]
   ]
  },
  "bus_SUTU_475": {
@@ -5765,6 +9444,13 @@
   "relationen": [
    12252105,
    12252106
+  ],
+  "enden": [
+   [
+    46.7326,
+    8.9569,
+    "Rabius-Surrein, staziun"
+   ]
   ]
  },
  "bus_PostAuto_AG_482": {
@@ -5793,6 +9479,18 @@
    12252285,
    12252286,
    12252861
+  ],
+  "enden": [
+   [
+    46.7099,
+    8.8844,
+    "Cavardiras"
+   ],
+   [
+    46.7051,
+    8.855,
+    "Disentis/Mustér, staziun/posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_491": {
@@ -5833,6 +9531,23 @@
    18778292,
    18778383,
    18780090
+  ],
+  "enden": [
+   [
+    46.7085,
+    8.8643,
+    "Disentis/Mustér, Faltscharidas"
+   ],
+   [
+    46.6995,
+    8.8374,
+    "Disentis/Mustér, Acletta"
+   ],
+   [
+    46.7051,
+    8.855,
+    "Disentis/Mustér, staziun/posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_501": {
@@ -5863,6 +9578,23 @@
    12257297,
    12257298,
    12257299
+  ],
+  "enden": [
+   [
+    46.765,
+    9.4601,
+    "Trans, Dorf"
+   ],
+   [
+    46.7588,
+    9.4438,
+    "Tumegl/Tomils, Curschiglias"
+   ],
+   [
+    46.795,
+    9.4309,
+    "Feldis/Veulden, Schulhaus"
+   ]
   ]
  },
  "bus_PostAuto_AG_511~46.72_9.44": {
@@ -5893,6 +9625,33 @@
    12257471,
    12257472,
    12257473
+  ],
+  "enden": [
+   [
+    46.7383,
+    9.4543,
+    "Almens"
+   ],
+   [
+    46.6981,
+    9.4404,
+    "Thusis Bahnhof"
+   ],
+   [
+    46.6983,
+    9.4401,
+    "Thusis, Bahnhof"
+   ],
+   [
+    46.7997,
+    9.3992,
+    "Rhäzüns, Bahnhof"
+   ],
+   [
+    46.6983,
+    9.4403,
+    "Thusis, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_512": {
@@ -5923,6 +9682,33 @@
    12257617,
    12257618,
    12257619
+  ],
+  "enden": [
+   [
+    46.7383,
+    9.4543,
+    "Almens"
+   ],
+   [
+    46.6983,
+    9.4403,
+    "Thusis, Bahnhof"
+   ],
+   [
+    46.6983,
+    9.4401,
+    "Thusis, Bahnhof"
+   ],
+   [
+    46.7997,
+    9.3992,
+    "Rhäzüns, Bahnhof"
+   ],
+   [
+    46.6981,
+    9.4404,
+    "Thusis Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_521~46.68_9.49": {
@@ -5949,6 +9735,23 @@
   "relationen": [
    12259818,
    12259819
+  ],
+  "enden": [
+   [
+    46.6731,
+    9.4847,
+    "Obermutten"
+   ],
+   [
+    46.6983,
+    9.4403,
+    "Thusis, Bahnhof"
+   ],
+   [
+    46.6983,
+    9.4401,
+    "Thusis, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_522~46.69_9.44": {
@@ -5975,6 +9778,23 @@
   "relationen": [
    12260730,
    12261477
+  ],
+  "enden": [
+   [
+    46.6736,
+    9.4434,
+    "Rongellen, Dorf"
+   ],
+   [
+    46.6983,
+    9.4403,
+    "Thusis, Bahnhof"
+   ],
+   [
+    46.6983,
+    9.4401,
+    "Thusis, Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_531": {
@@ -6009,6 +9829,43 @@
    12261474,
    12261475,
    12261476
+  ],
+  "enden": [
+   [
+    46.6983,
+    9.4401,
+    "Thusis, Bahnhof"
+   ],
+   [
+    46.6777,
+    9.3505,
+    "Glaspass"
+   ],
+   [
+    46.6864,
+    9.3719,
+    "Obertschappina"
+   ],
+   [
+    46.6983,
+    9.4403,
+    "Thusis, Bahnhof"
+   ],
+   [
+    46.6996,
+    9.3855,
+    "Oberurmein, Caziela"
+   ],
+   [
+    46.692,
+    9.4009,
+    "Dorf"
+   ],
+   [
+    46.6922,
+    9.4009,
+    "Dorf"
+   ]
   ]
  },
  "bus_PostAuto_AG_532~46.72_9.42": {
@@ -6035,6 +9892,18 @@
   "relationen": [
    12261587,
    12261588
+  ],
+  "enden": [
+   [
+    46.7407,
+    9.4043,
+    "Präz, Dorf"
+   ],
+   [
+    46.6981,
+    9.4404,
+    "Thusis Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_551": {
@@ -6065,6 +9934,23 @@
    12269273,
    12269274,
    12269275
+  ],
+  "enden": [
+   [
+    46.6117,
+    9.4374,
+    "Pignia"
+   ],
+   [
+    46.6021,
+    9.4269,
+    "Andeer, posta"
+   ],
+   [
+    46.6266,
+    9.4079,
+    "Wergenstein, Dorf"
+   ]
   ]
  },
  "bus_VNB_553": {
@@ -6091,6 +9977,18 @@
   "relationen": [
    12269326,
    12269327
+  ],
+  "enden": [
+   [
+    46.6238,
+    9.3639,
+    "Wergenstein, Tguma"
+   ],
+   [
+    46.6266,
+    9.4079,
+    "Wergenstein, Dorf"
+   ]
   ]
  },
  "bus_PostAuto_AG_571": {
@@ -6117,6 +10015,18 @@
   "relationen": [
    12270041,
    12270042
+  ],
+  "enden": [
+   [
+    46.6747,
+    9.5509,
+    "Alvaschein, vischnanca"
+   ],
+   [
+    46.6641,
+    9.5722,
+    "Tiefencastel, staziun"
+   ]
   ]
  },
  "bus_PostAuto_AG_573": {
@@ -6143,6 +10053,18 @@
   "relationen": [
    12270155,
    12270156
+  ],
+  "enden": [
+   [
+    46.6626,
+    9.542,
+    "Stierva"
+   ],
+   [
+    46.6641,
+    9.5722,
+    "Tiefencastel, staziun"
+   ]
   ]
  },
  "bus_PostAuto_AG_581": {
@@ -6173,6 +10095,28 @@
    12270347,
    12270348,
    12270349
+  ],
+  "enden": [
+   [
+    46.6246,
+    9.5757,
+    "Salouf, vischnanca"
+   ],
+   [
+    46.5955,
+    9.6009,
+    "Savognin, Posta"
+   ],
+   [
+    46.6626,
+    9.542,
+    "Stierva"
+   ],
+   [
+    46.5958,
+    9.5943,
+    "Savognin, scola/Skischule"
+   ]
   ]
  },
  "bus_PostAuto_AG_582": {
@@ -6198,6 +10142,13 @@
   "relationen": [
    12270432,
    12270433
+  ],
+  "enden": [
+   [
+    46.5955,
+    9.6009,
+    "Savognin, Posta"
+   ]
   ]
  },
  "bus_LPF_593": {
@@ -6224,6 +10175,23 @@
   "relationen": [
    12270538,
    12270539
+  ],
+  "enden": [
+   [
+    46.5731,
+    9.9345,
+    "Chamues-ch Plaz"
+   ],
+   [
+    46.5895,
+    9.776,
+    "Preda, Hotel Kulm/Bahnhof"
+   ],
+   [
+    46.573,
+    9.9345,
+    "Chamues-ch Plaz"
+   ]
   ]
  },
  "bus_BuS_602": {
@@ -6254,6 +10222,43 @@
    12271291,
    12271310,
    12271312
+  ],
+  "enden": [
+   [
+    46.4552,
+    9.8143,
+    "Corvatschbahn"
+   ],
+   [
+    46.4365,
+    9.9946,
+    "Lagalbbahn"
+   ],
+   [
+    46.4364,
+    9.9947,
+    "Lagalbbahn"
+   ],
+   [
+    46.4551,
+    9.8142,
+    "Corvatschbahn"
+   ],
+   [
+    46.4911,
+    9.896,
+    "Pontresina Bahnhof"
+   ],
+   [
+    46.4911,
+    9.8962,
+    "Pontresina Bahnhof"
+   ],
+   [
+    46.4603,
+    9.798,
+    "Rundella Curtins"
+   ]
   ]
  },
  "bus_BuS_607": {
@@ -6280,6 +10285,23 @@
   "relationen": [
    12271311,
    12271313
+  ],
+  "enden": [
+   [
+    46.5338,
+    9.8731,
+    "Samedan Bahnhof"
+   ],
+   [
+    46.4911,
+    9.896,
+    "Pontresina Bahnhof"
+   ],
+   [
+    46.4911,
+    9.8962,
+    "Pontresina Bahnhof"
+   ]
   ]
  },
  "bus_PostAuto_AG_702": {
@@ -6306,6 +10328,28 @@
   "relationen": [
    12285832,
    12285916
+  ],
+  "enden": [
+   [
+    46.2338,
+    10.1423,
+    "Campocologno Stazione"
+   ],
+   [
+    46.36,
+    10.0751,
+    "Percosta"
+   ],
+   [
+    46.36,
+    10.075,
+    "Percosta"
+   ],
+   [
+    46.2337,
+    10.1422,
+    "Campocologno Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_703": {
@@ -6332,6 +10376,28 @@
   "relationen": [
    12285936,
    12285937
+  ],
+  "enden": [
+   [
+    46.4014,
+    10.1186,
+    "Alp Camp"
+   ],
+   [
+    46.3894,
+    10.0799,
+    "Sfazù"
+   ],
+   [
+    46.3894,
+    10.0801,
+    "Sfazù"
+   ],
+   [
+    46.4014,
+    10.1187,
+    "Alp Camp"
+   ]
   ]
  },
  "bus_ASL_705": {
@@ -6358,6 +10424,28 @@
   "relationen": [
    12286033,
    12286056
+  ],
+  "enden": [
+   [
+    46.4975,
+    9.8447,
+    "St. Moritz Bahnhof"
+   ],
+   [
+    46.5366,
+    10.1367,
+    "Bus Station, Isola 113"
+   ],
+   [
+    46.5367,
+    10.1366,
+    "Centro Bus Station"
+   ],
+   [
+    46.4975,
+    9.8446,
+    "St. Moritz Bahnhof"
+   ]
   ]
  },
  "bus_ASL_707": {
@@ -6384,6 +10472,28 @@
   "relationen": [
    12286083,
    12286084
+  ],
+  "enden": [
+   [
+    46.2146,
+    10.1671,
+    "Tirano Stazione"
+   ],
+   [
+    46.5366,
+    10.1367,
+    "Bus Station, Isola 113"
+   ],
+   [
+    46.5367,
+    10.1366,
+    "Centro Bus Station"
+   ],
+   [
+    46.2147,
+    10.1671,
+    "Tirano Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_711": {
@@ -6410,6 +10520,28 @@
   "relationen": [
    12286147,
    12286148
+  ],
+  "enden": [
+   [
+    46.2532,
+    10.1405,
+    "Viano Paese"
+   ],
+   [
+    46.2579,
+    10.1252,
+    "Brusio Scuole"
+   ],
+   [
+    46.2579,
+    10.1251,
+    "Brusio Scuole"
+   ],
+   [
+    46.2533,
+    10.1406,
+    "Viano Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_712": {
@@ -6436,6 +10568,28 @@
   "relationen": [
    12286265,
    12286266
+  ],
+  "enden": [
+   [
+    46.2744,
+    10.1147,
+    "Selvaplana"
+   ],
+   [
+    46.2579,
+    10.1252,
+    "Brusio Scuole"
+   ],
+   [
+    46.2579,
+    10.1251,
+    "Brusio Scuole"
+   ],
+   [
+    46.2743,
+    10.1147,
+    "Selvaplana"
+   ]
   ]
  },
  "bus_PostAuto_AG_713": {
@@ -6462,6 +10616,18 @@
   "relationen": [
    12286282,
    12286283
+  ],
+  "enden": [
+   [
+    46.2491,
+    10.1178,
+    "Cavaione"
+   ],
+   [
+    46.2591,
+    10.1249,
+    "Brusio Posta"
+   ]
   ]
  },
  "bus_RhB_BE": {
@@ -6488,6 +10654,28 @@
   "relationen": [
    12286618,
    12289165
+  ],
+  "enden": [
+   [
+    46.0057,
+    8.9471,
+    "Lugano Stazione"
+   ],
+   [
+    46.2147,
+    10.1671,
+    "Tirano Stazione"
+   ],
+   [
+    46.2146,
+    10.1671,
+    "Tirano Stazione"
+   ],
+   [
+    46.0048,
+    8.9473,
+    "Lugano Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_822": {
@@ -6514,6 +10702,18 @@
   "relationen": [
    12290049,
    12290050
+  ],
+  "enden": [
+   [
+    46.6372,
+    10.3242,
+    "Talstation Minschuns"
+   ],
+   [
+    46.6346,
+    10.4577,
+    "Müstair Cunfin"
+   ]
   ]
  },
  "bus_PostAuto_AG_900": {
@@ -6538,6 +10738,18 @@
   ],
   "relationen": [
    12290177
+  ],
+  "enden": [
+   [
+    46.7941,
+    10.2875,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.7941,
+    10.2874,
+    "Scuol-Tarasp, staziun"
+   ]
   ]
  },
  "bus_PostAuto_AG_922": {
@@ -6584,6 +10796,78 @@
    21070839,
    21070840,
    21070841
+  ],
+  "enden": [
+   [
+    46.7941,
+    10.2875,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.8843,
+    10.4639,
+    "Martina"
+   ],
+   [
+    46.8843,
+    10.4638,
+    "Martina"
+   ],
+   [
+    46.7941,
+    10.2874,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.7752,
+    10.2037,
+    "Bröl"
+   ],
+   [
+    46.7716,
+    10.1507,
+    "Guarda Staziun"
+   ],
+   [
+    46.7984,
+    10.3044,
+    "Clozza"
+   ],
+   [
+    46.7985,
+    10.3044,
+    "Clozza"
+   ],
+   [
+    46.8163,
+    10.3634,
+    "Sur En"
+   ],
+   [
+    46.8163,
+    10.3635,
+    "Sur En"
+   ],
+   [
+    46.7774,
+    10.2603,
+    "Fontana"
+   ],
+   [
+    46.7773,
+    10.2604,
+    "Fontana"
+   ],
+   [
+    46.7929,
+    10.2471,
+    "Ftan Cumün"
+   ],
+   [
+    46.7928,
+    10.2471,
+    "Ftan Cumün"
+   ]
   ]
  },
  "bus_PostAuto_AG_951": {
@@ -6614,6 +10898,38 @@
    12293416,
    12293417,
    21069725
+  ],
+  "enden": [
+   [
+    46.9422,
+    10.3598,
+    "Pra Grond"
+   ],
+   [
+    46.9601,
+    10.4018,
+    "Erlebnisbad"
+   ],
+   [
+    46.9601,
+    10.4017,
+    "Erlebnisbad"
+   ],
+   [
+    46.9431,
+    10.3583,
+    "Musella"
+   ],
+   [
+    46.9432,
+    10.3582,
+    "Musella"
+   ],
+   [
+    46.9423,
+    10.3597,
+    "Pra Grond"
+   ]
   ]
  },
  "bus_PostAuto_AG_925": {
@@ -6644,6 +10960,33 @@
    12293294,
    21069829,
    21069830
+  ],
+  "enden": [
+   [
+    46.8513,
+    10.3362,
+    "Hotel"
+   ],
+   [
+    46.7941,
+    10.2874,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.7941,
+    10.2875,
+    "Scuol-Tarasp, staziun"
+   ],
+   [
+    46.8512,
+    10.3363,
+    "Hotel"
+   ],
+   [
+    46.7955,
+    10.2952,
+    "Scuol Posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_931~46.84_10.37": {
@@ -6670,6 +11013,23 @@
   "relationen": [
    12293307,
    12293308
+  ],
+  "enden": [
+   [
+    46.8427,
+    10.3653,
+    "Jalmèr"
+   ],
+   [
+    46.8317,
+    10.3818,
+    "Ramosch Fermada"
+   ],
+   [
+    46.8426,
+    10.3654,
+    "Jalmèr"
+   ]
   ]
  },
  "bus_PostAuto_AG_941": {
@@ -6696,6 +11056,23 @@
   "relationen": [
    12293317,
    12293318
+  ],
+  "enden": [
+   [
+    46.8682,
+    10.423,
+    "Tschlin Cumün"
+   ],
+   [
+    46.8622,
+    10.4321,
+    "Cuncalada"
+   ],
+   [
+    46.8682,
+    10.4231,
+    "Tschlin Cumün"
+   ]
   ]
  },
  "bus_PostAuto_AG_952": {
@@ -6725,6 +11102,38 @@
    12293514,
    12293515,
    21069724
+  ],
+  "enden": [
+   [
+    46.9583,
+    10.4028,
+    "Compatsch Abzweigung"
+   ],
+   [
+    46.9431,
+    10.3583,
+    "Musella"
+   ],
+   [
+    46.9432,
+    10.3582,
+    "Musella"
+   ],
+   [
+    46.9583,
+    10.4027,
+    "Compatsch Abzweigung"
+   ],
+   [
+    46.9595,
+    10.3924,
+    "Laret West"
+   ],
+   [
+    46.9512,
+    10.3745,
+    "Bergbahnen"
+   ]
   ]
  },
  "bus_PostAuto_AG_334~46.38_8.64": {
@@ -6751,6 +11160,28 @@
   "relationen": [
    14317980,
    17849623
+  ],
+  "enden": [
+   [
+    46.3394,
+    8.6075,
+    "Bignasco Posta"
+   ],
+   [
+    46.4436,
+    8.6631,
+    "Fusio Paese"
+   ],
+   [
+    46.4436,
+    8.6632,
+    "Fusio Paese"
+   ],
+   [
+    46.3394,
+    8.6076,
+    "Bignasco Posta"
+   ]
   ]
  },
  "bus_TVS_270": {
@@ -6777,6 +11208,23 @@
   "relationen": [
    14383252,
    14383253
+  ],
+  "enden": [
+   [
+    46.5277,
+    10.4519,
+    "Stilfserjoch - Passo dello Stelvio"
+   ],
+   [
+    46.5957,
+    10.545,
+    "Stilfs, Dorf - Stelvio, Paese"
+   ],
+   [
+    46.5957,
+    10.5449,
+    "Stilfs, Dorf - Stelvio, Paese"
+   ]
   ]
  },
  "bus_TPL_3": {
@@ -6803,6 +11251,28 @@
   "relationen": [
    14500004,
    17001972
+  ],
+  "enden": [
+   [
+    46.0069,
+    8.9287,
+    "Breganzona Posta"
+   ],
+   [
+    46.028,
+    8.9669,
+    "Mercato Resega"
+   ],
+   [
+    46.028,
+    8.9668,
+    "Mercato Resega"
+   ],
+   [
+    46.0069,
+    8.9286,
+    "Breganzona Posta"
+   ]
   ]
  },
  "bus_PostAuto_AG_428~45.99_8.85": {
@@ -6829,6 +11299,18 @@
   "relationen": [
    14612367,
    22434382
+  ],
+  "enden": [
+   [
+    45.9699,
+    8.8607,
+    "Ponte Tresa"
+   ],
+   [
+    45.9762,
+    8.8521,
+    "Purasca, Inferiore"
+   ]
   ]
  },
  "bus_PostAuto_AG_429": {
@@ -6853,6 +11335,18 @@
   ],
   "relationen": [
    14612368
+  ],
+  "enden": [
+   [
+    45.9699,
+    8.8606,
+    "Ponte Tresa"
+   ],
+   [
+    46.0032,
+    8.7428,
+    "Luino, Piazza Libertà, Imbarcadero"
+   ]
   ]
  },
  "bus_ARL_19": {
@@ -6879,6 +11373,23 @@
   "relationen": [
    14614547,
    20271086
+  ],
+  "enden": [
+   [
+    46.0542,
+    8.9941,
+    "Villa Luganese Paese"
+   ],
+   [
+    46.0229,
+    8.9598,
+    "Cornaredo"
+   ],
+   [
+    46.0542,
+    8.9942,
+    "Villa Luganese Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_426": {
@@ -6903,6 +11414,18 @@
   ],
   "relationen": [
    14628778
+  ],
+  "enden": [
+   [
+    45.9699,
+    8.8607,
+    "Ponte Tresa"
+   ],
+   [
+    46.0099,
+    8.8574,
+    "Novaggio, Posta"
+   ]
   ]
  },
  "bus_BuS_5": {
@@ -6925,6 +11448,13 @@
   "namen": [],
   "relationen": [
    15406053
+  ],
+  "enden": [
+   [
+    46.8531,
+    9.5296,
+    "Bahnhofplatz"
+   ]
   ]
  },
  "bus_ABL_130": {
@@ -6951,6 +11481,23 @@
   "relationen": [
    15473555,
    15473556
+  ],
+  "enden": [
+   [
+    46.3703,
+    8.9669,
+    "Centro Sportivo"
+   ],
+   [
+    46.3522,
+    8.9739,
+    "Biasca Stazione"
+   ],
+   [
+    46.3703,
+    8.9668,
+    "Centro Sportivo"
+   ]
   ]
  },
  "bus_BPB_125": {
@@ -6977,6 +11524,28 @@
   "relationen": [
    15473626,
    15473627
+  ],
+  "enden": [
+   [
+    46.3704,
+    8.9183,
+    "Personico Piazza"
+   ],
+   [
+    46.3807,
+    8.9064,
+    "Bodio Stazione"
+   ],
+   [
+    46.38,
+    8.9071,
+    "Bodio Stazione"
+   ],
+   [
+    46.3704,
+    8.9184,
+    "Personico Piazza"
+   ]
   ]
  },
  "bus_PostAuto_AG_438": {
@@ -7003,6 +11572,23 @@
   "relationen": [
    15817103,
    20824518
+  ],
+  "enden": [
+   [
+    46.0056,
+    8.9517,
+    "Lugano Centro"
+   ],
+   [
+    45.9296,
+    8.9199,
+    "Vico Morcote"
+   ],
+   [
+    46.0055,
+    8.9529,
+    "Lugano Centro"
+   ]
   ]
  },
  "bus_TPL_18": {
@@ -7027,6 +11613,18 @@
   ],
   "relationen": [
    15817655
+  ],
+  "enden": [
+   [
+    45.985,
+    8.933,
+    "P+R Fornaci"
+   ],
+   [
+    45.9849,
+    8.933,
+    "P+R Fornaci"
+   ]
   ]
  },
  "bus_TPL_1": {
@@ -7053,6 +11651,23 @@
   "relationen": [
    17001809,
    17001813
+  ],
+  "enden": [
+   [
+    45.985,
+    8.933,
+    "P+R Fornaci"
+   ],
+   [
+    46.0058,
+    8.9523,
+    "Lugano Centro"
+   ],
+   [
+    45.9849,
+    8.933,
+    "P+R Fornaci"
+   ]
   ]
  },
  "bus_PostAuto_AG_332~46.29_8.52": {
@@ -7079,6 +11694,28 @@
   "relationen": [
    17004846,
    17004847
+  ],
+  "enden": [
+   [
+    46.2845,
+    8.4903,
+    "Cimalmotto"
+   ],
+   [
+    46.305,
+    8.5469,
+    "Cerentino Paese"
+   ],
+   [
+    46.3051,
+    8.547,
+    "Cerentino Paese"
+   ],
+   [
+    46.2845,
+    8.4904,
+    "Cimalmotto"
+   ]
   ]
  },
  "bus_PostAuto_AG_331~46.31_8.55": {
@@ -7105,6 +11742,28 @@
   "relationen": [
    17004848,
    17004849
+  ],
+  "enden": [
+   [
+    46.3161,
+    8.4932,
+    "Bosco/Gurin Paese"
+   ],
+   [
+    46.317,
+    8.6019,
+    "Cevio Posta"
+   ],
+   [
+    46.317,
+    8.602,
+    "Cevio Posta"
+   ],
+   [
+    46.3162,
+    8.4932,
+    "Bosco/Gurin Paese"
+   ]
   ]
  },
  "bus_TPL_8": {
@@ -7131,6 +11790,18 @@
   "relationen": [
    17058959,
    17058960
+  ],
+  "enden": [
+   [
+    46.0059,
+    8.9525,
+    "Lugano Centro"
+   ],
+   [
+    46.0454,
+    8.9751,
+    "Piano Stampa Capolinea"
+   ]
   ]
  },
  "bus_TPL_10": {
@@ -7157,6 +11828,23 @@
   "relationen": [
    17145435,
    17145436
+  ],
+  "enden": [
+   [
+    46.0113,
+    8.9747,
+    "Albonago Paese"
+   ],
+   [
+    46.0016,
+    8.9751,
+    "Castagnola Capolinea"
+   ],
+   [
+    46.0113,
+    8.9749,
+    "Albonago Paese"
+   ]
   ]
  },
  "bus_TPL_15": {
@@ -7185,6 +11873,33 @@
    17154530,
    17969837,
    17969841
+  ],
+  "enden": [
+   [
+    46.0032,
+    8.947,
+    "Stazione/Via Basilea"
+   ],
+   [
+    45.9984,
+    8.9235,
+    "Muzzano Paese"
+   ],
+   [
+    46.0059,
+    8.9523,
+    "Lugano Centro"
+   ],
+   [
+    45.9984,
+    8.9236,
+    "Muzzano Paese"
+   ],
+   [
+    46.0032,
+    8.9469,
+    "Stazione/Via Basilea"
+   ]
   ]
  },
  "bus_TPL_17": {
@@ -7211,6 +11926,23 @@
   "relationen": [
    17154536,
    17154554
+  ],
+  "enden": [
+   [
+    45.985,
+    8.933,
+    "P+R Fornaci"
+   ],
+   [
+    45.9829,
+    8.9382,
+    "Scuole Fano"
+   ],
+   [
+    45.9849,
+    8.933,
+    "P+R Fornaci"
+   ]
   ]
  },
  "bus_PostAuto_AG_213~46.16_8.99": {
@@ -7237,6 +11969,23 @@
   "relationen": [
    17891514,
    17891515
+  ],
+  "enden": [
+   [
+    46.1734,
+    9.0034,
+    "Giubiasco Stazione"
+   ],
+   [
+    46.1585,
+    8.9695,
+    "S. Antonino Stazione"
+   ],
+   [
+    46.174,
+    9.0042,
+    "Giubiasco Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_231~46.15_8.94": {
@@ -7263,6 +12012,28 @@
   "relationen": [
    17891568,
    17891569
+  ],
+  "enden": [
+   [
+    46.1426,
+    8.944,
+    "Robasacco Paese"
+   ],
+   [
+    46.1525,
+    8.9416,
+    "Cadenazzo, Stazione"
+   ],
+   [
+    46.1524,
+    8.9416,
+    "Cadenazzo, Stazione"
+   ],
+   [
+    46.1427,
+    8.9439,
+    "Robasacco Paese"
+   ]
   ]
  },
  "bus_FART_3": {
@@ -7291,6 +12062,33 @@
    17902636,
    17902637,
    17902640
+  ],
+  "enden": [
+   [
+    46.1828,
+    8.8142,
+    "Brione Chiesa"
+   ],
+   [
+    46.1622,
+    8.8002,
+    "Residenza Lido"
+   ],
+   [
+    46.1567,
+    8.8011,
+    "Delta Maggia"
+   ],
+   [
+    46.1567,
+    8.801,
+    "Delta Maggia"
+   ],
+   [
+    46.1828,
+    8.8144,
+    "Brione Chiesa"
+   ]
   ]
  },
  "bus_PostAuto_AG_323~46.18_8.85": {
@@ -7317,6 +12115,18 @@
   "relationen": [
    17902861,
    20684482
+  ],
+  "enden": [
+   [
+    46.1709,
+    8.8561,
+    "Brere"
+   ],
+   [
+    46.1886,
+    8.8396,
+    "Contra Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_330": {
@@ -7343,6 +12153,18 @@
   "relationen": [
    17909297,
    17909298
+  ],
+  "enden": [
+   [
+    46.1221,
+    8.7845,
+    "Gerra Stazione"
+   ],
+   [
+    46.1488,
+    8.856,
+    "Casa Comunale"
+   ]
   ]
  },
  "bus_PostAuto_AG_221~46.27_9.01": {
@@ -7369,6 +12191,23 @@
   "relationen": [
    18381373,
    18383024
+  ],
+  "enden": [
+   [
+    46.3522,
+    8.9739,
+    "Biasca Stazione"
+   ],
+   [
+    46.1942,
+    9.0279,
+    "Bellinzona Stazione"
+   ],
+   [
+    46.1945,
+    9.0279,
+    "Bellinzona Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_455~46.13_8.92": {
@@ -7395,6 +12234,28 @@
   "relationen": [
    18441460,
    18441615
+  ],
+  "enden": [
+   [
+    46.1241,
+    8.9247,
+    "Rivera-Bironico Posta/FFS"
+   ],
+   [
+    46.139,
+    8.9061,
+    "Passo del Ceneri"
+   ],
+   [
+    46.1389,
+    8.9061,
+    "Passo del Ceneri"
+   ],
+   [
+    46.124,
+    8.9247,
+    "Rivera-Bironico Posta/FFS"
+   ]
   ]
  },
  "bus_PostAuto_AG_453": {
@@ -7429,6 +12290,53 @@
    18447454,
    18447508,
    18447509
+  ],
+  "enden": [
+   [
+    46.1241,
+    8.9247,
+    "Rivera-Bironico Posta/FFS"
+   ],
+   [
+    46.0403,
+    8.9321,
+    "Lamone-Cadempino Stazione"
+   ],
+   [
+    46.124,
+    8.9247,
+    "Rivera-Bironico Posta/FFS"
+   ],
+   [
+    46.1133,
+    8.9316,
+    "Piazza Guidetti"
+   ],
+   [
+    46.103,
+    8.9348,
+    "Camignolo, Sotto"
+   ],
+   [
+    46.103,
+    8.9349,
+    "Camignolo, Sotto"
+   ],
+   [
+    46.0606,
+    8.9257,
+    "Casette"
+   ],
+   [
+    46.0676,
+    8.9231,
+    "Vignascia"
+   ],
+   [
+    46.0664,
+    8.9245,
+    "Vignascia"
+   ]
   ]
  },
  "bus_PostAuto_AG_444": {
@@ -7459,6 +12367,28 @@
    18447692,
    18448439,
    18448732
+  ],
+  "enden": [
+   [
+    46.0403,
+    8.9321,
+    "Lamone-Cadempino Stazione"
+   ],
+   [
+    46.06,
+    8.919,
+    "Naravazz"
+   ],
+   [
+    46.06,
+    8.9192,
+    "Naravazz"
+   ],
+   [
+    46.0404,
+    8.9322,
+    "Lamone-Cadempino Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_436": {
@@ -7485,6 +12415,18 @@
   "relationen": [
    18448864,
    18448913
+  ],
+  "enden": [
+   [
+    46.0082,
+    8.9546,
+    "Autosilo"
+   ],
+   [
+    45.9636,
+    8.9104,
+    "Agra, Roncone"
+   ]
   ]
  },
  "bus_PostAuto_AG_352": {
@@ -7519,6 +12461,33 @@
    18452601,
    20688993,
    20688994
+  ],
+  "enden": [
+   [
+    46.0958,
+    8.8266,
+    "Indemini Paese"
+   ],
+   [
+    46.1488,
+    8.856,
+    "Casa Comunale"
+   ],
+   [
+    46.1452,
+    8.8626,
+    "Orgnana Paese"
+   ],
+   [
+    46.1488,
+    8.8559,
+    "Casa Comunale"
+   ],
+   [
+    46.1452,
+    8.8625,
+    "Orgnana Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_350~46.14_8.86": {
@@ -7549,6 +12518,23 @@
    18455061,
    20688991,
    20688992
+  ],
+  "enden": [
+   [
+    46.1552,
+    8.9623,
+    "Centri Commerciali"
+   ],
+   [
+    46.104,
+    8.7573,
+    "Dirinella, Confine"
+   ],
+   [
+    46.1525,
+    8.9416,
+    "Cadenazzo, Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_358~46.11_8.77": {
@@ -7575,6 +12561,28 @@
   "relationen": [
    18456682,
    18456683
+  ],
+  "enden": [
+   [
+    46.1119,
+    8.7697,
+    "Ranzo, Paese"
+   ],
+   [
+    46.1033,
+    8.7618,
+    "Scaiano Paese"
+   ],
+   [
+    46.1032,
+    8.7618,
+    "Scaiano Paese"
+   ],
+   [
+    46.1124,
+    8.7702,
+    "Ranzo, Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_357~46.11_8.77": {
@@ -7601,6 +12609,28 @@
   "relationen": [
    18456792,
    18456793
+  ],
+  "enden": [
+   [
+    46.11,
+    8.7726,
+    "S. Abbondio Paese"
+   ],
+   [
+    46.1119,
+    8.7697,
+    "Ranzo, Paese"
+   ],
+   [
+    46.1125,
+    8.7701,
+    "Ranzo, Paese"
+   ],
+   [
+    46.11,
+    8.7727,
+    "S. Abbondio Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_322~46.18_8.88": {
@@ -7627,6 +12657,28 @@
   "relationen": [
    18457031,
    18457032
+  ],
+  "enden": [
+   [
+    46.1816,
+    8.9042,
+    "Medoscio Paese"
+   ],
+   [
+    46.171,
+    8.856,
+    "Brere"
+   ],
+   [
+    46.171,
+    8.8563,
+    "Brere"
+   ],
+   [
+    46.1817,
+    8.9042,
+    "Medoscio Paese"
+   ]
   ]
  },
  "bus_PostAuto_AG_335~46.41_8.63": {
@@ -7653,6 +12705,23 @@
   "relationen": [
    18459682,
    18459683
+  ],
+  "enden": [
+   [
+    46.4146,
+    8.6077,
+    "Piano di Peccia"
+   ],
+   [
+    46.4069,
+    8.6475,
+    "Peccia Paese"
+   ],
+   [
+    46.4146,
+    8.6076,
+    "Piano di Peccia"
+   ]
   ]
  },
  "bus_PostAuto_AG_333": {
@@ -7679,6 +12748,28 @@
   "relationen": [
    18460369,
    18460470
+  ],
+  "enden": [
+   [
+    46.3394,
+    8.6075,
+    "Bignasco Posta"
+   ],
+   [
+    46.4104,
+    8.5294,
+    "San Carlo Funivia"
+   ],
+   [
+    46.4105,
+    8.5292,
+    "San Carlo Funivia"
+   ],
+   [
+    46.3394,
+    8.6076,
+    "Bignasco Posta"
+   ]
   ]
  },
  "ferry_SNL_3621": {
@@ -7709,6 +12800,18 @@
    18649238,
    18649686,
    18659978
+  ],
+  "enden": [
+   [
+    45.9673,
+    8.8599,
+    "Ponte Tresa CH"
+   ],
+   [
+    46.0028,
+    8.9517,
+    "Lugano Centrale"
+   ]
   ]
  },
  "ferry_SNL_3624": {
@@ -7757,6 +12860,28 @@
    18659262,
    18659263,
    18659510
+  ],
+  "enden": [
+   [
+    45.9226,
+    8.9171,
+    "Morcote"
+   ],
+   [
+    45.9525,
+    8.9546,
+    "Melide Swissminiatur"
+   ],
+   [
+    45.9041,
+    8.9009,
+    "Porto Ceresio"
+   ],
+   [
+    46.0028,
+    8.9517,
+    "Lugano Centrale"
+   ]
   ]
  },
  "ferry_ohne_Betreiber_3624": {
@@ -7781,6 +12906,18 @@
   ],
   "relationen": [
    18649688
+  ],
+  "enden": [
+   [
+    45.9525,
+    8.9546,
+    "Melide Swissminiatur"
+   ],
+   [
+    45.9041,
+    8.9009,
+    "Porto Ceresio"
+   ]
   ]
  },
  "ferry_SNL_Lt92_94": {
@@ -7805,6 +12942,13 @@
   ],
   "relationen": [
    18649691
+  ],
+  "enden": [
+   [
+    46.0028,
+    8.9517,
+    "Lugano Centrale"
+   ]
   ]
  },
  "ferry_SNL_3623": {
@@ -7855,6 +12999,18 @@
    18657645,
    18657646,
    18657647
+  ],
+  "enden": [
+   [
+    46.0056,
+    9.0039,
+    "Gandria SNL"
+   ],
+   [
+    46.0028,
+    8.9517,
+    "Lugano Centrale"
+   ]
   ]
  },
  "ferry_SNL_3622": {
@@ -7887,6 +13043,23 @@
    18650203,
    18650204,
    18657577
+  ],
+  "enden": [
+   [
+    46.0028,
+    8.9517,
+    "Lugano Centrale"
+   ],
+   [
+    46.0352,
+    9.1177,
+    "Porlezza"
+   ],
+   [
+    46.0056,
+    9.0039,
+    "Gandria SNL"
+   ]
   ]
  },
  "ferry_SNL_188": {
@@ -7911,6 +13084,13 @@
   ],
   "relationen": [
    18650050
+  ],
+  "enden": [
+   [
+    46.0028,
+    8.9517,
+    "Lugano Centrale"
+   ]
   ]
  },
  "ferry_SNL_Lt90": {
@@ -7935,6 +13115,13 @@
   ],
   "relationen": [
    18652333
+  ],
+  "enden": [
+   [
+    46.0028,
+    8.9517,
+    "Lugano Centrale"
+   ]
   ]
  },
  "ferry_SNL_Lt93": {
@@ -7959,6 +13146,13 @@
   ],
   "relationen": [
    18652334
+  ],
+  "enden": [
+   [
+    46.0028,
+    8.9517,
+    "Lugano Centrale"
+   ]
   ]
  },
  "ferry_SNL_Lt91": {
@@ -7983,6 +13177,13 @@
   ],
   "relationen": [
    18652335
+  ],
+  "enden": [
+   [
+    46.0028,
+    8.9517,
+    "Lugano Centrale"
+   ]
   ]
  },
  "ferry_SNL_189": {
@@ -8007,6 +13208,13 @@
   ],
   "relationen": [
    18657185
+  ],
+  "enden": [
+   [
+    46.0028,
+    8.9517,
+    "Lugano Centrale"
+   ]
   ]
  },
  "ferry_SNL_3630": {
@@ -8077,6 +13285,33 @@
    18661569,
    18661570,
    18668011
+  ],
+  "enden": [
+   [
+    46.1181,
+    8.711,
+    "Brissago"
+   ],
+   [
+    46.17,
+    8.8017,
+    "Locarno"
+   ],
+   [
+    46.1536,
+    8.7685,
+    "Ascona"
+   ],
+   [
+    46.1326,
+    8.7346,
+    "Isole di Brissago"
+   ],
+   [
+    46.1404,
+    8.7269,
+    "Porto Ronco"
+   ]
   ]
  },
  "ferry_SNL_351": {
@@ -8111,6 +13346,18 @@
    18661574,
    18661575,
    18661576
+  ],
+  "enden": [
+   [
+    46.17,
+    8.8017,
+    "Locarno"
+   ],
+   [
+    46.1478,
+    8.8545,
+    "Magadino (lago)"
+   ]
   ]
  },
  "ferry_NLM_LA": {
@@ -8151,6 +13398,38 @@
    18702352,
    18702353,
    18702366
+  ],
+  "enden": [
+   [
+    46.1181,
+    8.711,
+    "Brissago"
+   ],
+   [
+    46.0219,
+    8.686,
+    "Cannero Riviera"
+   ],
+   [
+    46.17,
+    8.8017,
+    "Locarno"
+   ],
+   [
+    46.0036,
+    8.7417,
+    "Luino"
+   ],
+   [
+    45.8849,
+    8.5419,
+    "Scalo di Stresa"
+   ],
+   [
+    45.7582,
+    8.5616,
+    "Arona Molo 3"
+   ]
   ]
  },
  "bus_PostAuto_AG_510~46.73_9.44": {
@@ -8177,6 +13456,18 @@
   "relationen": [
    18753543,
    18753544
+  ],
+  "enden": [
+   [
+    46.6984,
+    9.4401,
+    "Thusis, Bahnhof"
+   ],
+   [
+    46.7588,
+    9.4438,
+    "Tumegl/Tomils, Curschiglias"
+   ]
   ]
  },
  "bus_Gemeinde_Sedrun_BT": {
@@ -8201,6 +13492,18 @@
   ],
   "relationen": [
    18763552
+  ],
+  "enden": [
+   [
+    46.6794,
+    8.7738,
+    "Sedrun, Tgèsa Communala"
+   ],
+   [
+    46.6809,
+    8.7697,
+    "Staziun Sedrun"
+   ]
   ]
  },
  "bus_PostAuto_AG_420~46.73_8.97": {
@@ -8227,6 +13530,18 @@
   "relationen": [
    18769365,
    18769366
+  ],
+  "enden": [
+   [
+    46.6691,
+    8.744,
+    "Dieni, Pendicularas"
+   ],
+   [
+    46.7752,
+    9.2071,
+    "Ilanz, Bahnhof/Post"
+   ]
   ]
  },
  "bus_PostAuto_AG_018": {
@@ -8253,6 +13568,18 @@
   "relationen": [
    18780297,
    18780298
+  ],
+  "enden": [
+   [
+    46.7962,
+    9.4009,
+    "Rhäzüns, Luftseilbahn"
+   ],
+   [
+    46.8295,
+    9.4319,
+    "Domat/Ems, Chemie"
+   ]
   ]
  },
  "bus_BuS_10": {
@@ -8281,6 +13608,28 @@
    18851077,
    18851078,
    18851079
+  ],
+  "enden": [
+   [
+    46.8531,
+    9.5294,
+    "Bahnhofplatz"
+   ],
+   [
+    46.7135,
+    9.4503,
+    "Fürstenau, Fürstenaubruck"
+   ],
+   [
+    46.7962,
+    9.4009,
+    "Rhäzüns, Luftseilbahn"
+   ],
+   [
+    46.8531,
+    9.5293,
+    "Bahnhofplatz"
+   ]
   ]
  },
  "bus_PostAuto_AG_542": {
@@ -8307,6 +13656,18 @@
   "relationen": [
    19810604,
    19810605
+  ],
+  "enden": [
+   [
+    46.4649,
+    9.1911,
+    "S. Bernardino, Albarella"
+   ],
+   [
+    46.448,
+    9.2011,
+    "S. Bernardino, Du Lagh"
+   ]
   ]
  },
  "bus_FART_8": {
@@ -8345,6 +13706,43 @@
    20265373,
    20265374,
    20265375
+  ],
+  "enden": [
+   [
+    46.1118,
+    8.699,
+    "Piodina Paese"
+   ],
+   [
+    46.1178,
+    8.7088,
+    "Brissago Posta"
+   ],
+   [
+    46.1261,
+    8.7058,
+    "Gadero"
+   ],
+   [
+    46.1166,
+    8.7018,
+    "Incella"
+   ],
+   [
+    46.1178,
+    8.7087,
+    "Brissago Posta"
+   ],
+   [
+    46.1446,
+    8.7273,
+    "Ronco sopra Ascona Posta"
+   ],
+   [
+    46.1447,
+    8.7272,
+    "Ronco sopra Ascona Posta"
+   ]
   ]
  },
  "bus_FART_370": {
@@ -8371,6 +13769,18 @@
   "relationen": [
    20265376,
    20265377
+  ],
+  "enden": [
+   [
+    46.1774,
+    8.7021,
+    "Intragna Stazione"
+   ],
+   [
+    46.1726,
+    8.801,
+    "Locarno Stazione"
+   ]
   ]
  },
  "bus_SNL_490": {
@@ -8397,6 +13807,18 @@
   "relationen": [
    20271084,
    20271085
+  ],
+  "enden": [
+   [
+    46.0056,
+    9.003,
+    "Gandria Paese"
+   ],
+   [
+    46.0059,
+    8.9523,
+    "Lugano Centro"
+   ]
   ]
  },
  "bus_PostAuto_AG_440~46.06_8.94": {
@@ -8427,6 +13849,28 @@
    20276583,
    20276584,
    20276585
+  ],
+  "enden": [
+   [
+    46.0497,
+    8.95,
+    "Arbustello"
+   ],
+   [
+    46.0403,
+    8.9321,
+    "Lamone-Cadempino Stazione"
+   ],
+   [
+    46.0662,
+    8.966,
+    "Tesserete Stazione"
+   ],
+   [
+    46.0662,
+    8.9659,
+    "Tesserete Stazione"
+   ]
   ]
  },
  "bus_ARL_462": {
@@ -8453,6 +13897,18 @@
   "relationen": [
    20276586,
    20276587
+  ],
+  "enden": [
+   [
+    46.0497,
+    8.95,
+    "Arbustello"
+   ],
+   [
+    46.0059,
+    8.9525,
+    "Lugano Centro"
+   ]
   ]
  },
  "bus_PostAuto_AG_421~46.01_8.90": {
@@ -8479,6 +13935,18 @@
   "relationen": [
    20704735,
    20704736
+  ],
+  "enden": [
+   [
+    46.0025,
+    8.8903,
+    "Cimo, Paese"
+   ],
+   [
+    46.013,
+    8.915,
+    "Bioggio Molinazzo Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_420~46.03_8.94": {
@@ -8505,6 +13973,28 @@
   "relationen": [
    20704737,
    20704738
+  ],
+  "enden": [
+   [
+    46.013,
+    8.915,
+    "Bioggio Molinazzo Stazione"
+   ],
+   [
+    46.023,
+    8.9599,
+    "Cornaredo"
+   ],
+   [
+    46.023,
+    8.9598,
+    "Cornaredo"
+   ],
+   [
+    46.013,
+    8.9151,
+    "Bioggio Molinazzo Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_8~46.24_9.03": {
@@ -8535,6 +14025,28 @@
    20706382,
    20706383,
    20706386
+  ],
+  "enden": [
+   [
+    46.2246,
+    9.0417,
+    "Castione Stazione"
+   ],
+   [
+    46.2642,
+    9.0207,
+    "Scubiago"
+   ],
+   [
+    46.2683,
+    8.9945,
+    "Moleno"
+   ],
+   [
+    46.2683,
+    8.9946,
+    "Moleno"
+   ]
   ]
  },
  "bus_PostAuto_AG_449": {
@@ -8561,6 +14073,28 @@
   "relationen": [
    20743935,
    20743936
+  ],
+  "enden": [
+   [
+    46.013,
+    8.915,
+    "Bioggio Molinazzo Stazione"
+   ],
+   [
+    46.0404,
+    8.9322,
+    "Lamone-Cadempino Stazione"
+   ],
+   [
+    46.0403,
+    8.9321,
+    "Lamone-Cadempino Stazione"
+   ],
+   [
+    46.013,
+    8.9151,
+    "Bioggio Molinazzo Stazione"
+   ]
   ]
  },
  "bus_PostAuto_AG_433": {
@@ -8591,6 +14125,33 @@
    20822692,
    20823606,
    20823607
+  ],
+  "enden": [
+   [
+    45.9931,
+    8.9236,
+    "Cappella-Agnuzzo, Stazione"
+   ],
+   [
+    46.0076,
+    8.9535,
+    "Autosilo Balestra"
+   ],
+   [
+    46.0076,
+    8.9536,
+    "Autosilo Balestra"
+   ],
+   [
+    45.9931,
+    8.9245,
+    "Cappella-Agnuzzo, Stazione"
+   ],
+   [
+    46.0004,
+    8.9125,
+    "Piodella, Zona Industriale"
+   ]
   ]
  },
  "bus_PostAuto_AG_481": {
@@ -8617,6 +14178,23 @@
   "relationen": [
    20981234,
    20981235
+  ],
+  "enden": [
+   [
+    46.6404,
+    8.8489,
+    "Fuorns"
+   ],
+   [
+    46.7051,
+    8.855,
+    "Disentis/Mustér, staziun/posta"
+   ],
+   [
+    46.6403,
+    8.8488,
+    "Fuorns"
+   ]
   ]
  },
  "bus_BuS_603": {
@@ -8643,6 +14221,23 @@
   "relationen": [
    21014187,
    21014188
+  ],
+  "enden": [
+   [
+    46.4838,
+    9.8341,
+    "Via San Gian"
+   ],
+   [
+    46.5314,
+    9.8737,
+    "Porta Samedan"
+   ],
+   [
+    46.5314,
+    9.8736,
+    "Porta Samedan"
+   ]
   ]
  },
  "bus_PostAuto_AG_704": {
@@ -8669,6 +14264,23 @@
   "relationen": [
    21023037,
    21023038
+  ],
+  "enden": [
+   [
+    46.319,
+    10.068,
+    "Cologna Fontana"
+   ],
+   [
+    46.3241,
+    10.0545,
+    "Poschiavo Stazione"
+   ],
+   [
+    46.3189,
+    10.068,
+    "Cologna Fontana"
+   ]
   ]
  },
  "bus_PostAuto_AG_311~46.18_8.91": {
@@ -8695,6 +14307,18 @@
   "relationen": [
    21061179,
    21061180
+  ],
+  "enden": [
+   [
+    46.1661,
+    8.7933,
+    "Rotonda"
+   ],
+   [
+    46.1945,
+    9.0279,
+    "Bellinzona Stazione"
+   ]
   ]
  }
 }
