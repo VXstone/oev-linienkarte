@@ -1,7 +1,6 @@
 name: Diagnose
 on:
-  push:
-    branches: [diagnose]
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
