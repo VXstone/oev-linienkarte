@@ -42,10 +42,18 @@ for k,v in sh.items():
     pts.update(set(P));out[k]=[[round(a,5),round(b,5)] for a,b in P]
 pn.sort();gl.sort();print('Punkte je shape median',pn[len(pn)//2],'max',pn[-1],'mittlerer Punktabstand m median',gl[len(gl)//2],'90%',gl[len(gl)*9//10])
 print('Punkte gesamt',sum(pn),'verschiedene',len(pts),'mehrfach genutzt',sum(c>1 for c in pts.values()))
-B=[k for k in out if any(45.9<a<47.8 and 6.5<b<9.8 for a,b in out[k])][:12]
-json.dump({k:out[k] for k in B},gzip.open('diag/bsp.json.gz','wt'))
-simple={k:[[round(a,4),round(b,4)] for a,b in simp(P,60)] for k,P in out.items()}
-print('vereinfacht',sum(map(len,simple.values())))
+import array
+uid={};seqs={}
+for k,P in out.items():
+    q=[];
+    for a,b in P:
+        t=(round(a*1e5),round(b*1e5));i=uid.setdefault(t,len(uid))
+        if not q or q[-1]!=i:q.append(i)
+    seqs[k]=q
+fl=[x for t in uid for x in t];ks=list(seqs)
+import numpy as np
+np.savez_compressed('diag/shapes.npz',pts=np.array(fl,dtype=np.int32).reshape(-1,2),off=np.cumsum([0]+[len(seqs[k]) for k in ks]),d=np.diff(np.concatenate([np.array(seqs[k],dtype=np.int32) for k in ks]),prepend=0).astype(np.int32))
+json.dump(ks,open('diag/ks.json','w'))
 use={s for k in pat for s in k[1]}
 json.dump({'stops':{i:S[i] for i in use if i in S},'routes':{i:[x['route_short_name'],x['route_long_name'],A.get(x['agency_id'],''),x['route_type'],x.get('route_color','')] for i,x in R.items()},
- 'pat':[[k[0],k[1],x[0],x[1].most_common(1)[0][0],x[2],[x[3][i] for i in range(7)]] for k,x in pat.items() if x[0]],'shapes':simple},gzip.open('diag/flixeu.json.gz','wt'),ensure_ascii=False,separators=(',',':'))
+ 'pat':[[k[0],k[1],x[0],x[1].most_common(1)[0][0],x[2],[x[3][i] for i in range(7)]] for k,x in pat.items() if x[0]]},gzip.open('diag/flixeu.json.gz','wt'),ensure_ascii=False,separators=(',',':'))
