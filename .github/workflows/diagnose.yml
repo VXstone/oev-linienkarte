@@ -12,12 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          rm -rf diag; mkdir -p diag; sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
-          pip install -q --break-system-packages osmium shapely requests
-          for g in austria italy/nord-est italy/nord-ovest; do n=$(basename $g)
-            curl -fsSL --retry 3 --retry-delay 25 --retry-all-errors -o /tmp/$n.pbf https://download.geofabrik.de/europe/$g-latest.osm.pbf || { echo "FEHLT $g"; continue; }
-            osmium tags-filter /tmp/$n.pbf n/place=city,town r/route=bus,tram,train,light_rail -o /tmp/k_$n.pbf -O; rm /tmp/$n.pbf; done
-          python3 ost.py /tmp/k_*.pbf > diag/log.txt 2>&1 || true
-          ls -l /tmp/*.pbf >> diag/log.txt
+          mkdir -p diag; pip install -q --break-system-packages requests; python3 nap.py > diag/nap.txt 2>&1 || true
+          for k in asf; do curl -fsSL -m 200 -o diag/$k.zip https://proxy.busone.app/$k/gtfs.zip; curl -sL https://proxy.busone.app/$k/readme | head -c 3000 >> diag/nap.txt; done
+          curl -fsSL -m 200 -o diag/trenord.zip https://www.dati.lombardia.it/download/3z4k-mxz9/application%2Fzip; ls -l diag >> diag/nap.txt
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f -A diag && git commit -qm "Diagnose: Ost" && git push
+          git add -f -A diag && git commit -qm "Diagnose: NAP" && git push
