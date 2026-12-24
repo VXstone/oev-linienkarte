@@ -53,14 +53,14 @@
   {
    "id": "ostschweiz",
    "name": "Ostschweiz",
-   "linien": 264,
+   "linien": 255,
    "selten": 24,
    "fern": false
   },
   {
    "id": "graubuenden-tessin",
    "name": "Graubünden – Tessin",
-   "linien": 314,
+   "linien": 310,
    "selten": 12,
    "fern": false
   },
@@ -72,7 +72,7 @@
    "fern": true
   }
  ],
- "schnitt_promille": 13.9,
+ "schnitt_promille": 15.3,
  "grenzwerte": {
   "max_linien": 450,
   "max_schnitt_promille": 5
@@ -97,7 +97,7 @@
     "guertel",
     "zuerich-aargau"
    ],
-   "zellen": 189
+   "zellen": 224
   },
   {
    "zwischen": [
@@ -105,6 +105,13 @@
     "guertel"
    ],
    "zellen": 171
+  },
+  {
+   "zwischen": [
+    "guertel",
+    "ostschweiz"
+   ],
+   "zellen": 122
   },
   {
    "zwischen": [
@@ -129,10 +136,10 @@
   },
   {
    "zwischen": [
-    "guertel",
-    "ostschweiz"
+    "graubuenden-tessin",
+    "guertel"
    ],
-   "zellen": 54
+   "zellen": 57
   },
   {
    "zwischen": [
@@ -206,14 +213,110 @@
   }
  ],
  "warnungen": [
-  "geschnittene gemeinsame Strecke 13.9 ‰ (Grenze 5 ‰)"
+  "geschnittene gemeinsame Strecke 15.3 ‰ (Grenze 5 ‰)"
  ],
  "neu": [
+  {
+   "linie": "7338",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7338"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "9A",
+   "betreiber": "Stadtwerke Konstanz",
+   "name": [
+    "Bus 9A: Konstanz Universität <-> Konstanz Universität"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "1",
+   "betreiber": "Stadtwerke Konstanz",
+   "name": [
+    "Bus 1: Bahnhof => Bahnhof"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7311",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7311"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7312.2",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7312.2: Rheinfelden Busbahnhof => Riedmatt"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7312.3",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7312.3"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7335",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7335 (WTV)"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7325.2",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "StadtBus Laufenburg Linie 2"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7336",
+   "betreiber": "Waldshuter Tarifverbund",
+   "name": [
+    "Bus 7336 Westring"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "8",
+   "betreiber": "TP2A",
+   "name": [
+    "Bus 8 : Collège Jacques Prévert → Vétraz-Monthoux Chef-Lieu"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "T2",
+   "betreiber": "TP2A",
+   "name": [
+    "Bus T2 : Gaillard-Fossard → Prés des Plans"
+   ],
+   "teilregion": "guertel"
+  },
   {
    "linie": "X33",
    "betreiber": "Cars Région Express",
    "name": [
     "Ligne X33 : Bellegarde - Gare Routière → Farges → Divonne-les-Bains - Ancienne gare"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "10",
+   "betreiber": "Transdev",
+   "name": [
+    "Bus 10 : Publier → Saint-Gingolph"
    ],
    "teilregion": "guertel"
   },
@@ -226,10 +329,56 @@
    "teilregion": "guertel"
   },
   {
+   "linie": "7342",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7342: Grafenhausen Schule/Rathaus => Tiengen Bahnhof => Waldshut Busbahnhof"
+   ],
+   "teilregion": "guertel"
+  },
+  {
    "linie": "A60",
    "betreiber": "Cars Région Ain",
    "name": [
     "Ligne A60 : Gex -> Bourg-En-Bresse"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7317.1",
+   "betreiber": "CityBus Bad Säckingen",
+   "name": [
+    "CityBus Linie 1 (7317.1): Im Häflä => Weihermattschule"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "5",
+   "betreiber": "Stadtwerke Konstanz",
+   "name": [
+    "Bus 5: Konstanz, Bahnhof => Konstanz, Bodensee-Therme Konstanz"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "301",
+   "betreiber": "Stadtbus Tuttlingen Klink GmbH",
+   "name": [],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7324",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7324"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7340.1",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7340"
    ],
    "teilregion": "guertel"
   },
@@ -242,10 +391,66 @@
    "teilregion": "guertel"
   },
   {
+   "linie": "9",
+   "betreiber": "SWEG",
+   "name": [
+    "Bus 9: Lörrach Alter Markt => Stetten Struve-Platz"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7342.3",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7342.3: Waldshut Busbahnhof => Schönenbach"
+   ],
+   "teilregion": "guertel"
+  },
+  {
    "linie": "37",
    "betreiber": "Régie des Transports du Territoire de Belfort",
    "name": [
     "Bus 37: Delle Gare => Mésange"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7326",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7326"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7330",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7330"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7325.1",
+   "betreiber": "WTV",
+   "name": [
+    "Stadtbus 7325.1"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7318",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7318"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "7341",
+   "betreiber": "Südbadenbus",
+   "name": [
+    "Bus 7341"
    ],
    "teilregion": "guertel"
   }
