@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "regionen": [
   {
    "id": "genf-waadt",
    "name": "Genf – Waadt",
-   "linien": 247,
+   "linien": 244,
    "selten": 22,
    "fern": false
   },
@@ -18,7 +18,7 @@
   {
    "id": "bern-jura",
    "name": "Bern – Biel – Jura",
-   "linien": 247,
+   "linien": 245,
    "selten": 63,
    "fern": false
   },
@@ -72,7 +72,7 @@
    "fern": true
   }
  ],
- "schnitt_promille": 6.9,
+ "schnitt_promille": 9.4,
  "grenzwerte": {
   "max_linien": 450,
   "max_schnitt_promille": 5
@@ -84,6 +84,13 @@
     "genf-waadt"
    ],
    "zellen": 277
+  },
+  {
+   "zwischen": [
+    "genf-waadt",
+    "guertel"
+   ],
+   "zellen": 263
   },
   {
    "zwischen": [
@@ -171,7 +178,7 @@
   }
  ],
  "warnungen": [
-  "geschnittene gemeinsame Strecke 6.9 ‰ (Grenze 5 ‰)"
+  "geschnittene gemeinsame Strecke 9.4 ‰ (Grenze 5 ‰)"
  ],
  "neu": [],
  "verschwunden": [
