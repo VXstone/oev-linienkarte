@@ -1,0 +1,426 @@
+{
+ "train_SNCF_Voyageurs_P8": {
+  "id": "train_SNCF_Voyageurs_P8",
+  "label": "P8",
+  "color": "7ac547",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Bourgogne-Franche-Comté",
+  "osm_farbe": "7ac547",
+  "mitte": [
+   46.8418,
+   5.9177
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "P8 : Saint-Claude → Besançon",
+   "P8 : Dole → Saint-Claude",
+   "P8 : Saint-Claude → Dole",
+   "P8 : Besançon → Saint-Claude"
+  ],
+  "relationen": [
+   3258117,
+   6386667,
+   6386668,
+   6387010
+  ],
+  "enden": [
+   [
+    46.3901,
+    5.8602,
+    "Saint-Claude"
+   ],
+   [
+    47.2475,
+    6.0218,
+    "Besançon Viotte"
+   ],
+   [
+    47.0966,
+    5.4879,
+    "Dole"
+   ],
+   [
+    46.3901,
+    5.8603,
+    "Saint-Claude"
+   ],
+   [
+    47.0965,
+    5.4889,
+    "Quai 2"
+   ],
+   [
+    47.2464,
+    6.0206,
+    "Besançon-Viotte"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_C13": {
+  "id": "train_SNCF_Voyageurs_C13",
+  "label": "C13",
+  "color": "0749ff",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Grand Est",
+  "osm_farbe": "0749ff",
+  "mitte": [
+   47.6218,
+   6.9298
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "TER C13 : Mulhouse-Ville → Belfort-Ville",
+   "TER C13 : Belfort-Ville → Mulhouse-Ville"
+  ],
+  "relationen": [
+   3312155,
+   11964478
+  ],
+  "enden": [
+   [
+    47.6101,
+    6.9947,
+    "Petit-Croix"
+   ],
+   [
+    47.6332,
+    6.8535,
+    "Belfort"
+   ],
+   [
+    47.6332,
+    6.8537,
+    "Belfort"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_C3": {
+  "id": "train_SNCF_Voyageurs_C3",
+  "label": "C3",
+  "color": "246ab4",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Bourgogne-Franche-Comté",
+  "osm_farbe": "246ab4",
+  "mitte": [
+   47.39,
+   6.4958
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "C3 : Belfort → Besançon",
+   "C3 : Besançon → Belfort"
+  ],
+  "relationen": [
+   6384233,
+   6384234
+  ],
+  "enden": [
+   [
+    47.6332,
+    6.8535,
+    "Belfort"
+   ],
+   [
+    47.2473,
+    6.0221,
+    "Besançon Viotte"
+   ],
+   [
+    47.2474,
+    6.0219,
+    "Besançon Viotte"
+   ],
+   [
+    47.6332,
+    6.8534,
+    "Belfort"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_K13": {
+  "id": "train_SNCF_Voyageurs_K13",
+  "label": "K13",
+  "color": "ed0e58",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Auvergne-Rhône-Alpes",
+  "osm_farbe": "ed0e58",
+  "mitte": [
+   46.8433,
+   5.6607
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "K13 : Belfort → Besançon → Bourg-en-Bresse → Lyon",
+   "K13 : Lyon → Bourg-en-Bresse → Besançon → Belfort"
+  ],
+  "relationen": [
+   6385258,
+   6386064
+  ],
+  "enden": [
+   [
+    47.6332,
+    6.8535,
+    "Belfort"
+   ],
+   [
+    45.7482,
+    4.8258,
+    "voie B et C"
+   ],
+   [
+    45.7482,
+    4.8256,
+    "Lyon Perrache"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_P18": {
+  "id": "train_SNCF_Voyageurs_P18",
+  "label": "P18",
+  "color": "7ac547",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Bourgogne-Franche-Comté",
+  "osm_farbe": "7ac547",
+  "mitte": [
+   46.8886,
+   5.8466
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "P18 : Dole → Pontarlier",
+   "P18 : Pontarlier → Dole"
+  ],
+  "relationen": [
+   6386510,
+   6386511
+  ],
+  "enden": [
+   [
+    47.0965,
+    5.4879,
+    "Dole"
+   ],
+   [
+    46.9008,
+    6.3533,
+    "Pontarlier"
+   ],
+   [
+    46.9005,
+    6.3533,
+    "Pontarlier"
+   ],
+   [
+    47.0965,
+    5.4889,
+    "Quai 2"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_P50": {
+  "id": "train_SNCF_Voyageurs_P50",
+  "label": "P50",
+  "color": "006600",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Bourgogne-Franche-Comté",
+  "osm_farbe": "006600",
+  "mitte": [
+   47.7212,
+   6.4473
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "TER P50 : Belfort → Épinal",
+   "TER P50 : Épinal → Belfort"
+  ],
+  "relationen": [
+   6395307,
+   6395462
+  ],
+  "enden": [
+   [
+    47.6332,
+    6.8535,
+    "Belfort"
+   ],
+   [
+    47.9811,
+    6.2952,
+    "Bains-les-Bains"
+   ],
+   [
+    47.9811,
+    6.2953,
+    "Bains-les-Bains"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_P45": {
+  "id": "train_SNCF_Voyageurs_P45",
+  "label": "P45",
+  "color": "006600",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Bourgogne-Franche-Comté",
+  "osm_farbe": "006600",
+  "mitte": [
+   47.6832,
+   6.5032
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "TER P45 : Belfort → Vesoul",
+   "TER P45 : Vesoul → Belfort"
+  ],
+  "relationen": [
+   6395460,
+   6395461
+  ],
+  "enden": [
+   [
+    47.6332,
+    6.8535,
+    "Belfort"
+   ],
+   [
+    47.6175,
+    6.151,
+    "quai 3"
+   ],
+   [
+    47.6177,
+    6.151,
+    "Vesoul"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_C5": {
+  "id": "train_SNCF_Voyageurs_C5",
+  "label": "C5",
+  "color": "0749ff",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Bourgogne-Franche-Comté",
+  "osm_farbe": "0749ff",
+  "mitte": [
+   47.5687,
+   6.9303
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "TER C5: Delle => Belfort",
+   "TER C5: Belfort => Delle"
+  ],
+  "relationen": [
+   11622035,
+   19990920
+  ],
+  "enden": [
+   [
+    47.5056,
+    7.0101,
+    "Delle"
+   ],
+   [
+    47.6332,
+    6.8535,
+    "Belfort"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_P55": {
+  "id": "train_SNCF_Voyageurs_P55",
+  "label": "P55",
+  "color": "7ac547",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Auvergne-Rhône-Alpes",
+  "osm_farbe": "7ac547",
+  "mitte": [
+   46.2184,
+   5.4396
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "P55 : Bourg-en-Bresse → Oyonnax",
+   "P55 : Oyonnax → Bourg-en-Bresse"
+  ],
+  "relationen": [
+   21846607,
+   21846608
+  ],
+  "enden": [
+   [
+    46.1999,
+    5.2145,
+    "Bourg-en-Bresse"
+   ],
+   [
+    46.2596,
+    5.6532,
+    "Oyonnax"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ }
+}
