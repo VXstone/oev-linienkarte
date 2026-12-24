@@ -129,7 +129,7 @@ def fahrplan_lesen(q, pfad, drin, schule, schon, bisher):
     for r in rd("routes.txt"):
         b = wer.get(r.get("agency_id", ""), "")
         if art(r["route_type"]) in ("bus", "tram") and r["route_type"] not in ("714", "200" if q.get("agentur") else "") and r["route_type"] in q.get("arten", [r["route_type"]]) \
-                and not re.search(q.get("ausser") or "$^", b, re.I) and re.search(q.get("nur_agentur") or "", b):
+                and not re.search(q.get("ausser") or "(?!)", b, re.I) and re.search(q.get("nur_agentur") or "", b):
             routen[r["route_id"]] = (r, betreiber_name(q, b))
     trips = {t["trip_id"]: (t["route_id"], t.get("shape_id") or "") for t in rd("trips.txt") if t["service_id"] in gilt and t["route_id"] in routen}
     folge = collections.defaultdict(list)
@@ -155,7 +155,7 @@ def fahrplan_lesen(q, pfad, drin, schule, schon, bisher):
         if re.search(schule, lang, re.I):
             weg.append(f"{k[1]} {lang}")
             continue
-        if schon(a, k[1], orte) or any(nummer(n) == nummer(k[1]) and sum(any(m(p, o) < 150 for o in os_) for p in orte) >= .6 * min(len(orte), len(os_)) for n, os_ in bisher):
+        if schon(a, k[1], orte) or gleiche_linie(k[1], orte, bisher):
             z_schon += 1
             continue
         farbe = (r.get("route_color") or "").strip().lstrip("#")
@@ -172,6 +172,11 @@ def fahrplan_lesen(q, pfad, drin, schule, schon, bisher):
     print(f"  {q['name']}: {len(out)} Linien im Gürtel" + (f", {z_schon} schon auf der Karte" if z_schon else "")
           + (f"; Schulkurse weggelassen: {len(weg)} ({'; '.join(weg)[:160]})" if weg else ""), flush=True)
     return out
+
+
+def gleiche_linie(nr, orte, bisher):
+    """Gleiche Nummer und überwiegend dieselben Halte wie eine Linie, die wir schon haben?"""
+    return any(nummer(n) == nummer(nr) and sum(any(m(p, o) < 150 for o in da) for p in orte) >= .6 * min(len(orte), len(da)) for n, da in bisher)
 
 
 def betreiber_name(q, agentur):
@@ -289,7 +294,7 @@ def main():
                 info[r.operator or nn, r.ref] = {"link": g["bahn"]["link"]}
             continue
         for q in g["osm_netze"]:
-            if re.search(q["netz"], nn) and drin.zustaendig(orte) and not schon("bus", r.ref or "", orte):
+            if re.search(q["netz"], nn) and drin.zustaendig(orte) and not schon("bus", r.ref or "", orte) and not gleiche_linie(r.ref or "", orte, bisher):
                 r.operator = q["name"]
                 if r.geometry is None:      # nur Halte erfasst, keine Strassen: Weg selbst suchen
                     ps = [(s.lon, s.lat) for s in r.stops]

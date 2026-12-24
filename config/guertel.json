@@ -237,7 +237,7 @@
      "link": "https://www.sibra.fr/",
      "lizenz": "ODbL",
      "osm_netz": "^Sibra$",
-     "schule": "$^"
+     "schule": "(?!)"
     },
     {
      "id": "arvi",
@@ -800,7 +800,8 @@
      "name": "südtirolmobil",
      "link": "https://www.suedtirolmobil.info/",
      "lizenz": "CC0 (STA, Open Data Hub Südtirol)",
-     "osm_netz": "TVS"
+     "osm_netz": "TVS",
+     "sprache": "de"
     }
    ],
    "osm_netze": [
