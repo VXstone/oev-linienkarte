@@ -1,19 +1,22 @@
 name: Diagnose
 on:
-  workflow_dispatch:
+  push:
+    branches: [diagnose]
 permissions:
   contents: write
 jobs:
-  muster:
+  schlaufe:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - run: |
           rm -rf diag; mkdir -p diag
-          curl -fsSL --retry 3 -m 600 -o /tmp/flix.zip http://gtfs.gis.flix.tech/gtfs_generic_eu.zip 2> diag/log.txt || curl -fsSL -m 600 -o /tmp/flix.zip https://www.data.gouv.fr/api/1/datasets/r/30d94e83-48a4-4c44-8a96-c082377f5221 2>> diag/log.txt || true
-          ls -l /tmp/flix.zip >> diag/log.txt; pip install -q numpy; python3 flix2.py >> diag/log.txt 2>&1 || true
-          date > diag/status.txt
+          sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
+          curl -fL --retry 3 -o /tmp/ch.osm.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
+          osmium extract -b 8.20,47.46,8.40,47.55 -s smart -S types=route /tmp/ch.osm.pbf -o /tmp/a.osm.pbf
+          osmium tags-filter /tmp/a.osm.pbf w/highway r/route=bus -o diag/aargau.osm.pbf
+          date > diag/status.txt; ls -l diag
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f -A diag && git commit -qm "Diagnose: Flix" && git push
+          git add -f -A diag && git commit -qm "Diagnose: Schlaufen" && git push
