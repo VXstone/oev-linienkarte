@@ -1,28 +1,0 @@
-https://www.fluo.eu/ 200 https://www.fluo.grandest.fr/ <title>Accueil - Fluo</title> 	<meta name="description" content="Bienvenue sur Fluo Grand 
-https://www.solea.info/ 200 https://www.solea.info/ <title>Transports Mulhouse et Agglomération : bus, tram, navette, ... | SOLEA</title>     
-https://www.distribus.com/ 200 https://www.distribus.com/ <title>Distribus Service de transport public de Saint-Louis Agglomération</title>      <!-
-https://www.sibra.fr/ 200 https://www.sibra.fr/ <title>SIBRA - Transports urbains de l&#039;agglomération d&#039;Annecy</title> 	<meta nam
-https://www.tac-mobilites.fr/ 403 https://www.tac-mobilites.fr/ <title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset
-https://www.star-t.fr/ 202 https://www.star-t.fr/ 
-https://www.start-mobilite.fr/ FEHLER ConnectionError
-https://www.thononagglo.fr/ 200 https://www.thononagglo.fr/ <title>Accueil - Thonon Agglomération</title> <meta name="Description" content=""> <meta n
-https://www.arvimobilite.fr/ FEHLER ConnectionError
-https://www.arvi-mobilites.fr/ FEHLER ConnectionError
-https://www.2ccam.fr/ 200 https://www.2ccam.fr/fr/ <title>2CCAM - Communauté de Communes Cluses Arve et Montagnes</title> 		<meta name="view
-https://www.chamonix-mobilite.com/ 200 https://www.chamonix-mobilite.com/ <title>Chamonix Mobilité - Le service de mobilité de la Vallée de Chamonix Mont-Blanc</tit
-https://chamonix-mobilites.com/ FEHLER ConnectionError
-https://www.chamonix.montblancbus.com/ FEHLER SSLError
-https://www.jybus.fr/ 200 https://www.jybus.fr/ <title>J'ybus | J'ybus se déplacer en Albanais</title>        <meta name="MobileOptimized"
-https://www.rumilly-terredesavoie.fr/ 403 https://www.rumilly-terredesavoie.fr/ <title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr>
-https://www.rvl-online.de/ 200 https://rvl-online.de/ <title>Willkommen - RVL</title><link rel="pingback" href="https://rvl-online.de/xmlrpc.php
-https://www.wtv-online.de/ 200 https://www.wtv-online.de/ <title>Startseite</title><!--       Diese Seite wurde mit Weblication® CMS erstellt.      
-https://www.vhb-info.de/ 200 https://www.vhb-info.de/ <title>Startseite - Verkehrsverbund Hegau-Bodensee</title><style>/* Base styles: cookieOpt
-https://www.bodo.de/ 200 https://bodo.de/ <title>Bus &amp; Bahn: Fahrpläne, Tickets, Infos und Service - bodo</title><link rel="prel
-https://www.mein-move.de/ 200 https://mein-move.de/ <title>Move – Dein neuer Verbundtarif</title> </head>  <body class="home wp-singular page-
-https://www.move-verbund.de/ FEHLER SSLError
-https://www.rvf.de/ 200 https://www.rvf.de/ <title>Regio-Verkehrsverbund Freiburg – RVF</title> <meta name="generator" content="TYPO3 
-https://www.evad.fr/ 200 https://www.evad.fr/ <title>Accueil - ÉVA’D</title> 	<link rel="canonical" href="https://www.evad.fr/" /> 	<met
-https://www.eva-d.fr/ FEHLER ConnectionError
-https://www.proximiti.fr/ 200 https://www.proximiti.fr/ <title>Proxim iTi, Transports interurbains et scolaires</title> <link data-rocket-prefetch
-https://www.montblancbus.com/ 200 https://montblancbus.com/ <title>Chamonix Bus </title> <meta content="Le réseau de la Communauté de Communes de la V
-https://www.bahn.de/ 200 https://www.bahn.de/ <title>DB Fahrplan, Auskunft, Tickets, informieren und buchen - Deutsche Bahn </title>  <s
