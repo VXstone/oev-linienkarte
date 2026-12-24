@@ -38,6 +38,7 @@ jobs:
           python3 pipeline/seilbahnen.py data/work/muster.json.gz
           python3 pipeline/nachtzuege.py data/work/muster.json.gz
           python3 pipeline/takt.py data/work/muster.json.gz
+          python3 pipeline/osm_relikte.py
       - run: python3 pipeline/fahrplan_links.py --gtfs data/raw/gtfs.zip
       - run: |
           git config user.name "linienkarte-bot"

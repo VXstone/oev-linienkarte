@@ -133,6 +133,9 @@ Linie der Tag mit dem drittgrössten Angebot aus rund zehn Wochen, damit Bausper
 `pipeline/nachtzuege.py` ergänzt vorher die Nachtzüge (SN1, N7 …), die es in OSM nicht als Linie gibt.
 Alles läuft im Workflow *Fahrplan-Links* mit.
 
+**Kontrollliste OSM:** `pipeline/osm_relikte.py` schreibt `web/data/teile/osm_relikte.md`: Endstücke, die in OSM gezeichnet sind, auf
+denen laut Fahrplan aber nie ein Kurs fährt (Beispiel: 322 Hinterfultigen, Sonnhalde). Gelöscht wird nichts automatisch.
+
 **Klick auf Linie oder Haltestelle:** `pipeline/fahrplan_links.py` (Workflow *Fahrplan-Links*, läuft nach
 jedem Rechenlauf) ordnet jeder Linie ihr Fahrplanfeld zu (Datensatz «Fahrplanfeldnummern» von atlas, Ergebnis
 `web/data/teile/fahrplanfelder.json`) und jeder Haltestelle den amtlichen Namen aus dem GTFS-Fahrplan
