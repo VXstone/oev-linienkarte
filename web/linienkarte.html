@@ -286,6 +286,7 @@ const nacht=()=>!!ang&&ang.t[0]==="n",kw=k=>(nacht()?KWN:KWT)[k],   // nachts si
 function klasse(e,i,l){
   if(!ang||!e.tk)return 3;                        // aus oder noch nicht geladen: normale Breite
   const p=e.tk[i]<0?null:e.tp[e.tk[i]];
+  if(p&&p.leer&&fahrten.get(l.id)===false)return-1;   // Linie fährt an diesem Tag gar nicht, auch nicht auf dem Stück ohne Kurs
   if(!p||p.leer)return nacht()?-1:0;               // in der Nachtansicht nur, was im Fahrplan steht
   const o=ang.s==="s"?8:0,[a,b]=TAGE[ang.t],n=p[o+a],g=p[o+b];
   if(!g)return-1;
@@ -297,7 +298,13 @@ const fahrten=new Map();   // Linie -> fährt sie in der gewählten Tagesart irg
 const faehrt=l=>fahrten.get(l.id)!==false;
 function zaehle(){
   fahrten.clear();if(!ang)return;
-  for(const e of edges)if(e.tk)e.order.forEach((id,i)=>{if(fahrten.get(id)!==true)fahrten.set(id,klasse(e,i,lines[id])>=0)});
+  const mit=new Map();   // nur Abschnitte mit Kursen zählen; Linien ganz ohne Fahrplan bleiben blass sichtbar
+  for(const e of edges)if(e.tk)e.order.forEach((id,i)=>{
+    const p=e.tk[i]<0?null:e.tp[e.tk[i]];
+    if(!p){if(!mit.has(id)&&nacht())mit.set(id,false);return}
+    if(!p.leer&&mit.get(id)!==true)mit.set(id,klasse(e,i,lines[id])>=0);
+  });
+  for(const [id,v] of mit)fahrten.set(id,v);
 }
 function ladeTakt(teil){   // teil: diesen Teil auf jeden Fall laden (Fenster einer Linie)
   if(!teile)return;
@@ -332,17 +339,19 @@ function profilBei(id,ll){
   }
   return best;
 }
+const hatPlan=id=>edges.some(e=>{const i=e.tk?e.order.indexOf(id):-1;return i>=0&&e.tk[i]>=0&&!e.tp[e.tk[i]].leer});
 // Winter und Sommer nur trennen, wenn sie sich klar unterscheiden (mindestens 3 Kurse und ein Fünftel, oder fährt nur in einer Saison)
 const anders=(w,s)=>w!==s&&(!w||!s||Math.abs(w-s)>=3&&Math.abs(w-s)>=.2*Math.max(w,s));
 const saison=(w,s)=>anders(w,s)?`Winter: ${w||"–"} · Sommer: ${s||"–"}`:`Sommer + Winter: ${ang&&ang.s==="s"?s:w}`;
 function tipp(id,k){
   const l=lines[id],t=ang?ang.t:"mf",j=TAGE[t][1],p=zeiger&&profilBei(id,zeiger);let z="";
   if(p)z=kabel(l)&&Math.max(...p)<6?"fährt laufend":`${TNAME[t]}, Kurse je Richtung<br>${saison(p[j],p[8+j])}`;
+  else if(zeiger&&hatPlan(id))z="hier kein Kurs im Fahrplan";
   else if(ang&&!k)z=KT[0];
   return`<b>${esc(l.label)}</b> · ${esc(l.betreiber)}<br>${(l.namen||[]).slice(0,2).map(esc).join("<br>")}${z?"<br>"+z:""}`;
 }
 function kursTabelle(id,ll){
-  const p=profilBei(id,ll);if(!p)return"";
+  const p=profilBei(id,ll);if(!p)return hatPlan(id)?"<h3>Kurse</h3><small>Auf diesem Abschnitt steht kein Kurs im Fahrplan</small>":"";
   if(kabel(lines[id])&&Math.max(...p)<6)return"<h3>Kurse</h3><small>Fährt laufend, ohne feste Zeiten im Fahrplan</small>";
   const T=Object.keys(TAGE),x=T.map(t=>[p[TAGE[t][1]],p[8+TAGE[t][1]]]),zwei=x.some(([w,s])=>anders(w,s)),v=n=>n||"–",ku=kurse(id)||[];
   const mehr=ku.length&&ku[0]>=p[1]+3&&ku[0]>=1.2*p[1]?`<small>Dichtester Teil der Linie: ${ku[0]} Kurse Mo–Fr</small>`:"";
