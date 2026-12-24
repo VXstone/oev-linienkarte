@@ -1,0 +1,123 @@
+TGV InOui	K4	TER K4 : Paris Est → Troyes → Chaumont → Culmont - Chalindrey → Vesoul → Belfort → Mulhouse-Ville	#BF005F
+TER Grand Est	C13	TER C13 : Mulhouse-Ville → Belfort-Ville	#0749FF
+TER Grand Est	C12	TER C12 : Basel SBB → Mulhouse-Ville	#0749FF
+TER Grand Est	K200	TER K200 : Strasbourg → Colmar → Mulhouse-Ville → Basel SBB	#BF005F
+TER Grand Est	C12	TER C12 : Mulhouse-Ville → Basel SBB	#0749FF
+TGV InOui	K4	TER K4 : Mulhouse-Ville → Belfort → Vesoul → Culmont - Chalindrey → Chaumont → Troyes → Paris Est	#BF005F
+TER Grand Est	C13	TER C13 : Belfort-Ville → Mulhouse-Ville	#0749FF
+TER Grand Est	K200	TER K200 : Basel SBB → Mulhouse-Ville → Colmar → Strasbourg	#BF005F
+Verkehrsverbund Hegau-Bodensee	S6	S6: Konstanz → Engen	None
+Regio-Verkehrsverbund Freiburg;TER Grand Est	P11;RB 28	TER P11/RB 28: Mulhouse-Ville → Freiburg (Breisgau) Hauptbahnhof	#006600
+Regio Verkehrsverbund Lörrach;Tarifverbund Nordwestschweiz	S6	S6: Basel Bad Bf → Zell (Wiesental)	#E9583F
+Verkehrsverbund Schwarzwald-Baar-Heuberg	RB 42	RB 42: Bräunlingen => Rottweil	None
+Verkehrsverbund Schwarzwald-Baar-Heuberg	RB 42	RB 42: Rottweil => Bräunlingen	None
+Verkehrsverbund Hegau-Bodensee	S6	S6: Engen → Konstanz	None
+DB InterCity	IC 87	IC 87: Stuttgart => Zürich	None
+ZVV	S9	S9: Uster → Zürich HB → Schaffhausen	#00A34F
+ZVV	S9	S9: Schaffhausen → Zürich HB → Uster	#00A34F
+Karlsruher Verkehrsverbund;Tarifverbund Ortenau;Verkehrsverbund Schwarzwald-Baar;Verkehrsverbund Hegau-Bodensee	RE 2	RE 2: Karlsruhe Hbf => Konstanz	gray
+Karlsruher Verkehrsverbund;Tarifverbund Ortenau;Verkehrsverbund Schwarzwald-Baar;Verkehrsverbund Hegau-Bodensee	RE 2	RE 2: Konstanz => Karlsruhe Hbf	gray
+Regio Verkehrsverbund Lörrach	S5	S5: Steinen → Weil am Rhein	#79D4F0
+Regio Verkehrsverbund Lörrach	S5	S5: Weil am Rhein → Steinen	#79D4F0
+Tarifverbund Ortenau;Regio-Verkehrsverbund Freiburg;Regio Verkehrsverbund Lörrach	RE 7	Zug RE 7: Offenburg => Basel Badischer Bahnhof	#ffffff
+Tarifverbund Ortenau;Regio-Verkehrsverbund Freiburg;Regio Verkehrsverbund Lörrach	RE 7	Zug RE 7: Basel Badischer Bahnhof => Offenburg	#ffffff
+None	731	Kandertalbahn	None
+DB Regio	S61	S61: Radolfzell => Stockach	None
+DB Regio	S61	S61: Stockach => Radolfzell	None
+DB InterCity	IC 87	IC 87: Zürich => Stuttgart	None
+Regio-Verkehrsverbund Freiburg	S1	Zug S1: Freiburg (Breisgau) Hauptbahnhof => Seebrugg	#ffffff
+Regio-Verkehrsverbund Freiburg	S1	Zug S1: Seebrugg => Freiburg (Breisgau) Hauptbahnhof	#ffffff
+Regio-Verkehrsverbund Freiburg	S1	Zug S1: Breisach => Seebrugg	#ffffff
+ZVV	S9	S9: Schaffhausen → Zürich HB → Uster	#00A34F
+Donau-Iller-Nahverkehrsverbund;Verkehrsverbund Schwarzwald-Baar-Heuberg	RE 55	RE 55: Ulm => Donaueschingen	None
+Regio-Verkehrsverbund Freiburg;Regio Verkehrsverbund Lörrach	RB 27	Zug RB 27 (Trireno): Freiburg (Breisgau) Hauptbahnhof => Basel Badischer Bahnhof	#FF9C53
+Regio-Verkehrsverbund Freiburg;Regio Verkehrsverbund Lörrach	RB 27	Zug RB 27 (Trireno): Basel Badischer Bahnhof => Freiburg (Breisgau) Hauptbahnhof	#FF9C53
+Regio Verkehrsverbund Lörrach;Waldshuter Tarifverbund	RB 30	Zug RB 30 (Trireno): Lauchringen => Basel Badischer Bahnhof	#EBD15E
+Regio Verkehrsverbund Lörrach;Waldshuter Tarifverbund	RB 30	Zug RB 30 (Trireno): Basel Badischer Bahnhof => Lauchringen	#EBD15E
+Donau-Iller-Nahverkehrsverbund;Bodensee-Oberschwaben Verkehrsverbund;Verkehrsverbund Hegau-Bodensee;Waldshuter Tarifverbund;Regio Verkehrsverbund Lörrach	RE 3	RE 3 "Sprinter": Ulm -> Basel Bad Bahnhof	#BB1E10
+Donau-Iller-Nahverkehrsverbund;Bodensee-Oberschwaben Verkehrsverbund;Verkehrsverbund Hegau-Bodensee;Waldshuter Tarifverbund;Regio Verkehrsverbund Lörrach	RE 3	RE 3 "Sprinter": Basel Bad Bahnhof -> Ulm	#BB1E10
+Verkehrsverbund Schwarzwald-Baar-Heuberg	RB 43	RB 43: Rottweil => Immendingen	None
+Verkehrsverbund Schwarzwald-Baar-Heuberg	RB 43	RB 43: Rottweil => Blumberg	None
+Verkehrsverbund Schwarzwald-Baar-Heuberg	RB 43	RB 43: Blumberg => Rottweil	None
+Verkehrsverbund Schwarzwald-Baar-Heuberg	RB 43	RB 43: Immendingen => Fridingen	None
+Verkehrsverbund Rottweil;Verkehrsverbund Schwarzwald-Baar;Verkehrsverbund Tuttlingen	742	742: Donaueschingen => Rottweil	None
+Bodensee-Oberschwaben Verkehrsverbund;Verkehrsverbund Hegau-Bodensee	RB 31	RB 31 "Bodenseegürtelbahn": Radolfzell -> Friedrichshafen	#BB1E10
+Bodensee-Oberschwaben Verkehrsverbund;Verkehrsverbund Hegau-Bodensee	RB 31	RB 31 "Bodenseegürtelbahn": Friedrichshafen -> Radolfzell	#BB1E10
+None	730	730: Schaffhausen => Singen	None
+Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar	S10	Zug S10: Donaueschingen => Neustadt (Schwarzwald)	#ffffff
+Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar	S10	Zug S10: Neustadt (Schwarzwald) => Donaueschingen	#ffffff
+Regio-Verkehrsverbund Freiburg	S1	Zug S1: Seebrugg => Breisach	#ffffff
+Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar	S1	Zug S1: Villingen (Schwarzwald) => Breisach	#ffffff
+Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar	S1	Zug S1: Breisach => Villingen (Schwarzwald)	#ffffff
+Regio Verkehrsverbund Lörrach;Tarifverbund Nordwestschweiz	S6	S6: Zell (Wiesental) → Basel Bad Bf	#E9583F
+Waldshuter Tarifverbund	RB 37	Zug RB 37: Weizen => Waldshut	#ffffff
+Waldshuter Tarifverbund	RB 37	RB 37: Waldshut => Weizen	#ffffff
+Regio-Verkehrsverbund Freiburg;TER Grand Est	P11;RB 28	TER P11/RB 28: Freiburg (Breisgau) Hauptbahnhof → Mulhouse-Ville	#006600
+Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar	S10	Zug S10: Villingen (Schwarzwald) => Titisee	#ffffff
+Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar	S10	Zug S10: Titisee => Villingen (Schwarzwald)	#ffffff
+Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar	S10	Zug S10: Freiburg (Breisgau) Hauptbahnhof => Villingen (Schwarzwald)	#ffffff
+Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar	S10	Zug S10: Villingen (Schwarzwald) => Freiburg (Breisgau) Hauptbahnhof	#ffffff
+Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar	S10	Zug S10: Villingen (Schwarzwald) => Brigachtal Kirchdorf => Freiburg (Breisgau) Hauptbahnhof	#ffffff
+Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar	S11	Zug S11: Endingen am Kaiserstuhl => Villingen (Schwarzwald)	#ffffff
+Tarifverbund Ortenau;Regio-Verkehrsverbund Freiburg;Regio Verkehrsverbund Lörrach;Tarifverbund Nordwestschweiz	RE 7	Zug RE 7: Basel SBB => Offenburg	#ffffff
+Tarifverbund Ortenau;Regio-Verkehrsverbund Freiburg;Regio Verkehrsverbund Lörrach;Tarifverbund Nordwestschweiz	RE 7	Zug RE 7: Offenburg => Basel SBB	#ffffff
+Karlsruher Verkehrsverbund;Tarifverbund Ortenau;Regio-Verkehrsverbund Freiburg;Regio Verkehrsverbund Lörrach;Tarifverbund Nordwestschweiz	RE 7	Zug RE 7: Basel SBB => Karlsruhe Hauptbahnhof	#ffffff
+Karlsruher Verkehrsverbund;Tarifverbund Ortenau;Regio-Verkehrsverbund Freiburg;Regio Verkehrsverbund Lörrach;Tarifverbund Nordwestschweiz	RE 7	Zug RE 7: Karlsruhe Hauptbahnhof => Basel SBB	#ffffff
+Regio-Verkehrsverbund Freiburg;TER Grand Est	P11;RB 28	TER P11/RB 28: Müllheim (Baden) → Mulhouse-Ville	#006600
+Regio-Verkehrsverbund Freiburg;TER Grand Est	P11;RB 28	TER P11/RB 28: Mulhouse-Ville → Müllheim (Baden)	#006600
+Ostwind;Verkehrsverbund Hegau-Bodensee	S62	S62: Singen (Hohentwiel) → Herblingen	None
+Ostwind;Verkehrsverbund Hegau-Bodensee	S62	S62: Herblingen → Singen (Hohentwiel)	None
+Verkehrsverbund Neckar-Alb-Donau	RB 32	RB 32 "Freizeitexpress Biberbahn": Stockach => Mengen	None
+Verkehrsverbund Neckar-Alb-Donau	RB 32	RB 32 "Freizeitexpress Biberbahn": Mengen => Stockach	None
+Regio Verkehrsverbund Lörrach	RB 30	Zug RB 30 (Trireno): Rheinfelden (Baden) => Basel Badischer Bahnhof	#EBD15E
+Regio Verkehrsverbund Lörrach	RB 30	Zug RB 30 (Trireno): Basel Badischer Bahnhof => Rheinfelden (Baden)	#EBD15E
+None	TMB	Tramway du Mont-Blanc : Le Fayet => Le Nid d'Aigle	black
+Unireso	L3	Léman Express L3 : Saint-Gervais-les-Bains - Le Fayet → Coppet	#6C9D40
+TGV	TGV 519	TGV 519 : Paris → Saint-Gervais-Les-Bains	#5c3e26
+TGV	TGV 521	TGV 521 : Paris → Bellegarde → Évian-Les-Bains	#5c3e26
+TER Auvergne-Rhône-Alpes; ch-direct	151	None	None
+None	Montenvers	Train du Montenvers : Montenvers - Mer de Glace → Chamonix-Montenvers	red
+TGV Lyria	Lyria	Lyria : Nice - Genève	#c50e1f
+TER Auvergne-Rhône-Alpes	MBX	Mont-Blanc-Express : Saint-Gervais-les-Bains - Le Fayet → Vallorcine	#e50051
+TER Auvergne-Rhône-Alpes	MBX	Mont-Blanc-Express : Vallorcine → Saint-Gervais-les-Bains - Le Fayet	#e50051
+Unireso	L6	Léman Express L6 : Genève → Bellegarde	#00B3B9
+Unireso	L6	Léman Express L6 : Bellegarde → Genève	#00B3B9
+Unireso	L2	Léman Express L2 : Coppet → Annecy	#0085C4
+Unireso	L2	Léman Express L2 : Annecy → Coppet	#0085C4
+Unireso	L1	Léman Express L1 : Coppet → Évian-les-Bains	#BF3527
+Unireso	L1	Léman Express L1 : Évian-les-Bains → Coppet	#BF3527
+Unireso	L3	Léman Express L3 : Coppet → Saint-Gervais-les-Bains - Le Fayet	#6C9D40
+None	Montenvers	Train du Montenvers : Chamonix-Montenvers → Montenvers - Mer de Glace	red
+None	TMB	Tramway du Mont-Blanc : Le Nid d'Aigle => Le Fayet	None
+TER Auvergne-Rhône-Alpes	K1+	K1+ : Lyon → Genève	#5e207b
+TER Auvergne-Rhône-Alpes	K1+	K1+ : Genève → Lyon	#5e207b
+TER Auvergne-Rhône-Alpes	C13	C13 : Annecy → Saint-Gervais-les-Bains - Le Fayet	#246ab4
+TER Auvergne-Rhône-Alpes	C13	C13 : Saint-Gervais-les-Bains - Le Fayet → Annecy	#246ab4
+TER Auvergne-Rhône-Alpes	C33	C33 : Évian-les-Bains → Bellegarde	#246ab4
+TER Auvergne-Rhône-Alpes	C33	C33 : Bellegarde → Évian-les-Bains	#246ab4
+TER Auvergne-Rhône-Alpes	C43	C43 : Bellegarde → Saint-Gervais-les-Bains - Le Fayet	#246ab4
+TER Auvergne-Rhône-Alpes	C43	C43 : Saint-Gervais-les-Bains - Le Fayet → Bellegarde	#246ab4
+Bodensee-Oberschwaben Verkehrsverbund;DB Regio;Münchner Verkehrs- und Tarifverbund	RE 70	RE 70: München => Kempten => Lindau	None
+Verkehrsverbund Vorarlberg	S1	S-Bahn S1: Lindau => Bludenz	#000
+Verkehrsverbund Vorarlberg	S1	S-Bahn S1: Bludenz => Lindau	#000
+Bodensee-Oberschwaben Verkehrsverbund	RB 93	RB 93: Friedrichshafen -> Lindau	#BB1E10
+Bodensee-Oberschwaben Verkehrsverbund	RB 93	RB 93: Lindau -> Friedrichshafen	#BB1E10
+Bodensee-Oberschwaben Verkehrsverbund;DB Regio;Münchner Verkehrs- und Tarifverbund	RE 70	RE 70: Lindau => Kempten => München	None
+Bodensee-Oberschwaben Verkehrsverbund;DB Regio;Münchner Verkehrs- und Tarifverbund	RE 96	RE 96: München => Memmingen => Lindau	None
+Bodensee-Oberschwaben Verkehrsverbund;DB Regio;Münchner Verkehrs- und Tarifverbund	RE 96	RE 96: Lindau => Memmingen => München	None
+Augsburger Verkehrs- und Tarifverbund;Bodensee-Oberschwaben Verkehrsverbund	RE 7	RE 7: Augsburg => Lindau	#992e00
+Augsburger Verkehrs- und Tarifverbund;Bodensee-Oberschwaben Verkehrsverbund	RE 7	RE 7: Lindau => Augsburg	#992e00
+Verkehrsverbund Vorarlberg	REX7/S7	S-Bahn REX7/S7: St. Margrethen => Lindau Insel	#000
+Verkehrsverbund Vorarlberg	REX7/S7	S-Bahn REX7/S7: Lindau Insel => St. Margrethen	#000
+Verkehrsverbund Vorarlberg	REX1	REX1: Lindau => Bludenz	#000
+Verkehrsverbund Vorarlberg	REX1	REX1: Bludenz => Lindau	#000
+Verkehrs- und Tarifverbund Stuttgart	RE 5	RE 5: Friedrichshafen => Stuttgart	None
+Verkehrs- und Tarifverbund Stuttgart	RE 5	RE 5: Stuttgart => Friedrichshafen	None
+Bodensee-Oberschwaben Verkehrsverbund	RB 91	RB 91: Friedrichshafen -> Ravensburg -> Aulendorf	#1f3c92
+Bodensee-Oberschwaben Verkehrsverbund	RB 91	RB 91: Aulendorf -> Ravensburg -> Friedrichshafen	#1f3c92
+Bodensee-Oberschwaben Verkehrsverbund	RB 93	RB 93: Friedrichshafen -> Lindau	#BB1E10
+Bodensee-Oberschwaben Verkehrsverbund	RB 93	RB 93: Lindau -> Friedrichshafen	#BB1E10
+Donau-Iller-Nahverkehrsverbund;Bodensee-Oberschwaben Verkehrsverbund;Verkehrsverbund Hegau-Bodensee;Waldshuter Tarifverbund;Regio Verkehrsverbund Lörrach	RE 3	RE 3 "Sprinter": Ulm -> Basel Bad Bahnhof	#BB1E10
+Donau-Iller-Nahverkehrsverbund;Bodensee-Oberschwaben Verkehrsverbund;Verkehrsverbund Hegau-Bodensee;Waldshuter Tarifverbund;Regio Verkehrsverbund Lörrach	RE 3	RE 3 "Sprinter": Basel Bad Bahnhof -> Ulm	#BB1E10
+Bodensee-Oberschwaben Verkehrsverbund;Verkehrsverbund Hegau-Bodensee	RB 31	RB 31 "Bodenseegürtelbahn": Radolfzell -> Friedrichshafen	#BB1E10
+Bodensee-Oberschwaben Verkehrsverbund;Verkehrsverbund Hegau-Bodensee	RB 31	RB 31 "Bodenseegürtelbahn": Friedrichshafen -> Radolfzell	#BB1E10
