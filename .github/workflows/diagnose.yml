@@ -13,7 +13,5 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           mkdir -p diag; pip install -q --break-system-packages requests; python3 nap.py > diag/nap.txt 2>&1 || true
-          for k in asf; do curl -fsSL -m 200 -o diag/$k.zip https://proxy.busone.app/$k/gtfs.zip; curl -sL https://proxy.busone.app/$k/readme | head -c 3000 >> diag/nap.txt; done
-          curl -fsSL -m 200 -o diag/trenord.zip https://www.dati.lombardia.it/download/3z4k-mxz9/application%2Fzip; ls -l diag >> diag/nap.txt
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
           git add -f -A diag && git commit -qm "Diagnose: NAP" && git push
