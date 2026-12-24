@@ -283,7 +283,7 @@ def main():
         if rid in farben and orte and r.route_type != "train":
             osm_farbe[nummer(re.sub(r"^LR\s*", "", r.ref or ""))].append((nn, farben[rid], orte))
         if r.route_type == "train":
-            if (r.geometry is not None and sum(map(drin, orte)) >= 2 and re.search(g["bahn"]["netz"], nn) and rid not in schon_rel
+            if (r.geometry is not None and drin.zustaendig(orte) and re.search(g["bahn"]["netz"], nn) and rid not in schon_rel
                     and re.fullmatch(r"[A-Z]+\s?\d+\+?(;.*)?", r.ref or "") and not re.match(r"IC|TGV", r.ref) and not schon("train", r.ref, [p for p in orte if drin(p)])):
                 net[rid] = r
                 info[r.operator or nn, r.ref] = {"link": g["bahn"]["link"]}
