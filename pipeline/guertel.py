@@ -129,7 +129,7 @@ def fahrplan_lesen(q, pfad, drin, schule, schon, bisher):
     for r in rd("routes.txt"):
         b = wer.get(r.get("agency_id", ""), "")
         if art(r["route_type"]) in ("bus", "tram") and r["route_type"] not in ("714", "200" if q.get("agentur") else "") and r["route_type"] in q.get("arten", [r["route_type"]]) \
-                and not re.search(q.get("ausser") or "$^", b, re.I):
+                and not re.search(q.get("ausser") or "$^", b, re.I) and re.search(q.get("nur_agentur") or "", b):
             routen[r["route_id"]] = (r, betreiber_name(q, b))
     trips = {t["trip_id"]: (t["route_id"], t.get("shape_id") or "") for t in rd("trips.txt") if t["service_id"] in gilt and t["route_id"] in routen}
     folge = collections.defaultdict(list)
@@ -284,7 +284,7 @@ def main():
             osm_farbe[nummer(re.sub(r"^LR\s*", "", r.ref or ""))].append((nn, farben[rid], orte))
         if r.route_type == "train":
             if (r.geometry is not None and drin.zustaendig(orte) and re.search(g["bahn"]["netz"], nn) and rid not in schon_rel
-                    and re.fullmatch(r"[A-Z]+\s?\d+\+?(;.*)?", r.ref or "") and not re.match(r"IC|TGV", r.ref) and not schon("train", r.ref, [p for p in orte if drin(p)])):
+                    and re.fullmatch(g["bahn"].get("ref", r"[A-Z]+\s?\d+\+?(;.*)?"), r.ref or "") and not re.match(r"IC|TGV", r.ref) and not schon("train", r.ref, [p for p in orte if drin(p)])):
                 net[rid] = r
                 info[r.operator or nn, r.ref] = {"link": g["bahn"]["link"]}
             continue
@@ -355,7 +355,7 @@ def muster_schreiben(g, work, ziel, bahn, drin, nummern, linien):
             if bahn:
                 if mo == "train" and nummer(nr) in nummern and any(drin((M["halte"][h][2], M["halte"][h][1])) for h in folge):
                     je[nummer(nr)].append((nr, mo, wer, desc, lang, folge, w))
-            elif linien.get((betreiber_name(q, wer), nr or schoen(lang))) == q["id"]:
+            elif re.search(q.get("nur_agentur") or "", wer) and linien.get((betreiber_name(q, wer), nr or schoen(lang))) == q["id"]:
                 muster.append(dazu(nr, mo, betreiber_name(q, wer), desc, lang, folge, w))
         for n, ms in je.items():
             zug[n].append((sum(len(x[5]) * max(x[6]) for x in ms), [dazu(*x) for x in ms]))

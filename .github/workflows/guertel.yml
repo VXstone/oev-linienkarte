@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       guertel:
-        description: "Nur dieser Gürtel (ID). Leer = alle"
+        description: "Nur diese Gürtel (IDs, kommagetrennt). Leer = alle"
         required: false
         default: ""
   schedule:
@@ -84,7 +84,7 @@ jobs:
           python3 - "${{ github.event.inputs.guertel }}" <<'PY' > data/raw/liste.txt
           import json, sys
           for g in json.load(open("config/guertel.json"))["guertel"]:
-              if sys.argv[1] in ("", g["id"]):
+              if not sys.argv[1].strip() or g["id"] in sys.argv[1].replace(" ", "").split(","):
                   s, w, n, e = g["bbox"]
                   print(g["id"], f"{w},{s},{e},{n}", *g["osm"])
           PY
@@ -105,8 +105,7 @@ jobs:
               rm -f data/raw/$n.pbf data/raw/x.pbf
             done
             [ -f $osm ] || osmium merge data/raw/teile/*.osm.pbf -o $osm -O
-            python3 -c "import json,sys;[print(q['id'],q['url']) for g in json.load(open('config/guertel.json'))['guertel'] if g['id']==sys.argv[1] for q in g['fahrplaene']]" $id |
-              while read -r q url; do curl -fsSL --retry 5 --retry-all-errors -m 300 -o data/raw/$id/$q.zip "$url" || { echo "::warning::Fahrplan $q nicht geladen"; rm -f data/raw/$id/$q.zip; }; done
+            python3 pipeline/fahrplan_holen.py $id data/raw/$id
             ls -l data/raw/$id $osm
             echo "::endgroup::"
             uv run --project tools/transitforge python pipeline/guertel.py $id --pbf $osm --gtfs data/raw/$id --loom-bin tools/loom-bin || { echo "::error::Gürtel $id fehlgeschlagen"; echo "$id" >> data/raw/fehler.txt; }

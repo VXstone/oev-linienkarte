@@ -1,5 +1,5 @@
 {
- "_info": "Gürtel jenseits der Landesgrenze, gerechnet von pipeline/guertel.py (Workflow «Grenzgürtel»). gebiet = Vieleck [lon, lat]; dabei sind Linien mit mindestens zwei Halten im Gürtel: bis km von der Schweizer Grenze oder im Umkreis stadt_umkreis_km einer Stadt, die höchstens stadt_km entfernt ist. fahrplaene: GTFS der Betreiber, Fahrweg aus shapes.txt auf die OSM-Strassen gelegt. osm_netze: Netze ohne offenen Fahrplan, Verlauf aus OSM. schule: Linien, deren Name darauf passt, bleiben weg. stadt_einwohner: Städte am Rand erst ab dieser Grösse. agentur: Fahrplan eines Verbunds, Betreiber je Linie aus agency.txt (betreiber = Umbenennung, ausser = weglassen). osm_netz: Netz in OSM, aus dem die Linienfarbe kommt, wenn der Fahrplan keine nennt. Jede Linie gehört zu dem Gürtel, in dem sie die meisten Halte hat. arten: nur diese route_type (Fluo: 204 = reguläre Linien, 712/713 = Schulkurse).",
+ "_info": "Gürtel jenseits der Landesgrenze, gerechnet von pipeline/guertel.py (Workflow «Grenzgürtel»). gebiet = Vieleck [lon, lat]; dabei sind Linien mit mindestens zwei Halten im Gürtel: bis km von der Schweizer Grenze oder im Umkreis stadt_umkreis_km einer Stadt, die höchstens stadt_km entfernt ist. fahrplaene: GTFS der Betreiber, Fahrweg aus shapes.txt auf die OSM-Strassen gelegt. osm_netze: Netze ohne offenen Fahrplan, Verlauf aus OSM. schule: Linien, deren Name darauf passt, bleiben weg. stadt_einwohner: Städte am Rand erst ab dieser Grösse. agentur: Fahrplan eines Verbunds, Betreiber je Linie aus agency.txt (betreiber = Umbenennung, ausser = weglassen). osm_netz: Netz in OSM, aus dem die Linienfarbe kommt, wenn der Fahrplan keine nennt. Jede Linie gehört zu dem Gürtel, in dem sie die meisten Halte hat. arten: nur diese route_type (Fluo: 204 = reguläre Linien, 712/713 = Schulkurse). url «schweiz»: Fahrplan der Schweiz (gtfs_find.py). nur_agentur: nur dieser Betreiber aus agency.txt. bahn.ref: welche Liniennummern der Bahn (Standard: Buchstaben und Zahl).",
  "guertel": [
   {
    "id": "jurabogen",
@@ -622,6 +622,304 @@
    "bahn": {
     "netz": "Hegau|Oberschwaben|Schwarzwald",
     "link": "https://www.bahn.de/"
+   },
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
+  },
+  {
+   "id": "vorarlberg",
+   "name": "Österreich: Vorarlberg",
+   "km": 20,
+   "stadt_km": 30,
+   "stadt_umkreis_km": 7,
+   "stadt_einwohner": 10000,
+   "gebiet": [
+    [
+     9.4,
+     47.5
+    ],
+    [
+     9.74,
+     47.53
+    ],
+    [
+     10.1,
+     47.58
+    ],
+    [
+     10.24,
+     47.4
+    ],
+    [
+     10.22,
+     47.13
+    ],
+    [
+     10.16,
+     47.05
+    ],
+    [
+     10.12,
+     46.97
+    ],
+    [
+     10.09,
+     46.9
+    ],
+    [
+     10.1,
+     46.82
+    ],
+    [
+     9.6,
+     47.03
+    ],
+    [
+     9.61,
+     47.06
+    ],
+    [
+     9.64,
+     47.1
+    ],
+    [
+     9.62,
+     47.14
+    ],
+    [
+     9.6,
+     47.17
+    ],
+    [
+     9.575,
+     47.215
+    ],
+    [
+     9.53,
+     47.28
+    ]
+   ],
+   "bbox": [
+    46.8,
+    9.4,
+    47.65,
+    10.35
+   ],
+   "osm": [
+    "austria",
+    "germany/bayern/schwaben"
+   ],
+   "fahrplaene": [
+    {
+     "id": "schweiz",
+     "url": "schweiz",
+     "name": "VVV Vorarlberg",
+     "link": "https://www.vmobil.at/",
+     "lizenz": "opentransportdata.swiss",
+     "nur_agentur": "^Verkehrsverbund Vorarlberg$",
+     "osm_netz": "Vorarlberg"
+    }
+   ],
+   "osm_netze": [],
+   "bahn": {
+    "netz": "Vorarlberg",
+    "link": "https://www.oebb.at/"
+   },
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
+  },
+  {
+   "id": "tirol",
+   "name": "Tirol und Südtirol: Landeck – Vinschgau",
+   "km": 20,
+   "stadt_km": 30,
+   "stadt_umkreis_km": 7,
+   "stadt_einwohner": 5000,
+   "gebiet": [
+    [
+     10.24,
+     47.4
+    ],
+    [
+     10.22,
+     47.13
+    ],
+    [
+     10.16,
+     47.05
+    ],
+    [
+     10.12,
+     46.97
+    ],
+    [
+     10.09,
+     46.9
+    ],
+    [
+     10.1,
+     46.82
+    ],
+    [
+     10.38,
+     46.8
+    ],
+    [
+     10.38,
+     46.6
+    ],
+    [
+     10.45,
+     46.54
+    ],
+    [
+     10.62,
+     46.45
+    ],
+    [
+     11.4,
+     46.45
+    ],
+    [
+     11.4,
+     47.4
+    ]
+   ],
+   "bbox": [
+    46.35,
+    10.05,
+    47.4,
+    11.45
+   ],
+   "osm": [
+    "austria",
+    "italy/nord-est"
+   ],
+   "fahrplaene": [
+    {
+     "id": "sta",
+     "url": "https://gtfs.api.opendatahub.com/v1/dataset/sta-time-tables/raw",
+     "name": "südtirolmobil",
+     "link": "https://www.suedtirolmobil.info/",
+     "lizenz": "CC0 (STA, Open Data Hub Südtirol)",
+     "osm_netz": "TVS"
+    }
+   ],
+   "osm_netze": [
+    {
+     "netz": "Tirol|^VVT$",
+     "name": "VVT Tirol",
+     "link": "https://www.vvt.at/"
+    }
+   ],
+   "bahn": {
+    "netz": "TVS|Tirol",
+    "ref": "\\d{3}|[A-Z]+\\s?\\d+",
+    "link": "https://www.suedtirolmobil.info/"
+   },
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
+  },
+  {
+   "id": "veltlin",
+   "name": "Italien: Veltlin und Valchiavenna",
+   "km": 20,
+   "stadt_km": 30,
+   "stadt_umkreis_km": 7,
+   "stadt_einwohner": 10000,
+   "gebiet": [
+    [
+     9.33,
+     46.66
+    ],
+    [
+     9.33,
+     46.1
+    ],
+    [
+     9.6,
+     46.02
+    ],
+    [
+     10.1,
+     46.03
+    ],
+    [
+     10.4,
+     46.13
+    ],
+    [
+     10.55,
+     46.25
+    ],
+    [
+     10.62,
+     46.45
+    ],
+    [
+     10.45,
+     46.54
+    ],
+    [
+     10.3,
+     46.66
+    ]
+   ],
+   "bbox": [
+    45.95,
+    9.1,
+    46.7,
+    10.75
+   ],
+   "osm": [
+    "italy/nord-ovest"
+   ],
+   "fahrplaene": [
+    {
+     "id": "stps",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/132386/checkedResource",
+     "name": "STPS Sondrio",
+     "link": "https://www.stps.it/",
+     "lizenz": "Regione Lombardia über cciss.it, ohne Lizenzvertrag"
+    },
+    {
+     "id": "perego",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/132121/checkedResource",
+     "name": "Perego",
+     "link": "https://www.busperego.com/",
+     "lizenz": "Regione Lombardia über cciss.it, ohne Lizenzvertrag"
+    },
+    {
+     "id": "gianolini",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/131947/checkedResource",
+     "name": "Gianolini Sondrio",
+     "link": "https://www.muoversi.regione.lombardia.it/",
+     "lizenz": "Regione Lombardia über cciss.it, ohne Lizenzvertrag"
+    },
+    {
+     "id": "ctb",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/132275/checkedResource",
+     "name": "CTB Bormio",
+     "link": "https://www.muoversi.regione.lombardia.it/",
+     "lizenz": "Regione Lombardia über cciss.it, ohne Lizenzvertrag"
+    },
+    {
+     "id": "silvestri",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/1999687/checkedResource",
+     "name": "Silvestri Livigno",
+     "link": "https://www.silvestribus.it/",
+     "lizenz": "Regione Lombardia über cciss.it, ohne Lizenzvertrag"
+    },
+    {
+     "id": "trenord",
+     "url": "https://www.dati.lombardia.it/download/3z4k-mxz9/application%2Fzip",
+     "name": "Trenord",
+     "link": "https://www.trenord.it/",
+     "lizenz": "Regione Lombardia, dati.lombardia.it",
+     "nur_kurse": true
+    }
+   ],
+   "osm_netze": [],
+   "bahn": {
+    "netz": "^SFR$",
+    "link": "https://www.trenord.it/"
    },
    "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
   }
