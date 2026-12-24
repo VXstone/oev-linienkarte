@@ -20,6 +20,7 @@ from seilbahnen import KURZ
 
 FANG = {"train": 600, "metro": 250, "tram": 200, "bus": 250, "ferry": 500, "funi": 400, "seil": 600}
 NULL = [0] * 16
+ERBE_M = 400
 FERN = {"IC", "ICE", "EC", "TGV", "RJ", "RJX", "EN", "NJ"}
 
 
@@ -104,6 +105,56 @@ class Linie:
         return out
 
 
+def kanten_erben(x, namen, ohne_halt):
+    """Kurze Stücke ohne Kurs, die nur eine andere Haltekante oder Fahrbahn derselben Haltestelle sind, bekommen die Kurse des
+    Nachbarabschnitts: Der Fahrplan nennt die Haltestelle, wir legen alle Kurse auf dieselbe Kante. Ein Stück zu einer Haltestelle,
+    die die Linie sonst nicht bedient, bleibt leer (Relikt in OSM, siehe osm_relikte.py)."""
+    enden, laenge = {}, {}
+    for a, ns in x.g.items():
+        for b, l, k, r in ns:
+            if r == 0:
+                enden[k], laenge[k] = (a, b), l
+    leer = [k for k in enden if k not in x.n]
+    if not leer:
+        return 0
+    bedient = {v for k in enden if k in x.n for v in enden[k]}
+    name = lambda v: None if x.id in ohne_halt.get(v, ()) or not namen.get(v) else frozenset(worte(namen[v]))
+    da = {frozenset(worte(namen[v])) for v in bedient if namen.get(v)} | {None}
+    nach = collections.defaultdict(list)
+    for k in leer:
+        for v in enden[k]:
+            nach[v].append(k)
+    weg, n = set(), 0
+    for k in leer:
+        if k in weg:
+            continue
+        weg.add(k)
+        offen, stueck = [k], []
+        while offen:
+            q = offen.pop()
+            stueck.append(q)
+            for v in enden[q]:
+                for w in () if v in bedient else nach[v]:
+                    if w not in weg:
+                        weg.add(w)
+                        offen.append(w)
+        kn = {v for q in stueck for v in enden[q]}
+        an = kn & bedient
+        if not an or sum(laenge[q] for q in stueck) > ERBE_M or any(name(v) not in da for v in kn):
+            continue
+        nachbar = [z for v in an for _, _, q, _ in x.g[v] if q in x.n and q not in stueck for z in [x.n[q]]]
+        if nachbar:
+            best = max(nachbar, key=lambda z: sum(map(sum, z.values())))
+            v = [max(z) for z in zip(*best.values())]
+            for q in stueck:
+                erbe[id(x), q] = {0: v, 1: v}      # beide Richtungen: hier soll kein Pfeil stehen
+                n += 1
+    return n
+
+
+erbe = {}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("muster")
@@ -122,6 +173,7 @@ def main():
         F = json.load(open(d / "loom.json", encoding="utf-8"))["features"]
         LN = json.load(open(d / "lines.json", encoding="utf-8"))
         namen = {f["properties"]["id"]: f["properties"].get("station_label") for f in F if f["geometry"]["type"] == "Point"}
+        ohne_halt = {f["properties"]["id"]: set(f["properties"].get("not_serving") or ()) for f in F if f["geometry"]["type"] == "Point"}
         ka, li = [], {}
         for f in F:
             p, g = f["properties"], f["geometry"]
@@ -135,6 +187,8 @@ def main():
                 if i in LN:
                     li.setdefault(i, Linie(LN[i])).dazu(k, p["from"], p["to"], l, c[0], c[-1])
         teile[d.name] = (ka, li)
+        for x in li.values():
+            x.ohne_halt = ohne_halt
         alle += [(x, namen, i) for i, x in li.items()]
     nach, zweit = collections.defaultdict(list), collections.defaultdict(list)
     for x, namen, i in alle:
@@ -199,6 +253,12 @@ def main():
     print(f"Takt: {treffer / (treffer + ohne):.1%} der Kurse einer Linie der Karte zugeordnet; ohne Linie am meisten: "
           + ", ".join(f"{b} ({a}) {n}" for (a, b), n in fehl.most_common(12)))
     print("Nachtzüge ohne Linie auf der Karte: " + ", ".join(f"{b} ({a}) {n}" for (a, b), n in nachts.most_common(40)))
+    geerbt = sum(kanten_erben(x, x.namen, x.ohne_halt) for x, _, _ in alle if x.n)
+    for x, _, _ in alle:
+        for k in x.kanten:
+            if (id(x), k) in erbe:
+                x.n[k] = erbe[id(x), k]
+    print(f"Andere Haltekante oder Fahrbahn: {geerbt} Stücke mit den Kursen des Nachbarabschnitts")
     for t, (ka, li) in teile.items():
         einweg = {}
         prof, liste, kanten, nl = {}, [], [], sum(bool(x.n) for x in li.values())
