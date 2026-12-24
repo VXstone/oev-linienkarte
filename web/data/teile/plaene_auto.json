@@ -5,7 +5,7 @@
   "url": "https://www.tpf.ch/Portals/0/Images/Fichiers/Horaires et plans/Plans du réseau/2026/Plan Agglo (Fribourg).pdf",
   "stand": "01.04.2026",
   "nummern_im_plan": 21,
-  "zugeordnet": 18
+  "zugeordnet": 21
  },
  {
   "von": "BLS",
@@ -69,7 +69,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-lenk-simmental-27.pdf?vs=5",
   "stand": "14.12.2025",
   "nummern_im_plan": 10,
-  "zugeordnet": 7
+  "zugeordnet": 10
  },
  {
   "von": "Postauto",
@@ -85,7 +85,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-gstaad-saanen-27.pdf?vs=6",
   "stand": "13.12.2026",
   "nummern_im_plan": 5,
-  "zugeordnet": 0
+  "zugeordnet": 1
  },
  {
   "von": "Postauto",
@@ -93,7 +93,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-libero-spiez-und-umgebung-27.pdf?vs=5",
   "stand": "13.12.2026",
   "nummern_im_plan": 13,
-  "zugeordnet": 6
+  "zugeordnet": 8
  },
  {
   "von": "Postauto",
@@ -101,7 +101,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-berner-oberland-25.pdf?vs=1",
   "stand": "15. Dezember 2024",
   "nummern_im_plan": 38,
-  "zugeordnet": 9
+  "zugeordnet": 16
  },
  {
   "von": "Postauto",
@@ -109,7 +109,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/freiburg/liniennetz-freiburg-romand.pdf?vs=4",
   "stand": "13 décembre 2026",
   "nummern_im_plan": 11,
-  "zugeordnet": 1
+  "zugeordnet": 9
  },
  {
   "von": "Postauto",
@@ -261,7 +261,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/nordschweiz/liniennetz-baden-2026-27.pdf?vs=4",
   "stand": "13. Dezember 2026",
   "nummern_im_plan": 30,
-  "zugeordnet": 29
+  "zugeordnet": 30
  },
  {
   "von": "Postauto",
@@ -357,7 +357,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-appenzell-27.pdf?vs=7",
   "stand": "13. Dezember 2026",
   "nummern_im_plan": 27,
-  "zugeordnet": 27
+  "zugeordnet": 26
  },
  {
   "von": "Postauto",
@@ -381,7 +381,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-st-gallen-ost-27.pdf?vs=7",
   "stand": "13. Dezember 2026",
   "nummern_im_plan": 41,
-  "zugeordnet": 41
+  "zugeordnet": 40
  },
  {
   "von": "Postauto",
@@ -389,7 +389,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-st-gallen-west-27.pdf?vs=7",
   "stand": "13. Dezember 2026",
   "nummern_im_plan": 44,
-  "zugeordnet": 44
+  "zugeordnet": 43
  },
  {
   "von": "Postauto",
@@ -397,7 +397,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-saentis-27.pdf?vs=7",
   "stand": "13. Dezember 2026",
   "nummern_im_plan": 30,
-  "zugeordnet": 29
+  "zugeordnet": 28
  },
  {
   "von": "Postauto",
@@ -419,121 +419,161 @@
   "von": "Postauto",
   "name": "liniennetzplan gaster 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-gaster-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 20,
+  "zugeordnet": 20
  },
  {
   "von": "Postauto",
   "name": "liniennetzplan obersee 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-obersee-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 19,
+  "zugeordnet": 19
  },
  {
   "von": "Postauto",
   "name": "liniennetzplan bad ragaz taminatal 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-bad-ragaz-taminatal-27.pdf?vs=11",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 6,
+  "zugeordnet": 5
  },
  {
   "von": "Postauto",
   "name": "liniennetzplan sarganserland 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-sarganserland-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 18,
+  "zugeordnet": 18
  },
  {
   "von": "Postauto",
   "name": "liniennetz einsiedeln ybrig alpthal 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetz-einsiedeln-ybrig-alpthal-27.pdf?vs=9",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 6,
+  "zugeordnet": 6
  },
  {
   "von": "Postauto",
   "name": "liniennetz region hoefe 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetz-region-hoefe-27.pdf?vs=9",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 5,
+  "zugeordnet": 5
  },
  {
   "von": "Postauto",
   "name": "liniennetzplan st gallen nord 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-st-gallen-nord-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 37,
+  "zugeordnet": 36
  },
  {
   "von": "Postauto",
   "name": "liniennetzplan frauenfeld ost 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-frauenfeld-ost-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 27,
+  "zugeordnet": 26
  },
  {
   "von": "Postauto",
   "name": "liniennetzplan frauenfeld west 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-frauenfeld-west-27.pdf?vs=8",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 27,
+  "zugeordnet": 26
  },
  {
   "von": "Postauto",
   "name": "liniennetzplan kreuzlingen ost 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-kreuzlingen-ost-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 20,
+  "zugeordnet": 20
  },
  {
   "von": "Postauto",
   "name": "liniennetzplan kreuzlingen west 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-kreuzlingen-west-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 23,
+  "zugeordnet": 22
  },
  {
   "von": "Postauto",
   "name": "liniennetzplan werdenberg 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-werdenberg-27.pdf?vs=8",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 26,
+  "zugeordnet": 19
  },
  {
   "von": "Postauto",
   "name": "liniennetz chablais 26 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-chablais-26-27.pdf?vs=5",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 6,
+  "zugeordnet": 5
  },
  {
   "von": "Postauto",
   "name": "liniennetz aubonne rolle marchairuz 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-aubonne-rolle-marchairuz-2026-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 15,
+  "zugeordnet": 14
  },
  {
   "von": "Postauto",
   "name": "liniennetz echallens yverdon thierrens 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-echallens-yverdon-thierrens-2026-27.pdf?vs=6",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 17,
+  "zugeordnet": 15
  },
  {
   "von": "Postauto",
   "name": "liniennetz estavayer payerne avenches 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-estavayer-payerne-avenches-2026-27.pdf?vs=3",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 15,
+  "zugeordnet": 11
  },
  {
   "von": "Postauto",
   "name": "liniennetz grandson gorgier 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-grandson-gorgier-2026-27.pdf?vs=6",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 8,
+  "zugeordnet": 8
  },
  {
   "von": "Postauto",
   "name": "liniennetz jorat 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-jorat-2026-27.pdf?vs=6",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 14,
+  "zugeordnet": 13
  },
  {
   "von": "Postauto",
   "name": "liniennetz chamby 26 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-chamby-26-27.pdf?vs=5",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 6,
+  "zugeordnet": 5
  },
  {
   "von": "Postauto",
   "name": "liniennetz nyon gland 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-nyon-gland-2026-27.pdf?vs=12",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 9,
+  "zugeordnet": 8
  },
  {
   "von": "Postauto",
@@ -799,7 +839,7 @@
   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/01-regionalnetz.pdf",
   "stand": "13.12.2026",
   "nummern_im_plan": 54,
-  "zugeordnet": 53
+  "zugeordnet": 54
  },
  {
   "von": "ZVV",
@@ -903,7 +943,7 @@
   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/30-regionalnetz.pdf",
   "stand": "13.12.2026",
   "nummern_im_plan": 25,
-  "zugeordnet": 23
+  "zugeordnet": 25
  },
  {
   "von": "ZVV",
@@ -911,7 +951,7 @@
   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/31-regionalnetz.pdf",
   "stand": "13.12.2026",
   "nummern_im_plan": 43,
-  "zugeordnet": 40
+  "zugeordnet": 42
  },
  {
   "von": "ZVV",
@@ -959,7 +999,7 @@
   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/51-regionalnetz.pdf",
   "stand": "13.12.2026",
   "nummern_im_plan": 48,
-  "zugeordnet": 46
+  "zugeordnet": 48
  },
  {
   "von": "ZVV",
