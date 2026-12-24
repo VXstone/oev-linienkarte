@@ -40,12 +40,14 @@ for d in D:
         md = r.get("metadata") or {}
         erg.append(dict(titel=d.get("title"), slug=d.get("slug"), id=r.get("id"), url=r.get("original_url"), url2=r.get("url"), datei=r.get("title"), gebiet=t[:300], von=md.get("start_date"), bis=md.get("end_date"), liz=d.get("licence"), linien=md.get("lines_count"), size=r.get("filesize"), vf=r.get("is_available")))
 json.dump(erg, open(OUT / "gtfs_liste.json", "w"), ensure_ascii=False, indent=0)
-wort = ("bourgogne", "franche-comté", "belfort", "montbéliard", "jura", "pontarlier", "oyonnax", "bellegarde", "gex", "ain", "rhône-alpes", "saint-claude", "sncf", "ter ", "besançon", "doubs", "savoie", "annecy", "annemasse", "thonon", "alsace", "mulhouse", "grand est", "saint-louis", "chablais", "cluses", "flixbus")
+import re
+wort = re.compile(r"franche-comt|belfort|montb.liard|\bjura\b|pontarlier|morteau|oyonnax|bellegarde|\bgex\b|gessien|\bain\b|saint-claude|sncf|\bter\b|besan.on|\bdoubs\b|annecy|annemasse|thonon|mulhouse|soléa|saint-louis agglo|haut-rhin|haute-savoie|cars région|fluo", re.I)
 treffer = []
 for e in erg:
-    if not any(w in (e["gebiet"] + e["titel"]).lower() for w in wort): continue
+    if not wort.search(e["gebiet"] + " " + e["titel"]): continue
+    print(e["titel"], e["datei"], e["size"], flush=True)
     p = f"/tmp/gt/{e['id']}.zip"
-    subprocess.run(["curl", "-fsSL", "--retry", "2", "-m", "200", "-o", p, e["url2"] or e["url"]])
+    subprocess.run(["curl", "-fsSL", "--retry", "2", "-m", "90", "-o", p, e["url2"] or e["url"]])
     try:
         z = zipfile.ZipFile(p); rd = lambda n: csv.DictReader(io.TextIOWrapper(z.open(n), "utf-8-sig"))
         st = {s["stop_id"]: (float(s["stop_lon"]), float(s["stop_lat"])) for s in rd("stops.txt") if s.get("stop_lat", "").strip()}
