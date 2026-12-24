@@ -12,9 +12,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          cp diag/gtfs_liste.json /tmp/; rm -rf diag; mkdir -p diag
-          pip install -q --break-system-packages requests
-          python3 holen.py 2>&1 | tee diag/log.txt
-          ls -l diag; find diag -size +90M -delete
+          rm -rf diag; mkdir -p diag; sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
+          pip install -q --break-system-packages osmium shapely
+          hol(){ curl -fsSL --retry 1 -o $2 https://download.geofabrik.de/europe/$1-latest.osm.pbf || curl -fsSL --retry 4 --retry-delay 15 --retry-all-errors -o $2 https://download.openstreetmap.fr/extracts/europe/$3-latest.osm.pbf || echo "FEHLT $1"; }
+          hol france/rhone-alpes /tmp/ra.pbf france/rhone_alpes; hol france/alsace /tmp/al.pbf france/alsace
+          hol germany/baden-wuerttemberg/freiburg-regbez /tmp/fr.pbf germany/baden_wuerttemberg/freiburg_regbez; hol germany/baden-wuerttemberg/tuebingen-regbez /tmp/tu.pbf germany/baden_wuerttemberg/tuebingen_regbez; hol germany/bayern/schwaben /tmp/sw.pbf germany/bayern/schwaben
+          for n in ra al fr tu sw; do osmium tags-filter /tmp/$n.pbf n/place=city,town r/route=bus,tram,train,light_rail,ferry -o /tmp/k_$n.pbf -O; done
+          ls -l /tmp/*.pbf
+          python3 holen2.py /tmp/k_*.pbf 2>&1 | tee diag/log.txt
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f -A diag && git commit -qm "Diagnose: Fahrpläne" && git push
+          git add -f -A diag && git commit -qm "Diagnose: Fahrpläne 2" && git push

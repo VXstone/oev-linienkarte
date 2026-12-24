@@ -1,26 +1,0 @@
-sncf 83582 0 https://www.data.gouv.fr/api/1/datasets/r/9ae758ec-cd7a-40cd-a890-bb3963224942
-express 83112 0 https://www.data.gouv.fr/api/1/datasets/r/c379471b-c554-4838-9c00-39d7ced7b53a
-mobigo70 84074 0 https://www.data.gouv.fr/api/1/datasets/r/27cc46db-561f-42c4-8ab2-8436e64c9921
-mobigo25 84077 0 https://www.data.gouv.fr/api/1/datasets/r/a5f952a8-e0d1-439d-9881-b98fb6c202bb
-mobigo 83931 0 https://www.data.gouv.fr/api/1/datasets/r/28d3c8bf-97f7-40ed-be9f-00e737f74757
-mobigo39 84076 0 https://www.data.gouv.fr/api/1/datasets/r/4001fba7-6078-4345-8859-f424b787c3a7
-ain 83113 0 https://www.data.gouv.fr/api/1/datasets/r/723f0cc2-476a-464c-a40e-bf8686f7bd8d
-evolity 81944 0 https://www.data.gouv.fr/api/1/datasets/r/b45aa8d8-4bd4-4528-99c7-acfc980fdb09
-optymo 79374 0 https://www.data.gouv.fr/api/1/datasets/r/797c424e-7d28-4e65-84f6-6677e47d8a6e
-duobus 84112 0 https://transport.data.gouv.fr/resources/84112/download
-https://www.viamobigo.fr/ 200 https://www.viamobigo.fr/ <title>MOBIGO</title>  <meta name="description" content="Retrouvez toute l'information sur vos déplacements en Région 
-https://www.optymo.fr/ 200 https://www.optymo.fr/ <title>Accueil du site - Optymo</title> 	<meta name="viewport" content="width=device-width, initial-scale=1.0"> 	<meta
-https://www.evolity.fr/ 200 https://www.evolity.fr/ <title>évolitY &mdash; Site officiel du réseau de bus Moventia</title> <meta name="robots" content="follow, index, max-s
-https://www.duobus.fr/ 200 https://www.duobus.fr/ <title data-gatsby-head="true">Page d&#x27;accueil | Duobus</title><link rel="apple-touch-icon" sizes="57x57" href="http
-https://www.duobus.com/ 200 https://www.duobus.com/ >
-https://www.tcp.voyage/ 200 https://www.tcp.voyage/ <title data-gatsby-head="true">Page d&#x27;accueil | TCP</title><link rel="apple-touch-icon" sizes="57x57" href="https:/
-https://tcp.voyage/ FEHLER HTTPSConnectionPool(host='tcp.voyage', port=443): Max retries exceeded with url:
-https://www.auvergnerhonealpes.fr/carsregion 200 https://www.auvergnerhonealpes.fr/vauban?u=%2Fcarsregion&rf= 
-https://carsregionexpress.auvergnerhonealpes.fr/ FEHLER HTTPSConnectionPool(host='carsregionexpress.auvergnerhonealpes.fr', port=443): M
-https://carsregionain.auvergnerhonealpes.fr/ FEHLER HTTPSConnectionPool(host='carsregionain.auvergnerhonealpes.fr', port=443): Max r
-https://www.mobivals.fr/ 200 https://www.mobivals.fr/ <title>Mobi&#039;Vals - Voyageons ensemble</title>  	<!-- IE10 viewport hack for Surface/desktop Windows 8 bug --> 	<lin
-https://www.mobi-vals.fr/ FEHLER HTTPSConnectionPool(host='www.mobi-vals.fr', port=443): Max retries exceeded wit
-https://www.valserhone.fr/ 200 https://www.valserhone.fr/ <title>Mairie de Valserhône | Site officiel - Valserhône</title>     <meta name="Description" content="Retrouvez tous le
-https://www.ter.sncf.com/bourgogne-franche-comte 403 https://www.ter.sncf.com/bourgogne-franche-comte <title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
-https://www.ter.sncf.com/auvergne-rhone-alpes 403 https://www.ter.sncf.com/auvergne-rhone-alpes <title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
-https://www.saint-claude.fr/ 200 https://www.saint-claude.fr/ <title>Saint-Claude.fr, la ville grandeur nature | Site officiel de la Ville de Saint-Claude, Haut-Jura</title>         
