@@ -12,14 +12,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          rm -rf diag; mkdir -p diag
-          sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
-          pip install -q --break-system-packages osmium shapely requests
-          for g in switzerland france/franche-comte france/rhone-alpes; do n=$(basename $g); [ $n = switzerland ] && n=ch; curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o /tmp/$n.pbf https://download.geofabrik.de/europe/$g-latest.osm.pbf; done
-          ls -l /tmp/*.pbf
-          timeout 900 python3 guertel_test.py /tmp/franche-comte.pbf /tmp/rhone-alpes.pbf 2>&1 | tee diag/log.txt
-          for n in franche-comte rhone-alpes; do osmium extract -b 5.45,46.0,7.15,47.8 -s smart -S types=route /tmp/$n.pbf -o /tmp/x-$n.pbf -O; osmium tags-filter /tmp/x-$n.pbf w/highway w/railway n/public_transport n/highway=bus_stop n/railway w/public_transport r/route=bus,tram,trolleybus,train,light_rail -o /tmp/y-$n.pbf -O; done
-          osmium merge /tmp/y-*.pbf -o diag/jura.osm.pbf -O
-          ls -l diag; split -b 45M diag/jura.osm.pbf diag/jura.osm.pbf.; rm diag/jura.osm.pbf
+          cp diag/gtfs_liste.json /tmp/; rm -rf diag; mkdir -p diag
+          pip install -q --break-system-packages requests
+          python3 holen.py 2>&1 | tee diag/log.txt
+          ls -l diag; find diag -size +90M -delete
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f -A diag && git commit -qm "Diagnose: Grenzgürtel" && git push
+          git add -f -A diag && git commit -qm "Diagnose: Fahrpläne" && git push
