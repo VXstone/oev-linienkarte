@@ -15,7 +15,7 @@ jobs:
           rm -rf diag; mkdir -p diag
           sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
           pip install -q --break-system-packages osmium shapely requests
-          for g in switzerland france/franche-comte france/rhone-alpes; do n=$(basename $g); [ $n = switzerland ] && n=ch; curl -fsSL --retry 3 -o /tmp/$n.pbf https://download.geofabrik.de/europe/$g-latest.osm.pbf; done
+          for g in switzerland france/franche-comte france/rhone-alpes; do n=$(basename $g); [ $n = switzerland ] && n=ch; curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o /tmp/$n.pbf https://download.geofabrik.de/europe/$g-latest.osm.pbf; done
           ls -l /tmp/*.pbf
           python3 guertel_test.py /tmp/franche-comte.pbf /tmp/rhone-alpes.pbf 2>&1 | tail -40 | tee diag/log.txt
           for n in franche-comte rhone-alpes; do osmium extract -b 5.45,46.0,7.15,47.8 -s smart -S types=route /tmp/$n.pbf -o /tmp/x-$n.pbf -O; osmium tags-filter /tmp/x-$n.pbf w/highway w/railway n/public_transport n/highway=bus_stop n/railway w/public_transport r/route=bus,tram,trolleybus,train,light_rail -o /tmp/y-$n.pbf -O; done
