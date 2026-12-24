@@ -1,0 +1,6753 @@
+[
+{
+"titel": "Réseau SNCF TGV, Intercités et TER",
+"slug": "horaires-sncf",
+"id": 83582,
+"url": "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/9ae758ec-cd7a-40cd-a890-bb3963224942",
+"datei": "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip",
+"gebiet": "[{\"type\": \"pays\", \"nom\": \"France\", \"insee\": \"FR\"}] Réseau SNCF TGV, Intercités et TER",
+"von": "2026-12-23",
+"bis": "2027-05-31",
+"liz": "odc-odbl",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 474,
+"halte_gebiet": 227,
+"dateien": [
+"feed_info.txt",
+"stop_times.txt",
+"calendar_dates.txt",
+"transfers.txt",
+"routes.txt",
+"stops.txt",
+"trips.txt",
+"agency.txt"
+],
+"routen": [
+[
+"C13",
+"Annecy - St-Gervais Les Bains Le Fayet",
+"2",
+"0749FF",
+"x",
+""
+],
+[
+"333B",
+"Paris - IDF - Nancy",
+"2",
+"",
+"gx",
+""
+],
+[
+"E01",
+"RE Chamonix / Grenoble",
+"3",
+"006600",
+"x",
+""
+],
+[
+"071A",
+"Lux/Alsace/Loraine - Paca",
+"2",
+"",
+"gx",
+""
+],
+[
+"621I",
+"Paris - Arves TGV",
+"2",
+"",
+"gx",
+""
+],
+[
+"K13",
+"Lyon - Besançon - Belfort (interrégional)",
+"2",
+"BF005F",
+"g",
+""
+],
+[
+"K200",
+"STRASBOURG - BÂLE",
+"2",
+"BF005F",
+"x",
+""
+],
+[
+"P18",
+"Dole- Frasne - Pontarlier",
+"2",
+"006600",
+"g",
+""
+],
+[
+"C10",
+"Colmar - Mulhouse",
+"2",
+"0749FF",
+"x",
+""
+],
+[
+"612E",
+"Paris  -  Lausanne",
+"2",
+"",
+"gx",
+""
+],
+[
+"L4",
+"ANNEMASSE - COPPET",
+"2",
+"A45D0C",
+"gx",
+""
+],
+[
+"622E",
+"Paris  -  Genève",
+"2",
+"",
+"gx",
+""
+],
+[
+"P29",
+"Besançon - Morteau - Lcdf",
+"2",
+"006600",
+"g",
+""
+],
+[
+"P78",
+"Frasne - Vallorbe",
+"3",
+"006600",
+"g",
+""
+],
+[
+"E02",
+"RE Evian / Grenoble",
+"3",
+"006600",
+"x",
+""
+],
+[
+"611B",
+"Paris - Mulhouse Via Besançon TGV",
+"2",
+"",
+"gx",
+""
+],
+[
+"071B",
+"Lux/Alsace/Loraine - LR",
+"2",
+"",
+"gx",
+""
+],
+[
+"621H",
+"Paris - Chablais TGV",
+"2",
+"",
+"gx",
+""
+],
+[
+"L2",
+"ANNECY - COPPET",
+"2",
+"0076A9",
+"gx",
+""
+],
+[
+"621B",
+"Paris - Chambéry - Annecy TGV",
+"2",
+"",
+"x",
+""
+],
+[
+"P45",
+"Belfort - Vesoul",
+"2",
+"006600",
+"g",
+""
+],
+[
+"612B",
+"Paris  -  Bâle  -  Zurich",
+"2",
+"",
+"gx",
+""
+],
+[
+"K23",
+"Lyon Part Dieu - Annecy",
+"2",
+"BF005F",
+"x",
+""
+],
+[
+"C3",
+"Belfort-Besançon",
+"2",
+"0749FF",
+"g",
+""
+],
+[
+"P8",
+"Dole - St Claude",
+"2",
+"006600",
+"g",
+""
+],
+[
+"T14",
+"Mulhouse Gare Centrale - Thann Saint-Jacques",
+"0",
+"FAFF07",
+"x",
+""
+],
+[
+"L1",
+"EVIAN - COPPET",
+"2",
+"D32C1E",
+"gx",
+""
+],
+[
+"P52",
+"St-Gervais Les Bains - Chamonix - Vallorcine",
+"2",
+"006600",
+"x",
+""
+],
+[
+"671A",
+"Francfort - Marseille",
+"2",
+"",
+"gx",
+""
+],
+[
+"K4",
+"PARIS - MULHOUSE",
+"2",
+"BF005F",
+"gx",
+""
+],
+[
+"E15",
+"RE St-Claude / Lyon",
+"3",
+"006600",
+"g",
+""
+],
+[
+"C12",
+"Mulhouse - Bâle",
+"2",
+"0749FF",
+"x",
+""
+],
+[
+"R53",
+"Annemasse - Suisse",
+"2",
+"",
+"gx",
+""
+],
+[
+"P11",
+"Mulhouse - Fribourg",
+"2",
+"006600",
+"x",
+""
+],
+[
+"E04",
+"RE Chamonix / Lyon",
+"3",
+"006600",
+"x",
+""
+],
+[
+"K12",
+"Mulhouse - Bâle",
+"3",
+"BF005F",
+"x",
+""
+],
+[
+"P28",
+"Pontarlier - Vallorbe",
+"2",
+"006600",
+"g",
+""
+],
+[
+"K11",
+"Valence - Genève Cornavin",
+"2",
+"BF005F",
+"gx",
+""
+],
+[
+"K43",
+"Lyon Part Dieu - St-Gervais Les Bains",
+"2",
+"BF005F",
+"gx",
+""
+],
+[
+"T3",
+"Mulhouse Gare Centrale - Lutterbach",
+"0",
+"FAFF07",
+"x",
+""
+],
+[
+"K1+",
+"Lyon Part Dieu - Genève Cornavin",
+"2",
+"BF005F",
+"gx",
+""
+],
+[
+"C13",
+"Belfort - Mulhouse",
+"2",
+"0749FF",
+"gx",
+""
+],
+[
+"P14",
+"Mulhouse - Kruth",
+"2",
+"006600",
+"x",
+""
+],
+[
+"L6",
+"BELLEGARDE - GENEVE",
+"2",
+"006161",
+"g",
+""
+],
+[
+"P50",
+"Belfort - Epinal",
+"2",
+"006600",
+"g",
+""
+],
+[
+"C43",
+"Bellegarde - St-Gervais Les Bains",
+"2",
+"0749FF",
+"gx",
+""
+],
+[
+"081G",
+"Atlantique - Alpes TGV",
+"2",
+"",
+"x",
+""
+],
+[
+"P88",
+"Pontarlier - Frasne",
+"3",
+"006600",
+"g",
+""
+],
+[
+"L3",
+"ST-GERVAIS - COPPET",
+"2",
+"367900",
+"gx",
+""
+],
+[
+"C33",
+"Bellegarde - Évian Les Bains",
+"2",
+"0749FF",
+"gx",
+""
+],
+[
+"K21",
+"Valence - Annecy",
+"2",
+"BF005F",
+"x",
+""
+],
+[
+"P55",
+"Bourg En Bresse - Oyonnax",
+"2",
+"006600",
+"g",
+""
+],
+[
+"C21",
+"Annecy - Chambery",
+"2",
+"0749FF",
+"gx",
+""
+],
+[
+"C5",
+"Belfort - Delle",
+"2",
+"0749FF",
+"g",
+""
+],
+[
+"E12",
+"RE Chamonix / Chambéry",
+"3",
+"006600",
+"x",
+""
+],
+[
+"C20+",
+"STRASBOURG-MULHOUSE",
+"2",
+"0F5B95",
+"x",
+""
+],
+[
+"K33",
+"Lyon Perrache - Lyon Part-Dieu - Bourg-en-Bresse",
+"2",
+"BF005F",
+"g",
+""
+],
+[
+"E13",
+"RE Evian / Chambéry",
+"3",
+"006600",
+"x",
+""
+],
+[
+"L7",
+"Annemasse-Vernier-Aéroport",
+"2",
+"28451E",
+"gx",
+""
+],
+[
+"P252",
+"St-Gervais Les Bains - Vallorcine - Martigny",
+"2",
+"006600",
+"x",
+""
+],
+[
+"P152",
+"Vallorcine - Martigny",
+"2",
+"006600",
+"x",
+""
+]
+]
+},
+{
+"titel": "SNCF Transilien",
+"slug": "horaires-des-lignes-transilien-1",
+"id": 67595,
+"url": "https://eu.ftp.opendatasoft.com/sncf/gtfs/transilien-gtfs.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/1a1eb5ee-6895-4895-a18e-e87827fff0be",
+"datei": "https://eu.ftp.opendatasoft.com/sncf/gtfs/transilien-gtfs.zip",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Île-de-France\", \"insee\": \"11\"}] SNCF Transilien",
+"von": "2026-12-21",
+"bis": "2027-01-22",
+"liz": "odc-odbl",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"transfers.txt",
+"ticketing_deep_links.txt",
+"agency.txt",
+"calendar_dates.txt",
+"calendar.txt",
+"stops.txt",
+"trips.txt",
+"attributions.txt",
+"routes.txt",
+"stop_times.txt",
+"pathways.txt",
+"object_codes_extension.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain Cars Région Express",
+"slug": "reseau-interurbain-cars-region-express",
+"id": 83112,
+"url": "https://api.oura3.cityway.fr/dataflow/offre-tc/download?provider=CARS_REGION_EXPRESS&dataFormat=GTFS&dataProfil=OPENDATA",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/c379471b-c554-4838-9c00-39d7ced7b53a",
+"datei": "GTFS - Cars Région Express",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Auvergne-Rhône-Alpes\", \"insee\": \"84\"}] Réseau interurbain Cars Région Express",
+"von": "2026-12-10",
+"bis": "2027-08-31",
+"liz": "odc-odbl",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 110,
+"halte_gebiet": 106,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"X36",
+"BOURG-EN-BRESSE / VALSERHONE",
+"200",
+"837C83",
+"g",
+""
+],
+[
+"X37",
+"NANTUA / SAINT-CLAUDE",
+"200",
+"66BBD0",
+"g",
+""
+],
+[
+"X38",
+"OYONNAX / BOURG-EN-BRESSE",
+"200",
+"D8B235",
+"g",
+""
+],
+[
+"X33",
+"DIVONNE - FERNEY / VALSERHONE",
+"200",
+"C13018",
+"gx",
+""
+]
+]
+},
+{
+"titel": "Réseau interurbain Fluo Grand-Est",
+"slug": "offre-du-reseau-de-transport-interurbain-fluo-grand-est",
+"id": 83635,
+"url": "https://tsi.grandest2.cityway.fr/ftp/opendata/FLUO.gtfs.zip",
+"url2": "https://transport.data.gouv.fr/resources/83635/download",
+"datei": "Horaires théoriques du réseau interurbain Fluo Grand Est",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Grand Est\", \"insee\": \"44\"}] Réseau interurbain Fluo Grand-Est",
+"von": "2026-12-24",
+"bis": "2027-08-29",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 1126,
+"halte_gebiet": 25,
+"dateien": [
+"agency.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"8470",
+"MAGNY / MONTREUX-CHATEAU",
+"713",
+"33AC1E",
+"gx",
+""
+],
+[
+"8793",
+"SOPPE-LE-BAS / LE HAUT SOULTZBACH",
+"712",
+"DFECD1",
+"x",
+""
+],
+[
+"854",
+"GUEBWILLER / BOLLWILLER / MULHOUSE",
+"204",
+"E25395",
+"x",
+""
+],
+[
+"856",
+"ENSISHEIM / MULHOUSE",
+"204",
+"EA7A11",
+"x",
+""
+],
+[
+"834",
+"THANN / MASEVAUX-NIEDERBRUCK",
+"204",
+"2FA8E5",
+"gx",
+""
+],
+[
+"858",
+"SEWEN / MASEVAUX-NIEDERBRUCK / MULHOUSE",
+"204",
+"DA0013",
+"gx",
+""
+],
+[
+"859",
+"THANN / WITTELSHEIM / MULHOUSE",
+"204",
+"9F207D",
+"x",
+""
+],
+[
+"8792",
+"PETITE DOLLER",
+"712",
+"B3DEE3",
+"x",
+""
+],
+[
+"8216",
+"SAUSHEIM / ISSENHEIM",
+"713",
+"2B853F",
+"x",
+""
+],
+[
+"8218",
+"ILLZACH KINGERSHEIM / ISSENHEIM",
+"713",
+"2B853F",
+"x",
+""
+],
+[
+"8220",
+"BALDERSHEIM / ISSENHEIM",
+"713",
+"2B853F",
+"x",
+""
+],
+[
+"8133",
+"PFASTATT / ROUFFACH",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"8136",
+"CHALAMPE / ROUFFACH",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"8137",
+"BALDERSHEIM / ROUFFACH",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"8141",
+"VIEUX-FERRETTE / ROUFFACH",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"8142",
+"BURNHAUPT-LE-BAS / ROUFFACH",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"857",
+"THANN / REININGUE / MULHOUSE",
+"204",
+"9A6939",
+"x",
+""
+],
+[
+"8455",
+"KIFFIS / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8456",
+"BENDORF / DURLINSDORF / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8458",
+"BIEDERTHAL / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8459",
+"SEPPOIS-LE-HAUT / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8460",
+"MOOSLARGUE / PFETTERHOUSE / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8461",
+"FRIESEN / UEBERSTRASS / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8462",
+"ALTKIRCH / BISEL",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8451",
+"ALTKIRCH / CERNAY",
+"713",
+"F3A31A",
+"x",
+""
+],
+[
+"8400",
+"LUEMSCHWILLER / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8401",
+"HOCHSTATT / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8402",
+"WALHEIM / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8403",
+"FLAXLANDEN / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8404",
+"SPECHBACH-LE-HAUT / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8405",
+"SPECHBACH-LE-BAS / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8445",
+"CARSPACH / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8410",
+"FULLEREN / SEPPOIS-LE-BAS",
+"713",
+"A36029",
+"x",
+""
+],
+[
+"8411",
+"STRUETH / SEPPOIS-LE-BAS",
+"713",
+"A36029",
+"x",
+""
+],
+[
+"8412",
+"ST-ULRICH / SEPPOIS-LE-BAS",
+"713",
+"A36029",
+"x",
+""
+],
+[
+"8413",
+"BISEL / SEPPOIS-LE-BAS",
+"713",
+"A36029",
+"x",
+""
+],
+[
+"8414",
+"PFETTERHOUSE / SEPPOIS-LE-BAS",
+"713",
+"A36029",
+"x",
+""
+],
+[
+"8475",
+"MULHOUSE / FREIBURG IM BREISGAU",
+"713",
+"C1282E",
+"x",
+""
+],
+[
+"8420",
+"RIESPACH / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8421",
+"MUESPACH-LE-HAUT / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8422",
+"MUESPACH / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8423",
+"STEINSOULTZ / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8320",
+"BRECHAUMONT / DANNEMARIE",
+"713",
+"7CB438",
+"x",
+""
+],
+[
+"8321",
+"BALLERSDORF / DANNEMARIE",
+"713",
+"7CB438",
+"x",
+""
+],
+[
+"8322",
+"BALSCHWILLER / DANNEMARIE",
+"713",
+"7CB438",
+"x",
+""
+],
+[
+"8190",
+"RUMERSHEIM-LE-HAUT / GUEBWILLER",
+"713",
+"EA7A12",
+"x",
+""
+],
+[
+"8900",
+"EMLINGEN / TAGSDORF / WITTERSDORF",
+"712",
+"F4C2C2",
+"x",
+""
+],
+[
+"855",
+"NAMBSHEIM / BANTZENHEIM / MULHOUSE",
+"204",
+"A25B9B",
+"x",
+""
+],
+[
+"864",
+"HELFRANTZKIRCH / MULHOUSE",
+"204",
+"2CA0E1",
+"x",
+""
+],
+[
+"865",
+"SIERENTZ / MULHOUSE",
+"204",
+"99AE58",
+"x",
+""
+],
+[
+"8901",
+"FRANKEN / HAUSGAUEN",
+"712",
+"FDD9B9",
+"x",
+""
+],
+[
+"8902",
+"ST-BERNARD / SPECHBACH",
+"712",
+"FADADD",
+"x",
+""
+],
+[
+"8903",
+"TAGOLSHEIM / WALHEIM",
+"712",
+"E7E6F4",
+"x",
+""
+],
+[
+"870",
+"FERRETTE / ST-LOUIS",
+"204",
+"DC004B",
+"x",
+""
+],
+[
+"871",
+"BIEDERTHAL / ST-LOUIS",
+"204",
+"11539C",
+"x",
+""
+],
+[
+"861",
+"LE-HAUT-SOULTZBACH / MULHOUSE",
+"204",
+"7DB437",
+"x",
+""
+],
+[
+"860",
+"DANNEMARIE / MULHOUSE",
+"204",
+"6B2B80",
+"x",
+""
+],
+[
+"8232",
+"SEWEN / CERNAY",
+"713",
+"F3A31A",
+"gx",
+""
+],
+[
+"8248",
+"LE HAUT SOULTZBACH / LAUW / THANN",
+"713",
+"9F217D",
+"gx",
+""
+],
+[
+"8246",
+"MASEVAUX-NIEDERBRUCK / LEIMBACH / THANN",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8270",
+"SEWEN / MASEVAUX-NIEDERBRUCK",
+"713",
+"C27C4D",
+"g",
+""
+],
+[
+"8271",
+"BOURBACH-LE-HAUT / MASEVAUX-NIEDERBRUCK",
+"713",
+"C27C4D",
+"gx",
+""
+],
+[
+"8272",
+"SENTHEIM / MASEVAUX-NIEDERBRUCK / LAUW",
+"713",
+"C27C4D",
+"gx",
+""
+],
+[
+"8273",
+"SOPPE-LE-BAS / MASEVAUX-NIEDERBRUCK",
+"713",
+"C27C4D",
+"gx",
+""
+],
+[
+"8244",
+"ASPACH-MICHELBACH / THANN",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8245",
+"BURNHAUPT-LE-BAS / THANN",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8300",
+"GUEWENHEIM / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8301",
+"SCHWEIGHOUSE-THANN / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8302",
+"BURNHAUPT-LE-BAS / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8303",
+"BRECHAUMONT / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8304",
+"BERNWILLER / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8305",
+"AMMERTZWILLER / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8306",
+"HECKEN / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8307",
+"GUEVENATTEN / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8324",
+"MERTZEN / DANNEMARIE",
+"713",
+"7CB438",
+"x",
+""
+],
+[
+"8325",
+"ELBACH / DANNEMARIE",
+"713",
+"7CB438",
+"gx",
+""
+],
+[
+"8326",
+"MONTREUX-VIEUX / DANNEMARIE",
+"713",
+"7CB438",
+"gx",
+""
+],
+[
+"8327",
+"MONTREUX-JEUNE / DANNEMARIE",
+"713",
+"7CB438",
+"x",
+""
+],
+[
+"8430",
+"STETTEN / HABSHEIM / RIXHEIM",
+"713",
+"A35B9C",
+"x",
+""
+],
+[
+"8431",
+"BLODELSHEIM / HABSHEIM / RIXHEIM",
+"713",
+"408080",
+"x",
+""
+],
+[
+"8485",
+"KEMBS / VILLAGE-NEUF",
+"713",
+"0080FF",
+"x",
+""
+],
+[
+"8432",
+"KEMBS / RIXHEIM",
+"713",
+"408080",
+"x",
+""
+],
+[
+"8480",
+"MUNCHHOUSE / OTTMARSHEIM",
+"713",
+"EC8009",
+"x",
+""
+],
+[
+"8904",
+"STEINBRUNN-LE-BAS / STEINBRUNN-LE-HAUT",
+"712",
+"FEF9CE",
+"x",
+""
+],
+[
+"8380",
+"KIFFIS / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8381",
+"BIEDERTHAL / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8382",
+"DURMENACH / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8905",
+"BERNWILLER / AMMERTZWILLER",
+"712",
+"C0DEBF",
+"x",
+""
+],
+[
+"8383",
+"ILLTAL / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8906",
+"GILDWILLER / DIEFMATTEN",
+"712",
+"C3E6F7",
+"x",
+""
+],
+[
+"8384",
+"OLTINGUE / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8385",
+"BETTLACH / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8386",
+"MOERNACH / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8387",
+"LIEBSDORF / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8388",
+"COURTAVON / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8907",
+"BALSCHWILLER / EGLINGEN",
+"712",
+"FAF7D4",
+"x",
+""
+],
+[
+"8908",
+"BRECHAUMONT / ETEIMBES",
+"712",
+"CEE9EF",
+"x",
+""
+],
+[
+"8909",
+"GOMMERSDORF / HAGENBACH",
+"712",
+"D8BFD8",
+"x",
+""
+],
+[
+"8910",
+"VALDIEU-LUTRAN / MONTREUX-JEUNE",
+"712",
+"FFF6E2",
+"x",
+""
+],
+[
+"8911",
+"STERNENBERG / WOLFERSDORF / ELBACH",
+"712",
+"E9D4C6",
+"x",
+""
+],
+[
+"8912",
+"MONTREUX-VIEUX / CHAVANNES-SUR-L-ETANG",
+"712",
+"B3DEE3",
+"g",
+""
+],
+[
+"8913",
+"SEPPOIS-LE-HAUT / MOOSLARGUE",
+"712",
+"DFECD1",
+"x",
+""
+],
+[
+"8340",
+"WOLFERSDORF / ZILLISHEIM",
+"713",
+"2F9445",
+"x",
+""
+],
+[
+"8915",
+"MANSPACH / STRUETH / FULLEREN / ALTENACH",
+"712",
+"ADD8E5",
+"x",
+""
+],
+[
+"8341",
+"ALTENACH / ZILLISHEIM",
+"713",
+"2F9445",
+"x",
+""
+],
+[
+"8916",
+"MERTZEN / SEPPOIS-LE-BAS",
+"712",
+"CCB0D5",
+"x",
+""
+],
+[
+"8917",
+"BETTENDORF / ILLTAL / RUEDERBACH",
+"712",
+"C9E2C8",
+"x",
+""
+],
+[
+"8342",
+"WERENTZHOUSE / ZILLISHEIM",
+"713",
+"2F9445",
+"x",
+""
+],
+[
+"8918",
+"FELDBACH / RIESPACH / BISEL",
+"712",
+"E6E6E6",
+"x",
+""
+],
+[
+"8343",
+"SENTHEIM / ZILLISHEIM",
+"713",
+"2F9445",
+"x",
+""
+],
+[
+"8919",
+"MUESPACH / MUESPACH-LE-HAUT",
+"712",
+"FDD9B3",
+"x",
+""
+],
+[
+"8344",
+"ALTKIRCH / ZILLISHEIM",
+"713",
+"2F9445",
+"x",
+""
+],
+[
+"8424",
+"WALDIGHOFEN / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8914",
+"UEBERSTRASS / FRIESEN / LARGITZEN",
+"712",
+"F8C5D1",
+"x",
+""
+],
+[
+"8425",
+"ALTKIRCH / HIRTZBACH / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8360",
+"RIEDISHEIM / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8361",
+"RIXHEIM / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8362",
+"BATTENHEIM / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8363",
+"HABSHEIM / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8364",
+"STEINSOULTZ / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8365",
+"HEIWILLER / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8366",
+"KOETZINGUE / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8367",
+"BERENTZWILLER / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8920",
+"MOERNACH / KOESTLACH / VIEUX-FERRETTE",
+"712",
+"F6B4B4",
+"x",
+""
+],
+[
+"8921",
+"ROPPENTZWILLER / BOUXWILLER",
+"712",
+"B0D0D3",
+"x",
+""
+],
+[
+"8922",
+"BETTLACH / FISLIS / LINSDORF",
+"712",
+"BDC4E2",
+"x",
+""
+],
+[
+"8923",
+"BIEDERTHAL / OLTINGUE / FISLIS",
+"712",
+"AED5AD",
+"x",
+""
+],
+[
+"8924",
+"RAEDERSDORF / LUTTER",
+"712",
+"F9F9F1",
+"x",
+""
+],
+[
+"8925",
+"FERRETTE / WINKEL / BENDORF",
+"712",
+"F8C9D4",
+"x",
+""
+],
+[
+"8446",
+"BURNHAUPT-LE-HAUT / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8463",
+"WERENTZHOUSE / MUESPACH-LE-HT / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"863",
+"FERRETTE / MULHOUSE",
+"204",
+"F2A21C",
+"x",
+""
+],
+[
+"862",
+"VIEUX-FERRETTE / MULHOUSE",
+"204",
+"34ACB8",
+"x",
+""
+],
+[
+"8447",
+"HUNINGUE / BARTENHEIM / CARSPACH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8448",
+"BERENTZWILLER / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8449",
+"DANNEMARIE / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8450",
+"KOETZINGUE / LANDSER / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8453",
+"DANNEMARIE / ALTKIRCH",
+"713",
+"12539C",
+"gx",
+""
+],
+[
+"8452",
+"HOCHSTATT / LUEMSCHWILLER / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8440",
+"ALTKIRCH / CARSPACH",
+"713",
+"48A4FF",
+"x",
+""
+],
+[
+"8926",
+"DURLINSDORF / OBERLARG",
+"712",
+"C5D0E6",
+"x",
+""
+],
+[
+"8274",
+"MORSCHWILLER-LE-BAS / MASEVAUX",
+"713",
+"C27C4D",
+"gx",
+""
+],
+[
+"8249",
+"MASEVAUX-NIEDERBRUCK / RODEREN / THANN",
+"713",
+"9F217D",
+"g",
+""
+],
+[
+"8043",
+"MULHOUSE / RIBEAUVILLE",
+"713",
+"8B8674",
+"x",
+""
+],
+[
+"8433",
+"RANTZWILLER / RIXHEIM",
+"713",
+"A35B9C",
+"x",
+""
+],
+[
+"8227",
+"KINGERSHEIM / PULVERSHEIM / ISSENHEIM",
+"713",
+"2B853F",
+"x",
+""
+],
+[
+"8454",
+"ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8194",
+"MULHOUSE / GUEBWILLER",
+"713",
+"EA7A12",
+"x",
+""
+],
+[
+"8140",
+"ROUFFACH / GUEBWILLER / MUNCHHOUSE",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"8927",
+"BERENTZWILLER / JETTINGEN",
+"712",
+"B4DEE3",
+"x",
+""
+],
+[
+"8275",
+"WILDENSTEIN / THANN / MASEVAUX",
+"713",
+"C27C4D",
+"gx",
+""
+],
+[
+"8929",
+"DANNEMARIE / RETZWILLER",
+"712",
+"D8CFC4",
+"x",
+""
+],
+[
+"8368",
+"HOMBOURG-LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+]
+]
+},
+{
+"titel": "Réseau interurbain BreizhGo TER",
+"slug": "breizhgo-ter",
+"id": 81474,
+"url": "https://www.korrigo.bzh/ftp/OPENDATA/BREIZHGO_TER.gtfs.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/b7a835d4-7a93-4d8b-87bd-c657800fc29f",
+"datei": "Breizhgo TER",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Bretagne\", \"insee\": \"53\"}] Réseau interurbain BreizhGo TER",
+"von": "2026-11-19",
+"bis": "2027-02-17",
+"liz": "odc-odbl",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain Mobigo",
+"slug": "reseau-de-transport-interurbain-mobigo-en-bourgogne-franche-comte",
+"id": 84073,
+"url": "https://exs.mobigo2.cityway.fr/gtfs.aspx?key=OPENDATA&operatorCode=UT71",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/2ccfe3e5-8e1d-47a6-9d68-a2e3d16f63b1",
+"datei": "Données du réseau Mobigo en Saône et Loire - 71",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Bourgogne-Franche-Comté\", \"insee\": \"27\"}] Réseau interurbain Mobigo",
+"von": "2026-12-07",
+"bis": "2027-08-31",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain Mobigo",
+"slug": "reseau-de-transport-interurbain-mobigo-en-bourgogne-franche-comte",
+"id": 84078,
+"url": "https://exs.mobigo2.cityway.fr/gtfs.aspx?key=OPENDATA&operatorCode=UT21",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/151b2c7b-e8a9-4873-909e-d376eaeeb1e0",
+"datei": "Données du réseau Mobigo en Côte d'Or - 21",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Bourgogne-Franche-Comté\", \"insee\": \"27\"}] Réseau interurbain Mobigo",
+"von": "2026-12-14",
+"bis": "2027-08-31",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain Mobigo",
+"slug": "reseau-de-transport-interurbain-mobigo-en-bourgogne-franche-comte",
+"id": 84074,
+"url": "https://exs.mobigo2.cityway.fr/gtfs.aspx?key=OPENDATA&operatorCode=UT70",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/27cc46db-561f-42c4-8ab2-8436e64c9921",
+"datei": "Données du réseau Mobigo en Haute-Saône - 70",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Bourgogne-Franche-Comté\", \"insee\": \"27\"}] Réseau interurbain Mobigo",
+"von": "2026-11-24",
+"bis": "2027-08-31",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 13,
+"halte_gebiet": 13,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"656",
+"HERICOURT - LURE",
+"715",
+"",
+"g",
+""
+],
+[
+"662",
+"PLANCHER LES MINES - BELFORT TAD",
+"715",
+"",
+"g",
+""
+]
+]
+},
+{
+"titel": "Réseau interurbain Mobigo",
+"slug": "reseau-de-transport-interurbain-mobigo-en-bourgogne-franche-comte",
+"id": 84077,
+"url": "https://exs.mobigo2.cityway.fr/gtfs.aspx?key=OPENDATA&operatorCode=UT25",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/a5f952a8-e0d1-439d-9881-b98fb6c202bb",
+"datei": "Données du Réseau Mobigo dans le Doubs - 25",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Bourgogne-Franche-Comté\", \"insee\": \"27\"}] Réseau interurbain Mobigo",
+"von": "2026-12-14",
+"bis": "2027-08-31",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 53,
+"halte_gebiet": 53,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"203",
+"Besançon - Pontarlier",
+"3",
+"",
+"g",
+""
+],
+[
+"204",
+"Besançon - Pontarlier via Ornans",
+"3",
+"",
+"g",
+""
+],
+[
+"206",
+"Pontarlier - Montbéliard",
+"3",
+"",
+"g",
+""
+],
+[
+"209",
+"Valdahon - Pontarlier",
+"3",
+"",
+"g",
+""
+]
+]
+},
+{
+"titel": "Réseau interurbain Mobigo",
+"slug": "reseau-de-transport-interurbain-mobigo-en-bourgogne-franche-comte",
+"id": 83931,
+"url": "https://www.viamobigo.fr/ftp/zipopendata/ut.gtfs.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/28d3c8bf-97f7-40ed-be9f-00e737f74757",
+"datei": "Données au format GTFS des lignes régulières de la Région",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Bourgogne-Franche-Comté\", \"insee\": \"27\"}] Réseau interurbain Mobigo",
+"von": "2026-12-23",
+"bis": "2027-12-31",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 286,
+"halte_gebiet": 286,
+"dateien": [
+"agency.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"203",
+"Besançon - Pontarlier",
+"3",
+"B58E03",
+"g",
+""
+],
+[
+"204",
+"Besançon - Pontarlier via Ornans",
+"3",
+"764790",
+"g",
+""
+],
+[
+"206",
+"Pontarlier - Montbéliard",
+"3",
+"",
+"g",
+""
+],
+[
+"209",
+"Valdahon - Pontarlier",
+"3",
+"0E4E09",
+"g",
+""
+],
+[
+"305",
+"SAINT-CLAUDE -  MIJOUX",
+"3",
+"",
+"g",
+""
+],
+[
+"306",
+"HAUTS DE BIENNE - BOIS AMONT",
+"3",
+"",
+"g",
+""
+],
+[
+"307",
+"SAINT-CLAUDE  - LONS LE SAUNIER",
+"3",
+"",
+"g",
+""
+],
+[
+"309",
+"LONS LE SAUNIER - MOREZ",
+"3",
+"",
+"g",
+""
+],
+[
+"313",
+"SALINS-LES-BAINS - CHAMPAGNOLE",
+"3",
+"",
+"g",
+""
+],
+[
+"315",
+"CHAMPAGNOLE - LONS LE SAUNIER",
+"3",
+"",
+"g",
+""
+],
+[
+"656",
+"HERICOURT - LURE",
+"3",
+"",
+"g",
+""
+],
+[
+"662",
+"PLANCHER LES MINES - BELFORT TAD",
+"3",
+"",
+"g",
+""
+]
+]
+},
+{
+"titel": "Réseau interurbain Mobigo",
+"slug": "reseau-de-transport-interurbain-mobigo-en-bourgogne-franche-comte",
+"id": 84075,
+"url": "https://exs.mobigo2.cityway.fr/gtfs.aspx?key=OPENDATA&operatorCode=UT58",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/6f4787d8-30d8-4a75-845a-1e1dfb71c15a",
+"datei": "Données du réseau Mobigo dans la Nièvre - 58",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Bourgogne-Franche-Comté\", \"insee\": \"27\"}] Réseau interurbain Mobigo",
+"von": "2026-12-22",
+"bis": "2027-08-31",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain Mobigo",
+"slug": "reseau-de-transport-interurbain-mobigo-en-bourgogne-franche-comte",
+"id": 84072,
+"url": "https://exs.mobigo2.cityway.fr/gtfs.aspx?key=OPENDATA&operatorCode=UT89",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/5c995d2c-8e79-4e40-b4a6-c0583c647201",
+"datei": "Données du Réseau Mobigo dans l'Yonne - 89",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Bourgogne-Franche-Comté\", \"insee\": \"27\"}] Réseau interurbain Mobigo",
+"von": "2026-12-16",
+"bis": "2027-08-31",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain Mobigo",
+"slug": "reseau-de-transport-interurbain-mobigo-en-bourgogne-franche-comte",
+"id": 84076,
+"url": "https://exs.mobigo2.cityway.fr/gtfs.aspx?key=OPENDATA&operatorCode=UT39",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/4001fba7-6078-4345-8859-f424b787c3a7",
+"datei": "Données du réseau Mobigo dans le Jura - 39",
+"gebiet": "[{\"type\": \"region\", \"nom\": \"Bourgogne-Franche-Comté\", \"insee\": \"27\"}] Réseau interurbain Mobigo",
+"von": "2026-12-17",
+"bis": "2027-12-31",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 79,
+"halte_gebiet": 79,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"306",
+"HAUTS DE BIENNE - BOIS AMONT",
+"3",
+"",
+"g",
+""
+],
+[
+"307",
+"SAINT-CLAUDE  - LONS LE SAUNIER",
+"3",
+"",
+"g",
+""
+],
+[
+"309",
+"LONS LE SAUNIER - MOREZ",
+"3",
+"",
+"g",
+""
+],
+[
+"313",
+"SALINS-LES-BAINS - CHAMPAGNOLE",
+"3",
+"",
+"g",
+""
+],
+[
+"315",
+"CHAMPAGNOLE - LONS LE SAUNIER",
+"3",
+"",
+"g",
+""
+],
+[
+"305",
+"SAINT-CLAUDE -  MIJOUX",
+"3",
+"",
+"g",
+""
+]
+]
+},
+{
+"titel": "Réseau interurbain Fluo Grand-Est - Bas-Rhin (67)",
+"slug": "offre-de-transport-du-reseau-fluo-grand-est-bas-rhin-67",
+"id": 80417,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=CG67",
+"url2": "https://transport.data.gouv.fr/resources/80417/download",
+"datei": "Horaires théoriques du réseau Fluo Grand Est dans le Bas-Rhin (GTFS)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Bas-Rhin\", \"insee\": \"67\"}] Réseau interurbain Fluo Grand-Est - Bas-Rhin (67)",
+"von": "2026-03-28",
+"bis": "2027-08-29",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain Fluo Grand-Est - Moselle (57)",
+"slug": "offre-de-transport-du-reseau-fluo-grand-est-moselle-57",
+"id": 80427,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=TIM",
+"url2": "https://transport.data.gouv.fr/resources/80427/download",
+"datei": "Horaires théoriques du réseau Fluo Grand Est en Moselle (GTFS)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Moselle\", \"insee\": \"57\"}] Réseau interurbain Fluo Grand-Est - Moselle (57)",
+"von": "2026-12-23",
+"bis": "2027-08-15",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain - Haute-Savoie (74)",
+"slug": "reseau-interurbain-cars-region-haute-savoie-74",
+"id": 80964,
+"url": "https://api.oura3.cityway.fr/dataflow/offre-tc/download?provider=HAUTE_SAVOIE&dataFormat=GTFS&dataProfil=OPENDATA",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/71926816-92f8-4620-8b8f-e1804f645e26",
+"datei": "GTFS - Cars Région Haute-Savoie (74)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Haute-Savoie\", \"insee\": \"74\"}] Réseau interurbain - Haute-Savoie (74)",
+"von": "2026-12-10",
+"bis": "2027-08-31",
+"liz": "odc-odbl",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 1101,
+"halte_gebiet": 38,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"Y02",
+"ANNEMASSE > SIXT-FER-A-CHEVAL",
+"200",
+"AFCA0B",
+"x",
+""
+],
+[
+"Y03",
+"HABERE-POCHE > BELLEVAUX > THONON-LES-BAINS",
+"200",
+"ED6EA7",
+"x",
+""
+],
+[
+"Y04",
+"ANNEMASSE > BELLEVAUX",
+"200",
+"008BD2",
+"x",
+""
+],
+[
+"Y13",
+"FRANGY > SAINT-JULIEN-EN-GENEVOIS",
+"200",
+"AFCA0B",
+"x",
+""
+],
+[
+"Y21",
+"ANNECY > SEYSSEL",
+"200",
+"E6007E",
+"x",
+""
+],
+[
+"Y22",
+"ANNECY > VALSERHONE",
+"200",
+"ED6EA7",
+"gx",
+""
+],
+[
+"Y51",
+"ANNECY > ALBERTVILLE",
+"200",
+"6D6A7E",
+"x",
+""
+],
+[
+"Y62",
+"ANNECY > LA CLUSAZ > LE GRAND-BORNAND",
+"200",
+"8C6979",
+"x",
+""
+],
+[
+"Y63",
+"ANNECY > DINGY-SAINT-CLAIR > THONES",
+"200",
+"0FAEDD",
+"x",
+""
+],
+[
+"Y81",
+"CHAMONIX > CLUSES",
+"200",
+"589F4F",
+"x",
+""
+],
+[
+"Y82",
+"CHAMONIX > PRAZ-SUR-ARLY",
+"200",
+"8C6979",
+"x",
+""
+],
+[
+"Y83",
+"SALLANCHES > PRAZ > FLUMET",
+"200",
+"009C98",
+"x",
+""
+],
+[
+"Y84",
+"SALLANCHES > CONTAMINES",
+"200",
+"ED6B43",
+"x",
+""
+],
+[
+"Y85",
+"SALLANCHES > PASSY",
+"200",
+"6D6A7E",
+"x",
+""
+],
+[
+"Y86",
+"SALLANCHES > CORDON",
+"200",
+"FFD500",
+"x",
+""
+],
+[
+"Y91",
+"THONON-LES-BAINS > MORZINE > LES GETS",
+"200",
+"8C2685",
+"x",
+""
+],
+[
+"Y92",
+"CLUSES > MORZINE",
+"200",
+"008BD2",
+"x",
+""
+],
+[
+"Y93",
+"CLUSES > TANINGES > PRAZ DE LYS",
+"200",
+"ED6B43",
+"x",
+""
+],
+[
+"Y94",
+"CLUSES > SIXT-FER-A-CHEVAL",
+"200",
+"497728",
+"x",
+""
+],
+[
+"272",
+"ANNECY > CRUSEILLES > GENEVE",
+"200",
+"009C98",
+"gx",
+""
+],
+[
+"274",
+"SALLANCHES > GENEVE-AEROPORT",
+"200",
+"ED6EA7",
+"gx",
+""
+],
+[
+"N-BAB",
+"NAVETTE - BALAD'AULPS BUS",
+"200",
+"FFFFFF",
+"x",
+""
+],
+[
+"N-ECO",
+"NAVETTES - ECONAVETTE",
+"200",
+"FFFFFF",
+"x",
+""
+],
+[
+"N-ARAVISBUS",
+"NAVETTES - ARAVIS BUS",
+"200",
+"FFFFFF",
+"x",
+""
+]
+]
+},
+{
+"titel": "Réseau interurbain Fluo Grand-Est - Haut-Rhin (68)",
+"slug": "offre-de-transport-du-reseau-fluo-grand-est-haut-rhin-68",
+"id": 80419,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=CG68",
+"url2": "https://transport.data.gouv.fr/resources/80419/download",
+"datei": "Horaires théoriques du réseau Fluo Grand Est dans le Haut-Rin (GTFS)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Haut-Rhin\", \"insee\": \"68\"}] Réseau interurbain Fluo Grand-Est - Haut-Rhin (68)",
+"von": "2026-12-23",
+"bis": "2027-06-30",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 1126,
+"halte_gebiet": 25,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"854",
+"GUEBWILLER / BOLLWILLER / MULHOUSE",
+"204",
+"E25395",
+"x",
+""
+],
+[
+"856",
+"ENSISHEIM / MULHOUSE",
+"204",
+"EA7A11",
+"x",
+""
+],
+[
+"834",
+"THANN / MASEVAUX-NIEDERBRUCK",
+"204",
+"2FA8E5",
+"gx",
+""
+],
+[
+"858",
+"SEWEN / MASEVAUX-NIEDERBRUCK / MULHOUSE",
+"204",
+"DA0013",
+"gx",
+""
+],
+[
+"859",
+"THANN / WITTELSHEIM / MULHOUSE",
+"204",
+"9F207D",
+"x",
+""
+],
+[
+"857",
+"THANN / REININGUE / MULHOUSE",
+"204",
+"9A6939",
+"x",
+""
+],
+[
+"855",
+"NAMBSHEIM / BANTZENHEIM / MULHOUSE",
+"204",
+"A25B9B",
+"x",
+""
+],
+[
+"864",
+"HELFRANTZKIRCH / MULHOUSE",
+"204",
+"2CA0E1",
+"x",
+""
+],
+[
+"865",
+"SIERENTZ / MULHOUSE",
+"204",
+"99AE58",
+"x",
+""
+],
+[
+"870",
+"FERRETTE / ST-LOUIS",
+"204",
+"DC004B",
+"x",
+""
+],
+[
+"871",
+"BIEDERTHAL / ST-LOUIS",
+"204",
+"11539C",
+"x",
+""
+],
+[
+"861",
+"LE-HAUT-SOULTZBACH / MULHOUSE",
+"204",
+"7DB437",
+"x",
+""
+],
+[
+"863",
+"FERRETTE / MULHOUSE",
+"204",
+"F2A21C",
+"x",
+""
+],
+[
+"862",
+"VIEUX-FERRETTE / MULHOUSE",
+"204",
+"34ACB8",
+"x",
+""
+],
+[
+"860",
+"DANNEMARIE / MULHOUSE",
+"204",
+"6B2B80",
+"x",
+""
+],
+[
+"8470",
+"MAGNY / MONTREUX-CHATEAU",
+"713",
+"33AC1E",
+"gx",
+""
+],
+[
+"8793",
+"SOPPE-LE-BAS / LE HAUT SOULTZBACH",
+"712",
+"DFECD1",
+"x",
+""
+],
+[
+"8792",
+"PETITE DOLLER",
+"712",
+"B3DEE3",
+"x",
+""
+],
+[
+"8216",
+"SAUSHEIM / ISSENHEIM",
+"713",
+"2B853F",
+"x",
+""
+],
+[
+"8218",
+"ILLZACH KINGERSHEIM / ISSENHEIM",
+"713",
+"2B853F",
+"x",
+""
+],
+[
+"8220",
+"BALDERSHEIM / ISSENHEIM",
+"713",
+"2B853F",
+"x",
+""
+],
+[
+"8133",
+"PFASTATT / ROUFFACH",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"8136",
+"CHALAMPE / ROUFFACH",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"8137",
+"BALDERSHEIM / ROUFFACH",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"8141",
+"VIEUX-FERRETTE / ROUFFACH",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"8142",
+"BURNHAUPT-LE-BAS / ROUFFACH",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"8455",
+"KIFFIS / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8456",
+"BENDORF / DURLINSDORF / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8458",
+"BIEDERTHAL / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8459",
+"SEPPOIS-LE-HAUT / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8460",
+"MOOSLARGUE / PFETTERHOUSE / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8461",
+"FRIESEN / UEBERSTRASS / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8462",
+"ALTKIRCH / BISEL",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8451",
+"ALTKIRCH / CERNAY",
+"713",
+"F3A31A",
+"x",
+""
+],
+[
+"8400",
+"LUEMSCHWILLER / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8401",
+"HOCHSTATT / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8402",
+"WALHEIM / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8403",
+"FLAXLANDEN / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8404",
+"SPECHBACH-LE-HAUT / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8405",
+"SPECHBACH-LE-BAS / ILLFURTH",
+"713",
+"53BABB",
+"x",
+""
+],
+[
+"8445",
+"CARSPACH / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8410",
+"FULLEREN / SEPPOIS-LE-BAS",
+"713",
+"A36029",
+"x",
+""
+],
+[
+"8411",
+"STRUETH / SEPPOIS-LE-BAS",
+"713",
+"A36029",
+"x",
+""
+],
+[
+"8412",
+"ST-ULRICH / SEPPOIS-LE-BAS",
+"713",
+"A36029",
+"x",
+""
+],
+[
+"8413",
+"BISEL / SEPPOIS-LE-BAS",
+"713",
+"A36029",
+"x",
+""
+],
+[
+"8414",
+"PFETTERHOUSE / SEPPOIS-LE-BAS",
+"713",
+"A36029",
+"x",
+""
+],
+[
+"8475",
+"MULHOUSE / FREIBURG IM BREISGAU",
+"713",
+"C1282E",
+"x",
+""
+],
+[
+"8420",
+"RIESPACH / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8421",
+"MUESPACH-LE-HAUT / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8422",
+"MUESPACH / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8423",
+"STEINSOULTZ / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8320",
+"BRECHAUMONT / DANNEMARIE",
+"713",
+"7CB438",
+"x",
+""
+],
+[
+"8321",
+"BALLERSDORF / DANNEMARIE",
+"713",
+"7CB438",
+"x",
+""
+],
+[
+"8322",
+"BALSCHWILLER / DANNEMARIE",
+"713",
+"7CB438",
+"x",
+""
+],
+[
+"8190",
+"RUMERSHEIM-LE-HAUT / GUEBWILLER",
+"713",
+"EA7A12",
+"x",
+""
+],
+[
+"8900",
+"EMLINGEN / TAGSDORF / WITTERSDORF",
+"712",
+"F4C2C2",
+"x",
+""
+],
+[
+"8901",
+"FRANKEN / HAUSGAUEN",
+"712",
+"FDD9B9",
+"x",
+""
+],
+[
+"8902",
+"ST-BERNARD / SPECHBACH",
+"712",
+"FADADD",
+"x",
+""
+],
+[
+"8903",
+"TAGOLSHEIM / WALHEIM",
+"712",
+"E7E6F4",
+"x",
+""
+],
+[
+"8232",
+"SEWEN / CERNAY",
+"713",
+"F3A31A",
+"gx",
+""
+],
+[
+"8248",
+"LE HAUT SOULTZBACH / LAUW / THANN",
+"713",
+"9F217D",
+"gx",
+""
+],
+[
+"8246",
+"MASEVAUX-NIEDERBRUCK / LEIMBACH / THANN",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8270",
+"SEWEN / MASEVAUX-NIEDERBRUCK",
+"713",
+"C27C4D",
+"g",
+""
+],
+[
+"8271",
+"BOURBACH-LE-HAUT / MASEVAUX-NIEDERBRUCK",
+"713",
+"C27C4D",
+"gx",
+""
+],
+[
+"8272",
+"SENTHEIM / MASEVAUX-NIEDERBRUCK / LAUW",
+"713",
+"C27C4D",
+"gx",
+""
+],
+[
+"8273",
+"SOPPE-LE-BAS / MASEVAUX-NIEDERBRUCK",
+"713",
+"C27C4D",
+"gx",
+""
+],
+[
+"8244",
+"ASPACH-MICHELBACH / THANN",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8245",
+"BURNHAUPT-LE-BAS / THANN",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8300",
+"GUEWENHEIM / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8301",
+"SCHWEIGHOUSE-THANN / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8302",
+"BURNHAUPT-LE-BAS / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8303",
+"BRECHAUMONT / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8304",
+"BERNWILLER / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8305",
+"AMMERTZWILLER / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8306",
+"HECKEN / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8307",
+"GUEVENATTEN / BURNHAUPT-LE-HAUT",
+"713",
+"98AE57",
+"x",
+""
+],
+[
+"8324",
+"MERTZEN / DANNEMARIE",
+"713",
+"7CB438",
+"x",
+""
+],
+[
+"8325",
+"ELBACH / DANNEMARIE",
+"713",
+"7CB438",
+"gx",
+""
+],
+[
+"8326",
+"MONTREUX-VIEUX / DANNEMARIE",
+"713",
+"7CB438",
+"gx",
+""
+],
+[
+"8327",
+"MONTREUX-JEUNE / DANNEMARIE",
+"713",
+"7CB438",
+"x",
+""
+],
+[
+"8430",
+"STETTEN / HABSHEIM / RIXHEIM",
+"713",
+"A35B9C",
+"x",
+""
+],
+[
+"8431",
+"BLODELSHEIM / HABSHEIM / RIXHEIM",
+"713",
+"408080",
+"x",
+""
+],
+[
+"8485",
+"KEMBS / VILLAGE-NEUF",
+"713",
+"0080FF",
+"x",
+""
+],
+[
+"8432",
+"KEMBS / RIXHEIM",
+"713",
+"408080",
+"x",
+""
+],
+[
+"8480",
+"MUNCHHOUSE / OTTMARSHEIM",
+"713",
+"EC8009",
+"x",
+""
+],
+[
+"8904",
+"STEINBRUNN-LE-BAS / STEINBRUNN-LE-HAUT",
+"712",
+"FEF9CE",
+"x",
+""
+],
+[
+"8380",
+"KIFFIS / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8381",
+"BIEDERTHAL / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8382",
+"DURMENACH / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8905",
+"BERNWILLER / AMMERTZWILLER",
+"712",
+"C0DEBF",
+"x",
+""
+],
+[
+"8383",
+"ILLTAL / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8906",
+"GILDWILLER / DIEFMATTEN",
+"712",
+"C3E6F7",
+"x",
+""
+],
+[
+"8384",
+"OLTINGUE / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8385",
+"BETTLACH / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8386",
+"MOERNACH / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8387",
+"LIEBSDORF / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8388",
+"COURTAVON / FERRETTE",
+"713",
+"9F217D",
+"x",
+""
+],
+[
+"8907",
+"BALSCHWILLER / EGLINGEN",
+"712",
+"FAF7D4",
+"x",
+""
+],
+[
+"8908",
+"BRECHAUMONT / ETEIMBES",
+"712",
+"CEE9EF",
+"x",
+""
+],
+[
+"8909",
+"GOMMERSDORF / HAGENBACH",
+"712",
+"D8BFD8",
+"x",
+""
+],
+[
+"8910",
+"VALDIEU-LUTRAN / MONTREUX-JEUNE",
+"712",
+"FFF6E2",
+"x",
+""
+],
+[
+"8911",
+"STERNENBERG / WOLFERSDORF / ELBACH",
+"712",
+"E9D4C6",
+"x",
+""
+],
+[
+"8912",
+"MONTREUX-VIEUX / CHAVANNES-SUR-L-ETANG",
+"712",
+"B3DEE3",
+"g",
+""
+],
+[
+"8913",
+"SEPPOIS-LE-HAUT / MOOSLARGUE",
+"712",
+"DFECD1",
+"x",
+""
+],
+[
+"8340",
+"WOLFERSDORF / ZILLISHEIM",
+"713",
+"2F9445",
+"x",
+""
+],
+[
+"8915",
+"MANSPACH / STRUETH / FULLEREN / ALTENACH",
+"712",
+"ADD8E5",
+"x",
+""
+],
+[
+"8341",
+"ALTENACH / ZILLISHEIM",
+"713",
+"2F9445",
+"x",
+""
+],
+[
+"8916",
+"MERTZEN / SEPPOIS-LE-BAS",
+"712",
+"CCB0D5",
+"x",
+""
+],
+[
+"8917",
+"BETTENDORF / ILLTAL / RUEDERBACH",
+"712",
+"C9E2C8",
+"x",
+""
+],
+[
+"8342",
+"WERENTZHOUSE / ZILLISHEIM",
+"713",
+"2F9445",
+"x",
+""
+],
+[
+"8918",
+"FELDBACH / RIESPACH / BISEL",
+"712",
+"E6E6E6",
+"x",
+""
+],
+[
+"8343",
+"SENTHEIM / ZILLISHEIM",
+"713",
+"2F9445",
+"x",
+""
+],
+[
+"8919",
+"MUESPACH / MUESPACH-LE-HAUT",
+"712",
+"FDD9B3",
+"x",
+""
+],
+[
+"8344",
+"ALTKIRCH / ZILLISHEIM",
+"713",
+"2F9445",
+"x",
+""
+],
+[
+"8424",
+"WALDIGHOFEN / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8914",
+"UEBERSTRASS / FRIESEN / LARGITZEN",
+"712",
+"F8C5D1",
+"x",
+""
+],
+[
+"8425",
+"ALTKIRCH / HIRTZBACH / HIRSINGUE",
+"713",
+"E25296",
+"x",
+""
+],
+[
+"8360",
+"RIEDISHEIM / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8361",
+"RIXHEIM / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8362",
+"BATTENHEIM / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8363",
+"HABSHEIM / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8364",
+"STEINSOULTZ / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8365",
+"HEIWILLER / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8366",
+"KOETZINGUE / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8367",
+"BERENTZWILLER / LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+],
+[
+"8920",
+"MOERNACH / KOESTLACH / VIEUX-FERRETTE",
+"712",
+"F6B4B4",
+"x",
+""
+],
+[
+"8921",
+"ROPPENTZWILLER / BOUXWILLER",
+"712",
+"B0D0D3",
+"x",
+""
+],
+[
+"8922",
+"BETTLACH / FISLIS / LINSDORF",
+"712",
+"BDC4E2",
+"x",
+""
+],
+[
+"8923",
+"BIEDERTHAL / OLTINGUE / FISLIS",
+"712",
+"AED5AD",
+"x",
+""
+],
+[
+"8924",
+"RAEDERSDORF / LUTTER",
+"712",
+"F9F9F1",
+"x",
+""
+],
+[
+"8925",
+"FERRETTE / WINKEL / BENDORF",
+"712",
+"F8C9D4",
+"x",
+""
+],
+[
+"8446",
+"BURNHAUPT-LE-HAUT / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8463",
+"WERENTZHOUSE / MUESPACH-LE-HT / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8447",
+"HUNINGUE / BARTENHEIM / CARSPACH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8448",
+"BERENTZWILLER / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8449",
+"DANNEMARIE / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8450",
+"KOETZINGUE / LANDSER / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8453",
+"DANNEMARIE / ALTKIRCH",
+"713",
+"12539C",
+"gx",
+""
+],
+[
+"8452",
+"HOCHSTATT / LUEMSCHWILLER / ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8440",
+"ALTKIRCH / CARSPACH",
+"713",
+"48A4FF",
+"x",
+""
+],
+[
+"8926",
+"DURLINSDORF / OBERLARG",
+"712",
+"C5D0E6",
+"x",
+""
+],
+[
+"8274",
+"MORSCHWILLER-LE-BAS / MASEVAUX",
+"713",
+"C27C4D",
+"gx",
+""
+],
+[
+"8249",
+"MASEVAUX-NIEDERBRUCK / RODEREN / THANN",
+"713",
+"9F217D",
+"g",
+""
+],
+[
+"8043",
+"MULHOUSE / RIBEAUVILLE",
+"713",
+"8B8674",
+"x",
+""
+],
+[
+"8433",
+"RANTZWILLER / RIXHEIM",
+"713",
+"A35B9C",
+"x",
+""
+],
+[
+"8227",
+"KINGERSHEIM / PULVERSHEIM / ISSENHEIM",
+"713",
+"2B853F",
+"x",
+""
+],
+[
+"8454",
+"ALTKIRCH",
+"713",
+"12539C",
+"x",
+""
+],
+[
+"8194",
+"MULHOUSE / GUEBWILLER",
+"713",
+"EA7A12",
+"x",
+""
+],
+[
+"8140",
+"ROUFFACH / GUEBWILLER / MUNCHHOUSE",
+"713",
+"90257E",
+"x",
+""
+],
+[
+"8927",
+"BERENTZWILLER / JETTINGEN",
+"712",
+"B4DEE3",
+"x",
+""
+],
+[
+"8275",
+"WILDENSTEIN / THANN / MASEVAUX",
+"713",
+"C27C4D",
+"gx",
+""
+],
+[
+"8929",
+"DANNEMARIE / RETZWILLER",
+"712",
+"D8CFC4",
+"x",
+""
+],
+[
+"8368",
+"HOMBOURG-LANDSER",
+"713",
+"6B2B81",
+"x",
+""
+]
+]
+},
+{
+"titel": "Réseau interurbain Fluo Grand-Est - Meurthe-et-Moselle (54)",
+"slug": "offre-de-transport-du-reseau-fluo-grand-est-meurthe-et-moselle-54",
+"id": 80423,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=TED",
+"url2": "https://transport.data.gouv.fr/resources/80423/download",
+"datei": "Horaires théoriques du réseau Fluo Grand Est en Meurthe-et-Moselle (GTFS)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Meurthe-et-Moselle\", \"insee\": \"54\"}] Réseau interurbain Fluo Grand-Est - Meurthe-et-Moselle (54)",
+"von": "2026-12-18",
+"bis": "2027-06-30",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain - Ain (01)",
+"slug": "reseau-interurbain-cars-region-ain-01",
+"id": 83113,
+"url": "https://api.oura3.cityway.fr/dataflow/offre-tc/download?provider=CARS_REGION_AIN&dataFormat=GTFS&dataProfil=OPENDATA",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/723f0cc2-476a-464c-a40e-bf8686f7bd8d",
+"datei": "GTFS - Cars Région Ain (01)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Ain\", \"insee\": \"01\"}] Réseau interurbain - Ain (01)",
+"von": "2026-12-10",
+"bis": "2027-08-31",
+"liz": "odc-odbl",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 208,
+"halte_gebiet": 167,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"A33",
+"SEYSSEL-VALSERHONE",
+"200",
+"FFFF00",
+"gx",
+""
+],
+[
+"A36",
+"CHALLEX-VALSERHONE",
+"200",
+"73FF00",
+"gx",
+""
+],
+[
+"A37",
+"NANTUA-AMBERIEU EN BUGEY",
+"200",
+"73FF00",
+"g",
+""
+],
+[
+"A43",
+"CHANAY-CULOZ-BELLEY",
+"200",
+"FF0000",
+"x",
+""
+],
+[
+"A47",
+"HAUTEVILLE-BELLEY",
+"200",
+"739B00",
+"g",
+""
+],
+[
+"A53",
+"MIJOUX-VALSERHONE",
+"200",
+"0043F0",
+"g",
+""
+],
+[
+"A60",
+"GEX-BOURG EN BRESSE",
+"200",
+"C44D00",
+"gx",
+""
+]
+]
+},
+{
+"titel": "Réseau interurbain Fluo Grand-Est - Marne (51)",
+"slug": "offre-de-transport-du-reseau-fluo-grand-est-marne-51",
+"id": 80421,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=C51",
+"url2": "https://transport.data.gouv.fr/resources/80421/download",
+"datei": "Horaires théoriques du réseau Fluo Grand Est dans la Marne (GTFS)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Marne\", \"insee\": \"51\"}] Réseau interurbain Fluo Grand-Est - Marne (51)",
+"von": "2026-12-23",
+"bis": "2027-06-30",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain Fluo Grand-Est - Vosges (88)",
+"slug": "offre-de-transport-du-reseau-fluo-grand-est-vosges-88",
+"id": 80429,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=LIVO",
+"url2": "https://transport.data.gouv.fr/resources/80429/download",
+"datei": "Horaires théoriques du réseau Fluo Grand Est dans les Vosges (GTFS)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Vosges\", \"insee\": \"88\"}] Réseau interurbain Fluo Grand-Est - Vosges (88)",
+"von": "2026-12-23",
+"bis": "2027-06-30",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain Fluo Grand-Est - Aube (10)",
+"slug": "offre-de-transport-du-reseau-fluo-grand-est-aube-10",
+"id": 80415,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=AUBE",
+"url2": "https://transport.data.gouv.fr/resources/80415/download",
+"datei": "Horaires théoriques du réseau Fluo Grand Est dans l'Aube (GTFS)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Aube\", \"insee\": \"10\"}] Réseau interurbain Fluo Grand-Est - Aube (10)",
+"von": "2026-12-23",
+"bis": "2027-06-30",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau urbain Solea",
+"slug": "fr-200052264-t0014-0000-1",
+"id": 80787,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=SITRAM",
+"url2": "https://transport.data.gouv.fr/resources/80787/download",
+"datei": "Horaires théoriques du réseau Soléa (Mulhouse Alsace Agglomération) - GTFS",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CA Mulhouse Alsace Agglomération\", \"insee\": \"200066009\"}] Réseau urbain Solea",
+"von": "2026-12-18",
+"bis": "2027-06-25",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 1178,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"10",
+"Vignerons - Ste-Ursule",
+"3",
+"896EAA",
+"x",
+""
+],
+[
+"11",
+"Gare Centrale - Centre Nautique",
+"3",
+"624528",
+"x",
+""
+],
+[
+"12",
+"Hohmatten - Lefebvre",
+"3",
+"F19FC1",
+"x",
+""
+],
+[
+"14",
+"Lutterbach - CCI Campus",
+"3",
+"FF8040",
+"x",
+""
+],
+[
+"15",
+"Lefebvre - Sausheim Mairie/Ste Barbe",
+"3",
+"00A3E2",
+"x",
+""
+],
+[
+"16",
+"Mer Rouge - Osenbach",
+"3",
+"2E4191",
+"x",
+""
+],
+[
+"1",
+"Gare Centrale - Châtaignier",
+"0",
+"BE0013",
+"x",
+""
+],
+[
+"2",
+"Coteaux - Nouveau Bassin",
+"0",
+"FFD910",
+"x",
+""
+],
+[
+"3",
+"Lutterbach Gare - Gare Centrale",
+"0",
+"009234",
+"x",
+""
+],
+[
+"13",
+"Hôpital E.Muller - Campanule",
+"3",
+"AAB300",
+"x",
+""
+],
+[
+"8",
+"Chevreuils - Place de Thiers",
+"3",
+"FFED00",
+"x",
+""
+],
+[
+"9",
+"Kingersheim Usines - Rotonde/St-Jean",
+"3",
+"008836",
+"x",
+""
+],
+[
+"C4",
+"Châtaignier - Ste-Barbe",
+"3",
+"BD112F",
+"x",
+""
+],
+[
+"C5a",
+"Jonq. > Lef. > Cité adm. > Dornach > Gare > Jonq.",
+"3",
+"F29400",
+"x",
+""
+],
+[
+"C6",
+"Collines IKEA - Carrefour Île Napoléon / Espale",
+"3",
+"E2007A",
+"x",
+""
+],
+[
+"C7",
+"Lesage - Hôpital E. Muller",
+"3",
+"33AFE0",
+"x",
+""
+],
+[
+"TT",
+"Thann St-Jacques - Gare Centrale",
+"0",
+"B2C602",
+"x",
+""
+],
+[
+"Zone9",
+"Lutterbach Gare - Allée du Chene",
+"3",
+"B50AFF",
+"x",
+""
+],
+[
+"18",
+"Bel Air - Super U",
+"3",
+"4AFF8A",
+"x",
+""
+],
+[
+"50",
+"REININGUE Château d'Eau - MULHOUSE Rattachement",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"51",
+"ZILLISHEIM Clair Horizon - MULHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"52",
+"GALFINGUE Triv.-F. / MORSCH. Campan. - MULH. Univ.",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"54",
+"BOLLWILLER Elsass - MULHOUSE Rattachement",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"55",
+"RIXH.-HABSH. C. Nautique - MULHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"56",
+"DIETWILLER St-Wendelin - MULHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"57",
+"STEINB.-LE-BAS Stiermatt - MULHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"58",
+"BANTZ. Bantzenheim Nord - MULHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"59",
+"KEMBS Kembs Prés - MUHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"200",
+"Soléa Scolaire - College du Nonnenbruch",
+"3",
+"005F27",
+"x",
+""
+],
+[
+"201",
+"Soléa Scolaire - Colleges A. Franck et St-Exupéry",
+"3",
+"0D3880",
+"x",
+""
+],
+[
+"203",
+"Soléa Scolaire - College Ste-Ursule",
+"3",
+"CD8354",
+"x",
+""
+],
+[
+"204",
+"Soléa Scolaire - Ecole Lyautey",
+"3",
+"FFDD00",
+"x",
+""
+],
+[
+"205",
+"Soléa Scolaire - Colleges Pagnol et Don Bosco",
+"3",
+"E6007E",
+"x",
+""
+],
+[
+"206",
+"Soléa Scolaire - College Pflimlin",
+"3",
+"2BB6AA",
+"x",
+""
+],
+[
+"207",
+"Soléa Scolaire - College Ulrich",
+"3",
+"B80D7F",
+"x",
+""
+],
+[
+"208",
+"Soléa Scolaire - College et Lycée Jeanne d'Arc",
+"3",
+"AAB503",
+"x",
+""
+],
+[
+"209",
+"Soléa Scolaire - College Gambetta",
+"3",
+"F9B000",
+"x",
+""
+],
+[
+"211",
+"Soléa Scolaire - Lycées Lambert et Lavoisier",
+"3",
+"21BBEF",
+"x",
+""
+],
+[
+"212",
+"Soléa Scolaire - Episcopal",
+"3",
+"F39200",
+"x",
+""
+],
+[
+"214",
+"Soléa Scolaire - College Zola",
+"3",
+"009640",
+"x",
+""
+],
+[
+"215",
+"Soléa Scolaire - College Monod",
+"3",
+"E30613",
+"x",
+""
+],
+[
+"33",
+"ChronoPro - Parc des Collines - Bel Air",
+"3",
+"93D5F6",
+"x",
+""
+]
+]
+},
+{
+"titel": "Réseau urbain Soléa",
+"slug": "offre-de-transport-solea-et-tram-train-en-format-gtfs-1",
+"id": 80492,
+"url": "https://eu.ftp.opendatasoft.com/mulhouse/TRANSPORT_GTFS/SOLEA.GTFS_current.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/7db50c2d-3fe4-4d3d-9942-57ac37c93a8d",
+"datei": "Offre de Transport Soléa et Tram-Train en format GTFS",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CA Mulhouse Alsace Agglomération\", \"insee\": \"200066009\"}] Réseau urbain Soléa",
+"von": "2026-12-18",
+"bis": "2027-06-25",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 850,
+"halte_gebiet": 0,
+"dateien": [
+"shapes.txt",
+"stop_times.txt",
+"trips.txt",
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"routes.txt",
+"stops.txt"
+],
+"routen": [
+[
+"8",
+"Chevreuils - Place de Thiers",
+"3",
+"FFED00",
+"x",
+""
+],
+[
+"9",
+"Kingersheim Usines - Rotonde/St-Jean",
+"3",
+"008836",
+"x",
+""
+],
+[
+"10",
+"Vignerons - Ste-Ursule",
+"3",
+"896EAA",
+"x",
+""
+],
+[
+"11",
+"Gare Centrale - Centre Nautique",
+"3",
+"624528",
+"x",
+""
+],
+[
+"12",
+"Hohmatten - Lefebvre",
+"3",
+"F19FC1",
+"x",
+""
+],
+[
+"13",
+"Hôpital E.Muller - Campanule",
+"3",
+"AAB300",
+"x",
+""
+],
+[
+"14",
+"Lutterbach - CCI Campus",
+"3",
+"FF8040",
+"x",
+""
+],
+[
+"15",
+"Lefebvre - Sausheim Mairie/Ste Barbe",
+"3",
+"00A3E2",
+"x",
+""
+],
+[
+"16",
+"Mer Rouge - Osenbach",
+"3",
+"2E4191",
+"x",
+""
+],
+[
+"Zone9",
+"Lutterbach Gare - Allée du Chêne",
+"3",
+"B50AFF",
+"x",
+""
+],
+[
+"18",
+"Bel Air - Super U",
+"3",
+"4AFF8A",
+"x",
+""
+],
+[
+"33",
+"ChronoPro - Parc des Collines - Bel Air",
+"3",
+"93D5F6",
+"x",
+""
+],
+[
+"50",
+"REININGUE Château d'Eau - MULHOUSE Rattachement",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"51",
+"ZILLISHEIM Clair Horizon - MULHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"52",
+"GALFINGUE Triv.-F. / MORSCH. Campan. - MULH. Univ.",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"54",
+"BOLLWILLER Elsass - MULHOUSE Rattachement",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"55",
+"RIXH.-HABSH. C. Nautique - MULHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"56",
+"DIETWILLER St-Wendelin - MULHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"57",
+"STEINB.-LE-BAS Stiermatt - MULHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"58",
+"BANTZ. Bantzenheim Nord - MULHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"59",
+"KEMBS Kembs Prés - MUHOUSE Gare Centrale",
+"3",
+"FFFFFF",
+"x",
+""
+],
+[
+"1",
+"Gare Centrale - Châtaignier",
+"0",
+"BE0013",
+"x",
+""
+],
+[
+"2",
+"Coteaux - Nouveau Bassin",
+"0",
+"FFD910",
+"x",
+""
+],
+[
+"TT",
+"Thann St-Jacques - Gare Centrale",
+"0",
+"B2C602",
+"x",
+""
+],
+[
+"3",
+"Lutterbach Gare - Gare Centrale",
+"0",
+"009234",
+"x",
+""
+],
+[
+"200",
+"Soléa Scolaire - Collège du Nonnenbruch",
+"3",
+"005F27",
+"x",
+""
+],
+[
+"201",
+"Soléa Scolaire - Collèges A. Franck et St-Exupéry",
+"3",
+"0D3880",
+"x",
+""
+],
+[
+"203",
+"Soléa Scolaire - Collège Ste-Ursule",
+"3",
+"CD8354",
+"x",
+""
+],
+[
+"204",
+"Soléa Scolaire - Ecole Lyautey",
+"3",
+"FFDD00",
+"x",
+""
+],
+[
+"205",
+"Soléa Scolaire - Collèges Pagnol et Don Bosco",
+"3",
+"E6007E",
+"x",
+""
+],
+[
+"206",
+"Soléa Scolaire - Collège Pflimlin",
+"3",
+"2BB6AA",
+"x",
+""
+],
+[
+"207",
+"Soléa Scolaire - Collège Ulrich",
+"3",
+"B80D7F",
+"x",
+""
+],
+[
+"208",
+"Soléa Scolaire - Collège et Lycée Jeanne d'Arc",
+"3",
+"AAB503",
+"x",
+""
+],
+[
+"209",
+"Soléa Scolaire - Collège Gambetta",
+"3",
+"F9B000",
+"x",
+""
+],
+[
+"211",
+"Soléa Scolaire - Lycées Lambert et Lavoisier",
+"3",
+"21BBEF",
+"x",
+""
+],
+[
+"212",
+"Soléa Scolaire - Episcopal",
+"3",
+"F39200",
+"x",
+""
+],
+[
+"214",
+"Soléa Scolaire - Collège Zola",
+"3",
+"009640",
+"x",
+""
+],
+[
+"215",
+"Soléa Scolaire - Collège Monod",
+"3",
+"E30613",
+"x",
+""
+],
+[
+"C4",
+"Châtaignier - Ste-Barbe",
+"3",
+"BD112F",
+"x",
+""
+],
+[
+"C5a",
+"Jonq. > Lef. > Cité adm. > Dornach > Gare > Jonq.",
+"3",
+"F29400",
+"x",
+""
+],
+[
+"C5a",
+"Jonq. > Lef. > Cité adm. > Dornach > Gare > Jonq.",
+"3",
+"F29400",
+"x",
+""
+],
+[
+"C5b",
+" Jonq. > Gare > Dornach > Cité adm. > Lef > Jonq.",
+"3",
+"F29400",
+"x",
+""
+],
+[
+"C5b",
+" Jonq. > Gare > Dornach > Cité adm. > Lef > Jonq.",
+"3",
+"F29400",
+"x",
+""
+],
+[
+"C6",
+"Collines IKEA - Carrefour Île Napoléon / Espale",
+"3",
+"E2007A",
+"x",
+""
+],
+[
+"C7",
+"Lesage - Hôpital E. Muller",
+"3",
+"33AFE0",
+"x",
+""
+]
+]
+},
+{
+"titel": "Réseau interurbain Fluo Grand-Est - Ardennes (08)",
+"slug": "offre-de-transport-du-reseau-fluo-grand-est-ardennes-08",
+"id": 80413,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=ARDENNES",
+"url2": "https://transport.data.gouv.fr/resources/80413/download",
+"datei": "Horaires théoriques du réseau Fluo Grand Est dans les Ardennes (GTFS)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Ardennes\", \"insee\": \"08\"}] Réseau interurbain Fluo Grand-Est - Ardennes (08)",
+"von": "2026-12-17",
+"bis": "2027-06-30",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau urbain Sibra",
+"slug": "offre-de-transports-sibra-a-annecy-gtfs",
+"id": 80100,
+"url": "https://static.data.gouv.fr/resources/offre-de-transports-sibra-a-annecy-gtfs/8b12f6db-9aa7-43dc-a179-013998a1c4c0/20261222-164745/gtfs-sibra.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/8b12f6db-9aa7-43dc-a179-013998a1c4c0",
+"datei": "gtfs-sibra.zip",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CA du Grand Annecy\", \"insee\": \"200066793\"}] Réseau urbain Sibra",
+"von": "2026-12-22",
+"bis": "2027-02-07",
+"liz": "odc-odbl",
+"linien": null,
+"size": 3699256,
+"vf": true,
+"halte30": 1409,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"routes.txt",
+"shapes.txt",
+"stop_times.txt",
+"stops.txt",
+"trips.txt"
+],
+"routen": [
+[
+"1",
+"Ligne 1 - Poisy College Lycee / Parc des Glaisins",
+"3",
+"00A13A",
+"x",
+""
+],
+[
+"10",
+"Ligne 10 - Grand Epagny / Vignieres",
+"3",
+"C5751A",
+"x",
+""
+],
+[
+"11",
+"Ligne 11 - Seynod Polynome / La Salle Pringy",
+"3",
+"6785A2",
+"x",
+""
+],
+[
+"12",
+"Ligne 12 - Piscine Patinoire / Chavanod Stade",
+"3",
+"EC6607",
+"x",
+""
+],
+[
+"13",
+"Ligne 13 - Colmyr / Piscine Patinoire",
+"3",
+"00ABA8",
+"x",
+""
+],
+[
+"14",
+"Ligne 14 - Piscine Patinoire / Clinique Argonay",
+"3",
+"008A4F",
+"x",
+""
+],
+[
+"15",
+"Ligne 15 A + B - Annecy / Duingt St Jorioz College",
+"3",
+"0061AD",
+"x",
+""
+],
+[
+"2",
+"Ligne 2 - Seynod Vieugy Periaz / Pringy",
+"3",
+"E30513",
+"x",
+""
+],
+[
+"20",
+"Ligne 20 - Annecy / Talloires-Montmin Angon",
+"3",
+"9A478C",
+"x",
+""
+],
+[
+"21",
+"Ligne 21 - Meythet Rabelais / Pringy Grande Ferme",
+"3",
+"00ABD9",
+"x",
+""
+],
+[
+"22",
+"Ligne 22 - Meythet Rabelais / Poisy Moiry Lovagny",
+"3",
+"EF87B5",
+"x",
+""
+],
+[
+"23",
+"Ligne 23 - Balmont Quintal / Capitaine Anjot",
+"3",
+"6594A7",
+"x",
+""
+],
+[
+"24",
+"Ligne 24 - Poisy / Tuilerie",
+"3",
+"655B85",
+"x",
+""
+],
+[
+"25",
+"Ligne 25 - Epagny Metz-Tessy / Glaisins",
+"3",
+"8AB31D",
+"x",
+""
+],
+[
+"26",
+"Ligne 26 - Vignieres / Visitation",
+"3",
+"117363",
+"x",
+""
+],
+[
+"27",
+"Ligne 27 - Seynod Piscine / Petite Jeanne",
+"3",
+"D84C8C",
+"x",
+""
+],
+[
+"28",
+"Ligne 28 - Altais / Eglise des Bressis",
+"3",
+"66A628",
+"x",
+""
+],
+[
+"3",
+"Ligne 3 - Chavanod / Novel",
+"3",
+"2581C4",
+"x",
+""
+],
+[
+"30",
+"Ligne 30 - Grandes Vignes / Ponchy",
+"3",
+"F39200",
+"x",
+""
+],
+[
+"4",
+"Ligne 4 - Seynod Neigeos / Campus",
+"3",
+"7F2082",
+"x",
+""
+],
+[
+"40",
+"Ligne 40 A+B - Entrelacs Cusy / Annecy",
+"3",
+"8F7F69",
+"x",
+""
+],
+[
+"41",
+"Ligne 41 - Le Chatelard / Annecy",
+"3",
+"8F7F69",
+"x",
+""
+],
+[
+"42",
+"Ligne 42 - Rumilly / Annecy",
+"3",
+"8F7F69",
+"x",
+""
+],
+[
+"5",
+"Ligne 5 - Piscine Patinoire / Glaisins",
+"3",
+"E5007D",
+"x",
+""
+],
+[
+"80",
+"Ligne 80 - Groisy / Piscine Patinoire",
+"3",
+"6C5C46",
+"x",
+""
+],
+[
+"81",
+"Ligne 81 - Aviernoz / Annecy",
+"3",
+"6C5C46",
+"x",
+""
+],
+[
+"82",
+"Ligne 82 - Groisy / Annecy",
+"3",
+"6C5C46",
+"x",
+""
+],
+[
+"G1",
+"Ligne G1 - Annecy / Plateau des Glieres",
+"3",
+"007C90",
+"x",
+""
+],
+[
+"G2",
+"Ligne G2 - Evires Filliere / Plateau des Glieres",
+"3",
+"007C90",
+"x",
+""
+],
+[
+"S1",
+"Ligne S1 hiver - Vignieres / Semnoz Alpin",
+"3",
+"007C90",
+"x",
+""
+],
+[
+"S2",
+"Ligne S2 hiver - Gare Annecy / Semnoz Alpin",
+"3",
+"007C90",
+"x",
+""
+]
+]
+},
+{
+"titel": "Réseau urbain Ginko",
+"slug": "gtfs-et-siri-du-reseau-ginko-besancon-lignes-urbaines-et-periurbaines",
+"id": 80590,
+"url": "https://api.ginko.voyage/gtfs-ginko.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/e18e0aeb-8805-47fd-bcdb-c226d21c96fe",
+"datei": "GTFS du réseau Ginko (lignes urbaines et périurbaines)",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CU Grand Besançon Métropole\", \"insee\": \"242500361\"}] Réseau urbain Ginko",
+"von": "2026-10-12",
+"bis": "2027-07-04",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"trips.txt",
+"routes.txt",
+"agency.txt",
+"stop_times.txt",
+"shapes.txt",
+"stops.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"calendar.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain Fluo Grand-Est - Meuse (55)",
+"slug": "offre-de-transport-du-reseau-fluo-grand-est-meuse-55",
+"id": 80425,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=RITM",
+"url2": "https://transport.data.gouv.fr/resources/80425/download",
+"datei": "Horaires théoriques du réseau Fluo Grand Est dans la Meuse (GTFS)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Meuse\", \"insee\": \"55\"}] Réseau interurbain Fluo Grand-Est - Meuse (55)",
+"von": "2026-12-22",
+"bis": "2027-06-30",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau interurbain Fluo Grand-Est - Haute-Marne (52)",
+"slug": "offre-de-transport-du-reseau-fluo-grand-est-haute-marne-52",
+"id": 81989,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=C52",
+"url2": "https://transport.data.gouv.fr/resources/81989/download",
+"datei": "Horaires théoriques du réseau Fluo Grand Est en Haute-Marne (GTFS)",
+"gebiet": "[{\"type\": \"departement\", \"nom\": \"Haute-Marne\", \"insee\": \"52\"}] Réseau interurbain Fluo Grand-Est - Haute-Marne (52)",
+"von": "2026-12-23",
+"bis": "2027-06-30",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau urbain évolitY",
+"slug": "evolity-horaires-theoriques-de-transport-public",
+"id": 81944,
+"url": "https://static.data.gouv.fr/resources/evolity-horaires-theoriques-de-transport-public/20260709-133238/2026-07-13-au-2027-06-11-gtfs-mpm-rs-v2.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/b45aa8d8-4bd4-4528-99c7-acfc980fdb09",
+"datei": "réseau évolitY du 13/07/2026 au 11/06/2027",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CA Pays de Montbéliard Agglomération\", \"insee\": \"200065647\"}] Réseau urbain évolitY",
+"von": "2026-07-13",
+"bis": "2027-06-11",
+"liz": "odc-odbl",
+"linien": null,
+"size": 962697,
+"vf": true,
+"halte30": 666,
+"halte_gebiet": 666,
+"dateien": [
+"trips.txt",
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"frequencies.txt",
+"routes.txt",
+"shapes.txt",
+"stop_times.txt",
+"stops.txt"
+],
+"routen": [
+[
+"A",
+"BAVANS Bel Air - ETUPES La Montagne",
+"3",
+"CD178B",
+"g",
+""
+],
+[
+"B",
+"MONTBELIARD Le Mittan - MONTBELIARD Mermoz",
+"3",
+"F1769B",
+"g",
+""
+],
+[
+"C",
+"BETHONCOURT Champvallon - MONTBELIARD Grands Jardins",
+"3",
+"8470B2",
+"g",
+""
+],
+[
+"D",
+"MONTBELIARD Acropole - MEROUX Gare Tgv",
+"3",
+"F36F25",
+"g",
+""
+],
+[
+"E",
+"VOUJEAUCOURT Coteau de l'ane - NOMMAY/DAMBENOIS",
+"3",
+"283891",
+"g",
+""
+],
+[
+"F",
+"MONTBELIARD Acropole - AUDINCOURT Arbletiers",
+"3",
+"BB7932",
+"g",
+""
+],
+[
+"T1",
+"BETHONCOURT Champvallon - VALENTIGNEY Longines",
+"3",
+"4EAD33",
+"g",
+""
+],
+[
+"T2",
+"GRAND-CHARMONT Les Fougeres - AUDINCOURT Champs Montants",
+"3",
+"00AFE7",
+"g",
+""
+],
+[
+"T3",
+"SAINTE-SUZANNE St-Michel - HERIMONCOURT La Bouloie",
+"3",
+"C2262E",
+"g",
+""
+],
+[
+"H",
+"AUDINCOURT Place du Marche - PONT-DE-ROIDE Passerelle",
+"3",
+"29254A",
+"g",
+""
+],
+[
+"N",
+"VALENTIGNEY Parrot - VALENTIGNEY Les Bruyeres",
+"3",
+"6FCDF5",
+"g",
+""
+],
+[
+"X",
+"MONTBELIARD Acropole - BELFORT Gare Ville",
+"3",
+"712E8D",
+"g",
+""
+],
+[
+"Z",
+"MONTBELIARD Acropole - DAMBENOIS Tourtelots",
+"3",
+"58BCAC",
+"g",
+""
+],
+[
+"T4",
+"MONTBELIARD Acropole - AUDINCOURT Bazaine",
+"3",
+"FDB414",
+"g",
+""
+],
+[
+"T5",
+"MONTBELIARD Acropole - MANDEURE Le Clos",
+"3",
+"FFD602",
+"g",
+""
+],
+[
+"ESTI",
+"MONTBELIARD Acropole - BROGNARD Base Nautique",
+"3",
+"",
+"g",
+""
+]
+]
+},
+{
+"titel": "Cars Région Loire - lignes 19 et 32",
+"slug": "flux-gtfs-realtime-des-lignes-cars-region-loire-l19-et-l32-fournis-par-pysae",
+"id": 84281,
+"url": "https://static.data.gouv.fr/resources/flux-gtfs-realtime-des-lignes-cars-region-loire-l19-et-l32-fournis-par-pysae/20260506-125234/lignes-l19-l32-11-2025.zip",
+"url2": "https://transport.data.gouv.fr/resources/84281/download",
+"datei": "LIGNES_L19-L32_-_11-2025.zip",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CA Loire Forez Agglomération (LFA)\", \"insee\": \"200065886\"}] Cars Région Loire - lignes 19 et 32",
+"von": "2020-11-11",
+"bis": "2029-08-31",
+"liz": "lov2",
+"linien": null,
+"size": 65223,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"stops.txt",
+"routes.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"stop_times.txt",
+"trips.txt",
+"shapes.txt"
+],
+"routen": []
+},
+{
+"titel": "Réseau urbain du Pays de Gex",
+"slug": "transports-publics-urbains-sur-le-territoire-de-la-ca-du-pays-de-gex-1",
+"id": 81585,
+"url": "https://static.data.gouv.fr/resources/transports-publics-urbains-sur-le-territoire-de-la-ca-du-pays-de-gex-1/20260227-090024/gtfs.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/95c73b12-d117-4faf-bb6f-abfe3c95eee1",
+"datei": "CAPG_GTFS_2026",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CA du Pays de Gex\", \"insee\": \"240100750\"}] Réseau urbain du Pays de Gex",
+"von": "2025-12-14",
+"bis": "2026-12-12",
+"liz": "lov2",
+"linien": null,
+"size": 622209,
+"vf": true,
+"halte30": 603,
+"halte_gebiet": 603,
+"dateien": [
+"calendar_dates.txt",
+"frequencies.txt",
+"routes.txt",
+"stop_times.txt",
+"stops.txt",
+"trips.txt",
+"agency.txt",
+"calendar.txt"
+],
+"routen": [
+[
+"40",
+"",
+"700",
+null,
+"g",
+""
+],
+[
+"52",
+"",
+"700",
+null,
+"g",
+""
+],
+[
+"60",
+"",
+"700",
+null,
+"g",
+""
+],
+[
+"61",
+"",
+"700",
+null,
+"g",
+""
+],
+[
+"64",
+"",
+"700",
+null,
+"g",
+""
+],
+[
+"66",
+"",
+"700",
+null,
+"g",
+""
+],
+[
+"67",
+"",
+"700",
+null,
+"g",
+""
+],
+[
+"68",
+"",
+"700",
+null,
+"g",
+""
+],
+[
+"69",
+"",
+"700",
+null,
+"g",
+""
+]
+]
+},
+{
+"titel": "Réseau urbain Optymo",
+"slug": "arrets-circuits-et-horaires-du-reseau-optymo-de-belfort",
+"id": 79374,
+"url": "https://static.data.gouv.fr/resources/arrets-circuits-et-horaires-du-reseau-optymo-de-belfort/797c424e-7d28-4e65-84f6-6677e47d8a6e/20261203-202917/gtfs.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/797c424e-7d28-4e65-84f6-6677e47d8a6e",
+"datei": "gtfs.zip",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CA Grand Belfort\", \"insee\": \"200069052\"}] Réseau urbain Optymo",
+"von": "2026-09-01",
+"bis": "2027-07-11",
+"liz": "odc-odbl",
+"linien": null,
+"size": 3222794,
+"vf": true,
+"halte30": 1507,
+"halte_gebiet": 1473,
+"dateien": [
+"feed_info.txt",
+"agency.txt",
+"stops.txt",
+"routes.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"shapes.txt",
+"trips.txt",
+"stop_times.txt",
+"transfers.txt"
+],
+"routen": [
+[
+"1",
+"Valdoie - Résidences",
+"3",
+"D3414E",
+"g",
+""
+],
+[
+"2",
+"Justice - Bavilliers / Cravanche",
+"3",
+"E79129",
+"g",
+""
+],
+[
+"3",
+"Valdoie - Gare TGV / Châtenois",
+"3",
+"60A4DF",
+"g",
+""
+],
+[
+"4",
+"Offemont - Pépinière",
+"3",
+"570091",
+"g",
+""
+],
+[
+"5",
+"Prés d'Aumont - Essert",
+"3",
+"68C88C",
+"g",
+""
+],
+[
+"8",
+"Essert - Cravanche",
+"3",
+"BEAA61",
+"g",
+""
+],
+[
+"9",
+"Belfort République - Quartier Miotte",
+"3",
+"324E87",
+"g",
+""
+],
+[
+"20",
+"Lepuix / Giromagny - Valdoie",
+"3",
+"33888A",
+"g",
+""
+],
+[
+"21",
+"Belfort > Rougemont > Etueffont > Belfort",
+"3",
+"3F55C5",
+"g",
+""
+],
+[
+"22",
+"Belfort > Etueffont > Rougemont > Belfort",
+"3",
+"3F55C5",
+"g",
+""
+],
+[
+"23",
+"Fontaine - Belfort",
+"3",
+"E88439",
+"g",
+""
+],
+[
+"24",
+"Morvillars / Vézelois - Belfort",
+"3",
+"F8FC6D",
+"g",
+""
+],
+[
+"25",
+"Delle - Gare TGV",
+"3",
+"6A4893",
+"g",
+""
+],
+[
+"26",
+"Beaucourt - Gare TGV",
+"3",
+"BEC537",
+"g",
+""
+],
+[
+"30",
+"Auxelles-Haut - Valdoie",
+"3",
+"B4B1A8",
+"g",
+""
+],
+[
+"31",
+"Giromagny - Valdoie (via Petitmagny)",
+"3",
+"6A5841",
+"g",
+""
+],
+[
+"32",
+"Rougemont - Belfort (via Felon)",
+"3",
+"B4B1A8",
+"gx",
+""
+],
+[
+"33",
+"Menoncourt - Belfort (via Reppe)",
+"3",
+"6A5841",
+"gx",
+""
+],
+[
+"34",
+"Montreux-Le-Château - Belfort",
+"3",
+"B4B1A8",
+"g",
+""
+],
+[
+"35",
+"Meroux TGV - Belfort (via Bretagne)",
+"3",
+"6A5841",
+"g",
+""
+],
+[
+"36",
+"Chavannes-Les-Grands - Delle",
+"3",
+"B4B1A8",
+"gx",
+""
+],
+[
+"37",
+"Beaucourt - Delle (via Croix)",
+"3",
+"6A5841",
+"g",
+""
+],
+[
+"38",
+"Beaucourt - Delle",
+"3",
+"B4B1A8",
+"g",
+""
+],
+[
+"39",
+"Botans - Bavilliers",
+"3",
+"6A5841",
+"g",
+""
+],
+[
+"40",
+"Etueffont - Auxelles-Bas",
+"3",
+"B4B1A8",
+"g",
+""
+],
+[
+"48",
+"Ligne 48 - TEST",
+"3",
+"000000",
+"gx",
+""
+],
+[
+"51",
+"Lycées Belfort - Ligne A",
+"3",
+"A1A1A1",
+"g",
+""
+],
+[
+"53",
+"Rougemont le Château - Colucci - Ligne C",
+"3",
+"A1A1A1",
+"gx",
+""
+],
+[
+"57",
+"Valdoie - Goscinny / Belfort - Courbet - Ligne G",
+"3",
+"A1A1A1",
+"g",
+""
+],
+[
+"60",
+"Giromagny - Rosemont - Ligne J",
+"3",
+"A1A1A1",
+"g",
+""
+],
+[
+"61",
+"Lycée Courbet - Ligne K",
+"3",
+"A1A1A1",
+"g",
+""
+],
+[
+"62",
+"Lycées Belfort - Ligne L",
+"3",
+"A1A1A1",
+"gx",
+""
+],
+[
+"63",
+"Lycées Belfort - Ligne M",
+"3",
+"A1A1A1",
+"g",
+""
+],
+[
+"64",
+"Morvillars - Lucie Aubrac - Ligne N",
+"3",
+"A1A1A1",
+"g",
+""
+],
+[
+"66",
+"Delle - Cité Scolaire - Ligne P",
+"3",
+"A1A1A1",
+"gx",
+""
+],
+[
+"67",
+"Danjoutin - Mozart - Ligne Q",
+"3",
+"A1A1A1",
+"g",
+""
+],
+[
+"68",
+"Lycées Belfort - Ligne R",
+"3",
+"A1A1A1",
+"g",
+""
+],
+[
+"69",
+"Renfo Scol Urbain - Ligne S",
+"3",
+"A1A1A1",
+"g",
+""
+],
+[
+"70",
+"Montreux Château - Camille Claudel - Ligne T",
+"3",
+"A1A1A1",
+"gx",
+""
+],
+[
+"71",
+"Beaucourt - St Exupéry - Ligne U",
+"3",
+"A1A1A1",
+"g",
+""
+],
+[
+"72",
+"Belfort - Vauban - Ligne V",
+"3",
+"A1A1A1",
+"g",
+""
+],
+[
+"85",
+"AP 90",
+"3",
+"6A5841",
+"g",
+""
+],
+[
+"90",
+"Giromagny - Belfort Gare",
+"3",
+"70ACAD",
+"g",
+""
+],
+[
+"91",
+"Rougemont - Belfort Gare (via Etueffont)",
+"3",
+"6B76AD",
+"g",
+""
+],
+[
+"92",
+"Montreux - Belfort Gare (via Fontaine)",
+"3",
+"EFA974",
+"g",
+""
+],
+[
+"93",
+"Beaucourt - Gare TGV (via Delle)",
+"3",
+"977FB3",
+"g",
+""
+],
+[
+"X",
+"Belfort - Montbéliard",
+"3",
+"9A61B9",
+"g",
+""
+]
+]
+},
+{
+"titel": "Réseau urbain TAC Mobilité",
+"slug": "offre-de-transports-reseau-tac-annemasse-agglo",
+"id": 76779,
+"url": "https://s3.eu-west-1.amazonaws.com/files.orchestra.ratpdev.com/networks/tp2a/exports/medias.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/373e19e2-af0a-4939-9f33-3f1268d1e0bb",
+"datei": "OFFRE DE TRANSPORTS RESEAU TAC, GTFS , URL pour automatisation des mises à jours",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CA Annemasse-Les Voirons-Agglomération\", \"insee\": \"200011773\"}] Réseau urbain TAC Mobilité",
+"von": "2026-11-03",
+"bis": "2027-12-31",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 280,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"stops.txt",
+"routes.txt",
+"trips.txt",
+"stop_times.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"shapes.txt",
+"transfers.txt",
+"feed_info.txt"
+],
+"routen": [
+[
+"T1",
+"Jean Monnet P+R - Altéa P+R",
+"3",
+"009CDB",
+"x",
+""
+],
+[
+"T2",
+"Gaillard Fossard - Prés-des-Plans",
+"3",
+"FFE400",
+"x",
+""
+],
+[
+"4",
+"Annemasse Gare - Saint-Julien Gare",
+"3",
+"ea5701",
+"x",
+""
+],
+[
+"5",
+"Bonne Centre/Hôpital Findrol - Annemasse Gare/Annemasse Gare - Rotonde",
+"3",
+"651F82",
+"x",
+""
+],
+[
+"6",
+"Perrier-Aubrac - Route de Lucinges/Bonne Centre/Lossy Place",
+"3",
+"007738",
+"x",
+""
+],
+[
+"7",
+"Perrier-Aubrac - Machilly Gare",
+"3",
+"a25100",
+"x",
+""
+],
+[
+"8",
+"Gaillard Fossard - Vétraz-Monthoux Chef-Lieu",
+"3",
+"E5007B",
+"x",
+""
+],
+[
+"TAD CHAL",
+"Annemasse Gare - Hôpital-CHAL (Transport à la Demande)",
+"3",
+"388ec8",
+"x",
+""
+]
+]
+},
+{
+"titel": "Réseau scolaire Start",
+"slug": "thonon-agglomeration-donnees-gtfs",
+"id": 82178,
+"url": "https://static.data.gouv.fr/resources/thonon-agglomeration-donnees-gtfs/7cbb883b-d0cb-4bc7-b2e0-7537afdbc86e/20261217-083457/2026.11.16-2027.02.07-gtfs-start.zip",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/7cbb883b-d0cb-4bc7-b2e0-7537afdbc86e",
+"datei": "GTFS START Thonon Agglomération",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CA Thonon Agglomération\", \"insee\": \"200067551\"}] Réseau scolaire Start",
+"von": "2026-11-16",
+"bis": "2027-02-07",
+"liz": "lov2",
+"linien": null,
+"size": 592503,
+"vf": true,
+"halte30": 633,
+"halte_gebiet": 52,
+"dateien": [
+"agency.txt",
+"stops.txt",
+"routes.txt",
+"trips.txt",
+"stop_times.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"shapes.txt",
+"feed_info.txt"
+],
+"routen": [
+[
+"142",
+"Thonon-les-Bains / Bons-en-Chablais",
+"3",
+"99C620",
+"x",
+""
+],
+[
+"A",
+"Centre Médical du Chablais / Ciné Léman",
+"3",
+"D1232A",
+"x",
+""
+],
+[
+"B",
+"Tassigny - Hôpital du Léman / Vongy ZI",
+"3",
+"02548C",
+"x",
+""
+],
+[
+"C",
+"Thonon-les-Bains / Margencel",
+"3",
+"57B246",
+"x",
+""
+],
+[
+"D",
+"Thonon-les-Bains / Margencel",
+"3",
+"FF9130",
+"x",
+""
+],
+[
+"F",
+"Port de Rives / Centre-ville",
+"7",
+"7F7F7F",
+"x",
+""
+],
+[
+"NL",
+"Port de Rives / Ermitage P+R",
+"3",
+"946955",
+"x",
+""
+],
+[
+"T",
+"Thonon-les-Bains / Le Lyaud",
+"3",
+"D39190",
+"x",
+""
+],
+[
+"H",
+"Thonon-les-Bains / Cranves-Sales",
+"3",
+"1C70B4",
+"gx",
+""
+],
+[
+"J",
+"Thonon-les-Bains / Douvaine",
+"3",
+"61C2F0",
+"gx",
+""
+],
+[
+"L",
+"Thonon-les-Bains / Bons-en-Chablais",
+"3",
+"67398B",
+"x",
+""
+],
+[
+"M",
+"Thonon-les-Bains / Allinges",
+"3",
+"136F64",
+"x",
+""
+],
+[
+"N",
+"Thonon-les-Bains / Orcier",
+"3",
+"FFDC00",
+"x",
+""
+],
+[
+"P",
+"Douvaine / Bons-en-Chablais",
+"3",
+"1F99AB",
+"x",
+""
+],
+[
+"Y",
+"Perrignier Gare / Yvoire Pré Ponce",
+"3",
+"cc33cc",
+"gx",
+""
+]
+]
+},
+{
+"titel": "Réseaux urbains STAR'T",
+"slug": "start-horaires-du-reseau-de-lagglomeration-de-thonon",
+"id": 84108,
+"url": "https://api.oura3.cityway.fr/dataflow/offre-tc/download?provider=THONON&dataFormat=GTFS&dataProfil=OPENDATA",
+"url2": "https://transport.data.gouv.fr/resources/84108/download",
+"datei": "GTFS du réseau STAR'T (Thonon Agglomération)",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CA Thonon Agglomération\", \"insee\": \"200067551\"}] Réseaux urbains STAR'T",
+"von": "2026-11-18",
+"bis": "2027-02-07",
+"liz": "odc-odbl",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 550,
+"halte_gebiet": 41,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"142",
+"Thonon-les-Bains / Bons-en-Chablais",
+"3",
+"99C620",
+"x",
+""
+],
+[
+"A",
+"Centre Médical du Chablais / Ciné Léman",
+"3",
+"D1232A",
+"x",
+""
+],
+[
+"B",
+"Tassigny - Hôpital du Léman / Vongy ZI",
+"3",
+"02548C",
+"x",
+""
+],
+[
+"C",
+"Thonon-les-Bains / Margencel",
+"3",
+"57B246",
+"x",
+""
+],
+[
+"D",
+"Thonon-les-Bains / Margencel",
+"3",
+"FF9130",
+"x",
+""
+],
+[
+"F",
+"Port de Rives / Centre-ville",
+"7",
+"7F7F7F",
+"x",
+""
+],
+[
+"H",
+"Thonon-les-Bains / Cranves-Sales",
+"3",
+"1C70B4",
+"gx",
+""
+],
+[
+"J",
+"Thonon-les-Bains / Douvaine",
+"3",
+"61C2F0",
+"gx",
+""
+],
+[
+"L",
+"Thonon-les-Bains / Bons-en-Chablais",
+"3",
+"67398B",
+"x",
+""
+],
+[
+"M",
+"Thonon-les-Bains / Allinges",
+"3",
+"136F64",
+"x",
+""
+],
+[
+"N",
+"Thonon-les-Bains / Orcier",
+"3",
+"FFDC00",
+"x",
+""
+],
+[
+"NL",
+"Port de Rives / Ermitage P+R",
+"3",
+"946955",
+"x",
+""
+],
+[
+"P",
+"Douvaine / Bons-en-Chablais",
+"3",
+"1F99AB",
+"x",
+""
+],
+[
+"T",
+"Thonon-les-Bains / Le Lyaud",
+"3",
+"D39190",
+"x",
+""
+],
+[
+"Y",
+"Perrignier Gare / Yvoire Pré Ponce",
+"3",
+"cc33cc",
+"gx",
+""
+]
+]
+},
+{
+"titel": "Réseau urbain Distribus",
+"slug": "fr-200052264-t0017-0000-1",
+"id": 80437,
+"url": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=CC3F",
+"url2": "https://transport.data.gouv.fr/resources/80437/download",
+"datei": "Horaires théoriques du réseau Distribus (Saint-Louis Agglomération) - GTFS",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CA Saint-Louis Agglomération\", \"insee\": \"200066058\"}] Réseau urbain Distribus",
+"von": "2026-09-16",
+"bis": "2027-08-31",
+"liz": "lov2",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 626,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": [
+[
+"1",
+"BLOTZHEIM Clostermann - HUNINGUE Alsace",
+"3",
+"0064C8",
+"x",
+""
+],
+[
+"10",
+"SAINT-LOUIS Saint-Louis Gare - HÉSINGUE Hésingue ZI",
+"3",
+"646464",
+"x",
+""
+],
+[
+"11",
+"SAINT-LOUIS Saint-Louis Gare - SAINT-LOUIS EuroAirport",
+"3",
+"E100C8",
+"x",
+""
+],
+[
+"14",
+"LIEBENSWILLER Aubépines - SAINT-LOUIS Saint-Louis Gare",
+"3",
+"96DC00",
+"x",
+""
+],
+[
+"2",
+"BUSCHWILLER Vosges - ROSENAU Petit Canal",
+"3",
+"F00000",
+"x",
+""
+],
+[
+"5",
+"BARTENHEIM République - SAINT-LOUIS Saint-Exupéry",
+"3",
+"640064",
+"x",
+""
+],
+[
+"6",
+"KEMBS Kembs Nord - SAINT-LOUIS Saint-Louis Gare",
+"3",
+"FF6400",
+"x",
+""
+],
+[
+"9",
+"SAINT-LOUIS Saint-Louis Gare - VILLAGE-NEUF Village-Neuf ZI",
+"3",
+"646464",
+"x",
+""
+],
+[
+"603",
+"VILLAGE-NEUF Paix - BÂLE Schifflände",
+"3",
+"008200",
+"x",
+""
+],
+[
+"604",
+"SAINT-LOUIS Professeur Coste / Parc Soleil - BÂLE Schifflände",
+"3",
+"FFD200",
+"x",
+""
+],
+[
+"12",
+"FOLGENSBOURG Cesarhof - SAINT-LOUIS Saint-Louis Gare",
+"3",
+"5AC8D2",
+"x",
+""
+],
+[
+"13",
+"MICHELBACH-LE-HAUT Michelbach-le-Haut Centre - SAINT-LOUIS Saint-Louis Gare",
+"3",
+"5AC8D2",
+"x",
+""
+],
+[
+"15",
+"ALTKIRCH Gare / KNOERINGUE Centre - SAINT-LOUIS Saint-Louis Gare",
+"3",
+"5AC8D2",
+"x",
+""
+],
+[
+"608",
+"SIERENTZ Zone Commerciale - BÂLE Bachgraben",
+"3",
+"FF8CFF",
+"x",
+""
+],
+[
+"T3",
+"BÂLE Birsfelden Hard - SAINT-LOUIS Saint-Louis Gare",
+"0",
+"324E96",
+"x",
+""
+],
+[
+"101",
+"STEINBRUNN-LE-HAUT Dépôt d'incendie - SAINT-LOUIS Saint-Exupéry",
+"3",
+"",
+"x",
+""
+],
+[
+"102",
+"GEISPITZEN Fontaine - SAINT-LOUIS Saint-Exupéry",
+"3",
+"",
+"x",
+""
+],
+[
+"103",
+"ROSENAU Petit Canal - SAINT-LOUIS Saint-Exupéry",
+"3",
+"",
+"x",
+""
+],
+[
+"104",
+"RANTZWILLER Romains - SAINT-LOUIS Saint-Exupéry",
+"3",
+"",
+"x",
+""
+],
+[
+"105",
+"HELFRANTZKIRCH Helfrantzkirch Mairie - SAINT-LOUIS Saint-Exupéry",
+"3",
+"",
+"x",
+""
+],
+[
+"106",
+"SAINT-LOUIS Saint-Exupéry - SIERENTZ Collège Dolto",
+"3",
+"",
+"x",
+""
+],
+[
+"107",
+"SAINT-LOUIS Saint-Exupéry - SCHLIERBACH Route Nationale",
+"3",
+"",
+"x",
+""
+],
+[
+"108",
+"BLOTZHEIM Tilleul - SAINT-LOUIS Saint-Exupéry",
+"3",
+"",
+"x",
+""
+],
+[
+"109",
+"HUNINGUE Concorde / Alsace - SAINT-LOUIS Saint-Exupéry",
+"3",
+"",
+"x",
+""
+],
+[
+"111",
+"HUNINGUE Tivoli - VILLAGE-NEUF Collège Nerval",
+"3",
+"",
+"x",
+""
+],
+[
+"112",
+"ROSENAU Petit Canal - VILLAGE-NEUF Collège Nerval",
+"3",
+"",
+"x",
+""
+],
+[
+"113",
+"VILLAGE-NEUF Paix - VILLAGE-NEUF Collège Nerval",
+"3",
+"",
+"x",
+""
+],
+[
+"121",
+"RANSPACH-LE-HAUT Forgerons - HEGENHEIM Collège des Trois Pays",
+"3",
+"",
+"x",
+""
+],
+[
+"122",
+"MICHELBACH-LE-HAUT Michelbach-le-Haut Centre - HÉGENHEIM Collège des Trois Pays",
+"3",
+"",
+"x",
+""
+],
+[
+"123",
+"KNOERINGUE Knoeringue Centre - HÉGENHEIM Collège des Trois Pays",
+"3",
+"",
+"x",
+""
+],
+[
+"124",
+"NEUWILLER Rue de Hagenthal - HÉGENHEIM Collège des Trois Pays",
+"3",
+"",
+"x",
+""
+],
+[
+"124+25",
+"NEUWILLER Rue de Hagenthal - HÉGENHEIM Collège des Trois Pays",
+"3",
+"",
+"x",
+""
+],
+[
+"125",
+"HAGENTHAL-LE-HAUT Hofacker - HÉGENHEIM Collège des Trois Pays",
+"3",
+"",
+"x",
+""
+],
+[
+"126",
+"LIEBENSWILLER Mairie - HÉGENHEIM Collège des Trois Pays",
+"3",
+"",
+"x",
+""
+],
+[
+"128",
+"BLOTZHEIM Tilleul - HÉGENHEIM Collège des Trois Pays",
+"3",
+"",
+"x",
+""
+],
+[
+"151",
+"STEINBRUNN-LE-HAUT Dépôt d'incendie - SIERENTZ Collège Dolto",
+"3",
+"",
+"x",
+""
+],
+[
+"152",
+"RANTZWILLER Romains - SIERENTZ Collège Dolto",
+"3",
+"",
+"x",
+""
+],
+[
+"154",
+"HELFRANTZKIRCH Helfrantzkirch Mairie - SIERENTZ Collège Dolto",
+"3",
+"",
+"x",
+""
+],
+[
+"155",
+"MICHELBACH-LE-BAS Acacias - SIERENTZ Collège Dolto",
+"3",
+"",
+"x",
+""
+],
+[
+"156",
+"153",
+"3",
+"",
+"x",
+""
+],
+[
+"161",
+"KEMBS Kembs Nord - BLOTZHEIM École des Missions",
+"3",
+"",
+"x",
+""
+],
+[
+"162",
+"ROSENAU Petit Canal / SAINT-LOUIS Séville - BLOTZHEIM École des Missions",
+"3",
+"",
+"x",
+""
+],
+[
+"163",
+"HUNINGUE Alsace - BLOTZHEIM École des Missions",
+"3",
+"",
+"x",
+""
+],
+[
+"164",
+"SAINT-LOUIS Frontière - SAINT-LOUIS Collège Forlen",
+"3",
+"",
+"x",
+""
+]
+]
+},
+{
+"titel": "Réseau urbain Tam",
+"slug": "tam-horaires-theoriques-du-reseau-de-transport-urbain-sur-la-ville-damberieu-en-bugey",
+"id": 79865,
+"url": "https://api.oura3.cityway.fr/dataflow/offre-tc/download?provider=TAM&dataFormat=GTFS&dataProfil=OPENDATA",
+"url2": "https://www.data.gouv.fr/api/1/datasets/r/317b003c-dca6-4908-8829-6d2842a5f47c",
+"datei": "Offre TC théorique TAM",
+"gebiet": "[{\"type\": \"epci\", \"nom\": \"CC de la Plaine de l'Ain\", \"insee\": \"240100883\"}] Réseau urbain Tam",
+"von": "2025-12-01",
+"bis": "2026-12-31",
+"liz": "odc-odbl",
+"linien": null,
+"size": null,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"feed_info.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"transfers.txt",
+"trips.txt"
+],
+"routen": []
+},
+{
+"titel": "Navette estivale SNGO! Giverny Vernon - Gare SNCF",
+"slug": "giverny-vernon-gare-sncf",
+"id": 81177,
+"url": "https://static.data.gouv.fr/resources/giverny-vernon-gare-sncf/20260324-112032/pt-th-offer-sngonavettegiverny-gtfs-20260323-840-opendata.zip",
+"url2": "https://transport.data.gouv.fr/resources/81177/download",
+"datei": "pt-th-offer-sngonavettegiverny-gtfs-20240413-382-opendata.zip",
+"gebiet": "[{\"type\": \"commune\", \"nom\": \"Giverny\", \"insee\": \"27285\"}, {\"type\": \"commune\", \"nom\": \"Vernon\", \"insee\": \"27681\"}] Navette estivale SNGO! Giverny Vernon - Gare SNCF",
+"von": "2026-03-27",
+"bis": "2026-11-01",
+"liz": "lov2",
+"linien": null,
+"size": 9430,
+"vf": true,
+"halte30": 0,
+"halte_gebiet": 0,
+"dateien": [
+"agency.txt",
+"calendar.txt",
+"calendar_dates.txt",
+"routes.txt",
+"shapes.txt",
+"stops.txt",
+"stop_times.txt",
+"trips.txt"
+],
+"routen": []
+}
+]
