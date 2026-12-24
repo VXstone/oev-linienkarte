@@ -314,6 +314,7 @@ function ladeTakt(teil){   // teil: diesen Teil auf jeden Fall laden (Fenster ei
       if(!d.kanten||d.n!==t.edges.length)return;   // passt nicht zum Stand des Liniengraphen
       for(const p of d.profile)p.leer=!p.some(x=>x>0);
       t.edges.forEach((e,i)=>{if(d.kanten[i].length===e.order.length){e.tk=d.kanten[i];e.tp=d.profile;e.ew=(d.einweg||{})[i]}});
+      for(const [v,z] of Object.entries(d.einseitig||{}))einseitig.set(k+":"+v,z);
       if(loaded.get(k)!==t)return;
       if(ang){zaehle();refresh(true)}else drawStations();
     });
@@ -510,13 +511,13 @@ function buildStations(){
   const deg=new Map();
   for(const e of edges)for(const nid of [e.from,e.to])for(const id of e.order){const k=nid+"\n"+id;deg.set(k,(deg.get(k)||0)+1)}
   const byName=new Map();
-  for(const [nid,set] of serve){const n=nodes.get(nid);if(!byName.has(n.name))byName.set(n.name,[]);byName.get(n.name).push({ll:n.ll,lines:set,anl:anl.get(nid)||[],end:[...set].filter(id=>deg.get(nid+"\n"+id)===1)})}
+  for(const [nid,set] of serve){const n=nodes.get(nid);if(!byName.has(n.name))byName.set(n.name,[]);byName.get(n.name).push({nid,ll:n.ll,lines:set,anl:anl.get(nid)||[],end:[...set].filter(id=>deg.get(nid+"\n"+id)===1)})}
   stations=[];
   for(const [name,arr] of byName){
     const cl=[];
     for(const a of arr){let c=cl.find(c=>Math.abs(c.lat-a.ll[0])<.00045&&Math.abs(c.lon-a.ll[1])<.00065);   // ca. 50 m
-      if(!c){c={name,lat:0,lon:0,n:0,lines:new Set(),ends:new Set(),anl:[]};cl.push(c)}
-      c.lat=(c.lat*c.n+a.ll[0])/(c.n+1);c.lon=(c.lon*c.n+a.ll[1])/(c.n+1);c.n++;c.anl.push(...a.anl);a.lines.forEach(x=>c.lines.add(x));a.end.forEach(x=>c.ends.add(x))}
+      if(!c){c={name,lat:0,lon:0,n:0,lines:new Set(),ends:new Set(),anl:[],nids:[]};cl.push(c)}
+      c.lat=(c.lat*c.n+a.ll[0])/(c.n+1);c.lon=(c.lon*c.n+a.ll[1])/(c.n+1);c.n++;c.nids.push(a.nid);c.anl.push(...a.anl);a.lines.forEach(x=>c.lines.add(x));a.end.forEach(x=>c.ends.add(x))}
     stations.push(...cl);
   }
   // Bedeutung einer Haltestelle: Bahnhof, Endstationen, Anzahl Linien und ob sie im Umkreis von rund 700 m die
@@ -562,6 +563,17 @@ function amtlich(){
     for(const t of loaded.keys())for(const [la,lo,n] of (halte.get(t)||{})[st.name]||[]){const d=Math.hypot((la-st.lat)*111,(lo-st.lon)*76);if(d<bd){bd=d;st.voll=n}}}
   if(teile)for(const t of loaded.keys())if(!halte.has(t)){halte.set(t,null);einmal(`data/teile/${t}/halte.json`).then(h=>{halte.set(t,h);amtlich();drawStations()})}
 }
+// Haltestelle, die Linien nur in einer Fahrtrichtung bedienen: Linie -> [Richtung in Grad, Ziel] (aus takt.json)
+const einseitig=new Map();
+const einsLinien=st=>{const o=new Map();for(const v of st.nids)for(const [id,z] of Object.entries(einseitig.get(v)||{}))if(st.lines.has(id)&&visible(id))o.set(id,z);return o};
+// Richtung für den Pfeil im Symbol: nur wenn alle sichtbaren Linien hier dieselbe Richtung bedienen
+function einsPfeil(st){
+  const o=einsLinien(st);if(!o.size||[...st.lines].some(id=>visible(id)&&!o.has(id)))return null;
+  const g=[...o.values()].map(z=>z[0]);
+  return g.every(x=>Math.abs(((x-g[0]+540)%360)-180)<60)?g[0]:null;
+}
+const einsText=st=>{const by=new Map();for(const [id,[,n]] of einsLinien(st)){if(!by.has(n))by.set(n,[]);by.get(n).push(lines[id].label)}
+  return [...by].map(([n,l])=>`<br><small>${l.length>1?"Linien":"Linie"} ${esc(l.sort((a,b)=>num(a)-num(b)).join(", "))}: hält nur Richtung ${esc(n)}</small>`).join("")};
 let stLayers=[];
 function drawStations(){
   for(const l of stLayers)map.removeLayer(l);stLayers=[];
@@ -591,10 +603,12 @@ function drawHalte(boxes){
       }
     }
     if(!alle&&labels&&!label)continue;
-    const m=L.circleMarker([st.lat,st.lon],{renderer:SR,radius:big?r*1.25:r,weight:big?2:1.5,color:"#1d1d1b",fillColor:"#fff",fillOpacity:1});
-    m.bindTooltip(()=>`<b>${esc(st.name)}</b><br>${[...st.lines].filter(visible).map(id=>esc(lines[id].label)).sort((a,b)=>num(a)-num(b)).join(" · ")}`);
+    const pf=z>=14.5?einsPfeil(st):null,rad=pf!==null?Math.max(r*1.6,7.5):big?r*1.25:r;
+    const m=L.circleMarker([st.lat,st.lon],{renderer:SR,radius:rad,weight:big?2:1.5,color:"#1d1d1b",fillColor:"#fff",fillOpacity:1});
+    m.bindTooltip(()=>`<b>${esc(st.name)}</b><br>${[...st.lines].filter(visible).map(id=>esc(lines[id].label)).sort((a,b)=>num(a)-num(b)).join(" · ")}${einsText(st)}`);
     m.on("click",e=>{L.DomEvent.stopPropagation(e);m.closeTooltip();stopInfo(st)});
     m.addTo(map);stLayers.push(m);
+    if(pf!==null){const q=L.marker([st.lat,st.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"pfeil",iconSize:[0,0],html:`<svg width="14" height="14" viewBox="-6 -6 12 12"><path d="M-4 0H3.6M.6 -3.1L3.8 0L.6 3.1" transform="rotate(${-pf})" fill="none" stroke="#1d1d1b" stroke-width="1.7"/></svg>`})});q.addTo(map);stLayers.push(q)}
     if(z>=NRZ){const c=map.latLngToContainerPoint([st.lat,st.lon]);boxes.push({x:c.x-r,y:c.y-r,w:2*r,h:2*r})}
     if(label){
       const t=L.marker([st.lat,st.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"stlabel",html:`<span style="${label.x<0?`display:inline-block;transform:translateX(${label.x===-label.w/2?-50:-100}%)`:""}">${esc(text)}</span>`,iconSize:[0,0],iconAnchor:[label.x>0?-label.x:label.x===-label.w/2?0:r+3,-label.y]})});
@@ -693,7 +707,7 @@ async function lineInfo(id,ll,auch){
 }
 async function stopInfo(st){
   const ls=[...st.lines].filter(visible).map(id=>lines[id]).sort((a,b)=>num(a.label)-num(b.label)||String(a.label).localeCompare(b.label));
-  const html=n=>`<div class="pk"><b>${esc(n)}</b></div><div class="pz">${ls.map(chip).join("")}</div><a class="plk" href="${PLAKAT}" target="_blank" rel="noopener" data-copy="${esc(n)}">Abfahrtsplakat auf öv-info.ch</a><small>Der Name der Haltestelle wird kopiert, dort nur noch einfügen.</small>`;
+  const html=n=>`<div class="pk"><b>${esc(n)}</b></div><div class="pz">${ls.map(chip).join("")}</div>${einsText(st).replace(/^<br>/,"")}<a class="plk" href="${PLAKAT}" target="_blank" rel="noopener" data-copy="${esc(n)}">Abfahrtsplakat auf öv-info.ch</a><small>Der Name der Haltestelle wird kopiert, dort nur noch einfügen.</small>`;
   const p=popup([st.lat,st.lon],html(st.name));
   let best=null,bd=.6;   // amtlicher Name, z. B. «Blumenstein, Dorf»
   for(const t of loaded.keys())for(const [la,lo,n] of (await einmal(`data/teile/${t}/halte.json`))[st.name]||[]){const d=Math.hypot((la-st.lat)*111,(lo-st.lon)*76);if(d<bd){bd=d;best=n}}

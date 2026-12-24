@@ -136,6 +136,9 @@ Alles läuft im Workflow *Fahrplan-Links* mit.
 **Fahrtrichtung in Schlaufen:** Der Fahrplan nennt nur die Halte. Wie herum eine Schlaufe gefahren wird, liest
 `pipeline/schlaufen.py` aus der Reihenfolge der Wege in den OSM-Linien; `takt.py` setzt danach die Pfeile (`einweg`).
 
+**Einseitig bediente Haltestellen:** Fahren Kurse einer Linie in der Gegenrichtung ohne Halt vorbei, steht im Haltesymbol ein Pfeil
+(ab Zoom 14,5, wenn alle sichtbaren Linien dort gleich halten) und beim Antippen «hält nur Richtung …» (`einseitig` in takt.json).
+
 **Kontrollliste OSM:** `pipeline/osm_relikte.py` schreibt `web/data/teile/osm_relikte.md`: Endstücke, die in OSM gezeichnet sind, auf
 denen laut Fahrplan aber nie ein Kurs fährt (Beispiel: 322 Hinterfultigen, Sonnhalde). Gelöscht wird nichts automatisch.
 

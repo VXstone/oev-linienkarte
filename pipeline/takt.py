@@ -3,7 +3,8 @@
 Aufruf: python pipeline/takt.py data/work/muster.json.gz [--teile web/data/teile]
 
 Ergebnis je Teil: takt.json = {"n": Anzahl Abschnitte, "profile": [[16 Zahlen], …], "kanten": [[Profil je Linie in
-LOOM-Reihenfolge], …], "einweg": {Abschnitt: [Richtung je Linie]}}; -1 = Linie ohne passenden Fahrplan. Zahlen: Kurse je Richtung, wie in gtfs_muster.py
+LOOM-Reihenfolge], …], "einweg": {Abschnitt: [Richtung je Linie]},
+"einseitig": {Knoten: {Linie: [Fahrtrichtung in Grad, Ziel]}}}; -1 = Linie ohne passenden Fahrplan. Zahlen: Kurse je Richtung, wie in gtfs_muster.py
 (Winter, dann Sommer: Mo–Fr 7–19, Mo–Fr ganz, Sa 7–19, Sa ganz, So 7–19, So ganz, Nacht Fr/Sa, Nacht Sa/So).
 """
 import argparse
@@ -48,12 +49,14 @@ class Linie:
         self.L, self.g, self.pos, self.kanten = L, collections.defaultdict(list), {}, []
         self.cache, self.n = {}, {}      # n[kante] = {richtung: [16]}
         self.gitter = None
+        self.fahrten, self.enden = [], {}      # je Fahrtmuster (Halte, Knoten je Halt, Kurse); Endknoten je Abschnitt
 
     def dazu(self, k, a, b, laenge, pa, pb):
         self.g[a].append((b, laenge, k, 0))
         self.g[b].append((a, laenge, k, 1))
         self.pos[a], self.pos[b] = pa, pb
         self.kanten.append(k)
+        self.enden[k] = (a, b)
 
     def halt(self, p, name, namen, r):
         """bester Knoten zu einem Halt des Fahrplans: nahe, bei ähnlichem Abstand mit passendem Namen"""
@@ -154,6 +157,63 @@ def kanten_erben(x, namen, ohne_halt):
 
 
 erbe = {}
+
+
+def einseitig(x, H, geo, fest):
+    """Haltestellen, die nur in einer Fahrtrichtung bedient werden: In der Gegenrichtung fahren Kurse derselben Linie auf derselben
+    Strasse vorbei, ohne zu halten (Kinziggraben). Kein Fall sind Stichfahrten (der Kurs hält beim andern Mal), Haltestellen mit
+    einer zweiten Haltekante und Strassen, auf denen die Linie ohnehin nur in einer Richtung fährt.
+    Ergebnis: {Knoten: [Fahrtrichtung in Grad gegen Osten, Ziel]}"""
+    halt, vorbei, ziel, wer = (collections.defaultdict(collections.Counter) for _ in range(4))
+    for folge, ks, n in x.fahrten:
+        paare = [(h, k) for h, k in zip(folge, ks) if k]
+        kette, da = [], set()                               # Abschnitte in Fahrfolge; Stellen, an denen gehalten wird
+        for i, (h, k) in enumerate(paare):
+            if i and paare[i - 1][1] != k:
+                kette += (x.weg(paare[i - 1][1], k) or [])[::-1]
+            da.add(len(kette))
+            wer[k][h] += n
+        for i in range(1, len(kette)):
+            (k1, r1), (k2, r2) = kette[i - 1], kette[i]
+            v = x.enden[k1][1 - r1]
+            if k1 == k2 or v != x.enden[k2][r2]:
+                continue
+            if i in da:
+                halt[v][k1, k2] += n
+                ziel[v, k1, k2][H[folge[-1]][0]] += n
+            else:
+                vorbei[v][k1, k2] += n
+                ziel[v, k1, k2, "namen"].update({h: 1 for h in folge})
+        for i, k in ((0, 0), (len(kette), -1)):             # Endhalt: zählt als bedient in Fahrtrichtung
+            if kette:
+                k1, r1 = kette[k]
+                v = x.enden[k1][r1 if k == 0 else 1 - r1]
+                halt[v][(None, k1) if k == 0 else (k1, None)] += n
+    out = {}
+    for v, c in halt.items():
+        if not x.namen.get(v) or x.id in x.ohne_halt.get(v, ()):
+            continue
+        for (a, b), n in c.items():
+            if a is None or b is None:
+                continue
+            gegen = vorbei[v][b, a]
+            if gegen < 5 or gegen < .2 * n or vorbei[v][a, b] > .5 * n:
+                continue
+            if sum(z for (p, q), z in c.items() if p == b or q == a) > .03 * gegen:
+                continue
+            if fest.get(a) or fest.get(b):
+                continue
+            # hält die Gegenrichtung gleich daneben oder unter gleichem Namen, ist es eine zweite Haltekante
+            namen = {H[h][0] for h in wer[v]}
+            if any(H[h][0] in namen or m((H[h][2], H[h][1]), x.pos[v]) < 120 for h in ziel[v, b, a, "namen"]):
+                continue
+            g1, g2 = geo[a], geo[b]
+            p1 = g1[-2] if x.enden[a][1] == v else g1[1]
+            p2 = g2[1] if x.enden[b][0] == v else g2[-2]
+            grad = round(math.degrees(math.atan2((p2[1] - p1[1]) * 111, (p2[0] - p1[0]) * 76)))
+            if v not in out or n > out[v][2]:
+                out[v] = [grad, ziel[v, a, b].most_common(1)[0][0], n]
+    return {v: z[:2] for v, z in out.items()}
 
 
 def richtung(c, stuecke):
@@ -269,6 +329,8 @@ def main():
                 nachts[wer, nr] += max(w[6], w[7])
             continue
         x, ks = best[2], [k for k in best[3] if k]
+        if mo in ("bus", "tram") and max(w[:6] + w[8:14]):
+            x.fahrten.append((folge, best[3], max(w[:6] + w[8:14])))
         gez = {}
         for p, q in zip(ks, ks[1:]):
             if p != q:
@@ -318,9 +380,14 @@ def main():
                     e[j] = q
             if any(e):
                 einweg[k] = e
-        json.dump({"n": len(ka), "profile": liste, "kanten": kanten, "einweg": einweg}, open(base / t / "takt.json", "w"), separators=(",", ":"))
+        seite = collections.defaultdict(dict)
+        for i, x in li.items():
+            fest = {k: einweg[k][ka[k].index(i)] for k in x.kanten if k in einweg}
+            for v, z in einseitig(x, H, geo, fest).items():
+                seite[v][i] = z
+        json.dump({"n": len(ka), "profile": liste, "kanten": kanten, "einweg": einweg, "einseitig": seite}, open(base / t / "takt.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         leer = sum(1 for x in li.values() if x.n for k in x.kanten if k not in x.n)
-        print(f"  {t}: {nl} von {len(li)} Linien mit Fahrplan, {leer} von {sum(len(x.kanten) for x in li.values() if x.n)} Abschnitten ohne Kurs, {len(liste)} Profile; Richtung in Schlaufen aus OSM: {aus_osm} (anders als Fahrplan: {anders})")
+        print(f"  {t}: {nl} von {len(li)} Linien mit Fahrplan, {leer} von {sum(len(x.kanten) for x in li.values() if x.n)} Abschnitten ohne Kurs, {len(liste)} Profile; Richtung in Schlaufen aus OSM: {aus_osm} (anders als Fahrplan: {anders}); {len(seite)} Haltestellen nur in einer Richtung bedient")
 
 
 if __name__ == "__main__":
