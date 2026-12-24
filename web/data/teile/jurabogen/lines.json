@@ -3465,6 +3465,112 @@
   "link": "https://www.mobivals.fr/",
   "farbe_fest": true
  },
+ "bus_Mobi_Vals_A": {
+  "id": "bus_Mobi_Vals_A",
+  "label": "A",
+  "color": "b22f62",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobi'Vals",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1077,
+   5.8178
+  ],
+  "betreiber_osm": [
+   "Mobi'Vals"
+  ],
+  "namen": [
+   "Bus A: Mobivals LIGNE A"
+  ],
+  "relationen": [
+   -2000245,
+   -2000246,
+   -2000247,
+   -2000248,
+   -2000249,
+   -2000250
+  ],
+  "enden": [
+   [
+    46.1261,
+    5.8141,
+    "Pierre Blanche"
+   ],
+   [
+    46.0936,
+    5.821,
+    "Arlod Rhône"
+   ],
+   [
+    46.1381,
+    5.7956,
+    "Le Châtelard"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.mobivals.fr/",
+  "farbe_fest": true
+ },
+ "bus_Mobi_Vals_B": {
+  "id": "bus_Mobi_Vals_B",
+  "label": "B",
+  "color": "f27a71",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobi'Vals",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1155,
+   5.8024
+  ],
+  "betreiber_osm": [
+   "Mobi'Vals"
+  ],
+  "namen": [
+   "Bus B: Mobivals LIGNE B"
+  ],
+  "relationen": [
+   -2000251,
+   -2000252,
+   -2000253,
+   -2000254
+  ],
+  "enden": [
+   [
+    46.1051,
+    5.7781,
+    "Ecole d'Ochiaz"
+   ],
+   [
+    46.1109,
+    5.8255,
+    "Gare SNCF"
+   ],
+   [
+    46.115,
+    5.8041,
+    "Clinique Sainte Clémence"
+   ],
+   [
+    46.106,
+    5.8216,
+    "Parc de Savoie"
+   ],
+   [
+    46.106,
+    5.8217,
+    "Parc de Savoie"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.mobivals.fr/",
+  "farbe_fest": true
+ },
  "bus_Mobi_Vals_TAD_1": {
   "id": "bus_Mobi_Vals_TAD_1",
   "label": "TAD 1",
@@ -3486,8 +3592,8 @@
    "Bus TAD 1: Mobivals TAD 1"
   ],
   "relationen": [
-   -2000245,
-   -2000246
+   -2000255,
+   -2000256
   ],
   "enden": [
    [
@@ -3531,8 +3637,8 @@
    "Bus TAD 2: Mobivals TAD 2"
   ],
   "relationen": [
-   -2000247,
-   -2000248
+   -2000257,
+   -2000258
   ],
   "enden": [
    [
@@ -3576,8 +3682,8 @@
    "Bus TAD 3: Mobivals TAD 3"
   ],
   "relationen": [
-   -2000249,
-   -2000250
+   -2000259,
+   -2000260
   ],
   "enden": [
    [
@@ -3621,8 +3727,8 @@
    "Bus TAD 4: Mobivals TAD 4"
   ],
   "relationen": [
-   -2000251,
-   -2000252
+   -2000261,
+   -2000262
   ],
   "enden": [
    [
@@ -3639,6 +3745,92 @@
     46.11,
     5.8275,
     "Gambetta"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.mobivals.fr/",
+  "farbe_fest": true
+ },
+ "bus_Mobi_Vals_TAD_A": {
+  "id": "bus_Mobi_Vals_TAD_A",
+  "label": "TAD A",
+  "color": "b22f62",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobi'Vals",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1085,
+   5.8292
+  ],
+  "betreiber_osm": [
+   "Mobi'Vals"
+  ],
+  "namen": [
+   "Bus TAD A: Tad Ligne A"
+  ],
+  "relationen": [
+   -2000263,
+   -2000264
+  ],
+  "enden": [
+   [
+    46.0936,
+    5.821,
+    "Arlod Rhône"
+   ],
+   [
+    46.1261,
+    5.8141,
+    "Pierre Blanche"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.mobivals.fr/",
+  "farbe_fest": true
+ },
+ "bus_Mobi_Vals_TAD_B": {
+  "id": "bus_Mobi_Vals_TAD_B",
+  "label": "TAD B",
+  "color": "f27a71",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobi'Vals",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1179,
+   5.8157
+  ],
+  "betreiber_osm": [
+   "Mobi'Vals"
+  ],
+  "namen": [
+   "Bus TAD B: Tad Ligne B"
+  ],
+  "relationen": [
+   -2000265,
+   -2000266,
+   -2000267
+  ],
+  "enden": [
+   [
+    46.1109,
+    5.8255,
+    "Gare SNCF"
+   ],
+   [
+    46.115,
+    5.8041,
+    "Clinique Sainte Clémence"
+   ],
+   [
+    46.1051,
+    5.7781,
+    "Ecole d'Ochiaz"
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
