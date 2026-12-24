@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Flix-Netz Europa</title>
+<style>
+:root{--ink:#1c1f1a;--mute:#62675d;--line:#dcdfd6;--tag:#4a9400;--nacht:#33357a;--zug:#d46a00}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}
+body{font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#dde7ea}
+#k{position:fixed;inset:0;touch-action:none;cursor:grab}#k canvas{position:absolute;inset:0;width:100%;height:100%;transform-origin:0 0}
+#p{position:fixed;left:12px;top:12px;bottom:12px;width:340px;display:flex;flex-direction:column;pointer-events:none}
+#p>*{pointer-events:auto;background:#fff}
+#kopf{border-radius:10px 10px 0 0;padding:12px 14px 10px;border-bottom:1px solid var(--line)}#kopf.zu{border-radius:10px;border:0}
+h1{font-size:19px;line-height:1.2;margin:0}h2{font-size:17px;margin:0 28px 2px 0}
+.m{color:var(--mute);font-size:13px}
+input[type=search]{font:inherit;font-size:16px;width:100%;margin-top:8px;padding:7px 10px;border:1px solid #b9beb2;border-radius:7px}
+.r{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:9px;font-size:14px;align-items:center}.r label{display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+.r i{width:16px;height:4px;border-radius:2px;display:inline-block}
+button{font:inherit;font-size:14px;color:inherit;background:#f3f5f0;border:1px solid var(--line);border-radius:7px;padding:4px 10px;cursor:pointer}
+:focus-visible{outline:2px solid #0a6cc2;outline-offset:1px}
+#inh{overflow:auto;padding:12px 14px;border-radius:0 0 10px 10px;position:relative;min-height:0}#inh[hidden]{display:none}
+#inh ul{list-style:none;margin:8px 0 0;padding:0}#inh li button{display:flex;gap:9px;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:8px 0;align-items:baseline}
+#inh li span:nth-child(2){flex:1;min-width:0;overflow-wrap:anywhere}#inh li small{color:var(--mute);white-space:nowrap}
+.nr{font-weight:700;color:#fff;background:var(--tag);border-radius:4px;padding:1px 6px;font-size:13px;white-space:nowrap}.nr.n{background:var(--nacht)}.nr.z{background:var(--zug)}
+#x{position:absolute;right:8px;top:8px;width:34px;height:34px;padding:0;font-size:18px;line-height:1}
+#z{position:fixed;right:12px;top:12px;display:flex;flex-direction:column;gap:6px}#z button{min-width:40px;height:40px;background:#fff;font-size:17px;padding:0 10px}#z button.t{font-size:13px}
+#fu{position:fixed;right:0;bottom:0;background:#ffffffd9;font-size:11px;padding:2px 7px;color:var(--mute);max-width:100%}
+.leg{display:flex;gap:12px;margin-top:8px;font-size:12px;color:var(--mute);flex-wrap:wrap}.leg span{display:inline-flex;gap:5px;align-items:center}.leg b{display:inline-block;width:20px;background:var(--tag);border-radius:3px}
+@media(max-width:700px){#p{left:0;right:0;bottom:0;top:auto;width:auto;max-height:58vh}#kopf{border-radius:14px 14px 0 0;order:0;padding-bottom:12px}#kopf.zu{border-radius:14px 14px 0 0}#inh{border-radius:0;order:1}#fu{bottom:auto;top:0;left:0;right:auto}#z{top:26px}.leg{display:none}}
+</style></head><body>
+<div id="k"><canvas></canvas></div>
+<div id="z"><button id="plus" aria-label="Hineinzoomen">+</button><button id="minus" aria-label="Herauszoomen">−</button><button class="t" id="eu">Europa</button><button class="t" id="ch">Schweiz</button></div>
+<div id="p"><div id="kopf" class="zu"><h1>Flix-Netz Europa</h1><div class="m" id="zahl"></div>
+<input type="search" id="s" placeholder="Ort oder Linie suchen" aria-label="Ort oder Linie suchen">
+<div class="r"><label><input type="checkbox" id="t0" checked><i style="background:var(--tag)"></i>Taglinien</label><label><input type="checkbox" id="t1" checked><i style="background:var(--nacht)"></i>Nachtlinien</label><label><input type="checkbox" id="t2" checked><i style="background:var(--zug)"></i>FlixTrain</label></div>
+<div class="leg"><span>Fahrten pro Tag und Richtung:</span><span><b style="height:1px"></b>1</span><span><b style="height:3px"></b>10</span><span><b style="height:6px"></b>40+</span></div></div>
+<div id="inh" hidden></div></div>
+<div id="fu">Fahrplan: Flix (ODbL), 20.12.2026–20.6.2027 · Grenzen, Ersatzstrecken: Natural Earth</div>
+<script>
+const D=/*DATEN*/0;
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const mx=lo=>(lo+180)/360,my=la=>{const s=Math.sin(la*Math.PI/180);return .5-Math.log((1+s)/(1-s))/(4*Math.PI)};
+function dec(s){const o=[];let i=0,a=0,b=0;while(i<s.length){for(let k=0;k<2;k++){let r=0,h=0,c;do{c=s.charCodeAt(i++)-63;r|=(c&31)<<h;h+=5}while(c>=32);const v=r&1?~(r>>1):r>>1;k?b+=v:a+=v}o.push(mx(b/1e3),my(a/1e3))}return Float64Array.from(o)}
+// Deutsche Namen für die grossen Orte, der Fahrplan ist englisch
+const DE={Munich:"München",Zurich:"Zürich",Geneva:"Genf",Prague:"Prag",Vienna:"Wien",Milan:"Mailand",Rome:"Rom",Warsaw:"Warschau",Lisbon:"Lissabon",Copenhagen:"Kopenhagen",Brussels:"Brüssel",Venice:"Venedig",Nuremberg:"Nürnberg",Cologne:"Köln",Bucharest:"Bukarest",Florence:"Florenz",Naples:"Neapel",Belgrade:"Belgrad",Athens:"Athen",Antwerp:"Antwerpen","The Hague":"Den Haag",Hanover:"Hannover",Strasbourg:"Strassburg",Genoa:"Genua",Krakow:"Krakau",Gothenburg:"Göteborg",Dusseldorf:"Düsseldorf",Kiev:"Kiew",Kyiv:"Kiew",Fribourg:"Freiburg i. Ü.","Bus Station Zürich":"Zürich",Istanbul:"Istanbul",Seville:"Sevilla",Lyon:"Lyon",Marseille:"Marseille",Luxembourg:"Luxemburg",Turin:"Turin",Wroclaw:"Breslau"};
+const DK=Object.keys(DE).sort((a,b)=>b.length-a.length);
+const ort=n=>{if(n.startsWith("Bus Station Z"))return"Zürich";let s=n.replace(/\(.*?\)?$/,"").split(/,| - |\/| – /)[0].replace(/\s+(central\b.*|main\b.*|bus station.*|train station.*|station.*|coach station.*|airport.*|ZOB.*|Erdberg.*|Tiburtina.*|Sloterdijk.*|Victoria.*|Heathrow.*|Mestre.*|Bijlmer.*|city.*|south\b.*|north\b.*|SBB.*)$/i,"").trim();for(const k of DK)if(s===k||s.startsWith(k)&&/[\s-]/.test(s[k.length]))return DE[k]+s.slice(k.length);return s};
+const E=D.e.map(e=>{const p=dec(e[0]);let a=9,b=9,c=0,d=0;for(let i=0;i<p.length;i+=2){a=Math.min(a,p[i]);c=Math.max(c,p[i]);b=Math.min(b,p[i+1]);d=Math.max(d,p[i+1])}return{p,m:e[1],n:e[2],g:!!e[3],a,b,c,d}}),LA=D.g.map(dec);
+const LN=D.l.map((l,i)=>({i,nr:l[0],name:l[1],typ:l[2]?2:/^N/.test(l[0])?1:0,n:l[3]/2,best:l[4],st:l[5],wd:l[6]}));
+const ST=D.s.map((s,i)=>({i,name:s[0],x:mx(s[2]),y:my(s[1]),land:s[3],n:s[4],ort:ort(s[0]),l:[]}));
+for(const l of LN)for(const s of l.st)ST[s].l.push(l.i);
+const tk=v=>v>=.93?Math.round(v)+"×/Tag":v*7<.7?"selten":Math.round(v*7)+"×/Woche";
+let an=[true,true,true],wahl=null,hl=null,MS=[];   // hl: Set der hervorgehobenen Linien
+function mengen(){MS=D.m.map(m=>{let a=0,s=0,t=9,h=false;for(const i of m){const l=LN[i];a+=l.n;if(!an[l.typ])continue;if(hl){if(hl.has(i)){if(!h){s=0;t=9}h=true}else if(h)continue}s+=l.n;t=Math.min(t,l.typ===2?1.5:l.typ)}return{f:a?s/a:0,t,h}})}
+// ---------- Karte ----------
+const cv=document.querySelector("canvas"),cx=cv.getContext("2d");let W,H,dpr,V={x:mx(11),y:my(49),z:3.4*256},G=null;
+const PF=["#4a9400","#33357a","#d46a00"],DU=new Map();
+function gr(){dpr=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;zeichne()}
+function rahmen(a,b,c,d){const h=W>700?{l:360,t:20,r:70,b:20}:{l:24,t:46,r:70,b:$("p").offsetHeight+16};const z=Math.min((W-h.l-h.r)/(c-a||1e-6),(H-h.t-h.b)/(d-b||1e-6));V.z=Math.min(256*2**12,z);V.x=(a+c)/2+((W-h.l-h.r)/2+h.l-W/2)*-1/V.z;V.y=(b+d)/2+((H-h.t-h.b)/2+h.t-H/2)*-1/V.z;zeichne()}
+function weg(p,ox,oy,z,mind){let lx=p[0]*z+ox,ly=p[1]*z+oy;cx.moveTo(lx,ly);const n=p.length;for(let i=2;i<n;i+=2){const x=p[i]*z+ox,y=p[i+1]*z+oy;if(i<n-2&&Math.abs(x-lx)+Math.abs(y-ly)<mind)continue;cx.lineTo(x,y);lx=x;ly=y}}
+let kasten=[];
+function zeichne(){
+  G=null;cv.style.transform="";const z=V.z,ox=W/2-V.x*z,oy=H/2-V.y*z,A=V.x-W/2/z,C=V.x+W/2/z,B=V.y-H/2/z,Dd=V.y+H/2/z;
+  cx.setTransform(dpr,0,0,dpr,0,0);cx.fillStyle="#dde7ea";cx.fillRect(0,0,W,H);
+  cx.beginPath();for(const p of LA)weg(p,ox,oy,z,1);cx.fillStyle="#f7f7f2";cx.fill();cx.strokeStyle="#c3c8bb";cx.lineWidth=1;cx.stroke();
+  const f=Math.min(2.2,Math.max(.75,Math.log2(z/256)/4.6)),K=new Map();
+  for(const e of E){if(e.c<A||e.a>C||e.d<B||e.b>Dd)continue;const m=MS[e.m];if(!m.f||m.t>8)continue;
+    const n=e.n*m.f,k=n<2?0:n<5?1:n<12?2:n<25?3:n<50?4:5,q=(hl?(m.h?100:0):10)+k+(m.t===1.5?2:m.t)*1000+(e.g?10000:0);if(!K.has(q))K.set(q,[]);K.get(q).push(e.p)}
+  cx.lineJoin="round";cx.lineCap="round";
+  const br=[.7,1.2,1.9,2.8,4,5.4];
+  for(const q of [...K.keys()].sort((a,b)=>(a%1000>=100)-(b%1000>=100)||(b/1000%10|0?1:0)-(a/1000%10|0?1:0)||a%10-b%10)){
+    const h=q%1000>=100,t=(q/1000|0)%10,k=q%10;cx.beginPath();for(const p of K.get(q))weg(p,ox,oy,z,.8);
+    cx.setLineDash(q>=10000?[3,5]:[]);cx.lineCap=q>=10000?"butt":"round";cx.globalAlpha=hl&&!h?.13:.92;cx.strokeStyle=PF[t];cx.lineWidth=hl&&h?Math.max(2.6,br[k]*f):br[k]*f;cx.stroke()}
+  cx.setLineDash([]);cx.globalAlpha=1;
+  // Orte
+  kasten=[];const zz=Math.log2(z/256),im=ST.filter(s=>s.x>A&&s.x<C&&s.y>B&&s.y<Dd&&s.l.some(i=>an[LN[i].typ]&&(!hl||hl.has(i)))).sort((a,b)=>(wahl&&wahl.s===b.i)-(wahl&&wahl.s===a.i)||b.n-a.n),gz=new Set(),lab=[];
+  const einzel=wahl&&wahl.l!=null;
+  for(const s of im){const x=s.x*z+ox,y=s.y*z+oy,r=wahl&&wahl.s===s.i?6:einzel||zz>7?3.6:W<700&&zz<4&&!hl?(s.n>110?2.6:0):s.n>40?3:s.n>8?2.2:0;if(!r&&zz<5.6)continue;
+    cx.beginPath();cx.arc(x,y,r||1.8,0,7);cx.fillStyle="#fff";cx.fill();cx.lineWidth=1.3;cx.strokeStyle="#1c1f1a";cx.stroke();kasten.push([x,y,s])}
+  cx.font="600 12.5px system-ui,sans-serif";cx.textBaseline="middle";let n=0;
+  for(const s of im){if(n>(W<700?45:110))break;const t=zz>8.5?s.name:s.ort;if(!t||gz.has(t))continue;const x=s.x*z+ox,y=s.y*z+oy,w=cx.measureText(t).width;
+    for(const [bx,by] of [[x+7,y-8],[x-7-w,y-8],[x-w/2,y-23],[x-w/2,y+7]]){const b=[bx-3,by,bx+w+3,by+16];if(b[0]<0||b[2]>W||lab.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;
+      lab.push(b);gz.add(t);n++;cx.lineWidth=3.5;cx.strokeStyle="#ffffffe8";cx.strokeText(t,bx,by+8);cx.fillStyle="#1c1f1a";cx.fillText(t,bx,by+8);break}}
+}
+// ---------- Bedienung ----------
+let ta=null;const nachher=()=>{clearTimeout(ta);ta=setTimeout(zeichne,110)};
+function schieb(){if(!G)G={...V};const s=V.z/G.z;cv.style.transform=`translate(${W/2-(V.x-G.x)*V.z-W/2*s}px,${H/2-(V.y-G.y)*V.z-H/2*s}px) scale(${s})`}
+function zoom(px,py,f){if(!G)G={...V};const z=Math.max(256*2**2,Math.min(256*2**12.5,V.z*f)),ax=V.x+(px-W/2)/V.z,ay=V.y+(py-H/2)/V.z;V.z=z;V.x=ax-(px-W/2)/z;V.y=ay-(py-H/2)/z;schieb();nachher()}
+const Z=new Map();let weit=0,ab=null;const k=$("k");
+k.addEventListener("pointerdown",e=>{k.setPointerCapture(e.pointerId);Z.set(e.pointerId,[e.clientX,e.clientY]);if(Z.size===1){weit=0;clearTimeout(ta)}ab=null});
+k.addEventListener("pointermove",e=>{const o=Z.get(e.pointerId);if(!o)return;const v=[e.clientX,e.clientY];
+  if(Z.size===1){weit+=Math.hypot(v[0]-o[0],v[1]-o[1]);if(weit>5){if(!G)G={...V};V.x-=(v[0]-o[0])/V.z;V.y-=(v[1]-o[1])/V.z;schieb()}}
+  Z.set(e.pointerId,v);if(Z.size===2){weit=99;const [a,b]=[...Z.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(ab)zoom((a[0]+b[0])/2,(a[1]+b[1])/2,d/ab);ab=d}});
+const los=e=>{if(!Z.delete(e.pointerId))return;ab=null;if(!Z.size){if(weit<=5&&e.type==="pointerup")tipp(e.clientX,e.clientY,e.pointerType==="touch"?16:8);else nachher()}};
+k.addEventListener("pointerup",los);k.addEventListener("pointercancel",los);
+k.addEventListener("wheel",e=>{e.preventDefault();zoom(e.clientX,e.clientY,2**(-e.deltaY/(e.ctrlKey?120:420)))},{passive:false});
+function tipp(x,y,tol){
+  let b=null,bd=tol+3;for(const [a,c,s] of kasten){const d=Math.hypot(a-x,c-y);if(d<bd){bd=d;b=s}}if(b)return zeigOrt(b.i);
+  const z=V.z,wx=V.x+(x-W/2)/z,wy=V.y+(y-H/2)/z,t=tol/z,S=new Set();
+  for(const e of E){if(e.a>wx+t||e.c<wx-t||e.b>wy+t||e.d<wy-t||!MS[e.m].f||hl&&!MS[e.m].h)continue;const p=e.p;for(let i=2;i<p.length;i+=2){const ax=p[i-2],ay=p[i-1],dx=p[i]-ax,dy=p[i+1]-ay,l=dx*dx+dy*dy,u=l?Math.max(0,Math.min(1,((wx-ax)*dx+(wy-ay)*dy)/l)):0;if(Math.hypot(ax+u*dx-wx,ay+u*dy-wy)<t){for(const q of D.m[e.m])if(an[LN[q].typ]&&(!hl||hl.has(q)))S.add(q);break}}}
+  if(S.size===1)zeigLinie([...S][0],true);else if(S.size)liste(`${S.size} Linien an dieser Stelle`,"",[...S]);else zu()}
+const nr=l=>`<span class="nr ${["","n","z"][l.typ]}">${esc(l.nr)}</span>`;
+const zl=i=>{const l=LN[i];return`<li><button data-l="${i}">${nr(l)}<span>${esc(l.name)}</span><small>${tk(l.n)}</small></button></li>`};
+function auf(h){$("inh").innerHTML=`<button id="x" aria-label="Schliessen">×</button>`+h;$("inh").hidden=false;$("inh").scrollTop=0;$("kopf").classList.remove("zu")}
+function zu(){hl=null;wahl=null;$("inh").hidden=true;$("kopf").classList.add("zu");mengen();zeichne()}
+function liste(t,u,ids){ids.sort((a,b)=>LN[b].n-LN[a].n);auf(`<h2>${esc(t)}</h2><div class="m">${u}</div><ul>${ids.map(zl).join("")}</ul>`)}
+function zeigLinie(i,bleib){const l=LN[i];hl=new Set([i]);wahl={l:i};if(!an[l.typ]){an[l.typ]=true;$("t"+l.typ).checked=true}mengen();
+  const T=["Mo","Di","Mi","Do","Fr","Sa","So"],mw=Math.max(...l.wd),wt=l.wd.filter(v=>v>.15*mw).length;
+  auf(`<h2>${nr(l)} ${esc(l.name)}</h2><div class="m">Je Richtung im Schnitt ${tk(l.n)}${wt<7?" · vor allem "+T.filter((_,j)=>l.wd[j]>.15*mw).join(", "):""}</div><ul>${l.best.map(s=>`<li><button data-s="${s}"><span></span><span>${esc(ST[s].name)}</span><small>${ST[s].land}</small></button></li>`).join("")}</ul>${l.st.length>l.best.length?`<div class="m" style="margin-top:8px">Einzelne Fahrten halten auch anderswo, insgesamt an ${l.st.length} Orten.</div>`:""}`);
+  if(bleib)zeichne();else passe(l.st)}
+function passe(st){const x=st.map(s=>ST[s].x),y=st.map(s=>ST[s].y);rahmen(Math.min(...x),Math.min(...y),Math.max(...x),Math.max(...y))}
+function zeigOrt(i,hin){const s=ST[i],ids=s.l.filter(q=>an[LN[q].typ]);hl=new Set(ids);wahl={s:i};mengen();const z=new Set(ids.flatMap(q=>LN[q].st));z.delete(i);
+  liste(s.name,`${ids.length} ${ids.length===1?"Linie":"Linien"}, ohne Umsteigen zu ${z.size} Halten in ${new Set([...z].map(q=>ST[q].land)).size} Ländern`,ids);if(hin&&ids.length)passe([i,...z]);else zeichne()}
+$("inh").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.id==="x")return zu();if(b.dataset.l)zeigLinie(+b.dataset.l);else if(b.dataset.s)zeigOrt(+b.dataset.s,true)});
+const no=s=>s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"");
+$("s").addEventListener("input",()=>{const q=no($("s").value.trim());if(!q)return zu();
+  const L=LN.filter(l=>no(l.nr).startsWith(q)||q.length>2&&no(l.name).includes(q)).sort((a,b)=>(no(b.nr)===q)-(no(a.nr)===q)||b.n-a.n).slice(0,25),S=ST.filter(s=>q.length>1&&(no(s.name).includes(q)||no(s.ort).includes(q))).sort((a,b)=>b.n-a.n).slice(0,12);
+  auf(L.length+S.length?`<ul style="margin-top:26px">${S.map(s=>`<li><button data-s="${s.i}"><span></span><span>${esc(s.name)}</span><small>${s.land} · ${s.l.length} ${s.l.length===1?"Linie":"Linien"}</small></button></li>`).join("")}${L.map(l=>zl(l.i)).join("")}</ul>`:`<div class="m" style="padding-right:36px">Nichts gefunden. Suche nach einem Ort wie «Bern» oder einer Nummer wie «N872».</div>`)});
+[0,1,2].forEach(t=>$("t"+t).addEventListener("change",()=>{an[t]=$("t"+t).checked;mengen();zeichne()}));
+$("plus").onclick=()=>zoom(W/2,H/2,1.8);$("minus").onclick=()=>zoom(W/2,H/2,1/1.8);
+$("eu").onclick=()=>W<700?rahmen(mx(-6),my(57),mx(22),my(38)):rahmen(mx(-9.5),my(60),mx(29),my(37));$("ch").onclick=()=>rahmen(mx(5.7),my(48),mx(10.8),my(45.7));
+$("zahl").textContent=`${LN.length} Linien, ${ST.length} Halte`;
+addEventListener("resize",gr);mengen();gr();$("eu").onclick();
+</script></body></html>
