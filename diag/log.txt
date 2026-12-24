@@ -1,5 +1,0 @@
--rw-r--r-- 1 runner runner 35474026 Dec 24 05:25 /tmp/flix.zip
-{'agency_id': 'FLIXBUS-eu', 'route_id': '3000B', 'route_short_name': 'FlixBus 3000B', 'route_long_name': 'Helsinki - Turku', 'route_type': '3', 'route_desc': '', 'route_url': '', 'route_color': '73D700', 'route_text_color': 'FFFFFF', 'bikes_allowed': '', 'route_sort_order': ''} {'FLIXBUS-eu': 'FlixBus-eu', 'FLIXTRAIN-eu': 'FlixTrain-eu'}
-Muster 4341 Fahrten ohne shape 4364 shapes 4037
-Punkte je shape median 600 max 4316 mittlerer Punktabstand m median 502.23387529439833 90% 1099.6336095169625
-Punkte gesamt 3021251 verschiedene 475075 mehrfach genutzt 370009
