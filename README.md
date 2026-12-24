@@ -134,8 +134,10 @@ Linie der Tag mit dem drittgrössten Angebot aus rund zehn Wochen, damit Bausper
 Alles läuft im Workflow *Fahrplan-Links* mit.
 
 **Grenzgürtel:** `pipeline/guertel.py` (Workflow «Grenzgürtel», wöchentlich) rechnet Linien im Ausland bis rund 20 km von der Grenze;
-Städte bis 30 km kommen ganz mit. Gebiet, Fahrpläne und Links stehen in `config/guertel.json`. Je Gürtel entstehen zwei Teile
+grössere Städte bis 30 km kommen ganz mit. Gebiet, Fahrpläne und Links stehen in `config/guertel.json`. Je Gürtel entstehen zwei Teile
 (`<id>` und `<id>-bahn`) mit eigenem Fahrplan (`muster.json.gz`), den `takt.py` nur dort verwendet. Ein weiterer Gürtel = ein Eintrag.
+Busse und Trams, die zu mindestens 95 % in einem Gürtel fahren, kommen nur noch von dort (Regel `ausland` in `config/teilregionen.json`),
+grenzüberschreitende Linien und die TPG bleiben im Schweizer Teil.
 
 **Fahrtrichtung in Schlaufen:** Der Fahrplan nennt nur die Halte. Wie herum eine Schlaufe gefahren wird, liest
 `pipeline/schlaufen.py` aus der Reihenfolge der Wege in den OSM-Linien; `takt.py` setzt danach die Pfeile (`einweg`).

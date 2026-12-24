@@ -1,5 +1,5 @@
 {
- "_info": "Gürtel jenseits der Landesgrenze, gerechnet von pipeline/guertel.py (Workflow «Grenzgürtel»). gebiet = Vieleck [lon, lat]; dabei sind Linien mit mindestens zwei Halten im Gürtel: bis km von der Schweizer Grenze oder im Umkreis stadt_umkreis_km einer Stadt, die höchstens stadt_km entfernt ist. fahrplaene: GTFS der Betreiber, Fahrweg aus shapes.txt auf die OSM-Strassen gelegt. osm_netze: Netze ohne offenen Fahrplan, Verlauf aus OSM. schule: Linien, deren Name darauf passt, bleiben weg.",
+ "_info": "Gürtel jenseits der Landesgrenze, gerechnet von pipeline/guertel.py (Workflow «Grenzgürtel»). gebiet = Vieleck [lon, lat]; dabei sind Linien mit mindestens zwei Halten im Gürtel: bis km von der Schweizer Grenze oder im Umkreis stadt_umkreis_km einer Stadt, die höchstens stadt_km entfernt ist. fahrplaene: GTFS der Betreiber, Fahrweg aus shapes.txt auf die OSM-Strassen gelegt. osm_netze: Netze ohne offenen Fahrplan, Verlauf aus OSM. schule: Linien, deren Name darauf passt, bleiben weg. stadt_einwohner: Städte am Rand erst ab dieser Grösse. agentur: Fahrplan eines Verbunds, Betreiber je Linie aus agency.txt (betreiber = Umbenennung, ausser = weglassen). osm_netz: Netz in OSM, aus dem die Linienfarbe kommt, wenn der Fahrplan keine nennt. Jede Linie gehört zu dem Gürtel, in dem sie die meisten Halte hat. arten: nur diese route_type (Fluo: 204 = reguläre Linien, 712/713 = Schulkurse).",
  "guertel": [
   {
    "id": "jurabogen",
@@ -149,6 +149,479 @@
    "bahn": {
     "netz": "^TER ",
     "link": "https://www.ter.sncf.com/"
+   },
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
+  },
+  {
+   "id": "savoyen",
+   "name": "Frankreich: Savoyen (Annemasse – Thonon – Annecy – Chamonix)",
+   "km": 20,
+   "stadt_km": 30,
+   "stadt_umkreis_km": 7,
+   "stadt_einwohner": 15000,
+   "gebiet": [
+    [
+     5.8,
+     46.02
+    ],
+    [
+     5.83,
+     46.1
+    ],
+    [
+     5.97,
+     46.135
+    ],
+    [
+     6.1,
+     46.15
+    ],
+    [
+     6.3,
+     46.3
+    ],
+    [
+     6.45,
+     46.42
+    ],
+    [
+     6.82,
+     46.42
+    ],
+    [
+     6.95,
+     46.3
+    ],
+    [
+     7.1,
+     46.0
+    ],
+    [
+     7.1,
+     45.7
+    ],
+    [
+     5.8,
+     45.7
+    ]
+   ],
+   "bbox": [
+    45.6,
+    5.7,
+    46.5,
+    7.15
+   ],
+   "osm": [
+    "france/rhone-alpes"
+   ],
+   "fahrplaene": [
+    {
+     "id": "tac",
+     "url": "https://transport.data.gouv.fr/resources/76779/download",
+     "name": "TAC Annemasse",
+     "link": "https://www.tac-mobilites.fr/",
+     "lizenz": "Licence Ouverte"
+    },
+    {
+     "id": "start",
+     "url": "https://transport.data.gouv.fr/resources/84108/download",
+     "name": "STAR'T Thonon",
+     "link": "https://www.star-t.fr/",
+     "lizenz": "ODbL",
+     "osm_netz": "Star'T"
+    },
+    {
+     "id": "sibra",
+     "url": "https://transport.data.gouv.fr/resources/80100/download",
+     "name": "Sibra Annecy",
+     "link": "https://www.sibra.fr/",
+     "lizenz": "ODbL",
+     "osm_netz": "^Sibra$",
+     "schule": "$^"
+    },
+    {
+     "id": "arvi",
+     "url": "https://transport.data.gouv.fr/resources/83578/download",
+     "name": "ARV'i Cluses",
+     "link": "https://www.2ccam.fr/",
+     "lizenz": "Licence Ouverte"
+    },
+    {
+     "id": "chamonix",
+     "url": "https://transport.data.gouv.fr/resources/82663/download",
+     "name": "Chamonix Mobilité",
+     "link": "https://www.chamonix-mobilite.com/",
+     "lizenz": "Licence Ouverte"
+    },
+    {
+     "id": "jybus",
+     "url": "https://transport.data.gouv.fr/resources/80092/download",
+     "name": "J'ybus Rumilly",
+     "link": "https://www.jybus.fr/",
+     "lizenz": "Licence Ouverte"
+    },
+    {
+     "id": "hs74",
+     "url": "https://transport.data.gouv.fr/resources/80964/download",
+     "name": "Cars Région Haute-Savoie",
+     "link": "https://www.auvergnerhonealpes.fr/carsregion",
+     "lizenz": "ODbL"
+    },
+    {
+     "id": "express",
+     "url": "https://transport.data.gouv.fr/resources/83112/download",
+     "name": "Cars Région Express",
+     "link": "https://www.auvergnerhonealpes.fr/carsregion",
+     "lizenz": "ODbL"
+    },
+    {
+     "id": "sncf",
+     "url": "https://transport.data.gouv.fr/resources/83582/download",
+     "name": "SNCF Voyageurs",
+     "link": "https://www.ter.sncf.com/",
+     "lizenz": "ODbL",
+     "nur_kurse": true
+    }
+   ],
+   "osm_netze": [
+    {
+     "netz": "^EVA'D$",
+     "name": "ÉVA'D Évian",
+     "link": "https://www.evad.fr/"
+    },
+    {
+     "netz": "^Proxim'iTi$",
+     "name": "Proxim iTi",
+     "link": "https://www.proximiti.fr/"
+    }
+   ],
+   "bahn": {
+    "netz": "^TER ",
+    "link": "https://www.ter.sncf.com/"
+   },
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
+  },
+  {
+   "id": "elsass",
+   "name": "Frankreich: Elsass (Saint-Louis – Mulhouse)",
+   "km": 20,
+   "stadt_km": 30,
+   "stadt_umkreis_km": 7,
+   "stadt_einwohner": 15000,
+   "gebiet": [
+    [
+     7.02,
+     47.8
+    ],
+    [
+     7.03,
+     47.6
+    ],
+    [
+     7.13,
+     47.52
+    ],
+    [
+     7.13,
+     47.42
+    ],
+    [
+     7.6,
+     47.4
+    ],
+    [
+     7.6,
+     47.6
+    ],
+    [
+     7.53,
+     47.72
+    ],
+    [
+     7.56,
+     47.85
+    ],
+    [
+     7.6,
+     48.05
+    ],
+    [
+     6.9,
+     48.05
+    ]
+   ],
+   "bbox": [
+    47.4,
+    6.85,
+    48.05,
+    7.65
+   ],
+   "osm": [
+    "france/alsace"
+   ],
+   "fahrplaene": [
+    {
+     "id": "distribus",
+     "url": "https://transport.data.gouv.fr/resources/80437/download",
+     "name": "Distribus",
+     "link": "https://www.distribus.com/",
+     "lizenz": "Licence Ouverte",
+     "osm_netz": "Distribus"
+    },
+    {
+     "id": "solea",
+     "url": "https://transport.data.gouv.fr/resources/80787/download",
+     "name": "Soléa",
+     "link": "https://www.solea.info/",
+     "lizenz": "Licence Ouverte",
+     "osm_netz": "Soléa"
+    },
+    {
+     "id": "fluo68",
+     "url": "https://transport.data.gouv.fr/resources/80419/download",
+     "name": "Fluo Grand Est",
+     "link": "https://www.fluo.grandest.fr/",
+     "lizenz": "Licence Ouverte",
+     "osm_netz": "(?i)fluo",
+     "arten": [
+      "204"
+     ]
+    },
+    {
+     "id": "sncf",
+     "url": "https://transport.data.gouv.fr/resources/83582/download",
+     "name": "SNCF Voyageurs",
+     "link": "https://www.ter.sncf.com/",
+     "lizenz": "ODbL",
+     "nur_kurse": true
+    }
+   ],
+   "osm_netze": [],
+   "bahn": {
+    "netz": "^TER Grand Est",
+    "link": "https://www.ter.sncf.com/"
+   },
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
+  },
+  {
+   "id": "hochrhein",
+   "name": "Deutschland: Hochrhein (Lörrach – Müllheim – Waldshut)",
+   "km": 20,
+   "stadt_km": 30,
+   "stadt_umkreis_km": 7,
+   "stadt_einwohner": 15000,
+   "gebiet": [
+    [
+     7.6,
+     47.45
+    ],
+    [
+     7.6,
+     47.6
+    ],
+    [
+     7.53,
+     47.72
+    ],
+    [
+     7.56,
+     47.85
+    ],
+    [
+     7.6,
+     48.05
+    ],
+    [
+     8.4,
+     48.05
+    ],
+    [
+     8.4,
+     47.45
+    ]
+   ],
+   "bbox": [
+    47.45,
+    7.5,
+    48.05,
+    8.6
+   ],
+   "osm": [
+    "germany/baden-wuerttemberg/freiburg-regbez"
+   ],
+   "fahrplaene": [
+    {
+     "id": "rvl",
+     "url": "https://www.nvbw.de/fileadmin/user_upload/service/open_data/fahrplandaten_mit_liniennetz/rvl.zip",
+     "name": "RVL Lörrach",
+     "link": "https://www.rvl-online.de/",
+     "lizenz": "ODbL (NVBW)",
+     "agentur": true,
+     "ausser": "flix|ersatz|publikation|^sbb|^db |schweizerische|thurbo|^bvb$|postauto|schaffhausen|kursbuch",
+     "betreiber": {
+      "SWK_B": "Stadtwerke Konstanz",
+      "SBG": "Südbadenbus",
+      "rab": "RAB",
+      "Süd Weil am Rhein Lörrach": "SWEG",
+      "SWEG Bus GmbH/Metro Cars SAS": "SWEG",
+      "MOVE": "move",
+      "Stadtverkehr Singen": "Stadtwerke Singen"
+     },
+     "osm_netz": "Lörrach"
+    },
+    {
+     "id": "wtv",
+     "url": "https://www.nvbw.de/fileadmin/user_upload/service/open_data/fahrplandaten_mit_liniennetz/wtv.zip",
+     "name": "WTV Waldshut",
+     "link": "https://www.wtv-online.de/",
+     "lizenz": "ODbL (NVBW)",
+     "agentur": true,
+     "ausser": "flix|ersatz|publikation|^sbb|^db |schweizerische|thurbo|^bvb$|postauto|schaffhausen|kursbuch",
+     "betreiber": {
+      "SWK_B": "Stadtwerke Konstanz",
+      "SBG": "Südbadenbus",
+      "rab": "RAB",
+      "Süd Weil am Rhein Lörrach": "SWEG",
+      "SWEG Bus GmbH/Metro Cars SAS": "SWEG",
+      "MOVE": "move",
+      "Stadtverkehr Singen": "Stadtwerke Singen"
+     },
+     "osm_netz": "Waldshut"
+    },
+    {
+     "id": "rvf",
+     "url": "https://www.nvbw.de/fileadmin/user_upload/service/open_data/fahrplandaten_mit_liniennetz/rvf.zip",
+     "name": "RVF Freiburg",
+     "link": "https://www.rvf.de/",
+     "lizenz": "ODbL (NVBW)",
+     "agentur": true,
+     "ausser": "flix|ersatz|publikation|^sbb|^db |schweizerische|thurbo|^bvb$|postauto|schaffhausen|kursbuch",
+     "betreiber": {
+      "SWK_B": "Stadtwerke Konstanz",
+      "SBG": "Südbadenbus",
+      "rab": "RAB",
+      "Süd Weil am Rhein Lörrach": "SWEG",
+      "SWEG Bus GmbH/Metro Cars SAS": "SWEG",
+      "MOVE": "move",
+      "Stadtverkehr Singen": "Stadtwerke Singen"
+     },
+     "osm_netz": "Freiburg"
+    }
+   ],
+   "osm_netze": [],
+   "bahn": {
+    "netz": "Lörrach|Waldshut|Freiburg",
+    "link": "https://www.bahn.de/"
+   },
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
+  },
+  {
+   "id": "bodensee",
+   "name": "Deutschland: Hegau – Bodensee – Oberschwaben",
+   "km": 20,
+   "stadt_km": 30,
+   "stadt_umkreis_km": 7,
+   "stadt_einwohner": 15000,
+   "gebiet": [
+    [
+     8.4,
+     47.45
+    ],
+    [
+     8.4,
+     48.2
+    ],
+    [
+     10.1,
+     48.2
+    ],
+    [
+     10.1,
+     47.58
+    ],
+    [
+     9.74,
+     47.53
+    ],
+    [
+     9.4,
+     47.45
+    ]
+   ],
+   "bbox": [
+    47.45,
+    8.3,
+    48.2,
+    10.2
+   ],
+   "osm": [
+    "germany/baden-wuerttemberg/freiburg-regbez",
+    "germany/baden-wuerttemberg/tuebingen-regbez",
+    "germany/bayern/schwaben"
+   ],
+   "fahrplaene": [
+    {
+     "id": "vhb",
+     "url": "https://www.nvbw.de/fileadmin/user_upload/service/open_data/fahrplandaten_mit_liniennetz/vhb.zip",
+     "name": "VHB Hegau-Bodensee",
+     "link": "https://www.vhb-info.de/",
+     "lizenz": "ODbL (NVBW)",
+     "agentur": true,
+     "ausser": "flix|ersatz|publikation|^sbb|^db |schweizerische|thurbo|^bvb$|postauto|schaffhausen|kursbuch",
+     "betreiber": {
+      "SWK_B": "Stadtwerke Konstanz",
+      "SBG": "Südbadenbus",
+      "rab": "RAB",
+      "Süd Weil am Rhein Lörrach": "SWEG",
+      "SWEG Bus GmbH/Metro Cars SAS": "SWEG",
+      "MOVE": "move",
+      "Stadtverkehr Singen": "Stadtwerke Singen"
+     },
+     "osm_netz": "Hegau"
+    },
+    {
+     "id": "bodo",
+     "url": "https://www.nvbw.de/fileadmin/user_upload/service/open_data/fahrplandaten_mit_liniennetz/bodo.zip",
+     "name": "bodo",
+     "link": "https://www.bodo.de/",
+     "lizenz": "ODbL (NVBW)",
+     "agentur": true,
+     "ausser": "flix|ersatz|publikation|^sbb|^db |schweizerische|thurbo|^bvb$|postauto|schaffhausen|kursbuch",
+     "betreiber": {
+      "SWK_B": "Stadtwerke Konstanz",
+      "SBG": "Südbadenbus",
+      "rab": "RAB",
+      "Süd Weil am Rhein Lörrach": "SWEG",
+      "SWEG Bus GmbH/Metro Cars SAS": "SWEG",
+      "MOVE": "move",
+      "Stadtverkehr Singen": "Stadtwerke Singen"
+     },
+     "osm_netz": "Oberschwaben"
+    },
+    {
+     "id": "move",
+     "url": "https://www.nvbw.de/fileadmin/user_upload/service/open_data/fahrplandaten_mit_liniennetz/move.zip",
+     "name": "move Schwarzwald-Baar-Heuberg",
+     "link": "https://www.mein-move.de/",
+     "lizenz": "ODbL (NVBW)",
+     "agentur": true,
+     "ausser": "flix|ersatz|publikation|^sbb|^db |schweizerische|thurbo|^bvb$|postauto|schaffhausen|kursbuch",
+     "betreiber": {
+      "SWK_B": "Stadtwerke Konstanz",
+      "SBG": "Südbadenbus",
+      "rab": "RAB",
+      "Süd Weil am Rhein Lörrach": "SWEG",
+      "SWEG Bus GmbH/Metro Cars SAS": "SWEG",
+      "MOVE": "move",
+      "Stadtverkehr Singen": "Stadtwerke Singen"
+     },
+     "osm_netz": "Schwarzwald"
+    }
+   ],
+   "osm_netze": [],
+   "bahn": {
+    "netz": "Hegau|Oberschwaben|Schwarzwald",
+    "link": "https://www.bahn.de/"
    },
    "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
   }

@@ -65,14 +65,15 @@
   ],
   "regeln": [
     {
-      "name": "Französische Netze an der Grenze kommen vollständig aus guertel.py; der Auszug Schweiz kennt nur einzelne Linien davon",
-      "region": "guertel",
-      "betreiber": "mobigo|cars région (ain|express)|optymo|territoire de belfort|évolity|duobus|mobi'vals"
-    },
-    {
       "name": "Fernbusse am Namen erkennen (an der Grenze abgeschnittene Linien wären sonst «kurz»)",
       "region": "fernbus",
       "linienname": "\\b(flixbus|blablacar|eurolines)\\b"
+    },
+    {
+      "name": "Busse und Trams, die (fast) ganz in einem Grenzgürtel fahren, kommen aus guertel.py; TPG-Linien im Pays de Gex und Genevois bleiben hier",
+      "region": "guertel",
+      "ausland": 0.95,
+      "ausser_betreiber": "^tpg$"
     },
     {
       "name": "Längenberg/Schwarzenburg gehört zu Bern (gemeinsame Strecke mit Bernmobil in Köniz)",

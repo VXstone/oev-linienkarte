@@ -25,7 +25,7 @@ env:
 jobs:
   rechnen:
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
         with:
@@ -74,7 +74,8 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: data/raw/guertel-osm
-          key: guertel-osm-${{ steps.woche.outputs.w }}-${{ hashFiles('config/guertel.json') }}
+          key: guertel-osm-${{ steps.woche.outputs.w }}-${{ github.run_id }}
+          restore-keys: guertel-osm-${{ steps.woche.outputs.w }}-
 
       - name: Rechnen
         run: |
@@ -108,11 +109,12 @@ jobs:
               while read -r q url; do curl -fsSL --retry 5 --retry-all-errors -m 300 -o data/raw/$id/$q.zip "$url" || { echo "::warning::Fahrplan $q nicht geladen"; rm -f data/raw/$id/$q.zip; }; done
             ls -l data/raw/$id $osm
             echo "::endgroup::"
-            uv run --project tools/transitforge python pipeline/guertel.py $id --pbf $osm --gtfs data/raw/$id --loom-bin tools/loom-bin
+            uv run --project tools/transitforge python pipeline/guertel.py $id --pbf $osm --gtfs data/raw/$id --loom-bin tools/loom-bin || { echo "::error::Gürtel $id fehlgeschlagen"; echo "$id" >> data/raw/fehler.txt; }
           done < data/raw/liste.txt
           uv run --project tools/transitforge python pipeline/farben_neu.py
 
       - name: Ergebnis einchecken
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "linienkarte-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -121,3 +123,6 @@ jobs:
           git commit -m "Grenzgürtel gerechnet ($(date -u +%Y-%m-%d))"
           git pull --rebase origin main
           git push
+
+      - name: Fehler melden
+        run: test ! -f data/raw/fehler.txt || { cat data/raw/fehler.txt; exit 1; }

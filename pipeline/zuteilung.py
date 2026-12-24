@@ -53,6 +53,13 @@ def nach_regel(L, regeln):
             continue
         if r.get("nummern") and L["ref"] not in r["nummern"]:
             continue
+        if r.get("ausser_betreiber") and re.search(r["ausser_betreiber"], L["betreiber"], re.I):
+            continue
+        if r.get("ausland"):
+            import grenze
+            z = [grenze.guertel((x + .5) * ZELLE[1], (y + .5) * ZELLE[0]) is not None for y, x in L["zellen"]]
+            if L["mode"] not in ("bus", "tram") or sum(z) < r["ausland"] * len(z):
+                continue
         if r.get("gebiet"):
             s, w, n, e = r["gebiet"]
             drin = sum(1 for y, x in L["zellen"] if s <= y * ZELLE[0] <= n and w <= x * ZELLE[1] <= e)
