@@ -69,6 +69,13 @@ jobs:
           cd tools/transitforge && uv sync --frozen
 
       # ---------- Daten und Rechnung je Gürtel ----------
+      - id: woche
+        run: echo "w=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: data/raw/guertel-osm
+          key: guertel-osm-${{ steps.woche.outputs.w }}-${{ hashFiles('config/guertel.json') }}
+
       - name: Rechnen
         run: |
           which osmium || { sudo apt-get update -q && sudo apt-get install -y -q osmium-tool; }
@@ -83,21 +90,25 @@ jobs:
           cat data/raw/liste.txt
           while read -r id box auszuege; do
             echo "::group::$id: Daten holen"
-            rm -rf data/raw/teile data/raw/$id; mkdir -p data/raw/teile data/raw/$id
+            rm -rf data/raw/teile data/raw/$id; mkdir -p data/raw/teile data/raw/$id data/raw/guertel-osm
+            osm=data/raw/guertel-osm/$id.osm.pbf
             for g in $auszuege; do
+              [ -f $osm ] && break
               n=$(basename $g)
-              curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o data/raw/$n.pbf https://download.geofabrik.de/europe/$g-latest.osm.pbf
+              # Geofabrik weist einzelne Rechner von GitHub zeitweise ab; dann der Auszug von OpenStreetMap France (nur Frankreich)
+              curl -fsSL --retry 2 --retry-delay 20 --retry-all-errors -o data/raw/$n.pbf https://download.geofabrik.de/europe/$g-latest.osm.pbf ||
+                curl -fsSL --retry 4 --retry-delay 20 --retry-all-errors -o data/raw/$n.pbf https://download.openstreetmap.fr/extracts/europe/$(echo $g | tr - _)-latest.osm.pbf
               osmium extract -b $box -s smart -S types=route data/raw/$n.pbf -o data/raw/x.pbf -O
               osmium tags-filter data/raw/x.pbf w/highway w/railway n/place=city,town nw/public_transport n/highway=bus_stop n/railway \
                 r/route=bus,tram,trolleybus,train,light_rail -o data/raw/teile/$n.osm.pbf -O
               rm -f data/raw/$n.pbf data/raw/x.pbf
             done
-            osmium merge data/raw/teile/*.osm.pbf -o data/raw/$id.osm.pbf -O
+            [ -f $osm ] || osmium merge data/raw/teile/*.osm.pbf -o $osm -O
             python3 -c "import json,sys;[print(q['id'],q['url']) for g in json.load(open('config/guertel.json'))['guertel'] if g['id']==sys.argv[1] for q in g['fahrplaene']]" $id |
               while read -r q url; do curl -fsSL --retry 5 --retry-all-errors -m 300 -o data/raw/$id/$q.zip "$url" || { echo "::warning::Fahrplan $q nicht geladen"; rm -f data/raw/$id/$q.zip; }; done
-            ls -l data/raw/$id data/raw/$id.osm.pbf
+            ls -l data/raw/$id $osm
             echo "::endgroup::"
-            uv run --project tools/transitforge python pipeline/guertel.py $id --pbf data/raw/$id.osm.pbf --gtfs data/raw/$id --loom-bin tools/loom-bin
+            uv run --project tools/transitforge python pipeline/guertel.py $id --pbf $osm --gtfs data/raw/$id --loom-bin tools/loom-bin
           done < data/raw/liste.txt
           uv run --project tools/transitforge python pipeline/farben_neu.py
 
