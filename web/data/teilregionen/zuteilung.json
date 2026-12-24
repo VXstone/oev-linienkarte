@@ -4,14 +4,14 @@
   {
    "id": "genf-waadt",
    "name": "Genf – Waadt",
-   "linien": 244,
+   "linien": 242,
    "selten": 22,
    "fern": false
   },
   {
    "id": "fribourg-chablais",
    "name": "Fribourg – Chablais",
-   "linien": 139,
+   "linien": 138,
    "selten": 21,
    "fern": false
   },
@@ -32,7 +32,7 @@
   {
    "id": "basel",
    "name": "Basel – Nordwestschweiz",
-   "linien": 135,
+   "linien": 130,
    "selten": 13,
    "fern": false
   },
@@ -46,14 +46,14 @@
   {
    "id": "zuerich-aargau",
    "name": "Zürich – Aargau",
-   "linien": 449,
-   "selten": 114,
+   "linien": 438,
+   "selten": 112,
    "fern": false
   },
   {
    "id": "ostschweiz",
    "name": "Ostschweiz",
-   "linien": 268,
+   "linien": 264,
    "selten": 24,
    "fern": false
   },
@@ -72,7 +72,7 @@
    "fern": true
   }
  ],
- "schnitt_promille": 9.4,
+ "schnitt_promille": 13.9,
  "grenzwerte": {
   "max_linien": 450,
   "max_schnitt_promille": 5
@@ -80,17 +80,31 @@
  "schnitte": [
   {
    "zwischen": [
-    "fribourg-chablais",
-    "genf-waadt"
-   ],
-   "zellen": 277
-  },
-  {
-   "zwischen": [
     "genf-waadt",
     "guertel"
    ],
-   "zellen": 263
+   "zellen": 377
+  },
+  {
+   "zwischen": [
+    "fribourg-chablais",
+    "genf-waadt"
+   ],
+   "zellen": 257
+  },
+  {
+   "zwischen": [
+    "guertel",
+    "zuerich-aargau"
+   ],
+   "zellen": 189
+  },
+  {
+   "zwischen": [
+    "basel",
+    "guertel"
+   ],
+   "zellen": 171
   },
   {
    "zwischen": [
@@ -115,6 +129,13 @@
   },
   {
    "zwischen": [
+    "guertel",
+    "ostschweiz"
+   ],
+   "zellen": 54
+  },
+  {
+   "zwischen": [
     "graubuenden-tessin",
     "zentralschweiz"
    ],
@@ -129,17 +150,17 @@
   },
   {
    "zwischen": [
-    "basel",
-    "zuerich-aargau"
-   ],
-   "zellen": 45
-  },
-  {
-   "zwischen": [
     "fribourg-chablais",
     "wallis"
    ],
    "zellen": 40
+  },
+  {
+   "zwischen": [
+    "basel",
+    "zuerich-aargau"
+   ],
+   "zellen": 21
   },
   {
    "zwischen": [
@@ -154,6 +175,13 @@
     "zentralschweiz"
    ],
    "zellen": 5
+  },
+  {
+   "zwischen": [
+    "fribourg-chablais",
+    "guertel"
+   ],
+   "zellen": 3
   },
   {
    "zwischen": [
@@ -178,9 +206,50 @@
   }
  ],
  "warnungen": [
-  "geschnittene gemeinsame Strecke 9.4 ‰ (Grenze 5 ‰)"
+  "geschnittene gemeinsame Strecke 13.9 ‰ (Grenze 5 ‰)"
  ],
- "neu": [],
+ "neu": [
+  {
+   "linie": "X33",
+   "betreiber": "Cars Région Express",
+   "name": [
+    "Ligne X33 : Bellegarde - Gare Routière → Farges → Divonne-les-Bains - Ancienne gare"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "D",
+   "betreiber": "Régie des Transports du Territoire de Belfort",
+   "name": [
+    "DTGM (Delle Cité scolaire Jules Ferry → Morvillars → Gare TGV )"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "A60",
+   "betreiber": "Cars Région Ain",
+   "name": [
+    "Ligne A60 : Gex -> Bourg-En-Bresse"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "LR 306",
+   "betreiber": "Mobigo",
+   "name": [
+    "Morez <> Bois d'Amont"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "37",
+   "betreiber": "Régie des Transports du Territoire de Belfort",
+   "name": [
+    "Bus 37: Delle Gare => Mésange"
+   ],
+   "teilregion": "guertel"
+  }
+ ],
  "verschwunden": [
   "bus_ASm_5",
   "bus_ASm_7",
