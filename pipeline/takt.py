@@ -249,8 +249,10 @@ def main():
     ap.add_argument("--schlaufen", default="data/work/schlaufen.json", help="Fahrtrichtung aus OSM (schlaufen.py)")
     ap.add_argument("--zeigen", action="store_true", help="Widersprüche zwischen Fahrplan und OSM ausgeben")
     a = ap.parse_args()
-    M = json.load(gzip.open(a.muster, "rt", encoding="utf-8"))
-    H = M["halte"]
+    # Teile im Ausland (guertel.py) bringen ihren eigenen Fahrplan mit; er gilt nur dort, der schweizerische nur in den andern
+    quellen = {None: json.load(gzip.open(a.muster, "rt", encoding="utf-8"))}
+    for f in sorted(pathlib.Path(a.teile).glob("*/muster.json.gz")):
+        quellen[f.parent.name] = json.load(gzip.open(f, "rt", encoding="utf-8"))
     alias = {}
     for f in ("config/betreiber_auto.json", "config/betreiber.json"):
         if pathlib.Path(f).exists():
@@ -279,7 +281,7 @@ def main():
                     li.setdefault(i, Linie(LN[i])).dazu(k, p["from"], p["to"], l, c[0], c[-1])
         teile[d.name] = (ka, li, geo)
         for x in li.values():
-            x.ohne_halt = ohne_halt
+            x.ohne_halt, x.quelle = ohne_halt, d.name if d.name in quellen else None
         alle += [(x, namen, i) for i, x in li.items()]
     nach, zweit = collections.defaultdict(list), collections.defaultdict(list)
     for x, namen, i in alle:
@@ -300,7 +302,7 @@ def main():
             zweit[art(x.L["mode"]), t].append(x)
     treffer = ohne = 0
     fehl, nachts = collections.Counter(), collections.Counter()
-    for nr, mo, wer, desc, _, folge, w in M["muster"]:
+    for quelle, H, (nr, mo, wer, desc, _, folge, w) in ((q, M["halte"], z) for q, M in quellen.items() for z in M["muster"]):
         n, g, wer = nummer(nr), nummer(KURZ.get(desc, desc)), kanon(wer)
         stufen = [nach.get((mo, n))]
         if mo in ("train", "funi", "seil"):
@@ -313,6 +315,8 @@ def main():
         best = None
         for kand in stufen:
             for x in kand or ():
+                if x.quelle != quelle:
+                    continue
                 ks = [x.halt((H[h][2], H[h][1]), H[h][0], x.namen, FANG[mo]) for h in folge]
                 t = len({k for k in ks if k})
                 if t < 2 or t / len(folge) < (.3 if mo == "train" else .5):
@@ -383,7 +387,7 @@ def main():
         seite = collections.defaultdict(dict)
         for i, x in li.items():
             fest = {k: einweg[k][ka[k].index(i)] for k in x.kanten if k in einweg}
-            for v, z in einseitig(x, H, geo, fest).items():
+            for v, z in einseitig(x, quellen[x.quelle]["halte"], geo, fest).items():
                 seite[v][i] = z
         json.dump({"n": len(ka), "profile": liste, "kanten": kanten, "einweg": einweg, "einseitig": seite}, open(base / t / "takt.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         leer = sum(1 for x in li.values() if x.n for k in x.kanten if k not in x.n)

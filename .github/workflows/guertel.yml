@@ -1,0 +1,112 @@
+name: Grenzgürtel
+
+# Linien im Ausland nahe der Schweizer Grenze (config/guertel.json, pipeline/guertel.py). Danach läuft «Fahrplan-Links» (Kurse).
+on:
+  workflow_dispatch:
+    inputs:
+      guertel:
+        description: "Nur dieser Gürtel (ID). Leer = alle"
+        required: false
+        default: ""
+  schedule:
+    - cron: "41 5 * * 1"   # montags, nach «Regionen rechnen»
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regionen-rechnen      # schreibt dieselben Verzeichnisdateien
+  cancel-in-progress: false
+
+env:
+  LOOM_SHA: 1e4757838104d1e4d22186c9b77d5fc4b98681a0
+  TRANSITFORGE_SHA: 582bd36e750c7ced06a74f91c5534e6ac86d7f79
+
+jobs:
+  rechnen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      # ---------- LOOM (topo, loom, transitmap) ----------
+      - name: Pakete für LOOM (Solver CBC, libzip)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends cmake g++ coinor-libcbc-dev libzip-dev
+
+      - name: LOOM aus dem Cache
+        id: loomcache
+        uses: actions/cache@v4
+        with:
+          path: tools/loom-bin
+          key: loom-${{ env.LOOM_SHA }}-cbc-${{ hashFiles('patches/loom-*.patch') }}
+
+      - name: LOOM bauen
+        if: steps.loomcache.outputs.cache-hit != 'true'
+        run: |
+          git clone --recurse-submodules https://github.com/ad-freiburg/loom.git tools/loom
+          git -C tools/loom checkout "$LOOM_SHA"
+          git -C tools/loom submodule update --init --recursive
+          for p in patches/loom-*.patch; do git -C tools/loom apply "$PWD/$p"; done
+          cmake -S tools/loom -B tools/loom/build -DCMAKE_BUILD_TYPE=Release
+          make -C tools/loom/build -j"$(nproc)" topo loom transitmap
+          mkdir -p tools/loom-bin
+          cp tools/loom/build/topo tools/loom/build/loom tools/loom/build/transitmap tools/loom-bin/
+
+      # ---------- TransitForge ----------
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+
+      - name: TransitForge holen
+        run: |
+          git clone https://github.com/EPFL-LASUR/transitforge.git tools/transitforge
+          git -C tools/transitforge checkout "$TRANSITFORGE_SHA"
+          # pip scheitert an der Abhängigkeit dataclasses>=0.8; mit der Sperrdatei klappt es
+          cd tools/transitforge && uv sync --frozen
+
+      # ---------- Daten und Rechnung je Gürtel ----------
+      - name: Rechnen
+        run: |
+          which osmium || { sudo apt-get update -q && sudo apt-get install -y -q osmium-tool; }
+          mkdir -p data/raw
+          python3 - "${{ github.event.inputs.guertel }}" <<'PY' > data/raw/liste.txt
+          import json, sys
+          for g in json.load(open("config/guertel.json"))["guertel"]:
+              if sys.argv[1] in ("", g["id"]):
+                  s, w, n, e = g["bbox"]
+                  print(g["id"], f"{w},{s},{e},{n}", *g["osm"])
+          PY
+          cat data/raw/liste.txt
+          while read -r id box auszuege; do
+            echo "::group::$id: Daten holen"
+            rm -rf data/raw/teile data/raw/$id; mkdir -p data/raw/teile data/raw/$id
+            for g in $auszuege; do
+              n=$(basename $g)
+              curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o data/raw/$n.pbf https://download.geofabrik.de/europe/$g-latest.osm.pbf
+              osmium extract -b $box -s smart -S types=route data/raw/$n.pbf -o data/raw/x.pbf -O
+              osmium tags-filter data/raw/x.pbf w/highway w/railway n/place=city,town nw/public_transport n/highway=bus_stop n/railway \
+                r/route=bus,tram,trolleybus,train,light_rail -o data/raw/teile/$n.osm.pbf -O
+              rm -f data/raw/$n.pbf data/raw/x.pbf
+            done
+            osmium merge data/raw/teile/*.osm.pbf -o data/raw/$id.osm.pbf -O
+            python3 -c "import json,sys;[print(q['id'],q['url']) for g in json.load(open('config/guertel.json'))['guertel'] if g['id']==sys.argv[1] for q in g['fahrplaene']]" $id |
+              while read -r q url; do curl -fsSL --retry 5 --retry-all-errors -m 300 -o data/raw/$id/$q.zip "$url" || { echo "::warning::Fahrplan $q nicht geladen"; rm -f data/raw/$id/$q.zip; }; done
+            ls -l data/raw/$id data/raw/$id.osm.pbf
+            echo "::endgroup::"
+            uv run --project tools/transitforge python pipeline/guertel.py $id --pbf data/raw/$id.osm.pbf --gtfs data/raw/$id --loom-bin tools/loom-bin
+          done < data/raw/liste.txt
+          uv run --project tools/transitforge python pipeline/farben_neu.py
+
+      - name: Ergebnis einchecken
+        run: |
+          git config user.name "linienkarte-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/data
+          if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
+          git commit -m "Grenzgürtel gerechnet ($(date -u +%Y-%m-%d))"
+          git pull --rebase origin main
+          git push

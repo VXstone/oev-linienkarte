@@ -50,8 +50,9 @@ def main():
     z = zipfile.ZipFile(gtfs)
     rd = lambda n: csv.DictReader(io.TextIOWrapper(z.open(n), "utf-8-sig"))
     d = lambda x: dt.date(int(x[:4]), int(x[4:6]), int(x[6:8]))
-    kal = list(rd("calendar.txt"))
-    von, bis = d(min(r["start_date"] for r in kal)), d(max(r["end_date"] for r in kal))
+    kal = list(rd("calendar.txt")) if "calendar.txt" in z.namelist() else []
+    daten = [r["date"] for r in rd("calendar_dates.txt")] if not kal else []      # manche Netze nennen nur einzelne Tage
+    von, bis = d(min([r["start_date"] for r in kal] + daten)), d(max([r["end_date"] for r in kal] + daten))
     wochen = bezugstage(von, bis)
     # (saison, fall, woche) -> Betriebstage, von denen Kurse zählen: Nacht = Vortag ab 25.00 und Folgetag bis 4.30 Uhr
     tage = collections.defaultdict(list)      # datum -> [(index, art)]  art: tag | nacht_ab | nacht_frueh
@@ -67,6 +68,7 @@ def main():
                 else:
                     tage[t].append((i, "ab"))
                     tage[t + dt.timedelta(days=1)].append((i, "frueh"))
+    ohne = {s for s, ws in wochen.items() if len(ws) < 4}      # Fahrplan reicht nicht so weit: andere Saison gilt auch hier
     print("Bezugstage:", {s: [str(m) for m in ws] for s, ws in wochen.items()})
     aktiv = collections.defaultdict(set)      # service_id -> {(fall, art)}
     wt = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
@@ -84,26 +86,30 @@ def main():
                     aktiv[r["service_id"]] |= e
                 else:
                     aktiv[r["service_id"]] -= e
-    agen = {r["agency_id"]: r["agency_name"] for r in rd("agency.txt")}
+    agen = {r.get("agency_id", ""): r["agency_name"] for r in rd("agency.txt")}
     linie = {}
     for r in rd("routes.txt"):
         a = art(r["route_type"])
         if a:
-            linie[r["route_id"]] = (r["route_short_name"].strip(), a, agen.get(r["agency_id"], ""), r.get("route_desc", "").strip(), r.get("route_long_name", "").strip())
+            linie[r["route_id"]] = ((r.get("route_short_name") or r.get("route_long_name") or "").strip(), a, agen.get(r.get("agency_id", ""), ""),
+                                    (r.get("route_desc") or "").strip(), (r.get("route_long_name") or "").strip())
     trips = {r["trip_id"]: (r["route_id"], r["service_id"]) for r in rd("trips.txt") if r["route_id"] in linie and aktiv.get(r["service_id"])}
     print(len(linie), "Linien,", len(trips), "Kurse an den Bezugstagen")
     halt, eltern = {}, {}
     for r in rd("stops.txt"):
+        if not (r.get("stop_lat") or "").strip():
+            continue
         halt[r["stop_id"]] = (r["stop_name"], round(float(r["stop_lat"]), 5), round(float(r["stop_lon"]), 5), int(bool(re.match(r"(Parent)?85\d{5}|(Parent)?ch:1:sloid:\d{1,5}(:|$)", r["stop_id"]))))
         if r.get("parent_station"):
             eltern[r["stop_id"]] = r["parent_station"]
     muster = collections.defaultdict(lambda: [[0, 0] for _ in faelle])
 
     def fertig(trip, folge):
-        folge.sort()
+        folge = sorted((x for x in folge if x[1] in halt), key=lambda x: x[0])
         rid, sid = trips[trip]
         stops = tuple(x[1] for x in folge)
-        if len(stops) < 2:
+        folge = [x for x in folge if x[2] is not None]      # Zeiten stehen manchmal nur an wichtigen Halten
+        if len(stops) < 2 or not folge:
             return
         h = (folge[0][2] + folge[-1][2]) / 2      # Mitte der Fahrt
         m = muster[linie[rid], stops]
@@ -114,7 +120,7 @@ def main():
             elif wie == "ab" and 25 <= h < 28.5 or wie == "frueh" and 1 <= h < 4.5:
                 m[i][1] += 1
 
-    std = lambda t: int(t[:-6]) + int(t[-5:-3]) / 60
+    std = lambda t: int(t[:-6]) + int(t[-5:-3]) / 60 if t.strip() else None
     akt, folge = None, []
     with z.open("stop_times.txt") as fh:
         r = csv.reader(io.TextIOWrapper(fh, "utf-8-sig"))
@@ -167,6 +173,8 @@ def main():
         for n, i in enumerate(bezug[key[0][:3]]):
             a, b = m[i] if i is not None else (0, 0)
             w += [a, b] if n % 5 < 3 else [b]
+        if len(ohne) == 1:
+            w = w[:8] * 2 if "s" in ohne else w[8:] * 2
         if any(w):
             out[key] = w
     erg = {"wochen": {s: [str(m) for m in ws] for s, ws in wochen.items()}, "halte": hl,

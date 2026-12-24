@@ -133,6 +133,10 @@ Linie der Tag mit dem drittgrössten Angebot aus rund zehn Wochen, damit Bausper
 `pipeline/nachtzuege.py` ergänzt vorher die Nachtzüge (SN1, N7 …), die es in OSM nicht als Linie gibt.
 Alles läuft im Workflow *Fahrplan-Links* mit.
 
+**Grenzgürtel:** `pipeline/guertel.py` (Workflow «Grenzgürtel», wöchentlich) rechnet Linien im Ausland bis rund 20 km von der Grenze;
+Städte bis 30 km kommen ganz mit. Gebiet, Fahrpläne und Links stehen in `config/guertel.json`. Je Gürtel entstehen zwei Teile
+(`<id>` und `<id>-bahn`) mit eigenem Fahrplan (`muster.json.gz`), den `takt.py` nur dort verwendet. Ein weiterer Gürtel = ein Eintrag.
+
 **Fahrtrichtung in Schlaufen:** Der Fahrplan nennt nur die Halte. Wie herum eine Schlaufe gefahren wird, liest
 `pipeline/schlaufen.py` aus der Reihenfolge der Wege in den OSM-Linien; `takt.py` setzt danach die Pfeile (`einweg`).
 

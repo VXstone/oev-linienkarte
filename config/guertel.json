@@ -1,0 +1,156 @@
+{
+ "_info": "Gürtel jenseits der Landesgrenze, gerechnet von pipeline/guertel.py (Workflow «Grenzgürtel»). gebiet = Vieleck [lon, lat]; dabei sind Linien mit mindestens zwei Halten im Gürtel: bis km von der Schweizer Grenze oder im Umkreis stadt_umkreis_km einer Stadt, die höchstens stadt_km entfernt ist. fahrplaene: GTFS der Betreiber, Fahrweg aus shapes.txt auf die OSM-Strassen gelegt. osm_netze: Netze ohne offenen Fahrplan, Verlauf aus OSM. schule: Linien, deren Name darauf passt, bleiben weg.",
+ "guertel": [
+  {
+   "id": "jurabogen",
+   "name": "Frankreich: Jurabogen (Belfort – Pontarlier – Oyonnax)",
+   "km": 20,
+   "stadt_km": 30,
+   "stadt_umkreis_km": 7,
+   "gebiet": [
+    [
+     5.45,
+     46.02
+    ],
+    [
+     5.8,
+     46.02
+    ],
+    [
+     5.83,
+     46.1
+    ],
+    [
+     5.97,
+     46.135
+    ],
+    [
+     6.1,
+     46.15
+    ],
+    [
+     6.3,
+     46.3
+    ],
+    [
+     6.62,
+     46.55
+    ],
+    [
+     7.02,
+     46.95
+    ],
+    [
+     7.13,
+     47.42
+    ],
+    [
+     7.13,
+     47.52
+    ],
+    [
+     7.03,
+     47.6
+    ],
+    [
+     7.02,
+     47.8
+    ],
+    [
+     6.3,
+     47.8
+    ],
+    [
+     5.45,
+     46.7
+    ]
+   ],
+   "bbox": [
+    45.9,
+    5.1,
+    47.85,
+    7.2
+   ],
+   "osm": [
+    "france/franche-comte",
+    "france/rhone-alpes"
+   ],
+   "fahrplaene": [
+    {
+     "id": "mobigo",
+     "url": "https://transport.data.gouv.fr/resources/83931/download",
+     "name": "Mobigo",
+     "link": "https://www.viamobigo.fr/",
+     "lizenz": "Licence Ouverte (Etalab)"
+    },
+    {
+     "id": "express",
+     "url": "https://transport.data.gouv.fr/resources/83112/download",
+     "name": "Cars Région Express",
+     "link": "https://www.auvergnerhonealpes.fr/carsregion",
+     "lizenz": "ODbL"
+    },
+    {
+     "id": "ain",
+     "url": "https://transport.data.gouv.fr/resources/83113/download",
+     "name": "Cars Région Ain",
+     "link": "https://www.auvergnerhonealpes.fr/carsregion",
+     "lizenz": "ODbL"
+    },
+    {
+     "id": "evolity",
+     "url": "https://transport.data.gouv.fr/resources/81944/download",
+     "name": "évolitY",
+     "link": "https://www.evolity.fr/",
+     "lizenz": "ODbL"
+    },
+    {
+     "id": "optymo",
+     "url": "https://transport.data.gouv.fr/resources/79374/download",
+     "name": "Optymo",
+     "link": "https://www.optymo.fr/",
+     "lizenz": "ODbL"
+    },
+    {
+     "id": "duobus",
+     "url": "https://transport.data.gouv.fr/resources/84112/download",
+     "name": "Duobus",
+     "link": "https://www.duobus.fr/",
+     "lizenz": "siehe transport.data.gouv.fr"
+    },
+    {
+     "id": "mobivals",
+     "url": "https://transport.data.gouv.fr/resources/83633/download",
+     "name": "Mobi'Vals",
+     "link": "https://www.mobivals.fr/",
+     "lizenz": "siehe transport.data.gouv.fr"
+    },
+    {
+     "id": "sncf",
+     "url": "https://transport.data.gouv.fr/resources/83582/download",
+     "name": "SNCF Voyageurs",
+     "link": "https://www.ter.sncf.com/",
+     "lizenz": "ODbL",
+     "nur_kurse": true
+    }
+   ],
+   "osm_netze": [
+    {
+     "netz": "^TCP$",
+     "name": "TCP Pontarlier",
+     "link": "https://www.tcp.voyage/"
+    },
+    {
+     "netz": "^Urbus$",
+     "name": "Urbus Saint-Claude",
+     "link": "https://www.saint-claude.fr/"
+    }
+   ],
+   "bahn": {
+    "netz": "^TER ",
+    "link": "https://www.ter.sncf.com/"
+   },
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|ligne [a-z]\\b|goscinny|coluche|\\bap 90\\b"
+  }
+ ]
+}

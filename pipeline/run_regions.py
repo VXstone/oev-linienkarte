@@ -120,6 +120,25 @@ def rechne(r, d, a, work, binp, nur_linien=None):
 KACHEL = 0.05   # Grad: Raster, nach dem die Karte entscheidet, welche Teile sie für einen Ausschnitt lädt
 
 
+def teil_eintrag(t, n_l, n_ab, feats, lines):
+    """Eintrag für teile/index.json und Zeilen für teile/suche.json"""
+    kacheln, bb = set(), {}
+    for f in feats:
+        if f["geometry"]["type"] != "LineString":
+            continue
+        cs = f["geometry"]["coordinates"]
+        for x, y in cs:
+            kacheln.add((int(y // KACHEL), int(x // KACHEL)))
+        x0, x1 = min(c[0] for c in cs), max(c[0] for c in cs)
+        y0, y1 = min(c[1] for c in cs), max(c[1] for c in cs)
+        for ln in f["properties"].get("lines", []):
+            b = bb.setdefault(ln["id"], [y0, x0, y1, x1])
+            b[0], b[1], b[2], b[3] = min(b[0], y0), min(b[1], x0), max(b[2], y1), max(b[3], x1)
+    suche = [{"id": i, "t": t["id"], "l": L["label"], "b": L["betreiber"], "m": L["mode"], "c": L["color"],
+              "n": (L["namen"] or [""])[0], "bb": [round(v, 4) for v in bb[i]]} for i, L in lines.items() if i in bb]
+    return {**t, "linien": n_l, "abschnitte": n_ab, "stand": dt.date.today().isoformat(), "kacheln": sorted(map(list, kacheln))}, suche
+
+
 def teile_rechnen(a, out, work, binp, nur):
     """Bahn landesweit und jede Teilregion für Bus/Tram/Schiff; nur = Menge von Teil-IDs oder None für alle"""
     conf = json.load(open(a.teile_config, encoding="utf-8"))
@@ -144,26 +163,10 @@ def teile_rechnen(a, out, work, binp, nur):
             r["loom_methode"] = methode[t["id"]]
         liste = work / "teile" / f"{t['id']}.json" if strasse else None
         n_l, n_ab, feats, lines = rechne(r, d, a, work, binp, liste)
-        kacheln, bb = set(), {}
-        for f in feats:
-            if f["geometry"]["type"] != "LineString":
-                continue
-            cs = f["geometry"]["coordinates"]
-            for x, y in cs:
-                kacheln.add((int(y // KACHEL), int(x // KACHEL)))
-            x0, x1 = min(c[0] for c in cs), max(c[0] for c in cs)
-            y0, y1 = min(c[1] for c in cs), max(c[1] for c in cs)
-            for ln in f["properties"].get("lines", []):
-                b = bb.setdefault(ln["id"], [y0, x0, y1, x1])
-                b[0], b[1], b[2], b[3] = min(b[0], y0), min(b[1], x0), max(b[2], y1), max(b[3], x1)
-        eintraege[t["id"]] = {**t, "linien": n_l, "abschnitte": n_ab, "stand": dt.date.today().isoformat(),
-                              "kacheln": sorted(map(list, kacheln))}
-        suche = [x for x in suche if x["t"] != t["id"]]
-        for lid, L in lines.items():
-            if lid in bb:
-                suche.append({"id": lid, "t": t["id"], "l": L["label"], "b": L["betreiber"], "m": L["mode"], "c": L["color"],
-                              "n": (L["namen"] or [""])[0], "bb": [round(v, 4) for v in bb[lid]]})
-    ids = [t["id"] for t in alle] + ["seil"]   # Seilbahnen: aus dem Fahrplan, siehe seilbahnen.py
+        eintraege[t["id"]], neu = teil_eintrag(t, n_l, n_ab, feats, lines)
+        suche = [x for x in suche if x["t"] != t["id"]] + neu
+    # Seilbahnen und Grenzgürtel: eigene Abläufe, siehe seilbahnen.py und guertel.py
+    ids = [t["id"] for t in alle] + ["seil"] + [t["id"] for t in alt["teile"] if t.get("guertel")]
     json.dump({"stand": dt.date.today().isoformat(), "kachel": KACHEL,
                "teile": [eintraege[i] for i in ids if i in eintraege]},
               open(base / "index.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

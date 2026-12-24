@@ -1114,6 +1114,11 @@
    "art": [
     "ferry"
    ]
+  },
+  {
+   "betreiber": "^mobigo$",
+   "farbe": "ebaf25",
+   "quelle": "Farbe der Mobigo-Linien 307 und 309 in OSM"
   }
  ]
 }

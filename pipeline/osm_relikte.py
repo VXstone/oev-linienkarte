@@ -22,7 +22,7 @@ def main():
     base = pathlib.Path(ap.parse_args().teile)
     liste = []
     for t in sorted(base.glob("*/takt.json")):
-        if t.parent.name in ("seil", "fernbus", "bahn"):
+        if t.parent.name in ("seil", "fernbus") or t.parent.name.endswith("bahn"):
             continue
         L = json.load(open(t.parent / "lines.json", encoding="utf-8"))
         T = json.load(open(t))

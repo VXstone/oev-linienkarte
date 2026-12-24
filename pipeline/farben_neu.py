@@ -26,7 +26,7 @@ def anwenden(lines, rules, haus, mitten):
     for i, L in lines.items():
         osm = L.get("osm_farbe") or (L["color"] if L["farbquelle"] == "OSM" else None)
         mitte = L.get("mitte") or mitten.get(i)
-        if not mitte or L["mode"] in ("funi", "seil") or i.startswith("nacht_"):   # feste Farbe, siehe seilbahnen.py und nachtzuege.py
+        if not mitte or L["mode"] in ("funi", "seil") or i.startswith("nacht_") or L.get("farbe_fest"):   # feste Farbe, siehe seilbahnen.py und nachtzuege.py
             continue
         r = types.SimpleNamespace(route_type=L.get("route") or L["mode"], ref=L["label"], network=L.get("network"),
                                   operator=(L.get("betreiber_osm") or [""])[0], name=(L.get("namen") or [""])[0])

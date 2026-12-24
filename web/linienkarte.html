@@ -230,9 +230,9 @@ function sayCount(){
 }
 function needed(){
   const need=new Set(["bahn"]);if(keepT)need.add(keepT);
-  if(map.getZoom()>=ROADZ){
+  {
     const b=map.getBounds(),k=teile.kachel,y0=Math.floor(b.getSouth()/k),y1=Math.floor(b.getNorth()/k),x0=Math.floor(b.getWest()/k),x1=Math.floor(b.getEast()/k);
-    for(const t of teile.teile)if(t.art!=="bahn"&&t.kacheln.some(c=>c[0]>=y0&&c[0]<=y1&&c[1]>=x0&&c[1]<=x1))need.add(t.id);
+    for(const t of teile.teile)if((t.art==="bahn"?t.id!=="bahn":map.getZoom()>=ROADZ)&&t.kacheln.some(c=>c[0]>=y0&&c[0]<=y1&&c[1]>=x0&&c[1]<=x1))need.add(t.id);
   }
   return need;
 }
@@ -698,16 +698,16 @@ async function lineInfo(id,ll,auch){
   let kopf=`<div class="pk">${chip(l)}<b>${esc(l.betreiber)}</b></div>${(l.namen||[]).slice(0,2).map(n=>`<div>${esc(n.replace(/^[^:]{1,20}:\s*/,""))}</div>`).join("")}`;
   const fuss=`<small style="display:block;margin-top:8px">Verlauf: ${l.verlauf&&l.verlauf!=="OSM"?esc(l.verlauf)+(l.verlauf==="Fahrplan"?" (fehlt in OSM oder dort noch alt)":""):"OSM"} · Farbe: ${esc(l.farbquelle==="unbekannt"?"keine gefunden":l.farbquelle)} · <a href="quellen.html">Quellen</a></small><button class="zeig" data-jump="${esc(id)}">Ganze Linie zeigen</button> <button class="zeig" data-weg="${esc(id)}">Ausblenden</button>`;
   if(nb.length)kopf+=`<h3>Auch hier</h3><div class="pz">${nb.map(x=>chip(lines[x]).replace("data-jump","data-info")).join("")}</div>`;
-  const p=popup(ll,kopf+"<h3>Fahrplanfeld</h3><small>lädt …</small>"+fuss);
-  const f=(await einmal("data/teile/fahrplanfelder.json"))[id]||[];
+  const p=popup(ll,kopf+"<h3>Fahrplan</h3><small>lädt …</small>"+fuss);
+  const f=l.link?[]:(await einmal("data/teile/fahrplanfelder.json"))[id]||[];
   await ladeTakt(partOf(id));
   if(pop!==p)return;
-  p.setContent(kopf+kursTabelle(id,ll)+(f.length?`<h3>${f.length>1?"Fahrplanfelder":"Fahrplanfeld"} (PDF)</h3><ul>${f.map(([n,t])=>`<li><a href="${FELD(n)}" target="_blank" rel="noopener"><b>${esc(n)}</b> ${esc(t.length>90?t.slice(0,88)+" …":t)}</a></li>`).join("")}</ul>`
+  p.setContent(kopf+kursTabelle(id,ll)+(l.link?`<h3>Fahrplan</h3><a href="${esc(l.link)}" target="_blank" rel="noopener">${esc(l.betreiber)}: ${esc(new URL(l.link).hostname.replace(/^www\./,""))}</a>`:f.length?`<h3>${f.length>1?"Fahrplanfelder":"Fahrplanfeld"} (PDF)</h3><ul>${f.map(([n,t])=>`<li><a href="${FELD(n)}" target="_blank" rel="noopener"><b>${esc(n)}</b> ${esc(t.length>90?t.slice(0,88)+" …":t)}</a></li>`).join("")}</ul>`
     :`<h3>Fahrplanfeld</h3><small>Nicht eindeutig zugeordnet.</small> <a href="${FELDER}" target="_blank" rel="noopener">Selber suchen</a>`)+fuss);
 }
 async function stopInfo(st){
   const ls=[...st.lines].filter(visible).map(id=>lines[id]).sort((a,b)=>num(a.label)-num(b.label)||String(a.label).localeCompare(b.label));
-  const html=n=>`<div class="pk"><b>${esc(n)}</b></div><div class="pz">${ls.map(chip).join("")}</div>${einsText(st).replace(/^<br>/,"")}<a class="plk" href="${PLAKAT}" target="_blank" rel="noopener" data-copy="${esc(n)}">Abfahrtsplakat auf öv-info.ch</a><small>Der Name der Haltestelle wird kopiert, dort nur noch einfügen.</small>`;
+  const html=n=>`<div class="pk"><b>${esc(n)}</b></div><div class="pz">${ls.map(chip).join("")}</div>${einsText(st).replace(/^<br>/,"")}${ls.length&&ls.every(l=>l.link)?"":`<a class="plk" href="${PLAKAT}" target="_blank" rel="noopener" data-copy="${esc(n)}">Abfahrtsplakat auf öv-info.ch</a><small>Der Name der Haltestelle wird kopiert, dort nur noch einfügen.</small>`}`;
   const p=popup([st.lat,st.lon],html(st.name));
   let best=null,bd=.6;   // amtlicher Name, z. B. «Blumenstein, Dorf»
   for(const t of loaded.keys())for(const [la,lo,n] of (await einmal(`data/teile/${t}/halte.json`))[st.name]||[]){const d=Math.hypot((la-st.lat)*111,(lo-st.lon)*76);if(d<bd){bd=d;best=n}}
