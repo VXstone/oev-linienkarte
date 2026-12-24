@@ -156,10 +156,38 @@ def kanten_erben(x, namen, ohne_halt):
 erbe = {}
 
 
+def richtung(c, stuecke):
+    """1 = Abschnitt liegt auf einer Schlaufe, die in Zeichenrichtung gefahren wird, 2 = umgekehrt, 0 = nicht oder unklar"""
+    ja = nein = n = 0
+    for a, b in zip(c, c[1:]):
+        l = m(a, b)
+        if not l:
+            continue
+        dx, dy = (b[0] - a[0]) * 76000 / l, (b[1] - a[1]) * 111000 / l
+        for j in range(t := max(1, round(l / 15))):
+            f = (j + .5) / t
+            p = (a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f)
+            n += 1
+            hin = her = False
+            for x1, y1, x2, y2 in stuecke:
+                ux, uy, vx, vy = (x2 - x1) * 76000, (y2 - y1) * 111000, (p[0] - x1) * 76000, (p[1] - y1) * 111000
+                q = ux * ux + uy * uy
+                if not q:
+                    continue
+                w = min(1, max(0, (ux * vx + uy * vy) / q))
+                if math.hypot(vx - ux * w, vy - uy * w) < 20:
+                    z = (ux * dx + uy * dy) / math.sqrt(q)
+                    hin, her = hin or z > .7, her or z < -.7
+            ja, nein = ja + (hin and not her), nein + (her and not hin)
+    return 1 if ja > .7 * n and not nein else 2 if nein > .7 * n and not ja else 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("muster")
     ap.add_argument("--teile", default="web/data/teile")
+    ap.add_argument("--schlaufen", default="data/work/schlaufen.json", help="Fahrtrichtung aus OSM (schlaufen.py)")
+    ap.add_argument("--zeigen", action="store_true", help="Widersprüche zwischen Fahrplan und OSM ausgeben")
     a = ap.parse_args()
     M = json.load(gzip.open(a.muster, "rt", encoding="utf-8"))
     H = M["halte"]
@@ -168,6 +196,7 @@ def main():
         if pathlib.Path(f).exists():
             alias.update({k.lower(): v for k, v in json.load(open(f, encoding="utf-8"))["namen"].items()})
     kanon = lambda n: alias.get((n or "").lower(), n or "")
+    SL = json.load(open(a.schlaufen)) if pathlib.Path(a.schlaufen).exists() else {}
     base = pathlib.Path(a.teile)
     alle, teile = [], {}
     for d in sorted(p for p in base.iterdir() if (p / "loom.json").exists()):
@@ -175,7 +204,7 @@ def main():
         LN = json.load(open(d / "lines.json", encoding="utf-8"))
         namen = {f["properties"]["id"]: f["properties"].get("station_label") for f in F if f["geometry"]["type"] == "Point"}
         ohne_halt = {f["properties"]["id"]: set(f["properties"].get("not_serving") or ()) for f in F if f["geometry"]["type"] == "Point"}
-        ka, li = [], {}
+        ka, li, geo = [], {}, []
         for f in F:
             p, g = f["properties"], f["geometry"]
             if g["type"] != "LineString" or not p.get("lines"):
@@ -184,10 +213,11 @@ def main():
             l = sum(m(x, y) for x, y in zip(c, c[1:]))
             k = len(ka)
             ka.append([x["id"] for x in p["lines"]])
+            geo.append(c)
             for i in set(ka[-1]):
                 if i in LN:
                     li.setdefault(i, Linie(LN[i])).dazu(k, p["from"], p["to"], l, c[0], c[-1])
-        teile[d.name] = (ka, li)
+        teile[d.name] = (ka, li, geo)
         for x in li.values():
             x.ohne_halt = ohne_halt
         alle += [(x, namen, i) for i, x in li.items()]
@@ -259,8 +289,8 @@ def main():
             if (id(x), k) in erbe:
                 x.n[k] = erbe[id(x), k]
     print(f"Andere Haltekante oder Fahrbahn: {geerbt} Stücke mit den Kursen des Nachbarabschnitts")
-    for t, (ka, li) in teile.items():
-        einweg = {}
+    for t, (ka, li, geo) in teile.items():
+        einweg, aus_osm, anders = {}, 0, 0
         prof, liste, kanten, nl = {}, [], [], sum(bool(x.n) for x in li.values())
         for k, ids in enumerate(ka):
             z = []
@@ -279,11 +309,18 @@ def main():
             # 1 = nur von «from» nach «to», 2 = nur umgekehrt, 0 = beide Richtungen (für die Pfeile bei Schlaufen)
             hin_her = [[sum(li[i].n.get(k, {}).get(r, NULL)) if i in li else 0 for r in (0, 1)] for i in ids]
             e = [1 if h > 10 * r else 2 if r > 10 * h else 0 for h, r in hin_her]
+            for j, i in enumerate(ids):
+                q = i in li and i in SL and any(li[i].n.get(k, {}).values()) and richtung(geo[k], SL[i])
+                if q and q != e[j]:
+                    aus_osm, anders = aus_osm + 1, anders + (e[j] > 0)
+                    if a.zeigen and e[j]:
+                        print("   anders:", i, geo[k][0], hin_her[j], "OSM", q)
+                    e[j] = q
             if any(e):
                 einweg[k] = e
         json.dump({"n": len(ka), "profile": liste, "kanten": kanten, "einweg": einweg}, open(base / t / "takt.json", "w"), separators=(",", ":"))
         leer = sum(1 for x in li.values() if x.n for k in x.kanten if k not in x.n)
-        print(f"  {t}: {nl} von {len(li)} Linien mit Fahrplan, {leer} von {sum(len(x.kanten) for x in li.values() if x.n)} Abschnitten ohne Kurs, {len(liste)} Profile")
+        print(f"  {t}: {nl} von {len(li)} Linien mit Fahrplan, {leer} von {sum(len(x.kanten) for x in li.values() if x.n)} Abschnitten ohne Kurs, {len(liste)} Profile; Richtung in Schlaufen aus OSM: {aus_osm} (anders als Fahrplan: {anders})")
 
 
 if __name__ == "__main__":

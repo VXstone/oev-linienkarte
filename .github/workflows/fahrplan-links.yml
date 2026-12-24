@@ -31,6 +31,23 @@ jobs:
           key: ${{ steps.gtfs.outputs.key }}
       - if: steps.c.outputs.cache-hit != 'true'
         run: mkdir -p data/raw && curl -fL --retry 3 -m 900 -o data/raw/gtfs.zip "${{ steps.gtfs.outputs.url }}"
+      - id: woche
+        run: echo "w=$(date +%G-%V)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: r
+        with:
+          path: data/raw/routen.osm.pbf
+          key: routen-ch-${{ steps.woche.outputs.w }}
+      - name: Buslinien aus OSM (Fahrtrichtung in Schlaufen)
+        if: steps.r.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p data/raw
+          sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
+          curl -fL --retry 3 -o /tmp/ch.osm.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
+          osmium tags-filter /tmp/ch.osm.pbf r/route=bus,trolleybus,tram,share_taxi,coach,minibus -o data/raw/routen.osm.pbf -O
+      - run: |
+          pip install -q --break-system-packages osmium
+          python3 pipeline/schlaufen.py data/raw/routen.osm.pbf data/work/schlaufen.json
       - name: Fahrtmuster, Seilbahnen und Takt je Abschnitt
         run: |
           mkdir -p data/work
