@@ -1,0 +1,55 @@
+131116 IT-ITC4-AMSC_310 - Profilo NeTEx (Lombardia) livello 1 2026-06-04 {'licence': 'No licence – No contract'} NeTEx data of AMSC (Azienda Multiservizi Comunali) company, which carries out public transport services in urb
+131161 IT-ITC4-FNMA_268 - Profilo NeTEx (Lombardia) livello 1 2026-12-05 {'licence': 'No licence – No contract'} NeTEx data of FNM Autoservizi company, which carries out public transport services in extra-urban areas in the
+131198 IT-ITC4-RAINOLDI_103 - Profilo NeTEx (Lombardia) livello 1 2026-09-24 {'licence': 'No licence – No contract'} NeTEx data of Autotrasporti Rainoldi company, which carries out public transport services in urban areas in th
+131272 IT-ITC4-NET_151 - Profilo NeTEx (Lombardia) livello 1 2026-02-28 {'licence': 'No licence – No contract'} NeTEx data of Nord Est Trasporti (NET) company, which carries out public transport services in urban and extra
+131309 IT-ITC4-ATB_45 - Profilo NeTEx (Lombardia) livello 1 2026-12-04 {'licence': 'No licence – No contract'} NeTEx data of ATB (Azienda Trasporti Bergamo) company, which carries out public transport services in urban ar
+131346 IT-ITC4-COMO-FUNBUS_191 - Profilo NeTEx (Lombardia) livello 1 2026-09-08 {'licence': 'No licence – No contract'} NeTEx data of COMO FUN&BUS consortium, which carries out public transport services in urban areas in the munic
+131383 IT-ITC4-ARRIVA-ITA_892 - Profilo NeTEx (Lombardia) livello 1 2026-12-24 {'licence': 'No licence – No contract'} NeTEx data of Arriva Italia company, which carries out public transport services in urban and extra-urban area
+131420 IT-ITC4-SAV_264 - Profilo NeTEx (Lombardia) livello 1 2026-09-16 {'licence': 'No licence – No contract'} NeTEx data of Società Autoservizi Visinoni (SAV) company, which carries out public transport service in extra-
+131457 IT-ITC4-LAVALLE_91 - Profilo NeTEx (Lombardia) livello 1 2026-09-16 {'licence': 'No licence – No contract'} NeTEx data of Autoservizi La Valle company, which carries out public transport services in urban areas in the 
+131494 IT-ITC4-TRENORD_336 - Profilo NeTEx (Lombardia) livello 1 2026-12-16 {'licence': 'No licence – No contract'} NeTEx data of Trenord company, which manages the regional railway service in Lombardy Region. 
+131531 IT-ITC4-BGTRASP-SUD_213 - Profilo NeTEx (Lombardia) livello 1 2026-12-24 {'licence': 'No licence – No contract'} NeTEx data of Bergamo Trasporti Sud consortium, which carries out public transport service in extra-urban area
+131568 IT-ITC4-BGTRASP-OV_212 - Profilo NeTEx (Lombardia) livello 1 2026-12-24 {'licence': 'No licence – No contract'} NeTEx data of Bergamo Trasporti Ovest consortium, which carries out public transport service in extra-urban ar
+131605 IT-ITC4-TRASPBS-NORD_216 - Profilo NeTEx (Lombardia) livello 1 2026-09-29 {'licence': 'No licence – No contract'} NeTEx data of Trasporti Brescia Nord consortium, which carries out public transport service in extra-urban are
+131642 IT-ITC4-NLI_129 - Profilo NeTEx (Lombardia) livello 1 2026-09-29 {'licence': 'No licence – No contract'} NeTEx data of Navigazione lago l'Iseo company, which manages the navigation service on the lake of the same na
+131679 IT-ITC4-CAL_240 - Profilo NeTEx (Lombardia) livello 1 2026-12-14 {'licence': 'No licence – No contract'} NeTEx data of CAL (Consorzio autoservizi Lombardi) consortium, which carries out public transport service in e
+131716 IT-ITC4-LECCOTRASP_196 - Profilo NeTEx (Lombardia) livello 1 2026-12-24 {'licence': 'No licence – No contract'} NeTEx data of Lecco Trasporti consortium, which carries out public transport service in extra-urban areas in t
+    200 1903228 attachment; filename="IT-ITC4-LECCOTRASP_196_L1.xml.gz" application/gzip
+131753 IT-ITC4-FORTI_140 - Profilo NeTEx (Lombardia) livello 1 2026-03-13 {'licence': 'No licence – No contract'} NeTEx data of Autoservizi Forti company, which carries out public transport service in extra-urban areas in th
+131790 IT-ITC4-BGTRASP-EST_211 - Profilo NeTEx (Lombardia) livello 1 2026-12-24 {'licence': 'No licence – No contract'} NeTEx data of Bergamo Trasporti Est consortium, which carries out public transport service in extra-urban area
+131873 IT-ITC4-GELMI_87 - Profilo NeTEx (Lombardia) livello 1 2026-09-14 {'licence': 'No licence – No contract'} NeTEx data of Autoservizi Gelmi company, which carries out public transport service in extra-urban areas in th
+131910 IT-ITC4-BONOMI_54 - Profilo NeTEx (Lombardia) livello 1 2026-09-14 {'licence': 'No licence – No contract'} NeTEx data of Bonomi company, which carries out public transport service in extra-urban areas in the province 
+131947 IT-ITC4-GIANOLINI_134 - Profilo NeTEx (Lombardia) livello 1 2026-09-16 {'licence': 'No licence – No contract'} NeTEx data of Gianolini Servizi e Trasporti company, which carries out public transport services in urban area
+    200 150204 attachment; filename="IT-ITC4-GIANOLINI_134_L1.xml.gz" application/gzip
+131984 IT-ITC4-STECAV_198 - Profilo NeTEx (Lombardia) livello 1 2026-09-08 {'licence': 'No licence – No contract'} NeTEx data of STECAV (Società Trasporti Extraurbani Consortili Alessandro Volta) consortium, which carries out
+132021 IT-ITC4-STIE_116 - Profilo NeTEx (Lombardia) livello 1 2026-12-24 {'licence': 'No licence – No contract'} NeTEx data of STIE company, which carries out public transport services in urban and extra-urban areas mainly 
+132058 IT-ITC4-TRASPBS-SUD_217 - Profilo NeTEx (Lombardia) livello 1 2026-09-29 {'licence': 'No licence – No contract'} NeTEx data of Trasporti Brescia Sud consortium, which carries out public transport service in extra-urban area
+132121 IT-ITC4-PEREGO_100 - Profilo NeTEx (Lombardia) livello 1 2026-12-03 {'licence': 'No licence – No contract'} NeTEx data of Automobilistica Perego company, which carries out public transport services in urban and extra-u
+    200 506612 attachment; filename="IT-ITC4-PEREGO_100_L1.xml.gz" application/gzip
+132158 IT-ITC4-SABBA_147 - Profilo NeTEx (Lombardia) livello 1 2026-09-14 {'licence': 'No licence – No contract'} NeTEx data of Autolinee S.A.B.B.A. company, which carries out public transport service in extra-urban areas in
+132195 IT-ITC4-MOVIBUS_274 - Profilo NeTEx (Lombardia) livello 1 2026-12-04 {'licence': 'No licence – No contract'} NeTEx data of Movibus company, which carries out public transport service in extra-urban areas in the territor
+132232 IT-ITC4-APAM_202 - Profilo NeTEx (Lombardia) livello 1 2026-12-04 {'licence': 'No licence – No contract'} NeTEx data of APAM company, which carries out public transport services in urban and extra-urban areas in the 
+132275 IT-ITC4-CTB_139 - Profilo NeTEx (Lombardia) livello 1 2026-12-03 {'licence': 'No licence – No contract'} NeTEx data of Cooperativa Trasporti Bormio (CTB) company, which carries out public transport services in urban
+132312 IT-ITC4-BRESCIATRASP_204 - Profilo NeTEx (Lombardia) livello 1 2026-12-17 {'licence': 'No licence – No contract'} NeTEx data of Brescia Trasporti company, which carries out public transport services in urban areas mainly in 
+132349 IT-ITC4-STAR-MOB_206 - Profilo NeTEx (Lombardia) livello 1 2026-12-20 {'licence': 'No licence – No contract'} NeTEx data of Star Mobility company, which carries out public transport services in urban and extra-urban area
+132386 IT-ITC4-STPS_117 - Profilo NeTEx (Lombardia) livello 1 2026-09-17 {'licence': 'No licence – No contract'} NeTEx data of Società Trasporti Pubblici Sondrio company, which carries out public transport service in extra-
+    200 1135112 attachment; filename="IT-ITC4-STPS_117_L1.xml.gz" application/gzip
+191301 IT-ITC4-ATM_47 - Profilo NeTEx (Lombardia) livello 1 2026-12-23 {'licence': 'No licence – No contract'} NeTEx data of ATM (Azienda Trasporti Milanesi) company, which carries out public transport services in urban a
+310444 IT-ITC4-SAI_273 - Profilo NeTEx (Lombardia) livello 1 2026-08-08 {'licence': 'No licence – No contract'} NeTEx data of SAI Treviglio company, which carries out public transport services in urban areas in the municip
+310527 IT-ITC4-TRENITALIA_126 - Profilo NeTEx (Lombardia) livello 1 2026-12-12 {'licence': 'No licence – No contract'} NeTEx data of Trenitalia company for regional and intercity rail transport services in Lombardy region. For an
+502800 IT-ITC4-FOGLIANI_503 - Profilo NeTEx (Lombardia) livello 1 2026-04-21 {'licence': 'No licence – No contract'} NeTEx data from the Viaggi Gran Turismo Fogliani company, which carries out public transport services in urban
+663958 IT-ITC4-TEB_288 - Profilo NeTEx (Lombardia) livello 1 2026-09-11 {'licence': 'No licence – No contract'} NeTEx data of TEB (Tramvie Elettriche Bergamasche) company, , which manages the tram service in the urban and 
+686247 IT-ITC4-AUTOGUIDOVIE_201 - Profilo NeTEx (Lombardia) livello 1 2026-12-19 {'licence': 'No licence – No contract'} NeTEx data of Autoguidovie company, which carries out public transport services in urban and extra-urban areas
+1251813 IT-ITC4-VARESINE_119 - Profilo NeTEx (Lombardia) livello 1 2026-12-03 {'licence': 'No licence – No contract'} NeTEx data of Autolinee Varesine company, which carries out public transport service in extra-urban areas in t
+1999687 IT-ITC4-SILVESTRI_133 - Profilo NeTEx (Lombardia) livello 1 2026-12-17 {'licence': 'No licence – No contract'} 
+    200 93429 attachment; filename="IT-ITC4-SILVESTRI_133_L1.xml.gz" application/gzip
+1999724 IT-ITC4-STAV_219 - Profilo NeTEx (Lombardia) livello 1 2026-11-07 {'licence': 'No licence – No contract'} 
+1999843 IT-ITC4-CALDANA_278 - Profilo NeTEx (Lombardia) livello 1 2026-11-07 {'licence': 'No licence – No contract'} 
+1999880 IT-ITC4-COMINARDISRL_916 - Profilo NeTEx (Lombardia) livello 1 2026-11-07 {'licence': 'No licence – No contract'} 
+1999910 IT-ITC4-MONTEISOLA_69 - Profilo NeTEx (Lombardia) livello 1 2026-11-07 {'licence': 'No licence – No contract'} 
+2000073 IT-ITC4-CASARGO_759 - Profilo NeTEx (Lombardia) livello 1 2026-11-07 {'licence': 'No licence – No contract'} 
+2000110 IT-ITC4-VERTICAB_1030 - Profilo NeTEx (Lombardia) livello 1 2026-12-03 {'licence': 'No licence – No contract'} 
+2000147 IT-ITC4-ADDABUS_221 - Profilo NeTEx (Lombardia) livello 1 2026-11-07 {'licence': 'No licence – No contract'} 
+2000209 IT-ITC4-SACO_109 - Profilo NeTEx (Lombardia) livello 1 2026-12-03 {'licence': 'No licence – No contract'} 
+2000246 IT-ITC4-SKIVALCH_272 - Profilo NeTEx (Lombardia) livello 1 2026-11-07 {'licence': 'No licence – No contract'} 
+2000308 IT-ITC4-GORGONZOLA_67 - Profilo NeTEx (Lombardia) livello 1 2026-12-19 {'licence': 'No licence – No contract'} 
