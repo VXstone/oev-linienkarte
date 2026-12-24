@@ -1,0 +1,42 @@
+{
+ "train_SAD_250": {
+  "id": "train_SAD_250",
+  "label": "250",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SAD",
+  "network": "TVS",
+  "osm_farbe": null,
+  "mitte": [
+   46.6194,
+   10.8526
+  ],
+  "betreiber_osm": [
+   "SAD"
+  ],
+  "namen": [
+   "Train 250: Mals - Malles => Meran - Merano",
+   "Train 250: Meran - Merano => Mals - Malles"
+  ],
+  "relationen": [
+   546320,
+   11009862
+  ],
+  "enden": [
+   [
+    46.6841,
+    10.5488,
+    "Mals - Malles Venosta"
+   ],
+   [
+    46.6736,
+    11.1481,
+    "Meran - Merano"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.suedtirolmobil.info/"
+ }
+}

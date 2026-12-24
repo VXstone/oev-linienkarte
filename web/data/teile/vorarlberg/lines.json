@@ -1,0 +1,7248 @@
+{
+ "bus_VVV_Vorarlberg_101": {
+  "id": "bus_VVV_Vorarlberg_101",
+  "label": "101",
+  "color": "ed1639",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5081,
+   9.7543
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 101: Bregenz, Bahnhof → Bregenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000001
+  ],
+  "enden": [
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_102": {
+  "id": "bus_VVV_Vorarlberg_102",
+  "label": "102",
+  "color": "00a650",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5026,
+   9.7198
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 102: Bregenz, Achsiedlung → Bregenz, Bahnhof",
+   "Bus 102: Bregenz, Bahnhof → Bregenz, Achsiedlung"
+  ],
+  "relationen": [
+   -2000002,
+   -2000003
+  ],
+  "enden": [
+   [
+    47.4983,
+    9.7066,
+    "Bregenz, Achsiedlung"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_103": {
+  "id": "bus_VVV_Vorarlberg_103",
+  "label": "103",
+  "color": "cba917",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4939,
+   9.7217
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 103: Bregenz, Achsiedlung → Bregenz, Bahnhof",
+   "Bus 103: Bregenz, Bahnhof → Bregenz, Achsiedlung"
+  ],
+  "relationen": [
+   -2000004,
+   -2000005
+  ],
+  "enden": [
+   [
+    47.4983,
+    9.7066,
+    "Bregenz, Achsiedlung"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_104": {
+  "id": "bus_VVV_Vorarlberg_104",
+  "label": "104",
+  "color": "7264b8",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4883,
+   9.7341
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 104: Bregenz, Bahnhof → Bregenz, Achsiedlung",
+   "Bus 104: Bregenz, Achsiedlung → Bregenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000006,
+   -2000007
+  ],
+  "enden": [
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ],
+   [
+    47.4983,
+    9.7066,
+    "Bregenz, Achsiedlung"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_105": {
+  "id": "bus_VVV_Vorarlberg_105",
+  "label": "105",
+  "color": "f573c0",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4976,
+   9.7424
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 105: Bregenz, Brielgasse → Bregenz, Bahnhof",
+   "Bus 105: Bregenz, Bahnhof → Bregenz, Unter der Riedenburg",
+   "Bus 105: Bregenz, Bahnhof → Bregenz, Brielgasse",
+   "Bus 105: Bregenz, Unter der Riedenburg → Bregenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000008,
+   -2000009,
+   -2000010,
+   -2000011
+  ],
+  "enden": [
+   [
+    47.4933,
+    9.7281,
+    "Bregenz, Brielgasse"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ],
+   [
+    47.4875,
+    9.7329,
+    "Bregenz, Unter der Riedenburg"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_118": {
+  "id": "bus_VVV_Vorarlberg_118",
+  "label": "118",
+  "color": "0b904b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4922,
+   9.7554
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 118: Bregenz, Bahnhof → Fluh, Brittenhütten",
+   "Bus 118: Fluh, Brittenhütten → Bregenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000012,
+   -2000013,
+   -2000014,
+   -2000015
+  ],
+  "enden": [
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ],
+   [
+    47.4971,
+    9.7882,
+    "Fluh, Brittenhütten"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_119": {
+  "id": "bus_VVV_Vorarlberg_119",
+  "label": "119",
+  "color": "8d198f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5018,
+   9.7455
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 119: Bregenz, Bahnhof → Bregenz, Oberstadt",
+   "Bus 119: Bregenz, Oberstadt → Bregenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000016,
+   -2000017
+  ],
+  "enden": [
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ],
+   [
+    47.5004,
+    9.7488,
+    "Bregenz, Oberstadt"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_124": {
+  "id": "bus_VVV_Vorarlberg_124",
+  "label": "124",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.534,
+   9.7472
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 124: Lochau, Bahnhof → Lochau, Bahnhof"
+  ],
+  "relationen": [
+   -2000018
+  ],
+  "enden": [
+   [
+    47.5301,
+    9.7424,
+    "Lochau, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_128": {
+  "id": "bus_VVV_Vorarlberg_128",
+  "label": "128",
+  "color": "0b3b6a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5178,
+   9.7619
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 128: Lochau, Pfänder → Lochau, Bahnhof",
+   "Bus 128: Lochau, Bahnhof → Lochau, Pfänder",
+   "Bus 128: Eichenberg, Schüssellehen → Lochau, Bahnhof"
+  ],
+  "relationen": [
+   -2000019,
+   -2000020,
+   -2000021,
+   -2000022
+  ],
+  "enden": [
+   [
+    47.5127,
+    9.7845,
+    "Lochau, Pfänder"
+   ],
+   [
+    47.5301,
+    9.7424,
+    "Lochau, Bahnhof"
+   ],
+   [
+    47.5422,
+    9.7977,
+    "Eichenberg, Schüssellehen"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_130": {
+  "id": "bus_VVV_Vorarlberg_130",
+  "label": "130",
+  "color": "0b904b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4765,
+   9.7312
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 130: Dornbirn, Bahnhof → Bregenz, Bahnhof",
+   "Bus 130: Bregenz, Bahnhof → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000023,
+   -2000024
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_131": {
+  "id": "bus_VVV_Vorarlberg_131",
+  "label": "131",
+  "color": "33baab",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4657,
+   9.7499
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 131: Dornbirn, Bahnhof → Bregenz, Bahnhof",
+   "Bus 131: Bregenz, Bahnhof → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000025,
+   -2000026
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_132": {
+  "id": "bus_VVV_Vorarlberg_132",
+  "label": "132",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4301,
+   9.7395
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 132: Wolfurt, Senderstrasse → Dornbirn, Bahnhof",
+   "Bus 132: Dornbirn, Bahnhof → Wolfurt, Senderstrasse"
+  ],
+  "relationen": [
+   -2000027,
+   -2000028
+  ],
+  "enden": [
+   [
+    47.4547,
+    9.7331,
+    "Wolfurt, Senderstrasse"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_135": {
+  "id": "bus_VVV_Vorarlberg_135",
+  "label": "135",
+  "color": "f6d32d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4495,
+   9.7326
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 135: Dornbirn, Stöckenstrasse → Bregenz, Bahnhof",
+   "Bus 135: Bregenz, Bahnhof → Dornbirn, Stöckenstrasse"
+  ],
+  "relationen": [
+   -2000029,
+   -2000030
+  ],
+  "enden": [
+   [
+    47.387,
+    9.7197,
+    "Dornbirn, Stöckenstrasse"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_140": {
+  "id": "bus_VVV_Vorarlberg_140",
+  "label": "140",
+  "color": "c82128",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4781,
+   9.6661
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 140: Gaissau, Kesslerplatz → Bregenz, Bahnhof",
+   "Bus 140: Bregenz, Bahnhof → Gaissau, Kesslerplatz"
+  ],
+  "relationen": [
+   -2000031,
+   -2000032
+  ],
+  "enden": [
+   [
+    47.4684,
+    9.5925,
+    "Gaissau, Kesslerplatz"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_141": {
+  "id": "bus_VVV_Vorarlberg_141",
+  "label": "141",
+  "color": "f68712",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4858,
+   9.6877
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 141: Bregenz, Bahnhof → Lustenau, Hagstr.",
+   "Bus 141: Lustenau, Hagstr. → Bregenz, Bahnhof",
+   "Bus 141: Lustenau, Bahnhof → Bregenz, Bahnhof",
+   "Bus 141: Bregenz, Bahnhof → Lustenau, Bahnhof"
+  ],
+  "relationen": [
+   -2000033,
+   -2000034,
+   -2000035,
+   -2000036
+  ],
+  "enden": [
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ],
+   [
+    47.4502,
+    9.6644,
+    "Lustenau, Hagstr."
+   ],
+   [
+    47.4506,
+    9.6666,
+    "Lustenau, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_145": {
+  "id": "bus_VVV_Vorarlberg_145",
+  "label": "145",
+  "color": "231f20",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4896,
+   9.7041
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 145: Bregenz, Bahnhof → Lustenau, Bahnhof",
+   "Bus 145: Lustenau, Bahnhof → Bregenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000037,
+   -2000038
+  ],
+  "enden": [
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ],
+   [
+    47.4506,
+    9.6666,
+    "Lustenau, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_148": {
+  "id": "bus_VVV_Vorarlberg_148",
+  "label": "148",
+  "color": "00adef",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.477,
+   9.726
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 148: Hard, Brückenwaage → Wolfurt, Ach",
+   "Bus 148: Wolfurt, Ach → Hard, Brückenwaage",
+   "Bus 148: Wolfurt, Ach → Hard, Bahnhof",
+   "Bus 148: Hard, Bahnhof → Wolfurt, Ach"
+  ],
+  "relationen": [
+   -2000039,
+   -2000040,
+   -2000041,
+   -2000042
+  ],
+  "enden": [
+   [
+    47.4889,
+    9.6894,
+    "Hard, Brückenwaage"
+   ],
+   [
+    47.4818,
+    9.7455,
+    "Wolfurt, Ach"
+   ],
+   [
+    47.4798,
+    9.6882,
+    "Hard, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_149": {
+  "id": "bus_VVV_Vorarlberg_149",
+  "label": "149",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4747,
+   9.6911
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 149: Hard, Schäfferhofstrasse → Hard, Brückenwaage",
+   "Bus 149: Hard, Brückenwaage → Hard, Schäfferhofstrasse"
+  ],
+  "relationen": [
+   -2000043,
+   -2000044
+  ],
+  "enden": [
+   [
+    47.4862,
+    9.713,
+    "Hard, Schäfferhofstrasse"
+   ],
+   [
+    47.4889,
+    9.6894,
+    "Hard, Brückenwaage"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_150": {
+  "id": "bus_VVV_Vorarlberg_150",
+  "label": "150",
+  "color": "fbc707",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4682,
+   9.7493
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 150: Dornbirn, Bahnhof → Bregenz, Bahnhof",
+   "Bus 150: Bregenz, Bahnhof → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000045,
+   -2000046
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_151": {
+  "id": "bus_VVV_Vorarlberg_151",
+  "label": "151",
+  "color": "f68712",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4656,
+   9.7499
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 151: Dornbirn, Bahnhof → Bregenz, Bahnhof",
+   "Bus 151: Bregenz, Bahnhof → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000047,
+   -2000048
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_152": {
+  "id": "bus_VVV_Vorarlberg_152",
+  "label": "152",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4489,
+   9.7625
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 152: Wolfurt, K.-Doppelmayr-Strasse → Dornbirn, Bahnhof",
+   "Bus 152: Dornbirn, Bahnhof → Wolfurt, K.-Doppelmayr-Strasse"
+  ],
+  "relationen": [
+   -2000049,
+   -2000050
+  ],
+  "enden": [
+   [
+    47.4518,
+    9.7334,
+    "Wolfurt, K.-Doppelmayr-Strasse"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_158": {
+  "id": "bus_VVV_Vorarlberg_158",
+  "label": "158",
+  "color": "b777c2",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4859,
+   9.819
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 158: Alberschwende, Dorfzentrum → Wolfurt, Cubus",
+   "Bus 158: Wolfurt, Cubus → Alberschwende, Kirchplatz"
+  ],
+  "relationen": [
+   -2000051,
+   -2000052
+  ],
+  "enden": [
+   [
+    47.4504,
+    9.8313,
+    "Alberschwende, Dorfzentrum"
+   ],
+   [
+    47.4678,
+    9.7488,
+    "Wolfurt, Cubus"
+   ],
+   [
+    47.4504,
+    9.8309,
+    "Alberschwende, Kirchplatz"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_159": {
+  "id": "bus_VVV_Vorarlberg_159",
+  "label": "159",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4561,
+   9.7805
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 159: Alberschwende, Kirchplatz → Schwarzach, Bahnhof",
+   "Bus 159: Schwarzach, Bahnhof → Alberschwende, Dorfzentrum"
+  ],
+  "relationen": [
+   -2000053,
+   -2000054,
+   -2000055
+  ],
+  "enden": [
+   [
+    47.4504,
+    9.8309,
+    "Alberschwende, Kirchplatz"
+   ],
+   [
+    47.4463,
+    9.7546,
+    "Schwarzach, Bahnhof"
+   ],
+   [
+    47.4504,
+    9.8313,
+    "Alberschwende, Dorfzentrum"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_160": {
+  "id": "bus_VVV_Vorarlberg_160",
+  "label": "160",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4317,
+   9.6547
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 160: Dornbirn, Bahnhof → Gaissau, Kesslerplatz",
+   "Bus 160: Gaissau, Kesslerplatz → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000056,
+   -2000057
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.4684,
+    9.5925,
+    "Gaissau, Kesslerplatz"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_161": {
+  "id": "bus_VVV_Vorarlberg_161",
+  "label": "161",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4164,
+   9.6871
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 161: Dornbirn, Bahnhof → Lustenau, Hagstr.",
+   "Bus 161: Lustenau, Hagstr. → Dornbirn, Bahnhof",
+   "Bus 161: Dornbirn, Bahnhof → Lustenau, Lustenauer Hof",
+   "Bus 161: Lustenau, Lustenauer Hof → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000058,
+   -2000059,
+   -2000060,
+   -2000061
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.4502,
+    9.6644,
+    "Lustenau, Hagstr."
+   ],
+   [
+    47.4379,
+    9.6562,
+    "Lustenau, Lustenauer Hof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_162": {
+  "id": "bus_VVV_Vorarlberg_162",
+  "label": "162",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.417,
+   9.683
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 162: Dornbirn, Bahnhof → Lustenau, Bahnhof",
+   "Bus 162: Lustenau, Bahnhof → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000062,
+   -2000063
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.4506,
+    9.6666,
+    "Lustenau, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_163": {
+  "id": "bus_VVV_Vorarlberg_163",
+  "label": "163",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4466,
+   9.6983
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 163: Höchst, Hecht → Dornbirn, Bahnhof",
+   "Bus 163: Dornbirn, Bahnhof → Höchst, Hecht"
+  ],
+  "relationen": [
+   -2000064,
+   -2000065
+  ],
+  "enden": [
+   [
+    47.4654,
+    9.6253,
+    "Höchst, Hecht"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_166": {
+  "id": "bus_VVV_Vorarlberg_166",
+  "label": "166",
+  "color": "f033a3",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4309,
+   9.6708
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 166: Lustenau, Wiesenrain → Lustenau, Bahnhof",
+   "Bus 166: Lustenau, Bahnhof → Lustenau, Wiesenrain"
+  ],
+  "relationen": [
+   -2000066,
+   -2000067
+  ],
+  "enden": [
+   [
+    47.4107,
+    9.6606,
+    "Lustenau, Wiesenrain"
+   ],
+   [
+    47.4506,
+    9.6666,
+    "Lustenau, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_168": {
+  "id": "bus_VVV_Vorarlberg_168",
+  "label": "168",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4307,
+   9.6745
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 168: Lustenau, Bahnhof → Lustenau, Wiesenrain",
+   "Bus 168: Lustenau, Wiesenrain → Lustenau, Bahnhof"
+  ],
+  "relationen": [
+   -2000068,
+   -2000069
+  ],
+  "enden": [
+   [
+    47.4506,
+    9.6666,
+    "Lustenau, Bahnhof"
+   ],
+   [
+    47.4107,
+    9.6606,
+    "Lustenau, Wiesenrain"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_170": {
+  "id": "bus_VVV_Vorarlberg_170",
+  "label": "170",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3574,
+   9.6835
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 170: Hohenems, Otten Areal → Hohenems, Bahnhof",
+   "Bus 170: Hohenems, Bahnhof → Hohenems, Otten Areal"
+  ],
+  "relationen": [
+   -2000070,
+   -2000071
+  ],
+  "enden": [
+   [
+    47.3494,
+    9.6715,
+    "Hohenems, Otten Areal"
+   ],
+   [
+    47.3646,
+    9.6812,
+    "Hohenems, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_171": {
+  "id": "bus_VVV_Vorarlberg_171",
+  "label": "171",
+  "color": "293d9b",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3618,
+   9.6721
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 171: Hohenems, Bahnhof → Hohenems, Otten Areal",
+   "Bus 171: Hohenems, Otten Areal → Hohenems, Bahnhof"
+  ],
+  "relationen": [
+   -2000072,
+   -2000073
+  ],
+  "enden": [
+   [
+    47.3646,
+    9.6812,
+    "Hohenems, Bahnhof"
+   ],
+   [
+    47.3494,
+    9.6715,
+    "Hohenems, Otten Areal"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_174": {
+  "id": "bus_VVV_Vorarlberg_174",
+  "label": "174",
+  "color": "00a650",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3638,
+   9.6676
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 174: Hohenems, Rheinauen → Hohenems, Bahnhof",
+   "Bus 174: Hohenems, Bahnhof → Hohenems, Rheinauen"
+  ],
+  "relationen": [
+   -2000074,
+   -2000075
+  ],
+  "enden": [
+   [
+    47.3658,
+    9.6543,
+    "Hohenems, Rheinauen"
+   ],
+   [
+    47.3646,
+    9.6812,
+    "Hohenems, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_175": {
+  "id": "bus_VVV_Vorarlberg_175",
+  "label": "175",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3619,
+   9.6976
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 175: Hohenems, Bahnhof → Emsreute, Feuerwehr",
+   "Bus 175: Emsreute, Feuerwehr → Hohenems, Bahnhof",
+   "Bus 175: Hohenems, Bahnhof → Emsreute, Schuttannen",
+   "Bus 175: Emsreute, Schuttannen → Hohenems, Bahnhof"
+  ],
+  "relationen": [
+   -2000076,
+   -2000077,
+   -2000078,
+   -2000079
+  ],
+  "enden": [
+   [
+    47.3646,
+    9.6812,
+    "Hohenems, Bahnhof"
+   ],
+   [
+    47.373,
+    9.7144,
+    "Emsreute, Feuerwehr"
+   ],
+   [
+    47.3662,
+    9.7456,
+    "Emsreute, Schuttannen"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_176": {
+  "id": "bus_VVV_Vorarlberg_176",
+  "label": "176",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3777,
+   9.7829
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 176: Dornbirn, Bahnhof → Ebnit, Heumöser",
+   "Bus 176: Ebnit, Heumöser → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000080,
+   -2000081
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.3454,
+    9.7424,
+    "Ebnit, Heumöser"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_180": {
+  "id": "bus_VVV_Vorarlberg_180",
+  "label": "180",
+  "color": "8d198f",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3686,
+   9.69
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 180: Dornbirn, Bahnhof → Götzis, Bahnhof",
+   "Bus 180: Götzis, Bahnhof → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000082,
+   -2000083
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_181": {
+  "id": "bus_VVV_Vorarlberg_181",
+  "label": "181",
+  "color": "965709",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3881,
+   9.7195
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 181: Hohenems, Bahnhof → Dornbirn, Bahnhof",
+   "Bus 181: Dornbirn, Bahnhof → Hohenems, Bahnhof"
+  ],
+  "relationen": [
+   -2000084,
+   -2000085
+  ],
+  "enden": [
+   [
+    47.3646,
+    9.6812,
+    "Hohenems, Bahnhof"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_182": {
+  "id": "bus_VVV_Vorarlberg_182",
+  "label": "182",
+  "color": "cb549a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3695,
+   9.6904
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 182: Dornbirn, Bahnhof → Götzis, Bahnhof",
+   "Bus 182: Götzis, Bahnhof → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000086,
+   -2000087
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_184": {
+  "id": "bus_VVV_Vorarlberg_184",
+  "label": "184",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4102,
+   9.6612
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 184: Lustenau, Industriegebiet Nord → Hohenems, Bahnhof",
+   "Bus 184: Hohenems, Bahnhof → Lustenau, Industriegebiet Nord"
+  ],
+  "relationen": [
+   -2000088,
+   -2000089
+  ],
+  "enden": [
+   [
+    47.444,
+    9.6701,
+    "Lustenau, Industriegebiet Nord"
+   ],
+   [
+    47.3646,
+    9.6812,
+    "Hohenems, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_185": {
+  "id": "bus_VVV_Vorarlberg_185",
+  "label": "185",
+  "color": "33baab",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3792,
+   9.6797
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 185: Lustenau, Bahnhof → Götzis, Bahnhof",
+   "Bus 185: Götzis, Bahnhof → Lustenau, Bahnhof",
+   "Bus 185: Götzis, Bahnhof → Höchst, Schwanen"
+  ],
+  "relationen": [
+   -2000090,
+   -2000091,
+   -2000092,
+   -2000093,
+   -2000094
+  ],
+  "enden": [
+   [
+    47.4506,
+    9.6666,
+    "Lustenau, Bahnhof"
+   ],
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ],
+   [
+    47.4592,
+    9.6466,
+    "Höchst, Schwanen"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_186": {
+  "id": "bus_VVV_Vorarlberg_186",
+  "label": "186",
+  "color": "965709",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3515,
+   9.628
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 186: Hohenems, Bahnhof → Götzis, Bahnhof",
+   "Bus 186: Götzis, Bahnhof → Hohenems, Bahnhof",
+   "Bus 186: Hohenems, Bahnhof → Koblach, Birken",
+   "Bus 186: Koblach, Birken → Hohenems, Bahnhof"
+  ],
+  "relationen": [
+   -2000095,
+   -2000096,
+   -2000097,
+   -2000098
+  ],
+  "enden": [
+   [
+    47.3646,
+    9.6812,
+    "Hohenems, Bahnhof"
+   ],
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ],
+   [
+    47.329,
+    9.6198,
+    "Koblach, Birken"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_201": {
+  "id": "bus_VVV_Vorarlberg_201",
+  "label": "201",
+  "color": "00adef",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4103,
+   9.7231
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 201: Dornbirn, Bahnhof → Dornbirn, Messeplatz",
+   "Bus 201: Dornbirn, Messeplatz → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000099,
+   -2000100
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.4112,
+    9.7106,
+    "Dornbirn, Messeplatz"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_202": {
+  "id": "bus_VVV_Vorarlberg_202",
+  "label": "202",
+  "color": "66c993",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3995,
+   9.7413
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 202: Dornbirn, Pfarrheim Wallenmahd → Dornbirn, Bahnhof",
+   "Bus 202: Dornbirn, Bahnhof → Dornbirn, Pfarrheim Wallenmahd"
+  ],
+  "relationen": [
+   -2000101,
+   -2000102
+  ],
+  "enden": [
+   [
+    47.393,
+    9.7288,
+    "Dornbirn, Pfarrheim Wallenmahd"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_203": {
+  "id": "bus_VVV_Vorarlberg_203",
+  "label": "203",
+  "color": "c8a817",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4025,
+   9.7326
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 203: Dornbirn, Bahnhof → Dornbirn, Pfarrheim Wallenmahd",
+   "Bus 203: Dornbirn, Pfarrheim Wallenmahd → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000103,
+   -2000104
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.393,
+    9.7288,
+    "Dornbirn, Pfarrheim Wallenmahd"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_204": {
+  "id": "bus_VVV_Vorarlberg_204",
+  "label": "204",
+  "color": "ec1638",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4276,
+   9.7351
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 204: Dornbirn, Am Stiglbach → Dornbirn, Bahnhof",
+   "Bus 204: Dornbirn, Bahnhof → Dornbirn, Am Stiglbach"
+  ],
+  "relationen": [
+   -2000105,
+   -2000106
+  ],
+  "enden": [
+   [
+    47.4318,
+    9.7505,
+    "Dornbirn, Am Stiglbach"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_205": {
+  "id": "bus_VVV_Vorarlberg_205",
+  "label": "205",
+  "color": "b71234",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4263,
+   9.7477
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 205: Dornbirn, Kindergarten Forach → Dornbirn, Bahnhof",
+   "Bus 205: Dornbirn, Bahnhof → Dornbirn, Kindergarten Forach"
+  ],
+  "relationen": [
+   -2000107,
+   -2000108
+  ],
+  "enden": [
+   [
+    47.4278,
+    9.735,
+    "Dornbirn, Kindergarten Forach"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_206": {
+  "id": "bus_VVV_Vorarlberg_206",
+  "label": "206",
+  "color": "ab630a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4176,
+   9.7312
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 206: Dornbirn, Bahnhof → Dornbirn, Am Eisweiher",
+   "Bus 206: Dornbirn, Am Eisweiher → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000109,
+   -2000110
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.4275,
+    9.7261,
+    "Dornbirn, Am Eisweiher"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_207": {
+  "id": "bus_VVV_Vorarlberg_207",
+  "label": "207",
+  "color": "7163b7",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4023,
+   9.7489
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 207: Dornbirn, Gütle → Dornbirn, Bahnhof",
+   "Bus 207: Dornbirn, Bahnhof → Dornbirn, Gütle",
+   "Bus 207: Dornbirn, Gütle → Dornbirn, Sägerbrücke/Campus V"
+  ],
+  "relationen": [
+   -2000111,
+   -2000112,
+   -2000113
+  ],
+  "enden": [
+   [
+    47.3903,
+    9.777,
+    "Dornbirn, Gütle"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.4061,
+    9.7423,
+    "Dornbirn, Sägerbrücke/Campus V"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_208": {
+  "id": "bus_VVV_Vorarlberg_208",
+  "label": "208",
+  "color": "00a650",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.42,
+   9.7551
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 208: Dornbirn, Am Stiglbach → Dornbirn, Bahnhof",
+   "Bus 208: Dornbirn, Bahnhof → Dornbirn, Am Stiglbach"
+  ],
+  "relationen": [
+   -2000114,
+   -2000115
+  ],
+  "enden": [
+   [
+    47.4318,
+    9.7505,
+    "Dornbirn, Am Stiglbach"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_209": {
+  "id": "bus_VVV_Vorarlberg_209",
+  "label": "209",
+  "color": "00a650",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4052,
+   9.7587
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 209: Dornbirn, Bahnhof → Dornbirn, Kehlegg",
+   "Bus 209: Dornbirn, Kehlegg → Dornbirn, Bahnhof"
+  ],
+  "relationen": [
+   -2000116,
+   -2000117
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.4022,
+    9.7776,
+    "Dornbirn, Kehlegg"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_210": {
+  "id": "bus_VVV_Vorarlberg_210",
+  "label": "210",
+  "color": "b71234",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4074,
+   9.7348
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 210: Dornbirn, Messeplatz → Dornbirn, Bahnhof",
+   "Bus 210: Dornbirn, Bahnhof → Dornbirn, Messeplatz"
+  ],
+  "relationen": [
+   -2000118,
+   -2000119
+  ],
+  "enden": [
+   [
+    47.4112,
+    9.7106,
+    "Dornbirn, Messeplatz"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_211": {
+  "id": "bus_VVV_Vorarlberg_211",
+  "label": "211",
+  "color": "ffffff",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4033,
+   9.7236
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 211: Dornbirn, Messeplatz → Dornbirn, Bahnhof",
+   "Bus 211: Dornbirn, Bahnhof → Dornbirn, Messeplatz"
+  ],
+  "relationen": [
+   -2000120,
+   -2000121
+  ],
+  "enden": [
+   [
+    47.4112,
+    9.7106,
+    "Dornbirn, Messeplatz"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_301": {
+  "id": "bus_VVV_Vorarlberg_301",
+  "label": "301",
+  "color": "00a650",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3345,
+   9.648
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 301: Götzis, Bahnhof → Götzis, Berg/Oberer Parkplatz",
+   "Bus 301: Götzis, Berg/Oberer Parkplatz → Götzis, Bahnhof",
+   "Bus 301: Götzis, Industriegebiet → Götzis, Berg/Oberer Parkplatz",
+   "Bus 301: Götzis, Berg/Oberer Parkplatz → Götzis, Industriegebiet"
+  ],
+  "relationen": [
+   -2000122,
+   -2000123,
+   -2000124,
+   -2000125
+  ],
+  "enden": [
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ],
+   [
+    47.3357,
+    9.6663,
+    "Götzis, Berg/Oberer Parkplatz"
+   ],
+   [
+    47.3432,
+    9.638,
+    "Götzis, Industriegebiet"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_302": {
+  "id": "bus_VVV_Vorarlberg_302",
+  "label": "302",
+  "color": "7ab3e1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3538,
+   9.6505
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 302: Götzis, Bahnhof → Altach, Bahnhof",
+   "Bus 302: Altach, Bahnhof → Götzis, Bahnhof"
+  ],
+  "relationen": [
+   -2000126,
+   -2000127,
+   -2000128
+  ],
+  "enden": [
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ],
+   [
+    47.3526,
+    9.6617,
+    "Altach, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_303": {
+  "id": "bus_VVV_Vorarlberg_303",
+  "label": "303",
+  "color": "7ab3e1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3343,
+   9.6453
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 303: Götzis, Bahnhof → Götzis, Bahnhof"
+  ],
+  "relationen": [
+   -2000129
+  ],
+  "enden": [
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_304": {
+  "id": "bus_VVV_Vorarlberg_304",
+  "label": "304",
+  "color": "d9d847",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3421,
+   9.6278
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 304: Mäder, Firma Huber → Götzis, Bahnhof",
+   "Bus 304: Götzis, Bahnhof → Mäder, Firma Huber"
+  ],
+  "relationen": [
+   -2000130,
+   -2000131
+  ],
+  "enden": [
+   [
+    47.3532,
+    9.6135,
+    "Mäder, Firma Huber"
+   ],
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_305": {
+  "id": "bus_VVV_Vorarlberg_305",
+  "label": "305",
+  "color": "7ab3e1",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.353,
+   9.6335
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 305: Götzis, Bahnhof → Mäder, Firma Huber",
+   "Bus 305: Mäder, Firma Huber → Götzis, Bahnhof"
+  ],
+  "relationen": [
+   -2000132,
+   -2000133
+  ],
+  "enden": [
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ],
+   [
+    47.3532,
+    9.6135,
+    "Mäder, Firma Huber"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_306": {
+  "id": "bus_VVV_Vorarlberg_306",
+  "label": "306",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.333,
+   9.6805
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 306: Götzis, Millrütte → Götzis, Berg/Oberer Parkplatz",
+   "Bus 306: Götzis, Berg/Oberer Parkplatz → Götzis, Millrütte"
+  ],
+  "relationen": [
+   -2000134,
+   -2000135,
+   -2000136
+  ],
+  "enden": [
+   [
+    47.3427,
+    9.7019,
+    "Götzis, Millrütte"
+   ],
+   [
+    47.3357,
+    9.6663,
+    "Götzis, Berg/Oberer Parkplatz"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_307": {
+  "id": "bus_VVV_Vorarlberg_307",
+  "label": "307",
+  "color": "f4731c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.344,
+   9.65
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 307: Götzis, Bahnhof → Altach, Kirche",
+   "Bus 307: Götzis, Bahnhof → Altach, Bahnhof",
+   "Bus 307: Altach, Kirche → Götzis, Bahnhof",
+   "Bus 307: Altach, Bahnhof → Götzis, Bahnhof"
+  ],
+  "relationen": [
+   -2000137,
+   -2000138,
+   -2000139,
+   -2000140
+  ],
+  "enden": [
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ],
+   [
+    47.3541,
+    9.6508,
+    "Altach, Kirche"
+   ],
+   [
+    47.3526,
+    9.6617,
+    "Altach, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_401": {
+  "id": "bus_VVV_Vorarlberg_401",
+  "label": "401",
+  "color": "0492d2",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2369,
+   9.5785
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 401: Feldkirch, Bahnhof → Gisingen, Milchhof",
+   "Bus 401: Gisingen, Milchhof → Feldkirch, Bahnhof"
+  ],
+  "relationen": [
+   -2000141,
+   -2000142
+  ],
+  "enden": [
+   [
+    47.2415,
+    9.6037,
+    "Feldkirch, Bahnhof"
+   ],
+   [
+    47.2548,
+    9.584,
+    "Gisingen, Milchhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_402": {
+  "id": "bus_VVV_Vorarlberg_402",
+  "label": "402",
+  "color": "ee293d",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2369,
+   9.5786
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 402: Gisingen, Milchhof → Feldkirch, Bahnhof",
+   "Bus 402: Feldkirch, Katzenturm → Gisingen, Milchhof"
+  ],
+  "relationen": [
+   -2000143,
+   -2000144
+  ],
+  "enden": [
+   [
+    47.2548,
+    9.584,
+    "Gisingen, Milchhof"
+   ],
+   [
+    47.2415,
+    9.6037,
+    "Feldkirch, Bahnhof"
+   ],
+   [
+    47.2387,
+    9.5974,
+    "Feldkirch, Katzenturm"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_403": {
+  "id": "bus_VVV_Vorarlberg_403",
+  "label": "403",
+  "color": "fecb00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2399,
+   9.5783
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 403: Tosters, Hub → Feldkirch, Montforthaus",
+   "Bus 403: Feldkirch, Montforthaus → Tosters, Hub",
+   "Bus 403: Tosters, Hub → Feldkirch, Bahnhof",
+   "Bus 403: Feldkirch, Bahnhof → Tosters, Hub"
+  ],
+  "relationen": [
+   -2000145,
+   -2000146,
+   -2000147,
+   -2000148
+  ],
+  "enden": [
+   [
+    47.2271,
+    9.5575,
+    "Tosters, Hub"
+   ],
+   [
+    47.2352,
+    9.5985,
+    "Feldkirch, Montforthaus"
+   ],
+   [
+    47.2415,
+    9.6037,
+    "Feldkirch, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_404": {
+  "id": "bus_VVV_Vorarlberg_404",
+  "label": "404",
+  "color": "0daea3",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.254,
+   9.5783
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 404: Bangs, Zollhäuser → Feldkirch, Katzenturm",
+   "Bus 404: Feldkirch, Bahnhof → Bangs, Zollhäuser",
+   "Bus 404: Bangs, Zollhäuser → Feldkirch, Bahnhof"
+  ],
+  "relationen": [
+   -2000149,
+   -2000150,
+   -2000151,
+   -2000152
+  ],
+  "enden": [
+   [
+    47.2681,
+    9.5444,
+    "Bangs, Zollhäuser"
+   ],
+   [
+    47.2387,
+    9.5974,
+    "Feldkirch, Katzenturm"
+   ],
+   [
+    47.2415,
+    9.6037,
+    "Feldkirch, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_405": {
+  "id": "bus_VVV_Vorarlberg_405",
+  "label": "405",
+  "color": "7e6cbd",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2449,
+   9.5894
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 405: Feldkirch, Bahnhof → Gisingen, Sebastianplatz",
+   "Bus 405: Gisingen, Rüttenenstrasse → Feldkirch, Bahnhof"
+  ],
+  "relationen": [
+   -2000153,
+   -2000154
+  ],
+  "enden": [
+   [
+    47.2415,
+    9.6037,
+    "Feldkirch, Bahnhof"
+   ],
+   [
+    47.2589,
+    9.5976,
+    "Gisingen, Sebastianplatz"
+   ],
+   [
+    47.2644,
+    9.595,
+    "Gisingen, Rüttenenstrasse"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_406": {
+  "id": "bus_VVV_Vorarlberg_406",
+  "label": "406",
+  "color": "dab006",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2492,
+   9.5881
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 406: Gisingen, Sebastianplatz → Feldkirch, Montforthaus",
+   "Bus 406: Feldkirch, Montforthaus → Gisingen, Rüttenenstrasse",
+   "Bus 406: Gisingen, Sebastianplatz → Feldkirch, Bahnhof"
+  ],
+  "relationen": [
+   -2000155,
+   -2000156,
+   -2000157
+  ],
+  "enden": [
+   [
+    47.2589,
+    9.5976,
+    "Gisingen, Sebastianplatz"
+   ],
+   [
+    47.2352,
+    9.5985,
+    "Feldkirch, Montforthaus"
+   ],
+   [
+    47.2644,
+    9.595,
+    "Gisingen, Rüttenenstrasse"
+   ],
+   [
+    47.2415,
+    9.6037,
+    "Feldkirch, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_407": {
+  "id": "bus_VVV_Vorarlberg_407",
+  "label": "407",
+  "color": "f4731c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2238,
+   9.5916
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 407: Feldkirch, Bahnhof → Feldkirch, Bahnhof"
+  ],
+  "relationen": [
+   -2000158
+  ],
+  "enden": [
+   [
+    47.2415,
+    9.6037,
+    "Feldkirch, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_408": {
+  "id": "bus_VVV_Vorarlberg_408",
+  "label": "408",
+  "color": "f4731c",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2236,
+   9.5914
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 408: Feldkirch, Bahnhof → Feldkirch, Bahnhof"
+  ],
+  "relationen": [
+   -2000159
+  ],
+  "enden": [
+   [
+    47.2415,
+    9.6037,
+    "Feldkirch, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_409": {
+  "id": "bus_VVV_Vorarlberg_409",
+  "label": "409",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2318,
+   9.5806
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 409: Tisis, Fangsweg → Feldkirch, Bahnhof",
+   "Bus 409: Feldkirch, Bahnhof → Tisis, Fangsweg"
+  ],
+  "relationen": [
+   -2000160,
+   -2000161
+  ],
+  "enden": [
+   [
+    47.2184,
+    9.5766,
+    "Tisis, Fangsweg"
+   ],
+   [
+    47.2415,
+    9.6037,
+    "Feldkirch, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_425": {
+  "id": "bus_VVV_Vorarlberg_425",
+  "label": "425",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2783,
+   9.6048
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 425: Meiningen, Luttenweg → Feldkirch, Busplatz",
+   "Bus 425: Feldkirch, Katzenturm → Meiningen, Luttenweg",
+   "Bus 425: Koblach, Dorfplatz → Feldkirch, Busplatz",
+   "Bus 425: Feldkirch, Katzenturm → Koblach, Dorfplatz",
+   "Bus 425: Rankweil, Mittelschule → Meiningen, Luttenweg",
+   "Bus 425: Feldkirch, Schulzentrum → Meiningen, Luttenweg",
+   "Bus 425: Tisis, Landeskrankenhaus → Brederis, Krönele",
+   "Bus 425: Meiningen, Luttenweg → Rankweil, Mittelschule"
+  ],
+  "relationen": [
+   -2000162,
+   -2000163,
+   -2000164,
+   -2000165,
+   -2000166,
+   -2000167,
+   -2000168,
+   -2000169
+  ],
+  "enden": [
+   [
+    47.3079,
+    9.5885,
+    "Meiningen, Luttenweg"
+   ],
+   [
+    47.2386,
+    9.5966,
+    "Feldkirch, Busplatz"
+   ],
+   [
+    47.2387,
+    9.5974,
+    "Feldkirch, Katzenturm"
+   ],
+   [
+    47.3327,
+    9.6056,
+    "Koblach, Dorfplatz"
+   ],
+   [
+    47.273,
+    9.6422,
+    "Rankweil, Mittelschule"
+   ],
+   [
+    47.2343,
+    9.5899,
+    "Feldkirch, Schulzentrum"
+   ],
+   [
+    47.2317,
+    9.5805,
+    "Tisis, Landeskrankenhaus"
+   ],
+   [
+    47.2726,
+    9.6156,
+    "Brederis, Krönele"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_427": {
+  "id": "bus_VVV_Vorarlberg_427",
+  "label": "427",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2619,
+   9.5999
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 427: Brederis, Hirschmann → Feldkirch, Busplatz",
+   "Bus 427: Feldkirch, Katzenturm → Brederis, Hirschmann",
+   "Bus 427: Gisingen, Runastrasse → Brederis, Hirschmann",
+   "Bus 427: Levis, Gymnasium → Feldkirch, Busplatz"
+  ],
+  "relationen": [
+   -2000170,
+   -2000171,
+   -2000172,
+   -2000173
+  ],
+  "enden": [
+   [
+    47.2843,
+    9.5891,
+    "Brederis, Hirschmann"
+   ],
+   [
+    47.2386,
+    9.5966,
+    "Feldkirch, Busplatz"
+   ],
+   [
+    47.2387,
+    9.5974,
+    "Feldkirch, Katzenturm"
+   ],
+   [
+    47.2604,
+    9.5991,
+    "Gisingen, Runastrasse"
+   ],
+   [
+    47.2512,
+    9.6119,
+    "Levis, Gymnasium"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_428": {
+  "id": "bus_VVV_Vorarlberg_428",
+  "label": "428",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2634,
+   9.615
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 428: Feldkirch, Katzenturm → Rankweil, Schaufel",
+   "Bus 428: Rankweil, Schaufel → Feldkirch, Busplatz"
+  ],
+  "relationen": [
+   -2000174,
+   -2000175
+  ],
+  "enden": [
+   [
+    47.2387,
+    9.5974,
+    "Feldkirch, Katzenturm"
+   ],
+   [
+    47.2774,
+    9.6393,
+    "Rankweil, Schaufel"
+   ],
+   [
+    47.2386,
+    9.5966,
+    "Feldkirch, Busplatz"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_430": {
+  "id": "bus_VVV_Vorarlberg_430",
+  "label": "430",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2707,
+   9.6421
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 430: Tisis, Landeskrankenhaus → Klaus, Bahnhof",
+   "Bus 430: Klaus, Bahnhof → Tisis, Landeskrankenhaus",
+   "Bus 430: Feldkirch, Schulzentrum → Klaus, Bahnhof",
+   "Bus 430: Klaus, Treietstrasse → Tisis, Landeskrankenhaus",
+   "Bus 430: Weiler, Dorfmitte → Klaus, Bahnhof"
+  ],
+  "relationen": [
+   -2000176,
+   -2000177,
+   -2000178,
+   -2000179,
+   -2000180
+  ],
+  "enden": [
+   [
+    47.2317,
+    9.5805,
+    "Tisis, Landeskrankenhaus"
+   ],
+   [
+    47.3091,
+    9.625,
+    "Klaus, Bahnhof"
+   ],
+   [
+    47.2343,
+    9.5899,
+    "Feldkirch, Schulzentrum"
+   ],
+   [
+    47.307,
+    9.6325,
+    "Klaus, Treietstrasse"
+   ],
+   [
+    47.3037,
+    9.6526,
+    "Weiler, Dorfmitte"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_440": {
+  "id": "bus_VVV_Vorarlberg_440",
+  "label": "440",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2716,
+   9.6443
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 440: Klaus, Bahnhof → Tisis, Landeskrankenhaus",
+   "Bus 440: Brederis, Krönele → Tisis, Landeskrankenhaus",
+   "Bus 440: Tisis, Landeskrankenhaus → Brederis, Krönele",
+   "Bus 440: Sulz (A), Frödisch-Brücke → Tisis, Landeskrankenhaus"
+  ],
+  "relationen": [
+   -2000181,
+   -2000182,
+   -2000183,
+   -2000184
+  ],
+  "enden": [
+   [
+    47.3091,
+    9.625,
+    "Klaus, Bahnhof"
+   ],
+   [
+    47.2317,
+    9.5805,
+    "Tisis, Landeskrankenhaus"
+   ],
+   [
+    47.2726,
+    9.6156,
+    "Brederis, Krönele"
+   ],
+   [
+    47.2841,
+    9.6566,
+    "Sulz (A), Frödisch-Brücke"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_445": {
+  "id": "bus_VVV_Vorarlberg_445",
+  "label": "445",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2947,
+   9.6514
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 445: Götzis, Bahnhof → Rankweil, Bahnhof",
+   "Bus 445: Rankweil, Bahnhof → Götzis, Bahnhof",
+   "Bus 445: Tisis, Landeskrankenhaus → Götzis, Bahnhof",
+   "Bus 445: Götzis, Bahnhof → Tisis, Landeskrankenhaus",
+   "Bus 445: Götzis, BORG → Rankweil, Bahnhof"
+  ],
+  "relationen": [
+   -2000185,
+   -2000186,
+   -2000187,
+   -2000188,
+   -2000189
+  ],
+  "enden": [
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ],
+   [
+    47.2715,
+    9.6379,
+    "Rankweil, Bahnhof"
+   ],
+   [
+    47.2317,
+    9.5805,
+    "Tisis, Landeskrankenhaus"
+   ],
+   [
+    47.3442,
+    9.6462,
+    "Götzis, BORG"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_450": {
+  "id": "bus_VVV_Vorarlberg_450",
+  "label": "450",
+  "color": "f2ea73",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2674,
+   9.6046
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 450: Brederis, Hirschmann → Rankweil, Bahnhof",
+   "Bus 450: Rankweil, Bahnhof → Brederis, Hirschmann",
+   "Bus 450: Meiningen, Hadeldorfstrasse → Rankweil, Bahnhof",
+   "Bus 450: Rankweil, Bahnhof → Meiningen, Hadeldorfstrasse"
+  ],
+  "relationen": [
+   -2000190,
+   -2000191,
+   -2000192,
+   -2000193
+  ],
+  "enden": [
+   [
+    47.2843,
+    9.5891,
+    "Brederis, Hirschmann"
+   ],
+   [
+    47.2715,
+    9.6379,
+    "Rankweil, Bahnhof"
+   ],
+   [
+    47.3005,
+    9.5757,
+    "Meiningen, Hadeldorfstrasse"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_455": {
+  "id": "bus_VVV_Vorarlberg_455",
+  "label": "455",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2753,
+   9.645
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 455: Brederis, Krönele → Rankweil, Gewerbepark",
+   "Bus 455: Rankweil, Gewerbepark → Brederis, Krönele"
+  ],
+  "relationen": [
+   -2000194,
+   -2000195
+  ],
+  "enden": [
+   [
+    47.2726,
+    9.6156,
+    "Brederis, Krönele"
+   ],
+   [
+    47.2762,
+    9.6572,
+    "Rankweil, Gewerbepark"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_460": {
+  "id": "bus_VVV_Vorarlberg_460",
+  "label": "460",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3264,
+   9.6307
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 460: Klaus, Bahnhof → Götzis, Zentrum",
+   "Bus 460: Götzis, Zentrum → Klaus, Bahnhof"
+  ],
+  "relationen": [
+   -2000196,
+   -2000197
+  ],
+  "enden": [
+   [
+    47.3091,
+    9.625,
+    "Klaus, Bahnhof"
+   ],
+   [
+    47.334,
+    9.644,
+    "Götzis, Zentrum"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_461": {
+  "id": "bus_VVV_Vorarlberg_461",
+  "label": "461",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3433,
+   9.6174
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 461: Koblach, Dorfplatz → Götzis, Bahnhof",
+   "Bus 461: Götzis, Bahnhof → Koblach, Dorfplatz",
+   "Bus 461: Götzis, Bahnhof → Götzis, BORG"
+  ],
+  "relationen": [
+   -2000198,
+   -2000199,
+   -2000200
+  ],
+  "enden": [
+   [
+    47.3327,
+    9.6056,
+    "Koblach, Dorfplatz"
+   ],
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ],
+   [
+    47.3442,
+    9.6462,
+    "Götzis, BORG"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_462": {
+  "id": "bus_VVV_Vorarlberg_462",
+  "label": "462",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3306,
+   9.6014
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 462: Götzis, Bahnhof → Klaus, Bahnhof",
+   "Bus 462: Klaus, Bahnhof → Götzis, Bahnhof"
+  ],
+  "relationen": [
+   -2000201,
+   -2000202
+  ],
+  "enden": [
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ],
+   [
+    47.3091,
+    9.625,
+    "Klaus, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_480": {
+  "id": "bus_VVV_Vorarlberg_480",
+  "label": "480",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2392,
+   9.6323
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 480: Feldkirch, Katzenturm → Rankweil, Bahnhof",
+   "Bus 480: Rankweil, Bahnhof → Feldkirch, Katzenturm",
+   "Bus 480: Feldkirch, Bahnhof → Rankweil, Bahnhof",
+   "Bus 480: Rankweil, Bahnhof → Göfis, L65/Büttels",
+   "Bus 480: Göfis, Büttels → Rankweil, Bahnhof"
+  ],
+  "relationen": [
+   -2000203,
+   -2000204,
+   -2000205,
+   -2000206,
+   -2000207,
+   -2000208
+  ],
+  "enden": [
+   [
+    47.2387,
+    9.5974,
+    "Feldkirch, Katzenturm"
+   ],
+   [
+    47.2715,
+    9.6379,
+    "Rankweil, Bahnhof"
+   ],
+   [
+    47.2415,
+    9.6037,
+    "Feldkirch, Bahnhof"
+   ],
+   [
+    47.2335,
+    9.6347,
+    "Göfis, L65/Büttels"
+   ],
+   [
+    47.2336,
+    9.6343,
+    "Göfis, Büttels"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_485": {
+  "id": "bus_VVV_Vorarlberg_485",
+  "label": "485",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.228,
+   9.6334
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 485: Frastanz, Gemeindeamt → Göfis, Kapetsch",
+   "Bus 485: Göfis, Kapetsch → Frastanz, Gemeindeamt",
+   "Bus 485: Göfis, Kirche → Frastanz, Bahnhof",
+   "Bus 485: Göfis, L65/Büttels → Satteins, Mittelschule",
+   "Bus 485: Göfis, Kapetsch → Satteins, Mittelschule",
+   "Bus 485: Frastanz, Gemeindeamt → Göfis, Kirche"
+  ],
+  "relationen": [
+   -2000209,
+   -2000210,
+   -2000211,
+   -2000212,
+   -2000213,
+   -2000214
+  ],
+  "enden": [
+   [
+    47.217,
+    9.6304,
+    "Frastanz, Gemeindeamt"
+   ],
+   [
+    47.2417,
+    9.624,
+    "Göfis, Kapetsch"
+   ],
+   [
+    47.2363,
+    9.6324,
+    "Göfis, Kirche"
+   ],
+   [
+    47.2199,
+    9.6389,
+    "Frastanz, Bahnhof"
+   ],
+   [
+    47.2335,
+    9.6347,
+    "Göfis, L65/Büttels"
+   ],
+   [
+    47.225,
+    9.6656,
+    "Satteins, Mittelschule"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_492": {
+  "id": "bus_VVV_Vorarlberg_492",
+  "label": "492",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.307,
+   9.6599
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 492: Fraxern, Morgengabe → Klaus, Bahnhof",
+   "Bus 492: Klaus, Bahnhof → Fraxern, Morgengabe",
+   "Bus 492: Klaus, Mittelschule → Fraxern, Morgengabe"
+  ],
+  "relationen": [
+   -2000215,
+   -2000216,
+   -2000217,
+   -2000218,
+   -2000219
+  ],
+  "enden": [
+   [
+    47.3181,
+    9.6778,
+    "Fraxern, Morgengabe"
+   ],
+   [
+    47.3091,
+    9.625,
+    "Klaus, Bahnhof"
+   ],
+   [
+    47.3047,
+    9.6451,
+    "Klaus, Mittelschule"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_493": {
+  "id": "bus_VVV_Vorarlberg_493",
+  "label": "493",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2988,
+   9.6689
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 493: Viktorsberg, Hotel Viktor → Röthis, Rössle",
+   "Bus 493: Sulz-Röthis, Bahnhof → Viktorsberg, Hotel Viktor",
+   "Bus 493: Viktorsberg, Hotel Viktor → Sulz-Röthis, Bahnhof"
+  ],
+  "relationen": [
+   -2000220,
+   -2000221,
+   -2000222,
+   -2000223,
+   -2000224
+  ],
+  "enden": [
+   [
+    47.3039,
+    9.6777,
+    "Viktorsberg, Hotel Viktor"
+   ],
+   [
+    47.2899,
+    9.6562,
+    "Röthis, Rössle"
+   ],
+   [
+    47.294,
+    9.635,
+    "Sulz-Röthis, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_494": {
+  "id": "bus_VVV_Vorarlberg_494",
+  "label": "494",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2924,
+   9.6752
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 494: Röthis, Rössle → Dafins, Morsch",
+   "Bus 494: Dafins, Morsch → Röthis, Rössle",
+   "Bus 494: Dafins, Morsch → Sulz-Röthis, Bahnhof",
+   "Bus 494: Muntlix, Gemeindeamt → Dafins, Morsch",
+   "Bus 494: Dafins, Morsch → Muntlix, Gemeindeamt",
+   "Bus 494: Sulz-Röthis, Bahnhof → Dafins, Morsch"
+  ],
+  "relationen": [
+   -2000225,
+   -2000226,
+   -2000227,
+   -2000228,
+   -2000229,
+   -2000230,
+   -2000231
+  ],
+  "enden": [
+   [
+    47.2899,
+    9.6562,
+    "Röthis, Rössle"
+   ],
+   [
+    47.2919,
+    9.6947,
+    "Dafins, Morsch"
+   ],
+   [
+    47.294,
+    9.635,
+    "Sulz-Röthis, Bahnhof"
+   ],
+   [
+    47.285,
+    9.6602,
+    "Muntlix, Gemeindeamt"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_495": {
+  "id": "bus_VVV_Vorarlberg_495",
+  "label": "495",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.269,
+   9.6827
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 495: Rankweil, Bahnhof → Innerlaterns, Schilift",
+   "Bus 495: Innerlaterns, Schilift → Rankweil, Bahnhof",
+   "Bus 495: Innerlaterns, Bädle → Rankweil, Bahnhof",
+   "Bus 495: Innerlaterns, Kirche → Rankweil, Bahnhof",
+   "Bus 495: Rankweil, Bahnhof → Innerlaterns, Bädle",
+   "Bus 495: Rankweil, Bahnhof → Innerlaterns, Kirche",
+   "Bus 495: Batschuns, Säge → Muntlix, Gemeindeamt"
+  ],
+  "relationen": [
+   -2000232,
+   -2000233,
+   -2000234,
+   -2000235,
+   -2000236,
+   -2000237,
+   -2000238,
+   -2000239
+  ],
+  "enden": [
+   [
+    47.2715,
+    9.6379,
+    "Rankweil, Bahnhof"
+   ],
+   [
+    47.2609,
+    9.7423,
+    "Innerlaterns, Schilift"
+   ],
+   [
+    47.2644,
+    9.7924,
+    "Innerlaterns, Bädle"
+   ],
+   [
+    47.2577,
+    9.7423,
+    "Innerlaterns, Kirche"
+   ],
+   [
+    47.2812,
+    9.6733,
+    "Batschuns, Säge"
+   ],
+   [
+    47.285,
+    9.6602,
+    "Muntlix, Gemeindeamt"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_496": {
+  "id": "bus_VVV_Vorarlberg_496",
+  "label": "496",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2662,
+   9.6615
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 496: Übersaxen, Gemeindeamt → Rankweil, Bahnhof",
+   "Bus 496: Rankweil, Bahnhof → Übersaxen, Gemeindeamt"
+  ],
+  "relationen": [
+   -2000240,
+   -2000241,
+   -2000242,
+   -2000243
+  ],
+  "enden": [
+   [
+    47.2526,
+    9.6711,
+    "Übersaxen, Gemeindeamt"
+   ],
+   [
+    47.2715,
+    9.6379,
+    "Rankweil, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_497": {
+  "id": "bus_VVV_Vorarlberg_497",
+  "label": "497",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2717,
+   9.8164
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 497: Damüls, Parkplatz Uga → Innerlaterns, Schilift",
+   "Bus 497: Innerlaterns, Schilift → Damüls, Parkplatz Uga"
+  ],
+  "relationen": [
+   -2000244,
+   -2000245
+  ],
+  "enden": [
+   [
+    47.2861,
+    9.888,
+    "Damüls, Parkplatz Uga"
+   ],
+   [
+    47.2609,
+    9.7423,
+    "Innerlaterns, Schilift"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_501": {
+  "id": "bus_VVV_Vorarlberg_501",
+  "label": "501",
+  "color": "048354",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1656,
+   9.8145
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 501: Bludenz, Bahnhof → Bludenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000246
+  ],
+  "enden": [
+   [
+    47.1551,
+    9.8151,
+    "Bludenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_502": {
+  "id": "bus_VVV_Vorarlberg_502",
+  "label": "502",
+  "color": "048354",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1428,
+   9.8336
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 502: Bludenz, Bahnhof → Bludenz, Bahnhof",
+   "Bus 502: Bludenz, Bundesschulzentrum → Bludenz, Spritzerbau"
+  ],
+  "relationen": [
+   -2000247,
+   -2000248,
+   -2000249
+  ],
+  "enden": [
+   [
+    47.1551,
+    9.8151,
+    "Bludenz, Bahnhof"
+   ],
+   [
+    47.1528,
+    9.8266,
+    "Bludenz, Bundesschulzentrum"
+   ],
+   [
+    47.1495,
+    9.8207,
+    "Bludenz, Spritzerbau"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_503": {
+  "id": "bus_VVV_Vorarlberg_503",
+  "label": "503",
+  "color": "048354",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1427,
+   9.8337
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 503: Bludenz, Bahnhof → Bludenz, Bahnhof",
+   "Bus 503: Bludenz, Spritzerbau → Bludenz, Postamt"
+  ],
+  "relationen": [
+   -2000250,
+   -2000251,
+   -2000252,
+   -2000253
+  ],
+  "enden": [
+   [
+    47.1551,
+    9.8151,
+    "Bludenz, Bahnhof"
+   ],
+   [
+    47.1495,
+    9.8207,
+    "Bludenz, Spritzerbau"
+   ],
+   [
+    47.1567,
+    9.8182,
+    "Bludenz, Postamt"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_504": {
+  "id": "bus_VVV_Vorarlberg_504",
+  "label": "504",
+  "color": "048354",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1514,
+   9.8158
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 504: Bürs, Schesa → Bludenz, VAL BLU/Stadion",
+   "Bus 504: Bludenz, VAL BLU/Stadion → Bürs, Schesa"
+  ],
+  "relationen": [
+   -2000254,
+   -2000255,
+   -2000256,
+   -2000257
+  ],
+  "enden": [
+   [
+    47.1562,
+    9.8,
+    "Bürs, Schesa"
+   ],
+   [
+    47.1571,
+    9.8307,
+    "Bludenz, VAL BLU/Stadion"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_520": {
+  "id": "bus_VVV_Vorarlberg_520",
+  "label": "520",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2083,
+   9.6603
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 520: Frastanz, Bahnhof → Nenzing, Bahnhof",
+   "Bus 520: Nenzing, Bahnhof → Frastanz, Bahnhof"
+  ],
+  "relationen": [
+   -2000258,
+   -2000259
+  ],
+  "enden": [
+   [
+    47.2199,
+    9.6389,
+    "Frastanz, Bahnhof"
+   ],
+   [
+    47.1912,
+    9.7094,
+    "Nenzing, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_521": {
+  "id": "bus_VVV_Vorarlberg_521",
+  "label": "521",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1999,
+   9.6715
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 521: Frastanz, Bahnhof → Nenzing, Bahnhof",
+   "Bus 521: Nenzing, Gemeindeamt → Nenzing, Bahnhof",
+   "Bus 521: Bludenz, Bundesschulzentrum → Frastanz, Bahnhof",
+   "Bus 521: Nenzing Heimat, Augarten → Feldkirch, Schulzentrum",
+   "Bus 521: Nenzing, Gemeindeamt → Frastanz, Bahnhof",
+   "Bus 521: Nenzing, Mittelschule → Feldkirch, Busplatz",
+   "Bus 521: Nenzing, Mittelschule → Nenzing, Bahnhof",
+   "Bus 521: Nenzing, Bahnhof → Bludenz, Gymnasium"
+  ],
+  "relationen": [
+   -2000260,
+   -2000261,
+   -2000262,
+   -2000263,
+   -2000264,
+   -2000265,
+   -2000266,
+   -2000267
+  ],
+  "enden": [
+   [
+    47.2199,
+    9.6389,
+    "Frastanz, Bahnhof"
+   ],
+   [
+    47.1912,
+    9.7094,
+    "Nenzing, Bahnhof"
+   ],
+   [
+    47.1844,
+    9.7055,
+    "Nenzing, Gemeindeamt"
+   ],
+   [
+    47.1528,
+    9.8266,
+    "Bludenz, Bundesschulzentrum"
+   ],
+   [
+    47.2119,
+    9.6517,
+    "Nenzing Heimat, Augarten"
+   ],
+   [
+    47.2343,
+    9.5899,
+    "Feldkirch, Schulzentrum"
+   ],
+   [
+    47.186,
+    9.7035,
+    "Nenzing, Mittelschule"
+   ],
+   [
+    47.2386,
+    9.5966,
+    "Feldkirch, Busplatz"
+   ],
+   [
+    47.1565,
+    9.828,
+    "Bludenz, Gymnasium"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_524": {
+  "id": "bus_VVV_Vorarlberg_524",
+  "label": "524",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1818,
+   9.698
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 524: Beschling, Zentrum → Latz, Latz",
+   "Bus 524: Nenzing, Mittelschule → Latz, Latz",
+   "Bus 524: Nenzing, Bahnhof → Gurtis, Gurtis",
+   "Bus 524: Gurtis, Gurtis → Nenzing, Bahnhof",
+   "Bus 524: Gurtis, Gurtis → Nenzing, Mittelschule"
+  ],
+  "relationen": [
+   -2000268,
+   -2000269,
+   -2000270,
+   -2000271,
+   -2000272
+  ],
+  "enden": [
+   [
+    47.1914,
+    9.6836,
+    "Beschling, Zentrum"
+   ],
+   [
+    47.191,
+    9.661,
+    "Latz, Latz"
+   ],
+   [
+    47.186,
+    9.7035,
+    "Nenzing, Mittelschule"
+   ],
+   [
+    47.1912,
+    9.7094,
+    "Nenzing, Bahnhof"
+   ],
+   [
+    47.1939,
+    9.6416,
+    "Gurtis, Gurtis"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_525": {
+  "id": "bus_VVV_Vorarlberg_525",
+  "label": "525",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2062,
+   9.699
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 525: Nenzing, Bahnhof → Frastanz, Bahnhof",
+   "Bus 525: Frastanz, Bahnhof → Nenzing, Bahnhof"
+  ],
+  "relationen": [
+   -2000273,
+   -2000274
+  ],
+  "enden": [
+   [
+    47.1912,
+    9.7094,
+    "Nenzing, Bahnhof"
+   ],
+   [
+    47.2199,
+    9.6389,
+    "Frastanz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_530": {
+  "id": "bus_VVV_Vorarlberg_530",
+  "label": "530",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2259,
+   9.6683
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 530: Nenzing, Bahnhof → Feldkirch, Busplatz",
+   "Bus 530: Feldkirch, Katzenturm → Nenzing, Bahnhof"
+  ],
+  "relationen": [
+   -2000275,
+   -2000276
+  ],
+  "enden": [
+   [
+    47.1912,
+    9.7094,
+    "Nenzing, Bahnhof"
+   ],
+   [
+    47.2386,
+    9.5966,
+    "Feldkirch, Busplatz"
+   ],
+   [
+    47.2387,
+    9.5974,
+    "Feldkirch, Katzenturm"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_531": {
+  "id": "bus_VVV_Vorarlberg_531",
+  "label": "531",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2249,
+   9.6162
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 531: Feldkirch, Katzenturm → Frastanz, Bahnhof",
+   "Bus 531: Frastanz, Mittelschule → Frastanz, Felsenau",
+   "Bus 531: Bludenz, Gymnasium → Feldkirch, Bahnhof",
+   "Bus 531: Bludenz, Postamt → Feldkirch, Busplatz",
+   "Bus 531: Bludenz, Bahnhof → Tisis, Landeskrankenhaus",
+   "Bus 531: Bludenz, Postamt → Tisis, Landeskrankenhaus",
+   "Bus 531: Satteins, Kirchplatz → Gais (A), Gaisbühel"
+  ],
+  "relationen": [
+   -2000277,
+   -2000278,
+   -2000279,
+   -2000280,
+   -2000281,
+   -2000282,
+   -2000283,
+   -2000284
+  ],
+  "enden": [
+   [
+    47.2387,
+    9.5974,
+    "Feldkirch, Katzenturm"
+   ],
+   [
+    47.2199,
+    9.6389,
+    "Frastanz, Bahnhof"
+   ],
+   [
+    47.2202,
+    9.6229,
+    "Frastanz, Mittelschule"
+   ],
+   [
+    47.2288,
+    9.6036,
+    "Frastanz, Felsenau"
+   ],
+   [
+    47.1565,
+    9.828,
+    "Bludenz, Gymnasium"
+   ],
+   [
+    47.2415,
+    9.6037,
+    "Feldkirch, Bahnhof"
+   ],
+   [
+    47.1567,
+    9.8182,
+    "Bludenz, Postamt"
+   ],
+   [
+    47.2386,
+    9.5966,
+    "Feldkirch, Busplatz"
+   ],
+   [
+    47.1551,
+    9.8151,
+    "Bludenz, Bahnhof"
+   ],
+   [
+    47.2317,
+    9.5805,
+    "Tisis, Landeskrankenhaus"
+   ],
+   [
+    47.2247,
+    9.6718,
+    "Satteins, Kirchplatz"
+   ],
+   [
+    47.1968,
+    9.7152,
+    "Gais (A), Gaisbühel"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_532": {
+  "id": "bus_VVV_Vorarlberg_532",
+  "label": "532",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2002,
+   9.6514
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 532: Frastanz, Bahnhof → Gurtis, Gurtis",
+   "Bus 532: Gurtis, Gurtis → Frastanz, Bahnhof"
+  ],
+  "relationen": [
+   -2000285,
+   -2000286,
+   -2000287,
+   -2000288,
+   -2000289,
+   -2000290
+  ],
+  "enden": [
+   [
+    47.2199,
+    9.6389,
+    "Frastanz, Bahnhof"
+   ],
+   [
+    47.1939,
+    9.6416,
+    "Gurtis, Gurtis"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_534": {
+  "id": "bus_VVV_Vorarlberg_534",
+  "label": "534",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.213,
+   9.625
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 534: Amerlügen, Alpenrose → Frastanz, Bahnhof",
+   "Bus 534: Frastanz, Bahnhof → Amerlügen, Alpenrose"
+  ],
+  "relationen": [
+   -2000291,
+   -2000292
+  ],
+  "enden": [
+   [
+    47.2113,
+    9.613,
+    "Amerlügen, Alpenrose"
+   ],
+   [
+    47.2199,
+    9.6389,
+    "Frastanz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_535": {
+  "id": "bus_VVV_Vorarlberg_535",
+  "label": "535",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2189,
+   9.6752
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 535: Thüringen, Busplatz → Feldkirch, Katzenturm",
+   "Bus 535: Feldkirch, Katzenturm → Thüringen, Busplatz",
+   "Bus 535: Nenzing, Bahnhof → Feldkirch, Katzenturm",
+   "Bus 535: Feldkirch, Katzenturm → Nenzing, Bahnhof",
+   "Bus 535: Feldkirch, Schulzentrum → Thüringen, Mittelschule",
+   "Bus 535: Tisis, Landeskrankenhaus → Thüringen, Busplatz"
+  ],
+  "relationen": [
+   -2000293,
+   -2000294,
+   -2000295,
+   -2000296,
+   -2000297,
+   -2000298
+  ],
+  "enden": [
+   [
+    47.198,
+    9.7654,
+    "Thüringen, Busplatz"
+   ],
+   [
+    47.2387,
+    9.5974,
+    "Feldkirch, Katzenturm"
+   ],
+   [
+    47.1912,
+    9.7094,
+    "Nenzing, Bahnhof"
+   ],
+   [
+    47.2343,
+    9.5899,
+    "Feldkirch, Schulzentrum"
+   ],
+   [
+    47.1972,
+    9.766,
+    "Thüringen, Mittelschule"
+   ],
+   [
+    47.2317,
+    9.5805,
+    "Tisis, Landeskrankenhaus"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_540": {
+  "id": "bus_VVV_Vorarlberg_540",
+  "label": "540",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2253,
+   9.6439
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 540: Schlins, Gasthaus St. Loi → Feldkirch, Busplatz",
+   "Bus 540: Feldkirch, Katzenturm → Schlins, Gasthaus St. Loi"
+  ],
+  "relationen": [
+   -2000299,
+   -2000300,
+   -2000301,
+   -2000302
+  ],
+  "enden": [
+   [
+    47.1985,
+    9.7031,
+    "Schlins, Gasthaus St. Loi"
+   ],
+   [
+    47.2386,
+    9.5966,
+    "Feldkirch, Busplatz"
+   ],
+   [
+    47.2387,
+    9.5974,
+    "Feldkirch, Katzenturm"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_545": {
+  "id": "bus_VVV_Vorarlberg_545",
+  "label": "545",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2249,
+   9.6129
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 545: Frastanz, Bahnhof → Feldkirch, Katzenturm",
+   "Bus 545: Feldkirch, Katzenturm → Frastanz, Bahnhof",
+   "Bus 545: Feldkirch, Katzenturm → Thüringen, Mittelschule",
+   "Bus 545: Tisis, Landeskrankenhaus → Thüringen, Mittelschule"
+  ],
+  "relationen": [
+   -2000303,
+   -2000304,
+   -2000305,
+   -2000306
+  ],
+  "enden": [
+   [
+    47.2199,
+    9.6389,
+    "Frastanz, Bahnhof"
+   ],
+   [
+    47.2387,
+    9.5974,
+    "Feldkirch, Katzenturm"
+   ],
+   [
+    47.1972,
+    9.766,
+    "Thüringen, Mittelschule"
+   ],
+   [
+    47.2317,
+    9.5805,
+    "Tisis, Landeskrankenhaus"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_550": {
+  "id": "bus_VVV_Vorarlberg_550",
+  "label": "550",
+  "color": "844f98",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.216,
+   9.7181
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 550: Nenzing, Campingplatz → Dünserberg, Winkel",
+   "Bus 550: Nenzing, Campingplatz → Dünserberg, Älpele",
+   "Bus 550: Dünserberg, Winkel → Nenzing, Bahnhof",
+   "Bus 550: Dünserberg, Winkel → Nenzing, Campingplatz",
+   "Bus 550: Dünserberg, Älpele → Nenzing, Campingplatz",
+   "Bus 550: Nenzing, Bahnhof → Dünserberg, Montanast"
+  ],
+  "relationen": [
+   -2000307,
+   -2000308,
+   -2000309,
+   -2000310,
+   -2000311,
+   -2000312,
+   -2000313
+  ],
+  "enden": [
+   [
+    47.1828,
+    9.6823,
+    "Nenzing, Campingplatz"
+   ],
+   [
+    47.2348,
+    9.7075,
+    "Dünserberg, Winkel"
+   ],
+   [
+    47.2363,
+    9.7327,
+    "Dünserberg, Älpele"
+   ],
+   [
+    47.1912,
+    9.7094,
+    "Nenzing, Bahnhof"
+   ],
+   [
+    47.2265,
+    9.7254,
+    "Dünserberg, Montanast"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_551": {
+  "id": "bus_VVV_Vorarlberg_551",
+  "label": "551",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2144,
+   9.6948
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 551: Schnifis, Gemeindeamt → Satteins, Mittelschule",
+   "Bus 551: Satteins, Mittelschule → Schnifis, Gemeindeamt",
+   "Bus 551: Schnifis, Gasthaus Krone → Schlins, Bahnhof",
+   "Bus 551: Schnifis, Gemeindeamt → Frastanz, Bahnhof",
+   "Bus 551: Thüringerberg, Feuerwehrhaus → Satteins, Mittelschule",
+   "Bus 551: Schnifis, Gemeindeamt → Feldkirch, Busplatz",
+   "Bus 551: Düns, Gemeindeamt → Feldkirch, Schulzentrum"
+  ],
+  "relationen": [
+   -2000314,
+   -2000315,
+   -2000316,
+   -2000317,
+   -2000318,
+   -2000319,
+   -2000320,
+   -2000321
+  ],
+  "enden": [
+   [
+    47.2141,
+    9.7285,
+    "Schnifis, Gemeindeamt"
+   ],
+   [
+    47.225,
+    9.6656,
+    "Satteins, Mittelschule"
+   ],
+   [
+    47.2141,
+    9.7256,
+    "Schnifis, Gasthaus Krone"
+   ],
+   [
+    47.195,
+    9.6897,
+    "Schlins, Bahnhof"
+   ],
+   [
+    47.2199,
+    9.6389,
+    "Frastanz, Bahnhof"
+   ],
+   [
+    47.2155,
+    9.7849,
+    "Thüringerberg, Feuerwehrhaus"
+   ],
+   [
+    47.2386,
+    9.5966,
+    "Feldkirch, Busplatz"
+   ],
+   [
+    47.221,
+    9.7194,
+    "Düns, Gemeindeamt"
+   ],
+   [
+    47.2343,
+    9.5899,
+    "Feldkirch, Schulzentrum"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_560": {
+  "id": "bus_VVV_Vorarlberg_560",
+  "label": "560",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1926,
+   9.7824
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 560: Bludenz, Bahnhof → Nenzing, Bahnhof",
+   "Bus 560: Nenzing, Bahnhof → Bludenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000322,
+   -2000323
+  ],
+  "enden": [
+   [
+    47.1551,
+    9.8151,
+    "Bludenz, Bahnhof"
+   ],
+   [
+    47.1912,
+    9.7094,
+    "Nenzing, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_561": {
+  "id": "bus_VVV_Vorarlberg_561",
+  "label": "561",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1935,
+   9.7826
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 561: Nenzing, Bahnhof → Bludenz, Bahnhof",
+   "Bus 561: Bludenz, Bundesschulzentrum → Bludenz, Bahnhof",
+   "Bus 561: Bludenz, Berufsschule → Bludenz, Bahnhof",
+   "Bus 561: Bludenz, Bahnhof → Thüringen, Mittelschule",
+   "Bus 561: Bludesch, Volksschule → Gais (A), Gaisbühel"
+  ],
+  "relationen": [
+   -2000324,
+   -2000325,
+   -2000326,
+   -2000327,
+   -2000328,
+   -2000329,
+   -2000330,
+   -2000331
+  ],
+  "enden": [
+   [
+    47.1912,
+    9.7094,
+    "Nenzing, Bahnhof"
+   ],
+   [
+    47.1551,
+    9.8151,
+    "Bludenz, Bahnhof"
+   ],
+   [
+    47.1528,
+    9.8266,
+    "Bludenz, Bundesschulzentrum"
+   ],
+   [
+    47.1536,
+    9.831,
+    "Bludenz, Berufsschule"
+   ],
+   [
+    47.1972,
+    9.766,
+    "Thüringen, Mittelschule"
+   ],
+   [
+    47.1975,
+    9.7455,
+    "Bludesch, Volksschule"
+   ],
+   [
+    47.1968,
+    9.7152,
+    "Gais (A), Gaisbühel"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_565": {
+  "id": "bus_VVV_Vorarlberg_565",
+  "label": "565",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1909,
+   9.7798
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 565: Bludenz, Bahnhof → Nenzing, Bahnhof",
+   "Bus 565: Nenzing, Bahnhof → Bludenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000332,
+   -2000333
+  ],
+  "enden": [
+   [
+    47.1551,
+    9.8151,
+    "Bludenz, Bahnhof"
+   ],
+   [
+    47.1912,
+    9.7094,
+    "Nenzing, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_570": {
+  "id": "bus_VVV_Vorarlberg_570",
+  "label": "570",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2293,
+   9.8808
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 570: Thüringen, Busplatz → Damüls, Oberdamüls",
+   "Bus 570: Damüls, Oberdamüls → Thüringen, Busplatz",
+   "Bus 570: Ludesch, Bahnhof → Damüls, Oberdamüls",
+   "Bus 570: Thüringen, Busplatz → Damüls, Gh Jägerstüble",
+   "Bus 570: Thüringen, Mittelschule → Damüls, Oberdamüls",
+   "Bus 570: Thüringerberg, Feuerwehrhaus → Thüringen, Mittelschule",
+   "Bus 570: Fontanella AT, Dorfzentrum → Ludesch, Bahnhof"
+  ],
+  "relationen": [
+   -2000334,
+   -2000335,
+   -2000336,
+   -2000337,
+   -2000338,
+   -2000339,
+   -2000340,
+   -2000341
+  ],
+  "enden": [
+   [
+    47.198,
+    9.7654,
+    "Thüringen, Busplatz"
+   ],
+   [
+    47.2818,
+    9.8832,
+    "Damüls, Oberdamüls"
+   ],
+   [
+    47.1804,
+    9.7713,
+    "Ludesch, Bahnhof"
+   ],
+   [
+    47.2791,
+    9.8538,
+    "Damüls, Gh Jägerstüble"
+   ],
+   [
+    47.1972,
+    9.766,
+    "Thüringen, Mittelschule"
+   ],
+   [
+    47.2155,
+    9.7849,
+    "Thüringerberg, Feuerwehrhaus"
+   ],
+   [
+    47.2477,
+    9.9103,
+    "Fontanella AT, Dorfzentrum"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_575": {
+  "id": "bus_VVV_Vorarlberg_575",
+  "label": "575",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2265,
+   9.8759
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 575: Damüls, Oberdamüls → Thüringen, Busplatz",
+   "Bus 575: Thüringen, Busplatz → Damüls, Oberdamüls",
+   "Bus 575: Ludesch, Bahnhof → Marul, Kirche",
+   "Bus 575: Ludesch, Bahnhof → Damüls, Oberdamüls",
+   "Bus 575: Marul, Kirche → Ludesch, Bahnhof",
+   "Bus 575: Thüringen, Busplatz → Garsella, Abzw. Raggal",
+   "Bus 575: Thüringen, Mittelschule → Garsella, Abzw. Raggal",
+   "Bus 575: Thüringen, Busplatz → Damüls, Gh Jägerstüble"
+  ],
+  "relationen": [
+   -2000342,
+   -2000343,
+   -2000344,
+   -2000345,
+   -2000346,
+   -2000347,
+   -2000348,
+   -2000349
+  ],
+  "enden": [
+   [
+    47.2818,
+    9.8832,
+    "Damüls, Oberdamüls"
+   ],
+   [
+    47.198,
+    9.7654,
+    "Thüringen, Busplatz"
+   ],
+   [
+    47.1804,
+    9.7713,
+    "Ludesch, Bahnhof"
+   ],
+   [
+    47.2009,
+    9.8614,
+    "Marul, Kirche"
+   ],
+   [
+    47.2269,
+    9.8758,
+    "Garsella, Abzw. Raggal"
+   ],
+   [
+    47.1972,
+    9.766,
+    "Thüringen, Mittelschule"
+   ],
+   [
+    47.2791,
+    9.8538,
+    "Damüls, Gh Jägerstüble"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_576": {
+  "id": "bus_VVV_Vorarlberg_576",
+  "label": "576",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1994,
+   9.9148
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 576: Marul, Kirche → Marul, Laguzalpe",
+   "Bus 576: Marul, Laguzalpe → Marul, Kirche"
+  ],
+  "relationen": [
+   -2000350,
+   -2000351
+  ],
+  "enden": [
+   [
+    47.2009,
+    9.8614,
+    "Marul, Kirche"
+   ],
+   [
+    47.1968,
+    9.9505,
+    "Marul, Laguzalpe"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_580": {
+  "id": "bus_VVV_Vorarlberg_580",
+  "label": "580",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1423,
+   9.7771
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 580: Brand, Palüdbahn → Bludenz, Postamt",
+   "Bus 580: Bludenz, Postamt → Brand, Palüdbahn",
+   "Bus 580: Brand, Lünerseebahn → Bludenz, Postamt",
+   "Bus 580: Bludenz, Postamt → Brand, Lünerseebahn",
+   "Bus 580: Brand, Schliefwaldtobelbrücke → Brand, Palüdbahn",
+   "Bus 580: Brand, Palüdbahn → Brand, Schliefwaldtobelbrücke",
+   "Bus 580: Brand, Palüdbahn → Bludenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000352,
+   -2000353,
+   -2000354,
+   -2000355,
+   -2000356,
+   -2000357,
+   -2000358,
+   -2000359
+  ],
+  "enden": [
+   [
+    47.0951,
+    9.7357,
+    "Brand, Palüdbahn"
+   ],
+   [
+    47.1567,
+    9.8182,
+    "Bludenz, Postamt"
+   ],
+   [
+    47.0668,
+    9.7551,
+    "Brand, Lünerseebahn"
+   ],
+   [
+    47.1161,
+    9.75,
+    "Brand, Schliefwaldtobelbrücke"
+   ],
+   [
+    47.1551,
+    9.8151,
+    "Bludenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_581": {
+  "id": "bus_VVV_Vorarlberg_581",
+  "label": "581",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1419,
+   9.7717
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 581: Bürserberg, Wanderparkpl. Tsch → Bürserberg, Gemeindeamt",
+   "Bus 581: Bürserberg, Gemeindeamt → Bürserberg, Wanderparkpl. Tsch",
+   "Bus 581: Bludenz, Bahnhof → Bürserberg, Wanderparkpl. Tsch",
+   "Bus 581: Bürserberg, Wanderparkpl. Tsch → Bludenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000360,
+   -2000361,
+   -2000362,
+   -2000363
+  ],
+  "enden": [
+   [
+    47.1492,
+    9.7563,
+    "Bürserberg, Wanderparkpl. Tsch"
+   ],
+   [
+    47.1417,
+    9.7778,
+    "Bürserberg, Gemeindeamt"
+   ],
+   [
+    47.1551,
+    9.8151,
+    "Bludenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_601": {
+  "id": "bus_VVV_Vorarlberg_601",
+  "label": "601",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0742,
+   9.8904
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 601: Schruns, Bahnhof → Latschau, Golmerbahn",
+   "Bus 601: Latschau, Golmerbahn → Schruns, Bahnhof",
+   "Bus 601: Schruns, Zamang Bahn → Latschau, Golmerbahn",
+   "Bus 601: Latschau, Golmerbahn → Schruns, Zamang Bahn"
+  ],
+  "relationen": [
+   -2000364,
+   -2000365,
+   -2000366,
+   -2000367
+  ],
+  "enden": [
+   [
+    47.0795,
+    9.9179,
+    "Schruns, Bahnhof"
+   ],
+   [
+    47.0754,
+    9.872,
+    "Latschau, Golmerbahn"
+   ],
+   [
+    47.0691,
+    9.9304,
+    "Schruns, Zamang Bahn"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_602": {
+  "id": "bus_VVV_Vorarlberg_602",
+  "label": "602",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0664,
+   9.9212
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 602: Schruns, Bahnhof → Schruns, Bahnhof"
+  ],
+  "relationen": [
+   -2000368,
+   -2000369,
+   -2000370
+  ],
+  "enden": [
+   [
+    47.0795,
+    9.9179,
+    "Schruns, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_603": {
+  "id": "bus_VVV_Vorarlberg_603",
+  "label": "603",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0664,
+   9.9212
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 603: Schruns, Bahnhof → Schruns, Bahnhof"
+  ],
+  "relationen": [
+   -2000371,
+   -2000372,
+   -2000373
+  ],
+  "enden": [
+   [
+    47.0795,
+    9.9179,
+    "Schruns, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_605": {
+  "id": "bus_VVV_Vorarlberg_605",
+  "label": "605",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0696,
+   9.9126
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 605: Latschau, Golmerbahn → Schruns, Bahnhof",
+   "Bus 605: Schruns, Bahnhof → Latschau, Golmerbahn"
+  ],
+  "relationen": [
+   -2000374,
+   -2000375
+  ],
+  "enden": [
+   [
+    47.0754,
+    9.872,
+    "Latschau, Golmerbahn"
+   ],
+   [
+    47.0795,
+    9.9179,
+    "Schruns, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_621": {
+  "id": "bus_VVV_Vorarlberg_621",
+  "label": "621",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0908,
+   9.8844
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 621: Schruns, Bahnhof → Vandans, Bahnhof",
+   "Bus 621: Vandans, Bahnhof → Schruns, Bahnhof"
+  ],
+  "relationen": [
+   -2000376,
+   -2000377,
+   -2000378
+  ],
+  "enden": [
+   [
+    47.0795,
+    9.9179,
+    "Schruns, Bahnhof"
+   ],
+   [
+    47.0987,
+    9.8689,
+    "Vandans, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_622": {
+  "id": "bus_VVV_Vorarlberg_622",
+  "label": "622",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0992,
+   9.8631
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 622: Vandans, Bahnhof → Vandans, Bahnhof"
+  ],
+  "relationen": [
+   -2000379,
+   -2000380
+  ],
+  "enden": [
+   [
+    47.0987,
+    9.8689,
+    "Vandans, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_623": {
+  "id": "bus_VVV_Vorarlberg_623",
+  "label": "623",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0855,
+   9.8861
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 623: Vandans, Golmerbahn → Vandans, Bahnhof"
+  ],
+  "relationen": [
+   -2000381,
+   -2000382
+  ],
+  "enden": [
+   [
+    47.0901,
+    9.8693,
+    "Vandans, Golmerbahn"
+   ],
+   [
+    47.0987,
+    9.8689,
+    "Vandans, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_624": {
+  "id": "bus_VVV_Vorarlberg_624",
+  "label": "624",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1142,
+   9.8649
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 624: Vandans, Bahnhof → Vandans, Bahnhof"
+  ],
+  "relationen": [
+   -2000383
+  ],
+  "enden": [
+   [
+    47.0987,
+    9.8689,
+    "Vandans, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_640": {
+  "id": "bus_VVV_Vorarlberg_640",
+  "label": "640",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0903,
+   9.9135
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 640: Schruns, Bahnhof → Innerberg, Gasthaus Mühle",
+   "Bus 640: Innerberg, Gasthaus Mühle → Schruns, Bahnhof",
+   "Bus 640: Schruns, Zamang Bahn → Innerberg, Gasthaus Mühle",
+   "Bus 640: Innerberg, Gasthaus Mühle → Schruns, Zamang Bahn"
+  ],
+  "relationen": [
+   -2000384,
+   -2000385,
+   -2000386,
+   -2000387
+  ],
+  "enden": [
+   [
+    47.0795,
+    9.9179,
+    "Schruns, Bahnhof"
+   ],
+   [
+    47.1022,
+    9.9483,
+    "Innerberg, Gasthaus Mühle"
+   ],
+   [
+    47.0691,
+    9.9304,
+    "Schruns, Zamang Bahn"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_641": {
+  "id": "bus_VVV_Vorarlberg_641",
+  "label": "641",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0856,
+   9.886
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 641: Schruns, Bahnhof → Vandans, Bahnhof",
+   "Bus 641: Schruns, Bahnhof → Bartholomäberg, Kirche",
+   "Bus 641: Innerberg, Gasthaus Mühle → Vandans, Bahnhof",
+   "Bus 641: Innerberg, Gasthaus Mühle → Schruns, Bahnhof",
+   "Bus 641: Vandans, Bahnhof → Innerberg, Gasthaus Mühle"
+  ],
+  "relationen": [
+   -2000388,
+   -2000389,
+   -2000390,
+   -2000391,
+   -2000392,
+   -2000393
+  ],
+  "enden": [
+   [
+    47.0795,
+    9.9179,
+    "Schruns, Bahnhof"
+   ],
+   [
+    47.0987,
+    9.8689,
+    "Vandans, Bahnhof"
+   ],
+   [
+    47.0921,
+    9.9081,
+    "Bartholomäberg, Kirche"
+   ],
+   [
+    47.1022,
+    9.9483,
+    "Innerberg, Gasthaus Mühle"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_650": {
+  "id": "bus_VVV_Vorarlberg_650",
+  "label": "650",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0171,
+   9.9891
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 650: Partenen, Loch → Schruns, Bahnhof",
+   "Bus 650: Schruns, Bahnhof → Partenen, Loch"
+  ],
+  "relationen": [
+   -2000394,
+   -2000395
+  ],
+  "enden": [
+   [
+    46.9648,
+    10.0742,
+    "Partenen, Loch"
+   ],
+   [
+    47.0795,
+    9.9179,
+    "Schruns, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_651": {
+  "id": "bus_VVV_Vorarlberg_651",
+  "label": "651",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0284,
+   9.9609
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 651: Vandans, Bahnhof → Partenen, Loch",
+   "Bus 651: Partenen, Loch → Vandans, Bahnhof"
+  ],
+  "relationen": [
+   -2000396,
+   -2000397,
+   -2000398
+  ],
+  "enden": [
+   [
+    47.0987,
+    9.8689,
+    "Vandans, Bahnhof"
+   ],
+   [
+    46.9648,
+    10.0742,
+    "Partenen, Loch"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_670": {
+  "id": "bus_VVV_Vorarlberg_670",
+  "label": "670",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0279,
+   9.9614
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 670: Gargellen, Schafbergbahn → Schruns, Bahnhof",
+   "Bus 670: Schruns, Bahnhof → Gargellen, Schafbergbahn"
+  ],
+  "relationen": [
+   -2000399,
+   -2000400,
+   -2000401,
+   -2000402
+  ],
+  "enden": [
+   [
+    46.9682,
+    9.9179,
+    "Gargellen, Schafbergbahn"
+   ],
+   [
+    47.0795,
+    9.9179,
+    "Schruns, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_680": {
+  "id": "bus_VVV_Vorarlberg_680",
+  "label": "680",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0935,
+   9.9469
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 680: Schruns, Bahnhof → Silbertal, Kristbergbahn",
+   "Bus 680: Silbertal, Kristbergbahn → Schruns, Bahnhof"
+  ],
+  "relationen": [
+   -2000403,
+   -2000404
+  ],
+  "enden": [
+   [
+    47.0795,
+    9.9179,
+    "Schruns, Bahnhof"
+   ],
+   [
+    47.0944,
+    9.9806,
+    "Silbertal, Kristbergbahn"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_720": {
+  "id": "bus_VVV_Vorarlberg_720",
+  "label": "720",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1261,
+   9.9804
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 720: Stuben, Hotel Post → Bludenz, Bahnhof",
+   "Bus 720: Bludenz, Postamt → Stuben, Hotel Post",
+   "Bus 720: Bludenz, Polytechn. Lehrgang → Langen am Arlberg, Bahnhof",
+   "Bus 720: Langen am Arlberg, Bahnhof → Bludenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000405,
+   -2000406,
+   -2000407,
+   -2000408,
+   -2000409,
+   -2000410
+  ],
+  "enden": [
+   [
+    47.1395,
+    10.1578,
+    "Stuben, Hotel Post"
+   ],
+   [
+    47.1551,
+    9.8151,
+    "Bludenz, Bahnhof"
+   ],
+   [
+    47.1567,
+    9.8182,
+    "Bludenz, Postamt"
+   ],
+   [
+    47.154,
+    9.8304,
+    "Bludenz, Polytechn. Lehrgang"
+   ],
+   [
+    47.1318,
+    10.121,
+    "Langen am Arlberg, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_801": {
+  "id": "bus_VVV_Vorarlberg_801",
+  "label": "801",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2803,
+   9.8832
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 801: Damüls, Drei Häuser → Damüls, Gh Jägerstüble",
+   "Bus 801: Damüls, Gh Jägerstüble → Damüls, Drei Häuser",
+   "Bus 801: Damüls, Gh Jägerstüble → Damüls, Parkplatz Walisgaden"
+  ],
+  "relationen": [
+   -2000411,
+   -2000412,
+   -2000413,
+   -2000414,
+   -2000415
+  ],
+  "enden": [
+   [
+    47.2845,
+    9.9079,
+    "Damüls, Drei Häuser"
+   ],
+   [
+    47.2791,
+    9.8538,
+    "Damüls, Gh Jägerstüble"
+   ],
+   [
+    47.2925,
+    9.8838,
+    "Damüls, Parkplatz Walisgaden"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_820": {
+  "id": "bus_VVV_Vorarlberg_820",
+  "label": "820",
+  "color": "ed1c24",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.489,
+   9.866
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 820: Bregenz, Bahnhof → Egg (Vorarlberg) Zentrum",
+   "Bus 820: Egg (Vorarlberg) Zentrum → Bregenz, Bahnhof",
+   "Bus 820: Sulzberg, Fahl → Bregenz, Bahnhof",
+   "Bus 820: Lingenau, Dorfplatz → Bregenz, Bahnhof"
+  ],
+  "relationen": [
+   -2000416,
+   -2000417,
+   -2000418,
+   -2000419
+  ],
+  "enden": [
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ],
+   [
+    47.4341,
+    9.895,
+    "Egg (Vorarlberg) Zentrum"
+   ],
+   [
+    47.5143,
+    9.8662,
+    "Sulzberg, Fahl"
+   ],
+   [
+    47.4504,
+    9.9204,
+    "Lingenau, Dorfplatz"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_821": {
+  "id": "bus_VVV_Vorarlberg_821",
+  "label": "821",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5066,
+   9.8239
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 821: Bregenz, Bahnhof → Scheidegg, Bahnhofstrasse",
+   "Bus 821: Scheidegg, Bahnhofstrasse → Bregenz, Bahnhof",
+   "Bus 821: Sulzberg, Fahl → Bregenz, Bahnhof",
+   "Bus 821: Bregenz, Bahnhof → Sulzberg, Fahl",
+   "Bus 821: Weiler (Kr LI), Bahnhof → Scheidegg, Neuhaus",
+   "Bus 821: Lindenberg, Abzw. Schulzentrum → Bregenz, Bahnhof",
+   "Bus 821: Scheidegg, Neuhaus → Lindenberg, ZOB"
+  ],
+  "relationen": [
+   -2000420,
+   -2000421,
+   -2000422,
+   -2000423,
+   -2000424,
+   -2000425,
+   -2000426,
+   -2000427
+  ],
+  "enden": [
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ],
+   [
+    47.5848,
+    9.8538,
+    "Scheidegg, Bahnhofstrasse"
+   ],
+   [
+    47.5143,
+    9.8662,
+    "Sulzberg, Fahl"
+   ],
+   [
+    47.5842,
+    9.9176,
+    "Weiler (Kr LI), Bahnhof"
+   ],
+   [
+    47.5356,
+    9.8657,
+    "Scheidegg, Neuhaus"
+   ],
+   [
+    47.5975,
+    9.8735,
+    "Lindenberg, Abzw. Schulzentrum"
+   ],
+   [
+    47.6027,
+    9.8857,
+    "Lindenberg, ZOB"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_822": {
+  "id": "bus_VVV_Vorarlberg_822",
+  "label": "822",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5277,
+   9.8741
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 822: Thal (A), Hagen → Sulzberg, Fahl",
+   "Bus 822: Sulzberg, Fahl → Thal (A), Hagen"
+  ],
+  "relationen": [
+   -2000428,
+   -2000429,
+   -2000430
+  ],
+  "enden": [
+   [
+    47.5393,
+    9.8849,
+    "Thal (A), Hagen"
+   ],
+   [
+    47.5143,
+    9.8662,
+    "Sulzberg, Fahl"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_823": {
+  "id": "bus_VVV_Vorarlberg_823",
+  "label": "823",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5224,
+   9.8864
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 823: Sulzberg, Fahl → Sulzberg, Gemeindehaus",
+   "Bus 823: Sulzberg, Gemeindehaus → Sulzberg, Fahl",
+   "Bus 823: Doren, Zentrum → Sulzberg, Fahl",
+   "Bus 823: Sulzberg, Fahl → Doren, Zentrum"
+  ],
+  "relationen": [
+   -2000431,
+   -2000432,
+   -2000433,
+   -2000434
+  ],
+  "enden": [
+   [
+    47.5143,
+    9.8662,
+    "Sulzberg, Fahl"
+   ],
+   [
+    47.5218,
+    9.9142,
+    "Sulzberg, Gemeindehaus"
+   ],
+   [
+    47.4926,
+    9.88,
+    "Doren, Zentrum"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_824": {
+  "id": "bus_VVV_Vorarlberg_824",
+  "label": "824",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5258,
+   9.9524
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 824: Sulzberg, Simlisgschwend → Doren, Huban",
+   "Bus 824: Doren, Huban → Sulzberg, Dorfplatz"
+  ],
+  "relationen": [
+   -2000435,
+   -2000436
+  ],
+  "enden": [
+   [
+    47.5178,
+    9.9303,
+    "Sulzberg, Simlisgschwend"
+   ],
+   [
+    47.4959,
+    9.8946,
+    "Doren, Huban"
+   ],
+   [
+    47.521,
+    9.912,
+    "Sulzberg, Dorfplatz"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_827": {
+  "id": "bus_VVV_Vorarlberg_827",
+  "label": "827",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4294,
+   9.9406
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 827: Schetteregg, Schilift → Egg (Vorarlberg) Zentrum",
+   "Bus 827: Egg (Vorarlberg) Zentrum → Schetteregg, Schilift"
+  ],
+  "relationen": [
+   -2000437,
+   -2000438
+  ],
+  "enden": [
+   [
+    47.4178,
+    9.9852,
+    "Schetteregg, Schilift"
+   ],
+   [
+    47.4341,
+    9.895,
+    "Egg (Vorarlberg) Zentrum"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_830": {
+  "id": "bus_VVV_Vorarlberg_830",
+  "label": "830",
+  "color": "ad680a",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4597,
+   9.8519
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 830: Bezau, Busbahnhof → Bregenz, Bahnhof",
+   "Bus 830: Bregenz, Bahnhof → Bezau, Busbahnhof"
+  ],
+  "relationen": [
+   -2000439,
+   -2000440,
+   -2000441
+  ],
+  "enden": [
+   [
+    47.3817,
+    9.8982,
+    "Bezau, Busbahnhof"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_831": {
+  "id": "bus_VVV_Vorarlberg_831",
+  "label": "831",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3717,
+   9.9058
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 831: Bizau, Oberdorf → Bezau, Busbahnhof",
+   "Bus 831: Bezau, Busbahnhof → Bizau, Oberdorf",
+   "Bus 831: Schönenbach (A) → Bezau, Busbahnhof",
+   "Bus 831: Bezau, Busbahnhof → Schönenbach (A)"
+  ],
+  "relationen": [
+   -2000442,
+   -2000443,
+   -2000444,
+   -2000445
+  ],
+  "enden": [
+   [
+    47.3682,
+    9.9356,
+    "Bizau, Oberdorf"
+   ],
+   [
+    47.3817,
+    9.8982,
+    "Bezau, Busbahnhof"
+   ],
+   [
+    47.3747,
+    10.0312,
+    "Schönenbach (A)"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_832": {
+  "id": "bus_VVV_Vorarlberg_832",
+  "label": "832",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3719,
+   9.8883
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 832: Bezau, Seilbahn → Mellau, Bergbahnen",
+   "Bus 832: Mellau, Bergbahnen → Bezau, Seilbahn"
+  ],
+  "relationen": [
+   -2000446,
+   -2000447
+  ],
+  "enden": [
+   [
+    47.3851,
+    9.92,
+    "Bezau, Seilbahn"
+   ],
+   [
+    47.3461,
+    9.889,
+    "Mellau, Bergbahnen"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_833": {
+  "id": "bus_VVV_Vorarlberg_833",
+  "label": "833",
+  "color": "ffff00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3854,
+   9.8873
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 833: Bizau, Oberdorf → Mellau, Bergbahnen",
+   "Bus 833: Mellau, Bergbahnen → Bizau, Oberdorf"
+  ],
+  "relationen": [
+   -2000448,
+   -2000449
+  ],
+  "enden": [
+   [
+    47.3682,
+    9.9356,
+    "Bizau, Oberdorf"
+   ],
+   [
+    47.3461,
+    9.889,
+    "Mellau, Bergbahnen"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_840": {
+  "id": "bus_VVV_Vorarlberg_840",
+  "label": "840",
+  "color": "c82128",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4102,
+   9.8914
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 840: Bregenz, Bahnhof → Schoppernau, Gemeindeamt",
+   "Bus 840: Schoppernau, Gemeindeamt → Bregenz, Bahnhof",
+   "Bus 840: Egg (Vorarlberg) Zentrum → Bregenz, Bahnhof",
+   "Bus 840: Au (A), Schule → Schoppernau, Gemeindeamt"
+  ],
+  "relationen": [
+   -2000450,
+   -2000451,
+   -2000452,
+   -2000453,
+   -2000454,
+   -2000455,
+   -2000456,
+   -2000457
+  ],
+  "enden": [
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ],
+   [
+    47.3123,
+    10.0165,
+    "Schoppernau, Gemeindeamt"
+   ],
+   [
+    47.4341,
+    9.895,
+    "Egg (Vorarlberg) Zentrum"
+   ],
+   [
+    47.3232,
+    9.9837,
+    "Au (A), Schule"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_850": {
+  "id": "bus_VVV_Vorarlberg_850",
+  "label": "850",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3997,
+   9.8551
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 850: Dornbirn, Bahnhof → Schoppernau, Gemeindeamt",
+   "Bus 850: Schoppernau, Gemeindeamt → Dornbirn, Bahnhof",
+   "Bus 850: Egg (Vorarlberg) Zentrum → Schoppernau, Gemeindeamt",
+   "Bus 850: Dornbirn, Bahnhof → Bezau, Busbahnhof",
+   "Bus 850: Egg (Vorarlberg) Zentrum → Dornbirn, Bahnhof",
+   "Bus 850: Bezau, Busbahnhof → Egg (Vorarlberg) Zentrum"
+  ],
+  "relationen": [
+   -2000458,
+   -2000459,
+   -2000460,
+   -2000461,
+   -2000462,
+   -2000463,
+   -2000464,
+   -2000465
+  ],
+  "enden": [
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.3123,
+    10.0165,
+    "Schoppernau, Gemeindeamt"
+   ],
+   [
+    47.4341,
+    9.895,
+    "Egg (Vorarlberg) Zentrum"
+   ],
+   [
+    47.3817,
+    9.8982,
+    "Bezau, Busbahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_851": {
+  "id": "bus_VVV_Vorarlberg_851",
+  "label": "851",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.2923,
+   9.9303
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 851: Au (A), Gemeindeamt → Damüls, Oberdamüls",
+   "Bus 851: Damüls, Oberdamüls → Au (A), Gemeindeamt",
+   "Bus 851: Au (A), Jaghausen → Au (A), Gemeindeamt",
+   "Bus 851: Damüls, Oberdamüls → Au (A), Schule"
+  ],
+  "relationen": [
+   -2000466,
+   -2000467,
+   -2000468,
+   -2000469
+  ],
+  "enden": [
+   [
+    47.3218,
+    9.9806,
+    "Au (A), Gemeindeamt"
+   ],
+   [
+    47.2818,
+    9.8832,
+    "Damüls, Oberdamüls"
+   ],
+   [
+    47.3239,
+    9.9763,
+    "Au (A), Jaghausen"
+   ],
+   [
+    47.3232,
+    9.9837,
+    "Au (A), Schule"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_860": {
+  "id": "bus_VVV_Vorarlberg_860",
+  "label": "860",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.453,
+   9.8787
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 860: Sibratsgfäll, Dorfplatz → Dornbirn, Bahnhof",
+   "Bus 860: Dornbirn, Bahnhof → Sibratsgfäll, Dorfplatz"
+  ],
+  "relationen": [
+   -2000470,
+   -2000471
+  ],
+  "enden": [
+   [
+    47.4271,
+    10.0374,
+    "Sibratsgfäll, Dorfplatz"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_870": {
+  "id": "bus_VVV_Vorarlberg_870",
+  "label": "870",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4267,
+   9.8024
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 870: Bersbuch, Kreisverkehr → Dornbirn, Bahnhof",
+   "Bus 870: Dornbirn, Bahnhof → Bersbuch, Kreisverkehr",
+   "Bus 870: Dornbirn, Bahnhof → Bezau, Busbahnhof"
+  ],
+  "relationen": [
+   -2000472,
+   -2000473,
+   -2000474
+  ],
+  "enden": [
+   [
+    47.3989,
+    9.8535,
+    "Bersbuch, Kreisverkehr"
+   ],
+   [
+    47.4171,
+    9.7388,
+    "Dornbirn, Bahnhof"
+   ],
+   [
+    47.3817,
+    9.8982,
+    "Bezau, Busbahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_890": {
+  "id": "bus_VVV_Vorarlberg_890",
+  "label": "890",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4802,
+   9.9132
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus 890: Riefensberg, Dorf → Lingenau, Dorfplatz",
+   "Bus 890: Lingenau, Dorfplatz → Riefensberg, Dorf",
+   "Bus 890: Riefensberg, Dorf → Egg (Vorarlberg) Zentrum",
+   "Bus 890: Oberstaufen, Bahnhof → Krumbach, Dorf",
+   "Bus 890: Krumbach, Dorf → Oberstaufen, Bahnhof",
+   "Bus 890: Egg (Vorarlberg) Zentrum → Riefensberg, Dorf"
+  ],
+  "relationen": [
+   -2000475,
+   -2000476,
+   -2000477,
+   -2000478,
+   -2000479,
+   -2000480,
+   -2000481
+  ],
+  "enden": [
+   [
+    47.504,
+    9.9632,
+    "Riefensberg, Dorf"
+   ],
+   [
+    47.4504,
+    9.9204,
+    "Lingenau, Dorfplatz"
+   ],
+   [
+    47.4341,
+    9.895,
+    "Egg (Vorarlberg) Zentrum"
+   ],
+   [
+    47.5538,
+    10.0255,
+    "Oberstaufen, Bahnhof"
+   ],
+   [
+    47.4832,
+    9.9348,
+    "Krumbach, Dorf"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_N1": {
+  "id": "bus_VVV_Vorarlberg_N1",
+  "label": "N1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.386,
+   9.8805
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus N1: Schwarzach, Bahnhof → Schoppernau, Gemeindeamt",
+   "Bus N1: Bezau, Busbahnhof → Schwarzach, Bahnhof"
+  ],
+  "relationen": [
+   -2000482,
+   -2000483
+  ],
+  "enden": [
+   [
+    47.4463,
+    9.7546,
+    "Schwarzach, Bahnhof"
+   ],
+   [
+    47.3123,
+    10.0165,
+    "Schoppernau, Gemeindeamt"
+   ],
+   [
+    47.3817,
+    9.8982,
+    "Bezau, Busbahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_N2": {
+  "id": "bus_VVV_Vorarlberg_N2",
+  "label": "N2",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.457,
+   9.9393
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus N2: Krumbach, Dorf → Egg (Vorarlberg) Zentrum",
+   "Bus N2: Bregenz, Bahnhof → Krumbach, Dorf"
+  ],
+  "relationen": [
+   -2000484,
+   -2000485
+  ],
+  "enden": [
+   [
+    47.4832,
+    9.9348,
+    "Krumbach, Dorf"
+   ],
+   [
+    47.4341,
+    9.895,
+    "Egg (Vorarlberg) Zentrum"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_N6": {
+  "id": "bus_VVV_Vorarlberg_N6",
+  "label": "N6",
+  "color": "f1e800",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0171,
+   9.9891
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus N6: Partenen, Loch → Schruns, Bahnhof",
+   "Bus N6: Schruns, Bahnhof → Partenen, Loch"
+  ],
+  "relationen": [
+   -2000486,
+   -2000487
+  ],
+  "enden": [
+   [
+    46.9648,
+    10.0742,
+    "Partenen, Loch"
+   ],
+   [
+    47.0795,
+    9.9179,
+    "Schruns, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
+ },
+ "bus_VVV_Vorarlberg_SK": {
+  "id": "bus_VVV_Vorarlberg_SK",
+  "label": "SK",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4894,
+   9.7333
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus SK: Bregenz, Riedenburg Bahnhof → Bregenz, Marienberg",
+   "Bus SK: Lustenau, Volksschule Rotkreuz → Lustenau, Holzmühlestrasse",
+   "Bus SK: Höchst, Bitzestrasse → Höchst, Kirchplatz",
+   "Bus SK: Dornbirn, Am Feuergraben → Dornbirn, Ausweichsch. Fischb.",
+   "Bus SK: Höchst, Schwanen → Hard, Mühlestrasse",
+   "Bus SK: Dornbirn, Primelweg → Dornbirn, Rathaus",
+   "Bus SK: Dornbirn, Pfarrheim Wallenmahd → Dornbirn, Birkenwiese",
+   "Bus SK: Hörbranz, Unterdorf → Bregenz, Bahnhof",
+   "Bus SK: Hohenems, Unterklien Trafo → Hohenems, Spielerstrasse",
+   "Bus SK: Hohenems, Schlossplatz → Hohenems, Unterklien Trafo",
+   "Bus SK: Hohenems, Appenzeller Strasse → Hohenems, Nibelungenstrasse",
+   "Bus SK: Hohenems, Spielerstrasse → Hohenems, Unterklien Trafo",
+   "Bus SK: Hohenems, Nibelungenstrasse → Hohenems, Unterklien Trafo",
+   "Bus SK: Mäder, Kutzenau → Dornbirn, Pongartgasse",
+   "Bus SK: Koblach, DorfMitte → Lustenau, Bahnhof",
+   "Bus SK: Dornbirn, Am Stiglbach → Dornbirn, Kehlegg",
+   "Bus SK: Lochau, Schule → Eichenberg, Hub",
+   "Bus SK: Eichenberg, Hub → Eichenberg, Volksschule",
+   "Bus SK: Bregenz, Schule Schendlingen → Bregenz, Brachsenweg",
+   "Bus SK: Bregenz, Stoppelfeldgasse → Bregenz, Wuhrwaldstrasse",
+   "Bus SK: Dornbirn, Ausweichsch. Fischb. → Dornbirn, Winsau Rose",
+   "Bus SK: Götzis, Volksschule Moos → Götzis, Bahnhof"
+  ],
+  "relationen": [
+   -2000488,
+   -2000489,
+   -2000490,
+   -2000491,
+   -2000492,
+   -2000493,
+   -2000494,
+   -2000495,
+   -2000496,
+   -2000497,
+   -2000498,
+   -2000499,
+   -2000500,
+   -2000501,
+   -2000502,
+   -2000503,
+   -2000504,
+   -2000505,
+   -2000506,
+   -2000507,
+   -2000513,
+   -2000514
+  ],
+  "enden": [
+   [
+    47.4938,
+    9.7207,
+    "Bregenz, Riedenburg Bahnhof"
+   ],
+   [
+    47.4967,
+    9.7465,
+    "Bregenz, Marienberg"
+   ],
+   [
+    47.4395,
+    9.6627,
+    "Lustenau, Volksschule Rotkreuz"
+   ],
+   [
+    47.4316,
+    9.6683,
+    "Lustenau, Holzmühlestrasse"
+   ],
+   [
+    47.4553,
+    9.6608,
+    "Höchst, Bitzestrasse"
+   ],
+   [
+    47.4597,
+    9.6377,
+    "Höchst, Kirchplatz"
+   ],
+   [
+    47.4234,
+    9.735,
+    "Dornbirn, Am Feuergraben"
+   ],
+   [
+    47.4218,
+    9.7481,
+    "Dornbirn, Ausweichsch. Fischb."
+   ],
+   [
+    47.4592,
+    9.6466,
+    "Höchst, Schwanen"
+   ],
+   [
+    47.4824,
+    9.6944,
+    "Hard, Mühlestrasse"
+   ],
+   [
+    47.4351,
+    9.7369,
+    "Dornbirn, Primelweg"
+   ],
+   [
+    47.4135,
+    9.744,
+    "Dornbirn, Rathaus"
+   ],
+   [
+    47.393,
+    9.7288,
+    "Dornbirn, Pfarrheim Wallenmahd"
+   ],
+   [
+    47.415,
+    9.7238,
+    "Dornbirn, Birkenwiese"
+   ],
+   [
+    47.5534,
+    9.7442,
+    "Hörbranz, Unterdorf"
+   ],
+   [
+    47.5022,
+    9.7398,
+    "Bregenz, Bahnhof"
+   ],
+   [
+    47.3829,
+    9.7131,
+    "Hohenems, Unterklien Trafo"
+   ],
+   [
+    47.3546,
+    9.6807,
+    "Hohenems, Spielerstrasse"
+   ],
+   [
+    47.3625,
+    9.6887,
+    "Hohenems, Schlossplatz"
+   ],
+   [
+    47.3561,
+    9.6652,
+    "Hohenems, Appenzeller Strasse"
+   ],
+   [
+    47.3662,
+    9.6756,
+    "Hohenems, Nibelungenstrasse"
+   ],
+   [
+    47.3455,
+    9.6091,
+    "Mäder, Kutzenau"
+   ],
+   [
+    47.4137,
+    9.7506,
+    "Dornbirn, Pongartgasse"
+   ],
+   [
+    47.3307,
+    9.602,
+    "Koblach, DorfMitte"
+   ],
+   [
+    47.4506,
+    9.6666,
+    "Lustenau, Bahnhof"
+   ],
+   [
+    47.4318,
+    9.7505,
+    "Dornbirn, Am Stiglbach"
+   ],
+   [
+    47.4022,
+    9.7776,
+    "Dornbirn, Kehlegg"
+   ],
+   [
+    47.5281,
+    9.7517,
+    "Lochau, Schule"
+   ],
+   [
+    47.5211,
+    9.7888,
+    "Eichenberg, Hub"
+   ],
+   [
+    47.5367,
+    9.7802,
+    "Eichenberg, Volksschule"
+   ],
+   [
+    47.4924,
+    9.7155,
+    "Bregenz, Schule Schendlingen"
+   ],
+   [
+    47.4977,
+    9.7114,
+    "Bregenz, Brachsenweg"
+   ],
+   [
+    47.4974,
+    9.7172,
+    "Bregenz, Stoppelfeldgasse"
+   ],
+   [
+    47.492,
+    9.714,
+    "Bregenz, Wuhrwaldstrasse"
+   ],
+   [
+    47.4408,
+    9.8087,
+    "Dornbirn, Winsau Rose"
+   ],
+   [
+    47.3309,
+    9.6344,
+    "Götzis, Volksschule Moos"
+   ],
+   [
+    47.337,
+    9.6374,
+    "Götzis, Bahnhof"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ },
+ "bus_VVV_Vorarlberg_SK~47.25_9.59": {
+  "id": "bus_VVV_Vorarlberg_SK~47.25_9.59",
+  "label": "SK",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VVV Vorarlberg",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.254,
+   9.58
+  ],
+  "betreiber_osm": [
+   "VVV Vorarlberg"
+  ],
+  "namen": [
+   "Bus SK: Feldkirch, Schulzentrum → Altenstadt, Heimatweg",
+   "Bus SK: Levis, Gymnasium → Feldkirch, Busplatz",
+   "Bus SK: Gisingen, Sägerstrasse → Feldkirch, Schulzentrum",
+   "Bus SK: Tosters, Blumenau → Feldkirch, Schulzentrum",
+   "Bus SK: Feldkirch, Schulzentrum → Altenstadt, Rebberggasse"
+  ],
+  "relationen": [
+   -2000508,
+   -2000509,
+   -2000510,
+   -2000511,
+   -2000512
+  ],
+  "enden": [
+   [
+    47.2343,
+    9.5899,
+    "Feldkirch, Schulzentrum"
+   ],
+   [
+    47.26,
+    9.6119,
+    "Altenstadt, Heimatweg"
+   ],
+   [
+    47.2512,
+    9.6119,
+    "Levis, Gymnasium"
+   ],
+   [
+    47.2386,
+    9.5966,
+    "Feldkirch, Busplatz"
+   ],
+   [
+    47.2576,
+    9.5879,
+    "Gisingen, Sägerstrasse"
+   ],
+   [
+    47.2494,
+    9.5835,
+    "Tosters, Blumenau"
+   ],
+   [
+    47.2537,
+    9.6149,
+    "Altenstadt, Rebberggasse"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.vmobil.at/"
+ }
+}

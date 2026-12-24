@@ -1,0 +1,162 @@
+{
+ "train_BB_Personenverkehr_AG_S4": {
+  "id": "train_BB_Personenverkehr_AG_S4",
+  "label": "S4",
+  "color": "000000",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "ÖBB-Personenverkehr AG",
+  "network": "Verkehrsverbund Vorarlberg",
+  "osm_farbe": "000000",
+  "mitte": [
+   47.1122,
+   9.8629
+  ],
+  "betreiber_osm": [
+   "ÖBB-Personenverkehr AG"
+  ],
+  "namen": [
+   "S-Bahn S4: Bludenz => Schruns",
+   "S-Bahn S4: Schruns => Bludenz"
+  ],
+  "relationen": [
+   1136740,
+   3660338
+  ],
+  "enden": [
+   [
+    47.1544,
+    9.8158,
+    "Bludenz"
+   ],
+   [
+    47.0796,
+    9.9175,
+    "Schruns"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.oebb.at/"
+ },
+ "train_BB_Personenverkehr_AG_S1": {
+  "id": "train_BB_Personenverkehr_AG_S1",
+  "label": "S1",
+  "color": "000000",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "ÖBB-Personenverkehr AG",
+  "network": "Verkehrsverbund Vorarlberg",
+  "osm_farbe": "000000",
+  "mitte": [
+   47.3404,
+   9.6405
+  ],
+  "betreiber_osm": [
+   "ÖBB-Personenverkehr AG"
+  ],
+  "namen": [
+   "S-Bahn S1: Lindau => Bludenz",
+   "S-Bahn S1: Bludenz => Lindau"
+  ],
+  "relationen": [
+   3660336,
+   4615721
+  ],
+  "enden": [
+   [
+    47.5451,
+    9.6809,
+    "Lindau-Insel"
+   ],
+   [
+    47.1548,
+    9.815,
+    "Bludenz"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.oebb.at/"
+ },
+ "train_BB_Personenverkehr_AG_REX1": {
+  "id": "train_BB_Personenverkehr_AG_REX1",
+  "label": "REX1",
+  "color": "000000",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "ÖBB-Personenverkehr AG",
+  "network": "Verkehrsverbund Vorarlberg",
+  "osm_farbe": "000000",
+  "mitte": [
+   47.3405,
+   9.6406
+  ],
+  "betreiber_osm": [
+   "ÖBB-Personenverkehr AG"
+  ],
+  "namen": [
+   "REX1: Lindau => Bludenz",
+   "REX1: Bludenz => Lindau"
+  ],
+  "relationen": [
+   16908292,
+   16908293
+  ],
+  "enden": [
+   [
+    47.5451,
+    9.6809,
+    "Lindau-Insel"
+   ],
+   [
+    47.1548,
+    9.815,
+    "Bludenz"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.oebb.at/"
+ },
+ "train_BB_Personenverkehr_AG_R1": {
+  "id": "train_BB_Personenverkehr_AG_R1",
+  "label": "R1",
+  "color": "000000",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "ÖBB-Personenverkehr AG",
+  "network": "Verkehrsverbund Vorarlberg",
+  "osm_farbe": "000000",
+  "mitte": [
+   47.2991,
+   9.6316
+  ],
+  "betreiber_osm": [
+   "ÖBB-Personenverkehr AG"
+  ],
+  "namen": [
+   "R1: Bludenz => Bregenz Hafen",
+   "R1: Bregenz Hafen => Bludenz"
+  ],
+  "relationen": [
+   16908311,
+   16908312
+  ],
+  "enden": [
+   [
+    47.1548,
+    9.815,
+    "Bludenz"
+   ],
+   [
+    47.5063,
+    9.7485,
+    "Bregenz Hafen"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.oebb.at/"
+ }
+}

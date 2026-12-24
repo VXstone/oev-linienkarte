@@ -1,0 +1,243 @@
+{
+ "train_Trenord_R11": {
+  "id": "train_Trenord_R11",
+  "label": "R11",
+  "color": "69bd51",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "69bd51",
+  "mitte": [
+   46.2182,
+   9.4464
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno R11: Colico => Chiavenna",
+   "Treno R11: Chiavenna => Colico"
+  ],
+  "relationen": [
+   2609214,
+   12407672
+  ],
+  "enden": [
+   [
+    46.1382,
+    9.376,
+    "Colico"
+   ],
+   [
+    46.3195,
+    9.405,
+    "Chiavenna"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_RE3": {
+  "id": "train_Trenord_RE3",
+  "label": "RE3",
+  "color": "ee3338",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "ee3338",
+  "mitte": [
+   45.8325,
+   10.1251
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno RE3: Edolo => Brescia"
+  ],
+  "relationen": [
+   13101482
+  ],
+  "enden": [
+   [
+    46.1769,
+    10.3293,
+    "Edolo"
+   ],
+   [
+    45.5327,
+    10.2116,
+    "Brescia"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_R13": {
+  "id": "train_Trenord_R13",
+  "label": "R13",
+  "color": "69bd51",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "69bd51",
+  "mitte": [
+   46.1417,
+   9.4288
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno R13: Sondrio => Lecco",
+   "Treno R13: Lecco => Sondrio"
+  ],
+  "relationen": [
+   17478504,
+   17478505
+  ],
+  "enden": [
+   [
+    46.1671,
+    9.8729,
+    "Sondrio"
+   ],
+   [
+    45.8565,
+    9.3939,
+    "Lecco"
+   ],
+   [
+    46.1671,
+    9.8729,
+    "Sondrio 1"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_RE8": {
+  "id": "train_Trenord_RE8",
+  "label": "RE8",
+  "color": "ee3338",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "ee3338",
+  "mitte": [
+   46.1191,
+   9.3486
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno RE8: Tirano => Milano Centrale",
+   "Treno RE8: Milano Centrale => Tirano"
+  ],
+  "relationen": [
+   17478506,
+   17478507
+  ],
+  "enden": [
+   [
+    46.2153,
+    10.1675,
+    "Tirano"
+   ],
+   [
+    45.4864,
+    9.2042,
+    "Milano Centrale"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_R12": {
+  "id": "train_Trenord_R12",
+  "label": "R12",
+  "color": "69bd51",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "69bd51",
+  "mitte": [
+   46.1596,
+   10.0281
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno R12: Sondrio => Tirano"
+  ],
+  "relationen": [
+   21657645
+  ],
+  "enden": [
+   [
+    46.167,
+    9.8729,
+    "Sondrio"
+   ],
+   [
+    46.2153,
+    10.1675,
+    "Tirano"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_R3": {
+  "id": "train_Trenord_R3",
+  "label": "R3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": null,
+  "mitte": [
+   45.8325,
+   10.1252
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno R3: Edolo => Brescia",
+   "Treno R3: Brescia => Edolo"
+  ],
+  "relationen": [
+   21668902,
+   21668903
+  ],
+  "enden": [
+   [
+    46.1769,
+    10.3293,
+    "Edolo"
+   ],
+   [
+    45.5327,
+    10.2116,
+    "Brescia"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ }
+}
