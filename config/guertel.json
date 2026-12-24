@@ -150,7 +150,7 @@
     "netz": "^TER ",
     "link": "https://www.ter.sncf.com/"
    },
-   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|ligne [a-z]\\b|goscinny|coluche|\\bap 90\\b"
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
   }
  ]
 }
