@@ -20,7 +20,7 @@ from seilbahnen import KURZ
 
 FANG = {"train": 600, "metro": 250, "tram": 200, "bus": 250, "ferry": 500, "funi": 400, "seil": 600}
 NULL = [0] * 16
-ERBE_M = 400
+ERBE_M, WENDE_M = 400, 1000      # Wendeschlaufen und reine Haltekanten dürfen länger sein
 FERN = {"IC", "ICE", "EC", "TGV", "RJ", "RJX", "EN", "NJ"}
 
 
@@ -140,7 +140,8 @@ def kanten_erben(x, namen, ohne_halt):
                         offen.append(w)
         kn = {v for q in stueck for v in enden[q]}
         an = kn & bedient
-        if not an or sum(laenge[q] for q in stueck) > ERBE_M or any(name(v) not in da for v in kn):
+        wende = len(stueck) >= len(kn) or len(an) == 1 and any(namen.get(v) for v in kn - an)
+        if not an or sum(laenge[q] for q in stueck) > (WENDE_M if wende else ERBE_M) or any(name(v) not in da for v in kn):
             continue
         nachbar = [z for v in an for _, _, q, _ in x.g[v] if q in x.n and q not in stueck for z in [x.n[q]]]
         if nachbar:
@@ -238,17 +239,16 @@ def main():
                 nachts[wer, nr] += max(w[6], w[7])
             continue
         x, ks = best[2], [k for k in best[3] if k]
-        gez = set()
+        gez = {}
         for p, q in zip(ks, ks[1:]):
-            if p == q:
-                continue
-            for s in x.weg(p, q) or ():
-                if s in gez:
-                    continue
-                gez.add(s)
-                z = x.n.setdefault(s[0], {}).setdefault(s[1], [0] * 16)
-                for i, v in enumerate(w):
-                    z[i] += v
+            if p != q:
+                gez.update(dict.fromkeys(x.weg(p, q) or ()))
+        for k, r in gez:
+            z = x.n.setdefault(k, {}).setdefault(r, [0] * 16)
+            # Stichfahrt (hinein und wieder heraus): derselbe Kurs zählt sonst in beiden Richtungen, also doppelt
+            f = .5 if (k, 1 - r) in gez else 1
+            for i, v in enumerate(w):
+                z[i] += v * f
         treffer += sum(w[1:8:2])
     print(f"Takt: {treffer / (treffer + ohne):.1%} der Kurse einer Linie der Karte zugeordnet; ohne Linie am meisten: "
           + ", ".join(f"{b} ({a}) {n}" for (a, b), n in fehl.most_common(12)))
@@ -270,7 +270,7 @@ def main():
                     z.append(-1)
                     continue
                 r = x.n.get(k, {})
-                v = tuple(max(r.get(0, NULL)[j], r.get(1, NULL)[j]) for j in range(16))
+                v = tuple(math.ceil(max(r.get(0, NULL)[j], r.get(1, NULL)[j])) for j in range(16))
                 if v not in prof:
                     prof[v] = len(liste)
                     liste.append(v)
