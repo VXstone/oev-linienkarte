@@ -1,21 +1,25 @@
 name: Diagnose
 on:
-  workflow_dispatch:
+  push:
+    branches: [diagnose]
 permissions:
   contents: write
 jobs:
-  schlaufe:
+  guertel:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - run: |
           rm -rf diag; mkdir -p diag
           sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
-          curl -fL --retry 3 -o /tmp/ch.osm.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
-          osmium extract -b 8.20,47.46,8.40,47.55 -s smart -S types=route /tmp/ch.osm.pbf -o /tmp/a.osm.pbf
-          osmium tags-filter /tmp/a.osm.pbf w/highway r/route=bus -o diag/aargau.osm.pbf
-          date > diag/status.txt; ls -l diag
+          pip install -q --break-system-packages osmium shapely requests
+          for g in switzerland france/franche-comte france/rhone-alpes; do n=$(basename $g); [ $n = switzerland ] && n=ch; curl -fsSL --retry 3 -o /tmp/$n.pbf https://download.geofabrik.de/europe/$g-latest.osm.pbf; done
+          ls -l /tmp/*.pbf
+          python3 guertel_test.py /tmp/franche-comte.pbf /tmp/rhone-alpes.pbf 2>&1 | tail -40 | tee diag/log.txt
+          for n in franche-comte rhone-alpes; do osmium extract -b 5.45,46.0,7.15,47.8 -s smart -S types=route /tmp/$n.pbf -o /tmp/x-$n.pbf -O; osmium tags-filter /tmp/x-$n.pbf w/highway w/railway n/public_transport n/highway=bus_stop n/railway w/public_transport r/route=bus,tram,trolleybus,train,light_rail -o /tmp/y-$n.pbf -O; done
+          osmium merge /tmp/y-*.pbf -o diag/jura.osm.pbf -O
+          ls -l diag; split -b 45M diag/jura.osm.pbf diag/jura.osm.pbf.; rm diag/jura.osm.pbf
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f -A diag && git commit -qm "Diagnose: Schlaufen" && git push
+          git add -f -A diag && git commit -qm "Diagnose: Grenzgürtel" && git push
