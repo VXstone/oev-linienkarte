@@ -47,47 +47,6 @@
   "link": "https://www.viamobigo.fr/",
   "farbe_fest": true
  },
- "bus_Mobigo_204": {
-  "id": "bus_Mobigo_204",
-  "label": "204",
-  "color": "764790",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Mobigo",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   47.0873,
-   6.1873
-  ],
-  "betreiber_osm": [
-   "Mobigo"
-  ],
-  "namen": [
-   "Bus 204: Besançon - Pontarlier via Ornans"
-  ],
-  "relationen": [
-   -2000006,
-   -2000007,
-   -2000008
-  ],
-  "enden": [
-   [
-    46.9012,
-    6.3522,
-    "PEM Gare"
-   ],
-   [
-    47.2466,
-    6.0228,
-    "PEM Viotte"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.viamobigo.fr/",
-  "farbe_fest": true
- },
  "bus_Mobigo_206": {
   "id": "bus_Mobigo_206",
   "label": "206",
@@ -109,10 +68,10 @@
    "Bus 206: Pontarlier - Montbéliard"
   ],
   "relationen": [
-   -2000009,
-   -2000010,
-   -2000011,
-   -2000012
+   -2000006,
+   -2000007,
+   -2000008,
+   -2000009
   ],
   "enden": [
    [
@@ -140,9 +99,50 @@
   "link": "https://www.viamobigo.fr/",
   "farbe_fest": true
  },
- "bus_Mobigo_305": {
-  "id": "bus_Mobigo_305",
-  "label": "305",
+ "bus_Mobigo_204": {
+  "id": "bus_Mobigo_204",
+  "label": "204",
+  "color": "764790",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobigo",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0873,
+   6.1873
+  ],
+  "betreiber_osm": [
+   "Mobigo"
+  ],
+  "namen": [
+   "Bus 204: Besançon - Pontarlier via Ornans"
+  ],
+  "relationen": [
+   -2000010,
+   -2000011,
+   -2000012
+  ],
+  "enden": [
+   [
+    46.9012,
+    6.3522,
+    "PEM Gare"
+   ],
+   [
+    47.2466,
+    6.0228,
+    "PEM Viotte"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.viamobigo.fr/",
+  "farbe_fest": true
+ },
+ "bus_Mobigo_315": {
+  "id": "bus_Mobigo_315",
+  "label": "315",
   "color": "ebaf25",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
@@ -151,14 +151,14 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.3892,
-   5.9419
+   46.6955,
+   5.731
   ],
   "betreiber_osm": [
    "Mobigo"
   ],
   "namen": [
-   "Bus 305: Saint-Claude - Mijoux"
+   "Bus 315: Champagnole - Lons le Saunier"
   ],
   "relationen": [
    -2000013,
@@ -166,216 +166,34 @@
    -2000015,
    -2000016,
    -2000017,
-   -2000018
-  ],
-  "enden": [
-   [
-    46.3899,
-    5.8609,
-    "Gare"
-   ],
-   [
-    46.3672,
-    5.9949,
-    "Village"
-   ],
-   [
-    46.3807,
-    5.8693,
-    "Cité scolaire Pré St Sauveur"
-   ],
-   [
-    46.3749,
-    5.9724,
-    "Ecole"
-   ],
-   [
-    46.3856,
-    5.8624,
-    "Faubourg école"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.viamobigo.fr/"
- },
- "bus_Mobigo_306": {
-  "id": "bus_Mobigo_306",
-  "label": "306",
-  "color": "ebaf25",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Mobigo",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.488,
-   6.0729
-  ],
-  "betreiber_osm": [
-   "Mobigo"
-  ],
-  "namen": [
-   "Bus 306: Hauts de Bienne - Bois Amont"
-  ],
-  "relationen": [
+   -2000018,
    -2000019,
-   -2000020,
-   -2000021,
-   -2000022,
-   -2000023,
-   -2000024
+   -2000020
   ],
   "enden": [
    [
-    46.5265,
-    6.0237,
-    "Morez Gare"
+    46.7491,
+    5.9102,
+    "Gare"
    ],
    [
-    46.5193,
-    6.1059,
-    "2982 Rue du Vivier"
+    46.6688,
+    5.5524,
+    "LONS Gare"
    ],
    [
-    46.546,
-    6.1555,
-    "Frontière"
+    46.7436,
+    5.9228,
+    "Lycée P. E. Victor"
+   ],
+   [
+    46.733,
+    5.9268,
+    "Collège Louataux"
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
   "link": "https://www.viamobigo.fr/"
- },
- "bus_Mobigo_307": {
-  "id": "bus_Mobigo_307",
-  "label": "307",
-  "color": "ebaf25",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Mobigo",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.4959,
-   5.7233
-  ],
-  "betreiber_osm": [
-   "Mobigo"
-  ],
-  "namen": [
-   "Bus 307: Saint-Claude - Lons le Saunier"
-  ],
-  "relationen": [
-   -2000025,
-   -2000026,
-   -2000027,
-   -2000028,
-   -2000029,
-   -2000030,
-   -2000031,
-   -2000032,
-   -2000033,
-   -2000034,
-   -2000035,
-   -2000036
-  ],
-  "enden": [
-   [
-    46.6731,
-    5.5582,
-    "LONS Avenue Jean Moulin"
-   ],
-   [
-    46.381,
-    5.8566,
-    "Cité Chabod"
-   ],
-   [
-    46.3899,
-    5.8609,
-    "Gare"
-   ],
-   [
-    46.4288,
-    5.7252,
-    "Poste"
-   ],
-   [
-    46.3807,
-    5.8693,
-    "Cité scolaire Pré St Sauveur"
-   ],
-   [
-    46.6688,
-    5.5524,
-    "LONS Gare"
-   ],
-   [
-    46.4363,
-    5.7226,
-    "Cité Scolaire"
-   ],
-   [
-    46.3914,
-    5.8643,
-    "Place du 9 avril"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.viamobigo.fr/",
-  "farbe_fest": true
- },
- "bus_Mobigo_309": {
-  "id": "bus_Mobigo_309",
-  "label": "309",
-  "color": "ebaf25",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Mobigo",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.5829,
-   5.8033
-  ],
-  "betreiber_osm": [
-   "Mobigo"
-  ],
-  "namen": [
-   "Bus 309: Lons le Saunier - Morez"
-  ],
-  "relationen": [
-   -2000037,
-   -2000038,
-   -2000039
-  ],
-  "enden": [
-   [
-    46.6688,
-    5.5524,
-    "LONS Gare"
-   ],
-   [
-    46.5265,
-    6.0237,
-    "Morez Gare"
-   ],
-   [
-    46.6731,
-    5.5582,
-    "LONS Avenue Jean Moulin"
-   ],
-   [
-    46.6739,
-    5.5594,
-    "Place de Verdun"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.viamobigo.fr/",
-  "farbe_fest": true
  },
  "bus_Mobigo_313": {
   "id": "bus_Mobigo_313",
@@ -398,15 +216,14 @@
    "Bus 313: Salins-les-Bains - Champagnole"
   ],
   "relationen": [
-   -2000040,
-   -2000041,
-   -2000042,
-   -2000043,
-   -2000044,
-   -2000045,
-   -2000046,
-   -2000047,
-   -2000048
+   -2000021,
+   -2000022,
+   -2000023,
+   -2000024,
+   -2000025,
+   -2000026,
+   -2000027,
+   -2000028
   ],
   "enden": [
    [
@@ -443,9 +260,9 @@
   "verlauf": "Fahrplan des Betreibers",
   "link": "https://www.viamobigo.fr/"
  },
- "bus_Mobigo_315": {
-  "id": "bus_Mobigo_315",
-  "label": "315",
+ "bus_Mobigo_306": {
+  "id": "bus_Mobigo_306",
+  "label": "306",
   "color": "ebaf25",
   "farbquelle": "Hausfarbe",
   "mode": "bus",
@@ -454,30 +271,149 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.6955,
-   5.731
+   46.488,
+   6.0729
   ],
   "betreiber_osm": [
    "Mobigo"
   ],
   "namen": [
-   "Bus 315: Champagnole - LONS LE SAUNIER"
+   "Bus 306: Hauts de Bienne - Bois Amont"
   ],
   "relationen": [
-   -2000049,
-   -2000050,
-   -2000051,
-   -2000052,
-   -2000053,
-   -2000054,
-   -2000055,
-   -2000056
+   -2000029,
+   -2000030,
+   -2000031,
+   -2000032,
+   -2000033,
+   -2000034
   ],
   "enden": [
    [
-    46.7491,
-    5.9102,
+    46.5265,
+    6.0237,
+    "Morez Gare"
+   ],
+   [
+    46.5193,
+    6.1059,
+    "2982 Rue du Vivier"
+   ],
+   [
+    46.546,
+    6.1555,
+    "Frontière"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.viamobigo.fr/"
+ },
+ "bus_Mobigo_309": {
+  "id": "bus_Mobigo_309",
+  "label": "309",
+  "color": "ebaf25",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobigo",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5829,
+   5.8033
+  ],
+  "betreiber_osm": [
+   "Mobigo"
+  ],
+  "namen": [
+   "Bus 309: Lons le Saunier - Morez"
+  ],
+  "relationen": [
+   -2000035,
+   -2000036,
+   -2000037
+  ],
+  "enden": [
+   [
+    46.6688,
+    5.5524,
+    "LONS Gare"
+   ],
+   [
+    46.5265,
+    6.0237,
+    "Morez Gare"
+   ],
+   [
+    46.6731,
+    5.5582,
+    "LONS Avenue Jean Moulin"
+   ],
+   [
+    46.6739,
+    5.5594,
+    "Place de Verdun"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.viamobigo.fr/",
+  "farbe_fest": true
+ },
+ "bus_Mobigo_307": {
+  "id": "bus_Mobigo_307",
+  "label": "307",
+  "color": "ebaf25",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobigo",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.4959,
+   5.7233
+  ],
+  "betreiber_osm": [
+   "Mobigo"
+  ],
+  "namen": [
+   "Bus 307: Saint-Claude - Lons le Saunier"
+  ],
+  "relationen": [
+   -2000038,
+   -2000039,
+   -2000040,
+   -2000041,
+   -2000042,
+   -2000043,
+   -2000044,
+   -2000045
+  ],
+  "enden": [
+   [
+    46.6731,
+    5.5582,
+    "LONS Avenue Jean Moulin"
+   ],
+   [
+    46.381,
+    5.8566,
+    "Cité Chabod"
+   ],
+   [
+    46.3899,
+    5.8609,
     "Gare"
+   ],
+   [
+    46.4288,
+    5.7252,
+    "Poste"
+   ],
+   [
+    46.3807,
+    5.8693,
+    "Cité scolaire Pré St Sauveur"
    ],
    [
     46.6688,
@@ -485,14 +421,68 @@
     "LONS Gare"
    ],
    [
-    46.7436,
-    5.9228,
-    "Lycée P. E. Victor"
+    46.4363,
+    5.7226,
+    "Cité Scolaire"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.viamobigo.fr/",
+  "farbe_fest": true
+ },
+ "bus_Mobigo_305": {
+  "id": "bus_Mobigo_305",
+  "label": "305",
+  "color": "ebaf25",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobigo",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.3892,
+   5.9419
+  ],
+  "betreiber_osm": [
+   "Mobigo"
+  ],
+  "namen": [
+   "Bus 305: Saint-Claude - Mijoux"
+  ],
+  "relationen": [
+   -2000046,
+   -2000047,
+   -2000048,
+   -2000049,
+   -2000050,
+   -2000051
+  ],
+  "enden": [
+   [
+    46.3899,
+    5.8609,
+    "Gare"
    ],
    [
-    46.733,
-    5.9268,
-    "Collège Louataux"
+    46.3672,
+    5.9949,
+    "Village"
+   ],
+   [
+    46.3807,
+    5.8693,
+    "Cité scolaire Pré St Sauveur"
+   ],
+   [
+    46.3749,
+    5.9724,
+    "Ecole"
+   ],
+   [
+    46.3856,
+    5.8624,
+    "Faubourg école"
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
@@ -519,15 +509,15 @@
    "Bus 662: Plancher les Mines - Belfort Tad"
   ],
   "relationen": [
-   -2000057,
-   -2000058,
-   -2000059
+   -2000052,
+   -2000053,
+   -2000054
   ],
   "enden": [
    [
     47.7704,
     6.7426,
-    "Plancher MINES - Lavoir"
+    "Plancher Mines - Lavoir"
    ],
    [
     47.6337,
@@ -564,10 +554,10 @@
    "Bus X36: Bourg-en-Bresse / Valserhone"
   ],
   "relationen": [
-   -2000060,
-   -2000061,
-   -2000062,
-   -2000063
+   -2000055,
+   -2000056,
+   -2000057,
+   -2000058
   ],
   "enden": [
    [
@@ -611,10 +601,10 @@
    "Bus X37: Nantua / Saint-Claude"
   ],
   "relationen": [
-   -2000064,
-   -2000065,
-   -2000066,
-   -2000067
+   -2000059,
+   -2000060,
+   -2000061,
+   -2000062
   ],
   "enden": [
    [
@@ -663,12 +653,12 @@
    "Bus X38: Oyonnax / Bourg-en-Bresse"
   ],
   "relationen": [
-   -2000068,
-   -2000069,
-   -2000070,
-   -2000071,
-   -2000072,
-   -2000073
+   -2000063,
+   -2000064,
+   -2000065,
+   -2000066,
+   -2000067,
+   -2000068
   ],
   "enden": [
    [
@@ -707,14 +697,14 @@
    "Bus X33: Divonne - Ferney / Valserhone"
   ],
   "relationen": [
+   -2000069,
+   -2000070,
+   -2000071,
+   -2000072,
+   -2000073,
    -2000074,
    -2000075,
-   -2000076,
-   -2000077,
-   -2000078,
-   -2000079,
-   -2000080,
-   -2000081
+   -2000076
   ],
   "enden": [
    [
@@ -760,14 +750,14 @@
    "Cars Région Ain"
   ],
   "namen": [
-   "Bus A33: Seyssel-VALSERHONE"
+   "Bus A33: Seyssel-Valserhone"
   ],
   "relationen": [
-   -2000082,
-   -2000083,
-   -2000084,
-   -2000085,
-   -2000086
+   -2000077,
+   -2000078,
+   -2000079,
+   -2000080,
+   -2000081
   ],
   "enden": [
    [
@@ -818,13 +808,13 @@
    "Cars Région Ain"
   ],
   "namen": [
-   "Bus A36: Challex-VALSERHONE"
+   "Bus A36: Challex-Valserhone"
   ],
   "relationen": [
-   -2000087,
-   -2000088,
-   -2000089,
-   -2000090
+   -2000082,
+   -2000083,
+   -2000084,
+   -2000085
   ],
   "enden": [
    [
@@ -880,13 +870,13 @@
    "Cars Région Ain"
   ],
   "namen": [
-   "Bus A53: Mijoux-VALSERHONE"
+   "Bus A53: Mijoux-Valserhone"
   ],
   "relationen": [
-   -2000091,
-   -2000092,
-   -2000093,
-   -2000094
+   -2000086,
+   -2000087,
+   -2000088,
+   -2000089
   ],
   "enden": [
    [
@@ -930,8 +920,8 @@
    "Bus A60: Gex-Bourg en Bresse"
   ],
   "relationen": [
-   -2000095,
-   -2000096
+   -2000090,
+   -2000091
   ],
   "enden": [
    [
@@ -980,13 +970,13 @@
    "Bus A: Bavans Bel Air - ETUPES La Montagne"
   ],
   "relationen": [
+   -2000092,
+   -2000093,
+   -2000094,
+   -2000095,
+   -2000096,
    -2000097,
-   -2000098,
-   -2000099,
-   -2000100,
-   -2000101,
-   -2000102,
-   -2000103
+   -2000098
   ],
   "enden": [
    [
@@ -1030,8 +1020,8 @@
    "Bus B: Montbeliard Le Mittan - MONTBELIARD Mermoz"
   ],
   "relationen": [
-   -2000104,
-   -2000105
+   -2000099,
+   -2000100
   ],
   "enden": [
    [
@@ -1070,8 +1060,8 @@
    "Bus C: Bethoncourt Champvallon - MONTBELIARD Grands Jardins"
   ],
   "relationen": [
-   -2000106,
-   -2000107
+   -2000101,
+   -2000102
   ],
   "enden": [
    [
@@ -1082,7 +1072,7 @@
    [
     47.5132,
     6.8034,
-    "Grands JARDINS"
+    "Grands Jardins"
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
@@ -1110,10 +1100,10 @@
    "Bus D: Montbeliard Acropole - MEROUX Gare Tgv"
   ],
   "relationen": [
-   -2000108,
-   -2000109,
-   -2000110,
-   -2000111
+   -2000103,
+   -2000104,
+   -2000105,
+   -2000106
   ],
   "enden": [
    [
@@ -1159,12 +1149,12 @@
    "évolitY"
   ],
   "namen": [
-   "Bus E: Voujeaucourt Coteau de l'ane - NOMMAY/DAMBENOIS"
+   "Bus E: Voujeaucourt Coteau de l'Ane - Nommay/Dambenois"
   ],
   "relationen": [
-   -2000112,
-   -2000113,
-   -2000114
+   -2000107,
+   -2000108,
+   -2000109
   ],
   "enden": [
    [
@@ -1175,7 +1165,7 @@
    [
     47.484,
     6.7762,
-    "Coteau DE L'ANE"
+    "Coteau de l'Ane"
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
@@ -1203,14 +1193,14 @@
    "Bus F: Montbeliard Acropole - AUDINCOURT Arbletiers"
   ],
   "relationen": [
-   -2000115,
-   -2000116
+   -2000110,
+   -2000111
   ],
   "enden": [
    [
     47.5095,
     6.8022,
-    "Acropole QUAI 4"
+    "Acropole Quai 4"
    ],
    [
     47.4855,
@@ -1248,8 +1238,8 @@
    "Bus T1: Bethoncourt Champvallon - VALENTIGNEY Longines"
   ],
   "relationen": [
-   -2000117,
-   -2000118
+   -2000112,
+   -2000113
   ],
   "enden": [
    [
@@ -1288,14 +1278,14 @@
    "Bus T2: Grand-CHARMONT Les Fougeres - AUDINCOURT Champs Montants"
   ],
   "relationen": [
-   -2000119,
-   -2000120
+   -2000114,
+   -2000115
   ],
   "enden": [
    [
     47.4737,
     6.8645,
-    "Champs MONTANTS"
+    "Champs Montants"
    ],
    [
     47.5372,
@@ -1328,14 +1318,14 @@
    "Bus T3: Sainte-SUZANNE St-Michel - HERIMONCOURT La Bouloie"
   ],
   "relationen": [
-   -2000121,
-   -2000122
+   -2000116,
+   -2000117
   ],
   "enden": [
    [
     47.5081,
     6.7656,
-    "Saint MICHEL"
+    "Saint Michel"
    ],
    [
     47.4329,
@@ -1368,10 +1358,10 @@
    "Bus H: Audincourt Place du Marche - PONT-DE-ROIDE Passerelle"
   ],
   "relationen": [
-   -2000123,
-   -2000124,
-   -2000125,
-   -2000126
+   -2000118,
+   -2000119,
+   -2000120,
+   -2000121
   ],
   "enden": [
    [
@@ -1415,8 +1405,8 @@
    "Bus N: Valentigney Parrot - VALENTIGNEY Les Bruyeres"
   ],
   "relationen": [
-   -2000127,
-   -2000128
+   -2000122,
+   -2000123
   ],
   "enden": [
    [
@@ -1455,14 +1445,14 @@
    "Bus X: Montbeliard Acropole - BELFORT Gare Ville"
   ],
   "relationen": [
-   -2000129,
-   -2000130
+   -2000124,
+   -2000125
   ],
   "enden": [
    [
     47.5094,
     6.8019,
-    "Acropole QUAI 3"
+    "Acropole Quai 3"
    ],
    [
     47.6335,
@@ -1495,8 +1485,8 @@
    "Bus Z: Montbeliard Acropole - DAMBENOIS Tourtelots"
   ],
   "relationen": [
-   -2000131,
-   -2000132
+   -2000126,
+   -2000127
   ],
   "enden": [
    [
@@ -1507,7 +1497,7 @@
    [
     47.5094,
     6.8019,
-    "Acropole QUAI 3"
+    "Acropole Quai 3"
    ],
    [
     47.5401,
@@ -1540,8 +1530,8 @@
    "Bus T4: Montbeliard Acropole - AUDINCOURT Bazaine"
   ],
   "relationen": [
-   -2000133,
-   -2000134
+   -2000128,
+   -2000129
   ],
   "enden": [
    [
@@ -1552,7 +1542,7 @@
    [
     47.5095,
     6.8022,
-    "Acropole QUAI 4"
+    "Acropole Quai 4"
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
@@ -1580,8 +1570,8 @@
    "Bus T5: Montbeliard Acropole - MANDEURE Le Clos"
   ],
   "relationen": [
-   -2000135,
-   -2000136
+   -2000130,
+   -2000131
   ],
   "enden": [
    [
@@ -1592,7 +1582,7 @@
    [
     47.5095,
     6.8022,
-    "Acropole QUAI 4"
+    "Acropole Quai 4"
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
@@ -1620,8 +1610,8 @@
    "Bus 1: Valdoie - Résidences"
   ],
   "relationen": [
-   -2000137,
-   -2000138
+   -2000132,
+   -2000133
   ],
   "enden": [
    [
@@ -1660,12 +1650,12 @@
    "Bus 2: Justice - Bavilliers / Cravanche"
   ],
   "relationen": [
-   -2000139,
-   -2000140,
-   -2000141,
-   -2000142,
-   -2000143,
-   -2000144
+   -2000134,
+   -2000135,
+   -2000136,
+   -2000137,
+   -2000138,
+   -2000139
   ],
   "enden": [
    [
@@ -1719,10 +1709,10 @@
    "Bus 3: Valdoie - Gare TGV / Châtenois"
   ],
   "relationen": [
-   -2000145,
-   -2000146,
-   -2000147,
-   -2000148
+   -2000140,
+   -2000141,
+   -2000142,
+   -2000143
   ],
   "enden": [
    [
@@ -1776,10 +1766,10 @@
    "Bus 4: Offemont - Pépinière"
   ],
   "relationen": [
-   -2000149,
-   -2000150,
-   -2000151,
-   -2000152
+   -2000144,
+   -2000145,
+   -2000146,
+   -2000147
   ],
   "enden": [
    [
@@ -1828,10 +1818,10 @@
    "Bus 5: Prés d'Aumont - Essert"
   ],
   "relationen": [
-   -2000153,
-   -2000154,
-   -2000155,
-   -2000156
+   -2000148,
+   -2000149,
+   -2000150,
+   -2000151
   ],
   "enden": [
    [
@@ -1885,8 +1875,8 @@
    "Bus 8: Essert - Cravanche"
   ],
   "relationen": [
-   -2000157,
-   -2000158
+   -2000152,
+   -2000153
   ],
   "enden": [
    [
@@ -1925,7 +1915,7 @@
    "Bus 9: Belfort République - Quartier Miotte"
   ],
   "relationen": [
-   -2000159
+   -2000154
   ],
   "enden": [
    [
@@ -1959,8 +1949,8 @@
    "Bus 20: Lepuix / Giromagny - Valdoie"
   ],
   "relationen": [
-   -2000160,
-   -2000161
+   -2000155,
+   -2000156
   ],
   "enden": [
    [
@@ -2004,8 +1994,8 @@
    "Bus 21: Belfort > Rougemont > Etueffont > Belfort"
   ],
   "relationen": [
-   -2000162,
-   -2000163
+   -2000157,
+   -2000158
   ],
   "enden": [
    [
@@ -2044,8 +2034,8 @@
    "Bus 22: Belfort > Etueffont > Rougemont > Belfort"
   ],
   "relationen": [
-   -2000164,
-   -2000165
+   -2000159,
+   -2000160
   ],
   "enden": [
    [
@@ -2084,8 +2074,8 @@
    "Bus 23: Fontaine - Belfort"
   ],
   "relationen": [
-   -2000166,
-   -2000167
+   -2000161,
+   -2000162
   ],
   "enden": [
    [
@@ -2124,12 +2114,12 @@
    "Bus 24: Morvillars / Vézelois - Belfort"
   ],
   "relationen": [
-   -2000168,
-   -2000169,
-   -2000170,
-   -2000171,
-   -2000172,
-   -2000173
+   -2000163,
+   -2000164,
+   -2000165,
+   -2000166,
+   -2000167,
+   -2000168
   ],
   "enden": [
    [
@@ -2193,10 +2183,10 @@
    "Bus 25: Delle - Gare TGV"
   ],
   "relationen": [
-   -2000174,
-   -2000175,
-   -2000176,
-   -2000177
+   -2000169,
+   -2000170,
+   -2000171,
+   -2000172
   ],
   "enden": [
    [
@@ -2240,10 +2230,10 @@
    "Bus 26: Beaucourt - Gare TGV"
   ],
   "relationen": [
-   -2000178,
-   -2000179,
-   -2000180,
-   -2000181
+   -2000173,
+   -2000174,
+   -2000175,
+   -2000176
   ],
   "enden": [
    [
@@ -2282,8 +2272,8 @@
    "Bus 30: Auxelles-Haut - Valdoie"
   ],
   "relationen": [
-   -2000182,
-   -2000183
+   -2000177,
+   -2000178
   ],
   "enden": [
    [
@@ -2327,8 +2317,8 @@
    "Bus 31: Giromagny - Valdoie (via Petitmagny)"
   ],
   "relationen": [
-   -2000184,
-   -2000185
+   -2000179,
+   -2000180
   ],
   "enden": [
    [
@@ -2372,8 +2362,8 @@
    "Bus 32: Rougemont - Belfort (via Felon)"
   ],
   "relationen": [
-   -2000186,
-   -2000187
+   -2000181,
+   -2000182
   ],
   "enden": [
    [
@@ -2412,8 +2402,8 @@
    "Bus 33: Menoncourt - Belfort (via Reppe)"
   ],
   "relationen": [
-   -2000188,
-   -2000189
+   -2000183,
+   -2000184
   ],
   "enden": [
    [
@@ -2457,8 +2447,8 @@
    "Bus 34: Montreux-Le-Château - Belfort"
   ],
   "relationen": [
-   -2000190,
-   -2000191
+   -2000185,
+   -2000186
   ],
   "enden": [
    [
@@ -2502,8 +2492,8 @@
    "Bus 35: Meroux TGV - Belfort (via Bretagne)"
   ],
   "relationen": [
-   -2000192,
-   -2000193
+   -2000187,
+   -2000188
   ],
   "enden": [
    [
@@ -2542,8 +2532,8 @@
    "Bus 36: Chavannes-Les-Grands - Delle"
   ],
   "relationen": [
-   -2000194,
-   -2000195
+   -2000189,
+   -2000190
   ],
   "enden": [
    [
@@ -2587,8 +2577,8 @@
    "Bus 37: Beaucourt - Delle (via Croix)"
   ],
   "relationen": [
-   -2000196,
-   -2000197
+   -2000191,
+   -2000192
   ],
   "enden": [
    [
@@ -2627,8 +2617,8 @@
    "Bus 38: Beaucourt - Delle"
   ],
   "relationen": [
-   -2000198,
-   -2000199
+   -2000193,
+   -2000194
   ],
   "enden": [
    [
@@ -2667,8 +2657,8 @@
    "Bus 39: Botans - Bavilliers"
   ],
   "relationen": [
-   -2000200,
-   -2000201
+   -2000195,
+   -2000196
   ],
   "enden": [
    [
@@ -2712,8 +2702,8 @@
    "Bus 90: Giromagny - Belfort Gare"
   ],
   "relationen": [
-   -2000202,
-   -2000203
+   -2000197,
+   -2000198
   ],
   "enden": [
    [
@@ -2762,8 +2752,8 @@
    "Bus 91: Rougemont - Belfort Gare (via Etueffont)"
   ],
   "relationen": [
-   -2000204,
-   -2000205
+   -2000199,
+   -2000200
   ],
   "enden": [
    [
@@ -2807,8 +2797,8 @@
    "Bus 92: Montreux - Belfort Gare (via Fontaine)"
   ],
   "relationen": [
-   -2000206,
-   -2000207
+   -2000201,
+   -2000202
   ],
   "enden": [
    [
@@ -2857,8 +2847,8 @@
    "Bus 93: Beaucourt - Gare TGV (via Delle)"
   ],
   "relationen": [
-   -2000208,
-   -2000209
+   -2000203,
+   -2000204
   ],
   "enden": [
    [
@@ -2870,56 +2860,6 @@
     47.5842,
     6.8958,
     "Gare TGV"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.optymo.fr/",
-  "farbe_fest": true
- },
- "bus_Optymo_X": {
-  "id": "bus_Optymo_X",
-  "label": "X",
-  "color": "9a61b9",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Optymo",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   47.5488,
-   6.8641
-  ],
-  "betreiber_osm": [
-   "Optymo"
-  ],
-  "namen": [
-   "Bus X: Belfort - Montbéliard"
-  ],
-  "relationen": [
-   -2000210,
-   -2000211
-  ],
-  "enden": [
-   [
-    47.6326,
-    6.8546,
-    "Gare"
-   ],
-   [
-    47.5097,
-    6.8019,
-    "Acropole"
-   ],
-   [
-    47.5098,
-    6.8021,
-    "Acropole"
-   ],
-   [
-    47.6335,
-    6.8541,
-    "Gare"
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
@@ -2947,11 +2887,11 @@
    "Bus L1: Ligne 1 Arbent <> Gare SNCF <> Bellignat <> Martignat"
   ],
   "relationen": [
-   -2000212,
-   -2000213,
-   -2000214,
-   -2000215,
-   -2000216
+   -2000205,
+   -2000206,
+   -2000207,
+   -2000208,
+   -2000209
   ],
   "enden": [
    [
@@ -2972,201 +2912,6 @@
    [
     46.2092,
     5.6104,
-    "Mairie"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.duobus.fr/",
-  "farbe_fest": true
- },
- "bus_Duobus_L2": {
-  "id": "bus_Duobus_L2",
-  "label": "L2",
-  "color": "f28d00",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Duobus",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.2483,
-   5.6458
-  ],
-  "betreiber_osm": [
-   "Duobus"
-  ],
-  "namen": [
-   "Bus L2: Ligne 2 Gare SNCF <> Orme"
-  ],
-  "relationen": [
-   -2000217
-  ],
-  "enden": [
-   [
-    46.2595,
-    5.6537,
-    "Gare SNCF"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.duobus.fr/",
-  "farbe_fest": true
- },
- "bus_Duobus_L2B": {
-  "id": "bus_Duobus_L2B",
-  "label": "L2B",
-  "color": "a51780",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Duobus",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.2622,
-   5.6264
-  ],
-  "betreiber_osm": [
-   "Duobus"
-  ],
-  "namen": [
-   "Bus L2B: Ligne 2 B Gare SNCF <> Veyziat <> Géovreisset"
-  ],
-  "relationen": [
-   -2000218
-  ],
-  "enden": [
-   [
-    46.2595,
-    5.6537,
-    "Gare SNCF"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.duobus.fr/",
-  "farbe_fest": true
- },
- "bus_Duobus_L3": {
-  "id": "bus_Duobus_L3",
-  "label": "L3",
-  "color": "008b3a",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Duobus",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.2715,
-   5.6557
-  ],
-  "betreiber_osm": [
-   "Duobus"
-  ],
-  "namen": [
-   "Bus L3: Ligne 3 Gare SNCF <> Point B"
-  ],
-  "relationen": [
-   -2000219,
-   -2000220
-  ],
-  "enden": [
-   [
-    46.2846,
-    5.6638,
-    "Point B"
-   ],
-   [
-    46.2595,
-    5.6537,
-    "Gare SNCF"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.duobus.fr/",
-  "farbe_fest": true
- },
- "bus_Duobus_L3A": {
-  "id": "bus_Duobus_L3A",
-  "label": "L3A",
-  "color": "008b3a",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Duobus",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.2779,
-   5.6608
-  ],
-  "betreiber_osm": [
-   "Duobus"
-  ],
-  "namen": [
-   "Bus L3A: Gare SNCF <> Point B <> Arbent"
-  ],
-  "relationen": [
-   -2000221,
-   -2000222
-  ],
-  "enden": [
-   [
-    46.2595,
-    5.6537,
-    "Gare SNCF"
-   ],
-   [
-    46.2955,
-    5.682,
-    "Mairie"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.duobus.fr/",
-  "farbe_fest": true
- },
- "bus_Duobus_L3B": {
-  "id": "bus_Duobus_L3B",
-  "label": "L3B",
-  "color": "008b3a",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Duobus",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.2909,
-   5.656
-  ],
-  "betreiber_osm": [
-   "Duobus"
-  ],
-  "namen": [
-   "Bus L3B: Gare SNCF <> Point B <> Dortan"
-  ],
-  "relationen": [
-   -2000223,
-   -2000224,
-   -2000225,
-   -2000226
-  ],
-  "enden": [
-   [
-    46.3218,
-    5.659,
-    "Cité"
-   ],
-   [
-    46.2595,
-    5.6537,
-    "Gare SNCF"
-   ],
-   [
-    46.2955,
-    5.682,
     "Mairie"
    ]
   ],
@@ -3195,8 +2940,8 @@
    "Bus L4: Ligne 4 Gare SNCF <> Geilles"
   ],
   "relationen": [
-   -2000227,
-   -2000228
+   -2000210,
+   -2000211
   ],
   "enden": [
    [
@@ -3235,9 +2980,9 @@
    "Bus ZIO: Ligne ZIO Gare SNCF <> Zone Industrielle Ouest"
   ],
   "relationen": [
-   -2000229,
-   -2000230,
-   -2000231
+   -2000212,
+   -2000213,
+   -2000214
   ],
   "enden": [
    [
@@ -3253,6 +2998,397 @@
   ],
   "verlauf": "Fahrplan des Betreibers",
   "link": "https://www.duobus.fr/",
+  "farbe_fest": true
+ },
+ "bus_Duobus_L2": {
+  "id": "bus_Duobus_L2",
+  "label": "L2",
+  "color": "f28d00",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Duobus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2483,
+   5.6458
+  ],
+  "betreiber_osm": [
+   "Duobus"
+  ],
+  "namen": [
+   "Bus L2: Ligne 2 Gare SNCF <> Orme"
+  ],
+  "relationen": [
+   -2000215
+  ],
+  "enden": [
+   [
+    46.2595,
+    5.6537,
+    "Gare SNCF"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.duobus.fr/",
+  "farbe_fest": true
+ },
+ "bus_Duobus_L3": {
+  "id": "bus_Duobus_L3",
+  "label": "L3",
+  "color": "008b3a",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Duobus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2715,
+   5.6557
+  ],
+  "betreiber_osm": [
+   "Duobus"
+  ],
+  "namen": [
+   "Bus L3: Ligne 3 Gare SNCF <> Point B"
+  ],
+  "relationen": [
+   -2000216,
+   -2000217
+  ],
+  "enden": [
+   [
+    46.2846,
+    5.6638,
+    "Point B"
+   ],
+   [
+    46.2595,
+    5.6537,
+    "Gare SNCF"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.duobus.fr/",
+  "farbe_fest": true
+ },
+ "bus_Duobus_L3A": {
+  "id": "bus_Duobus_L3A",
+  "label": "L3A",
+  "color": "008b3a",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Duobus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2779,
+   5.6608
+  ],
+  "betreiber_osm": [
+   "Duobus"
+  ],
+  "namen": [
+   "Bus L3A: Gare SNCF <> Point B <> Arbent"
+  ],
+  "relationen": [
+   -2000218,
+   -2000219
+  ],
+  "enden": [
+   [
+    46.2595,
+    5.6537,
+    "Gare SNCF"
+   ],
+   [
+    46.2955,
+    5.682,
+    "Mairie"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.duobus.fr/",
+  "farbe_fest": true
+ },
+ "bus_Duobus_L3B": {
+  "id": "bus_Duobus_L3B",
+  "label": "L3B",
+  "color": "008b3a",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Duobus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2909,
+   5.656
+  ],
+  "betreiber_osm": [
+   "Duobus"
+  ],
+  "namen": [
+   "Bus L3B: Gare SNCF <> Point B <> Dortan"
+  ],
+  "relationen": [
+   -2000220,
+   -2000221,
+   -2000222,
+   -2000223
+  ],
+  "enden": [
+   [
+    46.3218,
+    5.659,
+    "Cité"
+   ],
+   [
+    46.2595,
+    5.6537,
+    "Gare SNCF"
+   ],
+   [
+    46.2955,
+    5.682,
+    "Mairie"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.duobus.fr/",
+  "farbe_fest": true
+ },
+ "bus_Duobus_L2B": {
+  "id": "bus_Duobus_L2B",
+  "label": "L2B",
+  "color": "a51780",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Duobus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2622,
+   5.6264
+  ],
+  "betreiber_osm": [
+   "Duobus"
+  ],
+  "namen": [
+   "Bus L2B: Ligne 2 B Gare SNCF <> Veyziat <> Géovreisset"
+  ],
+  "relationen": [
+   -2000224
+  ],
+  "enden": [
+   [
+    46.2595,
+    5.6537,
+    "Gare SNCF"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.duobus.fr/",
+  "farbe_fest": true
+ },
+ "bus_Mobi_Vals_TAD_1": {
+  "id": "bus_Mobi_Vals_TAD_1",
+  "label": "TAD 1",
+  "color": "cae2f1",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobi'Vals",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1115,
+   5.8115
+  ],
+  "betreiber_osm": [
+   "Mobi'Vals"
+  ],
+  "namen": [
+   "Bus TAD 1: Mobivals Tad 1"
+  ],
+  "relationen": [
+   -2000225,
+   -2000226
+  ],
+  "enden": [
+   [
+    46.1076,
+    5.8139,
+    "Orée du Bois"
+   ],
+   [
+    46.1082,
+    5.824,
+    "Collège Louis Dumont"
+   ],
+   [
+    46.106,
+    5.8217,
+    "Parc de Savoie"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.mobivals.fr/",
+  "farbe_fest": true
+ },
+ "bus_Mobi_Vals_TAD_3": {
+  "id": "bus_Mobi_Vals_TAD_3",
+  "label": "TAD 3",
+  "color": "efe8db",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobi'Vals",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1241,
+   5.8161
+  ],
+  "betreiber_osm": [
+   "Mobi'Vals"
+  ],
+  "namen": [
+   "Bus TAD 3: Mobivals Tad 3"
+  ],
+  "relationen": [
+   -2000227,
+   -2000228
+  ],
+  "enden": [
+   [
+    46.1324,
+    5.7945,
+    "Salle Des Fêtes / Stade"
+   ],
+   [
+    46.1078,
+    5.8274,
+    "Poncelet"
+   ],
+   [
+    46.11,
+    5.8275,
+    "Gambetta"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.mobivals.fr/",
+  "farbe_fest": true
+ },
+ "bus_Mobi_Vals_A": {
+  "id": "bus_Mobi_Vals_A",
+  "label": "A",
+  "color": "b22f62",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobi'Vals",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1077,
+   5.8178
+  ],
+  "betreiber_osm": [
+   "Mobi'Vals"
+  ],
+  "namen": [
+   "Bus A: Mobivals Ligne A"
+  ],
+  "relationen": [
+   -2000229,
+   -2000230,
+   -2000231,
+   -2000232,
+   -2000233,
+   -2000234
+  ],
+  "enden": [
+   [
+    46.1261,
+    5.8141,
+    "Pierre Blanche"
+   ],
+   [
+    46.0936,
+    5.821,
+    "Arlod Rhône"
+   ],
+   [
+    46.1381,
+    5.7956,
+    "Le Châtelard"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.mobivals.fr/",
+  "farbe_fest": true
+ },
+ "bus_Mobi_Vals_B": {
+  "id": "bus_Mobi_Vals_B",
+  "label": "B",
+  "color": "f27a71",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobi'Vals",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1155,
+   5.8024
+  ],
+  "betreiber_osm": [
+   "Mobi'Vals"
+  ],
+  "namen": [
+   "Bus B: Mobivals Ligne B"
+  ],
+  "relationen": [
+   -2000235,
+   -2000236,
+   -2000237,
+   -2000238
+  ],
+  "enden": [
+   [
+    46.1051,
+    5.7781,
+    "Ecole d'Ochiaz"
+   ],
+   [
+    46.1109,
+    5.8255,
+    "Gare SNCF"
+   ],
+   [
+    46.115,
+    5.8041,
+    "Clinique Sainte Clémence"
+   ],
+   [
+    46.106,
+    5.8216,
+    "Parc de Savoie"
+   ],
+   [
+    46.106,
+    5.8217,
+    "Parc de Savoie"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.mobivals.fr/",
   "farbe_fest": true
  },
  "bus_Mobi_Vals_S2": {
@@ -3276,8 +3412,8 @@
    "Bus S2: Mobivals S2"
   ],
   "relationen": [
-   -2000232,
-   -2000233
+   -2000239,
+   -2000240
   ],
   "enden": [
    [
@@ -3326,11 +3462,11 @@
    "Bus S3: Mobivals S3"
   ],
   "relationen": [
-   -2000234,
-   -2000235,
-   -2000236,
-   -2000237,
-   -2000238
+   -2000241,
+   -2000242,
+   -2000243,
+   -2000244,
+   -2000245
   ],
   "enden": [
    [
@@ -3389,10 +3525,10 @@
    "Bus S4: Mobivals S4"
   ],
   "relationen": [
-   -2000239,
-   -2000240,
-   -2000241,
-   -2000242
+   -2000246,
+   -2000247,
+   -2000248,
+   -2000249
   ],
   "enden": [
    [
@@ -3436,8 +3572,8 @@
    "Bus S5: Mobivals S5"
   ],
   "relationen": [
-   -2000243,
-   -2000244
+   -2000250,
+   -2000251
   ],
   "enden": [
    [
@@ -3465,247 +3601,6 @@
   "link": "https://www.mobivals.fr/",
   "farbe_fest": true
  },
- "bus_Mobi_Vals_A": {
-  "id": "bus_Mobi_Vals_A",
-  "label": "A",
-  "color": "b22f62",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Mobi'Vals",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.1077,
-   5.8178
-  ],
-  "betreiber_osm": [
-   "Mobi'Vals"
-  ],
-  "namen": [
-   "Bus A: Mobivals LIGNE A"
-  ],
-  "relationen": [
-   -2000245,
-   -2000246,
-   -2000247,
-   -2000248,
-   -2000249,
-   -2000250
-  ],
-  "enden": [
-   [
-    46.1261,
-    5.8141,
-    "Pierre Blanche"
-   ],
-   [
-    46.0936,
-    5.821,
-    "Arlod Rhône"
-   ],
-   [
-    46.1381,
-    5.7956,
-    "Le Châtelard"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.mobivals.fr/",
-  "farbe_fest": true
- },
- "bus_Mobi_Vals_B": {
-  "id": "bus_Mobi_Vals_B",
-  "label": "B",
-  "color": "f27a71",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Mobi'Vals",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.1155,
-   5.8024
-  ],
-  "betreiber_osm": [
-   "Mobi'Vals"
-  ],
-  "namen": [
-   "Bus B: Mobivals LIGNE B"
-  ],
-  "relationen": [
-   -2000251,
-   -2000252,
-   -2000253,
-   -2000254
-  ],
-  "enden": [
-   [
-    46.1051,
-    5.7781,
-    "Ecole d'Ochiaz"
-   ],
-   [
-    46.1109,
-    5.8255,
-    "Gare SNCF"
-   ],
-   [
-    46.115,
-    5.8041,
-    "Clinique Sainte Clémence"
-   ],
-   [
-    46.106,
-    5.8216,
-    "Parc de Savoie"
-   ],
-   [
-    46.106,
-    5.8217,
-    "Parc de Savoie"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.mobivals.fr/",
-  "farbe_fest": true
- },
- "bus_Mobi_Vals_TAD_1": {
-  "id": "bus_Mobi_Vals_TAD_1",
-  "label": "TAD 1",
-  "color": "cae2f1",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Mobi'Vals",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.1115,
-   5.8115
-  ],
-  "betreiber_osm": [
-   "Mobi'Vals"
-  ],
-  "namen": [
-   "Bus TAD 1: Mobivals TAD 1"
-  ],
-  "relationen": [
-   -2000255,
-   -2000256
-  ],
-  "enden": [
-   [
-    46.1076,
-    5.8139,
-    "Orée du Bois"
-   ],
-   [
-    46.1082,
-    5.824,
-    "Collège Louis Dumont"
-   ],
-   [
-    46.106,
-    5.8217,
-    "Parc de Savoie"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.mobivals.fr/",
-  "farbe_fest": true
- },
- "bus_Mobi_Vals_TAD_2": {
-  "id": "bus_Mobi_Vals_TAD_2",
-  "label": "TAD 2",
-  "color": "e5d9eb",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Mobi'Vals",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.0963,
-   5.8565
-  ],
-  "betreiber_osm": [
-   "Mobi'Vals"
-  ],
-  "namen": [
-   "Bus TAD 2: Mobivals TAD 2"
-  ],
-  "relationen": [
-   -2000257,
-   -2000258
-  ],
-  "enden": [
-   [
-    46.1052,
-    5.8362,
-    "Les Mouettes"
-   ],
-   [
-    46.1078,
-    5.8274,
-    "Poncelet"
-   ],
-   [
-    46.11,
-    5.8275,
-    "Gambetta"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.mobivals.fr/",
-  "farbe_fest": true
- },
- "bus_Mobi_Vals_TAD_3": {
-  "id": "bus_Mobi_Vals_TAD_3",
-  "label": "TAD 3",
-  "color": "efe8db",
-  "farbquelle": "Betreiber (GTFS)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "Mobi'Vals",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.1241,
-   5.8161
-  ],
-  "betreiber_osm": [
-   "Mobi'Vals"
-  ],
-  "namen": [
-   "Bus TAD 3: Mobivals TAD 3"
-  ],
-  "relationen": [
-   -2000259,
-   -2000260
-  ],
-  "enden": [
-   [
-    46.1324,
-    5.7945,
-    "Salle Des Fêtes / Stade"
-   ],
-   [
-    46.1078,
-    5.8274,
-    "Poncelet"
-   ],
-   [
-    46.11,
-    5.8275,
-    "Gambetta"
-   ]
-  ],
-  "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.mobivals.fr/",
-  "farbe_fest": true
- },
  "bus_Mobi_Vals_TAD_4": {
   "id": "bus_Mobi_Vals_TAD_4",
   "label": "TAD 4",
@@ -3724,11 +3619,11 @@
    "Mobi'Vals"
   ],
   "namen": [
-   "Bus TAD 4: Mobivals TAD 4"
+   "Bus TAD 4: Mobivals Tad 4"
   ],
   "relationen": [
-   -2000261,
-   -2000262
+   -2000252,
+   -2000253
   ],
   "enden": [
    [
@@ -3772,8 +3667,8 @@
    "Bus TAD A: Tad Ligne A"
   ],
   "relationen": [
-   -2000263,
-   -2000264
+   -2000254,
+   -2000255
   ],
   "enden": [
    [
@@ -3812,9 +3707,9 @@
    "Bus TAD B: Tad Ligne B"
   ],
   "relationen": [
-   -2000265,
-   -2000266,
-   -2000267
+   -2000256,
+   -2000257,
+   -2000258
   ],
   "enden": [
    [
@@ -3831,6 +3726,51 @@
     46.1051,
     5.7781,
     "Ecole d'Ochiaz"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.mobivals.fr/",
+  "farbe_fest": true
+ },
+ "bus_Mobi_Vals_TAD_2": {
+  "id": "bus_Mobi_Vals_TAD_2",
+  "label": "TAD 2",
+  "color": "e5d9eb",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Mobi'Vals",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0963,
+   5.8565
+  ],
+  "betreiber_osm": [
+   "Mobi'Vals"
+  ],
+  "namen": [
+   "Bus TAD 2: Mobivals Tad 2"
+  ],
+  "relationen": [
+   -2000259,
+   -2000260
+  ],
+  "enden": [
+   [
+    46.1052,
+    5.8362,
+    "Les Mouettes"
+   ],
+   [
+    46.1078,
+    5.8274,
+    "Poncelet"
+   ],
+   [
+    46.11,
+    5.8275,
+    "Gambetta"
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",

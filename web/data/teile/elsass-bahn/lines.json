@@ -1,0 +1,192 @@
+{
+ "train_SNCF_Voyageurs_P14": {
+  "id": "train_SNCF_Voyageurs_P14",
+  "label": "P14",
+  "color": "006600",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Grand Est",
+  "osm_farbe": "006600",
+  "mitte": [
+   47.8016,
+   7.1349
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "TER P14 : Mulhouse-Ville → Thann → Kruth",
+   "TER P14 : Kruth → Thann → Mulhouse-Ville"
+  ],
+  "relationen": [
+   2525972,
+   21100586
+  ],
+  "enden": [
+   [
+    47.7418,
+    7.3429,
+    "Mulhouse-Ville"
+   ],
+   [
+    47.9234,
+    6.9693,
+    "Kruth"
+   ],
+   [
+    47.741,
+    7.3414,
+    "Quai Voies 4-5"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_C13": {
+  "id": "train_SNCF_Voyageurs_C13",
+  "label": "C13",
+  "color": "0749ff",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Grand Est",
+  "osm_farbe": "0749ff",
+  "mitte": [
+   47.618,
+   7.1905
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "TER C13 : Mulhouse-Ville → Belfort-Ville",
+   "TER C13 : Belfort-Ville → Mulhouse-Ville"
+  ],
+  "relationen": [
+   3312155,
+   11964478
+  ],
+  "enden": [
+   [
+    47.7417,
+    7.3431,
+    "Mulhouse-Ville"
+   ],
+   [
+    47.6101,
+    6.9947,
+    "Petit-Croix"
+   ],
+   [
+    47.741,
+    7.3417,
+    "Quai Voies 4-5"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_C20": {
+  "id": "train_SNCF_Voyageurs_C20",
+  "label": "C20+",
+  "color": "0f5b95",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Grand Est",
+  "osm_farbe": "0f5b95",
+  "mitte": [
+   48.1929,
+   7.3796
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "TER C20+ : Strasbourg → Sélestat → Colmar → Mulhouse-Ville",
+   "TER C20+ : Mulhouse-Ville → Colmar → Sélestat → Strasbourg"
+  ],
+  "relationen": [
+   5847390,
+   21089812
+  ],
+  "enden": [
+   [
+    48.5854,
+    7.7336,
+    "Strasbourg"
+   ],
+   [
+    47.741,
+    7.3414,
+    "Quai Voies 4-5"
+   ],
+   [
+    47.7418,
+    7.3429,
+    "Mulhouse-Ville"
+   ],
+   [
+    48.5853,
+    7.7337,
+    "Strasbourg"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_C10": {
+  "id": "train_SNCF_Voyageurs_C10",
+  "label": "C10",
+  "color": "0749ff",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Grand Est",
+  "osm_farbe": "0749ff",
+  "mitte": [
+   47.8828,
+   7.2793
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "TER C10 : Colmar → Mulhouse-Ville",
+   "TER C10 : Mulhouse-Ville → Colmar"
+  ],
+  "relationen": [
+   5847391,
+   21093013
+  ],
+  "enden": [
+   [
+    48.0726,
+    7.3463,
+    "Colmar"
+   ],
+   [
+    47.741,
+    7.3414,
+    "Quai Voies 4-5"
+   ],
+   [
+    47.7418,
+    7.3429,
+    "Mulhouse-Ville"
+   ],
+   [
+    48.0721,
+    7.346,
+    "Voies B & C"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ }
+}

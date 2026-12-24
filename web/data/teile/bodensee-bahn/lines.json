@@ -1,0 +1,649 @@
+{
+ "train_SBB_GmbH_S6": {
+  "id": "train_SBB_GmbH_S6",
+  "label": "S6",
+  "color": "eb0000",
+  "farbquelle": "Hausfarbe",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SBB GmbH",
+  "network": "Verkehrsverbund Hegau-Bodensee",
+  "osm_farbe": null,
+  "mitte": [
+   47.7426,
+   8.95
+  ],
+  "betreiber_osm": [
+   "SBB GmbH"
+  ],
+  "namen": [
+   "S6: Konstanz → Engen",
+   "S6: Engen → Konstanz"
+  ],
+  "relationen": [
+   67611,
+   375590
+  ],
+  "enden": [
+   [
+    47.6587,
+    9.1775,
+    "Konstanz"
+   ],
+   [
+    47.8561,
+    8.7726,
+    "Engen"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_Hohenzollerische_Landesbahn_RB_42": {
+  "id": "train_Hohenzollerische_Landesbahn_RB_42",
+  "label": "RB 42",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Hohenzollerische Landesbahn",
+  "network": "Verkehrsverbund Schwarzwald-Baar-Heuberg",
+  "osm_farbe": null,
+  "mitte": [
+   48.067,
+   8.5786
+  ],
+  "betreiber_osm": [
+   "Hohenzollerische Landesbahn"
+  ],
+  "namen": [
+   "RB 42: Rottweil => Villingen",
+   "RB 42: Bräunlingen => Rottweil",
+   "RB 42: Rottweil => Bräunlingen"
+  ],
+  "relationen": [
+   70173,
+   370205,
+   370210
+  ],
+  "enden": [
+   [
+    48.1651,
+    8.6395,
+    "Rottweil"
+   ],
+   [
+    48.0579,
+    8.4657,
+    "Villingen (Schwarzwald)"
+   ],
+   [
+    47.9318,
+    8.4573,
+    "Bräunlingen"
+   ],
+   [
+    48.1653,
+    8.6395,
+    "Rottweil"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_DB_Fernverkehr_RE_70": {
+  "id": "train_DB_Fernverkehr_RE_70",
+  "label": "RE 70",
+  "color": "ec0016",
+  "farbquelle": "Hausfarbe",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB Fernverkehr",
+  "network": "Bodensee-Oberschwaben Verkehrsverbund;DB Regio;Münchner Verkehrs- und Tarifverbund",
+  "osm_farbe": null,
+  "mitte": [
+   47.6223,
+   10.2703
+  ],
+  "betreiber_osm": [
+   "Deutsche Bahn AG"
+  ],
+  "namen": [
+   "RE 70: München => Kempten => Lindau",
+   "RE 70: Lindau => Kempten => München"
+  ],
+  "relationen": [
+   1878825,
+   13058433
+  ],
+  "enden": [
+   [
+    48.0333,
+    10.716,
+    "Buchloe"
+   ],
+   [
+    47.5446,
+    9.6805,
+    "Lindau-Insel"
+   ],
+   [
+    47.5448,
+    9.6805,
+    "Lindau-Insel"
+   ],
+   [
+    48.0332,
+    10.7162,
+    "Buchloe"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_DB_Regio_AG_Baden_W_rttemberg_RE_2": {
+  "id": "train_DB_Regio_AG_Baden_W_rttemberg_RE_2",
+  "label": "RE 2",
+  "color": "808080",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB Regio AG Baden-Württemberg",
+  "network": "Karlsruher Verkehrsverbund;Tarifverbund Ortenau;Verkehrsverbund Schwarzwald-Baar;Verkehrsverbund Hegau-Bodensee",
+  "osm_farbe": "808080",
+  "mitte": [
+   48.0709,
+   8.4204
+  ],
+  "betreiber_osm": [
+   "DB Regio AG Baden-Württemberg"
+  ],
+  "namen": [
+   "RE 2: Karlsruhe Hbf => Konstanz",
+   "RE 2: Konstanz => Karlsruhe Hbf"
+  ],
+  "relationen": [
+   1910315,
+   1910499
+  ],
+  "enden": [
+   [
+    48.6339,
+    8.0651,
+    "Achern"
+   ],
+   [
+    47.6588,
+    9.1773,
+    "Konstanz"
+   ],
+   [
+    48.6338,
+    8.0652,
+    "Achern"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_DB_Regio_RE_55": {
+  "id": "train_DB_Regio_RE_55",
+  "label": "RE 55",
+  "color": "ec0016",
+  "farbquelle": "Hausfarbe",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB Regio",
+  "network": "Donau-Iller-Nahverkehrsverbund;Verkehrsverbund Schwarzwald-Baar-Heuberg",
+  "osm_farbe": null,
+  "mitte": [
+   48.0554,
+   9.3161
+  ],
+  "betreiber_osm": [
+   "DB Regio"
+  ],
+  "namen": [
+   "RE 55: Ulm => Donaueschingen"
+  ],
+  "relationen": [
+   9347461
+  ],
+  "enden": [
+   [
+    48.3993,
+    9.9823,
+    "Ulm Hbf"
+   ],
+   [
+    47.9479,
+    8.4988,
+    "Donaueschingen"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_Bodensee_Oberschwaben_Bahn_RB_91": {
+  "id": "train_Bodensee_Oberschwaben_Bahn_RB_91",
+  "label": "RB 91",
+  "color": "1f3c92",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Bodensee-Oberschwaben-Bahn",
+  "network": "Bodensee-Oberschwaben Verkehrsverbund",
+  "osm_farbe": "1f3c92",
+  "mitte": [
+   47.7847,
+   9.6063
+  ],
+  "betreiber_osm": [
+   "Bodensee-Oberschwaben-Bahn"
+  ],
+  "namen": [
+   "RB 91: Friedrichshafen -> Ravensburg -> Aulendorf",
+   "RB 91: Aulendorf -> Ravensburg -> Friedrichshafen"
+  ],
+  "relationen": [
+   10781558,
+   10781559
+  ],
+  "enden": [
+   [
+    47.6514,
+    9.4823,
+    "Friedrichshafen Hafen"
+   ],
+   [
+    47.953,
+    9.6439,
+    "Aulendorf"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_DB_ZugBus_Regionalverkehr_Alb_Bodensee_GmbH_RAB_RB_93": {
+  "id": "train_DB_ZugBus_Regionalverkehr_Alb_Bodensee_GmbH_RAB_RB_93",
+  "label": "RB 93",
+  "color": "bb1e10",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB ZugBus Regionalverkehr Alb-Bodensee GmbH (RAB)",
+  "network": "Bodensee-Oberschwaben Verkehrsverbund",
+  "osm_farbe": "bb1e10",
+  "mitte": [
+   47.5976,
+   9.5776
+  ],
+  "betreiber_osm": [
+   "DB ZugBus Regionalverkehr Alb-Bodensee GmbH (RAB)"
+  ],
+  "namen": [
+   "RB 93: Friedrichshafen -> Lindau",
+   "RB 93: Lindau -> Friedrichshafen"
+  ],
+  "relationen": [
+   10991787,
+   10991788
+  ],
+  "enden": [
+   [
+    47.6531,
+    9.4734,
+    "Friedrichshafen Stadt"
+   ],
+   [
+    47.5448,
+    9.6806,
+    "Lindau-Insel"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_Hohenzollerische_Landesbahn_RB_43": {
+  "id": "train_Hohenzollerische_Landesbahn_RB_43",
+  "label": "RB 43",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Hohenzollerische Landesbahn",
+  "network": "Verkehrsverbund Schwarzwald-Baar-Heuberg",
+  "osm_farbe": null,
+  "mitte": [
+   48.0528,
+   8.7751
+  ],
+  "betreiber_osm": [
+   "Hohenzollerische Landesbahn"
+  ],
+  "namen": [
+   "RB 43: Rottweil => Immendingen",
+   "RB 43: Rottweil => Blumberg",
+   "RB 43: Blumberg => Rottweil",
+   "RB 43: Immendingen => Fridingen"
+  ],
+  "relationen": [
+   11033112,
+   11033546,
+   11034159,
+   11034283
+  ],
+  "enden": [
+   [
+    48.1653,
+    8.6395,
+    "Rottweil"
+   ],
+   [
+    47.9363,
+    8.7294,
+    "Immendingen"
+   ],
+   [
+    47.8378,
+    8.558,
+    "Blumberg-Zollhaus"
+   ],
+   [
+    48.0318,
+    8.9359,
+    "Fridingen"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_DB_ZugBus_Regionalverkehr_Alb_Bodensee_GmbH_RAB_RB_31": {
+  "id": "train_DB_ZugBus_Regionalverkehr_Alb_Bodensee_GmbH_RAB_RB_31",
+  "label": "RB 31",
+  "color": "bb1e10",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB ZugBus Regionalverkehr Alb-Bodensee GmbH (RAB)",
+  "network": "Bodensee-Oberschwaben Verkehrsverbund;Verkehrsverbund Hegau-Bodensee",
+  "osm_farbe": "bb1e10",
+  "mitte": [
+   47.7507,
+   9.2002
+  ],
+  "betreiber_osm": [
+   "DB ZugBus Regionalverkehr Alb-Bodensee GmbH (RAB)"
+  ],
+  "namen": [
+   "RB 31 \"Bodenseegürtelbahn\": Radolfzell -> Friedrichshafen",
+   "RB 31 \"Bodenseegürtelbahn\": Friedrichshafen -> Radolfzell"
+  ],
+  "relationen": [
+   11037898,
+   11037899
+  ],
+  "enden": [
+   [
+    47.7357,
+    8.9699,
+    "Radolfzell"
+   ],
+   [
+    47.6531,
+    9.4734,
+    "Friedrichshafen Stadt"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S10": {
+  "id": "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S10",
+  "label": "S10",
+  "color": "ec0016",
+  "farbquelle": "Hausfarbe",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB Regio AG Verkehrsbetrieb Südbaden",
+  "network": "Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar",
+  "osm_farbe": "ffffff",
+  "mitte": [
+   47.8664,
+   8.3822
+  ],
+  "betreiber_osm": [
+   "DB Regio AG Verkehrsbetrieb Südbaden"
+  ],
+  "namen": [
+   "Zug S10: Donaueschingen => Neustadt (Schwarzwald)",
+   "Zug S10: Neustadt (Schwarzwald) => Donaueschingen",
+   "Zug S10: Villingen (Schwarzwald) => Titisee",
+   "Zug S10: Titisee => Villingen (Schwarzwald)",
+   "Zug S10: Freiburg (Breisgau) Hauptbahnhof => Villingen (Schwarzwald)",
+   "Zug S10: Villingen (Schwarzwald) => Freiburg (Breisgau) Hauptbahnhof",
+   "Zug S10: Villingen (Schwarzwald) => Brigachtal Kirchdorf => Freiburg (Breisgau) Hauptbahnhof"
+  ],
+  "relationen": [
+   11146342,
+   11146343,
+   12110556,
+   12110557,
+   12110558,
+   12110559,
+   12110560
+  ],
+  "enden": [
+   [
+    47.9478,
+    8.4987,
+    "Donaueschingen"
+   ],
+   [
+    47.9104,
+    8.2105,
+    "Neustadt (Schwarzwald)"
+   ],
+   [
+    47.9479,
+    8.4988,
+    "Donaueschingen"
+   ],
+   [
+    48.0579,
+    8.4655,
+    "Villingen (Schwarzwald)"
+   ],
+   [
+    47.9031,
+    8.1551,
+    "Titisee"
+   ],
+   [
+    47.9977,
+    7.8407,
+    "Freiburg (Breisgau) Hauptbahnhof"
+   ],
+   [
+    47.9976,
+    7.8409,
+    "Freiburg (Breisgau) Hauptbahnhof"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S1": {
+  "id": "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S1",
+  "label": "S1",
+  "color": "ec0016",
+  "farbquelle": "Hausfarbe",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB Regio AG Verkehrsbetrieb Südbaden",
+  "network": "Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar",
+  "osm_farbe": "ffffff",
+  "mitte": [
+   47.9035,
+   8.1559
+  ],
+  "betreiber_osm": [
+   "DB Regio AG Verkehrsbetrieb Südbaden"
+  ],
+  "namen": [
+   "Zug S1: Villingen (Schwarzwald) => Breisach",
+   "Zug S1: Breisach => Villingen (Schwarzwald)"
+  ],
+  "relationen": [
+   11255326,
+   11255327
+  ],
+  "enden": [
+   [
+    48.0579,
+    8.4655,
+    "Villingen (Schwarzwald)"
+   ],
+   [
+    48.0269,
+    7.5893,
+    "Breisach"
+   ],
+   [
+    48.0268,
+    7.5893,
+    "Breisach"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S11": {
+  "id": "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S11",
+  "label": "S11",
+  "color": "ec0016",
+  "farbquelle": "Hausfarbe",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB Regio AG Verkehrsbetrieb Südbaden",
+  "network": "Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar",
+  "osm_farbe": "ffffff",
+  "mitte": [
+   47.9036,
+   8.1309
+  ],
+  "betreiber_osm": [
+   "DB Regio AG Verkehrsbetrieb Südbaden"
+  ],
+  "namen": [
+   "Zug S11: Endingen am Kaiserstuhl => Villingen (Schwarzwald)"
+  ],
+  "relationen": [
+   12110732
+  ],
+  "enden": [
+   [
+    48.1442,
+    7.7022,
+    "Endingen am Kaiserstuhl"
+   ],
+   [
+    48.0579,
+    8.4655,
+    "Villingen (Schwarzwald)"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_Go_Ahead_Bayern_RE_96": {
+  "id": "train_Go_Ahead_Bayern_RE_96",
+  "label": "RE 96",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Go-Ahead Bayern",
+  "network": "Bodensee-Oberschwaben Verkehrsverbund;DB Regio;Münchner Verkehrs- und Tarifverbund",
+  "osm_farbe": null,
+  "mitte": [
+   47.9858,
+   10.0837
+  ],
+  "betreiber_osm": [
+   "Go-Ahead Bayern"
+  ],
+  "namen": [
+   "RE 96: München => Memmingen => Lindau",
+   "RE 96: Lindau => Memmingen => München"
+  ],
+  "relationen": [
+   13646786,
+   13646918
+  ],
+  "enden": [
+   [
+    48.0333,
+    10.716,
+    "Buchloe"
+   ],
+   [
+    47.5446,
+    9.6805,
+    "Lindau-Insel"
+   ],
+   [
+    47.5448,
+    9.6805,
+    "Lindau-Insel"
+   ],
+   [
+    48.0332,
+    10.7162,
+    "Buchloe"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_DB_Regio_AG_Bayern_RE_7": {
+  "id": "train_DB_Regio_AG_Bayern_RE_7",
+  "label": "RE 7",
+  "color": "992e00",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB Regio AG Bayern",
+  "network": "Augsburger Verkehrs- und Tarifverbund;Bodensee-Oberschwaben Verkehrsverbund",
+  "osm_farbe": "992e00",
+  "mitte": [
+   47.7209,
+   10.3426
+  ],
+  "betreiber_osm": [
+   "DB Regio AG Bayern"
+  ],
+  "namen": [
+   "RE 7: Augsburg => Lindau",
+   "RE 7: Lindau => Augsburg"
+  ],
+  "relationen": [
+   14222038,
+   14222039
+  ],
+  "enden": [
+   [
+    48.3652,
+    10.8853,
+    "Augsburg Hauptbahnhof"
+   ],
+   [
+    47.5523,
+    9.7031,
+    "Lindau-Reutin"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "train_DB_Regio_AG_Baden_W_rttemberg_P11_RB_28": {
+  "id": "train_DB_Regio_AG_Baden_W_rttemberg_P11_RB_28",
+  "label": "P11;RB 28",
+  "color": "006600",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB Regio AG Baden-Württemberg",
+  "network": "Regio-Verkehrsverbund Freiburg;TER Grand Est",
+  "osm_farbe": "006600",
+  "mitte": [
+   47.9074,
+   7.6804
+  ],
+  "betreiber_osm": [
+   "DB Regio AG Baden-Württemberg"
+  ],
+  "namen": [
+   "TER P11/RB 28: Mulhouse-Ville → Freiburg (Breisgau) Hauptbahnhof",
+   "TER P11/RB 28: Freiburg (Breisgau) Hauptbahnhof → Mulhouse-Ville",
+   "TER P11/RB 28: Müllheim (Baden) → Mulhouse-Ville",
+   "TER P11/RB 28: Mulhouse-Ville → Müllheim (Baden)"
+  ],
+  "relationen": [
+   71642,
+   11957193,
+   12303848,
+   12303850
+  ],
+  "enden": [
+   [
+    47.8115,
+    7.5628,
+    "Neuenburg (Baden)"
+   ],
+   [
+    47.9975,
+    7.8411,
+    "Freiburg (Breisgau) Hauptbahnhof"
+   ],
+   [
+    47.8099,
+    7.5993,
+    "Müllheim im Markgräflerland"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": null
+ },
+ "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S10": {
+  "id": "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S10",
+  "label": "S10",
+  "color": "ec0016",
+  "farbquelle": "Hausfarbe",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB Regio AG Verkehrsbetrieb Südbaden",
+  "network": "Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar",
+  "osm_farbe": "ffffff",
+  "mitte": [
+   47.8664,
+   8.3822
+  ],
+  "betreiber_osm": [
+   "DB Regio AG Verkehrsbetrieb Südbaden"
+  ],
+  "namen": [
+   "Zug S10: Donaueschingen => Neustadt (Schwarzwald)",
+   "Zug S10: Neustadt (Schwarzwald) => Donaueschingen",
+   "Zug S10: Villingen (Schwarzwald) => Titisee",
+   "Zug S10: Titisee => Villingen (Schwarzwald)",
+   "Zug S10: Freiburg (Breisgau) Hauptbahnhof => Villingen (Schwarzwald)",
+   "Zug S10: Villingen (Schwarzwald) => Freiburg (Breisgau) Hauptbahnhof",
+   "Zug S10: Villingen (Schwarzwald) => Brigachtal Kirchdorf => Freiburg (Breisgau) Hauptbahnhof"
+  ],
+  "relationen": [
+   11146342,
+   11146343,
+   12110556,
+   12110557,
+   12110558,
+   12110559,
+   12110560
+  ],
+  "enden": [
+   [
+    47.9478,
+    8.4987,
+    "Donaueschingen"
+   ],
+   [
+    47.9104,
+    8.2105,
+    "Neustadt (Schwarzwald)"
+   ],
+   [
+    47.9479,
+    8.4988,
+    "Donaueschingen"
+   ],
+   [
+    48.0579,
+    8.4655,
+    "Villingen (Schwarzwald)"
+   ],
+   [
+    47.9031,
+    8.1551,
+    "Titisee"
+   ],
+   [
+    47.9977,
+    7.8407,
+    "Freiburg (Breisgau) Hauptbahnhof"
+   ],
+   [
+    47.9976,
+    7.8409,
+    "Freiburg (Breisgau) Hauptbahnhof"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S1": {
+  "id": "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S1",
+  "label": "S1",
+  "color": "ec0016",
+  "farbquelle": "Hausfarbe",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB Regio AG Verkehrsbetrieb Südbaden",
+  "network": "Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar",
+  "osm_farbe": "ffffff",
+  "mitte": [
+   47.9035,
+   8.1559
+  ],
+  "betreiber_osm": [
+   "DB Regio AG Verkehrsbetrieb Südbaden"
+  ],
+  "namen": [
+   "Zug S1: Villingen (Schwarzwald) => Breisach",
+   "Zug S1: Breisach => Villingen (Schwarzwald)"
+  ],
+  "relationen": [
+   11255326,
+   11255327
+  ],
+  "enden": [
+   [
+    48.0579,
+    8.4655,
+    "Villingen (Schwarzwald)"
+   ],
+   [
+    48.0269,
+    7.5893,
+    "Breisach"
+   ],
+   [
+    48.0268,
+    7.5893,
+    "Breisach"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ },
+ "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S11": {
+  "id": "train_DB_Regio_AG_Verkehrsbetrieb_S_dbaden_S11",
+  "label": "S11",
+  "color": "ec0016",
+  "farbquelle": "Hausfarbe",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "DB Regio AG Verkehrsbetrieb Südbaden",
+  "network": "Regio-Verkehrsverbund Freiburg;Verkehrsverbund Schwarzwald-Baar",
+  "osm_farbe": "ffffff",
+  "mitte": [
+   47.9036,
+   8.1309
+  ],
+  "betreiber_osm": [
+   "DB Regio AG Verkehrsbetrieb Südbaden"
+  ],
+  "namen": [
+   "Zug S11: Endingen am Kaiserstuhl => Villingen (Schwarzwald)"
+  ],
+  "relationen": [
+   12110732
+  ],
+  "enden": [
+   [
+    48.1442,
+    7.7022,
+    "Endingen am Kaiserstuhl"
+   ],
+   [
+    48.0579,
+    8.4655,
+    "Villingen (Schwarzwald)"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.bahn.de/"
+ }
+}

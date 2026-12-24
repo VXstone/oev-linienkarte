@@ -1,0 +1,172 @@
+{
+ "train_SNCF_Voyageurs_K21": {
+  "id": "train_SNCF_Voyageurs_K21",
+  "label": "K21",
+  "color": "ed0e58",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Auvergne-Rhône-Alpes",
+  "osm_farbe": "ed0e58",
+  "mitte": [
+   45.1683,
+   5.759
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "K21 : Valence → Annecy",
+   "K21 : Annecy → Valence"
+  ],
+  "relationen": [
+   9755791,
+   21778512
+  ],
+  "enden": [
+   [
+    44.9279,
+    4.8937,
+    "Valence-Ville"
+   ],
+   [
+    45.9016,
+    6.119,
+    "Annecy"
+   ],
+   [
+    44.9279,
+    4.8937,
+    "Ligne de Paris-Lyon à Marseille-Saint-Charles"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_K23": {
+  "id": "train_SNCF_Voyageurs_K23",
+  "label": "K23",
+  "color": "ed0e58",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Auvergne-Rhône-Alpes",
+  "osm_farbe": "ed0e58",
+  "mitte": [
+   45.8356,
+   5.5831
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "K23 : Lyon → Annecy",
+   "K23 : Annecy → Lyon"
+  ],
+  "relationen": [
+   21752100,
+   21752102
+  ],
+  "enden": [
+   [
+    45.7605,
+    4.8602,
+    "Lyon Part-Dieu"
+   ],
+   [
+    45.902,
+    6.1204,
+    "Annecy"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_C21": {
+  "id": "train_SNCF_Voyageurs_C21",
+  "label": "C21",
+  "color": "246ab4",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Auvergne-Rhône-Alpes",
+  "osm_farbe": "246ab4",
+  "mitte": [
+   45.8063,
+   5.9559
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "C21 : Chambéry → Annecy",
+   "C21 : Annecy → Chambéry"
+  ],
+  "relationen": [
+   21860161,
+   21860162
+  ],
+  "enden": [
+   [
+    45.5715,
+    5.9199,
+    "Chambéry - Challes-les-Eaux"
+   ],
+   [
+    45.902,
+    6.1204,
+    "Annecy"
+   ],
+   [
+    45.5716,
+    5.9198,
+    "Voies D-E"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ },
+ "train_SNCF_Voyageurs_C13": {
+  "id": "train_SNCF_Voyageurs_C13",
+  "label": "C13",
+  "color": "246ab4",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "SNCF Voyageurs",
+  "network": "TER Auvergne-Rhône-Alpes",
+  "osm_farbe": "246ab4",
+  "mitte": [
+   46.0564,
+   6.3508
+  ],
+  "betreiber_osm": [
+   "SNCF Voyageurs"
+  ],
+  "namen": [
+   "C13 : Annecy → Saint-Gervais-les-Bains - Le Fayet",
+   "C13 : Saint-Gervais-les-Bains - Le Fayet → Annecy"
+  ],
+  "relationen": [
+   21862660,
+   21862661
+  ],
+  "enden": [
+   [
+    45.9019,
+    6.1204,
+    "Annecy"
+   ],
+   [
+    45.9066,
+    6.7015,
+    "Saint-Gervais-les-Bains - Le Fayet"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.ter.sncf.com/"
+ }
+}
