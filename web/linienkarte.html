@@ -204,7 +204,27 @@ function parse(graph,meta,px){
   }
   for(const l of Object.values(LN))if(l.mode==="bus"&&(px==="fernbus:"||isFern(l)))l.mode="coach";else if(isNight(l)){l.zug=l.mode==="train";l.mode="night"}
   for(const l of Object.values(LN)){l.css="#"+String(l.color||"8f8f8a").replace(/^#/,"");l.strich=kraeftig(l.css)}
+  schlaufen(E);
   return{edges:E,nodes:N,lines:LN};
+}
+// Kürzeste Schlaufe durch jeden Abschnitt in Metern (bis SMAX), für die Knäuel an Bahnhofplätzen: siehe knaeuel()
+const SMAX=900;
+function schlaufen(E){
+  const g=new Map(),dazu=(a,b,i,l)=>{if(!g.has(a))g.set(a,[]);g.get(a).push([b,i,l])};
+  E.forEach((e,i)=>{
+    let l=0;for(let j=1;j<e.ll.length;j++)l+=Math.hypot((e.ll[j][0]-e.ll[j-1][0])*111000,(e.ll[j][1]-e.ll[j-1][1])*76000);
+    e.m=l;e.ring=Infinity;if(l<SMAX/2){dazu(e.from,e.to,i,l);dazu(e.to,e.from,i,l)}
+  });
+  E.forEach((e,i)=>{
+    if(e.m>=SMAX/2||g.get(e.from).length<2||g.get(e.to).length<2)return;
+    const d=new Map([[e.from,0]]),q=[[0,e.from]],max=SMAX-e.m;
+    while(q.length){
+      let k=0;for(let j=1;j<q.length;j++)if(q[j][0]<q[k][0])k=j;
+      const [w,u]=q.splice(k,1)[0];if(u===e.to){e.ring=w+e.m;break}
+      if(w>d.get(u))continue;
+      for(const [v,j,l] of g.get(u)||[])if(j!==i&&w+l<max&&w+l<(d.get(v)??Infinity)){d.set(v,w+l);q.push([w+l,v])}
+    }
+  });
 }
 // alle geladenen Teile zusammensetzen
 function merge(){
@@ -412,6 +432,29 @@ function bezier(p0,t0,p3,t3){
   for(let i=0;i<=10;i++){const t=i/10,u=1-t;o.push(P(u*u*u*p0.x+3*u*u*t*c1.x+3*u*t*t*c2.x+t*t*t*p3.x,u*u*u*p0.y+3*u*u*t*c1.y+3*u*t*t*c2.y+t*t*t*p3.y))}
   return o;
 }
+// Knäuel: Eine Schlaufe (Haltekanten am Bahnhofplatz), die auf dem Bildschirm kleiner ist als ihr Linienbündel breit, ist nicht lesbar.
+// Ihre Knoten werden zu einem zusammengefasst, die Linien führen direkt hindurch. Näher gezoomt ist wieder jede Haltekante da.
+let gruppe=new Map();   // Knoten -> zusammengefasster Knoten {ll, nids}
+function knaeuel(Z){
+  const eltern=new Map(),box=new Map(),wurzel=n=>{while(eltern.has(n))n=eltern.get(n);return n},dick=new Map(),px=nid=>{if(!box.has(nid)){const q=map.latLngToLayerPoint(nodes.get(nid).ll);box.set(nid,[q.x,q.y,q.x,q.y])}return box.get(nid)};
+  const grad=new Map();Z=Z.filter(a=>{const m=lines[a.vis[0]].mode;return m!=="train"&&m!=="metro"&&!lines[a.vis[0]].zug});   // Bahnhöfe der Bahn sind schon logisch gezeichnet
+  for(const a of Z)for(const n of[a.e.from,a.e.to]){dick.set(n,Math.max(dick.get(n)||0,a.total));grad.set(n,(grad.get(n)||0)+1)}
+  const mpp=156543*Math.cos(map.getCenter().lat*Math.PI/180)/Math.pow(2,map.getZoom());
+  const kreuz=n=>grad.get(n)>2;   // auch ein Stück zwischen zwei Verzweigungen, das kürzer ist als das Bündel breit
+  const K=Z.filter(a=>nodes.has(a.e.from)&&nodes.has(a.e.to)).map(a=>[Math.min(a.e.ring/mpp,kreuz(a.e.from)&&kreuz(a.e.to)?a.e.m/mpp*4.5:Infinity),Math.max(dick.get(a.e.from),dick.get(a.e.to)),a.e]).filter(([l,w])=>w>14&&l<4.5*w).sort((a,b)=>a[0]/a[1]-b[0]/b[1]);
+  for(const [,w,e] of K){
+    const a=wurzel(e.from),b=wurzel(e.to);if(a===b)continue;
+    const p=px(a),q=px(b),n=[Math.min(p[0],q[0]),Math.min(p[1],q[1]),Math.max(p[2],q[2]),Math.max(p[3],q[3])];
+    if(Math.hypot(n[2]-n[0],n[3]-n[1])>2*w)continue;
+    eltern.set(b,a);box.set(a,n);
+  }
+  gruppe=new Map();const je=new Map();
+  for(const n of new Set([...eltern.keys(),...eltern.values()])){const w=wurzel(n);if(!je.has(w))je.set(w,{id:"k:"+w,nids:new Set()});je.get(w).nids.add(n);gruppe.set(n,je.get(w))}
+  for(const k of je.values()){   // Mitte, nach Breite der Bündel gewichtet: dort steht der Haltepunkt, dort enden Linien
+    let x=0,y=0,g=0;for(const n of k.nids){const q=map.latLngToLayerPoint(nodes.get(n).ll),d=dick.get(n)||1;x+=q.x*d;y+=q.y*d;g+=d}
+    k.p=P(x/g,y/g);k.ll=map.layerPointToLatLng(L.point(k.p.x,k.p.y));
+  }
+}
 let drawn=[],drawnB=null,drawnZ=null;
 let stuecke=[];   // gezeichnete Stücke je Linie, für Nummern und Pfeile
 function draw(){
@@ -423,15 +466,21 @@ function draw(){
   const ends=new Map();    // Knoten -> Linie -> [{p, t}]  (t: Richtung vom Abschnitt in den Knoten hinein)
   const breite=(id,k)=>Math.max(k<2?.6:.8,W*(MW[lines[id].mode]||1)*kw(k));
   const push=(id,k,pts)=>{if(!parts.has(id))parts.set(id,new Map());const m=parts.get(id);if(!m.has(k))m.set(k,[]);m.get(k).push(pts.map(q=>map.layerPointToLatLng(L.point(q.x,q.y))))};
+  const Z=[];
   for(const e of edges){
     if(!hits(e.bb,area))continue;
     const vis=[],kl=[];
     e.order.forEach((id,i)=>{if(!visible(id))return;let k=klasse(e,i,lines[id]);if(k<0){if(id!==hl)return;k=0}vis.push(id);kl.push(k)});
     if(!vis.length)continue;
+    const ws=vis.map((id,i)=>breite(id,kl[i]));
+    Z.push({e,vis,kl,ws,total:ws.reduce((a,w)=>a+w,0)+G*(vis.length-1)});
+  }
+  knaeuel(Z);
+  for(const {e,vis,kl,ws,total} of Z){
+    const ga=gruppe.get(e.from),gb=gruppe.get(e.to);
+    if(ga&&ga===gb)continue;                       // im Innern eines Knäuels
     let pts=L.LineUtil.simplify(e.ll.map(p=>map.latLngToLayerPoint(p)),1.2).map(q=>P(q.x,q.y));
     if(pts.length<2)continue;
-    const ws=vis.map((id,i)=>breite(id,kl[i]));
-    const total=ws.reduce((a,w)=>a+w,0)+G*(vis.length-1);
     // vor dem Knoten Platz für den Bogen lassen (höchstens ein Drittel des Abschnitts)
     let tl=0;for(let i=0;i<pts.length-1;i++)tl+=len(sub(pts[i+1],pts[i]));
     const r=Math.min(total*.6+3,tl/3);
@@ -443,15 +492,20 @@ function draw(){
       const w=ws[i],d=total/2-acc-w/2;acc+=w+G;
       const op=offsetLine(tp,d);push(id,kl[i],op);
       stuecke.push({id,e,op,n:vis.length,w,l:op.slice(1).reduce((a,q,j)=>a+len(sub(q,op[j])),0)});
-      for(const [nid,p,t] of [[e.from,op[0],tStart],[e.to,op[op.length-1],tEnd]]){
+      for(const [nid,p,t] of [[ga?ga.id:e.from,op[0],tStart],[gb?gb.id:e.to,op[op.length-1],tEnd]]){
         if(!ends.has(nid))ends.set(nid,new Map());const m=ends.get(nid);
         if(!m.has(id))m.set(id,[]);m.get(id).push({p,t,k:kl[i]});
       }
     });
   }
   // Bögen an Knoten: Enden derselben Linie paarweise verbinden, die geradeste Fortsetzung zuerst
-  for(const m of ends.values()) for(const [id,arr] of m){
-    if(arr.length<2)continue;
+  const mitte=new Map();for(const k of gruppe.values())mitte.set(k.id,k.p);
+  for(const [nid,m] of ends) for(const [id,arr] of m){
+    if(arr.length<2){   // endet im Knäuel: gerade weiter bis auf die Höhe der Mitte
+      const c=mitte.get(nid),a=arr[0],v=c&&sub(c,a.p),d=c?Math.min(v.x*a.t.x+v.y*a.t.y,len(v)):0;
+      if(d>1)push(id,a.k,[a.p,add(a.p,mul(a.t,d))]);
+      continue;
+    }
     const used=new Set(),pairs=[];
     for(let i=0;i<arr.length;i++)for(let j=i+1;j<arr.length;j++)pairs.push([arr[i].t.x*arr[j].t.x+arr[i].t.y*arr[j].t.y,i,j]);
     pairs.sort((a,b)=>a[0]-b[0]);
@@ -585,17 +639,19 @@ function drawHalte(boxes){
   const z=map.getZoom(),alle=z>=12.5;   // weiter weg: nur Knoten, für deren Namen Platz ist
   const mind=alle?0:z>=10.5?5:z>=9?39:51,luft=z>=15?0:z>=12.5?10:18;
   const r=z>=16?5:z>=15?4:z>=14?3:2.2;
-  const view=map.getBounds().pad(.1),labels=$("names").checked,named=new Set();
+  const view=map.getBounds().pad(.1),labels=$("names").checked,named=new Set(),haupt=new Map(),kn=st=>{const k=gruppe.get(st.nids[0]);return k&&st.nids.every(n=>gruppe.get(n)===k)?k:null};
+  for(const st of stations){const k=kn(st);if(k&&(!haupt.has(k)||st.nl>haupt.get(k).nl))haupt.set(k,st)}
   for(const st of stations){
     if(!alle&&(!st.hub||st.score<mind))continue;
     if(!view.contains([st.lat,st.lon]))continue;
     const any=ang?st.anl.some(([e,i])=>{const id=e.order[i];return visible(id)&&(id===hl||klasse(e,i,lines[id])>=0)}):[...st.lines].some(visible);
     if(!any)continue;
+    const k=kn(st),wo=k?k.ll:L.latLng(st.lat,st.lon);if(k&&haupt.get(k)!==st)continue;   // im Knäuel: nur der Halt mit den meisten Linien, in der Mitte
     const big=st.lines.size>=6||(z<15&&st.hub);
     let label=null;
     const text=z<15&&st.voll||st.name;
     if(labels&&(z>=15||st.hub&&!st.dopp)&&!named.has(text)){   // jeden Namen nur einmal beschriften (wichtigster Haltepunkt)
-      const pt=map.latLngToContainerPoint([st.lat,st.lon]),w=text.length*6.6+8,h=16,d=r+3;
+      const pt=map.latLngToContainerPoint(wo),w=text.length*6.6+8,h=16,d=r+3;
       // rechts, sonst links, unten oder oben vom Punkt – je nachdem, wo Platz ist
       for(const [x,y] of [[d,-h/2],[-d-w,-h/2],[-w/2,d],[-w/2,-d-h]]){
         const bx={x:pt.x+x,y:pt.y+y,w,h};
@@ -603,15 +659,15 @@ function drawHalte(boxes){
       }
     }
     if(!alle&&labels&&!label)continue;
-    const pf=z>=14.5?einsPfeil(st):null,rad=pf!==null?Math.max(r*1.6,7.5):big?r*1.25:r;
-    const m=L.circleMarker([st.lat,st.lon],{renderer:SR,radius:rad,weight:big?2:1.5,color:"#1d1d1b",fillColor:"#fff",fillOpacity:1});
+    const pf=z>=14.5&&!k?einsPfeil(st):null,rad=pf!==null?Math.max(r*1.6,7.5):big?r*1.25:r;
+    const m=L.circleMarker(wo,{renderer:SR,radius:rad,weight:big?2:1.5,color:"#1d1d1b",fillColor:"#fff",fillOpacity:1});
     m.bindTooltip(()=>`<b>${esc(st.name)}</b><br>${[...st.lines].filter(visible).map(id=>esc(lines[id].label)).sort((a,b)=>num(a)-num(b)).join(" · ")}${einsText(st)}`);
     m.on("click",e=>{L.DomEvent.stopPropagation(e);m.closeTooltip();stopInfo(st)});
     m.addTo(map);stLayers.push(m);
-    if(pf!==null){const q=L.marker([st.lat,st.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"pfeil",iconSize:[0,0],html:`<svg width="14" height="14" viewBox="-6 -6 12 12"><path d="M-4 0H3.6M.6 -3.1L3.8 0L.6 3.1" transform="rotate(${-pf})" fill="none" stroke="#1d1d1b" stroke-width="1.7"/></svg>`})});q.addTo(map);stLayers.push(q)}
-    if(z>=NRZ){const c=map.latLngToContainerPoint([st.lat,st.lon]);boxes.push({x:c.x-r,y:c.y-r,w:2*r,h:2*r})}
+    if(pf!==null){const q=L.marker(wo,{interactive:false,keyboard:false,icon:L.divIcon({className:"pfeil",iconSize:[0,0],html:`<svg width="14" height="14" viewBox="-6 -6 12 12"><path d="M-4 0H3.6M.6 -3.1L3.8 0L.6 3.1" transform="rotate(${-pf})" fill="none" stroke="#1d1d1b" stroke-width="1.7"/></svg>`})});q.addTo(map);stLayers.push(q)}
+    if(z>=NRZ){const c=map.latLngToContainerPoint(wo);boxes.push({x:c.x-r,y:c.y-r,w:2*r,h:2*r})}
     if(label){
-      const t=L.marker([st.lat,st.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"stlabel",html:`<span style="${label.x<0?`display:inline-block;transform:translateX(${label.x===-label.w/2?-50:-100}%)`:""}">${esc(text)}</span>`,iconSize:[0,0],iconAnchor:[label.x>0?-label.x:label.x===-label.w/2?0:r+3,-label.y]})});
+      const t=L.marker(wo,{interactive:false,keyboard:false,icon:L.divIcon({className:"stlabel",html:`<span style="${label.x<0?`display:inline-block;transform:translateX(${label.x===-label.w/2?-50:-100}%)`:""}">${esc(text)}</span>`,iconSize:[0,0],iconAnchor:[label.x>0?-label.x:label.x===-label.w/2?0:r+3,-label.y]})});
       t.addTo(map);stLayers.push(t);
     }
   }
