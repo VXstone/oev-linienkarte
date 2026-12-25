@@ -9,6 +9,13 @@ import collections
 import json
 import sys
 
+from shapely.geometry import LineString
+
+
+def einfacher(w):
+    """Punkte weglassen, die weniger als rund 5 m neben der Geraden liegen"""
+    return [list(p) for p in (LineString(w).simplify(.00005).coords if len(w) > 2 else w)]
+
 
 def verschmelzen(fc):
     punkte = [f for f in fc["features"] if f["geometry"]["type"] == "Point"]
@@ -68,7 +75,7 @@ def verschmelzen(fc):
 
     for i, w in enumerate(teile):
         ids = sorted(an[w[0]][w[1]])
-        feats.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": [list(p) for p in w]},
+        feats.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": einfacher(w)},
                       "properties": {"id": f"m{i}", "from": id_(w[0]), "to": id_(w[-1]), "lines": [linie[x] for x in ids]}})
     return {**fc, "features": feats}, len(kanten), len(teile)
 

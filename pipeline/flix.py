@@ -222,11 +222,16 @@ def main():
         if k % 10 == 0:
             print(f"  {k} Linien, {time.time() - t0:.0f} s, {len(S.cache)} Stücke", flush=True)
         ref = re.sub(r"^Flix\s*Bus\s*", "", linien[r]["route_short_name"], flags=re.I).strip()
-        gez, meist = set(), max(vs.values())
-        for (sh, f), n in vs.most_common():
+        gez, meist, gegen, versuch = set(), max(vs.values()), {f for _, f in vs}, False
+        reihe = [(*k, n) for k, n in vs.most_common()]
+        for sh, f, n in reihe + reihe[:1]:                  # Notnagel: gar nichts gezeichnet, dann doch die häufigste
+            letzte = gez == set() and (sh, f, n) == reihe[0] and versuch
+            versuch = True
             drin = [h for h in f if im_rechteck(halt[h], bb)]
-            paare = set(zip(drin, drin[1:])) or {tuple(drin)}
-            if gez and (n < MIN_ANTEIL * meist or not paare - gez):
+            paare = {frozenset(x) for x in zip(drin, drin[1:])} or {frozenset(drin)}      # Hin- und Rückfahrt: eine genügt
+            # alle Linien in derselben Himmelsrichtung zeichnen, damit sie auf derselben Fahrbahn liegen
+            um = wege[sh, f] and (lambda a, b: (a[0] + a[1]) > (b[0] + b[1]))(wege[sh, f][0][0], wege[sh, f][-1][-1]) and tuple(reversed(f)) in gegen
+            if um and not letzte or gez and (n < MIN_ANTEIL * meist or not paare - gez):      # um: die Gegenrichtung kommt auch noch
                 continue
             gez |= paare
             for t in wege[sh, f]:

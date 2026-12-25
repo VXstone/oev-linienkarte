@@ -67,7 +67,7 @@ jobs:
       # ---------- Strassen im ganzen Kartenrechteck ----------
       - id: monat
         run: echo "w=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         id: strassen
         with:
           path: data/raw/flix.osm.pbf
@@ -88,11 +88,16 @@ jobs:
           done
           osmium merge teil-*.osm.pbf -o ../flix.osm.pbf -O
           ls -l ../flix.osm.pbf
+      - uses: actions/cache/save@v4
+        if: steps.strassen.outputs.cache-hit != 'true'
+        with:
+          path: data/raw/flix.osm.pbf
+          key: flix-strassen-${{ steps.monat.outputs.w }}
 
       - name: Fahrplan holen und rechnen
         run: |
           curl -fsSL --retry 5 --retry-all-errors -m 900 -o data/raw/flix.zip https://gtfs.gis.flix.tech/gtfs_generic_eu.zip
-          uv run --project tools/transitforge python -u pipeline/flix.py --gtfs data/raw/flix.zip --pbf data/raw/flix.osm.pbf --loom-bin tools/loom-bin
+          timeout 80m uv run --project tools/transitforge python -u pipeline/flix.py --gtfs data/raw/flix.zip --pbf data/raw/flix.osm.pbf --loom-bin tools/loom-bin
           uv run --project tools/transitforge python pipeline/farben_neu.py
 
       - name: Ergebnis einchecken
