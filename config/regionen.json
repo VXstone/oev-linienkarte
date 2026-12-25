@@ -1,32 +1,6 @@
 {
-  "_info": "Regionen, die im Voraus gerechnet werden. bbox = [S, W, N, E]. Linien werden auf die bbox zugeschnitten und enden an der letzten Haltestelle innerhalb. topo_d = maximale Distanz in Metern, bis zu der parallele Abschnitte zusammengelegt werden. topo_smooth = Glättung der Linienverläufe (Vereinfachung in Metern, danach abgerundet; 0 = aus). gruppen (optional): welche Verkehrsmittel gemeinsam gerechnet werden, Standard [[\"train\",\"metro\"],[\"tram\",\"bus\",\"ferry\"]] - Bahn und Strasse getrennt, damit nahe beieinander liegende Gleise und Strassen nicht zusammengelegt werden. loom_methode: comb-no-ilp (ohne Solver, Standard) oder comb (mit ILP-Solver CBC, exakter bei schwierigen Knoten). halt_radius_m (Standard 10): gleichnamige Haltepunkte nur bis zu diesem Abstand auf einen Knoten legen (jede Linie fährt an ihren eigenen Haltepunkt). bahnhof_logisch (Standard true): Bahnlinien innerhalb eines Bahnhofs gerade durch den Bahnhofsmittelpunkt führen; Radius aus der Ausdehnung der Haltepositionen. min_abschnitt_m (Standard 40): kürzere Abschnitte zwischen Knoten ohne Haltestelle nach topo zusammenziehen (gegen Mini-Dreiecke an Abzweigungen). nur_auf_anfrage (Standard false): Region wird nur gerechnet, wenn sie beim Start ausdrücklich genannt wird (z. B. ganze Schweiz als Test). nur_pruefliste: keine Karte rechnen, nur den Abgleich mit dem Fahrplan (ganze Schweiz; die Karte dazu kommt aus config/teilregionen.json).",
+  "_info": "Seit 25.12.2026 kommt die ganze Karte aus den Teilregionen (config/teilregionen.json) und Grenzgürteln (config/guertel.json); hier steht nur noch die Schweiz für die Prüfliste. Einzelne Rechtecke lassen sich weiterhin eintragen. Regionen, die im Voraus gerechnet werden. bbox = [S, W, N, E]. Linien werden auf die bbox zugeschnitten und enden an der letzten Haltestelle innerhalb. topo_d = maximale Distanz in Metern, bis zu der parallele Abschnitte zusammengelegt werden. topo_smooth = Glättung der Linienverläufe (Vereinfachung in Metern, danach abgerundet; 0 = aus). gruppen (optional): welche Verkehrsmittel gemeinsam gerechnet werden, Standard [[\"train\",\"metro\"],[\"tram\",\"bus\",\"ferry\"]] - Bahn und Strasse getrennt, damit nahe beieinander liegende Gleise und Strassen nicht zusammengelegt werden. loom_methode: comb-no-ilp (ohne Solver, Standard) oder comb (mit ILP-Solver CBC, exakter bei schwierigen Knoten). halt_radius_m (Standard 10): gleichnamige Haltepunkte nur bis zu diesem Abstand auf einen Knoten legen (jede Linie fährt an ihren eigenen Haltepunkt). bahnhof_logisch (Standard true): Bahnlinien innerhalb eines Bahnhofs gerade durch den Bahnhofsmittelpunkt führen; Radius aus der Ausdehnung der Haltepositionen. min_abschnitt_m (Standard 40): kürzere Abschnitte zwischen Knoten ohne Haltestelle nach topo zusammenziehen (gegen Mini-Dreiecke an Abzweigungen). nur_auf_anfrage (Standard false): Region wird nur gerechnet, wenn sie beim Start ausdrücklich genannt wird (z. B. ganze Schweiz als Test). nur_pruefliste: keine Karte rechnen, nur den Abgleich mit dem Fahrplan (ganze Schweiz; die Karte dazu kommt aus config/teilregionen.json).",
   "regionen": [
-    {
-      "id": "bern",
-      "name": "Bern – Fribourg – Biel – Solothurn",
-      "bbox": [
-        46.76,
-        7.08,
-        47.24,
-        7.68
-      ],
-      "modes": "train,metro,tram,bus,ferry",
-      "topo_d": 30,
-      "topo_smooth": 5
-    },
-    {
-      "id": "engadin",
-      "name": "Engadin",
-      "bbox": [
-        46.36,
-        9.66,
-        46.92,
-        10.5
-      ],
-      "modes": "train,metro,tram,bus,ferry",
-      "topo_d": 30,
-      "topo_smooth": 5
-    },
     {
       "id": "schweiz",
       "name": "Schweiz",

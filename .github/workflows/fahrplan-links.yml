@@ -3,8 +3,9 @@ name: Fahrplan-Links
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ["Regionen rechnen", "Grenzgürtel"]
+    workflows: ["Regionen rechnen", "Grenzgürtel", "Flix"]
     types: [completed]
+    branches: [main]
 permissions:
   contents: write
 concurrency:

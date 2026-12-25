@@ -71,7 +71,7 @@ class Schon:
     def __init__(self, base):
         self.je = collections.defaultdict(list)
         for f in sorted(base.glob("*/loom.json")):
-            if f.parent.name in grenze.GUERTEL or f.parent.name.removesuffix("-bahn") in grenze.GUERTEL or f.parent.name in ("seil", "fernbus"):
+            if f.parent.name in grenze.GUERTEL or f.parent.name.removesuffix("-bahn") in grenze.GUERTEL or f.parent.name in ("seil", "fernbus", "flix"):
                 continue
             L, geo = json.load(open(f.parent / "lines.json", encoding="utf-8")), collections.defaultdict(list)
             for x in json.load(open(f, encoding="utf-8"))["features"]:

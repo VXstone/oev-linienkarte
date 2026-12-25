@@ -1007,7 +1007,7 @@
    }
   }
  ],
- "betreiberfarben_info": "Hausfarbe, wenn eine Linie weder im Plan noch in OSM eine eigene Farbe hat. Erste passende Zeile gilt (Ausdruck auf vereinheitlichten Betreiber; optional art = nur dieses Verkehrsmittel). Ungefähre Farbtöne; quelle sagt, woher.",
+ "betreiberfarben_info": "Hausfarbe, wenn eine Linie weder im Plan noch in OSM eine eigene Farbe hat. Erste passende Zeile gilt (Ausdruck auf vereinheitlichten Betreiber; optional art = nur dieses Verkehrsmittel). Ungefähre Farbtöne; quelle sagt, woher. Die Werte von den Websites stammen vom 25.12.2026.",
  "betreiberfarben": [
   {
    "betreiber": "^(vbz|vbg|vzo|szu|azzk)\\b",
@@ -1119,6 +1119,256 @@
    "betreiber": "^mobigo$",
    "farbe": "ebaf25",
    "quelle": "Farbe der Mobigo-Linien 307 und 309 in OSM"
+  },
+  {
+   "betreiber": "^asf\\b",
+   "farbe": "5cb8e0",
+   "quelle": "Logo oder Leitfarbe der Website asfautolinee.it"
+  },
+  {
+   "betreiber": "^stps\\b",
+   "farbe": "662a66",
+   "quelle": "Logo oder Leitfarbe der Website stps.it"
+  },
+  {
+   "betreiber": "^südtirolmobil",
+   "farbe": "127eae",
+   "quelle": "Logo oder Leitfarbe der Website suedtirolmobil.info"
+  },
+  {
+   "betreiber": "^lecco trasporti",
+   "farbe": "0a0aff",
+   "quelle": "Logo oder Leitfarbe der Website leccotrasporti.it"
+  },
+  {
+   "betreiber": "^(rab|südbadenbus)$",
+   "farbe": "ea0612",
+   "quelle": "DB Regio Bus (Muttergesellschaft)"
+  },
+  {
+   "betreiber": "^arriva",
+   "farbe": "06bad2",
+   "quelle": "Logo oder Leitfarbe der Website aosta.arriva.it"
+  },
+  {
+   "betreiber": "^svap\\b",
+   "farbe": "06427e",
+   "quelle": "Logo oder Leitfarbe der Website svap.it"
+  },
+  {
+   "betreiber": "^(sweg|hohenzollerische landesbahn)",
+   "farbe": "124296",
+   "quelle": "Logo oder Leitfarbe der Website sweg.de"
+  },
+  {
+   "betreiber": "^fnm\\b",
+   "farbe": "0666a2",
+   "quelle": "Logo oder Leitfarbe der Website fnmautoservizi.it"
+  },
+  {
+   "betreiber": "^comazzi",
+   "farbe": "064272",
+   "quelle": "Logo oder Leitfarbe der Website comazzibus.com"
+  },
+  {
+   "betreiber": "^strauss reisen",
+   "farbe": "0666ae",
+   "quelle": "Logo oder Leitfarbe der Website strauss-reisen.de"
+  },
+  {
+   "betreiber": "^stadtwerke konstanz",
+   "farbe": "ea061e",
+   "quelle": "Logo oder Leitfarbe der Website stadtwerke-konstanz.de"
+  },
+  {
+   "betreiber": "^landratsamt konstanz",
+   "farbe": "06a242",
+   "quelle": "Logo oder Leitfarbe der Website Verkehrsverbund Hegau-Bodensee, vhb-info.de"
+  },
+  {
+   "betreiber": "^distribus",
+   "farbe": "2a96d2",
+   "quelle": "Logo oder Leitfarbe der Website distribus.com"
+  },
+  {
+   "betreiber": "^vvt\\b",
+   "farbe": "ea1e2a",
+   "quelle": "Logo oder Leitfarbe der Website vvt.at"
+  },
+  {
+   "betreiber": "^stadtwerke singen",
+   "farbe": "06428a",
+   "quelle": "Logo oder Leitfarbe der Website stadtwerke-singen.de"
+  },
+  {
+   "betreiber": "^soléa",
+   "farbe": "f6d800",
+   "quelle": "Logo oder Leitfarbe der Website solea.info"
+  },
+  {
+   "betreiber": "^ctb\\b",
+   "farbe": "0666a2",
+   "quelle": "Logo oder Leitfarbe der Website ctbbormio.it"
+  },
+  {
+   "betreiber": "^amsc\\b",
+   "farbe": "06c6d2",
+   "quelle": "Logo oder Leitfarbe der Website amsc.it"
+  },
+  {
+   "betreiber": "^sohler",
+   "farbe": "721242",
+   "quelle": "Logo oder Leitfarbe der Website sohler-reisen.de"
+  },
+  {
+   "betreiber": "^sv fn$",
+   "farbe": "065aae",
+   "quelle": "Logo oder Leitfarbe der Website stadtverkehr-fn.de"
+  },
+  {
+   "betreiber": "^chamonix",
+   "farbe": "d2061e",
+   "quelle": "Logo oder Leitfarbe der Website montblancbus.com"
+  },
+  {
+   "betreiber": "^saf$",
+   "farbe": "122a5a",
+   "quelle": "Logo oder Leitfarbe der Website safduemila.com"
+  },
+  {
+   "betreiber": "^vita\\b",
+   "farbe": "de061e",
+   "quelle": "Logo oder Leitfarbe der Website vitaspa.it"
+  },
+  {
+   "betreiber": "^autolinee varesine",
+   "farbe": "065a8a",
+   "quelle": "Logo oder Leitfarbe der Website ctpi.it"
+  },
+  {
+   "betreiber": "^(move|tut)$",
+   "farbe": "ef9600",
+   "quelle": "Logo oder Leitfarbe der Website mein-move.de"
+  },
+  {
+   "betreiber": "^tmr$",
+   "farbe": "de2a1e",
+   "quelle": "Logo oder Leitfarbe der Website tmrsa.ch"
+  },
+  {
+   "betreiber": "^fart$",
+   "farbe": "362a7e",
+   "quelle": "Logo oder Leitfarbe der Website fartiamo.ch"
+  },
+  {
+   "betreiber": "^aags$",
+   "farbe": "d21e1e",
+   "quelle": "Logo oder Leitfarbe der Website aags.ch"
+  },
+  {
+   "betreiber": "^zvb$",
+   "farbe": "0650a4",
+   "quelle": "Logo oder Leitfarbe der Website zvb.ch"
+  },
+  {
+   "betreiber": "^afa$",
+   "farbe": "de0612",
+   "quelle": "Logo oder Leitfarbe der Website afabus.ch"
+  },
+  {
+   "betreiber": "^smc$",
+   "farbe": "e10707",
+   "quelle": "Logo oder Leitfarbe der Website cie-smc.ch"
+  },
+  {
+   "betreiber": "^asm$",
+   "farbe": "c62a36",
+   "quelle": "Logo oder Leitfarbe der Website aare-seeland-mobil.ch"
+  },
+  {
+   "betreiber": "^bsgu$",
+   "farbe": "1e6666",
+   "quelle": "Logo oder Leitfarbe der Website bsu.ch"
+  },
+  {
+   "betreiber": "^vbsh$",
+   "farbe": "f0d800",
+   "quelle": "Logo oder Leitfarbe der Website vbsh.ch"
+  },
+  {
+   "betreiber": "^vmcv$",
+   "farbe": "0672ba",
+   "quelle": "Logo oder Leitfarbe der Website vmcv.ch"
+  },
+  {
+   "betreiber": "^sti$",
+   "farbe": "f6d23c",
+   "quelle": "Logo oder Leitfarbe der Website stibus.ch"
+  },
+  {
+   "betreiber": "^abl$",
+   "farbe": "96c61e",
+   "quelle": "Logo oder Leitfarbe der Website autolinee.ch"
+  },
+  {
+   "betreiber": "^arl$",
+   "farbe": "de0612",
+   "quelle": "Logo oder Leitfarbe der Website arlsa.ch"
+  },
+  {
+   "betreiber": "^tl$",
+   "farbe": "005198",
+   "quelle": "Logo oder Leitfarbe der Website t-l.ch"
+  },
+  {
+   "betreiber": "^tpc$",
+   "farbe": "a0d806",
+   "quelle": "Logo oder Leitfarbe der Website tpc.ch"
+  },
+  {
+   "betreiber": "liechtensteinmobil",
+   "farbe": "c0d606",
+   "quelle": "Logo oder Leitfarbe der Website liemobil.li"
+  },
+  {
+   "betreiber": "^verkehrsbetriebe biel",
+   "farbe": "ba061e",
+   "quelle": "Logo oder Leitfarbe der Website vb-tpb.ch"
+  },
+  {
+   "betreiber": "^snl$",
+   "farbe": "1e428a",
+   "quelle": "Logo oder Leitfarbe der Website lakelugano.ch"
+  },
+  {
+   "betreiber": "^cj$",
+   "farbe": "de0612",
+   "quelle": "Logo oder Leitfarbe der Website les-cj.ch"
+  },
+  {
+   "betreiber": "^mbc$",
+   "farbe": "06ae4e",
+   "quelle": "Logo oder Leitfarbe der Website mbc.ch"
+  },
+  {
+   "betreiber": "^bob$",
+   "farbe": "f7a800",
+   "quelle": "Logo oder Leitfarbe der Website jungfrau.ch"
+  },
+  {
+   "betreiber": "^thurbo$",
+   "farbe": "de361e",
+   "quelle": "Logo oder Leitfarbe der Website thurbo.ch"
+  },
+  {
+   "betreiber": "^rb$",
+   "farbe": "06724e",
+   "quelle": "Logo oder Leitfarbe der Website rigi.ch"
+  },
+  {
+   "betreiber": "^vbd$",
+   "farbe": "0666ba",
+   "quelle": "Logo oder Leitfarbe der Website vbd.ch"
   }
  ]
 }

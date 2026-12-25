@@ -1,0 +1,106 @@
+name: Flix
+
+# Flix-Linien mit Halt in der Schweiz aus dem Flix-Fahrplan (pipeline/flix.py). Danach läuft «Fahrplan-Links» (Kurse).
+# Von einem anderen Zweig gestartet, landet das Ergebnis nur dort (zum Ausprobieren).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 9 * * 1"   # montags, nach «Grenzgürtel»
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regionen-rechnen      # schreibt dieselben Verzeichnisdateien
+  cancel-in-progress: false
+
+env:
+  LOOM_SHA: 1e4757838104d1e4d22186c9b77d5fc4b98681a0
+  TRANSITFORGE_SHA: 582bd36e750c7ced06a74f91c5534e6ac86d7f79
+
+jobs:
+  rechnen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      # ---------- LOOM (topo, loom, transitmap) ----------
+      - name: Pakete für LOOM (Solver CBC, libzip)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends cmake g++ coinor-libcbc-dev libzip-dev
+
+      - name: LOOM aus dem Cache
+        id: loomcache
+        uses: actions/cache@v4
+        with:
+          path: tools/loom-bin
+          key: loom-${{ env.LOOM_SHA }}-cbc-${{ hashFiles('patches/loom-*.patch') }}
+
+      - name: LOOM bauen
+        if: steps.loomcache.outputs.cache-hit != 'true'
+        run: |
+          git clone --recurse-submodules https://github.com/ad-freiburg/loom.git tools/loom
+          git -C tools/loom checkout "$LOOM_SHA"
+          git -C tools/loom submodule update --init --recursive
+          for p in patches/loom-*.patch; do git -C tools/loom apply "$PWD/$p"; done
+          cmake -S tools/loom -B tools/loom/build -DCMAKE_BUILD_TYPE=Release
+          make -C tools/loom/build -j"$(nproc)" topo loom transitmap
+          mkdir -p tools/loom-bin
+          cp tools/loom/build/topo tools/loom/build/loom tools/loom/build/transitmap tools/loom-bin/
+
+      # ---------- TransitForge ----------
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+
+      - name: TransitForge holen
+        run: |
+          git clone https://github.com/EPFL-LASUR/transitforge.git tools/transitforge
+          git -C tools/transitforge checkout "$TRANSITFORGE_SHA"
+          # pip scheitert an der Abhängigkeit dataclasses>=0.8; mit der Sperrdatei klappt es
+          cd tools/transitforge && uv sync --frozen
+
+      # ---------- Strassen im ganzen Kartenrechteck ----------
+      - id: monat
+        run: echo "w=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: strassen
+        with:
+          path: data/raw/flix.osm.pbf
+          key: flix-strassen-${{ steps.monat.outputs.w }}
+      - name: Strassen aus den OSM-Auszügen
+        if: steps.strassen.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get install -y -q osmium-tool
+          mkdir -p data/raw/t && cd data/raw/t
+          for g in switzerland liechtenstein germany/baden-wuerttemberg/freiburg-regbez germany/baden-wuerttemberg/tuebingen-regbez \
+                   germany/bayern/schwaben austria france/alsace france/franche-comte france/rhone-alpes italy/nord-ovest italy/nord-est; do
+            n=$(basename $g)
+            curl -fsSL --retry 5 --retry-delay 20 --retry-all-errors -o $n.pbf https://download.geofabrik.de/europe/$g-latest.osm.pbf
+            osmium extract -b 5.85,45.70,10.60,47.90 $n.pbf -o x.pbf -O
+            osmium tags-filter x.pbf w/highway=motorway,motorway_link,trunk,trunk_link,primary,primary_link,secondary,secondary_link,tertiary,tertiary_link,unclassified,busway \
+              -o teil-$n.osm.pbf -O
+            rm -f $n.pbf x.pbf
+          done
+          osmium merge teil-*.osm.pbf -o ../flix.osm.pbf -O
+          ls -l ../flix.osm.pbf
+
+      - name: Fahrplan holen und rechnen
+        run: |
+          curl -fsSL --retry 5 --retry-all-errors -m 900 -o data/raw/flix.zip https://gtfs.gis.flix.tech/gtfs_generic_eu.zip
+          uv run --project tools/transitforge python -u pipeline/flix.py --gtfs data/raw/flix.zip --pbf data/raw/flix.osm.pbf --loom-bin tools/loom-bin
+          uv run --project tools/transitforge python pipeline/farben_neu.py
+
+      - name: Ergebnis einchecken
+        run: |
+          git config user.name "linienkarte-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/data
+          if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
+          git commit -m "Flix gerechnet ($(date -u +%Y-%m-%d))"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

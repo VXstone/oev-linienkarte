@@ -50,7 +50,7 @@ die sichtbaren Linien je Abschnitt einfach zusammen.
 
 ## Konfiguration
 
-**Regionen** – `config/regionen.json`. Eine neue Region ist ein Eintrag mit `id`
+**Regionen** – Die Karte zeigt die ganze Schweiz aus Teilregionen. Zusätzliche Rechtecke: `config/regionen.json`. Eine neue Region ist ein Eintrag mit `id`
 (klein, ohne Leerzeichen), `name`, `bbox` [S, W, N, E] und den Parametern; danach den
 Workflow mit dieser `id` starten (oder leer lassen = alle Regionen). Die Karte zeigt
 neue Regionen im Auswahlfeld, sobald sie gerechnet sind.
@@ -104,7 +104,7 @@ Nachtlinien, erscheint er als «… Tag» und «… Nacht».
 ## Rechnen
 
 **Auf GitHub:** Reiter *Actions* → *Regionen rechnen* → *Run workflow*. Optional
-nur bestimmte Regionen angeben (z. B. `bern`). Läuft zusätzlich jeden Montag.
+nur bestimmte Teile angeben (z. B. `bern-jura`). Läuft zusätzlich jeden Montag.
 
 **Linienfarben aus offiziellen Plänen:** *Pläne holen* lädt jede Nacht höchstens 20 neue
 Pläne je Server aus `config/plaene.json`, liest nur die Linienfarben aus (`config/farben_auto.json`)
@@ -138,6 +138,9 @@ grössere Städte bis 30 km kommen ganz mit. Gebiet, Fahrpläne und Links stehen
 (`<id>` und `<id>-bahn`) mit eigenem Fahrplan (`muster.json.gz`), den `takt.py` nur dort verwendet. Ein weiterer Gürtel = ein Eintrag.
 Busse und Trams, die zu mindestens 95 % in einem Gürtel fahren, kommen nur noch von dort (Regel `ausland` in `config/teilregionen.json`),
 grenzüberschreitende Linien und die TPG bleiben im Schweizer Teil.
+
+**Flix:** `pipeline/flix.py` (Workflow «Flix», wöchentlich) nimmt alle Buslinien mit Halt in der Schweiz aus dem Flix-Fahrplan (GTFS Europa)
+und legt sie auf die OSM-Strassen, Teil `flix`. Die Flix-Linien aus OSM fallen weg (Regel in `config/teilregionen.json`).
 
 **Fahrtrichtung in Schlaufen:** Der Fahrplan nennt nur die Halte. Wie herum eine Schlaufe gefahren wird, liest
 `pipeline/schlaufen.py` aus der Reihenfolge der Wege in den OSM-Linien; `takt.py` setzt danach die Pfeile (`einweg`).

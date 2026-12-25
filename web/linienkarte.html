@@ -149,8 +149,8 @@ const status=$("status");
 if(typeof L==="undefined"){status.textContent="Leaflet konnte nicht geladen werden.";return}
 
 // Regionen: Dateien liegen neben der Seite unter data/<region>/, Liste in data/index.json
-let REGIONS=[{id:"bern",name:"Bern",center:[46.948,7.44],zoom:14}];
-function fillRegions(){$("region").innerHTML=REGIONS.map(r=>`<option value="${esc(r.id)}">${esc(r.name)}${r.stand?" · Stand "+esc(r.stand):""}</option>`).join("")}
+let REGIONS=[];
+function fillRegions(){$("region").style.display=REGIONS.length<2?"none":"";$("region").innerHTML=REGIONS.map(r=>`<option value="${esc(r.id)}">${esc(r.name)}${r.stand?" · Stand "+esc(r.stand):""}</option>`).join("")}
 
 const MODES=[{id:"train",name:"Zug / S-Bahn",w:1.15},{id:"metro",name:"U-Bahn / Stadtbahn",w:1.1},{id:"tram",name:"Tram",w:1},{id:"funi",name:"Standseilbahn",w:.95},{id:"seil",name:"Luftseilbahn / Gondel / Sessellift",w:.6},{id:"bus",name:"Bus (Tag)",w:.8},{id:"night",name:"Nachtlinien",w:.8},{id:"coach",name:"Fernbusse",w:.7},{id:"ferry",name:"Schiff / Fähre",w:.8}];
 const MW=Object.fromEntries(MODES.map(m=>[m.id,m.w]));

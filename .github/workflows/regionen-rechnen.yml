@@ -196,15 +196,6 @@ jobs:
           uv run --project tools/transitforge python pipeline/vollstaendig.py data/work/network.pkl web/data/teile/*/ | tee web/data/teile/vollstaendig.txt
 
       # ---------- Fahrplan-Abgleich (Prüfliste) ----------
-      - name: Prüfliste (OSM gegen Fahrplan)
-        if: hashFiles('data/raw/gtfs.zip') != ''
-        continue-on-error: true
-        run: |
-          ONLY="${{ github.event.inputs.regionen }}"
-          uv run --project tools/transitforge python pipeline/gtfs_check.py --gtfs data/raw/gtfs.zip \
-            --network data/work/network_osm.pkl --config config/regionen.json --betreiber config/betreiber.json \
-            --out web/data ${ONLY:+--only "$ONLY"}
-
       - name: Prüfliste ganze Schweiz und Betreibernamen aus dem Fahrplan
         if: ${{ github.event.inputs.regionen == '' || github.event.inputs.regionen == 'teile' }}
         continue-on-error: true
