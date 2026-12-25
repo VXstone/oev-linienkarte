@@ -19,6 +19,7 @@ import pathlib
 import re
 import subprocess
 import sys
+import time
 import zipfile
 
 from shapely.geometry import LineString
@@ -50,7 +51,7 @@ class Netz(Strassen):
         if key not in self.cache:
             luft, w = m(*key), {}
             for grenze in (1.3 * luft + 300, 2 * luft + 2500):
-                for n, k in enumerate(kand[i]):
+                for n, k in enumerate(kand[i][:2 if luft > 8000 else 6]):
                     for o, x in self.suche(k, kand[j], grenze).items():
                         w.update({(n, q): x for q, z in enumerate(kand[j]) if (z[1], z[2]) == o})
                 if w:
@@ -130,16 +131,30 @@ def duenner(ps):
     return [p for i, p in enumerate(ps) if i in (0, len(ps) - 1) or round((p[0] + p[1]) * 1e5) % 2 or m(ps[i - 1], ps[i + 1]) > 1500]
 
 
+def am_rand(a, b, bb):
+    """Punkt auf der Strecke von a (drinnen) nach b (draussen), kurz hinter dem Rand der Karte"""
+    lo, hi = 0.0, 1.0
+    for _ in range(30):
+        t = (lo + hi) / 2
+        if im_rechteck((a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])), bb):
+            lo = t
+        else:
+            hi = t
+    t = min(1, hi + 500 / max(500, m(a, b)))
+    return (round(a[0] + t * (b[0] - a[0]), 6), round(a[1] + t * (b[1] - a[1]), 6))
+
+
 def zuschneiden(ps, bb):
-    """Teilfolgen innerhalb des Rechtecks (mit einem Punkt Überstand, den tf2loom.py abschneidet)"""
+    """Teilfolgen innerhalb des Rechtecks, mit etwas Überstand, den tf2loom.py abschneidet. Der nächste Punkt draussen kann bei einer
+    Lücke im Fahrweg Hunderte Kilometer weit weg sein, darum nur bis kurz hinter den Rand."""
     teile, akt = [], []
     for i, p in enumerate(ps):
         if im_rechteck(p, bb):
             if not akt and i:
-                akt.append(ps[i - 1])
+                akt.append(am_rand(p, ps[i - 1], bb))
             akt.append(p)
         elif akt:
-            teile.append(akt + [p])
+            teile.append(akt + [am_rand(akt[-1], p, bb)])
             akt = []
     return teile + ([akt] if akt else [])
 
@@ -202,7 +217,10 @@ def main():
         return cache[t]
 
     net, nr = {}, -3_000_000
-    for r, vs in var.items():
+    t0 = time.time()
+    for k, (r, vs) in enumerate(var.items()):
+        if k % 10 == 0:
+            print(f"  {k} Linien, {time.time() - t0:.0f} s, {len(S.cache)} Stücke", flush=True)
         ref = re.sub(r"^Flix\s*Bus\s*", "", linien[r]["route_short_name"], flags=re.I).strip()
         gez, meist = set(), max(vs.values())
         for (sh, f), n in vs.most_common():
