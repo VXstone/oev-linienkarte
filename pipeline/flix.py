@@ -39,7 +39,9 @@ LINK, LUECKE_M, MIN_ANTEIL = "https://www.flixbus.ch/", 5000, .05
 class Netz(Strassen):
     """Fernbusse: Autobahn vor Landstrasse; der Fahrweg ist bekannt, also genügen wenige Strassen nahe am Punkt und kurze Umwege"""
     def __init__(self, pbf, zellen):
-        fahrplan_linien.KLASSE.update(motorway=.7, motorway_link=.8, trunk=.85, trunk_link=.9)
+        # nennt Flix keinen Fahrweg, zählt die Fahrzeit: Zürich–Gotthard über den Seelisberg, nicht über die Axenstrasse
+        fahrplan_linien.KLASSE.update(motorway=.5, motorway_link=.7, trunk=1.15, trunk_link=1.15, primary=1.25, primary_link=1.25, secondary=1.35,
+                                      secondary_link=1.35, tertiary=1.5, tertiary_link=1.5)
         super().__init__(pbf, zellen, False)
 
     def kandidaten(self, p):
