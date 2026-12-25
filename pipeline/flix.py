@@ -22,7 +22,7 @@ import sys
 import time
 import zipfile
 
-from shapely.geometry import LineString
+from shapely.geometry import LineString, Point
 from transitforge import TransitRouteNetwork
 from transitforge.dataclasses import TransitRoute, TransitStop
 
@@ -103,32 +103,33 @@ def im_rechteck(p, bb):
 
 
 def fahrweg(orte, shape):
-    """Punkte des Fahrwegs; Halte, die er nicht berührt oder die an einer Lücke liegen, kommen an der passenden Stelle dazu"""
-    if len(shape) < 2:
-        return [p[:2] for p in orte]
-    out, i = [], 0
-    wo = []
+    """Punkte des Fahrwegs von Halt zu Halt. Berührt er einen Halt nicht oder macht er dazwischen wilde Sprünge (kommt in den Daten
+    vor), gilt für dieses Stück die direkte Verbindung; den Weg suchen wir dann auf den Strassen."""
+    out, i, wo = [], 0, []
     for h in orte:                                  # nächster Punkt des Fahrwegs, in Fahrtrichtung
-        k = min(range(i, len(shape)), key=lambda j: m(shape[j], h))
-        nah = m(shape[k], h) < 3000
-        wo.append(k if nah else None)
-        i = k if nah else i
-    stellen = collections.defaultdict(list)
-    letzte = 0
-    for h, k in zip(orte, wo):
-        if k is not None:
-            letzte = k
-        if k is None or m(shape[k], h) > 60:
-            stellen[letzte].append(h[:2])
-    for k, p in enumerate(shape):
-        out.append(p)
-        out += stellen.get(k, [])
+        k = min(range(i, len(shape)), key=lambda j: m(shape[j], h), default=None)
+        if k is not None and m(shape[k], h) > 3000:
+            k = None
+        wo.append(k)
+        i = k if k is not None else i
+    for j, h in enumerate(orte):
+        if j and wo[j - 1] is not None and wo[j] is not None:
+            ps = shape[wo[j - 1]:wo[j] + 1]
+            if sum(m(p, q) for p, q in zip(ps, ps[1:])) < 1.8 * m(orte[j - 1], h) + 15000:
+                out += ps
+        if not out or m(out[-1], h) > 60:
+            out.append(h[:2])
     return out
 
 
 def duenner(ps):
     """Jeden zweiten Punkt weglassen, aber bei allen Linien dieselben: gemeinsame Stücke werden so nur einmal gesucht"""
     return [p for i, p in enumerate(ps) if i in (0, len(ps) - 1) or round((p[0] + p[1]) * 1e5) % 2 or m(ps[i - 1], ps[i + 1]) > 1500]
+
+
+def rand(cs, bb):
+    """Erster Punkt eines Wegs innerhalb der Karte"""
+    return next((p[0], p[1]) for p in cs if im_rechteck(p, bb))
 
 
 def am_rand(a, b, bb):
@@ -196,27 +197,42 @@ def main():
 
     def pruefen(s):
         cs = S.linie(duenner(s))
-        luft = sum(m(p, q) for p, q in zip(s, s[1:]))
-        gut = cs and len(cs) > 1 and sum(m(p, q) for p, q in zip(cs, cs[1:])) < 1.25 * luft + 2000 and m(cs[0], s[0]) < 500 and m(cs[-1], s[-1]) < 500
+        erlaubt = 2000 + sum((1.25 if l < 3000 else 2.2) * l for l in (m(p, q) for p, q in zip(s, s[1:])))      # über Lücken sind Pässe viel länger
+        gut = cs and len(cs) > 1 and sum(m(p, q) for p, q in zip(cs, cs[1:])) < erlaubt and m(cs[0], s[0]) < 500 and m(cs[-1], s[-1]) < 500
         return cs if gut else None
 
     def auf_strasse(t):
-        """In einem Stück; geht das nicht auf, stückweise. Wo kein passender Weg da ist, gilt der Fahrweg von Flix"""
+        """In einem Stück; geht das nicht auf, in immer kürzeren Stücken. Wo kein passender Weg da ist, gilt der Fahrweg von Flix"""
         t = tuple(t)
         if t not in cache:
             cache[t] = pruefen(t)
-            z["Wege auf Strassen" if cache[t] else "Wege stückweise"] += 1
-            if not cache[t]:
-                out = []
-                for i in range(0, len(t) - 1, 12):
-                    s = t[i:i + 13]
-                    cs = pruefen(s)
-                    z["Stücke wie geliefert"] += not cs
-                    out += list(cs or s)[1 if out else 0:]
-                cache[t] = out
+            if not cache[t] and len(t) > 2:
+                h = len(t) // 2
+                if len(t) > 6 and max(m(p, q) for p, q in zip(t, t[1:])) > 3000:      # an der grössten Lücke teilen
+                    h = max(range(1, len(t) - 1), key=lambda i: max(m(t[i - 1], t[i]), m(t[i], t[i + 1])))
+                cache[t] = auf_strasse(t[:h + 1]) + auf_strasse(t[h:])[1:]
+            elif not cache[t]:
+                cache[t] = list(t)
+                z["Stücke ohne Strasse"] += 1
+                z["davon km"] += m(*t) / 1000
         return cache[t]
 
-    net, nr = {}, -3_000_000
+    def halte_auf(cs, folge):
+        """Halte auf den gezeichneten Weg gesetzt (der Busbahnhof liegt oft abseits der grossen Strassen); am Kartenrand ein namenloser Halt"""
+        kx = math.cos(math.radians(cs[0][1]))
+        g, st = LineString([(x * kx, y) for x, y in cs]), []
+        for h in folge:
+            p = Point(halt[h][0] * kx, halt[h][1])
+            if im_rechteck(halt[h], bb) and g.distance(p) * 111000 < 1500:
+                q = g.interpolate(g.project(p))
+                st.append((q.x / kx, q.y, halt[h][2]))
+        if not im_rechteck(cs[0], bb):
+            st.insert(0, (*rand(cs, bb), ""))
+        if not im_rechteck(cs[-1], bb):
+            st.append((*rand(cs[::-1], bb), ""))
+        return st
+
+    net, nr, enden = {}, -3_000_000, collections.defaultdict(set)
     t0 = time.time()
     for k, (r, vs) in enumerate(var.items()):
         if k % 10 == 0:
@@ -233,14 +249,20 @@ def main():
             um = wege[sh, f] and (lambda a, b: (a[0] + a[1]) > (b[0] + b[1]))(wege[sh, f][0][0], wege[sh, f][-1][-1]) and tuple(reversed(f)) in gegen
             if um and not letzte or gez and (n < MIN_ANTEIL * meist or not paare - gez):      # um: die Gegenrichtung kommt auch noch
                 continue
-            gez |= paare
             for t in wege[sh, f]:
                 if len(t) < 2:
                     continue
                 nr -= 1
-                st = [TransitStop(osm_id=nr * 1000 - i, lat=halt[h][1], lon=halt[h][0], name=halt[h][2], role="fahrplan") for i, h in enumerate(f)]
-                net[nr] = TransitRoute(relation_id=nr, route_type="bus", ref=ref, operator="Flixbus", stops=st, geometry=LineString(auf_strasse(t)),
+                cs = auf_strasse(t)
+                if not any(im_rechteck(p, bb) for p in cs):
+                    continue
+                gez |= paare
+                st = [TransitStop(osm_id=nr * 1000 - i, lat=y, lon=x, name=n_, role="fahrplan") for i, (x, y, n_) in enumerate(halte_auf(cs, f))]
+                enden[ref].update((round(halt[h][1], 4), round(halt[h][0], 4), halt[h][2]) for h in (f[0], f[-1]))
+                net[nr] = TransitRoute(relation_id=nr, route_type="bus", ref=ref, operator="Flixbus", stops=st, geometry=LineString(cs),
                                        name=f"Flixbus {ref}: {halt[f[0]][2]} → {halt[f[-1]][2]}", from_name=halt[f[0]][2], to_name=halt[f[-1]][2])
+        if ref not in {x.ref for x in net.values()}:
+            print(f"   {ref}: nicht gezeichnet", [(len(sh), len(shapes.get(sh, [])), [halt[h][2][:12] for h in f], wege[sh, f]) for sh, f in list(vs)[:3]])
     print("Verlauf:", dict(z), flush=True)
     pkl = work / "network.pkl"
     TransitRouteNetwork(routes=net).save(str(pkl))
@@ -251,7 +273,7 @@ def main():
     b = argparse.Namespace(network=str(pkl), pbf=a.pbf, farben=str(ROOT / "config/farben.json"), betreiber=str(ROOT / "config/betreiber.json"))
     _, n_ab, feats, lines = run_regions.rechne({"id": "flix", "bbox": bb, "topo_d": 40, "topo_smooth": 5, "modes": "bus", "loom_methode": "greedy", "verschmelzen": True}, d, b, work, pathlib.Path(a.loom_bin))
     for L in lines.values():
-        L.update(link=LINK, verlauf="Fahrplan von Flix")
+        L.update(link=LINK, verlauf="Fahrplan von Flix", enden=sorted(map(list, enden[L["label"]])))
     json.dump(lines, open(d / "lines.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     e, neu = run_regions.teil_eintrag(TEIL, len(lines), n_ab, feats, lines)
     idx["teile"] = [x for x in idx["teile"] if x["id"] != TEIL["id"]] + [e]
@@ -289,10 +311,11 @@ def kurse(gtfs, work, ziel, halt, fahrt, wege, bb):
             ohne += 1
             continue
         neu = [dazu(namen[k], H[k][1], H[k][2]) for k in innen]
-        rand = lambda t: next(((p[0], p[1]) for p in t if im_rechteck(p, bb)), None)
-        if innen[0] > 0 and (p := rand(ts[0])):
+        if innen[0] > 0:
+            p = rand(ts[0], bb)
             neu.insert(0, dazu(namen[0], p[1], p[0]))
-        if innen[-1] < len(H) - 1 and (p := rand(ts[-1][::-1])):
+        if innen[-1] < len(H) - 1:
+            p = rand(ts[-1][::-1], bb)
             neu.append(dazu(namen[-1], p[1], p[0]))
         muster.append([re.sub(r"^Flix\s*Bus\s*", "", ref, flags=re.I), mo, "Flixbus", desc, lang, neu, w])
     with gzip.GzipFile(ziel, "wb", mtime=0) as fh:
