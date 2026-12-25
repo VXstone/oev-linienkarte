@@ -61,7 +61,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-lauterbrunnental-27.pdf?vs=5",
   "stand": "13.12.2026",
   "nummern_im_plan": 3,
-  "zugeordnet": 0
+  "zugeordnet": 1
  },
  {
   "von": "Postauto",
@@ -477,7 +477,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-frauenfeld-ost-27.pdf?vs=7",
   "stand": "13. Dezember 2026",
   "nummern_im_plan": 27,
-  "zugeordnet": 26
+  "zugeordnet": 27
  },
  {
   "von": "Postauto",
@@ -485,7 +485,7 @@
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-frauenfeld-west-27.pdf?vs=8",
   "stand": "13. Dezember 2026",
   "nummern_im_plan": 27,
-  "zugeordnet": 26
+  "zugeordnet": 27
  },
  {
   "von": "Postauto",
@@ -579,121 +579,161 @@
   "von": "Postauto",
   "name": "liniennetz palezieux lavaux oron 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-palezieux-lavaux-oron-2026-27.pdf?vs=8",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 6,
+  "zugeordnet": 6
  },
  {
   "von": "Postauto",
   "name": "liniennetz bus urbain payerne 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-bus-urbain-payerne-2026-27.pdf?vs=6",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 7,
+  "zugeordnet": 6
  },
  {
   "von": "Postauto",
   "name": "liniennetz rolle gland 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-rolle-gland-2026-27.pdf?vs=9",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 10,
+  "zugeordnet": 10
  },
  {
   "von": "Postauto",
   "name": "liniennetz thierrens moudon echallens 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-thierrens-moudon-echallens-2026-27.pdf?vs=8",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 22,
+  "zugeordnet": 19
  },
  {
   "von": "Postauto",
   "name": "liniennetz yverdon orbe 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/liniennetz-yverdon-orbe-2026-27.pdf?vs=8",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 5,
+  "zugeordnet": 5
  },
  {
   "von": "Postauto",
   "name": "liniennetz wallis",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-wallis.pdf?vs=1",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": null,
+  "nummern_im_plan": 89,
+  "zugeordnet": 51
  },
  {
   "von": "Postauto",
   "name": "liniennetz mex st maurice verossaz 26 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-mex-st-maurice-verossaz-26-27.pdf?vs=5",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 3,
+  "zugeordnet": 2
  },
  {
   "von": "Postauto",
   "name": "liniennetz sion",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-sion.pdf?vs=5",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "14 décembre 2025",
+  "nummern_im_plan": 19,
+  "zugeordnet": 19
  },
  {
   "von": "Postauto",
   "name": "liniennetz saviese und region",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-saviese-und-region.pdf?vs=3",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "10 décembre 2023",
+  "nummern_im_plan": 8,
+  "zugeordnet": 8
  },
  {
   "von": "Postauto",
   "name": "liniennetz sierre et val d anniviers 26 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-sierre-et-val-d-anniviers-26-27.pdf?vs=6",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 8,
+  "zugeordnet": 8
  },
  {
   "von": "Postauto",
   "name": "liniennetz nendaz veysonnaz 26 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-nendaz-veysonnaz-26-27.pdf?vs=3",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 4,
+  "zugeordnet": 4
  },
  {
   "von": "Postauto",
   "name": "liniennetz sion martigny 26 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-sion-martigny-26-27.pdf?vs=3",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 7,
+  "zugeordnet": 6
  },
  {
   "von": "Postauto",
   "name": "liniennetz martigny vallee du trient 26 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-martigny-vallee-du-trient-26-27.pdf?vs=6",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 7,
+  "zugeordnet": 6
  },
  {
   "von": "Postauto",
   "name": "liniennetz anzere",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-anzere.pdf?vs=5",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "14 décembre 2025",
+  "nummern_im_plan": 11,
+  "zugeordnet": 8
  },
  {
   "von": "Postauto",
   "name": "liniennetz conthey",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-conthey.pdf?vs=4",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "15.12.2024",
+  "nummern_im_plan": 4,
+  "zugeordnet": 3
  },
  {
   "von": "Postauto",
   "name": "liniennetz la tzoumaz 26 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-la-tzoumaz-26-27.pdf?vs=3",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 3,
+  "zugeordnet": 3
  },
  {
   "von": "Postauto",
   "name": "liniennetz les hauderes 26 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-les-hauderes-26-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13 décembre 2026",
+  "nummern_im_plan": 4,
+  "zugeordnet": 4
  },
  {
   "von": "Postauto",
   "name": "liniennetz ovronnaz",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-ovronnaz.pdf?vs=2",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "10.12.2023",
+  "nummern_im_plan": 3,
+  "zugeordnet": 3
  },
  {
   "von": "Postauto",
   "name": "liniennetz sembrancher",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-sembrancher.pdf?vs=2",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2020",
+  "nummern_im_plan": 1,
+  "zugeordnet": 1
  },
  {
   "von": "Postauto",
   "name": "liniennetz sion sierre",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-sion-sierre.pdf?vs=5",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "14 décembre 2025",
+  "nummern_im_plan": 8,
+  "zugeordnet": 5
  },
  {
   "von": "Postauto",
