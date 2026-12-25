@@ -44,14 +44,23 @@ class Netz(Strassen):
 
     def kandidaten(self, p):
         fahrplan_linien.FANG_M = 130
-        return super().kandidaten(p)[:6]
+        k = super().kandidaten(p)[:6]
+        if k:
+            return k
+        i, j = int(p[0] / .002), int(p[1] / .002)          # Busbahnhof abseits der grossen Strassen: nächste Strasse bis gut 1 km
+        for ring in range(1, 9):
+            ort = [self.pos[z[0]] for x in range(i - ring, i + ring + 1) for y in range(j - ring, j + ring + 1)
+                   if max(abs(x - i), abs(y - j)) == ring for z in self.gitter.get((x, y), ())]
+            if ort:
+                return super().kandidaten(min(ort, key=lambda q: m(p, q)))[:6]
+        return []
 
     def stueck(self, i, j, pts, kand):
         key = pts[i], pts[j]
         if key not in self.cache:
             luft, w = m(*key), {}
             for grenze in (1.3 * luft + 300, 2 * luft + 2500):
-                for n, k in enumerate(kand[i][:2 if luft > 8000 else 6]):
+                for n, k in enumerate(kand[i][:4 if luft > 8000 else 6]):
                     for o, x in self.suche(k, kand[j], grenze).items():
                         w.update({(n, q): x for q, z in enumerate(kand[j]) if (z[1], z[2]) == o})
                 if w:
@@ -145,6 +154,26 @@ def am_rand(a, b, bb):
     return (round(a[0] + t * (b[0] - a[0]), 6), round(a[1] + t * (b[1] - a[1]), 6))
 
 
+AUSGANG = []      # wo Flix-Linien mit bekanntem Fahrweg über den Kartenrand fahren
+
+
+def ausgaenge(shapes, bb):
+    for ps in shapes.values():
+        for p, q in zip(ps, ps[1:]):
+            if im_rechteck(p, bb) != im_rechteck(q, bb) and m(p, q) < 3000:
+                a, b = (p, q) if im_rechteck(p, bb) else (q, p)
+                if all(m(b, x) > 1000 for x in AUSGANG):
+                    AUSGANG.append(b)
+
+
+def hinaus(a, b, bb):
+    """[Punkte] von a (drinnen) Richtung b (draussen) bis hinter den Rand. Bei einer Lücke über den Rand hinweg: dort hinaus, wo der
+    Umweg über eine bekannte Ausfahrt am kleinsten ist"""
+    if m(a, b) > 3000 and AUSGANG:
+        return [min(AUSGANG, key=lambda x: m(a, x) + m(x, b))]
+    return [am_rand(a, b, bb)]
+
+
 def zuschneiden(ps, bb):
     """Teilfolgen innerhalb des Rechtecks, mit etwas Überstand, den tf2loom.py abschneidet. Der nächste Punkt draussen kann bei einer
     Lücke im Fahrweg Hunderte Kilometer weit weg sein, darum nur bis kurz hinter den Rand."""
@@ -152,10 +181,10 @@ def zuschneiden(ps, bb):
     for i, p in enumerate(ps):
         if im_rechteck(p, bb):
             if not akt and i:
-                akt.append(am_rand(p, ps[i - 1], bb))
+                akt += hinaus(p, ps[i - 1], bb)
             akt.append(p)
         elif akt:
-            teile.append(akt + [am_rand(akt[-1], p, bb)])
+            teile.append(akt + hinaus(akt[-1], p, bb))
             akt = []
     return teile + ([akt] if akt else [])
 
@@ -182,6 +211,8 @@ def main():
     var = collections.defaultdict(collections.Counter)
     for r, sh, f in fahrt.values():
         var[r][sh, f] += 1
+    ausgaenge(shapes, bb)
+    print(len(AUSGANG), "Ausfahrten am Kartenrand")
     wege, z = {}, collections.Counter()                      # (shape, Haltefolge) -> [Punktfolge]
     for r, vs in var.items():
         for (sh, f), n in vs.most_common():
@@ -193,7 +224,7 @@ def main():
     print(f"Strassennetz: {len(S.pos)} Punkte", flush=True)
 
     # ---------- auf die Strassen legen ----------
-    cache = {}
+    cache, fehlt = {}, []
 
     def pruefen(s):
         cs = S.linie(duenner(s))
@@ -215,6 +246,8 @@ def main():
                 cache[t] = list(t)
                 z["Stücke ohne Strasse"] += 1
                 z["davon km"] += m(*t) / 1000
+                if m(*t) > 3000:
+                    fehlt.append(f"{m(*t) / 1000:.1f} km {t[0]} {t[1]} Strassen am Ende: {len(S.kandidaten(t[0]))}/{len(S.kandidaten(t[1]))}")
         return cache[t]
 
     def halte_auf(cs, folge):
@@ -274,6 +307,7 @@ def main():
     _, n_ab, feats, lines = run_regions.rechne({"id": "flix", "bbox": bb, "topo_d": 40, "topo_smooth": 5, "modes": "bus", "loom_methode": "greedy", "verschmelzen": True}, d, b, work, pathlib.Path(a.loom_bin))
     for L in lines.values():
         L.update(link=LINK, verlauf="Fahrplan von Flix", enden=sorted(map(list, enden[L["label"]])))
+    (d / "luecken.txt").write_text(f"{dict(z)}\n" + "\n".join(sorted(fehlt)) + "\n", encoding="utf-8")
     json.dump(lines, open(d / "lines.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     e, neu = run_regions.teil_eintrag(TEIL, len(lines), n_ab, feats, lines)
     idx["teile"] = [x for x in idx["teile"] if x["id"] != TEIL["id"]] + [e]
