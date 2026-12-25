@@ -1,0 +1,4 @@
+vda 200 3821708 NeTEx: 63 Linien, 6267 Fahrten, 1682 Halte
+ 
+novara 200 646014 NeTEx: 32 Linien, 1230 Fahrten, 502 Halte
+ 
