@@ -82,7 +82,7 @@ jobs:
           ls -l data/raw data/raw/guertel-osm
           mkdir -p data/raw/t
           for f in data/raw/switzerland.osm.pbf data/raw/guertel-osm/*.osm.pbf; do
-            osmium tags-filter $f w/highway=motorway,motorway_link,trunk,trunk_link,primary,primary_link,secondary,secondary_link,tertiary,tertiary_link,unclassified,busway \
+            osmium tags-filter $f w/highway=motorway,motorway_link,trunk,trunk_link,primary,primary_link,secondary,secondary_link,tertiary,tertiary_link,busway \
               -o data/raw/t/$(basename $f) -O
           done
           osmium merge data/raw/t/*.osm.pbf -o data/raw/flix.osm.pbf -O
@@ -91,7 +91,7 @@ jobs:
       - name: Fahrplan holen und rechnen
         run: |
           curl -fsSL --retry 5 --retry-all-errors -m 900 -o data/raw/flix.zip https://gtfs.gis.flix.tech/gtfs_generic_eu.zip
-          timeout 80m uv run --project tools/transitforge python -u pipeline/flix.py --gtfs data/raw/flix.zip --pbf data/raw/flix.osm.pbf --loom-bin tools/loom-bin
+          timeout 110m uv run --project tools/transitforge python -u pipeline/flix.py --gtfs data/raw/flix.zip --pbf data/raw/flix.osm.pbf --loom-bin tools/loom-bin
           uv run --project tools/transitforge python pipeline/farben_neu.py
 
       - name: Ergebnis einchecken

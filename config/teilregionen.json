@@ -65,9 +65,14 @@
   ],
   "regeln": [
     {
-      "name": "Fernbusse am Namen erkennen (an der Grenze abgeschnittene Linien wären sonst «kurz»)",
+      "name": "Flix kommt aus dem eigenen Fahrplan (flix.py), nicht aus OSM",
+      "region": "flix",
+      "linienname": "\\bflixbus\\b"
+    },
+    {
+      "name": "Andere Fernbusse am Namen erkennen (an der Grenze abgeschnittene Linien wären sonst «kurz»)",
       "region": "fernbus",
-      "linienname": "\\b(flixbus|blablacar|eurolines)\\b"
+      "linienname": "\\b(blablacar|eurolines)\\b"
     },
     {
       "name": "Busse und Trams, die (fast) ganz in einem Grenzgürtel fahren, kommen aus guertel.py; TPG-Linien im Pays de Gex und Genevois bleiben hier",

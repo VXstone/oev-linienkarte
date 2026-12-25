@@ -29,7 +29,7 @@ from transitforge.dataclasses import TransitRoute, TransitStop
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import run_regions  # noqa: E402
 import fahrplan_linien  # noqa: E402
-from fahrplan_linien import Strassen, m  # noqa: E402
+from fahrplan_linien import RASTER, Strassen, m  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 TEIL = {"id": "flix", "name": "Flix (Fernbusse)", "art": "strasse", "guertel": True}      # guertel: eigener Ablauf, siehe run_regions.py
@@ -131,6 +131,20 @@ def fahrweg(orte, shape):
     return out
 
 
+def zellen(ps):
+    """Rasterzellen, deren Strassen gebraucht werden: entlang des Wegs, bei Lücken grosszügig rundherum (der Weg führt um Seen und Berge)"""
+    from guertel import umgebung
+    z = umgebung(ps)
+    for p, q in zip(ps, ps[1:]):
+        if (l := m(p, q)) > 3000:
+            r = min(25000, .25 * l) / 1000
+            for i in range(int((min(p[0], q[0]) - r / 76) / RASTER), int((max(p[0], q[0]) + r / 76) / RASTER) + 1):
+                for j in range(int((min(p[1], q[1]) - r / 111) / RASTER), int((max(p[1], q[1]) + r / 111) / RASTER) + 1):
+                    if LineString([(p[0] * 76, p[1] * 111), (q[0] * 76, q[1] * 111)]).distance(Point(i * RASTER * 76, j * RASTER * 111)) < r:
+                        z.add((i, j))
+    return z
+
+
 def duenner(ps):
     """Jeden zweiten Punkt weglassen, aber bei allen Linien dieselben: gemeinsame Stücke werden so nur einmal gesucht"""
     return [p for i, p in enumerate(ps) if i in (0, len(ps) - 1) or round((p[0] + p[1]) * 1e5) % 2 or m(ps[i - 1], ps[i + 1]) > 1500]
@@ -190,7 +204,6 @@ def zuschneiden(ps, bb):
 
 
 def main():
-    from guertel import umgebung
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--gtfs", required=True)
     ap.add_argument("--pbf", required=True, help="Strassen im ganzen Kartenrechteck")
@@ -220,7 +233,7 @@ def main():
             wege[sh, f] = zuschneiden(ps, bb)
             z["mit Lücke im Fahrweg"] += any(m(p, q) > LUECKE_M for t in wege[sh, f] for p, q in zip(t, t[1:]))
     print(f"{len(linien)} Linien, {len(fahrt)} Fahrten, {len(wege)} Varianten", dict(z), flush=True)
-    S = Netz(a.pbf, set().union(*(umgebung(t) for ts in wege.values() for t in ts)))
+    S = Netz(a.pbf, set().union(*(zellen(t) for ts in wege.values() for t in ts)))
     print(f"Strassennetz: {len(S.pos)} Punkte", flush=True)
 
     # ---------- auf die Strassen legen ----------
