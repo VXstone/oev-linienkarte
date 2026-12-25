@@ -1,0 +1,786 @@
+{
+ "train_Trenord_RE54": {
+  "id": "train_Trenord_RE54",
+  "label": "RE54",
+  "color": "ee3338",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "ee3338",
+  "mitte": [
+   45.6228,
+   8.9535
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno RE54: Malpensa Aeroporto T2 => Milano Cadorna",
+   "Treno RE54: Milano Cadorna => Malpensa Aeroporto T2"
+  ],
+  "relationen": [
+   919365,
+   919366
+  ],
+  "enden": [
+   [
+    45.6504,
+    8.7203,
+    "Malpensa Aeroporto T2"
+   ],
+   [
+    45.4687,
+    9.1745,
+    "Milano Cadorna"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_S3": {
+  "id": "train_Trenord_S3",
+  "label": "S3",
+  "color": "ab2a42",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "STIBM",
+  "osm_farbe": "ab2a42",
+  "mitte": [
+   45.5523,
+   9.1128
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno S3: Milano Cadorna => Saronno",
+   "Treno S3: Saronno => Milano Cadorna"
+  ],
+  "relationen": [
+   919367,
+   919368
+  ],
+  "enden": [
+   [
+    45.4689,
+    9.1754,
+    "Milano Cadorna"
+   ],
+   [
+    45.6245,
+    9.0319,
+    "Saronno"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_S1": {
+  "id": "train_Trenord_S1",
+  "label": "S1",
+  "color": "ee333e",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "STIBM",
+  "osm_farbe": "ee333e",
+  "mitte": [
+   45.4347,
+   9.2384
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno S1: Lodi => Saronno",
+   "Treno S1: Saronno => Lodi"
+  ],
+  "relationen": [
+   919412,
+   919413
+  ],
+  "enden": [
+   [
+    45.3089,
+    9.4976,
+    "Lodi"
+   ],
+   [
+    45.6246,
+    9.032,
+    "Saronno"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_S5": {
+  "id": "train_Trenord_S5",
+  "label": "S5",
+  "color": "f79647",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "STIBM",
+  "osm_farbe": "f79647",
+  "mitte": [
+   45.5184,
+   9.0964
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno S5: Treviglio => Varese",
+   "Treno S5: Varese => Treviglio"
+  ],
+  "relationen": [
+   1016814,
+   1016815
+  ],
+  "enden": [
+   [
+    45.5152,
+    9.5888,
+    "Treviglio"
+   ],
+   [
+    45.8161,
+    8.8331,
+    "Varese"
+   ],
+   [
+    45.8161,
+    8.8332,
+    "Varese"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_S9": {
+  "id": "train_Trenord_S9",
+  "label": "S9",
+  "color": "a0499a",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "STIBM",
+  "osm_farbe": "a0499a",
+  "mitte": [
+   45.5155,
+   9.2172
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno S9: Saronno => Albairate-Vermezzo",
+   "Treno S9: Albairate-Vermezzo => Saronno"
+  ],
+  "relationen": [
+   1020453,
+   1020458
+  ],
+  "enden": [
+   [
+    45.6242,
+    9.0315,
+    "Saronno"
+   ],
+   [
+    45.4045,
+    8.9582,
+    "Albairate-Vermezzo"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_S11": {
+  "id": "train_Trenord_S11",
+  "label": "S11",
+  "color": "9d91c5",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "STIBM",
+  "osm_farbe": "9d91c5",
+  "mitte": [
+   45.6509,
+   9.188
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno S11: Milano Porta Garibaldi => Como San Giovanni",
+   "Treno S11: Como San Giovanni => Milano Porta Garibaldi",
+   "Treno S11: Como San Giovanni => Rho",
+   "Treno S11: Rho => Como San Giovanni"
+  ],
+  "relationen": [
+   1020454,
+   1020456,
+   11493414,
+   11493446
+  ],
+  "enden": [
+   [
+    45.4869,
+    9.1835,
+    "Via Farini - Via Ferrari"
+   ],
+   [
+    45.8087,
+    9.0725,
+    "Como San Giovanni"
+   ],
+   [
+    45.5239,
+    9.0438,
+    "Rho"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_S8": {
+  "id": "train_Trenord_S8",
+  "label": "S8",
+  "color": "f8b1b0",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "STIBM",
+  "osm_farbe": "f8b1b0",
+  "mitte": [
+   45.6482,
+   9.3683
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno S8: Milano Porta Garibaldi => Lecco",
+   "Treno S8: Lecco => Milano Porta Garibaldi)"
+  ],
+  "relationen": [
+   1020455,
+   1020457
+  ],
+  "enden": [
+   [
+    45.487,
+    9.1836,
+    "Via Farini - Via Ferrari"
+   ],
+   [
+    45.8564,
+    9.3937,
+    "Lecco"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_R16": {
+  "id": "train_Trenord_R16",
+  "label": "R16",
+  "color": "69bd51",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "69bd51",
+  "mitte": [
+   45.6839,
+   9.1746
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno R16: Milano Cadorna => Asso",
+   "Treno R16: Asso => Milano Cadorna"
+  ],
+  "relationen": [
+   2313032,
+   2635928
+  ],
+  "enden": [
+   [
+    45.4687,
+    9.1751,
+    "Milano Cadorna"
+   ],
+   [
+    45.8549,
+    9.2692,
+    "Asso"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_RE51": {
+  "id": "train_Trenord_RE51",
+  "label": "RE51",
+  "color": "ee3338",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "ee3338",
+  "mitte": [
+   45.6212,
+   8.9345
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno RE51: Gallarate => Milano Centrale",
+   "Treno RE51: Milano Centrale => Gallarate"
+  ],
+  "relationen": [
+   2332919,
+   2332939
+  ],
+  "enden": [
+   [
+    45.6599,
+    8.7985,
+    "Gallarate"
+   ],
+   [
+    45.488,
+    9.2049,
+    "Milano Centrale"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_R27": {
+  "id": "train_Trenord_R27",
+  "label": "R27",
+  "color": "69bd51",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "69bd51",
+  "mitte": [
+   45.6192,
+   8.9088
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno R27: Milano Cadorna => Novara Nord",
+   "Treno R27: Novara Nord => Milano Cadorna"
+  ],
+  "relationen": [
+   2590156,
+   12336233
+  ],
+  "enden": [
+   [
+    45.4686,
+    9.175,
+    "Milano Cadorna"
+   ],
+   [
+    45.4523,
+    8.6267,
+    "Novara Nord"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_R22": {
+  "id": "train_Trenord_R22",
+  "label": "R22",
+  "color": "69bd51",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "69bd51",
+  "mitte": [
+   45.6494,
+   8.9957
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno R22: Milano Cadorna => Varese Nord",
+   "Treno R22: Varese Nord => Milano Cadorna"
+  ],
+  "relationen": [
+   2590900,
+   12858013
+  ],
+  "enden": [
+   [
+    45.4686,
+    9.1749,
+    "Milano Cadorna"
+   ],
+   [
+    45.8185,
+    8.8342,
+    "Varese Nord"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_S7": {
+  "id": "train_Trenord_S7",
+  "label": "S7",
+  "color": "ed2a81",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "STIBM",
+  "osm_farbe": "ed2a81",
+  "mitte": [
+   45.6892,
+   9.2615
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno S7: Milano Porta Garibaldi => Lecco",
+   "Treno S7: Lecco => Milano Porta Garibaldi"
+  ],
+  "relationen": [
+   11479762,
+   11479780
+  ],
+  "enden": [
+   [
+    45.4871,
+    9.1836,
+    "Via Farini - Via Ferrari"
+   ],
+   [
+    45.8564,
+    9.3936,
+    "Lecco"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_R17": {
+  "id": "train_Trenord_R17",
+  "label": "R17",
+  "color": "69bd51",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "69bd51",
+  "mitte": [
+   45.6355,
+   9.0255
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno R17: Milano Cadorna => Como Lago",
+   "Treno R17: Como Lago => Milano Cadorna"
+  ],
+  "relationen": [
+   12316592,
+   12316594
+  ],
+  "enden": [
+   [
+    45.4686,
+    9.175,
+    "Milano Cadorna"
+   ],
+   [
+    45.8143,
+    9.0838,
+    "Como Nord Lago"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_RE1": {
+  "id": "train_Trenord_RE1",
+  "label": "RE1",
+  "color": "ee3338",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "ee3338",
+  "mitte": [
+   45.726,
+   8.894
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno RE1: Laveno Mombello Lago => Milano Cadorna",
+   "Treno RE1: Milano Cadorna => Laveno Mombello Lago"
+  ],
+  "relationen": [
+   12858009,
+   12858010
+  ],
+  "enden": [
+   [
+    45.9084,
+    8.6183,
+    "Laveno Mombello Lago"
+   ],
+   [
+    45.4685,
+    9.1749,
+    "Milano Cadorna"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_RE4": {
+  "id": "train_Trenord_RE4",
+  "label": "RE4",
+  "color": "ee3338",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "ee3338",
+  "mitte": [
+   45.7279,
+   8.6315
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno RE4: Milano Centrale => Domodossola",
+   "Treno RE4: Domodossola => Milano Centrale"
+  ],
+  "relationen": [
+   14433201,
+   14433202
+  ],
+  "enden": [
+   [
+    45.488,
+    9.205,
+    "Milano Centrale"
+   ],
+   [
+    46.1153,
+    8.297,
+    "Domodossola"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_RE8": {
+  "id": "train_Trenord_RE8",
+  "label": "RE8",
+  "color": "ee3338",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "ee3338",
+  "mitte": [
+   46.1191,
+   9.3486
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno RE8: Tirano => Milano Centrale",
+   "Treno RE8: Milano Centrale => Tirano"
+  ],
+  "relationen": [
+   17478506,
+   17478507
+  ],
+  "enden": [
+   [
+    46.2153,
+    10.1675,
+    "Tirano"
+   ],
+   [
+    45.4864,
+    9.2042,
+    "Milano Centrale"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_R18": {
+  "id": "train_Trenord_R18",
+  "label": "R18",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "Servizio ferroviario regionale della Lombardia",
+  "osm_farbe": null,
+  "mitte": [
+   45.7519,
+   9.16
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno R18: Como San Giovanni => Molteno",
+   "Treno R18: Molteno => Como San Giovanni"
+  ],
+  "relationen": [
+   21660030,
+   21660031
+  ],
+  "enden": [
+   [
+    45.8088,
+    9.0727,
+    "Como San Giovanni"
+   ],
+   [
+    45.7811,
+    9.3017,
+    "Molteno"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_RE5": {
+  "id": "train_Trenord_RE5",
+  "label": "RE5",
+  "color": "ee3338",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "ee3338",
+  "mitte": [
+   45.6267,
+   8.8486
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno RE5: Milano Porta Garibaldi => Porto Ceresio",
+   "Treno RE5: Porto Ceresio => Milano Porta Garibaldi"
+  ],
+  "relationen": [
+   21667984,
+   21667985
+  ],
+  "enden": [
+   [
+    45.4846,
+    9.1865,
+    "Milano Porta Garibaldi (superficie)"
+   ],
+   [
+    45.9037,
+    8.9004,
+    "Porto Ceresio"
+   ],
+   [
+    45.4847,
+    9.1865,
+    "Milano Porta Garibaldi (superficie)"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ },
+ "train_Trenord_R23": {
+  "id": "train_Trenord_R23",
+  "label": "R23",
+  "color": "69bd51",
+  "farbquelle": "OSM",
+  "mode": "train",
+  "route": "train",
+  "betreiber": "Trenord",
+  "network": "SFR",
+  "osm_farbe": "69bd51",
+  "mitte": [
+   45.6176,
+   8.8629
+  ],
+  "betreiber_osm": [
+   "Trenord"
+  ],
+  "namen": [
+   "Treno R23: Milano Porta Garibaldi => Arona",
+   "Treno R23: Arona => Milano Porta Garibaldi"
+  ],
+  "relationen": [
+   21734051,
+   21734052
+  ],
+  "enden": [
+   [
+    45.485,
+    9.1868,
+    "Milano Porta Garibaldi (superficie)"
+   ],
+   [
+    45.7554,
+    8.5591,
+    "Arona"
+   ],
+   [
+    45.7555,
+    8.5592,
+    "Arona"
+   ]
+  ],
+  "verlauf": "OSM",
+  "link": "https://www.trenord.it/"
+ }
+}

@@ -1,0 +1,9872 @@
+{
+ "bus_Autolinee_Varesine_A": {
+  "id": "bus_Autolinee_Varesine_A",
+  "label": "A",
+  "color": "ff0000",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8077,
+   8.8333
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus A: Biumo Superiore-Capolago"
+  ],
+  "relationen": [
+   -2000001,
+   -2000002
+  ],
+  "enden": [
+   [
+    45.8254,
+    8.8291,
+    "Varese, Litta,Biumo Superiore"
+   ],
+   [
+    45.7936,
+    8.8077,
+    "Varese, Fe',Capolago"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_C": {
+  "id": "bus_Autolinee_Varesine_C",
+  "label": "C",
+  "color": "0080ff",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8174,
+   8.8271
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus C: Sacro Monte - Bizzozero (Nabresina)"
+  ],
+  "relationen": [
+   -2000003,
+   -2000004,
+   -2000005,
+   -2000006,
+   -2000007,
+   -2000008,
+   -2000009,
+   -2000010
+  ],
+  "enden": [
+   [
+    45.7939,
+    8.853,
+    "Varese, Generoso/Nabresina,Bizzozero"
+   ],
+   [
+    45.8504,
+    8.7947,
+    "Varese, Montanari/Velate,Prima Cappella"
+   ],
+   [
+    45.8502,
+    8.7948,
+    "Varese, Montanari,Prima Cappella"
+   ],
+   [
+    45.8638,
+    8.7918,
+    "Varese, Pogliaghi,S.Monte"
+   ],
+   [
+    45.8584,
+    8.7879,
+    "Varese, Stazione Funicolare Vellone"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_B": {
+  "id": "bus_Autolinee_Varesine_B",
+  "label": "B",
+  "color": "008000",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8163,
+   8.8312
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus B: Corridoni-Sangallo"
+  ],
+  "relationen": [
+   -2000011,
+   -2000012
+  ],
+  "enden": [
+   [
+    45.8066,
+    8.8061,
+    "Varese, Corridoni,piazzale capolinea"
+   ],
+   [
+    45.8376,
+    8.8216,
+    "Varese, Borromini/Sangallo"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V154": {
+  "id": "bus_Autolinee_Varesine_V154",
+  "label": "V154",
+  "color": "808080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.992,
+   8.7752
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V154: Luino-Cremenaga-Lavena Ponte Tresa"
+  ],
+  "relationen": [
+   -2000013,
+   -2000014,
+   -2000015,
+   -2000016,
+   -2000017,
+   -2000018,
+   -2000019,
+   -2000020
+  ],
+  "enden": [
+   [
+    45.9883,
+    8.8135,
+    "Cremenaga, Provinciale fr. Avigno"
+   ],
+   [
+    45.9974,
+    8.7377,
+    "Luino, Marconi,Stazione FS"
+   ],
+   [
+    45.9883,
+    8.8134,
+    "Cremenaga, Provinciale/Avigno"
+   ],
+   [
+    45.9585,
+    8.8715,
+    "Lavena P.T., Zanzi,capolinea"
+   ],
+   [
+    46.003,
+    8.7588,
+    "Luino, Cervinia fr. ISIS,Luino Scuole"
+   ],
+   [
+    45.9689,
+    8.8515,
+    "L. Ponte Tresa, Crocetta 3"
+   ],
+   [
+    45.9595,
+    8.8611,
+    "Lavena P.T., Pezzalunga,scuola primaria"
+   ],
+   [
+    45.9668,
+    8.8535,
+    "L. Ponte Tresa, Varese,centro anziani"
+   ],
+   [
+    46.0049,
+    8.7492,
+    "Luino, Menotti fr.2A,Luino Scuole"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V151": {
+  "id": "bus_Autolinee_Varesine_V151",
+  "label": "V151",
+  "color": "ff00ff",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0039,
+   8.7743
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V151: Luino-Agra-Curiglia"
+  ],
+  "relationen": [
+   -2000021,
+   -2000022,
+   -2000023,
+   -2000024,
+   -2000025,
+   -2000026,
+   -2000027,
+   -2000028
+  ],
+  "enden": [
+   [
+    46.0013,
+    8.74,
+    "Luino, Dante fr. 9-17"
+   ],
+   [
+    46.0337,
+    8.773,
+    "Agra, Pasquinelli,deposito bus"
+   ],
+   [
+    46.0337,
+    8.773,
+    "Agra, Pasquinelli,monumento"
+   ],
+   [
+    46.0013,
+    8.7404,
+    "Luino, Dante 9"
+   ],
+   [
+    46.0606,
+    8.8035,
+    "Curiglia con Monteviasco, Municipio"
+   ],
+   [
+    46.003,
+    8.7588,
+    "Luino, Cervinia fr. ISIS,Luino Scuole"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V152": {
+  "id": "bus_Autolinee_Varesine_V152",
+  "label": "V152",
+  "color": "008080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0147,
+   8.7509
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V152: Luino - Maccagno - Biegno"
+  ],
+  "relationen": [
+   -2000029,
+   -2000030,
+   -2000031,
+   -2000032,
+   -2000033,
+   -2000034,
+   -2000035,
+   -2000036
+  ],
+  "enden": [
+   [
+    46.0434,
+    8.738,
+    "Maccagno, Vittorio Veneto,Stazione FS"
+   ],
+   [
+    46.0013,
+    8.7404,
+    "Luino, Dante 9"
+   ],
+   [
+    46.0013,
+    8.74,
+    "Luino, Dante fr. 9-17"
+   ],
+   [
+    46.0832,
+    8.8146,
+    "Maccagno, SPVA5,parcheggio Biegno"
+   ],
+   [
+    46.1036,
+    8.7556,
+    "Maccagno, Europa,dogana italiana Zenna"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V147": {
+  "id": "bus_Autolinee_Varesine_V147",
+  "label": "V147",
+  "color": "c0c0c0",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.863,
+   8.9091
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V147: Clivio - Bisuschio"
+  ],
+  "relationen": [
+   -2000037,
+   -2000038,
+   -2000039,
+   -2000040,
+   -2000041
+  ],
+  "enden": [
+   [
+    45.8744,
+    8.8834,
+    "Bisuschio, Roma,scuole superiori"
+   ],
+   [
+    45.8642,
+    8.9308,
+    "Clivio, Scarpazza,parcheggio,ex deposito"
+   ],
+   [
+    45.8642,
+    8.9308,
+    "Clivio, Scarpazza fr. parcheggio,ex dep."
+   ],
+   [
+    45.8182,
+    8.8869,
+    "Cantello, Turconi 28"
+   ],
+   [
+    45.8619,
+    8.9179,
+    "Saltrio, Molino di Sopra,scuole medie"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V110": {
+  "id": "bus_Autolinee_Varesine_V110",
+  "label": "V110",
+  "color": "ff8040",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9308,
+   8.8169
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V110: Varese-Ganna-Luino con diramazioni"
+  ],
+  "relationen": [
+   -2000042,
+   -2000043,
+   -2000044,
+   -2000045,
+   -2000046
+  ],
+  "enden": [
+   [
+    45.9974,
+    8.7377,
+    "Luino, Marconi,Stazione FS"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ],
+   [
+    45.9231,
+    8.8213,
+    "Valganna, Stazione,Autostazione Ghirla"
+   ],
+   [
+    45.934,
+    8.7846,
+    "Ferrera di Varese, Roma,capolinea"
+   ],
+   [
+    46.003,
+    8.7588,
+    "Luino, Cervinia fr. ISIS,Luino Scuole"
+   ],
+   [
+    45.9667,
+    8.84,
+    "Cadegliano Viconago, Gosce'/Roma"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V111": {
+  "id": "bus_Autolinee_Varesine_V111",
+  "label": "V111",
+  "color": "ff0000",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9556,
+   8.8372
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V111: Ghirla - Lavena Ponte Tresa"
+  ],
+  "relationen": [
+   -2000047,
+   -2000048,
+   -2000049,
+   -2000050,
+   -2000051,
+   -2000052,
+   -2000053,
+   -2000054
+  ],
+  "enden": [
+   [
+    45.9231,
+    8.8213,
+    "Valganna, Stazione,Autostazione Ghirla"
+   ],
+   [
+    45.9585,
+    8.8715,
+    "Lavena P.T., Zanzi,capolinea"
+   ],
+   [
+    45.952,
+    8.8374,
+    "Marchirolo, Pella fr. acquedotto"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V115": {
+  "id": "bus_Autolinee_Varesine_V115",
+  "label": "V115",
+  "color": "008080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9261,
+   8.7672
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V115: Luino - Cittiglio - Laveno Mombello"
+  ],
+  "relationen": [
+   -2000055,
+   -2000056,
+   -2000057,
+   -2000058,
+   -2000059,
+   -2000060,
+   -2000061,
+   -2000062
+  ],
+  "enden": [
+   [
+    45.9974,
+    8.7377,
+    "Luino, Marconi,Stazione FS"
+   ],
+   [
+    45.8925,
+    8.6678,
+    "Cittiglio, Binda/Marconi,Stazione FN"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V120": {
+  "id": "bus_Autolinee_Varesine_V120",
+  "label": "V120",
+  "color": "804000",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8442,
+   8.6895
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V120: Varese - Angera - Sesto Calende"
+  ],
+  "relationen": [
+   -2000063,
+   -2000064,
+   -2000065,
+   -2000066,
+   -2000067,
+   -2000068,
+   -2000069,
+   -2000070
+  ],
+  "enden": [
+   [
+    45.7706,
+    8.5694,
+    "Angera, Della Vittoria,Imbarcadero"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ],
+   [
+    45.7262,
+    8.6292,
+    "Sesto Calende, Stazione FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V121": {
+  "id": "bus_Autolinee_Varesine_V121",
+  "label": "V121",
+  "color": "400080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8386,
+   8.7066
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V121: Varese - Biandronno - Osmate/Ispra JRC"
+  ],
+  "relationen": [
+   -2000071,
+   -2000072,
+   -2000073,
+   -2000074,
+   -2000075,
+   -2000076,
+   -2000077,
+   -2000078
+  ],
+  "enden": [
+   [
+    45.7894,
+    8.6591,
+    "Osmate, Marconi,lavatoio"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ],
+   [
+    45.7894,
+    8.6591,
+    "Osmate, Marconi fr. lavatoio"
+   ],
+   [
+    45.8412,
+    8.6967,
+    "Bardello, Marconi 26,deposito bus"
+   ],
+   [
+    45.803,
+    8.6298,
+    "Ispra, Fermi,JRC Euratom,Cadrezzate"
+   ],
+   [
+    45.8494,
+    8.704,
+    "Gavirate, dei Gelsomini,distretto scol."
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V123": {
+  "id": "bus_Autolinee_Varesine_V123",
+  "label": "V123",
+  "color": "ff8040",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7963,
+   8.715
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V123: Varese - Ternate - Sesto Calende"
+  ],
+  "relationen": [
+   -2000079,
+   -2000080,
+   -2000081,
+   -2000082,
+   -2000083,
+   -2000084,
+   -2000085,
+   -2000086
+  ],
+  "enden": [
+   [
+    45.7262,
+    8.6292,
+    "Sesto Calende, Stazione FS"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ],
+   [
+    45.7741,
+    8.7037,
+    "Varano Borghi, Matteotti fr. Contini"
+   ],
+   [
+    45.774,
+    8.7036,
+    "Varano Borghi, Matteotti/Contini"
+   ],
+   [
+    45.7439,
+    8.6867,
+    "Vergiate, Rosselli fr. cimitero,Corgeno"
+   ],
+   [
+    45.7861,
+    8.7357,
+    "Inarzo, 18 Marzo 1958 fr. Municipio"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V124": {
+  "id": "bus_Autolinee_Varesine_V124",
+  "label": "V124",
+  "color": "0080ff",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7841,
+   8.7581
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V124: Varese - Azzate - Daverio - Villadosia"
+  ],
+  "relationen": [
+   -2000087,
+   -2000088,
+   -2000089,
+   -2000090,
+   -2000091,
+   -2000092,
+   -2000093,
+   -2000094
+  ],
+  "enden": [
+   [
+    45.7514,
+    8.7286,
+    "Casale Litta, Marconi,Villadosia"
+   ],
+   [
+    45.7734,
+    8.7902,
+    "Azzate, XXV Aprile,capolinea"
+   ],
+   [
+    45.7743,
+    8.7711,
+    "Daverio, Roma 53,parcheggio Municipio"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V125": {
+  "id": "bus_Autolinee_Varesine_V125",
+  "label": "V125",
+  "color": "c0c0c0",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.722,
+   8.6954
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V125: Varese - Sesto Calende - Arona"
+  ],
+  "relationen": [
+   -2000095,
+   -2000096,
+   -2000097,
+   -2000098,
+   -2000099,
+   -2000100,
+   -2000101,
+   -2000102
+  ],
+  "enden": [
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ],
+   [
+    45.7559,
+    8.5598,
+    "Arona, Duca d'Aosta,Stazione FS"
+   ],
+   [
+    45.7729,
+    8.8272,
+    "Gazzada Schianno, Morazzone,Scuole"
+   ],
+   [
+    45.7214,
+    8.6939,
+    "Vergiate, Roma 2/Matteotti,chiesa"
+   ],
+   [
+    45.786,
+    8.6989,
+    "Ternate, Mazzini 5-7,distributore Chalet"
+   ],
+   [
+    45.7262,
+    8.6292,
+    "Sesto Calende, Stazione FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V130": {
+  "id": "bus_Autolinee_Varesine_V130",
+  "label": "V130",
+  "color": "008080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7645,
+   8.8285
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V130: Varese - Castelseprio"
+  ],
+  "relationen": [
+   -2000103,
+   -2000104,
+   -2000105,
+   -2000106,
+   -2000107,
+   -2000108,
+   -2000109,
+   -2000110
+  ],
+  "enden": [
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ],
+   [
+    45.7166,
+    8.8598,
+    "Castelseprio, S. Giuseppe"
+   ],
+   [
+    45.7248,
+    8.8373,
+    "Carnago, Postcastello 9"
+   ],
+   [
+    45.7197,
+    8.8144,
+    "Solbiate Arno, Madonnina 2/Manzoni"
+   ],
+   [
+    45.7209,
+    8.8425,
+    "Carnago, Roma,cimitero"
+   ],
+   [
+    45.7041,
+    8.9069,
+    "Tradate, Tornaghi,Scuole Curie"
+   ],
+   [
+    45.7206,
+    8.8427,
+    "Carnago, Roma fr. cimitero"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_D": {
+  "id": "bus_Autolinee_Varesine_D",
+  "label": "D",
+  "color": "808000",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7881,
+   8.8258
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus D: Varese-Azzate"
+  ],
+  "relationen": [
+   -2000111,
+   -2000112
+  ],
+  "enden": [
+   [
+    45.7734,
+    8.7902,
+    "Azzate, XXV Aprile,capolinea"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_M": {
+  "id": "bus_Autolinee_Varesine_M",
+  "label": "M",
+  "color": "ff8040",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8319,
+   8.796
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus M: Varese-Morosolo"
+  ],
+  "relationen": [
+   -2000113,
+   -2000114,
+   -2000115
+  ],
+  "enden": [
+   [
+    45.8254,
+    8.7632,
+    "Casciago, S.Martino,piazzale,Morosolo"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_H": {
+  "id": "bus_Autolinee_Varesine_H",
+  "label": "H",
+  "color": "ff00ff",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8202,
+   8.8326
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus H: Montello - San Fermo"
+  ],
+  "relationen": [
+   -2000116,
+   -2000117,
+   -2000118,
+   -2000119,
+   -2000120,
+   -2000121
+  ],
+  "enden": [
+   [
+    45.8318,
+    8.8458,
+    "Varese, Rovereto,S.Fermo"
+   ],
+   [
+    45.8315,
+    8.8095,
+    "Varese, Montello/Mameli,Scuola Europea"
+   ],
+   [
+    45.8457,
+    8.8254,
+    "Varese, Olona,Mulini Grassi"
+   ],
+   [
+    45.8391,
+    8.7973,
+    "Varese, Oriani,Avigno"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_P": {
+  "id": "bus_Autolinee_Varesine_P",
+  "label": "P",
+  "color": "ffff00",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8217,
+   8.8246
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus P: Olona-Velate"
+  ],
+  "relationen": [
+   -2000122,
+   -2000123
+  ],
+  "enden": [
+   [
+    45.8457,
+    8.8254,
+    "Varese, Olona,Mulini Grassi"
+   ],
+   [
+    45.8459,
+    8.7917,
+    "Varese, S.Stefano,Velate"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_CF": {
+  "id": "bus_Autolinee_Varesine_CF",
+  "label": "CF",
+  "color": "ffff00",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8587,
+   8.7775
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus CF: Sacro Monte - Campo dei Fiori"
+  ],
+  "relationen": [
+   -2000124,
+   -2000125,
+   -2000126
+  ],
+  "enden": [
+   [
+    45.8656,
+    8.7792,
+    "Varese, Campo Dei Fiori,Grand Hotel"
+   ],
+   [
+    45.8638,
+    8.7918,
+    "Varese, Pogliaghi,S.Monte"
+   ],
+   [
+    45.8504,
+    8.7947,
+    "Varese, Montanari/Velate,Prima Cappella"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V145": {
+  "id": "bus_Autolinee_Varesine_V145",
+  "label": "V145",
+  "color": "00ffff",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8225,
+   8.8951
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V145: Varese - Cantello - Clivio"
+  ],
+  "relationen": [
+   -2000127,
+   -2000128,
+   -2000129,
+   -2000130
+  ],
+  "enden": [
+   [
+    45.8642,
+    8.9308,
+    "Clivio, Scarpazza fr. parcheggio,ex dep."
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ],
+   [
+    45.8642,
+    8.9308,
+    "Clivio, Scarpazza,parcheggio,ex deposito"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_N": {
+  "id": "bus_Autolinee_Varesine_N",
+  "label": "N",
+  "color": "ff8040",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8139,
+   8.8086
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus N: Calcinate del Pesce - Belforte/Cascina Mentasti"
+  ],
+  "relationen": [
+   -2000131,
+   -2000132,
+   -2000133,
+   -2000134
+  ],
+  "enden": [
+   [
+    45.8147,
+    8.7626,
+    "Varese, Ponti,Calcinate del Pesce"
+   ],
+   [
+    45.8131,
+    8.8613,
+    "Varese, Monte Nero,Cascina Mentasti,MCTC"
+   ],
+   [
+    45.8088,
+    8.8563,
+    "Varese, Belforte,Cimitero"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_E": {
+  "id": "bus_Autolinee_Varesine_E",
+  "label": "E",
+  "color": "400080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8177,
+   8.8262
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus E: Avigno/Palasport - Bizzozero"
+  ],
+  "relationen": [
+   -2000135,
+   -2000136,
+   -2000137,
+   -2000138,
+   -2000139,
+   -2000140
+  ],
+  "enden": [
+   [
+    45.7844,
+    8.8537,
+    "Varese, Per Lozza,Bizzozero"
+   ],
+   [
+    45.8391,
+    8.7973,
+    "Varese, Oriani,Avigno"
+   ],
+   [
+    45.8367,
+    8.8046,
+    "Varese, Piatti,Palasport"
+   ],
+   [
+    45.8459,
+    8.7917,
+    "Varese, S.Stefano,Velate"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V119": {
+  "id": "bus_Autolinee_Varesine_V119",
+  "label": "V119",
+  "color": "ff0000",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8857,
+   8.7045
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V119: Gavirate-Gemonio-Sangiano-Turro dir.Laveno"
+  ],
+  "relationen": [
+   -2000141,
+   -2000142,
+   -2000143,
+   -2000144,
+   -2000145,
+   -2000146
+  ],
+  "enden": [
+   [
+    45.8494,
+    8.704,
+    "Gavirate, dei Gelsomini,distretto scol."
+   ],
+   [
+    45.9043,
+    8.7326,
+    "Cuveglio, Batt. S.Martino/Verdi,Canonica"
+   ],
+   [
+    45.8462,
+    8.6285,
+    "Monvalle, Trento 4,Turro"
+   ],
+   [
+    45.8462,
+    8.6286,
+    "Monvalle, Trento/Monte Nero/Roma,Turro"
+   ],
+   [
+    45.8414,
+    8.7138,
+    "Gavirate, al Lido/Ticino,posta"
+   ],
+   [
+    45.8452,
+    8.7142,
+    "Gavirate, XXV Aprile,Stazione FN,centro"
+   ],
+   [
+    45.8391,
+    8.7074,
+    "Gavirate, Ticino/Vignacce"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V113": {
+  "id": "bus_Autolinee_Varesine_V113",
+  "label": "V113",
+  "color": "ff00ff",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8463,
+   8.8028
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V113: Varese - Brinzio - Cuveglio/Rancio Valcuvia"
+  ],
+  "relationen": [
+   -2000147,
+   -2000148,
+   -2000149,
+   -2000150,
+   -2000151,
+   -2000152,
+   -2000153,
+   -2000154
+  ],
+  "enden": [
+   [
+    45.888,
+    8.7904,
+    "Brinzio, Indipendenza 5,Municipio"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ],
+   [
+    45.8881,
+    8.7907,
+    "Brinzio, Indipendenza fr. 5,fr.Municipio"
+   ],
+   [
+    45.9043,
+    8.7326,
+    "Cuveglio, Batt. S.Martino/Verdi,Canonica"
+   ],
+   [
+    45.9116,
+    8.7932,
+    "Bedero Valcuvia, Zamaroni/Milano"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V115D": {
+  "id": "bus_Autolinee_Varesine_V115D",
+  "label": "V115D",
+  "color": "008080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8814,
+   8.6279
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V115D: V115 Diramazione"
+  ],
+  "relationen": [
+   -2000155,
+   -2000156,
+   -2000157,
+   -2000158
+  ],
+  "enden": [
+   [
+    45.9085,
+    8.6191,
+    "Laveno M., Garibaldi 8,Stazione FN"
+   ],
+   [
+    45.8925,
+    8.6678,
+    "Cittiglio, Binda/Marconi,Stazione FN"
+   ],
+   [
+    45.8782,
+    8.6732,
+    "Gemonio, Verdi,Stazione FN"
+   ],
+   [
+    45.8784,
+    8.6731,
+    "Gemonio, Verdi fr. Stazione FN"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V153": {
+  "id": "bus_Autolinee_Varesine_V153",
+  "label": "V153",
+  "color": "000080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9869,
+   8.7166
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V153: Luino - Porto Valtravaglia - Calde' - Laveno"
+  ],
+  "relationen": [
+   -2000159,
+   -2000160,
+   -2000161,
+   -2000162,
+   -2000163,
+   -2000164,
+   -2000165,
+   -2000166
+  ],
+  "enden": [
+   [
+    46.0013,
+    8.74,
+    "Luino, Dante fr. 9-17"
+   ],
+   [
+    45.9491,
+    8.6805,
+    "Castelveccana, Municipio,Nasca"
+   ],
+   [
+    46.0013,
+    8.7404,
+    "Luino, Dante 9"
+   ],
+   [
+    45.9974,
+    8.7377,
+    "Luino, Marconi,Stazione FS"
+   ],
+   [
+    45.9085,
+    8.6191,
+    "Laveno M., Garibaldi 8,Stazione FN"
+   ],
+   [
+    46.003,
+    8.7588,
+    "Luino, Cervinia fr. ISIS,Luino Scuole"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V150": {
+  "id": "bus_Autolinee_Varesine_V150",
+  "label": "V150",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9938,
+   8.7568
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V150: circolare Luino"
+  ],
+  "relationen": [
+   -2000167,
+   -2000168
+  ],
+  "enden": [
+   [
+    46.0013,
+    8.74,
+    "Luino, Dante fr. 9-17"
+   ],
+   [
+    46.0013,
+    8.7404,
+    "Luino, Dante 9"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/"
+ },
+ "bus_Autolinee_Varesine_V135": {
+  "id": "bus_Autolinee_Varesine_V135",
+  "label": "V135",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7519,
+   8.8777
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V135: Varese-Gornate Olona-Tradate"
+  ],
+  "relationen": [
+   -2000169,
+   -2000170,
+   -2000171,
+   -2000172,
+   -2000173,
+   -2000174,
+   -2000175,
+   -2000176
+  ],
+  "enden": [
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ],
+   [
+    45.7106,
+    8.9055,
+    "Tradate, Piave,Stazione FN,capolinea"
+   ],
+   [
+    45.7206,
+    8.8427,
+    "Carnago, Roma fr. cimitero"
+   ],
+   [
+    45.7041,
+    8.9069,
+    "Tradate, Tornaghi,Scuole Curie"
+   ],
+   [
+    45.7209,
+    8.8425,
+    "Carnago, Roma,cimitero"
+   ],
+   [
+    45.7166,
+    8.8598,
+    "Castelseprio, S. Giuseppe"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/"
+ },
+ "bus_Autolinee_Varesine_L": {
+  "id": "bus_Autolinee_Varesine_L",
+  "label": "L",
+  "color": "80ff00",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8522,
+   8.8395
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus L: Varese-Bisuschio"
+  ],
+  "relationen": [
+   -2000177,
+   -2000178,
+   -2000179,
+   -2000180
+  ],
+  "enden": [
+   [
+    45.8744,
+    8.8834,
+    "Bisuschio, Roma,scuole superiori"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ],
+   [
+    45.8611,
+    8.8826,
+    "Arcisate, Vittoria,Brenno Useria"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_G": {
+  "id": "bus_Autolinee_Varesine_G",
+  "label": "G",
+  "color": "00ffff",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8142,
+   8.8371
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus G: P.zza Trieste - Cimitero Giubiano"
+  ],
+  "relationen": [
+   -2000181
+  ],
+  "enden": [
+   [
+    45.8165,
+    8.8324,
+    "Varese, Trieste,Stazione FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V156": {
+  "id": "bus_Autolinee_Varesine_V156",
+  "label": "V156",
+  "color": "ffff00",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9888,
+   8.7539
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V156: Luino - Montegrino - Bosco V."
+  ],
+  "relationen": [
+   -2000182,
+   -2000183,
+   -2000184,
+   -2000185,
+   -2000186,
+   -2000187,
+   -2000188,
+   -2000189
+  ],
+  "enden": [
+   [
+    45.9597,
+    8.7762,
+    "MontegrinoV, Risorgimento bv.Castendallo"
+   ],
+   [
+    46.0013,
+    8.7404,
+    "Luino, Dante 9"
+   ],
+   [
+    46.0013,
+    8.74,
+    "Luino, Dante fr. 9-17"
+   ],
+   [
+    45.9974,
+    8.7377,
+    "Luino, Marconi,Stazione FS"
+   ],
+   [
+    45.9487,
+    8.767,
+    "Mesenzana, Provinciale bv. Malpensata"
+   ],
+   [
+    46.003,
+    8.7588,
+    "Luino, Cervinia fr. ISIS,Luino Scuole"
+   ],
+   [
+    45.9484,
+    8.7669,
+    "Mesenzana, Provinciale fr. bv Malpensata"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_AB": {
+  "id": "bus_Autolinee_Varesine_AB",
+  "label": "AB",
+  "color": "808080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8163,
+   8.8312
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus AB: Sangallo - Capolago - Biumo Superiore - Corridoni"
+  ],
+  "relationen": [
+   -2000190,
+   -2000191,
+   -2000192
+  ],
+  "enden": [
+   [
+    45.8066,
+    8.8061,
+    "Varese, Corridoni,piazzale capolinea"
+   ],
+   [
+    45.8376,
+    8.8216,
+    "Varese, Borromini/Sangallo"
+   ],
+   [
+    45.8254,
+    8.8291,
+    "Varese, Litta,Biumo Superiore"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V128": {
+  "id": "bus_Autolinee_Varesine_V128",
+  "label": "V128",
+  "color": "ff8040",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.856,
+   8.6225
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V128: Laveno - Leggiuno - Monvalle - Ispra JRC"
+  ],
+  "relationen": [
+   -2000193,
+   -2000194,
+   -2000195,
+   -2000196,
+   -2000197,
+   -2000198
+  ],
+  "enden": [
+   [
+    45.803,
+    8.6298,
+    "Ispra, Fermi,JRC Euratom,Cadrezzate"
+   ],
+   [
+    45.9085,
+    8.6191,
+    "Laveno M., Garibaldi 8,Stazione FN"
+   ],
+   [
+    45.798,
+    8.6445,
+    "Cadrezzate, Davi/Marconi"
+   ],
+   [
+    45.8494,
+    8.704,
+    "Gavirate, dei Gelsomini,distretto scol."
+   ],
+   [
+    45.8287,
+    8.6508,
+    "Brebbia, Matteotti,chiesa"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V129": {
+  "id": "bus_Autolinee_Varesine_V129",
+  "label": "V129",
+  "color": "804000",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8276,
+   8.6719
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V129: Gavirate - Malgesso"
+  ],
+  "relationen": [
+   -2000199,
+   -2000200,
+   -2000201
+  ],
+  "enden": [
+   [
+    45.8412,
+    8.6967,
+    "Bardello, Marconi 26,deposito bus"
+   ],
+   [
+    45.8494,
+    8.704,
+    "Gavirate, dei Gelsomini,distretto scol."
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V146": {
+  "id": "bus_Autolinee_Varesine_V146",
+  "label": "V146",
+  "color": "400080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8975,
+   8.8803
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V146: Varese-Bisuschio-Cuasso al Monte dir.Ponte Tresa"
+  ],
+  "relationen": [
+   -2000202,
+   -2000203,
+   -2000204,
+   -2000205,
+   -2000206,
+   -2000207,
+   -2000208,
+   -2000209
+  ],
+  "enden": [
+   [
+    45.8744,
+    8.8834,
+    "Bisuschio, Roma,scuole superiori"
+   ],
+   [
+    45.9056,
+    8.8721,
+    "Cuasso al M., Pian Cavagnano fr. 4,dep."
+   ],
+   [
+    45.9668,
+    8.8535,
+    "L. Ponte Tresa, Varese,centro anziani"
+   ],
+   [
+    45.9652,
+    8.8585,
+    "Lavena P. Tresa, Ungheria,Staz. Autol."
+   ],
+   [
+    45.9056,
+    8.8723,
+    "Cuasso al M., Pian Cavagnano 4 fr. dep."
+   ],
+   [
+    45.8926,
+    8.8798,
+    "Cuasso al M., Crocetta,Cuasso al Piano"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, Kennedy,Autostazione"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_V117": {
+  "id": "bus_Autolinee_Varesine_V117",
+  "label": "V117",
+  "color": "0080ff",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9315,
+   8.8378
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus V117: Ghirla-Marzio"
+  ],
+  "relationen": [
+   -2000210,
+   -2000211
+  ],
+  "enden": [
+   [
+    45.9231,
+    8.8213,
+    "Valganna, Stazione,Autostazione Ghirla"
+   ],
+   [
+    45.938,
+    8.858,
+    "Marzio, Berini,capolinea"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_Z": {
+  "id": "bus_Autolinee_Varesine_Z",
+  "label": "Z",
+  "color": "400080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8187,
+   8.8252
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus Z: Bregazzana - Calcinate degli Origoni"
+  ],
+  "relationen": [
+   -2000212,
+   -2000213,
+   -2000214
+  ],
+  "enden": [
+   [
+    45.8474,
+    8.8211,
+    "Varese, Mondino,Cimitero Bregazzana"
+   ],
+   [
+    45.8198,
+    8.7873,
+    "Varese, Pesa,Calcinate degli Origoni"
+   ],
+   [
+    45.8165,
+    8.8324,
+    "Varese, Trieste,Stazione FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_Autolinee_Varesine_O": {
+  "id": "bus_Autolinee_Varesine_O",
+  "label": "O",
+  "color": "000080",
+  "farbquelle": "Betreiber (GTFS)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Autolinee Varesine",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8063,
+   8.8472
+  ],
+  "betreiber_osm": [
+   "Autolinee Varesine"
+  ],
+  "namen": [
+   "Bus O: P.zza Trieste - Ospedale Circolo"
+  ],
+  "relationen": [
+   -2000215
+  ],
+  "enden": [
+   [
+    45.8174,
+    8.8273,
+    "Varese, Moro/S.Giuseppe,INPS"
+   ],
+   [
+    45.8175,
+    8.8269,
+    "Varese, Moro fr. INPS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.varesine.it/",
+  "farbe_fest": true
+ },
+ "bus_ASF_Como_Stadt_C175": {
+  "id": "bus_ASF_Como_Stadt_C175",
+  "label": "C175",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Como (Stadt)",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8113,
+   9.011
+  ],
+  "betreiber_osm": [
+   "ASF Como (Stadt)"
+  ],
+  "namen": [
+   "Bus C175: Como - Ronago - Uggiate"
+  ],
+  "relationen": [
+   -2000216,
+   -2000217,
+   -2000218,
+   -2000219,
+   -2000220,
+   -2000221,
+   -2000222,
+   -2000223
+  ],
+  "enden": [
+   [
+    45.8114,
+    9.0857,
+    "Como - Popolo/V.le Lecco"
+   ],
+   [
+    45.8234,
+    8.9593,
+    "Uggiate - Piazza V. Emanuele"
+   ],
+   [
+    45.8236,
+    8.9595,
+    "Uggiate - Piazza V. Emanuele"
+   ],
+   [
+    45.8219,
+    8.914,
+    "Rodero - Piazza Libertà"
+   ],
+   [
+    45.8109,
+    9.0079,
+    "Parè - via san fermo 10"
+   ],
+   [
+    45.8285,
+    8.9926,
+    "Ronago - Via Dei Prati"
+   ],
+   [
+    45.8273,
+    8.9511,
+    "Canova - Via Roma"
+   ],
+   [
+    45.8252,
+    8.958,
+    "Uggiate - Via Roma - Scuole"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Como_Stadt_N11": {
+  "id": "bus_ASF_Como_Stadt_N11",
+  "label": "N11",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Como (Stadt)",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8126,
+   9.0734
+  ],
+  "betreiber_osm": [
+   "ASF Como (Stadt)"
+  ],
+  "namen": [
+   "Bus N11: Ponte Chiasso - Sagnino - Bassone"
+  ],
+  "relationen": [
+   -2000224,
+   -2000225,
+   -2000226,
+   -2000227,
+   -2000228,
+   -2000229
+  ],
+  "enden": [
+   [
+    45.7708,
+    9.0824,
+    "Como - Carcere (Bassone Capolinea)"
+   ],
+   [
+    45.8338,
+    9.0453,
+    "Como - Sagnino Capolinea"
+   ],
+   [
+    45.8335,
+    9.0456,
+    "Como - Sagnino (linea 11)"
+   ],
+   [
+    45.8311,
+    9.0368,
+    "Como - Franscini (P. Chiasso Capolinea)"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Como_Stadt_N2": {
+  "id": "bus_ASF_Como_Stadt_N2",
+  "label": "N2",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Como (Stadt)",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7779,
+   9.0883
+  ],
+  "betreiber_osm": [
+   "ASF Como (Stadt)"
+  ],
+  "namen": [
+   "Bus N2: Stazione S. Giovanni - Ospedale S. Anna"
+  ],
+  "relationen": [
+   -2000230,
+   -2000231
+  ],
+  "enden": [
+   [
+    45.8088,
+    9.0734,
+    "Como - Stazione S.Giovanni"
+   ],
+   [
+    45.7924,
+    9.0463,
+    "Como - nuovo ospedale s. anna"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Como_Stadt_N5": {
+  "id": "bus_ASF_Como_Stadt_N5",
+  "label": "N5",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Como (Stadt)",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8111,
+   9.0956
+  ],
+  "betreiber_osm": [
+   "ASF Como (Stadt)"
+  ],
+  "namen": [
+   "Bus N5: Como staz. FS - Civiglio"
+  ],
+  "relationen": [
+   -2000232,
+   -2000233
+  ],
+  "enden": [
+   [
+    45.8088,
+    9.0734,
+    "Como - Stazione S.Giovanni"
+   ],
+   [
+    45.8116,
+    9.1113,
+    "Como - Civiglio V Alpini"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Como_Stadt_N3": {
+  "id": "bus_ASF_Como_Stadt_N3",
+  "label": "N3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Como (Stadt)",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7883,
+   9.086
+  ],
+  "betreiber_osm": [
+   "ASF Como (Stadt)"
+  ],
+  "namen": [
+   "Bus N3: Grandate - Camerlata - Lora - Lipomo"
+  ],
+  "relationen": [
+   -2000234,
+   -2000235,
+   -2000236
+  ],
+  "enden": [
+   [
+    45.7952,
+    9.1245,
+    "Lipomo - via cantaluppi 14"
+   ],
+   [
+    45.7824,
+    9.054,
+    "Como - Stazione Grandate"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Como_Stadt_N4": {
+  "id": "bus_ASF_Como_Stadt_N4",
+  "label": "N4",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Como (Stadt)",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8061,
+   9.0959
+  ],
+  "betreiber_osm": [
+   "ASF Como (Stadt)"
+  ],
+  "namen": [
+   "Bus N4: Como staz. FS - Camnago Volta"
+  ],
+  "relationen": [
+   -2000237,
+   -2000238
+  ],
+  "enden": [
+   [
+    45.8016,
+    9.1265,
+    "Como - Campora"
+   ],
+   [
+    45.8088,
+    9.0734,
+    "Como - Stazione S.Giovanni"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Como_Stadt_N7": {
+  "id": "bus_ASF_Como_Stadt_N7",
+  "label": "N7",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Como (Stadt)",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8126,
+   9.0733
+  ],
+  "betreiber_osm": [
+   "ASF Como (Stadt)"
+  ],
+  "namen": [
+   "Bus N7: Sagnino - Como - Lora"
+  ],
+  "relationen": [
+   -2000239,
+   -2000240
+  ],
+  "enden": [
+   [
+    45.7957,
+    9.1073,
+    "Como - Don Bosco (Lora Capolinea)"
+   ],
+   [
+    45.8338,
+    9.0453,
+    "Como - Sagnino Capolinea"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Como_Stadt_N6": {
+  "id": "bus_ASF_Como_Stadt_N6",
+  "label": "N6",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Como (Stadt)",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8129,
+   9.0782
+  ],
+  "betreiber_osm": [
+   "ASF Como (Stadt)"
+  ],
+  "namen": [
+   "Bus N6: Maslianico - Ospedale S. Anna"
+  ],
+  "relationen": [
+   -2000241,
+   -2000242
+  ],
+  "enden": [
+   [
+    45.8428,
+    9.0471,
+    "Maslianico - Municipio"
+   ],
+   [
+    45.7924,
+    9.0463,
+    "Como - nuovo ospedale s. anna"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Como_Stadt_N8": {
+  "id": "bus_ASF_Como_Stadt_N8",
+  "label": "N8",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Como (Stadt)",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7814,
+   9.0758
+  ],
+  "betreiber_osm": [
+   "ASF Como (Stadt)"
+  ],
+  "namen": [
+   "Bus N8: Como staz. FS - Casnate"
+  ],
+  "relationen": [
+   -2000243,
+   -2000244
+  ],
+  "enden": [
+   [
+    45.8088,
+    9.0734,
+    "Como - Stazione S.Giovanni"
+   ],
+   [
+    45.758,
+    9.0574,
+    "Casnate con Bernate - San Quirico"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Como_Stadt_N9": {
+  "id": "bus_ASF_Como_Stadt_N9",
+  "label": "N9",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Como (Stadt)",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8252,
+   9.0991
+  ],
+  "betreiber_osm": [
+   "ASF Como (Stadt)"
+  ],
+  "namen": [
+   "Bus N9: Brunate - Faro Voltiano - Cao"
+  ],
+  "relationen": [
+   -2000245,
+   -2000246
+  ],
+  "enden": [
+   [
+    45.8191,
+    9.096,
+    "Brunate - Funicolare"
+   ],
+   [
+    45.8251,
+    9.1114,
+    "Brunate - Capanna CAO"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Como_Stadt_N12": {
+  "id": "bus_ASF_Como_Stadt_N12",
+  "label": "N12",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Como (Stadt)",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8043,
+   9.0547
+  ],
+  "betreiber_osm": [
+   "ASF Como (Stadt)"
+  ],
+  "namen": [
+   "Bus N12: Camerlata - Lazzago - San Fermo - Tavernola"
+  ],
+  "relationen": [
+   -2000247,
+   -2000248,
+   -2000249
+  ],
+  "enden": [
+   [
+    45.8351,
+    9.0643,
+    "Como - Friuli (Tavernola)"
+   ],
+   [
+    45.7903,
+    9.0843,
+    "Como - Camerlata (Distributore)"
+   ],
+   [
+    45.7814,
+    9.054,
+    "Como - Stazione Grandate"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C110": {
+  "id": "bus_ASF_Autolinee_C110",
+  "label": "C110",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9206,
+   9.1315
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C110: Como - Argegno - Menaggio - Colico"
+  ],
+  "relationen": [
+   -2000250,
+   -2000251,
+   -2000252,
+   -2000253,
+   -2000254,
+   -2000255,
+   -2000256,
+   -2000257
+  ],
+  "enden": [
+   [
+    46.0235,
+    9.239,
+    "Menaggio - Piazza Roma"
+   ],
+   [
+    45.8149,
+    9.0835,
+    "Como - Stazione Autolinee"
+   ],
+   [
+    46.0237,
+    9.2391,
+    "Menaggio - Piazza Roma"
+   ],
+   [
+    46.1378,
+    9.3758,
+    "Colico - Stazione"
+   ],
+   [
+    46.0222,
+    9.2425,
+    "Menaggio - Istituto Vanoni"
+   ],
+   [
+    46.1266,
+    9.282,
+    "Dongo - Convento Frati"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C120": {
+  "id": "bus_ASF_Autolinee_C120",
+  "label": "C120",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9694,
+   9.0729
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C120: Como - Argegno - Lanzo"
+  ],
+  "relationen": [
+   -2000258,
+   -2000259,
+   -2000260,
+   -2000261,
+   -2000262,
+   -2000263,
+   -2000264,
+   -2000265
+  ],
+  "enden": [
+   [
+    45.9428,
+    9.1282,
+    "Argegno - Piazza Roma - Pontile"
+   ],
+   [
+    45.9925,
+    9.0399,
+    "Lanzo - clinica"
+   ],
+   [
+    45.9432,
+    9.1283,
+    "Argegno - Piazza Roma - Pontile"
+   ],
+   [
+    45.9676,
+    9.0765,
+    "San fedele - piazza carminati"
+   ],
+   [
+    45.8149,
+    9.0835,
+    "Como - Stazione Autolinee"
+   ],
+   [
+    45.9986,
+    9.0683,
+    "Verna - piazza solari"
+   ],
+   [
+    45.9701,
+    9.07,
+    "San fedele - fermata rimessa asf"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C112": {
+  "id": "bus_ASF_Autolinee_C112",
+  "label": "C112",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0397,
+   9.1373
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C112: Menaggio - Porlezza - Lugano"
+  ],
+  "relationen": [
+   -2000266,
+   -2000267,
+   -2000268,
+   -2000269,
+   -2000270,
+   -2000271,
+   -2000272,
+   -2000273
+  ],
+  "enden": [
+   [
+    46.0237,
+    9.2391,
+    "Menaggio - Piazza Roma"
+   ],
+   [
+    46.0065,
+    8.9465,
+    "Lugano - Stazione FFS piazzale nord"
+   ],
+   [
+    46.0067,
+    8.9612,
+    "Lugano Cassarate - Terminal Bus"
+   ],
+   [
+    46.0367,
+    9.0604,
+    "Dasio - Piazza Chiesa"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C113": {
+  "id": "bus_ASF_Autolinee_C113",
+  "label": "C113",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.033,
+   9.2315
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C113: Menaggio - Plesio"
+  ],
+  "relationen": [
+   -2000274,
+   -2000275,
+   -2000276,
+   -2000277,
+   -2000278,
+   -2000279
+  ],
+  "enden": [
+   [
+    46.0533,
+    9.2342,
+    "Plesio - Breglia - Monum.ai Caduti"
+   ],
+   [
+    46.0237,
+    9.2391,
+    "Menaggio - Piazza Roma"
+   ],
+   [
+    46.0222,
+    9.2425,
+    "Menaggio - Istituto Vanoni"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C114": {
+  "id": "bus_ASF_Autolinee_C114",
+  "label": "C114",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0747,
+   9.1524
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C114: Menaggio - Porlezza - Cavargna"
+  ],
+  "relationen": [
+   -2000280,
+   -2000281,
+   -2000282,
+   -2000283,
+   -2000284,
+   -2000285,
+   -2000286,
+   -2000287
+  ],
+  "enden": [
+   [
+    46.0906,
+    9.1113,
+    "Cavargna - Piazza Municipio"
+   ],
+   [
+    46.0352,
+    9.1181,
+    "Porlezza - Piazza Matteotti"
+   ],
+   [
+    46.0237,
+    9.2391,
+    "Menaggio - Piazza Roma"
+   ],
+   [
+    46.0496,
+    9.1552,
+    "Carlazzo - Municipio"
+   ],
+   [
+    46.0824,
+    9.1474,
+    "San Bartolomeo - Quadrivio"
+   ],
+   [
+    46.0496,
+    9.1556,
+    "Carlazzo - Via per Gottro"
+   ],
+   [
+    46.0222,
+    9.2425,
+    "Menaggio - Istituto Vanoni"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C117": {
+  "id": "bus_ASF_Autolinee_C117",
+  "label": "C117",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1365,
+   9.2778
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C117: Dongo - Garzeno"
+  ],
+  "relationen": [
+   -2000288,
+   -2000289,
+   -2000290,
+   -2000291
+  ],
+  "enden": [
+   [
+    46.1225,
+    9.2797,
+    "Dongo - Piazza Paracchini"
+   ],
+   [
+    46.1342,
+    9.2543,
+    "Garzeno - Via Roma 14"
+   ],
+   [
+    46.1226,
+    9.2799,
+    "Dongo - Piazza Paracchini"
+   ],
+   [
+    46.1343,
+    9.2483,
+    "Garzeno - Piazza Chiesa"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C118": {
+  "id": "bus_ASF_Autolinee_C118",
+  "label": "C118",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.159,
+   9.2857
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C118: Dongo - Livo"
+  ],
+  "relationen": [
+   -2000292,
+   -2000293,
+   -2000294,
+   -2000295,
+   -2000296,
+   -2000297,
+   -2000298
+  ],
+  "enden": [
+   [
+    46.1673,
+    9.3019,
+    "Livo - Piazzetta"
+   ],
+   [
+    46.1266,
+    9.282,
+    "Dongo - Convento Frati"
+   ],
+   [
+    46.1267,
+    9.2821,
+    "Dongo - Convento Frati"
+   ],
+   [
+    46.1434,
+    9.302,
+    "Gravedona - Scuole Medie"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C119": {
+  "id": "bus_ASF_Autolinee_C119",
+  "label": "C119",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1551,
+   9.4167
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C119: Pianello - Morbegno - Sondrio"
+  ],
+  "relationen": [
+   -2000299,
+   -2000300,
+   -2000301,
+   -2000302,
+   -2000303,
+   -2000304,
+   -2000305,
+   -2000306
+  ],
+  "enden": [
+   [
+    46.1321,
+    9.5662,
+    "Morbegno - Piazza Aldo Moro"
+   ],
+   [
+    46.1266,
+    9.282,
+    "Dongo - Convento Frati"
+   ],
+   [
+    46.1267,
+    9.2821,
+    "Dongo - Convento Frati"
+   ],
+   [
+    46.3201,
+    9.4052,
+    "Chiavenna - Stazione"
+   ],
+   [
+    46.0237,
+    9.2391,
+    "Menaggio - Piazza Roma"
+   ],
+   [
+    46.1378,
+    9.3758,
+    "Colico - Stazione"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C130": {
+  "id": "bus_ASF_Autolinee_C130",
+  "label": "C130",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8991,
+   9.1541
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C130: Como - Nesso - Bellagio"
+  ],
+  "relationen": [
+   -2000307,
+   -2000308
+  ],
+  "enden": [
+   [
+    45.8088,
+    9.0734,
+    "Como - Stazione S.Giovanni"
+   ],
+   [
+    45.9839,
+    9.2584,
+    "Bellagio - Lido"
+   ],
+   [
+    45.9844,
+    9.2584,
+    "Bellagio - lido"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C121": {
+  "id": "bus_ASF_Autolinee_C121",
+  "label": "C121",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9604,
+   9.0702
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C121: Argegno - San Fedele - Casasco"
+  ],
+  "relationen": [
+   -2000309,
+   -2000310,
+   -2000311,
+   -2000312,
+   -2000313,
+   -2000314,
+   -2000315,
+   -2000316
+  ],
+  "enden": [
+   [
+    45.9453,
+    9.0754,
+    "Casasco - bivio monte crocione"
+   ],
+   [
+    45.9676,
+    9.0765,
+    "San fedele - piazza carminati"
+   ],
+   [
+    45.9432,
+    9.1283,
+    "Argegno - Piazza Roma - Pontile"
+   ],
+   [
+    45.9428,
+    9.1282,
+    "Argegno - Piazza Roma - Pontile"
+   ],
+   [
+    45.9267,
+    9.1001,
+    "Schignano - Via Roma 8"
+   ],
+   [
+    45.9701,
+    9.07,
+    "San fedele - fermata rimessa asf"
+   ],
+   [
+    45.9466,
+    9.0886,
+    "Cerano - Via Roma 20"
+   ],
+   [
+    45.9553,
+    9.09,
+    "Castiglione - Via Roma b.vio Cerano"
+   ],
+   [
+    45.9554,
+    9.0897,
+    "Castiglione - Via Roma b.vio Cerano"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C122": {
+  "id": "bus_ASF_Autolinee_C122",
+  "label": "C122",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0068,
+   9.0885
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C122: San Fedele - Porlezza"
+  ],
+  "relationen": [
+   -2000317,
+   -2000318,
+   -2000319
+  ],
+  "enden": [
+   [
+    46.0352,
+    9.1181,
+    "Porlezza - Piazza Matteotti"
+   ],
+   [
+    45.9676,
+    9.0765,
+    "San fedele - piazza carminati"
+   ],
+   [
+    46.0353,
+    9.127,
+    "Porlezza - Scuole Medie"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C123": {
+  "id": "bus_ASF_Autolinee_C123",
+  "label": "C123",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9831,
+   9.0881
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C123: San Fedele - Ponna"
+  ],
+  "relationen": [
+   -2000320,
+   -2000321,
+   -2000322,
+   -2000323
+  ],
+  "enden": [
+   [
+    45.9676,
+    9.0765,
+    "San fedele - piazza carminati"
+   ],
+   [
+    45.9892,
+    9.0963,
+    "Ponna - Via Como 38"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C124": {
+  "id": "bus_ASF_Autolinee_C124",
+  "label": "C124",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9565,
+   9.1013
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C124: San Fedele - Pigra"
+  ],
+  "relationen": [
+   -2000324,
+   -2000325,
+   -2000326,
+   -2000327
+  ],
+  "enden": [
+   [
+    45.9676,
+    9.0765,
+    "San fedele - piazza carminati"
+   ],
+   [
+    45.9561,
+    9.1254,
+    "Pigra - Via Roma 10"
+   ],
+   [
+    45.9677,
+    9.0775,
+    "San fedele - largo iv novembre"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C125": {
+  "id": "bus_ASF_Autolinee_C125",
+  "label": "C125",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8677,
+   9.1145
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C125: Como - Argegno (via Lago)"
+  ],
+  "relationen": [
+   -2000328,
+   -2000329,
+   -2000330
+  ],
+  "enden": [
+   [
+    45.8088,
+    9.0734,
+    "Como - Stazione S.Giovanni"
+   ],
+   [
+    45.9428,
+    9.1282,
+    "Argegno - Piazza Roma - Pontile"
+   ],
+   [
+    45.8018,
+    9.0863,
+    "Como - S. Chiara"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C128": {
+  "id": "bus_ASF_Autolinee_C128",
+  "label": "C128",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8478,
+   9.076
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C128: Cernobbio - Rovenna"
+  ],
+  "relationen": [
+   -2000331,
+   -2000332,
+   -2000333,
+   -2000334,
+   -2000335
+  ],
+  "enden": [
+   [
+    45.8499,
+    9.0814,
+    "Rovenna - Piazza Vittoria"
+   ],
+   [
+    45.8406,
+    9.075,
+    "Cernobbio - Mazzini (C28)"
+   ],
+   [
+    45.837,
+    9.0736,
+    "Cernobbio - Campanini (Scuole Medie)"
+   ],
+   [
+    45.8361,
+    9.0733,
+    "Cernobbio - Campanini (Scuole Medie)"
+   ],
+   [
+    45.8402,
+    9.0751,
+    "Cernobbio - Mazzini"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C129": {
+  "id": "bus_ASF_Autolinee_C129",
+  "label": "C129",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.854,
+   9.0911
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C129: Como - Tosnacco"
+  ],
+  "relationen": [
+   -2000336,
+   -2000337,
+   -2000338,
+   -2000339
+  ],
+  "enden": [
+   [
+    45.8646,
+    9.1042,
+    "Tosnacco - Piazza Gibuti"
+   ],
+   [
+    45.8405,
+    9.0755,
+    "Cernobbio - Mazzini"
+   ],
+   [
+    45.8402,
+    9.0751,
+    "Cernobbio - Mazzini"
+   ],
+   [
+    45.8361,
+    9.0733,
+    "Cernobbio - Campanini (Scuole Medie)"
+   ],
+   [
+    45.837,
+    9.0736,
+    "Cernobbio - Campanini (Scuole Medie)"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C140": {
+  "id": "bus_ASF_Autolinee_C140",
+  "label": "C140",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8089,
+   9.2437
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C140: Como - Erba - Lecco"
+  ],
+  "relationen": [
+   -2000340,
+   -2000341,
+   -2000342,
+   -2000343,
+   -2000344,
+   -2000345,
+   -2000346,
+   -2000347
+  ],
+  "enden": [
+   [
+    45.8149,
+    9.0835,
+    "Como - Stazione Autolinee"
+   ],
+   [
+    45.8564,
+    9.393,
+    "Lecco - Stazione FS"
+   ],
+   [
+    45.8564,
+    9.3929,
+    "Lecco - Stazione FS"
+   ],
+   [
+    45.8285,
+    9.3437,
+    "Civate - Paese / Municipio"
+   ],
+   [
+    45.8129,
+    9.23,
+    "Erba - Stazione Trenord"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C131": {
+  "id": "bus_ASF_Autolinee_C131",
+  "label": "C131",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8577,
+   9.1238
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C131: Como - Torno - Palanzo"
+  ],
+  "relationen": [
+   -2000348,
+   -2000349,
+   -2000350
+  ],
+  "enden": [
+   [
+    45.8088,
+    9.0734,
+    "Como - Stazione S.Giovanni"
+   ],
+   [
+    45.8664,
+    9.1615,
+    "Palanzo - Piazza E. Fasola"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C132": {
+  "id": "bus_ASF_Autolinee_C132",
+  "label": "C132",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8823,
+   9.1573
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C132: Como - Nesso - Piano del Tivano"
+  ],
+  "relationen": [
+   -2000351
+  ],
+  "enden": [
+   [
+    45.8088,
+    9.0734,
+    "Como - Stazione S.Giovanni"
+   ],
+   [
+    45.8965,
+    9.2122,
+    "Piano del Tivano - Cippo"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C135": {
+  "id": "bus_ASF_Autolinee_C135",
+  "label": "C135",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8675,
+   9.2848
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C135: Asso - Valbrona"
+  ],
+  "relationen": [
+   -2000352,
+   -2000353,
+   -2000354,
+   -2000355
+  ],
+  "enden": [
+   [
+    45.8549,
+    9.2698,
+    "Asso - Stazione"
+   ],
+   [
+    45.8829,
+    9.3018,
+    "Valbrona - Maisano Piazza Chiesa"
+   ],
+   [
+    45.8548,
+    9.2698,
+    "Asso - Stazione"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C136": {
+  "id": "bus_ASF_Autolinee_C136",
+  "label": "C136",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8962,
+   9.2623
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C136: Asso - Civenna - Bellagio"
+  ],
+  "relationen": [
+   -2000356,
+   -2000357,
+   -2000358,
+   -2000359,
+   -2000360,
+   -2000361,
+   -2000362,
+   -2000363
+  ],
+  "enden": [
+   [
+    45.9352,
+    9.2705,
+    "Civenna - piazza milano n. 3"
+   ],
+   [
+    45.8548,
+    9.2698,
+    "Asso - Stazione"
+   ],
+   [
+    45.8549,
+    9.2698,
+    "Asso - Stazione"
+   ],
+   [
+    45.9355,
+    9.2708,
+    "Civenna - piazza milano n. 3"
+   ],
+   [
+    45.9839,
+    9.2584,
+    "Bellagio - Lido"
+   ],
+   [
+    45.9844,
+    9.2584,
+    "Bellagio - lido"
+   ],
+   [
+    45.9774,
+    9.261,
+    "Bellagio - Via Vitali Scuole"
+   ],
+   [
+    45.9114,
+    9.2651,
+    "Barni - Piazza Pio XI - Chiesa"
+   ],
+   [
+    45.873,
+    9.2604,
+    "Asso - Bivio Sormano"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C137": {
+  "id": "bus_ASF_Autolinee_C137",
+  "label": "C137",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8706,
+   9.261
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C137: Asso - Sormano"
+  ],
+  "relationen": [
+   -2000364,
+   -2000365,
+   -2000366,
+   -2000367,
+   -2000368,
+   -2000369,
+   -2000370
+  ],
+  "enden": [
+   [
+    45.8549,
+    9.2698,
+    "Asso - Stazione"
+   ],
+   [
+    45.8771,
+    9.2476,
+    "Sormano - Piazza Mons. Olgiati"
+   ],
+   [
+    45.8615,
+    9.2788,
+    "Asso - Via Roma Bivio per Onno"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C146": {
+  "id": "bus_ASF_Autolinee_C146",
+  "label": "C146",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7487,
+   9.2814
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C146: Como - Merate - Bergamo"
+  ],
+  "relationen": [
+   -2000371,
+   -2000372,
+   -2000373,
+   -2000374,
+   -2000375,
+   -2000376,
+   -2000377,
+   -2000378
+  ],
+  "enden": [
+   [
+    45.8088,
+    9.0734,
+    "Como - Stazione S.Giovanni"
+   ],
+   [
+    45.6957,
+    9.4283,
+    "Merate - Via De Gasperi - Ospedale"
+   ],
+   [
+    45.6965,
+    9.4277,
+    "Merate - Ospedale"
+   ],
+   [
+    45.7424,
+    9.4459,
+    "Brivio - via como - pensilina"
+   ],
+   [
+    45.7403,
+    9.4745,
+    "Cisano B.sco C.so Mazzini Staz. FS"
+   ],
+   [
+    45.6919,
+    9.6756,
+    "Bergamo - Stazione Autolinee"
+   ],
+   [
+    45.6941,
+    9.4242,
+    "Merate - Via De Gasperi - Scuole"
+   ],
+   [
+    45.7401,
+    9.4751,
+    "Cisano B.sco C.so Mazzini Staz. FS"
+   ],
+   [
+    45.7483,
+    9.2696,
+    "Nibionno - Via Parini - Edicola"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C143": {
+  "id": "bus_ASF_Autolinee_C143",
+  "label": "C143",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7948,
+   9.1231
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C143: Como - Lipomo - Tavernerio - Ponzate"
+  ],
+  "relationen": [
+   -2000379,
+   -2000380,
+   -2000381,
+   -2000382
+  ],
+  "enden": [
+   [
+    45.8067,
+    9.125,
+    "Ponzate - Piazza Garibaldi"
+   ],
+   [
+    45.8128,
+    9.0814,
+    "Como - Cavour"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C145": {
+  "id": "bus_ASF_Autolinee_C145",
+  "label": "C145",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7582,
+   9.2123
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C145: Como - Inverigo - Cantù"
+  ],
+  "relationen": [
+   -2000383,
+   -2000384,
+   -2000385,
+   -2000386,
+   -2000387,
+   -2000388,
+   -2000389,
+   -2000390
+  ],
+  "enden": [
+   [
+    45.7379,
+    9.1316,
+    "Cantù - Viale Madonna"
+   ],
+   [
+    45.8149,
+    9.0835,
+    "Como - Stazione Autolinee"
+   ],
+   [
+    45.742,
+    9.1139,
+    "Cantù - V Giovanni XXIII Liceo"
+   ],
+   [
+    45.7405,
+    9.1222,
+    "Cantù - Via Manzoni"
+   ],
+   [
+    45.7403,
+    9.2233,
+    "Inverigo - Stazione"
+   ],
+   [
+    45.788,
+    9.0555,
+    "Como - Magistri Cumacini"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C150": {
+  "id": "bus_ASF_Autolinee_C150",
+  "label": "C150",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.779,
+   9.0951
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C150: Como - Olmeda - Cantù"
+  ],
+  "relationen": [
+   -2000391,
+   -2000392,
+   -2000393,
+   -2000394,
+   -2000395,
+   -2000396,
+   -2000397
+  ],
+  "enden": [
+   [
+    45.7411,
+    9.1224,
+    "Cantù - Piazzale CAI"
+   ],
+   [
+    45.8148,
+    9.0832,
+    "Como - Stazione Lago"
+   ],
+   [
+    45.7386,
+    9.1269,
+    "Cantù - Piazza Parini"
+   ],
+   [
+    45.7419,
+    9.1197,
+    "Cantù - Via Grandi Hotel Unico"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C152": {
+  "id": "bus_ASF_Autolinee_C152",
+  "label": "C152",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7725,
+   9.1164
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C152: Como - Camerlata - Intimiano - Cantù"
+  ],
+  "relationen": [
+   -2000398,
+   -2000399,
+   -2000400,
+   -2000401,
+   -2000402,
+   -2000403,
+   -2000404,
+   -2000405
+  ],
+  "enden": [
+   [
+    45.7407,
+    9.1287,
+    "Cantù - Via Volta"
+   ],
+   [
+    45.7901,
+    9.0855,
+    "Como - Camerlata (ang. Via Pino)"
+   ],
+   [
+    45.7908,
+    9.0849,
+    "Como - Camerlata (G.B.Grassi)"
+   ],
+   [
+    45.8148,
+    9.0832,
+    "Como - Stazione Lago"
+   ],
+   [
+    45.742,
+    9.1139,
+    "Cantù - V Giovanni XXIII Liceo"
+   ],
+   [
+    45.751,
+    9.145,
+    "Cantù - Fecchio Capolinea"
+   ],
+   [
+    45.742,
+    9.1138,
+    "Cantù - Via Papa Giovanni XXIII - Liceo"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C147": {
+  "id": "bus_ASF_Autolinee_C147",
+  "label": "C147",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7479,
+   9.2766
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C147: Como - Casatenovo - Merate"
+  ],
+  "relationen": [
+   -2000406,
+   -2000407,
+   -2000408,
+   -2000409,
+   -2000410,
+   -2000411,
+   -2000412,
+   -2000413
+  ],
+  "enden": [
+   [
+    45.6965,
+    9.4277,
+    "Merate - Ospedale"
+   ],
+   [
+    45.8088,
+    9.0734,
+    "Como - Stazione S.Giovanni"
+   ],
+   [
+    45.7355,
+    9.3189,
+    "Barzanò - Via IV Novembre 13"
+   ],
+   [
+    45.7033,
+    9.3059,
+    "Casatenovo - Park Scuole Villa Greppi"
+   ],
+   [
+    45.7483,
+    9.2696,
+    "Nibionno - Via Parini - Edicola"
+   ],
+   [
+    45.6941,
+    9.4242,
+    "Merate - Via De Gasperi - Scuole"
+   ],
+   [
+    45.7075,
+    9.3113,
+    "Monticello - Bivio Cortenuova"
+   ],
+   [
+    45.6941,
+    9.425,
+    "Merate - Via Dei Lodovichi - Scuole"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C149": {
+  "id": "bus_ASF_Autolinee_C149",
+  "label": "C149",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8139,
+   9.2416
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C149: Como - Erba - Asso"
+  ],
+  "relationen": [
+   -2000414,
+   -2000415,
+   -2000416,
+   -2000417,
+   -2000418,
+   -2000419,
+   -2000420,
+   -2000421
+  ],
+  "enden": [
+   [
+    45.8129,
+    9.23,
+    "Erba - Stazione Trenord"
+   ],
+   [
+    45.8178,
+    9.2526,
+    "Longone - Beldosso Piazzale"
+   ],
+   [
+    45.8179,
+    9.2526,
+    "Longone - Beldosso Piazzale"
+   ],
+   [
+    45.8141,
+    9.0845,
+    "Como - Stazione TRENORD"
+   ],
+   [
+    45.8631,
+    9.2742,
+    "Asso - Piazza Mercato"
+   ],
+   [
+    45.8548,
+    9.2698,
+    "Asso - Stazione"
+   ],
+   [
+    45.8549,
+    9.2698,
+    "Asso - Stazione"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C170": {
+  "id": "bus_ASF_Autolinee_C170",
+  "label": "C170",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7774,
+   9.0328
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C170: Como - Villa Guardia - Appiano Gentile"
+  ],
+  "relationen": [
+   -2000422,
+   -2000423
+  ],
+  "enden": [
+   [
+    45.7333,
+    8.9824,
+    "Appiano Gentile - Via XXV Aprile"
+   ],
+   [
+    45.8088,
+    9.0734,
+    "Como - Stazione S.Giovanni"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C160": {
+  "id": "bus_ASF_Autolinee_C160",
+  "label": "C160",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7425,
+   9.0505
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C160: Como - Bregnano"
+  ],
+  "relationen": [
+   -2000424,
+   -2000425,
+   -2000426,
+   -2000427,
+   -2000428,
+   -2000429,
+   -2000430,
+   -2000431
+  ],
+  "enden": [
+   [
+    45.8128,
+    9.0814,
+    "Como - Cavour"
+   ],
+   [
+    45.7086,
+    9.0596,
+    "Bregnano - Via Don Capiaghi"
+   ],
+   [
+    45.7085,
+    9.0598,
+    "Bregnano - Via Don Capiaghi"
+   ],
+   [
+    45.8112,
+    9.0859,
+    "Como - Popolo (V.le Lecco)"
+   ],
+   [
+    45.6642,
+    9.0736,
+    "Misinto - Via Europa"
+   ],
+   [
+    45.7002,
+    9.0751,
+    "Cermenate - Via Matteotti 80"
+   ],
+   [
+    45.8119,
+    9.0851,
+    "Como - Verdi"
+   ],
+   [
+    45.7188,
+    9.0754,
+    "Minoprio - Via Raimondi"
+   ],
+   [
+    45.788,
+    9.0555,
+    "Como - Magistri Cumacini"
+   ],
+   [
+    45.8062,
+    9.0848,
+    "Como - Vittoria (ang. Cattaneo)"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C162": {
+  "id": "bus_ASF_Autolinee_C162",
+  "label": "C162",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7479,
+   9.0043
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C162: Como - Appiano Gentile - Mozzate"
+  ],
+  "relationen": [
+   -2000432,
+   -2000433,
+   -2000434,
+   -2000435,
+   -2000436,
+   -2000437,
+   -2000438,
+   -2000439
+  ],
+  "enden": [
+   [
+    45.8149,
+    9.0835,
+    "Como - Stazione Autolinee"
+   ],
+   [
+    45.6776,
+    8.9548,
+    "Mozzate - Stazione Trenord"
+   ],
+   [
+    45.7333,
+    8.9823,
+    "Appiano Gentile - Via XXV Aprile"
+   ],
+   [
+    45.7333,
+    8.9824,
+    "Appiano Gentile - Via XXV Aprile"
+   ],
+   [
+    45.7507,
+    9.0316,
+    "Cassina Rizzardi - V. Vitt. Emanuele"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C180": {
+  "id": "bus_ASF_Autolinee_C180",
+  "label": "C180",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6555,
+   9.1767
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C180: Cantù - Meda - Monza"
+  ],
+  "relationen": [
+   -2000440,
+   -2000441,
+   -2000442,
+   -2000443,
+   -2000444,
+   -2000445,
+   -2000446
+  ],
+  "enden": [
+   [
+    45.5785,
+    9.2742,
+    "Monza - Stazione"
+   ],
+   [
+    45.7411,
+    9.1224,
+    "Cantù - Piazzale CAI"
+   ],
+   [
+    45.5783,
+    9.2741,
+    "Monza - Stazione"
+   ],
+   [
+    45.6868,
+    9.1787,
+    "Mariano C.se - Via S. Caterina"
+   ],
+   [
+    45.6883,
+    9.1797,
+    "Mariano C.se - Via S. Caterina"
+   ],
+   [
+    45.742,
+    9.1139,
+    "Cantù - V Giovanni XXIII Liceo"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C126": {
+  "id": "bus_ASF_Autolinee_C126",
+  "label": "C126",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.808,
+   9.0885
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C126: Como - Campione d'Italia"
+  ],
+  "relationen": [
+   -2000447
+  ],
+  "enden": [
+   [
+    45.7879,
+    9.0483,
+    "Lucino - Tre Camini"
+   ],
+   [
+    45.9705,
+    8.9703,
+    "Campione - Lago"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C127": {
+  "id": "bus_ASF_Autolinee_C127",
+  "label": "C127",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0491,
+   9.1291
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C127: Porlezza - Val Rezzo"
+  ],
+  "relationen": [
+   -2000448,
+   -2000449
+  ],
+  "enden": [
+   [
+    46.0352,
+    9.1181,
+    "Porlezza - Piazza Matteotti"
+   ],
+   [
+    46.0731,
+    9.0989,
+    "Val Rezzo - Seghebbia"
+   ],
+   [
+    46.0353,
+    9.127,
+    "Porlezza - Scuole Medie"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C171": {
+  "id": "bus_ASF_Autolinee_C171",
+  "label": "C171",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7882,
+   9.0583
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C171: Como - Maccio"
+  ],
+  "relationen": [
+   -2000450,
+   -2000451,
+   -2000452,
+   -2000453
+  ],
+  "enden": [
+   [
+    45.8119,
+    9.0851,
+    "Como - Verdi"
+   ],
+   [
+    45.7788,
+    9.0233,
+    "Maccio - Via Negrini 4"
+   ],
+   [
+    45.8112,
+    9.0859,
+    "Como - Popolo (V.le Lecco)"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C174": {
+  "id": "bus_ASF_Autolinee_C174",
+  "label": "C174",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.813,
+   9.0239
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C174: Como - Uggiate - Valmorea"
+  ],
+  "relationen": [
+   -2000454,
+   -2000455,
+   -2000456,
+   -2000457,
+   -2000458,
+   -2000459,
+   -2000460,
+   -2000461
+  ],
+  "enden": [
+   [
+    45.8114,
+    9.0857,
+    "Como - Popolo/V.le Lecco"
+   ],
+   [
+    45.8273,
+    8.9511,
+    "Canova - Via Roma"
+   ],
+   [
+    45.8136,
+    8.9296,
+    "Caversaccio - Municipio"
+   ],
+   [
+    45.8273,
+    8.9509,
+    "Canova - Via Roma"
+   ],
+   [
+    45.8081,
+    8.9345,
+    "Albiolo - S. Anna"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C191": {
+  "id": "bus_ASF_Autolinee_C191",
+  "label": "C191",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7768,
+   9.228
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C191: Erba - Cremnago"
+  ],
+  "relationen": [
+   -2000462,
+   -2000463,
+   -2000464,
+   -2000465,
+   -2000466,
+   -2000467,
+   -2000468,
+   -2000469
+  ],
+  "enden": [
+   [
+    45.7406,
+    9.2063,
+    "Cremnago - Piazza Chiesa"
+   ],
+   [
+    45.8129,
+    9.23,
+    "Erba - Stazione Trenord"
+   ],
+   [
+    45.7181,
+    9.2078,
+    "Arosio - P.za Montello / V. Oberdan"
+   ],
+   [
+    45.8156,
+    9.2341,
+    "Erba - Via Galvani ( Liceo )"
+   ],
+   [
+    45.8117,
+    9.2149,
+    "Erba - Villa Amalia"
+   ],
+   [
+    45.7609,
+    9.2384,
+    "Lambrugo - Stazione Trenord"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C181": {
+  "id": "bus_ASF_Autolinee_C181",
+  "label": "C181",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7078,
+   9.1713
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C181: Cantù - Mariano - Perticato"
+  ],
+  "relationen": [
+   -2000470,
+   -2000471,
+   -2000472,
+   -2000473,
+   -2000474,
+   -2000475,
+   -2000476,
+   -2000477
+  ],
+  "enden": [
+   [
+    45.6734,
+    9.1903,
+    "Perticato - Via DellOrto - Capolinea"
+   ],
+   [
+    45.7411,
+    9.1224,
+    "Cantù - Piazzale CAI"
+   ],
+   [
+    45.661,
+    9.2153,
+    "Seregno - Via Briantina - Scuole"
+   ],
+   [
+    45.742,
+    9.1139,
+    "Cantù - V Giovanni XXIII Liceo"
+   ],
+   [
+    45.6928,
+    9.1806,
+    "Mariano C.se - Staz. Trenord"
+   ],
+   [
+    45.7405,
+    9.1222,
+    "Cantù - Via Manzoni"
+   ],
+   [
+    45.7418,
+    9.1196,
+    "Cantù - Via Grandi Hotel Unico"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C182": {
+  "id": "bus_ASF_Autolinee_C182",
+  "label": "C182",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7258,
+   9.1509
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C182: Cantù - Novedrate - Mariano"
+  ],
+  "relationen": [
+   -2000478,
+   -2000479,
+   -2000480,
+   -2000481,
+   -2000482,
+   -2000483
+  ],
+  "enden": [
+   [
+    45.6986,
+    9.1214,
+    "Novedrate - Via Isimbardi 1"
+   ],
+   [
+    45.7411,
+    9.1224,
+    "Cantù - Piazzale CAI"
+   ],
+   [
+    45.6985,
+    9.1214,
+    "Novedrate - Via Isimbardi 1"
+   ],
+   [
+    45.6928,
+    9.1806,
+    "Mariano C.se - Stazione Trenord"
+   ],
+   [
+    45.6928,
+    9.1806,
+    "Mariano C.se - Staz. Trenord"
+   ],
+   [
+    45.6868,
+    9.1787,
+    "Mariano C.se - Via S. Caterina"
+   ],
+   [
+    45.6883,
+    9.1797,
+    "Mariano C.se - Via S. Caterina"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C183": {
+  "id": "bus_ASF_Autolinee_C183",
+  "label": "C183",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7186,
+   9.1174
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C183: Cantù - Carimate"
+  ],
+  "relationen": [
+   -2000484,
+   -2000485,
+   -2000486,
+   -2000487,
+   -2000488,
+   -2000489,
+   -2000490,
+   -2000491
+  ],
+  "enden": [
+   [
+    45.7411,
+    9.1224,
+    "Cantù - Piazzale CAI"
+   ],
+   [
+    45.6971,
+    9.1076,
+    "Carimate - Stazione"
+   ],
+   [
+    45.742,
+    9.1139,
+    "Cantù - V Giovanni XXIII Liceo"
+   ],
+   [
+    45.742,
+    9.1138,
+    "Cantù - Via Papa Giovanni XXIII - Liceo"
+   ],
+   [
+    45.6868,
+    9.1787,
+    "Mariano C.se - Via S. Caterina"
+   ],
+   [
+    45.6883,
+    9.1797,
+    "Mariano C.se - Via S. Caterina"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C185": {
+  "id": "bus_ASF_Autolinee_C185",
+  "label": "C185",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7382,
+   9.0827
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C185: Fino Mornasco - Cantù"
+  ],
+  "relationen": [
+   -2000492,
+   -2000493,
+   -2000494,
+   -2000495,
+   -2000496,
+   -2000497,
+   -2000498
+  ],
+  "enden": [
+   [
+    45.7411,
+    9.1224,
+    "Cantù - Piazzale CAI"
+   ],
+   [
+    45.7465,
+    9.0473,
+    "Fino M.sco - Staz. Trenord (Capolinea)"
+   ],
+   [
+    45.7405,
+    9.1222,
+    "Cantù - Via Manzoni"
+   ],
+   [
+    45.742,
+    9.1139,
+    "Cantù - V Giovanni XXIII Liceo"
+   ],
+   [
+    45.7341,
+    9.0609,
+    "Vertemate - Via Regina"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C186": {
+  "id": "bus_ASF_Autolinee_C186",
+  "label": "C186",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7628,
+   9.1803
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C186: Cantù - Brenna - Anzano - Erba"
+  ],
+  "relationen": [
+   -2000499,
+   -2000500,
+   -2000501,
+   -2000502,
+   -2000503,
+   -2000504,
+   -2000505,
+   -2000506
+  ],
+  "enden": [
+   [
+    45.7411,
+    9.1224,
+    "Cantù - Piazzale CAI"
+   ],
+   [
+    45.8129,
+    9.23,
+    "Erba - Stazione Trenord"
+   ],
+   [
+    45.742,
+    9.1139,
+    "Cantù - V Giovanni XXIII Liceo"
+   ],
+   [
+    45.7697,
+    9.1971,
+    "Anzano del Parco - Via Ortelli"
+   ],
+   [
+    45.7321,
+    9.1276,
+    "Cantù - Via Borgognone 19"
+   ],
+   [
+    45.77,
+    9.1829,
+    "Alzate Brianza - Cimitero"
+   ],
+   [
+    45.742,
+    9.1138,
+    "Cantù - Via Papa Giovanni XXIII - Liceo"
+   ],
+   [
+    45.7379,
+    9.1316,
+    "Cantù - Viale Madonna"
+   ],
+   [
+    45.7675,
+    9.1907,
+    "Anzano del Parco - Bivio Pozzetto"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C194": {
+  "id": "bus_ASF_Autolinee_C194",
+  "label": "C194",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8265,
+   9.2233
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C194: Erba - Caslino d'Erba - Erba"
+  ],
+  "relationen": [
+   -2000507,
+   -2000508,
+   -2000509
+  ],
+  "enden": [
+   [
+    45.8371,
+    9.2271,
+    "Caslino dErba - Piazza Vittoria"
+   ],
+   [
+    45.8129,
+    9.23,
+    "Erba - Stazione Trenord"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C195": {
+  "id": "bus_ASF_Autolinee_C195",
+  "label": "C195",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7876,
+   9.2742
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C195: Erba - Bosisio Parini"
+  ],
+  "relationen": [
+   -2000510,
+   -2000511,
+   -2000512,
+   -2000513,
+   -2000514,
+   -2000515,
+   -2000516
+  ],
+  "enden": [
+   [
+    45.8129,
+    9.23,
+    "Erba - Stazione Trenord"
+   ],
+   [
+    45.8059,
+    9.2962,
+    "Bosisio Parini - Via Manzoni"
+   ],
+   [
+    45.8064,
+    9.2967,
+    "Bosisio Parini - Via Manzoni"
+   ],
+   [
+    45.8156,
+    9.2341,
+    "Erba - Via Galvani ( Liceo )"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C199": {
+  "id": "bus_ASF_Autolinee_C199",
+  "label": "C199",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8001,
+   9.2092
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C199: Circolare di Erba"
+  ],
+  "relationen": [
+   -2000517,
+   -2000518,
+   -2000519,
+   -2000520,
+   -2000521,
+   -2000522,
+   -2000523
+  ],
+  "enden": [
+   [
+    45.8117,
+    9.2149,
+    "Erba - Villa Amalia"
+   ],
+   [
+    45.8129,
+    9.23,
+    "Erba - Stazione Trenord"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C230": {
+  "id": "bus_ASF_Autolinee_C230",
+  "label": "C230",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7304,
+   9.1137
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C230: Linee Urbana 3 di Cantù"
+  ],
+  "relationen": [
+   -2000524,
+   -2000525,
+   -2000526,
+   -2000527,
+   -2000528
+  ],
+  "enden": [
+   [
+    45.7379,
+    9.1316,
+    "Cantù - Viale Madonna"
+   ],
+   [
+    45.7162,
+    9.0997,
+    "Cantù - Asnago Stazione"
+   ],
+   [
+    45.7529,
+    9.1299,
+    "Cantù - Staz. Via V. Veneto"
+   ],
+   [
+    45.7385,
+    9.1214,
+    "Cantù - Via Colombo Scuole"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C190": {
+  "id": "bus_ASF_Autolinee_C190",
+  "label": "C190",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8156,
+   9.2484
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C190: Erba - Mariaga"
+  ],
+  "relationen": [
+   -2000529,
+   -2000530,
+   -2000531
+  ],
+  "enden": [
+   [
+    45.8129,
+    9.23,
+    "Erba - Stazione Trenord"
+   ],
+   [
+    45.8206,
+    9.2667,
+    "Eupilio - Mariaga"
+   ],
+   [
+    45.8206,
+    9.2666,
+    "Eupilio - Mariaga"
+   ],
+   [
+    45.8276,
+    9.2486,
+    "Proserpio - Piazza Brenna"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_ASF_Autolinee_C192": {
+  "id": "bus_ASF_Autolinee_C192",
+  "label": "C192",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "ASF Autolinee",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.773,
+   9.1778
+  ],
+  "betreiber_osm": [
+   "ASF Autolinee"
+  ],
+  "namen": [
+   "Bus C192: Erba - Orsenigo - Erba"
+  ],
+  "relationen": [
+   -2000532,
+   -2000533,
+   -2000534
+  ],
+  "enden": [
+   [
+    45.8129,
+    9.23,
+    "Erba - Stazione Trenord"
+   ],
+   [
+    45.8156,
+    9.2341,
+    "Erba - Via Galvani ( Liceo )"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.asfautolinee.it/"
+ },
+ "bus_FNM_Autoservizi_C166": {
+  "id": "bus_FNM_Autoservizi_C166",
+  "label": "C166",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7034,
+   8.9906
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus C166: Lomazzo - Lurago - Appiano"
+  ],
+  "relationen": [
+   -2000535,
+   -2000536,
+   -2000537
+  ],
+  "enden": [
+   [
+    45.7332,
+    8.9824,
+    "Appiano G., XXV Aprile/Puccini"
+   ],
+   [
+    45.6984,
+    9.036,
+    "Lomazzo, FN, Trento/Cavour"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_V181": {
+  "id": "bus_FNM_Autoservizi_V181",
+  "label": "V181",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6433,
+   8.8988
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus V181: Tradate - Cairate - Fagnano O. - Gorla - Busto A."
+  ],
+  "relationen": [
+   -2000538,
+   -2000539,
+   -2000540,
+   -2000541,
+   -2000542,
+   -2000543,
+   -2000544,
+   -2000545
+  ],
+  "enden": [
+   [
+    45.6065,
+    8.8509,
+    "Busto Arsizio, FN, Monti/fr. Concordia"
+   ],
+   [
+    45.7105,
+    8.906,
+    "Tradate, FN, Piave"
+   ],
+   [
+    45.6606,
+    8.8924,
+    "Gorla Maggiore, Battisti/fr. Pascoli"
+   ],
+   [
+    45.7225,
+    8.9012,
+    "Tradate, XI Febbraio/Zanaboni, Ospedale"
+   ],
+   [
+    45.691,
+    8.9039,
+    "Tradate, Allende/Mantova, Zona Ind."
+   ],
+   [
+    45.7192,
+    8.9134,
+    "Tradate, Gramsci/Costa Del Re, Istituti"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_V199": {
+  "id": "bus_FNM_Autoservizi_V199",
+  "label": "V199",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6665,
+   8.9635
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus V199: Tradate - Mozzate - Saronno - Caronno"
+  ],
+  "relationen": [
+   -2000546,
+   -2000547,
+   -2000548,
+   -2000549,
+   -2000550,
+   -2000551,
+   -2000552,
+   -2000553
+  ],
+  "enden": [
+   [
+    45.6251,
+    9.028,
+    "Saronno, FN Autostazione, I Maggio"
+   ],
+   [
+    45.7105,
+    8.906,
+    "Tradate, FN, Piave"
+   ],
+   [
+    45.5923,
+    9.0548,
+    "Caronno P., Kennedy/Abate"
+   ],
+   [
+    45.7225,
+    8.9012,
+    "Tradate, XI Febbraio/Zanaboni, Ospedale"
+   ],
+   [
+    45.7192,
+    8.9134,
+    "Tradate, Gramsci/Costa Del Re, Istituti"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_C167": {
+  "id": "bus_FNM_Autoservizi_C167",
+  "label": "C167",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6775,
+   8.9987
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus C167: Lomazzo - Lurago - Turate - Saronno"
+  ],
+  "relationen": [
+   -2000554,
+   -2000555
+  ],
+  "enden": [
+   [
+    45.6987,
+    9.0364,
+    "Lomazzo, FN, Como/Trento"
+   ],
+   [
+    45.6251,
+    9.028,
+    "Saronno, FN Autostazione, I Maggio"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_V138": {
+  "id": "bus_FNM_Autoservizi_V138",
+  "label": "V138",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7563,
+   8.8961
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus V138: Tradate - Castiglione O. - Malnate / Gazzada"
+  ],
+  "relationen": [
+   -2000556,
+   -2000557,
+   -2000558,
+   -2000559,
+   -2000560,
+   -2000561,
+   -2000562,
+   -2000563
+  ],
+  "enden": [
+   [
+    45.7105,
+    8.906,
+    "Tradate, FN, Piave"
+   ],
+   [
+    45.7554,
+    8.8745,
+    "Castiglione O., Volta/Repubblica"
+   ],
+   [
+    45.7767,
+    8.8861,
+    "Vedano O., FN, I Maggio/Matteotti"
+   ],
+   [
+    45.7392,
+    8.9064,
+    "Venegono I., S.Giuseppe/Cairoli"
+   ],
+   [
+    45.7038,
+    8.907,
+    "Tradate, Tornaghi/fr. Bainsizza, Ist."
+   ],
+   [
+    45.7729,
+    8.8273,
+    "Gazzada S., Mameli/fr. SP57, Istituti"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_V131": {
+  "id": "bus_FNM_Autoservizi_V131",
+  "label": "V131",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7409,
+   8.7838
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus V131: Varese - Sumirago - Besnate - Somma L."
+  ],
+  "relationen": [
+   -2000564,
+   -2000565,
+   -2000566,
+   -2000567,
+   -2000568,
+   -2000569,
+   -2000570,
+   -2000571
+  ],
+  "enden": [
+   [
+    45.6826,
+    8.7109,
+    "Somma L., Milano/Giusti"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, FN/FS Autostazione, Kennedy"
+   ],
+   [
+    45.6591,
+    8.7987,
+    "Gallarate, FS, Giovanni XXIII/Fermi"
+   ],
+   [
+    45.7729,
+    8.8273,
+    "Gazzada S., Mameli/fr. SP57, Istituti"
+   ],
+   [
+    45.7014,
+    8.7673,
+    "Besnate, S.Gaetano/Rosa"
+   ],
+   [
+    45.7014,
+    8.767,
+    "Besnate, S.Gaetano/A. Dio"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_V163": {
+  "id": "bus_FNM_Autoservizi_V163",
+  "label": "V163",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7293,
+   8.7808
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus V163: Varese - Sumirago - Besnate - Gallarate / Cairate"
+  ],
+  "relationen": [
+   -2000572,
+   -2000573,
+   -2000574,
+   -2000575,
+   -2000576,
+   -2000577,
+   -2000578,
+   -2000579
+  ],
+  "enden": [
+   [
+    45.6591,
+    8.7987,
+    "Gallarate, FS, Giovanni XXIII/Fermi"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, FN/FS Autostazione, Kennedy"
+   ],
+   [
+    45.6909,
+    8.8725,
+    "Cairate, Liberta/Molina"
+   ],
+   [
+    45.7014,
+    8.767,
+    "Besnate, S.Gaetano/A. Dio"
+   ],
+   [
+    45.7014,
+    8.7673,
+    "Besnate, S.Gaetano/Rosa"
+   ],
+   [
+    45.7514,
+    8.7286,
+    "Casale L., Villadosia, Marconi/Gramsci"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_V180": {
+  "id": "bus_FNM_Autoservizi_V180",
+  "label": "V180",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6692,
+   8.8838
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus V180: Tradate - Cairate - Fagnano O. - Gorla - Legnano"
+  ],
+  "relationen": [
+   -2000580,
+   -2000581,
+   -2000582,
+   -2000583,
+   -2000584,
+   -2000585,
+   -2000586,
+   -2000587
+  ],
+  "enden": [
+   [
+    45.7105,
+    8.906,
+    "Tradate, FN, Piave"
+   ],
+   [
+    45.5937,
+    8.9228,
+    "Legnano, Milano/fr. Cuttica"
+   ],
+   [
+    45.7225,
+    8.9012,
+    "Tradate, XI Febbraio/Zanaboni, Ospedale"
+   ],
+   [
+    45.7231,
+    8.9011,
+    "Tradate, XI Febbraio/fr. Zanaboni, Osp."
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_C164": {
+  "id": "bus_FNM_Autoservizi_C164",
+  "label": "C164",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7205,
+   9.0157
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus C164: Lomazzo - Appiano - Olgiate C."
+  ],
+  "relationen": [
+   -2000588,
+   -2000589,
+   -2000590,
+   -2000591,
+   -2000592,
+   -2000593,
+   -2000594,
+   -2000595
+  ],
+  "enden": [
+   [
+    45.6984,
+    9.036,
+    "Lomazzo, FN, Trento/Cavour"
+   ],
+   [
+    45.7325,
+    8.9874,
+    "Appiano G., Italia/fr. Plinio Secondo"
+   ],
+   [
+    45.7797,
+    8.9654,
+    "Olgiate C., Segantini/Milano, Istituti"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_V162": {
+  "id": "bus_FNM_Autoservizi_V162",
+  "label": "V162",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7164,
+   8.8215
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus V162: Gazzada / Cairate - Solbiate A. - Gallarate"
+  ],
+  "relationen": [
+   -2000596,
+   -2000597,
+   -2000598,
+   -2000599,
+   -2000600,
+   -2000601,
+   -2000602,
+   -2000603
+  ],
+  "enden": [
+   [
+    45.6909,
+    8.8725,
+    "Cairate, Liberta/Molina"
+   ],
+   [
+    45.6591,
+    8.7987,
+    "Gallarate, FS, Giovanni XXIII/Fermi"
+   ],
+   [
+    45.7729,
+    8.8273,
+    "Gazzada S., Mameli/fr. SP57, Istituti"
+   ],
+   [
+    45.6548,
+    8.7826,
+    "Gallarate, Verrotti di Pianella/Novara"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_C177": {
+  "id": "bus_FNM_Autoservizi_C177",
+  "label": "C177",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7773,
+   8.9616
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus C177: Como - Olgiate C. - Albiolo - Binago - Malnate - Varese"
+  ],
+  "relationen": [
+   -2000604,
+   -2000605,
+   -2000606,
+   -2000607,
+   -2000608,
+   -2000609,
+   -2000610,
+   -2000611
+  ],
+  "enden": [
+   [
+    45.814,
+    9.0845,
+    "Como, Lago FN, Leopardi"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, FN/FS Autostazione, Kennedy"
+   ],
+   [
+    45.7899,
+    8.8736,
+    "Malnate, Gurone, Caprera/DAcquisto"
+   ],
+   [
+    45.7955,
+    8.8784,
+    "Malnate, FN, Luraschi"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_C176": {
+  "id": "bus_FNM_Autoservizi_C176",
+  "label": "C176",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7532,
+   8.9309
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus C176: Uggiate - Olgiate C. - Malnate - Varese / Venegono - Tradate"
+  ],
+  "relationen": [
+   -2000612,
+   -2000613,
+   -2000614,
+   -2000615,
+   -2000616,
+   -2000617,
+   -2000618,
+   -2000619
+  ],
+  "enden": [
+   [
+    45.7105,
+    8.906,
+    "Tradate, FN, Piave"
+   ],
+   [
+    45.783,
+    8.9682,
+    "Olgiate C., Milano/Roma"
+   ],
+   [
+    45.8206,
+    8.9563,
+    "Uggiate R., Trevano, Matteotti fr. Cim."
+   ],
+   [
+    45.7898,
+    8.9359,
+    "Solbiate C., Battisti/Falcone"
+   ],
+   [
+    45.8179,
+    8.8344,
+    "Varese, FN/FS Autostazione, Kennedy"
+   ],
+   [
+    45.8206,
+    8.9561,
+    "Uggiate R., Trevano, Matteotti Cimitero"
+   ],
+   [
+    45.8061,
+    8.9378,
+    "Albiolo, Indipendenza/fr. Chiosi, Scuole"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_V198": {
+  "id": "bus_FNM_Autoservizi_V198",
+  "label": "V198",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.642,
+   9.0021
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus V198: Saronno - Turate"
+  ],
+  "relationen": [
+   -2000620,
+   -2000621
+  ],
+  "enden": [
+   [
+    45.6251,
+    9.028,
+    "Saronno, FN Autostazione, I Maggio"
+   ],
+   [
+    45.6548,
+    9.0017,
+    "Turate, Volta/S.Pietro"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_C184": {
+  "id": "bus_FNM_Autoservizi_C184",
+  "label": "C184",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7098,
+   9.0937
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus C184: Cantu' - Cermenate - Lomazzo"
+  ],
+  "relationen": [
+   -2000622,
+   -2000623,
+   -2000624,
+   -2000625,
+   -2000626,
+   -2000627,
+   -2000628,
+   -2000629
+  ],
+  "enden": [
+   [
+    45.6987,
+    9.0364,
+    "Lomazzo, FN, Como/Trento"
+   ],
+   [
+    45.7388,
+    9.1394,
+    "Cantu, Ospedale/Domea, Ospedale"
+   ],
+   [
+    45.739,
+    9.14,
+    "Cantu, Domea/Ospedale, Ospedale"
+   ],
+   [
+    45.741,
+    9.1223,
+    "Cantu, Cai/Manzoni"
+   ],
+   [
+    45.7162,
+    9.0996,
+    "Cantu, Asnago FS Cerm., Stazione/Mameli"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_C169": {
+  "id": "bus_FNM_Autoservizi_C169",
+  "label": "C169",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7615,
+   8.9372
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus C169: Olgiate C. / Tradate - Oltrona - Appiano - Lomazzo"
+  ],
+  "relationen": [
+   -2000630,
+   -2000631,
+   -2000632,
+   -2000633,
+   -2000634,
+   -2000635,
+   -2000636,
+   -2000637
+  ],
+  "enden": [
+   [
+    45.7325,
+    8.9874,
+    "Appiano G., Italia/fr. Plinio Secondo"
+   ],
+   [
+    45.7105,
+    8.906,
+    "Tradate, FN, Piave"
+   ],
+   [
+    45.6987,
+    9.0364,
+    "Lomazzo, FN, Como/Trento"
+   ],
+   [
+    45.7038,
+    8.907,
+    "Tradate, Tornaghi/fr. Bainsizza, Ist."
+   ],
+   [
+    45.7882,
+    8.9481,
+    "Olgiate C., Somaino, Liancourt/Fermi"
+   ],
+   [
+    45.7324,
+    8.9872,
+    "Appiano G., Italia/Plinio Secondo"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_FNM_Autoservizi_V189": {
+  "id": "bus_FNM_Autoservizi_V189",
+  "label": "V189",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "FNM Autoservizi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6289,
+   8.9115
+  ],
+  "betreiber_osm": [
+   "FNM Autoservizi"
+  ],
+  "namen": [
+   "Bus V189: Origgio - Rescaldina - Gorla - Tradate"
+  ],
+  "relationen": [
+   -2000638,
+   -2000639,
+   -2000640
+  ],
+  "enden": [
+   [
+    45.7192,
+    8.9134,
+    "Tradate, Gramsci/Costa Del Re, Istituti"
+   ],
+   [
+    45.5889,
+    9.0201,
+    "Origgio, Volta/Lombardia"
+   ],
+   [
+    45.6166,
+    8.9565,
+    "Rescaldina, Gramsci/fr. Bozzente"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.fnmautoservizi.it/"
+ },
+ "bus_Lecco_Trasporti_1": {
+  "id": "bus_Lecco_Trasporti_1",
+  "label": "1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8516,
+   9.3922
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus 1: Vercurago - Lecco Chiuso - Lecco Laorca"
+  ],
+  "relationen": [
+   -2000641,
+   -2000642,
+   -2000643,
+   -2000644,
+   -2000645,
+   -2000646
+  ],
+  "enden": [
+   [
+    45.8169,
+    9.4199,
+    "Lecco, Chiuso, Bergamo/Brini"
+   ],
+   [
+    45.8827,
+    9.4099,
+    "Lecco, Laorca, Valpozza/Monte Ortigara"
+   ],
+   [
+    45.8087,
+    9.4236,
+    "Vercurago, Roma, Cimitero"
+   ],
+   [
+    45.8719,
+    9.4003,
+    "Lecco, Quarto 22"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D110": {
+  "id": "bus_Lecco_Trasporti_D110",
+  "label": "D110",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8996,
+   9.307
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D110: Lecco - Oliveto Lario - Bellagio"
+  ],
+  "relationen": [
+   -2000647,
+   -2000648
+  ],
+  "enden": [
+   [
+    45.9841,
+    9.2584,
+    "Bellagio, Europa, Lido"
+   ],
+   [
+    45.8561,
+    9.393,
+    "Lecco, FS, Della Stazione"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_4": {
+  "id": "bus_Lecco_Trasporti_4",
+  "label": "4",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8554,
+   9.4041
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus 4: Malgrate Gaggio - Lecco Cereda"
+  ],
+  "relationen": [
+   -2000649,
+   -2000650,
+   -2000651,
+   -2000652,
+   -2000653
+  ],
+  "enden": [
+   [
+    45.8706,
+    9.4077,
+    "Lecco, Cereda, Valsecchi"
+   ],
+   [
+    45.8487,
+    9.376,
+    "Malgrate, Gaggio, Istituti"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_5": {
+  "id": "bus_Lecco_Trasporti_5",
+  "label": "5",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8588,
+   9.4094
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus 5: Lecco Funivia - Lecco Capodistria"
+  ],
+  "relationen": [
+   -2000654,
+   -2000655,
+   -2000656,
+   -2000657,
+   -2000658,
+   -2000659
+  ],
+  "enden": [
+   [
+    45.863,
+    9.4277,
+    "Lecco, Prealpi, Funivia"
+   ],
+   [
+    45.8558,
+    9.3927,
+    "Lecco, FS, Montello/fr. Stazione"
+   ],
+   [
+    45.862,
+    9.3845,
+    "Lecco, Capodistria/fr. Aquileia"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_8": {
+  "id": "bus_Lecco_Trasporti_8",
+  "label": "8",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.852,
+   9.3912
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus 8: Lecco Rancio - Lecco Germanedo Ospedale"
+  ],
+  "relationen": [
+   -2000660,
+   -2000661
+  ],
+  "enden": [
+   [
+    45.8533,
+    9.416,
+    "Lecco, Germanedo, Lombardia/Alla Chiesa"
+   ],
+   [
+    45.8677,
+    9.3988,
+    "Lecco, Rancio, Don Bosco fr. Chiesa"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_7": {
+  "id": "bus_Lecco_Trasporti_7",
+  "label": "7",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8444,
+   9.4079
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus 7: Calolziocorte - Lecco Laorca - Ballabio Resinelli"
+  ],
+  "relationen": [
+   -2000662,
+   -2000663,
+   -2000664,
+   -2000665,
+   -2000666
+  ],
+  "enden": [
+   [
+    45.8827,
+    9.4099,
+    "Lecco, Laorca, Valpozza/Monte Ortigara"
+   ],
+   [
+    45.8023,
+    9.4253,
+    "Calolziocorte, FS Autostazione, Stoppani"
+   ],
+   [
+    45.9014,
+    9.4232,
+    "Ballabio, Cinturino/Saffi"
+   ],
+   [
+    45.9054,
+    9.3941,
+    "Ballabio, Resinelli, Chiappa/fr. Mauri"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_6": {
+  "id": "bus_Lecco_Trasporti_6",
+  "label": "6",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8558,
+   9.3929
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus 6: Lecco Rivabella - Lecco Tonio da Belledo"
+  ],
+  "relationen": [
+   -2000667,
+   -2000668
+  ],
+  "enden": [
+   [
+    45.8235,
+    9.4151,
+    "Lecco, Rivabella, Delle Nazioni/Brod."
+   ],
+   [
+    45.8485,
+    9.4122,
+    "Lecco, Tonio da Belledo/Fiocchi"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D162": {
+  "id": "bus_Lecco_Trasporti_D162",
+  "label": "D162",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7123,
+   9.2895
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D162: Nibionno - Besana Villa Raverio - Casatenovo"
+  ],
+  "relationen": [
+   -2000669,
+   -2000670,
+   -2000671,
+   -2000672
+  ],
+  "enden": [
+   [
+    45.7603,
+    9.2718,
+    "Nibionno, Cibrone, Montello/S.Carlo"
+   ],
+   [
+    45.6986,
+    9.3117,
+    "Casatenovo, Giovenzana/SP51, Comune"
+   ],
+   [
+    45.6985,
+    9.3113,
+    "Casatenovo, Giovenzana/SP51, Scuole"
+   ],
+   [
+    45.7603,
+    9.2719,
+    "Nibionno, Cibrone, Montello/fr. S.Carlo"
+   ],
+   [
+    45.661,
+    9.2605,
+    "Triuggio, SP135 V. Veneto/Battisti, Com."
+   ],
+   [
+    45.6902,
+    9.2635,
+    "Besana B.za, Villa Raverio, Foscolo Ist."
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D163": {
+  "id": "bus_Lecco_Trasporti_D163",
+  "label": "D163",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6921,
+   9.2862
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D163: Triuggio - Casatenovo - Besana Villa Raverio"
+  ],
+  "relationen": [
+   -2000673,
+   -2000674,
+   -2000675,
+   -2000676
+  ],
+  "enden": [
+   [
+    45.6985,
+    9.3113,
+    "Casatenovo, Giovenzana/SP51, Scuole"
+   ],
+   [
+    45.661,
+    9.2605,
+    "Triuggio, SP135 V. Veneto/Battisti, Com."
+   ],
+   [
+    45.6609,
+    9.26,
+    "Triuggio, SP135 V. Veneto fr. 4, Comune"
+   ],
+   [
+    45.6986,
+    9.3117,
+    "Casatenovo, Giovenzana/SP51, Comune"
+   ],
+   [
+    45.7032,
+    9.3056,
+    "Monticello B.za, Dei Mille, Ist. Greppi"
+   ],
+   [
+    45.6902,
+    9.2635,
+    "Besana B.za, Villa Raverio, Foscolo Ist."
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_2": {
+  "id": "bus_Lecco_Trasporti_2",
+  "label": "2",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.857,
+   9.3924
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus 2: Circolare Destra · Lecco Ospedale"
+  ],
+  "relationen": [
+   -2000677
+  ],
+  "enden": [
+   [
+    45.8521,
+    9.4135,
+    "Lecco, Eremo, Ospedale"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_3": {
+  "id": "bus_Lecco_Trasporti_3",
+  "label": "3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8569,
+   9.3927
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus 3: Circolare Sinistra · Lecco Ospedale"
+  ],
+  "relationen": [
+   -2000678,
+   -2000679,
+   -2000680
+  ],
+  "enden": [
+   [
+    45.8533,
+    9.4129,
+    "Lecco, Eremo/fr. Belfiore"
+   ],
+   [
+    45.8561,
+    9.393,
+    "Lecco, FS, Della Stazione"
+   ],
+   [
+    45.858,
+    9.4099,
+    "Lecco, Montegrappa/Promessi Sposi"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_9B": {
+  "id": "bus_Lecco_Trasporti_9B",
+  "label": "9B",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8467,
+   9.3578
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus 9B: Lecco - Valmadrera Caserta / Pare' - Lecco"
+  ],
+  "relationen": [
+   -2000681,
+   -2000682,
+   -2000683
+  ],
+  "enden": [
+   [
+    45.8561,
+    9.393,
+    "Lecco, FS, Della Stazione"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_9A": {
+  "id": "bus_Lecco_Trasporti_9A",
+  "label": "9A",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8459,
+   9.3552
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus 9A: Lecco - Valmadrera Pare' / Caserta - Lecco"
+  ],
+  "relationen": [
+   -2000684,
+   -2000685
+  ],
+  "enden": [
+   [
+    45.8561,
+    9.393,
+    "Lecco, FS, Della Stazione"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D120": {
+  "id": "bus_Lecco_Trasporti_D120",
+  "label": "D120",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8824,
+   9.3658
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D120: Lecco - Mandello"
+  ],
+  "relationen": [
+   -2000686,
+   -2000687,
+   -2000688,
+   -2000689,
+   -2000690,
+   -2000691,
+   -2000692,
+   -2000693
+  ],
+  "enden": [
+   [
+    45.8558,
+    9.3965,
+    "Lecco - Via Balicco"
+   ],
+   [
+    45.9152,
+    9.3227,
+    "Mandello Guzzi"
+   ],
+   [
+    45.9301,
+    9.3239,
+    "Mandello lario - somana"
+   ],
+   [
+    45.9134,
+    9.3321,
+    "Mandello Maggiana"
+   ],
+   [
+    45.936,
+    9.3128,
+    "Mandello lario - olcio chiesa"
+   ],
+   [
+    45.936,
+    9.3129,
+    "Mandello lario - olcio chiesa"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D121": {
+  "id": "bus_Lecco_Trasporti_D121",
+  "label": "D121",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0139,
+   9.2994
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D121: Bellano - Varenna - Esino Lario"
+  ],
+  "relationen": [
+   -2000694,
+   -2000695,
+   -2000696,
+   -2000697,
+   -2000698
+  ],
+  "enden": [
+   [
+    45.9954,
+    9.3345,
+    "Esino lario - piazza italia"
+   ],
+   [
+    46.04,
+    9.3027,
+    "Bellano Fs"
+   ],
+   [
+    45.9943,
+    9.3386,
+    "Esino Lario Alto - Albergo la Lucciola"
+   ],
+   [
+    46.0399,
+    9.3027,
+    "Bellano Fs"
+   ],
+   [
+    45.9943,
+    9.3386,
+    "Esino Alto"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D125": {
+  "id": "bus_Lecco_Trasporti_D125",
+  "label": "D125",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0837,
+   9.3276
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D125: Bellano - Avano"
+  ],
+  "relationen": [
+   -2000699,
+   -2000700,
+   -2000701,
+   -2000702,
+   -2000703,
+   -2000704,
+   -2000705
+  ],
+  "enden": [
+   [
+    46.0399,
+    9.3027,
+    "Bellano Fs"
+   ],
+   [
+    46.076,
+    9.3739,
+    "Avano Provinciale"
+   ],
+   [
+    46.0761,
+    9.374,
+    "Avano Provinciale"
+   ],
+   [
+    46.04,
+    9.3027,
+    "Bellano Fs"
+   ],
+   [
+    46.1141,
+    9.3174,
+    "Olgiasca"
+   ],
+   [
+    46.0765,
+    9.3065,
+    "Dervio - municipio"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D126": {
+  "id": "bus_Lecco_Trasporti_D126",
+  "label": "D126",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0478,
+   9.3164
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D126: Bellano - Vendrogno - Mornico"
+  ],
+  "relationen": [
+   -2000706,
+   -2000707,
+   -2000708,
+   -2000709
+  ],
+  "enden": [
+   [
+    46.0399,
+    9.3027,
+    "Bellano Fs"
+   ],
+   [
+    46.0337,
+    9.3313,
+    "Vendrogno"
+   ],
+   [
+    46.04,
+    9.3027,
+    "Bellano Fs"
+   ],
+   [
+    46.037,
+    9.3452,
+    "Mornico"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D135": {
+  "id": "bus_Lecco_Trasporti_D135",
+  "label": "D135",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.946,
+   9.467
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D135: Lecco - Barzio - Introbio - Taceno - Premana"
+  ],
+  "relationen": [
+   -2000710,
+   -2000711,
+   -2000712,
+   -2000713,
+   -2000714,
+   -2000715,
+   -2000716,
+   -2000717
+  ],
+  "enden": [
+   [
+    45.8558,
+    9.3965,
+    "Lecco - Via Balicco"
+   ],
+   [
+    46.0232,
+    9.364,
+    "Taceno - via roma (municipio)"
+   ],
+   [
+    46.0231,
+    9.3638,
+    "Taceno - via roma (municipio)"
+   ],
+   [
+    45.9408,
+    9.4792,
+    "Concenedo"
+   ],
+   [
+    45.9457,
+    9.4674,
+    "Barzio Bar Garden"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D127": {
+  "id": "bus_Lecco_Trasporti_D127",
+  "label": "D127",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0201,
+   9.3418
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D127: Bellano - Taceno - Premana"
+  ],
+  "relationen": [
+   -2000718,
+   -2000719,
+   -2000720,
+   -2000721,
+   -2000722,
+   -2000723,
+   -2000724,
+   -2000725
+  ],
+  "enden": [
+   [
+    46.0399,
+    9.3027,
+    "Bellano Fs"
+   ],
+   [
+    46.0232,
+    9.364,
+    "Taceno - via roma (municipio)"
+   ],
+   [
+    46.04,
+    9.3027,
+    "Bellano Fs"
+   ],
+   [
+    46.1389,
+    9.3846,
+    "Colico - Istituto Marco Polo"
+   ],
+   [
+    46.053,
+    9.4209,
+    "Premana - piazza chiesa"
+   ],
+   [
+    46.0231,
+    9.3638,
+    "Taceno - via roma (municipio)"
+   ],
+   [
+    46.0305,
+    9.3804,
+    "Margno Parcheggio"
+   ],
+   [
+    46.0225,
+    9.3789,
+    "Crandola Piazza"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D150": {
+  "id": "bus_Lecco_Trasporti_D150",
+  "label": "D150",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7667,
+   9.4249
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D150: Lecco - Garlate - Brivio - Merate - Osnago"
+  ],
+  "relationen": [
+   -2000726,
+   -2000727,
+   -2000728,
+   -2000729,
+   -2000730,
+   -2000731,
+   -2000732,
+   -2000733
+  ],
+  "enden": [
+   [
+    45.6941,
+    9.4234,
+    "Merate Novate - Scuole (Via de Gasperi)"
+   ],
+   [
+    45.8521,
+    9.4135,
+    "Lecco - Ospedale Manzoni"
+   ],
+   [
+    45.6941,
+    9.425,
+    "Merate Novate - Scuole (Via dei Lodovichi)"
+   ],
+   [
+    45.665,
+    9.3776,
+    "Lomagna - Via Milano/Via de Gasperi (Zani)"
+   ],
+   [
+    45.8522,
+    9.4137,
+    "Lecco - Ospedale Manzoni"
+   ],
+   [
+    45.6946,
+    9.4243,
+    "Merate Novate - Scuole (Via de Gasperi)"
+   ],
+   [
+    45.8534,
+    9.3993,
+    "Lecco - Meridiane"
+   ],
+   [
+    45.7721,
+    9.412,
+    "Valgreghentino - Rimessa Ex SAL (Capolinea)"
+   ],
+   [
+    45.6723,
+    9.3905,
+    "Osnago - incrocio SS342dir"
+   ],
+   [
+    45.6962,
+    9.3971,
+    "Cernusco FS - Terminal"
+   ],
+   [
+    45.7721,
+    9.4119,
+    "Valgreg. Rimessa SAL"
+   ],
+   [
+    45.7055,
+    9.4494,
+    "Imbersago - Piazza Garibaldi (Chiesa)"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D151": {
+  "id": "bus_Lecco_Trasporti_D151",
+  "label": "D151",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8041,
+   9.4068
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D151: Urbana Lecco - Garlate - Valgreghentino"
+  ],
+  "relationen": [
+   -2000734,
+   -2000735,
+   -2000736,
+   -2000737,
+   -2000738,
+   -2000739,
+   -2000740,
+   -2000741
+  ],
+  "enden": [
+   [
+    45.7721,
+    9.412,
+    "Valgreghentino - Rimessa Ex SAL (Capolinea)"
+   ],
+   [
+    45.8534,
+    9.3993,
+    "Lecco - Meridiane"
+   ],
+   [
+    45.8522,
+    9.4137,
+    "Lecco - Ospedale Manzoni"
+   ],
+   [
+    45.8166,
+    9.3777,
+    "Galbiate - Via Lecco (Autostazione)"
+   ],
+   [
+    45.8165,
+    9.3778,
+    "Galbiate - Via Lecco (Autostazione)"
+   ],
+   [
+    45.8521,
+    9.4135,
+    "Lecco - Ospedale Manzoni"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D160": {
+  "id": "bus_Lecco_Trasporti_D160",
+  "label": "D160",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7681,
+   9.3139
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D160: Lecco - Oggiono - Barzanò - Casatenovo - Seregno"
+  ],
+  "relationen": [
+   -2000742,
+   -2000743,
+   -2000744,
+   -2000745,
+   -2000746,
+   -2000747,
+   -2000748,
+   -2000749
+  ],
+  "enden": [
+   [
+    45.7892,
+    9.3382,
+    "Oggiono Fs"
+   ],
+   [
+    45.7356,
+    9.3189,
+    "Barzano - Capolinea"
+   ],
+   [
+    45.7356,
+    9.319,
+    "Barzano Capolinea"
+   ],
+   [
+    45.7032,
+    9.3056,
+    "V. GREPPI Terminal"
+   ],
+   [
+    45.6448,
+    9.205,
+    "Seregno Fs."
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D155": {
+  "id": "bus_Lecco_Trasporti_D155",
+  "label": "D155",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8137,
+   9.3774
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D155: Lecco - Galbiate - Oggiono - Annone Brianza"
+  ],
+  "relationen": [
+   -2000750,
+   -2000751,
+   -2000752,
+   -2000753,
+   -2000754,
+   -2000755,
+   -2000756,
+   -2000757
+  ],
+  "enden": [
+   [
+    45.8033,
+    9.3308,
+    "Annone B.ZA Cimitero"
+   ],
+   [
+    45.8558,
+    9.3965,
+    "Lecco - Via Balicco"
+   ],
+   [
+    45.8038,
+    9.3319,
+    "Annone Brianza - posta"
+   ],
+   [
+    45.8505,
+    9.4023,
+    "Lecco - Via Fiandra (ACEL)"
+   ],
+   [
+    45.7914,
+    9.3504,
+    "Oggiono - Via Vittorio Veneto (Scuole Medie)"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D156": {
+  "id": "bus_Lecco_Trasporti_D156",
+  "label": "D156",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8165,
+   9.3773
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D156: Lecco - Galbiate - Colle Brianza (Nava)"
+  ],
+  "relationen": [
+   -2000758,
+   -2000759,
+   -2000760,
+   -2000761,
+   -2000762,
+   -2000763,
+   -2000764,
+   -2000765
+  ],
+  "enden": [
+   [
+    45.8558,
+    9.3965,
+    "Lecco - Via Balicco"
+   ],
+   [
+    45.7632,
+    9.3626,
+    "Colle Brianza Lecco"
+   ],
+   [
+    45.8505,
+    9.4023,
+    "Lecco - Via Fiandra (ACEL)"
+   ],
+   [
+    45.8166,
+    9.3777,
+    "Galbiate - Via Lecco (Autostazione)"
+   ],
+   [
+    45.7938,
+    9.3752,
+    "Villa Vergano - Piazza Giovanni XXIII (Capolinea)"
+   ],
+   [
+    45.8165,
+    9.3778,
+    "Galbiate - Via Lecco (Autostazione)"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D111": {
+  "id": "bus_Lecco_Trasporti_D111",
+  "label": "D111",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8246,
+   9.3334
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D111: Suello - Civate"
+  ],
+  "relationen": [
+   -2000766,
+   -2000767
+  ],
+  "enden": [
+   [
+    45.8287,
+    9.3407,
+    "Civate, Longoni 2, Istituto"
+   ],
+   [
+    45.8196,
+    9.3191,
+    "Suello, SP639 Lecco/Fornace"
+   ],
+   [
+    45.8204,
+    9.318,
+    "Suello, Provinciale/Borima"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_Lecco_Trasporti_D161": {
+  "id": "bus_Lecco_Trasporti_D161",
+  "label": "D161",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Lecco Trasporti",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.7428,
+   9.2939
+  ],
+  "betreiber_osm": [
+   "Lecco Trasporti"
+  ],
+  "namen": [
+   "Bus D161: Costamasnaga - Bulciago - Barzanò - Villa Raverio"
+  ],
+  "relationen": [
+   -2000768,
+   -2000769,
+   -2000770,
+   -2000771,
+   -2000772
+  ],
+  "enden": [
+   [
+    45.7644,
+    9.2861,
+    "Costamasnaga - bivio stazione f.s."
+   ],
+   [
+    45.7032,
+    9.3056,
+    "V. GREPPI Terminal"
+   ],
+   [
+    45.7607,
+    9.2804,
+    "Costamasnaga - via volta (sottopasso)"
+   ],
+   [
+    45.6902,
+    9.2635,
+    "V RAVERIO Ist Ghandi"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.leccotrasporti.it/"
+ },
+ "bus_STIE_A": {
+  "id": "bus_STIE_A",
+  "label": "A",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.5881,
+   8.9185
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus A: Urbano Legnano Linea A: Mazzafame - Canazza",
+   "Bus A: Via Torino - S. Anna - Ite Tosi"
+  ],
+  "relationen": [
+   -2000773,
+   -2000774,
+   -2000920,
+   -2000921
+  ],
+  "enden": [
+   [
+    45.595,
+    8.8841,
+    "Legnano, Dei Salici"
+   ],
+   [
+    45.602,
+    8.9394,
+    "Legnano, Gilardi/5 Giornate"
+   ],
+   [
+    45.6346,
+    8.8251,
+    "ITCE TOSI V.le Stelvio"
+   ],
+   [
+    45.6286,
+    8.8579,
+    "Busto Arsizio, Fagnano"
+   ],
+   [
+    45.6175,
+    8.8674,
+    "Busto Arsizio, Torino 28"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_B": {
+  "id": "bus_STIE_B",
+  "label": "B",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.5907,
+   8.9158
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus B: Urbano Legnano Linea B: Cimitero Parco - Locatelli"
+  ],
+  "relationen": [
+   -2000775,
+   -2000776
+  ],
+  "enden": [
+   [
+    45.6038,
+    8.9148,
+    "Legnano, Sempione/S. Francesco"
+   ],
+   [
+    45.5779,
+    8.8992,
+    "Legnano, P. Paolo VI,Cimitero"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_H": {
+  "id": "bus_STIE_H",
+  "label": "H",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.5961,
+   8.9157
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus H: Urbano LEGNANO Linea H: NUOVO OSPEDALE - OLMINATransito da via Sardegna"
+  ],
+  "relationen": [
+   -2000777,
+   -2000778
+  ],
+  "enden": [
+   [
+    45.5791,
+    8.8886,
+    "Legnano, Rita L. Montalcini,Ospedale"
+   ],
+   [
+    45.608,
+    8.9203,
+    "Legnano, Anna Frank"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_C": {
+  "id": "bus_STIE_C",
+  "label": "C",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.5976,
+   8.9214
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus C: Urbano Legnano Linea C: Menotti - Costa S.G"
+  ],
+  "relationen": [
+   -2000779,
+   -2000780
+  ],
+  "enden": [
+   [
+    45.5968,
+    8.9,
+    "Legnano, C.Menotti/Robino"
+   ],
+   [
+    45.5838,
+    8.9199,
+    "Legnano, Per S. Giorgio"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_D": {
+  "id": "bus_STIE_D",
+  "label": "D",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.579,
+   8.8936
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus D: Urbano Legnano Linea d: Pionieri - Montenevosopionieri d.Aria-Montenevoso Dr Ospedale-Mazzafame"
+  ],
+  "relationen": [
+   -2000781,
+   -2000782,
+   -2000783,
+   -2000784,
+   -2000785,
+   -2000786,
+   -2000787,
+   -2000788
+  ],
+  "enden": [
+   [
+    45.5745,
+    8.9041,
+    "Legnano, Pioneri DellAria"
+   ],
+   [
+    45.5961,
+    8.8872,
+    "Legnano, Delle Rose,Scuole"
+   ],
+   [
+    45.5941,
+    8.9294,
+    "Legnano, Montenevoso 61/Sempione"
+   ],
+   [
+    45.5944,
+    8.9284,
+    "Legnano, Grigna"
+   ],
+   [
+    45.5825,
+    8.9065,
+    "Legnano, Podgora fr. 2"
+   ],
+   [
+    45.5928,
+    8.9208,
+    "Legnano, Caroccio 6"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_E": {
+  "id": "bus_STIE_E",
+  "label": "E",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.605,
+   8.9135
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus E: Urbano LEGNANO Linea E: CANAZZA - OLMINA - MERCATOtransita Scuole Medie TOSI"
+  ],
+  "relationen": [
+   -2000789,
+   -2000790,
+   -2000791,
+   -2000792,
+   -2000793,
+   -2000794,
+   -2000795,
+   -2000796
+  ],
+  "enden": [
+   [
+    45.5874,
+    8.9191,
+    "Legnano, S. Giovanni Bosco,Cimitero"
+   ],
+   [
+    45.6099,
+    8.92,
+    "Legnano, Leoncavallo"
+   ],
+   [
+    45.602,
+    8.9394,
+    "Legnano, Gilardi/5 Giornate"
+   ],
+   [
+    45.5872,
+    8.9186,
+    "Legnano, S. Giovanni Bosco,Cimitero"
+   ],
+   [
+    45.6063,
+    8.9224,
+    "Legnano, Monte Cervino,Scuole Medie"
+   ],
+   [
+    45.608,
+    8.9203,
+    "Legnano, Anna Frank"
+   ],
+   [
+    45.5994,
+    8.9349,
+    "Legnano, Via Pasteur/Via Giovanni Amendola"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_SR1": {
+  "id": "bus_STIE_SR1",
+  "label": "SR1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6466,
+   9.2085
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus SR1: Urbano Seregno - Linea 1"
+  ],
+  "relationen": [
+   -2000797,
+   -2000798,
+   -2000799,
+   -2000800,
+   -2000801,
+   -2000802,
+   -2000803,
+   -2000804
+  ],
+  "enden": [
+   [
+    45.6497,
+    9.2395,
+    "Albiate, Dosso,Capolinea"
+   ],
+   [
+    45.6544,
+    9.1806,
+    "Seregno, Tiziano,Scuole"
+   ],
+   [
+    45.6638,
+    9.1869,
+    "Seregno, Porada/Kennedy"
+   ],
+   [
+    45.6543,
+    9.1809,
+    "Seregno, Tiziano,Scuole"
+   ],
+   [
+    45.6596,
+    9.1872,
+    "Seregno, Porada/Colombo"
+   ],
+   [
+    45.6554,
+    9.1811,
+    "Seregno, Tiziano,Chiesa Del Ceredo"
+   ],
+   [
+    45.6588,
+    9.1875,
+    "Seregno, Porada/Ancona"
+   ],
+   [
+    45.6555,
+    9.181,
+    "Seregno, Tiziano,Chiesa Del Ceredo"
+   ],
+   [
+    45.6569,
+    9.2126,
+    "Seregno, Carroccio,Scuola Don Milani"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_SR3": {
+  "id": "bus_STIE_SR3",
+  "label": "SR3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6462,
+   9.2085
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus SR3: Urbano Seregno - Linea 3"
+  ],
+  "relationen": [
+   -2000805,
+   -2000806,
+   -2000807,
+   -2000808,
+   -2000809,
+   -2000810,
+   -2000811,
+   -2000812
+  ],
+  "enden": [
+   [
+    45.635,
+    9.1942,
+    "Seregno, Borromeo,S. Carlo,Chiesa"
+   ],
+   [
+    45.6676,
+    9.1993,
+    "Giussano, Udine,Capolinea"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_SME": {
+  "id": "bus_STIE_SME",
+  "label": "SME",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6417,
+   9.2006
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus SME: Urbano SEREGNO - Scuola Mercalli"
+  ],
+  "relationen": [
+   -2000813,
+   -2000814,
+   -2000815,
+   -2000816
+  ],
+  "enden": [
+   [
+    45.6368,
+    9.2075,
+    "Seregno, Boffi"
+   ],
+   [
+    45.6442,
+    9.2117,
+    "Seregno, Liberazione 5"
+   ],
+   [
+    45.6676,
+    9.1993,
+    "Giussano, Udine,Capolinea"
+   ],
+   [
+    45.6467,
+    9.203,
+    "Seregno, Papa Giovanni XXIII 19, STAZIONE FERROVIARIA"
+   ],
+   [
+    45.6497,
+    9.2395,
+    "Albiate, Dosso,Capolinea"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_SRB": {
+  "id": "bus_STIE_SRB",
+  "label": "SRB",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6503,
+   9.2354
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus SRB: Urbano SEREGNO - Istituto Bassi Levi"
+  ],
+  "relationen": [
+   -2000817,
+   -2000818,
+   -2000819,
+   -2000820
+  ],
+  "enden": [
+   [
+    45.6467,
+    9.203,
+    "Seregno, Papa Giovanni XXIII 19, STAZIONE FERROVIARIA"
+   ],
+   [
+    45.661,
+    9.2154,
+    "Istituto BASSI - LEVI Via Briantina"
+   ],
+   [
+    45.635,
+    9.1942,
+    "Seregno, Borromeo,S. Carlo,Chiesa"
+   ],
+   [
+    45.6554,
+    9.1811,
+    "Seregno, Tiziano,Chiesa Del Ceredo"
+   ],
+   [
+    45.6588,
+    9.1875,
+    "Seregno, Porada/Ancona"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_SRC": {
+  "id": "bus_STIE_SRC",
+  "label": "SRC",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.65,
+   9.2167
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus SRC: Urbano SEREGNO - Scuola Cadorna"
+  ],
+  "relationen": [
+   -2000821,
+   -2000822,
+   -2000823,
+   -2000824
+  ],
+  "enden": [
+   [
+    45.6504,
+    9.2126,
+    "Scuola Cadorna P.le Cadorna"
+   ],
+   [
+    45.6497,
+    9.2395,
+    "Albiate, Dosso,Capolinea"
+   ],
+   [
+    45.6569,
+    9.2125,
+    "Scuola Don Milani Via Carroccio"
+   ],
+   [
+    45.661,
+    9.2154,
+    "Istituto BASSI - LEVI Via Briantina"
+   ],
+   [
+    45.6467,
+    9.203,
+    "Seregno, Papa Giovanni XXIII 19, STAZIONE FERROVIARIA"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_SRT": {
+  "id": "bus_STIE_SRT",
+  "label": "SRT",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6469,
+   9.207
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus SRT: Urbano SEREGNO - Scuole via tiziano CEREDOScuole Parini Via Tiziano CEREDO"
+  ],
+  "relationen": [
+   -2000825,
+   -2000826
+  ],
+  "enden": [
+   [
+    45.6543,
+    9.1809,
+    "Seregno, Tiziano,Scuole"
+   ],
+   [
+    45.6497,
+    9.2395,
+    "Albiate, Dosso,Capolinea"
+   ],
+   [
+    45.6569,
+    9.2126,
+    "Seregno, Carroccio,Scuola Don Milani"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V165": {
+  "id": "bus_STIE_V165",
+  "label": "V165",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6096,
+   8.781
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V165: Gallarate-Samarate-Ferno-Lonate P.Lo - S. Antoninoex Linea 355"
+  ],
+  "relationen": [
+   -2000827,
+   -2000828,
+   -2000829,
+   -2000830,
+   -2000831,
+   -2000832,
+   -2000833,
+   -2000834
+  ],
+  "enden": [
+   [
+    45.6586,
+    8.799,
+    "Gallarate, Ferni,Autostazione,Pens. A"
+   ],
+   [
+    45.5855,
+    8.7575,
+    "Lonate Pozzolo, Adamello 2"
+   ],
+   [
+    45.6588,
+    8.7988,
+    "Gallarate, Ferni,Autostazione,Pens. B"
+   ],
+   [
+    45.5476,
+    8.7884,
+    "P.le Don Milani IISS TORNO"
+   ],
+   [
+    45.583,
+    8.7101,
+    "Via Goldoni"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V169": {
+  "id": "bus_STIE_V169",
+  "label": "V169",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6846,
+   8.8667
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V169: Gallarate-Cassano M.-Tradate Istituti Superioriex950"
+  ],
+  "relationen": [
+   -2000835,
+   -2000836,
+   -2000837,
+   -2000838,
+   -2000839,
+   -2000840
+  ],
+  "enden": [
+   [
+    45.7191,
+    8.9134,
+    "P.zza Gramsci - Ist. Superiori"
+   ],
+   [
+    45.6588,
+    8.7988,
+    "Gallarate, Ferni,Autostazione,Pens. B"
+   ],
+   [
+    45.6586,
+    8.799,
+    "Gallarate, Ferni,Autostazione,Pens. A"
+   ],
+   [
+    45.6871,
+    8.8715,
+    "Cairate, Vittorio Veneto 15"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V182": {
+  "id": "bus_STIE_V182",
+  "label": "V182",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6373,
+   8.8459
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V182: Cassano Magnago-Busto Arsizio Con Dr. Cairateex760"
+  ],
+  "relationen": [
+   -2000841,
+   -2000842,
+   -2000843,
+   -2000844,
+   -2000845,
+   -2000846,
+   -2000847,
+   -2000848
+  ],
+  "enden": [
+   [
+    45.6714,
+    8.8245,
+    "Cassano Magnago, 5 Giornate 9"
+   ],
+   [
+    45.6066,
+    8.8516,
+    "Busto Arsizio, Monti 8"
+   ],
+   [
+    45.6027,
+    8.8834,
+    "ISIS FACCHINETTI Via Azimonti"
+   ],
+   [
+    45.6871,
+    8.8715,
+    "Cairate, Vittorio Veneto 15"
+   ],
+   [
+    45.6346,
+    8.8251,
+    "ITCE TOSI V.le Stelvio"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V184": {
+  "id": "bus_STIE_V184",
+  "label": "V184",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.5634,
+   8.9676
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V184: Gallarate - Busto - Legnano - Nerviano - Barbaianaex110S"
+  ],
+  "relationen": [
+   -2000849,
+   -2000850,
+   -2000851,
+   -2000852,
+   -2000853,
+   -2000854
+  ],
+  "enden": [
+   [
+    45.5426,
+    9.012,
+    "Barbaiana C.so Sempione ang. Cairoli"
+   ],
+   [
+    45.5944,
+    8.9303,
+    "Legnano, Sempione fr. 37,Ospedale"
+   ],
+   [
+    45.6333,
+    8.8269,
+    "Busto Arsizio, Cascina De Poveri 22"
+   ],
+   [
+    45.6586,
+    8.799,
+    "Gallarate, Ferni,Autostazione,Pens. A"
+   ],
+   [
+    45.6588,
+    8.7988,
+    "Gallarate, Ferni,Autostazione,Pens. B"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V185": {
+  "id": "bus_STIE_V185",
+  "label": "V185",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6264,
+   8.8829
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V185: Fagnano O.-Solbiate O.-Olgiate O.-Busto A.Ex650"
+  ],
+  "relationen": [
+   -2000855,
+   -2000856,
+   -2000857,
+   -2000858,
+   -2000859,
+   -2000860,
+   -2000861,
+   -2000862
+  ],
+  "enden": [
+   [
+    45.6784,
+    8.8647,
+    "Fagnano Olona, Corridoni 17"
+   ],
+   [
+    45.6215,
+    8.8473,
+    "Busto Arsizio, Solaro 2/Italia,Ospedale"
+   ],
+   [
+    45.671,
+    8.869,
+    "Fagnano Olona, Monterosa 30/Piave"
+   ],
+   [
+    45.5975,
+    8.8547,
+    "Busto Arsizio, Ferrini,Liceo"
+   ],
+   [
+    45.6166,
+    8.9025,
+    "V.le Lombardia ang. Tevere"
+   ],
+   [
+    45.6252,
+    8.8739,
+    "Olgiate Olona, Piave 93"
+   ],
+   [
+    45.6173,
+    8.9015,
+    "V.le Lombardia ang. Piave"
+   ],
+   [
+    45.6027,
+    8.8834,
+    "ISIS FACCHINETTI Via Azimonti"
+   ],
+   [
+    45.6158,
+    8.8648,
+    "P.zza Volontari Della Libertà FS"
+   ],
+   [
+    45.6346,
+    8.8251,
+    "ITCE TOSI V.le Stelvio"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V160": {
+  "id": "bus_STIE_V160",
+  "label": "V160",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6772,
+   8.829
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V160: Gallarate-Cassano M.-Cairate Con Dr. Fagnano O.Ex360"
+  ],
+  "relationen": [
+   -2000863,
+   -2000864,
+   -2000865,
+   -2000866
+  ],
+  "enden": [
+   [
+    45.6586,
+    8.799,
+    "Gallarate, Ferni,Autostazione,Pens. A"
+   ],
+   [
+    45.6871,
+    8.8715,
+    "Cairate, Vittorio Veneto 15"
+   ],
+   [
+    45.671,
+    8.869,
+    "Fagnano Olona, Monterosa 30/Piave"
+   ],
+   [
+    45.6588,
+    8.7988,
+    "Gallarate, Ferni,Autostazione,Pens. B"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V161": {
+  "id": "bus_STIE_V161",
+  "label": "V161",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6684,
+   8.8167
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V161: Olgiate - Solbiate - Fagnano - Cassano - Itc Tosiex360S"
+  ],
+  "relationen": [
+   -2000867,
+   -2000868,
+   -2000869,
+   -2000870,
+   -2000871
+  ],
+  "enden": [
+   [
+    45.6346,
+    8.8251,
+    "ITCE TOSI V.le Stelvio"
+   ],
+   [
+    45.671,
+    8.869,
+    "Fagnano Olona, Monterosa 30/Piave"
+   ],
+   [
+    45.6588,
+    8.7988,
+    "Gallarate, Ferni,Autostazione,Pens. B"
+   ],
+   [
+    45.6784,
+    8.8647,
+    "Fagnano Olona, Corridoni 17"
+   ],
+   [
+    45.6333,
+    8.8269,
+    "Busto Arsizio, Cascina De Poveri 22"
+   ],
+   [
+    45.6252,
+    8.8739,
+    "Olgiate Olona, Piave 93"
+   ],
+   [
+    45.6513,
+    8.8846,
+    "Solbiate Olona, Dei Patrioti 27"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V186": {
+  "id": "bus_STIE_V186",
+  "label": "V186",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.5983,
+   8.7957
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V186: Lonate P.- S.Antonino-Busto A.Ex860"
+  ],
+  "relationen": [
+   -2000872,
+   -2000873,
+   -2000874,
+   -2000875,
+   -2000876,
+   -2000877,
+   -2000878,
+   -2000879
+  ],
+  "enden": [
+   [
+    45.6089,
+    8.8296,
+    "Busto Arsizio, Favana 1,Cimitero"
+   ],
+   [
+    45.5951,
+    8.7612,
+    "Lonate Pozzolo, Manzoni 1"
+   ],
+   [
+    45.6158,
+    8.8648,
+    "P.zza Volontari Della Libertà FS"
+   ],
+   [
+    45.5975,
+    8.8547,
+    "Busto Arsizio, Ferrini,Liceo"
+   ],
+   [
+    45.6346,
+    8.8251,
+    "ITCE TOSI V.le Stelvio"
+   ],
+   [
+    45.5855,
+    8.7575,
+    "Lonate Pozzolo, Adamello 2"
+   ],
+   [
+    45.6105,
+    8.8542,
+    "Busto Arsizio, Trento 7,Centro"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V188": {
+  "id": "bus_STIE_V188",
+  "label": "V188",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6,
+   8.8467
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V188: Magnago - Busto Arsizioex880"
+  ],
+  "relationen": [
+   -2000880,
+   -2000881,
+   -2000882,
+   -2000883,
+   -2000884,
+   -2000885,
+   -2000886,
+   -2000887
+  ],
+  "enden": [
+   [
+    45.5793,
+    8.8051,
+    "Magnago, Pertini"
+   ],
+   [
+    45.6158,
+    8.8648,
+    "P.zza Volontari Della Libertà FS"
+   ],
+   [
+    45.6027,
+    8.8834,
+    "ISIS FACCHINETTI Via Azimonti"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_2": {
+  "id": "bus_STIE_2",
+  "label": "2",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6102,
+   8.8535
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus 2: Urbano DI BUSTO A. LINEA 2 CIRCOLAREStazione - Borsano Centro - Beata G.- Stazione"
+  ],
+  "relationen": [
+   -2000888,
+   -2000889
+  ],
+  "enden": [
+   [
+    45.6159,
+    8.8646,
+    "Busto Arsizio, Della Liberta 2"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_3~45.61_8.85": {
+  "id": "bus_STIE_3~45.61_8.85",
+  "label": "3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6096,
+   8.8499
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus 3: Urbano BUSTO ARSIZIO - Linea 3 CIRCOLAREStazione - Beata G. - Centro - Borsano - Stazione"
+  ],
+  "relationen": [
+   -2000890
+  ],
+  "enden": [
+   [
+    45.6159,
+    8.8646,
+    "Busto Arsizio, Della Liberta 1"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_55": {
+  "id": "bus_STIE_55",
+  "label": "55",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6118,
+   8.8286
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus 55: Urbano Busto Arsizio - Linea 55Stazione Fs - Sacconago - Ospedale - S.Anna"
+  ],
+  "relationen": [
+   -2000891,
+   -2000892
+  ],
+  "enden": [
+   [
+    45.616,
+    8.8645,
+    "Busto Arsizio, Della Liberta 4"
+   ],
+   [
+    45.6323,
+    8.845,
+    "Busto Arsizio, Fogazzaro 6"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_5": {
+  "id": "bus_STIE_5",
+  "label": "5",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6088,
+   8.828
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus 5: Urbano Busto Arsizio - Linea 5S.Anna-Ospedale-Cimitero-Sacconago-Stazione Fs"
+  ],
+  "relationen": [
+   -2000893,
+   -2000894
+  ],
+  "enden": [
+   [
+    45.6323,
+    8.845,
+    "Busto Arsizio, Fogazzaro 6"
+   ],
+   [
+    45.616,
+    8.8645,
+    "Busto Arsizio, Della Liberta 4"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V197": {
+  "id": "bus_STIE_V197",
+  "label": "V197",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.641,
+   8.9946
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V197: Saronno - Cislago Con Dv E Drex 206"
+  ],
+  "relationen": [
+   -2000895,
+   -2000896,
+   -2000897
+  ],
+  "enden": [
+   [
+    45.6455,
+    8.9752,
+    "Cislago, Leopardi 17"
+   ],
+   [
+    45.6252,
+    9.0279,
+    "Saronno, I Maggio,Autostazione"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_1~45.62_8.85": {
+  "id": "bus_STIE_1~45.62_8.85",
+  "label": "1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6167,
+   8.867
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus 1: Urbano BUSTO ARSIZIO - Linea 1S.Anna-MalpensaFiere-Stazione Fs-Centro-Cimitero"
+  ],
+  "relationen": [
+   -2000898,
+   -2000899
+  ],
+  "enden": [
+   [
+    45.6323,
+    8.845,
+    "Busto Arsizio, Fogazzaro 6"
+   ],
+   [
+    45.6089,
+    8.8296,
+    "Busto Arsizio, Favana 1,Cimitero"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_2~45.63_9.04": {
+  "id": "bus_STIE_2~45.63_9.04",
+  "label": "2",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6381,
+   9.0533
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus 2: Urbano Saronno - Linea 2"
+  ],
+  "relationen": [
+   -2000900,
+   -2000901
+  ],
+  "enden": [
+   [
+    45.6261,
+    9.0322,
+    "Saronno, Italia/Maurilio Bossi"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_3": {
+  "id": "bus_STIE_3",
+  "label": "3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6142,
+   9.049
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus 3: Urbano Saronno - Linea 3"
+  ],
+  "relationen": [
+   -2000902,
+   -2000903,
+   -2000904,
+   -2000905
+  ],
+  "enden": [
+   [
+    45.6261,
+    9.0322,
+    "Saronno, Italia/Maurilio Bossi"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_4": {
+  "id": "bus_STIE_4",
+  "label": "4",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6137,
+   9.0254
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus 4: Urbano Saronno - Linea 4"
+  ],
+  "relationen": [
+   -2000906,
+   -2000907
+  ],
+  "enden": [
+   [
+    45.6261,
+    9.0322,
+    "Saronno, Italia/Maurilio Bossi"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_5~45.63_9.04": {
+  "id": "bus_STIE_5~45.63_9.04",
+  "label": "5",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6311,
+   9.0485
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus 5: Urbano Saronno - Linea 5"
+  ],
+  "relationen": [
+   -2000908
+  ],
+  "enden": [
+   [
+    45.6261,
+    9.0322,
+    "Saronno, Italia/Maurilio Bossi"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_S": {
+  "id": "bus_STIE_S",
+  "label": "S",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.5996,
+   8.8351
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus S: Linea S: Borsano - Sacconago - Cimitero - ITE Tosi"
+  ],
+  "relationen": [
+   -2000909,
+   -2000910
+  ],
+  "enden": [
+   [
+    45.6346,
+    8.8251,
+    "ITCE TOSI V.le Stelvio"
+   ],
+   [
+    45.6041,
+    8.8624,
+    "Busto Arsizio, Boccaccio 9"
+   ],
+   [
+    45.5985,
+    8.8463,
+    "Busto Arsizio, XI Febbraio 6"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V210": {
+  "id": "bus_STIE_V210",
+  "label": "V210",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6123,
+   8.8547
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V210: Gallarate Fs-Busto Arsizio-Castellanza-Legnanoex Linea 110"
+  ],
+  "relationen": [
+   -2000911,
+   -2000912
+  ],
+  "enden": [
+   [
+    45.5944,
+    8.9303,
+    "Legnano, Sempione fr. 37,Ospedale"
+   ],
+   [
+    45.6588,
+    8.7988,
+    "Gallarate, Ferni,Autostazione,Pens. B"
+   ],
+   [
+    45.6586,
+    8.799,
+    "Gallarate, Ferni,Autostazione,Pens. A"
+   ],
+   [
+    45.5941,
+    8.9311,
+    "Legnano, Sempione,Ospedale"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_SDM": {
+  "id": "bus_STIE_SDM",
+  "label": "SDM",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6499,
+   9.2195
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus SDM: Urbano Seregno - Scuole Don Milani"
+  ],
+  "relationen": [
+   -2000913,
+   -2000914,
+   -2000915
+  ],
+  "enden": [
+   [
+    45.6569,
+    9.2125,
+    "Scuola Don Milani Via Carroccio"
+   ],
+   [
+    45.6554,
+    9.1811,
+    "Seregno, Tiziano,Chiesa Del Ceredo"
+   ],
+   [
+    45.6383,
+    9.1975,
+    "Seregno, Pacini,Scuole Rodari"
+   ],
+   [
+    45.6594,
+    9.2023,
+    "Via Monterosa fr10"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_1": {
+  "id": "bus_STIE_1",
+  "label": "1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6328,
+   9.035
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus 1: Urbano Saronno - Linea 1"
+  ],
+  "relationen": [
+   -2000916,
+   -2000917,
+   -2000918,
+   -2000919
+  ],
+  "enden": [
+   [
+    45.6261,
+    9.0322,
+    "Saronno, Italia/Maurilio Bossi"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_NAV": {
+  "id": "bus_STIE_NAV",
+  "label": "NAV",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6125,
+   8.8608
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus NAV: Urbano Busto Arsizio - Navetta"
+  ],
+  "relationen": [
+   -2000922
+  ],
+  "enden": [
+   [
+    45.6089,
+    8.8296,
+    "Busto Arsizio, Favana 1,Cimitero"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_SRA": {
+  "id": "bus_STIE_SRA",
+  "label": "SRA",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6473,
+   9.2015
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus SRA: Urbano SEREGNO - Materna Andersen"
+  ],
+  "relationen": [
+   -2000923,
+   -2000924
+  ],
+  "enden": [
+   [
+    45.6383,
+    9.1975,
+    "Seregno, Pacini,Scuole Rodari"
+   ],
+   [
+    45.6532,
+    9.1804,
+    "Materna Andersen V.le Tiziano"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_SRN": {
+  "id": "bus_STIE_SRN",
+  "label": "SRN",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6542,
+   9.1998
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus SRN: Urbano SEREGNO - Materna Nobili"
+  ],
+  "relationen": [
+   -2000925,
+   -2000926
+  ],
+  "enden": [
+   [
+    45.6562,
+    9.2153,
+    "Materna Nobili Via Cagnola"
+   ],
+   [
+    45.6477,
+    9.2145,
+    "Seregno, G. Galilei/Cimitero"
+   ],
+   [
+    45.6622,
+    9.203,
+    "Seregno, Verdi/Adua"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_SRR": {
+  "id": "bus_STIE_SRR",
+  "label": "SRR",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6409,
+   9.2039
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus SRR: Urbano SEREGNO - Scuole Rodari"
+  ],
+  "relationen": [
+   -2000927,
+   -2000928
+  ],
+  "enden": [
+   [
+    45.6368,
+    9.2075,
+    "Seregno, Boffi"
+   ],
+   [
+    45.6383,
+    9.1975,
+    "Seregno, Pacini,Scuole Rodari"
+   ],
+   [
+    45.6442,
+    9.2117,
+    "Seregno, Liberazione 5"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_11": {
+  "id": "bus_STIE_11",
+  "label": "11",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6107,
+   8.854
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus 11: Urbano BUSTO ARSIZIO - Linea 11Cimitero-Centro-Stazione Fs-MalpensaFiere-S.Anna"
+  ],
+  "relationen": [
+   -2000929
+  ],
+  "enden": [
+   [
+    45.6089,
+    8.8296,
+    "Busto Arsizio, Favana 1,Cimitero"
+   ],
+   [
+    45.6323,
+    8.845,
+    "Busto Arsizio, Fogazzaro 6"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_STIE_V167": {
+  "id": "bus_STIE_V167",
+  "label": "V167",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STIE",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.631,
+   8.7839
+  ],
+  "betreiber_osm": [
+   "STIE"
+  ],
+  "namen": [
+   "Bus V167: Gallarate - Samarate C.Na Costaex357"
+  ],
+  "relationen": [
+   -2000930,
+   -2000931,
+   -2000932,
+   -2000933
+  ],
+  "enden": [
+   [
+    45.6317,
+    8.7482,
+    "Samarate, Luigi Giussani"
+   ],
+   [
+    45.6588,
+    8.7988,
+    "Gallarate, Ferni,Autostazione,Pens. B"
+   ],
+   [
+    45.6586,
+    8.799,
+    "Gallarate, Ferni,Autostazione,Pens. A"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.stie.it/"
+ },
+ "bus_AMSC_Gallarate_L1": {
+  "id": "bus_AMSC_Gallarate_L1",
+  "label": "L1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AMSC Gallarate",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6733,
+   8.7949
+  ],
+  "betreiber_osm": [
+   "AMSC Gallarate"
+  ],
+  "namen": [
+   "Bus L1: Crenna-Caiello-Stazione-Ospedale-Arnate"
+  ],
+  "relationen": [
+   -2000934,
+   -2000935,
+   -2000936
+  ],
+  "enden": [
+   [
+    45.6725,
+    8.7845,
+    "Gallarate, Via Locarno,Crenna"
+   ],
+   [
+    45.6487,
+    8.7881,
+    "Gallarate, Piazza Piemonte,Arnate"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.amsc.it/"
+ },
+ "bus_AMSC_Gallarate_L2": {
+  "id": "bus_AMSC_Gallarate_L2",
+  "label": "L2",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AMSC Gallarate",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6727,
+   8.7831
+  ],
+  "betreiber_osm": [
+   "AMSC Gallarate"
+  ],
+  "namen": [
+   "Bus L2: Gallarate FS-ospedale-Ronchi-Crenna"
+  ],
+  "relationen": [
+   -2000937
+  ],
+  "enden": [
+   [
+    45.6596,
+    8.798,
+    "Gallarate, Via Beccaria,Stazione FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.amsc.it/"
+ },
+ "bus_AMSC_Gallarate_L3": {
+  "id": "bus_AMSC_Gallarate_L3",
+  "label": "L3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AMSC Gallarate",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6722,
+   8.7603
+  ],
+  "betreiber_osm": [
+   "AMSC Gallarate"
+  ],
+  "namen": [
+   "Bus L3: Madonna in Campagna-Ospedale-Gallarate FS-Moriggia"
+  ],
+  "relationen": [
+   -2000938
+  ],
+  "enden": [
+   [
+    45.6425,
+    8.8075,
+    "Gallarate, Via Aleardi,Madonna in Campagna"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.amsc.it/"
+ },
+ "bus_AMSC_Gallarate_L4": {
+  "id": "bus_AMSC_Gallarate_L4",
+  "label": "L4",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AMSC Gallarate",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6648,
+   8.8321
+  ],
+  "betreiber_osm": [
+   "AMSC Gallarate"
+  ],
+  "namen": [
+   "Bus L4: Moriggia-Ospedale-Gallarate FS-Cedrate"
+  ],
+  "relationen": [
+   -2000939
+  ],
+  "enden": [
+   [
+    45.6728,
+    8.7596,
+    "Gallarate, Via Gramsci,Moriggia"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.amsc.it/"
+ },
+ "bus_AMSC_Gallarate_L5": {
+  "id": "bus_AMSC_Gallarate_L5",
+  "label": "L5",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "AMSC Gallarate",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6585,
+   8.8113
+  ],
+  "betreiber_osm": [
+   "AMSC Gallarate"
+  ],
+  "namen": [
+   "Bus L5: Aleardi-Stazione-Sciarè-Cedrate"
+  ],
+  "relationen": [
+   -2000940
+  ],
+  "enden": [
+   [
+    45.6425,
+    8.8075,
+    "Gallarate, Via Aleardi,Madonna in Campagna"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://www.amsc.it/"
+ }
+}

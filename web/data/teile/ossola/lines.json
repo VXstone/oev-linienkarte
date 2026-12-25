@@ -1,0 +1,1254 @@
+{
+ "bus_Baranzelli_2002": {
+  "id": "bus_Baranzelli_2002",
+  "label": "2002",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Baranzelli",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.5643,
+   8.3826
+  ],
+  "betreiber_osm": [
+   "Baranzelli"
+  ],
+  "namen": [
+   "Bus 2002: Milano-Alagna"
+  ],
+  "relationen": [
+   -2000001,
+   -2000002,
+   -2000003,
+   -2000004,
+   -2000005
+  ],
+  "enden": [
+   [
+    45.6302,
+    8.3849,
+    "Romagnano Sesia FS"
+   ],
+   [
+    45.489,
+    9.1263,
+    "Milano Lampugnano T1"
+   ],
+   [
+    45.8542,
+    7.9378,
+    "Alagna Valsesia"
+   ],
+   [
+    45.4468,
+    8.63,
+    "Novara Autostazione"
+   ],
+   [
+    45.6112,
+    8.3648,
+    "Gattinara FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_4": {
+  "id": "bus_Comazzi_4",
+  "label": "4",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1667,
+   8.3447
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 4: Domodossola - Montecrestese - Altoggio - Masera"
+  ],
+  "relationen": [
+   -2000006,
+   -2000007,
+   -2000008,
+   -2000009,
+   -2000010,
+   -2000011
+  ],
+  "enden": [
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_7": {
+  "id": "bus_Comazzi_7",
+  "label": "7",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0764,
+   8.2685
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 7: Domodossola - Omegna"
+  ],
+  "relationen": [
+   -2000012,
+   -2000013,
+   -2000014,
+   -2000015,
+   -2000016,
+   -2000017,
+   -2000018,
+   -2000019
+  ],
+  "enden": [
+   [
+    46.0244,
+    8.2609,
+    "Piedimulera FS"
+   ],
+   [
+    46.1145,
+    8.2962,
+    "Domodossola FS fronte Autostazione"
+   ],
+   [
+    45.8732,
+    8.4109,
+    "Omegna Ospedale"
+   ],
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    46.0242,
+    8.2608,
+    "Piedimulera FS"
+   ],
+   [
+    45.8734,
+    8.4109,
+    "Omegna Ospedale"
+   ],
+   [
+    46.0385,
+    8.2799,
+    "Prata via Provinciale"
+   ],
+   [
+    45.9294,
+    8.4314,
+    "Gravellona Toce c.so Sempione 36"
+   ],
+   [
+    46.1211,
+    8.2848,
+    "Domodossola via Scappacino 106"
+   ],
+   [
+    46.0755,
+    8.2951,
+    "Beura via Marconi"
+   ],
+   [
+    46.125,
+    8.2915,
+    "Domodossola via F.lli Cairoli"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_31": {
+  "id": "bus_Comazzi_31",
+  "label": "31",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2068,
+   8.2451
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 31: Circolare Iselle"
+  ],
+  "relationen": [
+   -2000020,
+   -2000021,
+   -2000022
+  ],
+  "enden": [
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    46.1211,
+    8.2848,
+    "Domodossola via Scappacino 106"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_10": {
+  "id": "bus_Comazzi_10",
+  "label": "10",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8217,
+   8.4027
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 10: Domodossola - Novara"
+  ],
+  "relationen": [
+   -2000023,
+   -2000024
+  ],
+  "enden": [
+   [
+    45.4504,
+    8.6254,
+    "Novara FS"
+   ],
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_20~46.07_8.22": {
+  "id": "bus_Comazzi_20~46.07_8.22",
+  "label": "20",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0621,
+   8.2217
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 20: Borgomanero-Alzo-Omegna"
+  ],
+  "relationen": [
+   -2000025,
+   -2000027,
+   -2000030
+  ],
+  "enden": [
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    46.0601,
+    8.1136,
+    "Antrona"
+   ],
+   [
+    46.1211,
+    8.2848,
+    "Domodossola via Scappacino 106"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_20": {
+  "id": "bus_Comazzi_20",
+  "label": "20",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8039,
+   8.3781
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 20: Borgomanero-Alzo-Omegna"
+  ],
+  "relationen": [
+   -2000026,
+   -2000028,
+   -2000029
+  ],
+  "enden": [
+   [
+    45.6938,
+    8.4595,
+    "Borgomanero v. Aldo Moro ITIS"
+   ],
+   [
+    45.8818,
+    8.4107,
+    "Omegna v. F.lli di Dio"
+   ],
+   [
+    45.7009,
+    8.4676,
+    "Borgomanero FS"
+   ],
+   [
+    45.7999,
+    8.3852,
+    "Pella v. Zanotti"
+   ],
+   [
+    45.7557,
+    8.5597,
+    "Arona FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_3": {
+  "id": "bus_Comazzi_3",
+  "label": "3",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.262,
+   8.329
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 3: Domodossola - Cascata del Toce"
+  ],
+  "relationen": [
+   -2000031,
+   -2000032,
+   -2000033,
+   -2000034,
+   -2000035
+  ],
+  "enden": [
+   [
+    46.3764,
+    8.4269,
+    "Formazza fraz. Ponte"
+   ],
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    46.3765,
+    8.4269,
+    "Formazza fraz. Ponte"
+   ],
+   [
+    46.2237,
+    8.3234,
+    "Crodo via Chiesa 2"
+   ],
+   [
+    46.1211,
+    8.2848,
+    "Domodossola via Scappacino 106"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_1": {
+  "id": "bus_Comazzi_1",
+  "label": "1",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1215,
+   8.2344
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 1: Domodossola - Bognanco"
+  ],
+  "relationen": [
+   -2000036,
+   -2000037
+  ],
+  "enden": [
+   [
+    46.1267,
+    8.2001,
+    "Bognanco fraz. San Lorenzo"
+   ],
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    46.1266,
+    8.2002,
+    "Bognanco fraz. San Lorenzo"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_5": {
+  "id": "bus_Comazzi_5",
+  "label": "5",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9946,
+   8.1622
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 5: Domodossola - Macugnaga"
+  ],
+  "relationen": [
+   -2000038,
+   -2000039,
+   -2000040,
+   -2000041,
+   -2000042
+  ],
+  "enden": [
+   [
+    45.9725,
+    7.9534,
+    "Macugnaga loc. Pecetto piazza"
+   ],
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    46.1211,
+    8.2848,
+    "Domodossola via Scappacino 106"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_6": {
+  "id": "bus_Comazzi_6",
+  "label": "6",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9855,
+   8.3664
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 6: Domodossola - Verbania"
+  ],
+  "relationen": [
+   -2000043,
+   -2000044,
+   -2000045,
+   -2000046
+  ],
+  "enden": [
+   [
+    45.936,
+    8.5755,
+    "Intra c.so Mameli 157"
+   ],
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    45.9359,
+    8.5755,
+    "Intra c.so Mameli 157"
+   ],
+   [
+    45.9422,
+    8.5646,
+    "Intra c.so Cairoli"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_23": {
+  "id": "bus_Comazzi_23",
+  "label": "23",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8019,
+   8.5183
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 23: Borgomanero-Stresa"
+  ],
+  "relationen": [
+   -2000047,
+   -2000048,
+   -2000049,
+   -2000050,
+   -2000051,
+   -2000052,
+   -2000053,
+   -2000054
+  ],
+  "enden": [
+   [
+    45.8849,
+    8.5399,
+    "Stresa pz. Marconi (imbarcadero)"
+   ],
+   [
+    45.7019,
+    8.4606,
+    "Borgomanero Autostazione"
+   ],
+   [
+    45.6938,
+    8.4595,
+    "Borgomanero v. Aldo Moro ITIS"
+   ],
+   [
+    45.8833,
+    8.5303,
+    "Stresa v.le Virgilio"
+   ],
+   [
+    45.8194,
+    8.5368,
+    "Massino Visconti Cimitero"
+   ],
+   [
+    45.8848,
+    8.5399,
+    "Stresa pz. Marconi (imbarcadero)"
+   ],
+   [
+    45.882,
+    8.535,
+    "Stresa v. Fogazzaro 1"
+   ],
+   [
+    45.8815,
+    8.5369,
+    "Stresa p.le Sant'Ambrogio"
+   ],
+   [
+    45.8219,
+    8.539,
+    "Massino Visconti p.za IV Novembre"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_17": {
+  "id": "bus_Comazzi_17",
+  "label": "17",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9064,
+   8.4908
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 17: Domodossola - Malpensa"
+  ],
+  "relationen": [
+   -2000055,
+   -2000056
+  ],
+  "enden": [
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    45.6255,
+    8.7126,
+    "Malpensa T1 Stallo Comazzi"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_30": {
+  "id": "bus_Comazzi_30",
+  "label": "30",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.077,
+   8.2965
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 30: Circolare Domodossola"
+  ],
+  "relationen": [
+   -2000057
+  ],
+  "enden": [
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    46.1146,
+    8.2959,
+    "Domo FS ACS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_9": {
+  "id": "bus_Comazzi_9",
+  "label": "9",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9945,
+   8.3642
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 9: Domodossola - Omegna (suppletivo FS)"
+  ],
+  "relationen": [
+   -2000058,
+   -2000059
+  ],
+  "enden": [
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    45.8719,
+    8.4126,
+    "Omegna FS"
+   ],
+   [
+    45.8719,
+    8.4127,
+    "Omegna FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_95": {
+  "id": "bus_Comazzi_95",
+  "label": "95",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0234,
+   8.2676
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 95: Circolare Prata"
+  ],
+  "relationen": [
+   -2000060
+  ],
+  "enden": [
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    46.1202,
+    8.2879,
+    "Domodossola via Scappacino 74"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_Comazzi_28": {
+  "id": "bus_Comazzi_28",
+  "label": "28",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Comazzi",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.6747,
+   8.4846
+  ],
+  "betreiber_osm": [
+   "Comazzi"
+  ],
+  "namen": [
+   "Bus 28: Novara-Domodossola"
+  ],
+  "relationen": [
+   -2000061,
+   -2000062,
+   -2000063,
+   -2000064
+  ],
+  "enden": [
+   [
+    45.8719,
+    8.4126,
+    "Omegna FS"
+   ],
+   [
+    45.4504,
+    8.6254,
+    "Novara FS"
+   ],
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    45.7009,
+    8.4676,
+    "Borgomanero FS"
+   ],
+   [
+    45.8818,
+    8.4107,
+    "Omegna v. F.lli di Dio"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_STN_Novara_3027": {
+  "id": "bus_STN_Novara_3027",
+  "label": "3027",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "STN Novara",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8529,
+   8.5696
+  ],
+  "betreiber_osm": [
+   "STN Novara"
+  ],
+  "namen": [
+   "Bus 3027: Novara-Domodossola"
+  ],
+  "relationen": [
+   -2000065,
+   -2000066,
+   -2000067,
+   -2000068,
+   -2000069,
+   -2000070,
+   -2000071,
+   -2000072
+  ],
+  "enden": [
+   [
+    46.1212,
+    8.284,
+    "Domodossola via Scappacino 83"
+   ],
+   [
+    45.4468,
+    8.63,
+    "Novara Autostazione"
+   ],
+   [
+    45.8845,
+    8.5401,
+    "Stresa c.so Italia"
+   ],
+   [
+    45.598,
+    8.633,
+    "Oleggio FS"
+   ],
+   [
+    45.9089,
+    8.5056,
+    "Baveno imbarcadero"
+   ],
+   [
+    46.1146,
+    8.2959,
+    "Domodossola FS"
+   ],
+   [
+    45.6617,
+    8.6006,
+    "Divignano municipio"
+   ],
+   [
+    45.8883,
+    8.5263,
+    "Stresa p.te Roddo"
+   ],
+   [
+    45.5979,
+    8.6333,
+    "Oleggio FS"
+   ],
+   [
+    45.8108,
+    8.5431,
+    "Solcio ist. Cavallini"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_SAF_4002": {
+  "id": "bus_SAF_4002",
+  "label": "4002",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SAF",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8918,
+   8.5187
+  ],
+  "betreiber_osm": [
+   "SAF"
+  ],
+  "namen": [
+   "Bus 4002: Verbania-Arona"
+  ],
+  "relationen": [
+   -2000073
+  ],
+  "enden": [
+   [
+    45.9422,
+    8.5646,
+    "Intra c.so Cairoli"
+   ],
+   [
+    45.7557,
+    8.5597,
+    "Arona FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_SAF_4006": {
+  "id": "bus_SAF_4006",
+  "label": "4006",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SAF",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9257,
+   8.4664
+  ],
+  "betreiber_osm": [
+   "SAF"
+  ],
+  "namen": [
+   "Bus 4006: Omegna-Lesa"
+  ],
+  "relationen": [
+   -2000074,
+   -2000075,
+   -2000076
+  ],
+  "enden": [
+   [
+    45.8772,
+    8.4096,
+    "Omegna p.za Beltrami"
+   ],
+   [
+    45.8844,
+    8.54,
+    "Stresa ss 33 chiesa"
+   ],
+   [
+    45.7557,
+    8.5597,
+    "Arona FS"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_SAF_4005": {
+  "id": "bus_SAF_4005",
+  "label": "4005",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SAF",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8856,
+   8.5099
+  ],
+  "betreiber_osm": [
+   "SAF"
+  ],
+  "namen": [
+   "Bus 4005: Verbania-Orta"
+  ],
+  "relationen": [
+   -2000077,
+   -2000078,
+   -2000079,
+   -2000080,
+   -2000081,
+   -2000082
+  ],
+  "enden": [
+   [
+    45.8849,
+    8.5399,
+    "Stresa pz. Marconi (imbarcadero)"
+   ],
+   [
+    45.861,
+    8.5099,
+    "Gignese p. Marconi"
+   ],
+   [
+    45.8819,
+    8.5351,
+    "Stresa v. Fogazzaro 3"
+   ],
+   [
+    45.8831,
+    8.5103,
+    "Levo incr. v. Mottarone"
+   ],
+   [
+    45.882,
+    8.535,
+    "Stresa v. Fogazzaro 1"
+   ],
+   [
+    45.8848,
+    8.5399,
+    "Stresa pz. Marconi (imbarcadero)"
+   ],
+   [
+    45.8844,
+    8.5413,
+    "Stresa pz. Marconi (fronte Navig.)"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_SAF_4004": {
+  "id": "bus_SAF_4004",
+  "label": "4004",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SAF",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8615,
+   8.5102
+  ],
+  "betreiber_osm": [
+   "SAF"
+  ],
+  "namen": [
+   "Bus 4004: Verbania-Gignese"
+  ],
+  "relationen": [
+   -2000083,
+   -2000084,
+   -2000085,
+   -2000086,
+   -2000087,
+   -2000088
+  ],
+  "enden": [
+   [
+    45.8849,
+    8.5399,
+    "Stresa pz. Marconi (imbarcadero)"
+   ],
+   [
+    45.8848,
+    8.5399,
+    "Stresa pz. Marconi (imbarcadero)"
+   ],
+   [
+    45.9422,
+    8.5646,
+    "Intra c.so Cairoli"
+   ],
+   [
+    45.8581,
+    8.5178,
+    "Nocco Cimitero"
+   ],
+   [
+    45.861,
+    8.5099,
+    "Gignese p. Marconi"
+   ],
+   [
+    45.8833,
+    8.5303,
+    "Stresa v.le Virgilio"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ },
+ "bus_SAF_4007": {
+  "id": "bus_SAF_4007",
+  "label": "4007",
+  "color": "8f8f8a",
+  "farbquelle": "unbekannt",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "SAF",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9537,
+   8.5457
+  ],
+  "betreiber_osm": [
+   "SAF"
+  ],
+  "namen": [
+   "Bus 4007: Verbania-Miazzina"
+  ],
+  "relationen": [
+   -2000089,
+   -2000090,
+   -2000091,
+   -2000092,
+   -2000093,
+   -2000094,
+   -2000095,
+   -2000096
+  ],
+  "enden": [
+   [
+    45.9641,
+    8.5099,
+    "Cossogno"
+   ],
+   [
+    45.9348,
+    8.5734,
+    "Intra c.so Mameli 55"
+   ],
+   [
+    45.9336,
+    8.5732,
+    "Intra p.za Flaim Miazza"
+   ],
+   [
+    45.9761,
+    8.5196,
+    "Miazzina p.za Fantoli"
+   ],
+   [
+    45.9359,
+    8.5755,
+    "Intra c.so Mameli 157"
+   ],
+   [
+    45.9639,
+    8.5098,
+    "Cossogno"
+   ],
+   [
+    45.9761,
+    8.5195,
+    "Miazzina p.za Fantoli"
+   ],
+   [
+    45.9285,
+    8.5536,
+    "Pallanza c.so Europa 26"
+   ],
+   [
+    45.9809,
+    8.5595,
+    "Caprezzo v. Verazzi"
+   ],
+   [
+    45.9643,
+    8.5415,
+    "Cambiasca v. per Comero"
+   ],
+   [
+    45.962,
+    8.5422,
+    "Cambiasca p.za San Gregorio"
+   ],
+   [
+    45.996,
+    8.5702,
+    "Cambiesso"
+   ]
+  ],
+  "verlauf": "Fahrplan des Betreibers",
+  "link": "https://bip.piemonte.it/"
+ }
+}
