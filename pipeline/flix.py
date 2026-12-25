@@ -327,19 +327,24 @@ def main():
     suche = [x for x in json.load(open(base / "suche.json", encoding="utf-8")) if x["t"] != TEIL["id"]] + neu
     json.dump(idx, open(base / "index.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     json.dump(suche, open(base / "suche.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    kurse(a.gtfs, work, d / "muster.json.gz", halt, fahrt, wege, bb)
+    kurse(a.gtfs, work, d / "muster.json.gz", halt, fahrt, wege, bb, feats)
 
 
-def kurse(gtfs, work, ziel, halt, fahrt, wege, bb):
+def kurse(gtfs, work, ziel, halt, fahrt, wege, bb, feats):
     """Fahrtmuster wie bei allen Fahrplänen, danach auf das Kartenrechteck gekürzt, mit gedachten Halten am Rand"""
     klein, voll = work / "flix_ch.zip", work / "muster.json.gz"
     kuerzen(gtfs, klein, fahrt, {h for _, _, f in fahrt.values() for h in f})
     subprocess.run([sys.executable, str(ROOT / "pipeline/gtfs_muster.py"), str(klein), str(voll)], check=True)
     M = json.load(gzip.open(voll, "rt", encoding="utf-8"))
-    schl = lambda n, lat, lon: (n, round(lat, 3), round(lon, 3))
+    sauber = lambda n: re.sub(r"\s+", " ", n).strip()
+    knoten = collections.defaultdict(set)      # Linie -> Knoten auf der Karte: dorthin kommen die Halte, sonst findet takt.py sie nicht
+    kn = {f["properties"]["id"]: tuple(f["geometry"]["coordinates"]) for f in feats if f["geometry"]["type"] == "Point"}
+    for f in feats:
+        for x in f["properties"].get("lines") or ():
+            knoten[x["label"]].update((kn[f["properties"]["from"]], kn[f["properties"]["to"]]))
     weg_zu = {}
     for (sh, f), ts in wege.items():
-        weg_zu.setdefault(tuple(schl(re.sub(r"\s+", " ", halt[h][2]).strip(), halt[h][1], halt[h][0]) for h in f), ts)
+        weg_zu.setdefault(tuple(sauber(halt[h][2]) for h in f), ts)
     halte, nr, muster, ohne = [], {}, [], 0
 
     def dazu(name, lat, lon):
@@ -351,20 +356,22 @@ def kurse(gtfs, work, ziel, halt, fahrt, wege, bb):
 
     for ref, mo, wer, desc, lang, folge, w in M["muster"]:
         H = [M["halte"][h] for h in folge]
-        namen = [re.sub(r"\s+", " ", h[0]).strip() for h in H]
-        ts = weg_zu.get(tuple(schl(n, h[1], h[2]) for n, h in zip(namen, H)))
+        namen = [sauber(h[0]) for h in H]
+        ref = re.sub(r"^Flix\s*Bus\s*", "", ref, flags=re.I).strip()
+        auf = lambda x, y, weit: min((q for q in knoten[ref] if m(q, (x, y)) < weit), key=lambda q: m(q, (x, y)), default=(x, y))
+        ts = weg_zu.get(tuple(namen))
         innen = [k for k, h in enumerate(H) if im_rechteck((h[2], h[1]), bb)]
         if not ts or not innen:
             ohne += 1
             continue
-        neu = [dazu(namen[k], H[k][1], H[k][2]) for k in innen]
+        neu = [dazu(namen[k], *auf(H[k][2], H[k][1], 2000)[::-1]) for k in innen]
         if innen[0] > 0:
-            p = rand(ts[0], bb)
+            p = auf(*ts[0][0][:2], 9000)
             neu.insert(0, dazu(namen[0], p[1], p[0]))
         if innen[-1] < len(H) - 1:
-            p = rand(ts[-1][::-1], bb)
+            p = auf(*ts[-1][-1][:2], 9000)
             neu.append(dazu(namen[-1], p[1], p[0]))
-        muster.append([re.sub(r"^Flix\s*Bus\s*", "", ref, flags=re.I), mo, "Flixbus", desc, lang, neu, w])
+        muster.append([ref, mo, "Flixbus", desc, lang, neu, w])
     with gzip.GzipFile(ziel, "wb", mtime=0) as fh:
         fh.write(json.dumps({"halte": halte, "muster": muster}, ensure_ascii=False, separators=(",", ":")).encode())
     print(f"   Kurse: {len(muster)} Muster, {len(halte)} Halte, {ohne} ohne Weg")
