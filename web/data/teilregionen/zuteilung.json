@@ -321,6 +321,14 @@
    "teilregion": "guertel"
   },
   {
+   "linie": "N1",
+   "betreiber": "ASF Autolinee",
+   "name": [
+    "Bus N1: Chiasso - Stazione FFS => San Fermo - Via Roma"
+   ],
+   "teilregion": "guertel"
+  },
+  {
    "linie": "X33",
    "betreiber": "Cars Région Express",
    "name": [
@@ -361,10 +369,42 @@
    "teilregion": "guertel"
   },
   {
+   "linie": "N12",
+   "betreiber": "ASF Autolinee",
+   "name": [
+    "Bus N12: Como - Camerlata (Distributore) => Como - Friuli (Tavernola)"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "N6",
+   "betreiber": "ASF Autolinee",
+   "name": [
+    "Bus N6: Como - Nuovo Ospedale S. Anna => Maslianico - Municipio"
+   ],
+   "teilregion": "guertel"
+  },
+  {
    "linie": "10",
    "betreiber": "Transdev",
    "name": [
     "Bus 10 : Publier → Saint-Gingolph"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "N7",
+   "betreiber": "ASF Autolinee",
+   "name": [
+    "Bus N7: Como - Don Bosco (Lora Capolinea) => Como - Sagnino Capolinea"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "N11",
+   "betreiber": "ASF Autolinee",
+   "name": [
+    "Bus N11: Como - Carcere (Bassone Capolinea) => Como - Sagnino Capolinea"
    ],
    "teilregion": "guertel"
   },

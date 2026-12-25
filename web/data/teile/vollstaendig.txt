@@ -1,6 +1,4 @@
-Vollständigkeit: 4155 Linien geprüft, 29 mit fehlenden Haltestellen (88 Halte); 4.70 % des Wegs nicht gezeichnet
-   bus_ASF_Autolinee_N11: 16 – Como - Mille, Como - S. Giuseppe, Como - Vodice, Como - Noseda, Como - Silo, Como - Mocchetti
-   bus_ASF_Autolinee_N6: 14 – Como - Nuovo Ospedale S. Anna, Lucino - Tre Camini, Como - Magistri Cumacini, Como - Varesina ang. Venturino, Como - Risorgimento, Como - Collina (Rebbio)
+Vollständigkeit: 4152 Linien geprüft, 26 mit fehlenden Haltestellen (56 Halte); 4.68 % des Wegs nicht gezeichnet
    bus_LLB_481: 5 – Leukerbad Gemmi-Bahnen, Leukerbad, La Bohème, Leukerbad, Diana, Leukerbad, Obere Maressen, Leukerbad, Lärchenwald
    bus_Tourismo_Baranzelli_472: 4 – Bergamo, Orio al Serio aeroporto, Aosta Autostazione platform 6, Aosta Autostazione, Piazzale Monte Bianco
    bus_PostAuto_AG_811: 4 – Laatsch/Laudes, Calvenbrücke, Laatsch, Calvenbrücke - Laudes, Ponte di Calva, Glurns, Tauferer Tor - Glorenza, Porta Tubre, Mals, Bahnhof - Malles Venosta, Stazione
@@ -14,7 +12,6 @@ Vollständigkeit: 4155 Linien geprüft, 29 mit fehlenden Haltestellen (88 Halte)
    ferry_NLM_LA: 2 – Angera, Arona Molo 3
    bus_S_dbadenbus_7334: 2 – Waldshut Busbahnhof, Hans-Thoma-Schule
    bus_Flixbus_474: 2 – Malpensa Aeroporto T1, Malpensa Aeroporto T2
-   bus_ASF_Autolinee_N7: 2 – Como - Don Bosco (Lora Capolinea), Como - Majocchi (Lora)
    ferry_SBS_DLE: 1 – ?
    bus_TMR_5: 1 – Sonalon
    bus_PostAuto_AG_921: 1 – Pfunds Kajetansbrücke
