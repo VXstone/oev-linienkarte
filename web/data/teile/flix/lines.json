@@ -1,0 +1,4101 @@
+{
+ "bus_Flixbus_006": {
+  "id": "bus_Flixbus_006",
+  "label": "006",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5111,
+   8.688
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 006: Lörrach central train station → Munich central bus station"
+  ],
+  "relationen": [
+   -3000001
+  ],
+  "enden": [
+   [
+    47.616,
+    7.666,
+    "Lörrach central train station"
+   ],
+   [
+    48.1425,
+    11.55,
+    "Munich central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_007": {
+  "id": "bus_Flixbus_007",
+  "label": "007",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5471,
+   7.8394
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 007: The Hague (Central Station) → Bus Station Zürich (Carparkplatz Sihlquai)"
+  ],
+  "relationen": [
+   -3000002
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    52.0798,
+    4.3255,
+    "The Hague (Central Station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_024": {
+  "id": "bus_Flixbus_024",
+  "label": "024",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.9124,
+   8.6301
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 024: Karlsruhe central train station → Vicenza (Bus Station)",
+   "Flixbus 024: Vicenza (Bus Station) → Karlsruhe central train station"
+  ],
+  "relationen": [
+   -3000003,
+   -3000004,
+   -3000005,
+   -3000006
+  ],
+  "enden": [
+   [
+    45.5423,
+    11.5383,
+    "Vicenza (Bus Station)"
+   ],
+   [
+    48.9915,
+    8.4005,
+    "Karlsruhe central train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_027": {
+  "id": "bus_Flixbus_027",
+  "label": "027",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5878,
+   8.9705
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 027: Bus Station Zürich (Carparkplatz Sihlquai) → Karlsruhe central train station"
+  ],
+  "relationen": [
+   -3000007
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    48.9915,
+    8.4005,
+    "Karlsruhe central train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_076": {
+  "id": "bus_Flixbus_076",
+  "label": "076",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8139,
+   9.4023
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 076: Milan (Lampugnano bus station) → Munich central bus station"
+  ],
+  "relationen": [
+   -3000008,
+   -3000009,
+   -3000010,
+   -3000011
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    48.1425,
+    11.55,
+    "Munich central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_106": {
+  "id": "bus_Flixbus_106",
+  "label": "106",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.312,
+   7.8536
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 106: Lyon (Gerland Bus Station) → Munich central bus station"
+  ],
+  "relationen": [
+   -3000012
+  ],
+  "enden": [
+   [
+    45.7262,
+    4.8281,
+    "Lyon (Gerland Bus Station)"
+   ],
+   [
+    48.1425,
+    11.55,
+    "Munich central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_107": {
+  "id": "bus_Flixbus_107",
+  "label": "107",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1126,
+   9.2685
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 107: Milan (Lampugnano bus station) → Frankfurt central train station"
+  ],
+  "relationen": [
+   -3000013
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    50.1044,
+    8.6626,
+    "Frankfurt central train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_108": {
+  "id": "bus_Flixbus_108",
+  "label": "108",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5469,
+   7.8497
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 108: Bus Station Zürich (Carparkplatz Sihlquai) → Frankfurt central train station"
+  ],
+  "relationen": [
+   -3000014
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    50.1044,
+    8.6626,
+    "Frankfurt central train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_122": {
+  "id": "bus_Flixbus_122",
+  "label": "122",
+  "color": "da471f",
+  "farbquelle": "Libero Liniennetz Bern West (Fahrplan 2027)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8952,
+   7.0509
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 122: Lyon (Gerland Bus Station) → Frankfurt central train station"
+  ],
+  "relationen": [
+   -3000015
+  ],
+  "enden": [
+   [
+    45.7262,
+    4.8281,
+    "Lyon (Gerland Bus Station)"
+   ],
+   [
+    50.1044,
+    8.6626,
+    "Frankfurt central train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_1404": {
+  "id": "bus_Flixbus_1404",
+  "label": "1404",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1271,
+   6.079
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1404: Nice Airport (Bus Station - Terminal 1) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000016
+  ],
+  "enden": [
+   [
+    43.6648,
+    7.2096,
+    "Nice Airport (Bus Station - Terminal 1)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_141": {
+  "id": "bus_Flixbus_141",
+  "label": "141",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4571,
+   9.4324
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 141: Berlin central bus station → Winterthur (Lagerhausstrasse)"
+  ],
+  "relationen": [
+   -3000017
+  ],
+  "enden": [
+   [
+    47.4976,
+    8.7234,
+    "Winterthur (Lagerhausstrasse)"
+   ],
+   [
+    52.5072,
+    13.2794,
+    "Berlin central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_1524": {
+  "id": "bus_Flixbus_1524",
+  "label": "1524",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8785,
+   8.4133
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1524: Rome Tiburtina Bus station → Basel SBB (Meret Oppenheim-Street)"
+  ],
+  "relationen": [
+   -3000018,
+   -3000019
+  ],
+  "enden": [
+   [
+    41.9094,
+    12.5283,
+    "Rome Tiburtina Bus station"
+   ],
+   [
+    47.5459,
+    7.5888,
+    "Basel SBB (Meret Oppenheim-Street)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_1616": {
+  "id": "bus_Flixbus_1616",
+  "label": "1616",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.3557,
+   6.1775
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1616: Lyon (Gerland Bus Station) → Lausanne (P+R Vélodrome)"
+  ],
+  "relationen": [
+   -3000020
+  ],
+  "enden": [
+   [
+    45.7262,
+    4.8281,
+    "Lyon (Gerland Bus Station)"
+   ],
+   [
+    46.5363,
+    6.6232,
+    "Lausanne (P+R Vélodrome)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_1659": {
+  "id": "bus_Flixbus_1659",
+  "label": "1659",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2078,
+   6.146
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1659: Clermont-Ferrand (Bus Station) → Turin (Vittorio Emanuele)"
+  ],
+  "relationen": [
+   -3000021
+  ],
+  "enden": [
+   [
+    45.0702,
+    7.6577,
+    "Turin (Vittorio Emanuele)"
+   ],
+   [
+    45.7708,
+    3.0822,
+    "Clermont-Ferrand (Bus Station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_1689": {
+  "id": "bus_Flixbus_1689",
+  "label": "1689",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2084,
+   6.1472
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1689: Grenoble (Central Bus Station) → Lausanne (P+R Vélodrome)"
+  ],
+  "relationen": [
+   -3000022
+  ],
+  "enden": [
+   [
+    45.1928,
+    5.7139,
+    "Grenoble (Central Bus Station)"
+   ],
+   [
+    46.5363,
+    6.6232,
+    "Lausanne (P+R Vélodrome)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_1726": {
+  "id": "bus_Flixbus_1726",
+  "label": "1726",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0392,
+   6.0879
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1726: Annecy (Central Bus Station) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000023
+  ],
+  "enden": [
+   [
+    45.9017,
+    6.1203,
+    "Annecy (Central Bus Station)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_1739": {
+  "id": "bus_Flixbus_1739",
+  "label": "1739",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2308,
+   6.1107
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1739: Grenoble (Central Bus Station) → Lausanne (P+R Vélodrome)"
+  ],
+  "relationen": [
+   -3000024
+  ],
+  "enden": [
+   [
+    45.1928,
+    5.7139,
+    "Grenoble (Central Bus Station)"
+   ],
+   [
+    46.5363,
+    6.6232,
+    "Lausanne (P+R Vélodrome)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_1749": {
+  "id": "bus_Flixbus_1749",
+  "label": "1749",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2308,
+   6.1107
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1749: Grenoble (Central Bus Station) → Lausanne (P+R Vélodrome)"
+  ],
+  "relationen": [
+   -3000025
+  ],
+  "enden": [
+   [
+    45.1928,
+    5.7139,
+    "Grenoble (Central Bus Station)"
+   ],
+   [
+    46.5363,
+    6.6232,
+    "Lausanne (P+R Vélodrome)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_1789": {
+  "id": "bus_Flixbus_1789",
+  "label": "1789",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.962,
+   6.1309
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 1789: Montpellier (Sabines) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000026
+  ],
+  "enden": [
+   [
+    43.5839,
+    3.8602,
+    "Montpellier (Sabines)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_183": {
+  "id": "bus_Flixbus_183",
+  "label": "183",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.6706,
+   9.1742
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 183: Prague (Central Bus Station Florenc) → Zurich Airport bus station"
+  ],
+  "relationen": [
+   -3000027
+  ],
+  "enden": [
+   [
+    47.4495,
+    8.5638,
+    "Zurich Airport bus station"
+   ],
+   [
+    50.0893,
+    14.44,
+    "Prague (Central Bus Station Florenc)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_207": {
+  "id": "bus_Flixbus_207",
+  "label": "207",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5469,
+   7.8497
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 207: Bus Station Zürich (Carparkplatz Sihlquai) → Frankfurt central train station"
+  ],
+  "relationen": [
+   -3000028
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    50.1044,
+    8.6626,
+    "Frankfurt central train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_227": {
+  "id": "bus_Flixbus_227",
+  "label": "227",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5878,
+   8.9705
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 227: Bus Station Zürich (Carparkplatz Sihlquai) → Karlsruhe central train station"
+  ],
+  "relationen": [
+   -3000029
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    48.9915,
+    8.4005,
+    "Karlsruhe central train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_234": {
+  "id": "bus_Flixbus_234",
+  "label": "234",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.6886,
+   9.2356
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 234: Bus Station Zürich (Carparkplatz Sihlquai) → Berlin central bus station"
+  ],
+  "relationen": [
+   -3000030
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    52.5072,
+    13.2794,
+    "Berlin central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_283": {
+  "id": "bus_Flixbus_283",
+  "label": "283",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5878,
+   8.9705
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 283: Bus Station Zürich (Carparkplatz Sihlquai) → Prague (Central Bus Station Florenc)"
+  ],
+  "relationen": [
+   -3000031
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    50.0893,
+    14.44,
+    "Prague (Central Bus Station Florenc)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_283A": {
+  "id": "bus_Flixbus_283A",
+  "label": "283A",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5878,
+   8.9705
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 283A: Bus Station Zürich (Carparkplatz Sihlquai) → Prague (Central Bus Station Florenc)"
+  ],
+  "relationen": [
+   -3000032
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    50.0893,
+    14.44,
+    "Prague (Central Bus Station Florenc)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_299": {
+  "id": "bus_Flixbus_299",
+  "label": "299",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5447,
+   7.9185
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 299: Brussels-North train station → Bus Station Zürich (Carparkplatz Sihlquai)"
+  ],
+  "relationen": [
+   -3000033
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    50.8625,
+    4.3587,
+    "Brussels-North train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_3909": {
+  "id": "bus_Flixbus_3909",
+  "label": "3909",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3023,
+   7.7711
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 3909: Lyon (Gerland Bus Station) → Tecuci (Autogara GEGI)"
+  ],
+  "relationen": [
+   -3000034
+  ],
+  "enden": [
+   [
+    45.7262,
+    4.8281,
+    "Lyon (Gerland Bus Station)"
+   ],
+   [
+    45.8403,
+    27.4308,
+    "Tecuci (Autogara GEGI)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_401": {
+  "id": "bus_Flixbus_401",
+  "label": "401",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7137,
+   9.4459
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 401: Venice Mestre (Stazione FS) → Bus Station Zürich (Carparkplatz Sihlquai)"
+  ],
+  "relationen": [
+   -3000035,
+   -3000036
+  ],
+  "enden": [
+   [
+    45.4822,
+    12.2338,
+    "Venice Mestre (Stazione FS)"
+   ],
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_405": {
+  "id": "bus_Flixbus_405",
+  "label": "405",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9157,
+   6.6811
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 405: Venice (Tronchetto) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000037
+  ],
+  "enden": [
+   [
+    45.442,
+    12.308,
+    "Venice (Tronchetto)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_421": {
+  "id": "bus_Flixbus_421",
+  "label": "421",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7137,
+   9.4459
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 421: Pescara → Bus Station Zürich (Carparkplatz Sihlquai)"
+  ],
+  "relationen": [
+   -3000038,
+   -3000039
+  ],
+  "enden": [
+   [
+    42.47,
+    14.2045,
+    "Pescara"
+   ],
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_439": {
+  "id": "bus_Flixbus_439",
+  "label": "439",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1985,
+   8.4585
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 439: Bologna (central bus station) → Strasbourg"
+  ],
+  "relationen": [
+   -3000040
+  ],
+  "enden": [
+   [
+    44.504,
+    11.3469,
+    "Bologna (central bus station)"
+   ],
+   [
+    48.5742,
+    7.7543,
+    "Strasbourg"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_456": {
+  "id": "bus_Flixbus_456",
+  "label": "456",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8143,
+   9.4076
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 456: Turin (Vittorio Emanuele) → Munich central bus station"
+  ],
+  "relationen": [
+   -3000041,
+   -3000042
+  ],
+  "enden": [
+   [
+    45.0702,
+    7.6577,
+    "Turin (Vittorio Emanuele)"
+   ],
+   [
+    48.1425,
+    11.55,
+    "Munich central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_470": {
+  "id": "bus_Flixbus_470",
+  "label": "470",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.877,
+   8.9794
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 470: Turin (Vittorio Emanuele) → Lugano (Pazzallo, P+R Fornaci)",
+   "Flixbus 470: Turin (Vittorio Emanuele) → Lugano (Via Ciani)"
+  ],
+  "relationen": [
+   -3000043,
+   -3000044,
+   -3000045
+  ],
+  "enden": [
+   [
+    45.0702,
+    7.6577,
+    "Turin (Vittorio Emanuele)"
+   ],
+   [
+    45.9841,
+    8.9316,
+    "Lugano (Pazzallo, P+R Fornaci)"
+   ],
+   [
+    46.0224,
+    8.9632,
+    "Lugano (Via Ciani)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_472": {
+  "id": "bus_Flixbus_472",
+  "label": "472",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9248,
+   6.6564
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 472: Geneva (central bus station) → Verona (Porta Nuova)"
+  ],
+  "relationen": [
+   -3000046
+  ],
+  "enden": [
+   [
+    45.4315,
+    10.981,
+    "Verona (Porta Nuova)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_476": {
+  "id": "bus_Flixbus_476",
+  "label": "476",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1093,
+   9.2939
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 476: Wiesbaden central train station (bus station) → Milan (Lampugnano bus station)"
+  ],
+  "relationen": [
+   -3000047
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    50.0709,
+    8.2462,
+    "Wiesbaden central train station (bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_479": {
+  "id": "bus_Flixbus_479",
+  "label": "479",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0659,
+   6.4161
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 479: Milan (Lampugnano bus station) → Paris (Pershing - Porte Maillot)"
+  ],
+  "relationen": [
+   -3000048
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    48.8802,
+    2.2825,
+    "Paris (Pershing - Porte Maillot)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_488": {
+  "id": "bus_Flixbus_488",
+  "label": "488",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5291,
+   8.8368
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 488: Basel SBB (Meret Oppenheim-Street) → Florence (Villa Costanza)"
+  ],
+  "relationen": [
+   -3000049
+  ],
+  "enden": [
+   [
+    43.755,
+    11.1726,
+    "Florence (Villa Costanza)"
+   ],
+   [
+    47.5459,
+    7.5888,
+    "Basel SBB (Meret Oppenheim-Street)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_507": {
+  "id": "bus_Flixbus_507",
+  "label": "507",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9157,
+   6.6811
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 507: Pisa (Pisamover via San Giusto/Aurelia) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000050
+  ],
+  "enden": [
+   [
+    43.7014,
+    10.3893,
+    "Pisa (Pisamover via San Giusto/Aurelia)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_519": {
+  "id": "bus_Flixbus_519",
+  "label": "519",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7201,
+   9.4408
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 519: Rome Tiburtina Bus station → Bus Station Zürich (Carparkplatz Sihlquai)"
+  ],
+  "relationen": [
+   -3000051
+  ],
+  "enden": [
+   [
+    41.9094,
+    12.5283,
+    "Rome Tiburtina Bus station"
+   ],
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_7139": {
+  "id": "bus_Flixbus_7139",
+  "label": "7139",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.962,
+   6.1309
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 7139: Barcelona (Bus Terminal Nord) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000052
+  ],
+  "enden": [
+   [
+    41.3942,
+    2.183,
+    "Barcelona (Bus Terminal Nord)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_736": {
+  "id": "bus_Flixbus_736",
+  "label": "736",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.962,
+   6.1309
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 736: Saint-Étienne → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000053
+  ],
+  "enden": [
+   [
+    45.4425,
+    4.4029,
+    "Saint-Étienne"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_739": {
+  "id": "bus_Flixbus_739",
+  "label": "739",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.962,
+   6.1309
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 739: Marseille (Saint-Charles) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000054
+  ],
+  "enden": [
+   [
+    43.3041,
+    5.38,
+    "Marseille (Saint-Charles)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_7481": {
+  "id": "bus_Flixbus_7481",
+  "label": "7481",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8931,
+   6.7884
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 7481: Milan (Lampugnano bus station) → Saint-Étienne"
+  ],
+  "relationen": [
+   -3000055
+  ],
+  "enden": [
+   [
+    45.4425,
+    4.4029,
+    "Saint-Étienne"
+   ],
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_7500": {
+  "id": "bus_Flixbus_7500",
+  "label": "7500",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0707,
+   6.4726
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 7500: Geneva Airport (Bus Station) → Chamonix",
+   "Flixbus 7500: Geneva (central bus station) → Chamonix"
+  ],
+  "relationen": [
+   -3000056,
+   -3000057
+  ],
+  "enden": [
+   [
+    45.9171,
+    6.8673,
+    "Chamonix"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ],
+   [
+    46.2305,
+    6.1099,
+    "Geneva Airport (Bus Station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_7689": {
+  "id": "bus_Flixbus_7689",
+  "label": "7689",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2416,
+   6.1238
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 7689: Grenoble (Central Bus Station) → Lausanne (P+R Vélodrome)"
+  ],
+  "relationen": [
+   -3000058
+  ],
+  "enden": [
+   [
+    45.1928,
+    5.7139,
+    "Grenoble (Central Bus Station)"
+   ],
+   [
+    46.5363,
+    6.6232,
+    "Lausanne (P+R Vélodrome)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_7716": {
+  "id": "bus_Flixbus_7716",
+  "label": "7716",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.962,
+   6.1309
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 7716: Toulouse (Central Bus Station Pierre Sémard) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000059
+  ],
+  "enden": [
+   [
+    43.6125,
+    1.4526,
+    "Toulouse (Central Bus Station Pierre Sémard)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_7739": {
+  "id": "bus_Flixbus_7739",
+  "label": "7739",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.962,
+   6.1309
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 7739: Marseille (Saint-Charles) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000060
+  ],
+  "enden": [
+   [
+    43.3041,
+    5.38,
+    "Marseille (Saint-Charles)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_7789": {
+  "id": "bus_Flixbus_7789",
+  "label": "7789",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9716,
+   6.1317
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 7789: Grenoble (Central Bus Station) → Geneva Airport (Bus Station)"
+  ],
+  "relationen": [
+   -3000061
+  ],
+  "enden": [
+   [
+    45.1928,
+    5.7139,
+    "Grenoble (Central Bus Station)"
+   ],
+   [
+    46.2305,
+    6.1099,
+    "Geneva Airport (Bus Station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_7889": {
+  "id": "bus_Flixbus_7889",
+  "label": "7889",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0794,
+   6.086
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 7889: Annecy (Central Bus Station) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000062,
+   -3000063
+  ],
+  "enden": [
+   [
+    45.9017,
+    6.1203,
+    "Annecy (Central Bus Station)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_789": {
+  "id": "bus_Flixbus_789",
+  "label": "789",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2084,
+   6.1472
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 789: Grenoble (Central Bus Station) → Lausanne (P+R Vélodrome)"
+  ],
+  "relationen": [
+   -3000064
+  ],
+  "enden": [
+   [
+    45.1928,
+    5.7139,
+    "Grenoble (Central Bus Station)"
+   ],
+   [
+    46.5363,
+    6.6232,
+    "Lausanne (P+R Vélodrome)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_882": {
+  "id": "bus_Flixbus_882",
+  "label": "882",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4182,
+   9.3287
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus 882: Bus Station Zürich (Carparkplatz Sihlquai) → Budapest Népliget bus station"
+  ],
+  "relationen": [
+   -3000065
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    47.4743,
+    19.0985,
+    "Budapest Népliget bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N07": {
+  "id": "bus_Flixbus_N07",
+  "label": "N07",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1115,
+   9.3005
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N07: Dortmund central bus station → Milan (Lampugnano bus station)"
+  ],
+  "relationen": [
+   -3000066
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    51.5195,
+    7.4594,
+    "Dortmund central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N106": {
+  "id": "bus_Flixbus_N106",
+  "label": "N106",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.303,
+   7.7726
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N106: Prague (Central Bus Station Florenc) → Lyon (Gerland Bus Station)"
+  ],
+  "relationen": [
+   -3000067
+  ],
+  "enden": [
+   [
+    45.7262,
+    4.8281,
+    "Lyon (Gerland Bus Station)"
+   ],
+   [
+    50.0893,
+    14.44,
+    "Prague (Central Bus Station Florenc)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N11": {
+  "id": "bus_Flixbus_N11",
+  "label": "N11",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1111,
+   9.2086
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N11: Milan (Lampugnano bus station) → Duisburg central train station"
+  ],
+  "relationen": [
+   -3000068
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    51.4283,
+    6.7712,
+    "Duisburg central train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1149": {
+  "id": "bus_Flixbus_N1149",
+  "label": "N1149",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8044,
+   7.1298
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1149: Lisbon (Oriente) → Bus Station Zürich (Carparkplatz Sihlquai)"
+  ],
+  "relationen": [
+   -3000069
+  ],
+  "enden": [
+   [
+    38.7679,
+    -9.1008,
+    "Lisbon (Oriente)"
+   ],
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1156": {
+  "id": "bus_Flixbus_N1156",
+  "label": "N1156",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6178,
+   6.9904
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1156: Lisbon (Jardim Zoologico) → Bus Station Zürich (Carparkplatz Sihlquai)"
+  ],
+  "relationen": [
+   -3000070
+  ],
+  "enden": [
+   [
+    38.7424,
+    -9.1678,
+    "Lisbon (Jardim Zoologico)"
+   ],
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1157": {
+  "id": "bus_Flixbus_N1157",
+  "label": "N1157",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5467,
+   6.6302
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1157: Porto (TIC - Campanhã) → Sion (Rue Traversière)"
+  ],
+  "relationen": [
+   -3000071
+  ],
+  "enden": [
+   [
+    41.1529,
+    -8.5832,
+    "Porto (TIC - Campanhã)"
+   ],
+   [
+    46.2232,
+    7.3482,
+    "Sion (Rue Traversière)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N122": {
+  "id": "bus_Flixbus_N122",
+  "label": "N122",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8952,
+   7.0509
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N122: Lyon (Gerland Bus Station) → Dortmund central bus station"
+  ],
+  "relationen": [
+   -3000072
+  ],
+  "enden": [
+   [
+    45.7262,
+    4.8281,
+    "Lyon (Gerland Bus Station)"
+   ],
+   [
+    51.5195,
+    7.4594,
+    "Dortmund central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1290": {
+  "id": "bus_Flixbus_N1290",
+  "label": "N1290",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4786,
+   9.5694
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1290: Bus Station Zürich (Carparkplatz Sihlquai) → Medyka, Border Crossing"
+  ],
+  "relationen": [
+   -3000073
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    49.8023,
+    22.9404,
+    "Medyka, Border Crossing"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1304": {
+  "id": "bus_Flixbus_N1304",
+  "label": "N1304",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.6886,
+   9.2356
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1304: Bus Station Zürich (Carparkplatz Sihlquai) → Warsaw, Bus Station West"
+  ],
+  "relationen": [
+   -3000074
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    52.2181,
+    20.9638,
+    "Warsaw, Bus Station West"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1308": {
+  "id": "bus_Flixbus_N1308",
+  "label": "N1308",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7294,
+   9.4405
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1308: Bialystok, Bus Station → Milan (Lampugnano bus station)"
+  ],
+  "relationen": [
+   -3000075,
+   -3000076
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    53.1328,
+    23.1354,
+    "Bialystok, Bus Station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1479": {
+  "id": "bus_Flixbus_N1479",
+  "label": "N1479",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.8931,
+   6.7884
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1479: Milan (Lampugnano bus station) → Paris (Bercy Seine)"
+  ],
+  "relationen": [
+   -3000077
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    48.8353,
+    2.3805,
+    "Paris (Bercy Seine)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1503": {
+  "id": "bus_Flixbus_N1503",
+  "label": "N1503",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2078,
+   6.146
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1503: Naples (FS Park Stazione Centrale) → Paris (Pershing - Porte Maillot)"
+  ],
+  "relationen": [
+   -3000078
+  ],
+  "enden": [
+   [
+    40.8509,
+    14.2736,
+    "Naples (FS Park Stazione Centrale)"
+   ],
+   [
+    48.8802,
+    2.2825,
+    "Paris (Pershing - Porte Maillot)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1524": {
+  "id": "bus_Flixbus_N1524",
+  "label": "N1524",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9292,
+   6.7653
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1524: Rome Tiburtina Bus station → Lausanne (P+R Vélodrome)"
+  ],
+  "relationen": [
+   -3000079
+  ],
+  "enden": [
+   [
+    41.9094,
+    12.5283,
+    "Rome Tiburtina Bus station"
+   ],
+   [
+    46.5363,
+    6.6232,
+    "Lausanne (P+R Vélodrome)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1529": {
+  "id": "bus_Flixbus_N1529",
+  "label": "N1529",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5397,
+   6.6201
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1529: Milan (Lampugnano bus station) → Paris (Bercy Seine)"
+  ],
+  "relationen": [
+   -3000080,
+   -3000081
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    48.8353,
+    2.3805,
+    "Paris (Bercy Seine)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1620": {
+  "id": "bus_Flixbus_N1620",
+  "label": "N1620",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8431,
+   6.93
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1620: Marseille (Saint-Charles) → Stuttgart Airport Busterminal (SAB)"
+  ],
+  "relationen": [
+   -3000082
+  ],
+  "enden": [
+   [
+    43.3041,
+    5.38,
+    "Marseille (Saint-Charles)"
+   ],
+   [
+    48.6916,
+    9.1967,
+    "Stuttgart Airport Busterminal (SAB)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N177": {
+  "id": "bus_Flixbus_N177",
+  "label": "N177",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0778,
+   9.3731
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N177: Genoa (Fanti d'Italia/Principe bus station) → Düsseldorf central bus station"
+  ],
+  "relationen": [
+   -3000083
+  ],
+  "enden": [
+   [
+    44.416,
+    8.919,
+    "Genoa (Fanti d'Italia/Principe bus station)"
+   ],
+   [
+    51.2229,
+    6.7954,
+    "Düsseldorf central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N184": {
+  "id": "bus_Flixbus_N184",
+  "label": "N184",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8908,
+   9.5399
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N184: Prague (Central Bus Station Florenc) → Milan (Lampugnano bus station)"
+  ],
+  "relationen": [
+   -3000084
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    50.0893,
+    14.44,
+    "Prague (Central Bus Station Florenc)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N1909": {
+  "id": "bus_Flixbus_N1909",
+  "label": "N1909",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3071,
+   7.784
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1909: Lyon (Gerland Bus Station) → Belgrade bus station"
+  ],
+  "relationen": [
+   -3000085
+  ],
+  "enden": [
+   [
+    44.8056,
+    20.4151,
+    "Belgrade bus station"
+   ],
+   [
+    45.7262,
+    4.8281,
+    "Lyon (Gerland Bus Station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N191": {
+  "id": "bus_Flixbus_N191",
+  "label": "N191",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4878,
+   8.0879
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N191: Paris (Pershing - Porte Maillot) → Przemysl, Bus Station"
+  ],
+  "relationen": [
+   -3000086
+  ],
+  "enden": [
+   [
+    48.8802,
+    2.2825,
+    "Paris (Pershing - Porte Maillot)"
+   ],
+   [
+    49.7841,
+    22.7754,
+    "Przemysl, Bus Station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N199": {
+  "id": "bus_Flixbus_N199",
+  "label": "N199",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5192,
+   8.0125
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N199: Prague (Central Bus Station Florenc) → Paris (Bercy Seine)"
+  ],
+  "relationen": [
+   -3000087
+  ],
+  "enden": [
+   [
+    48.8353,
+    2.3805,
+    "Paris (Bercy Seine)"
+   ],
+   [
+    50.0893,
+    14.44,
+    "Prague (Central Bus Station Florenc)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N24": {
+  "id": "bus_Flixbus_N24",
+  "label": "N24",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0778,
+   9.3731
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N24: Milan (Lampugnano bus station) → Hamburg central bus station"
+  ],
+  "relationen": [
+   -3000088
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    53.5518,
+    10.0117,
+    "Hamburg central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N33": {
+  "id": "bus_Flixbus_N33",
+  "label": "N33",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4588,
+   8.2873
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N33: Luzern (Landenberg) → Hamburg central bus station"
+  ],
+  "relationen": [
+   -3000089
+  ],
+  "enden": [
+   [
+    47.0469,
+    8.3157,
+    "Luzern (Landenberg)"
+   ],
+   [
+    53.5518,
+    10.0117,
+    "Hamburg central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N401": {
+  "id": "bus_Flixbus_N401",
+  "label": "N401",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1985,
+   8.4585
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N401: Venice Mestre (Stazione FS) → Strasbourg"
+  ],
+  "relationen": [
+   -3000090
+  ],
+  "enden": [
+   [
+    45.4822,
+    12.2338,
+    "Venice Mestre (Stazione FS)"
+   ],
+   [
+    48.5742,
+    7.7543,
+    "Strasbourg"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N405": {
+  "id": "bus_Flixbus_N405",
+  "label": "N405",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1271,
+   6.079
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N405: Venice (Tronchetto) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000091
+  ],
+  "enden": [
+   [
+    45.442,
+    12.308,
+    "Venice (Tronchetto)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N42": {
+  "id": "bus_Flixbus_N42",
+  "label": "N42",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5748,
+   8.9172
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N42: Zurich Airport bus station → Berlin central bus station"
+  ],
+  "relationen": [
+   -3000092
+  ],
+  "enden": [
+   [
+    47.4495,
+    8.5638,
+    "Zurich Airport bus station"
+   ],
+   [
+    52.5072,
+    13.2794,
+    "Berlin central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N436": {
+  "id": "bus_Flixbus_N436",
+  "label": "N436",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0632,
+   9.3979
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N436: Lecce → Bus Station Zürich (Carparkplatz Sihlquai)"
+  ],
+  "relationen": [
+   -3000093
+  ],
+  "enden": [
+   [
+    40.3631,
+    18.1684,
+    "Lecce"
+   ],
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N473": {
+  "id": "bus_Flixbus_N473",
+  "label": "N473",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1083,
+   9.2435
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N473: Bergamo (Bus Station) → Eindhoven Station (John F. Kennedylaan)"
+  ],
+  "relationen": [
+   -3000094
+  ],
+  "enden": [
+   [
+    45.692,
+    9.6754,
+    "Bergamo (Bus Station)"
+   ],
+   [
+    51.4455,
+    5.4809,
+    "Eindhoven Station (John F. Kennedylaan)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N474": {
+  "id": "bus_Flixbus_N474",
+  "label": "N474",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1122,
+   9.269
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N474: Frankfurt central train station → Turin (Vittorio Emanuele)"
+  ],
+  "relationen": [
+   -3000095,
+   -3000096
+  ],
+  "enden": [
+   [
+    45.0702,
+    7.6577,
+    "Turin (Vittorio Emanuele)"
+   ],
+   [
+    50.1044,
+    8.6626,
+    "Frankfurt central train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N487": {
+  "id": "bus_Flixbus_N487",
+  "label": "N487",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1138,
+   9.3045
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N487: Milan (Lampugnano bus station) → Amsterdam Sloterdijk"
+  ],
+  "relationen": [
+   -3000097
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    52.3898,
+    4.8385,
+    "Amsterdam Sloterdijk"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N504": {
+  "id": "bus_Flixbus_N504",
+  "label": "N504",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9157,
+   6.6811
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N504: Perugia (Piazza Partigiani) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000098
+  ],
+  "enden": [
+   [
+    43.1057,
+    12.3878,
+    "Perugia (Piazza Partigiani)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N506": {
+  "id": "bus_Flixbus_N506",
+  "label": "N506",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.9212,
+   7.1295
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N506: Genoa (Fanti d'Italia/Principe bus station) → Brussels-North train station"
+  ],
+  "relationen": [
+   -3000099
+  ],
+  "enden": [
+   [
+    44.416,
+    8.919,
+    "Genoa (Fanti d'Italia/Principe bus station)"
+   ],
+   [
+    50.8625,
+    4.3587,
+    "Brussels-North train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N508": {
+  "id": "bus_Flixbus_N508",
+  "label": "N508",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1126,
+   9.2685
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N508: Nice Airport (Bus Station - Terminal 1) → Frankfurt central train station"
+  ],
+  "relationen": [
+   -3000100
+  ],
+  "enden": [
+   [
+    43.6648,
+    7.2096,
+    "Nice Airport (Bus Station - Terminal 1)"
+   ],
+   [
+    50.1044,
+    8.6626,
+    "Frankfurt central train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N524": {
+  "id": "bus_Flixbus_N524",
+  "label": "N524",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0523,
+   9.4267
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N524: Rome Tiburtina Bus station → Basel SBB (Meret Oppenheim-Street)"
+  ],
+  "relationen": [
+   -3000101
+  ],
+  "enden": [
+   [
+    41.9094,
+    12.5283,
+    "Rome Tiburtina Bus station"
+   ],
+   [
+    47.5459,
+    7.5888,
+    "Basel SBB (Meret Oppenheim-Street)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N706": {
+  "id": "bus_Flixbus_N706",
+  "label": "N706",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.9632,
+   6.1306
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N706: Geneva (central bus station) → Bordeaux (Saint-Jean - Paludate)"
+  ],
+  "relationen": [
+   -3000102
+  ],
+  "enden": [
+   [
+    44.8297,
+    -0.5539,
+    "Bordeaux (Saint-Jean - Paludate)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N7099": {
+  "id": "bus_Flixbus_N7099",
+  "label": "N7099",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.551,
+   7.8958
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N7099: Paris Charles de Gaulle Airport (Central Bus Station) → Bus Station Zürich (Carparkplatz Sihlquai)"
+  ],
+  "relationen": [
+   -3000103
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    49.0109,
+    2.5592,
+    "Paris Charles de Gaulle Airport (Central Bus Station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N739": {
+  "id": "bus_Flixbus_N739",
+  "label": "N739",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.962,
+   6.1309
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N739: Genoa (Fanti d'Italia/Principe bus station) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000104
+  ],
+  "enden": [
+   [
+    44.416,
+    8.919,
+    "Genoa (Fanti d'Italia/Principe bus station)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N7479": {
+  "id": "bus_Flixbus_N7479",
+  "label": "N7479",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2078,
+   6.146
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N7479: Rome Tiburtina Bus station → Paris (Bercy Seine)"
+  ],
+  "relationen": [
+   -3000105
+  ],
+  "enden": [
+   [
+    41.9094,
+    12.5283,
+    "Rome Tiburtina Bus station"
+   ],
+   [
+    48.8353,
+    2.3805,
+    "Paris (Bercy Seine)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N7487": {
+  "id": "bus_Flixbus_N7487",
+  "label": "N7487",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.11,
+   9.2856
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N7487: Milan (Lampugnano bus station) → Amsterdam Sloterdijk"
+  ],
+  "relationen": [
+   -3000106
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    52.3898,
+    4.8385,
+    "Amsterdam Sloterdijk"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N76": {
+  "id": "bus_Flixbus_N76",
+  "label": "N76",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.7216,
+   9.4403
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N76: Turin (Vittorio Emanuele) → Nuremberg central bus station (Willy-Brandt-Platz)"
+  ],
+  "relationen": [
+   -3000107,
+   -3000108
+  ],
+  "enden": [
+   [
+    45.0702,
+    7.6577,
+    "Turin (Vittorio Emanuele)"
+   ],
+   [
+    49.4477,
+    11.0855,
+    "Nuremberg central bus station (Willy-Brandt-Platz)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N7716": {
+  "id": "bus_Flixbus_N7716",
+  "label": "N7716",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.962,
+   6.1309
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N7716: Toulouse (Central Bus Station Pierre Sémard) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000109
+  ],
+  "enden": [
+   [
+    43.6125,
+    1.4526,
+    "Toulouse (Central Bus Station Pierre Sémard)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N7744": {
+  "id": "bus_Flixbus_N7744",
+  "label": "N7744",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   45.962,
+   6.1309
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N7744: Rennes (Central bus station) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000110
+  ],
+  "enden": [
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ],
+   [
+    48.1039,
+    -1.6706,
+    "Rennes (Central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N7788": {
+  "id": "bus_Flixbus_N7788",
+  "label": "N7788",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1271,
+   6.079
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N7788: Barcelona (Bus Terminal Nord) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000111
+  ],
+  "enden": [
+   [
+    41.3942,
+    2.183,
+    "Barcelona (Bus Terminal Nord)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N788": {
+  "id": "bus_Flixbus_N788",
+  "label": "N788",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.1271,
+   6.079
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N788: Barcelona (Airport Josep Tarradellas - El Prat - T2C) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000112
+  ],
+  "enden": [
+   [
+    41.3043,
+    2.0797,
+    "Barcelona (Airport Josep Tarradellas - El Prat - T2C)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N799": {
+  "id": "bus_Flixbus_N799",
+  "label": "N799",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5303,
+   6.6784
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N799: Paris (Bercy Seine) → Bern (Neufeld car terminal)"
+  ],
+  "relationen": [
+   -3000113
+  ],
+  "enden": [
+   [
+    46.9637,
+    7.4337,
+    "Bern (Neufeld car terminal)"
+   ],
+   [
+    48.8353,
+    2.3805,
+    "Paris (Bercy Seine)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N831": {
+  "id": "bus_Flixbus_N831",
+  "label": "N831",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.551,
+   7.8991
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N831: Amsterdam Sloterdijk → Bus Station Zürich (Carparkplatz Sihlquai)"
+  ],
+  "relationen": [
+   -3000114
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    52.3898,
+    4.8385,
+    "Amsterdam Sloterdijk"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N836": {
+  "id": "bus_Flixbus_N836",
+  "label": "N836",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.1145,
+   9.3136
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N836: Milan (Lampugnano bus station) → Amsterdam Sloterdijk"
+  ],
+  "relationen": [
+   -3000115
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    52.3898,
+    4.8385,
+    "Amsterdam Sloterdijk"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N837": {
+  "id": "bus_Flixbus_N837",
+  "label": "N837",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5471,
+   7.8456
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N837: Bus Station Zürich (Carparkplatz Sihlquai) → Antwerp Rooseveltplaats (B5)"
+  ],
+  "relationen": [
+   -3000116
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    51.2193,
+    4.417,
+    "Antwerp Rooseveltplaats (B5)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N839": {
+  "id": "bus_Flixbus_N839",
+  "label": "N839",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8252,
+   6.8939
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N839: Grenoble (Central Bus Station) → Brussels-North train station"
+  ],
+  "relationen": [
+   -3000117
+  ],
+  "enden": [
+   [
+    45.1928,
+    5.7139,
+    "Grenoble (Central Bus Station)"
+   ],
+   [
+    50.8625,
+    4.3587,
+    "Brussels-North train station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N846": {
+  "id": "bus_Flixbus_N846",
+  "label": "N846",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.0454,
+   8.3167
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N846: Milan (Lampugnano bus station) → The Hague (Central Station)"
+  ],
+  "relationen": [
+   -3000118
+  ],
+  "enden": [
+   [
+    45.4897,
+    9.1275,
+    "Milan (Lampugnano bus station)"
+   ],
+   [
+    52.0798,
+    4.3255,
+    "The Hague (Central Station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N872": {
+  "id": "bus_Flixbus_N872",
+  "label": "N872",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.8262,
+   6.8849
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N872: Barcelona (Bus Terminal Nord) → Prague (Central Bus Station Florenc)"
+  ],
+  "relationen": [
+   -3000119
+  ],
+  "enden": [
+   [
+    41.3942,
+    2.183,
+    "Barcelona (Bus Terminal Nord)"
+   ],
+   [
+    50.0893,
+    14.44,
+    "Prague (Central Bus Station Florenc)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N882": {
+  "id": "bus_Flixbus_N882",
+  "label": "N882",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3048,
+   7.9236
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N882: Marseille (Saint-Charles) → Szeged (Autóbuszállomás)"
+  ],
+  "relationen": [
+   -3000120
+  ],
+  "enden": [
+   [
+    43.3041,
+    5.38,
+    "Marseille (Saint-Charles)"
+   ],
+   [
+    46.2571,
+    20.1407,
+    "Szeged (Autóbuszállomás)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N953": {
+  "id": "bus_Flixbus_N953",
+  "label": "N953",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.3071,
+   7.784
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N953: Lyon (Gerland Bus Station) → Zagreb (Bus Station)"
+  ],
+  "relationen": [
+   -3000121
+  ],
+  "enden": [
+   [
+    45.7262,
+    4.8281,
+    "Lyon (Gerland Bus Station)"
+   ],
+   [
+    45.8034,
+    15.9923,
+    "Zagreb (Bus Station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_N99": {
+  "id": "bus_Flixbus_N99",
+  "label": "N99",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.5302,
+   8.8552
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N99: Paris (Bercy Seine) → Ravensburg ZOB"
+  ],
+  "relationen": [
+   -3000122
+  ],
+  "enden": [
+   [
+    47.7858,
+    9.6072,
+    "Ravensburg ZOB"
+   ],
+   [
+    48.8353,
+    2.3805,
+    "Paris (Bercy Seine)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_S1629": {
+  "id": "bus_Flixbus_S1629",
+  "label": "S1629",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.2125,
+   6.264
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus S1629: Lyon (Gerland Bus Station) → Evian-les-Bains"
+  ],
+  "relationen": [
+   -3000123
+  ],
+  "enden": [
+   [
+    45.7262,
+    4.8281,
+    "Lyon (Gerland Bus Station)"
+   ],
+   [
+    46.4014,
+    6.5862,
+    "Evian-les-Bains"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_S500": {
+  "id": "bus_Flixbus_S500",
+  "label": "S500",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0677,
+   6.4232
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus S500: Geneva (central bus station) → Chamonix"
+  ],
+  "relationen": [
+   -3000124,
+   -3000125,
+   -3000126
+  ],
+  "enden": [
+   [
+    45.9171,
+    6.8673,
+    "Chamonix"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
+ "bus_Flixbus_X06": {
+  "id": "bus_Flixbus_X06",
+  "label": "X06",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   47.4182,
+   9.3287
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus X06: Bus Station Zürich (Carparkplatz Sihlquai) → Munich central bus station"
+  ],
+  "relationen": [
+   -3000127
+  ],
+  "enden": [
+   [
+    47.3809,
+    8.5374,
+    "Bus Station Zürich (Carparkplatz Sihlquai)"
+   ],
+   [
+    48.1425,
+    11.55,
+    "Munich central bus station"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ }
+}
