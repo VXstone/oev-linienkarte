@@ -1,0 +1,2 @@
+{'mit Lücke im Fahrweg': 207, 'Stücke ohne Strasse': 4, 'davon km': 8.093178295927466}
+
