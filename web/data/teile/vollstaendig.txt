@@ -1,7 +1,5 @@
-Vollständigkeit: 3899 Linien geprüft, 30 mit fehlenden Haltestellen (127 Halte); 4.72 % des Wegs nicht gezeichnet
-   bus_ASF_Autolinee_N12: 24 – Como - Camerlata (Distributore), Como - Camerlata (ang. Scalabrini), Como - Gobbi (Camerlata), Como - Stazione Nord Camerlata, Como - Repubblica Romana, Como - Ca' Morta (V. Paoli)
+Vollständigkeit: 4155 Linien geprüft, 29 mit fehlenden Haltestellen (88 Halte); 4.70 % des Wegs nicht gezeichnet
    bus_ASF_Autolinee_N11: 16 – Como - Mille, Como - S. Giuseppe, Como - Vodice, Como - Noseda, Como - Silo, Como - Mocchetti
-   bus_ASF_Autolinee_N1: 16 – Como - Stadio del Ghiaccio (Casate), Como - Nicolodi (Breccia), Como - Rimembranze (Breccia), Como - Perego (Breccia), Como - Risorgimento, Como - Collina (Rebbio)
    bus_ASF_Autolinee_N6: 14 – Como - Nuovo Ospedale S. Anna, Lucino - Tre Camini, Como - Magistri Cumacini, Como - Varesina ang. Venturino, Como - Risorgimento, Como - Collina (Rebbio)
    bus_LLB_481: 5 – Leukerbad Gemmi-Bahnen, Leukerbad, La Bohème, Leukerbad, Diana, Leukerbad, Obere Maressen, Leukerbad, Lärchenwald
    bus_Tourismo_Baranzelli_472: 4 – Bergamo, Orio al Serio aeroporto, Aosta Autostazione platform 6, Aosta Autostazione, Piazzale Monte Bianco
@@ -21,6 +19,7 @@ Vollständigkeit: 3899 Linien geprüft, 30 mit fehlenden Haltestellen (127 Halte
    bus_TMR_5: 1 – Sonalon
    bus_PostAuto_AG_921: 1 – Pfunds Kajetansbrücke
    bus_PostAuto_AG_121~46.34_6.91: 1 – 16
+   bus_OBSM_609: 1 – Youth Hostel
    bus_Flixbus_N887: 1 – Titisee Badeparadies Schwarzwald
    bus_Flixbus_N405: 1 – Bergamo, Orio al Serio aeroporto
    bus_Flixbus_N24: 1 – Grub/ McDonald's (Fernbushaltestelle)

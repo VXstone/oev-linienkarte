@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "regionen": [
   {
    "id": "genf-waadt",
    "name": "Genf – Waadt",
    "linien": 242,
-   "selten": 22,
+   "selten": 19,
    "fern": false
   },
   {
@@ -61,7 +61,7 @@
    "id": "graubuenden-tessin",
    "name": "Graubünden – Tessin",
    "linien": 310,
-   "selten": 12,
+   "selten": 10,
    "fern": false
   },
   {
@@ -289,6 +289,22 @@
    "teilregion": "guertel"
   },
   {
+   "linie": "140",
+   "betreiber": "Landbus Unterland",
+   "name": [
+    "Bus 140: Bregenz => Gaißau"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "141",
+   "betreiber": "Landbus Unterland",
+   "name": [
+    "Bus 141: Bregenz => Lustenau"
+   ],
+   "teilregion": "guertel"
+  },
+  {
    "linie": "8",
    "betreiber": "TP2A",
    "name": [
@@ -313,10 +329,74 @@
    "teilregion": "guertel"
   },
   {
+   "linie": "210",
+   "betreiber": "Tiroler Linien Bus GmbH",
+   "name": [
+    "Bus 210: Landeck-Zams Bahnhof D => Nauders Mühle"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "160",
+   "betreiber": "Landbus Unterland",
+   "name": [
+    "Bus 160: Dornbirn => Gaißau"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "163",
+   "betreiber": "Landbus Unterland",
+   "name": [
+    "Bus 163: Dornbirn => Höchst"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "273",
+   "betreiber": "Tiroler Linien Bus GmbH",
+   "name": [
+    "Bus 273: Landeck-Zams Bahnhof D => Mals Bahnhof"
+   ],
+   "teilregion": "guertel"
+  },
+  {
    "linie": "10",
    "betreiber": "Transdev",
    "name": [
     "Bus 10 : Publier → Saint-Gingolph"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "186",
+   "betreiber": "Landbus Unterland",
+   "name": [
+    "Bus 186: Hohenems => Koblach"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "166",
+   "betreiber": "Landbus Unterland",
+   "name": [
+    "Bus 166: Lustenau Bahnhof => Volksschule Kirchdorf"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "174",
+   "betreiber": "Landbus Unterland",
+   "name": [
+    "Bus 174: Hohenems Bahnhof => Rheinauen"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "461",
+   "betreiber": "Landbus Oberes Rheintal",
+   "name": [
+    "Bus 461: Götzis Bahnhof W => Klaus Bahnhof"
    ],
    "teilregion": "guertel"
   },
@@ -391,6 +471,14 @@
    "teilregion": "guertel"
   },
   {
+   "linie": "212",
+   "betreiber": "Österreichische Postbus AG",
+   "name": [
+    "Bus 212: Pfunds => Spiss"
+   ],
+   "teilregion": "guertel"
+  },
+  {
    "linie": "9",
    "betreiber": "SWEG",
    "name": [
@@ -411,6 +499,22 @@
    "betreiber": "Régie des Transports du Territoire de Belfort",
    "name": [
     "Bus 37: Delle Gare => Mésange"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "270",
+   "betreiber": "TVS",
+   "name": [
+    "Bus 270: Stilfs => Trafoi => Stilfserjoch"
+   ],
+   "teilregion": "guertel"
+  },
+  {
+   "linie": "165",
+   "betreiber": "Landbus Unterland",
+   "name": [
+    "Bus 165: Gaißau => Lustenau Bahnhof"
    ],
    "teilregion": "guertel"
   },

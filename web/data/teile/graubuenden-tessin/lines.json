@@ -1435,50 +1435,6 @@
   ],
   "verlauf": "OSM"
  },
- "bus_ASF_Autolinee_N1": {
-  "id": "bus_ASF_Autolinee_N1",
-  "label": "N1",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "ASF Autolinee",
-  "network": "Rete urbana di Como",
-  "osm_farbe": null,
-  "mitte": [
-   45.8099,
-   9.0865
-  ],
-  "betreiber_osm": [
-   "ASF Autolinee"
-  ],
-  "namen": [
-   "Bus N1: San Fermo - Via Roma => Chiasso - Stazione FFS",
-   "Bus N1: Chiasso - Stazione FFS => San Fermo - Via Roma"
-  ],
-  "relationen": [
-   1359298,
-   5509810
-  ],
-  "enden": [
-   [
-    45.8073,
-    9.0511,
-    "San Fermo - Via Roma"
-   ],
-   [
-    45.8321,
-    9.0325,
-    "Chiasso Stazione"
-   ],
-   [
-    45.8072,
-    9.0511,
-    "San Fermo - Via Roma"
-   ]
-  ],
-  "verlauf": "OSM"
- },
  "bus_BuS_606": {
   "id": "bus_BuS_606",
   "label": "606",
@@ -2157,45 +2113,6 @@
     46.6189,
     9.1806,
     "Vals, Post"
-   ]
-  ],
-  "verlauf": "OSM"
- },
- "bus_ASF_Autolinee_N12": {
-  "id": "bus_ASF_Autolinee_N12",
-  "label": "N12",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "ASF Autolinee",
-  "network": "Rete urbana di Como",
-  "osm_farbe": null,
-  "mitte": [
-   45.7986,
-   9.0591
-  ],
-  "betreiber_osm": [
-   "ASF Autolinee"
-  ],
-  "namen": [
-   "Bus N12: Como - Camerlata (Distributore) => Como - Friuli (Tavernola)",
-   "Bus N12: Como - Friuli (Tavernola) => Como - Camerlata (Distributore)"
-  ],
-  "relationen": [
-   2597079,
-   6389981
-  ],
-  "enden": [
-   [
-    45.7904,
-    9.0842,
-    "Como - Camerlata (Distributore)"
-   ],
-   [
-    45.8351,
-    9.0643,
-    "Como - Friuli (Tavernola)"
    ]
   ],
   "verlauf": "OSM"
