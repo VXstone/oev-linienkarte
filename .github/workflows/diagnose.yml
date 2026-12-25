@@ -12,9 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          rm -rf diag; mkdir -p diag; sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
-          pip install -q --break-system-packages osmium shapely requests
-          curl -fsSL --retry 3 --retry-delay 25 --retry-all-errors -o /tmp/no.pbf https://download.geofabrik.de/europe/italy/nord-ovest-latest.osm.pbf && osmium tags-filter /tmp/no.pbf n/place=city,town r/route=bus,tram,train,light_rail -o /tmp/k_no.pbf -O
-          python3 west.py $(ls /tmp/k_no.pbf 2>/dev/null) > diag/log.txt 2>&1 || true
+          rm -rf diag; mkdir -p diag; pip install -q --break-system-packages requests
+          (bash w2.sh; python3 links.py) > diag/log.txt 2>&1 || true
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f -A diag && git commit -qm "Diagnose: West" && git push
+          git add -f -A diag && git commit -qm "Diagnose: West 2" && git push
