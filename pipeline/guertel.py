@@ -105,6 +105,7 @@ class Netz(Strassen):
 def schoen(s):
     """«HAUTS DE BIENNE - BOIS AMONT» → «Hauts de Bienne - Bois Amont»"""
     s = re.sub(r"\s+", " ", s or "").strip()
+    s = re.sub(r"\s*-?\s*\(EU\)$", "", s)
     s = re.sub(r"^([A-ZÀ-Ý' -]+?) \((LE|LA|LES)\)", r"\2 \1", s)                     # «ROUSSES (LES) Le Noirmont»
     g = [c for c in s if c.isalpha()]
     if len(g) < 4 or sum(c.isupper() for c in g) < .7 * len(g):
@@ -232,6 +233,7 @@ def main():
     ap.add_argument("--loom-bin", required=True)
     ap.add_argument("--work", default="data/work/guertel")
     ap.add_argument("--teile", default="web/data/teile")
+    ap.add_argument("--trotzdem", action="store_true", help="auch übernehmen, wenn viel weniger Linien da sind als beim letzten Mal")
     a = ap.parse_args()
     g = grenze.GUERTEL[a.id]
     work, base = pathlib.Path(a.work), pathlib.Path(a.teile)
@@ -305,6 +307,10 @@ def main():
                     r.geometry = LineString(cs)
                 net[rid] = r
                 info[q["name"], r.ref] = {"link": q["link"]}
+    neu = len({(r.operator, r.ref) for r in net.values() if r.route_type != "train"})
+    vorher = next((t["linien"] for t in json.load(open(base / "index.json", encoding="utf-8"))["teile"] if t["id"] == a.id), 0)
+    if neu < .6 * vorher and not a.trotzdem:
+        sys.exit(f"Nur {neu} Linien statt {vorher}: fehlt oder verfällt ein Fahrplan? Der bisherige Stand bleibt (mit --trotzdem übernehmen).")
     N = TransitRouteNetwork.load(str(osm_pkl))
     N.routes.clear()
     N.routes.update(net)
@@ -317,6 +323,8 @@ def main():
     idx, suche = json.load(open(base / "index.json", encoding="utf-8")), json.load(open(base / "suche.json", encoding="utf-8"))
     for t, modes in (({"id": a.id, "name": g["name"], "art": "strasse", "guertel": True}, "tram,bus"), ({"id": a.id + "-bahn", "name": g["name"] + ", Bahn", "art": "bahn", "guertel": True}, "train")):
         d = base / t["id"]
+        if not any(r.route_type in modes.split(",") for r in net.values()):
+            continue
         d.mkdir(parents=True, exist_ok=True)
         _, n_ab, feats, lines = run_regions.rechne({"id": "g_" + t["id"], "bbox": g["bbox"], "topo_d": 30, "topo_smooth": 5, "modes": modes}, d, b, work, pathlib.Path(a.loom_bin))
         for L in lines.values():

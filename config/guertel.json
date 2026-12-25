@@ -197,7 +197,23 @@
      46.0
     ],
     [
-     7.1,
+     7.04,
+     45.925
+    ],
+    [
+     6.93,
+     45.85
+    ],
+    [
+     6.86,
+     45.83
+    ],
+    [
+     6.8,
+     45.73
+    ],
+    [
+     6.8,
      45.7
     ],
     [
@@ -921,6 +937,304 @@
    "bahn": {
     "netz": "^SFR$",
     "link": "https://www.trenord.it/"
+   },
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
+  },
+  {
+   "id": "como",
+   "name": "Italien: Como – Varese – Lecco",
+   "km": 20,
+   "stadt_km": 25,
+   "stadt_umkreis_km": 5,
+   "stadt_einwohner": 35000,
+   "gebiet": [
+    [
+     8.72,
+     46.12
+    ],
+    [
+     8.66,
+     46.0
+    ],
+    [
+     8.6,
+     45.92
+    ],
+    [
+     8.57,
+     45.78
+    ],
+    [
+     8.63,
+     45.7
+    ],
+    [
+     8.68,
+     45.45
+    ],
+    [
+     9.6,
+     45.45
+    ],
+    [
+     9.6,
+     46.02
+    ],
+    [
+     9.33,
+     46.1
+    ],
+    [
+     9.33,
+     46.66
+    ],
+    [
+     9.15,
+     46.5
+    ],
+    [
+     8.72,
+     46.3
+    ]
+   ],
+   "bbox": [
+    45.4,
+    8.5,
+    46.35,
+    9.75
+   ],
+   "osm": [
+    "italy/nord-ovest"
+   ],
+   "fahrplaene": [
+    {
+     "id": "ctpi",
+     "url": "https://www.ctpi.it/Google_Transit/google_transit.zip",
+     "name": "Autolinee Varesine",
+     "link": "https://www.varesine.it/",
+     "lizenz": "öffentlich bereitgestellt (CTPI), Lizenz nicht angegeben"
+    },
+    {
+     "id": "funbus",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/131346/checkedResource",
+     "name": "ASF Como (Stadt)",
+     "link": "https://www.asfautolinee.it/",
+     "lizenz": "Regione Lombardia über cciss.it, ohne Lizenzvertrag"
+    },
+    {
+     "id": "stecav",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/131984/checkedResource",
+     "name": "ASF Autolinee",
+     "link": "https://www.asfautolinee.it/",
+     "lizenz": "Regione Lombardia über cciss.it, ohne Lizenzvertrag"
+    },
+    {
+     "id": "fnma",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/131161/checkedResource",
+     "name": "FNM Autoservizi",
+     "link": "https://www.fnmautoservizi.it/",
+     "lizenz": "Regione Lombardia über cciss.it, ohne Lizenzvertrag"
+    },
+    {
+     "id": "lecco",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/131716/checkedResource",
+     "name": "Lecco Trasporti",
+     "link": "https://www.leccotrasporti.it/",
+     "lizenz": "Regione Lombardia über cciss.it, ohne Lizenzvertrag"
+    },
+    {
+     "id": "stie",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/132021/checkedResource",
+     "name": "STIE",
+     "link": "https://www.stie.it/",
+     "lizenz": "Regione Lombardia über cciss.it, ohne Lizenzvertrag"
+    },
+    {
+     "id": "amsc",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/131116/checkedResource",
+     "name": "AMSC Gallarate",
+     "link": "https://www.amsc.it/",
+     "lizenz": "Regione Lombardia über cciss.it, ohne Lizenzvertrag"
+    },
+    {
+     "id": "trenord",
+     "url": "https://www.dati.lombardia.it/download/3z4k-mxz9/application%2Fzip",
+     "name": "Trenord",
+     "link": "https://www.trenord.it/",
+     "lizenz": "Regione Lombardia, dati.lombardia.it",
+     "nur_kurse": true
+    }
+   ],
+   "osm_netze": [],
+   "bahn": {
+    "netz": "^SFR$|^STIBM$|Lombardia",
+    "link": "https://www.trenord.it/"
+   },
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b|rinforzi|^linea [A-Z].*(itis|itc|liceo|fiorini)|lice"
+  },
+  {
+   "id": "ossola",
+   "name": "Italien: Ossola – Verbania – Omegna",
+   "km": 20,
+   "stadt_km": 25,
+   "stadt_umkreis_km": 7,
+   "stadt_einwohner": 15000,
+   "gebiet": [
+    [
+     8.72,
+     46.12
+    ],
+    [
+     8.66,
+     46.0
+    ],
+    [
+     8.6,
+     45.92
+    ],
+    [
+     8.57,
+     45.78
+    ],
+    [
+     8.63,
+     45.7
+    ],
+    [
+     8.68,
+     45.45
+    ],
+    [
+     7.9,
+     45.45
+    ],
+    [
+     7.88,
+     45.93
+    ],
+    [
+     7.9,
+     46.0
+    ],
+    [
+     8.0,
+     46.5
+    ],
+    [
+     8.5,
+     46.5
+    ],
+    [
+     8.72,
+     46.3
+    ]
+   ],
+   "bbox": [
+    45.4,
+    7.8,
+    46.45,
+    8.85
+   ],
+   "osm": [
+    "italy/nord-ovest"
+   ],
+   "fahrplaene": [
+    {
+     "id": "vco",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/500/checkedResource",
+     "name": "Provinz VCO",
+     "link": "https://bip.piemonte.it/",
+     "lizenz": "Regione Piemonte über cciss.it",
+     "agentur": true,
+     "betreiber": {
+      "Autoservizi Comazzi S.r.l.": "Comazzi",
+      "Societa Trasporti Novaresi S.r.l. a socio unico": "STN Novara",
+      "Baranzelli Natur S.r.l.": "Baranzelli",
+      "S.A.F. S.r.l.": "SAF",
+      "Pirazzi Autoservizi S.r.l.": "Pirazzi"
+     }
+    }
+   ],
+   "osm_netze": [],
+   "bahn": {
+    "netz": "(?!)",
+    "link": ""
+   },
+   "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
+  },
+  {
+   "id": "aosta",
+   "name": "Italien: Aostatal",
+   "km": 20,
+   "stadt_km": 30,
+   "stadt_umkreis_km": 7,
+   "stadt_einwohner": 15000,
+   "gebiet": [
+    [
+     7.04,
+     45.925
+    ],
+    [
+     6.93,
+     45.85
+    ],
+    [
+     6.86,
+     45.83
+    ],
+    [
+     6.8,
+     45.73
+    ],
+    [
+     6.8,
+     45.45
+    ],
+    [
+     7.9,
+     45.45
+    ],
+    [
+     7.88,
+     45.93
+    ],
+    [
+     7.9,
+     46.0
+    ],
+    [
+     7.1,
+     46.0
+    ]
+   ],
+   "bbox": [
+    45.45,
+    6.75,
+    46.0,
+    7.95
+   ],
+   "osm": [
+    "italy/nord-ovest"
+   ],
+   "fahrplaene": [
+    {
+     "id": "vda",
+     "url": "https://www.cciss.it/nap/mmtis/public/api/v1/download/blob/Asset/1425976/checkedResource",
+     "name": "Aostatal",
+     "link": "https://www.regione.vda.it/trasporti/",
+     "lizenz": "Regione Valle d'Aosta über cciss.it",
+     "agentur": true,
+     "betreiber": {
+      "ARRIVA": "Arriva Aosta",
+      "SVAP": "SVAP Aosta",
+      "VITA": "VITA Aosta"
+     }
+    }
+   ],
+   "osm_netze": [],
+   "bahn": {
+    "netz": "(?!)",
+    "link": ""
    },
    "schule": "scol|lyc[ée]e|coll[èe]ge|\\btest\\b|- ligne [a-z]$|goscinny|coluche|\\bap 90\\b"
   }

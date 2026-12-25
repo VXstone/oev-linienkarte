@@ -53,7 +53,14 @@ def main():
     kal = list(rd("calendar.txt")) if "calendar.txt" in z.namelist() else []
     daten = [r["date"] for r in rd("calendar_dates.txt")] if not kal else []      # manche Netze nennen nur einzelne Tage
     von, bis = d(min([r["start_date"] for r in kal] + daten)), d(max([r["end_date"] for r in kal] + daten))
+    heute = dt.date.today()
+    bis = min(bis, dt.date((heute + dt.timedelta(days=120)).year, 12, 31))      # manche Dateien nennen «gültig bis 2100»
     wochen = bezugstage(von, bis)
+    if all(len(ws) < 4 for ws in wochen.values()):      # Fahrplan mit kurzem Horizont (Piemont: 30 Tage): nehmen, was da ist, möglichst ohne Festtage
+        mo = max(von, heute - dt.timedelta(days=60))
+        mo += dt.timedelta(days=-mo.weekday() % 7)
+        alle = [mo + dt.timedelta(weeks=n) for n in range(60) if mo + dt.timedelta(weeks=n, days=7) <= bis]
+        wochen = {"w": ([w for w in alle if not (w.month, w.day) >= (12, 19) and not (w.month, w.day) < (1, 7)] or alle)[:10], "s": []}
     # (saison, fall, woche) -> Betriebstage, von denen Kurse zählen: Nacht = Vortag ab 25.00 und Folgetag bis 4.30 Uhr
     tage = collections.defaultdict(list)      # datum -> [(index, art)]  art: tag | nacht_ab | nacht_frueh
     faelle = []
@@ -68,7 +75,7 @@ def main():
                 else:
                     tage[t].append((i, "ab"))
                     tage[t + dt.timedelta(days=1)].append((i, "frueh"))
-    ohne = {s for s, ws in wochen.items() if len(ws) < 4}      # Fahrplan reicht nicht so weit: andere Saison gilt auch hier
+    ohne = {s for s, ws in wochen.items() if len(ws) < 4} if any(len(ws) >= 4 for ws in wochen.values()) else {"s"}      # Fahrplan reicht nicht so weit: andere Saison gilt auch hier
     print("Bezugstage:", {s: [str(m) for m in ws] for s, ws in wochen.items()})
     aktiv = collections.defaultdict(set)      # service_id -> {(fall, art)}
     wt = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
