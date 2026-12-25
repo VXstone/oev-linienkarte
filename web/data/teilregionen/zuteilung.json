@@ -68,7 +68,7 @@
    "id": "fernbus",
    "name": "Fernbusse",
    "linien": 0,
-   "selten": 64,
+   "selten": 0,
    "fern": true
   }
  ],

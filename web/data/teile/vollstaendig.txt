@@ -1,27 +1,10 @@
-Vollständigkeit: 4152 Linien geprüft, 26 mit fehlenden Haltestellen (56 Halte); 4.68 % des Wegs nicht gezeichnet
+Vollständigkeit: 4195 Linien geprüft, 9 mit fehlenden Haltestellen (18 Halte); 0.57 % des Wegs nicht gezeichnet
    bus_LLB_481: 5 – Leukerbad Gemmi-Bahnen, Leukerbad, La Bohème, Leukerbad, Diana, Leukerbad, Obere Maressen, Leukerbad, Lärchenwald
-   bus_Tourismo_Baranzelli_472: 4 – Bergamo, Orio al Serio aeroporto, Aosta Autostazione platform 6, Aosta Autostazione, Piazzale Monte Bianco
    bus_PostAuto_AG_811: 4 – Laatsch/Laudes, Calvenbrücke, Laatsch, Calvenbrücke - Laudes, Ponte di Calva, Glurns, Tauferer Tor - Glorenza, Porta Tubre, Mals, Bahnhof - Malles Venosta, Stazione
-   bus_Flixbus_N474: 4 – Malpensa Aeroporto T1, Malpensa Aeroporto T2, ?, Via Collodi fr. D'Annunzio
-   bus_Flixbus_495: 4 – Malpensa Aeroporto T1, Malpensa Aeroporto T2, ?, Via Collodi fr. D'Annunzio
-   bus_Flixbus_405: 4 – Bergamo, Orio al Serio aeroporto, Aosta Autostazione platform 6, Aosta Autostazione, Piazzale Monte Bianco
-   bus_Morandi_Tour_470: 3 – Malpensa Aeroporto T2, ?, Via Collodi fr. D'Annunzio
-   bus_Lubina_Bus_K997: 3 – Donaueschingen Busbahnhof A1, Donaueschingen Busbahnhof, Neustadt Bahnhof
-   bus_Garbellini_s_r_l_507: 3 – Aosta Autostazione platform 6, Aosta Autostazione, Piazzale Monte Bianco
-   bus_Eurobus_475: 3 – Bergamo, Orio al Serio aeroporto, Aosta Autostazione platform 6, Aosta Autostazione
    ferry_NLM_LA: 2 – Angera, Arona Molo 3
    bus_S_dbadenbus_7334: 2 – Waldshut Busbahnhof, Hans-Thoma-Schule
-   bus_Flixbus_474: 2 – Malpensa Aeroporto T1, Malpensa Aeroporto T2
    ferry_SBS_DLE: 1 – ?
    bus_TMR_5: 1 – Sonalon
    bus_PostAuto_AG_921: 1 – Pfunds Kajetansbrücke
    bus_PostAuto_AG_121~46.34_6.91: 1 – 16
    bus_OBSM_609: 1 – Youth Hostel
-   bus_Flixbus_N887: 1 – Titisee Badeparadies Schwarzwald
-   bus_Flixbus_N405: 1 – Bergamo, Orio al Serio aeroporto
-   bus_Flixbus_N24: 1 – Grub/ McDonald's (Fernbushaltestelle)
-   bus_Flixbus_N122: 1 – Bellegarde-sur-Valserine - Autoroute
-   bus_Flixbus_497: 1 – Malpensa Aeroporto T1
-   bus_Flixbus_401: 1 – Bergamo, Orio al Serio aeroporto
-   bus_Flixbus_1789: 1 – ?
-   bus_Flixbus_1739: 1 – ?
