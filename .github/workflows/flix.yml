@@ -64,35 +64,29 @@ jobs:
           # pip scheitert an der Abhängigkeit dataclasses>=0.8; mit der Sperrdatei klappt es
           cd tools/transitforge && uv sync --frozen
 
-      # ---------- Strassen im ganzen Kartenrechteck ----------
-      - id: monat
-        run: echo "w=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      # ---------- Strassen im ganzen Kartenrechteck: aus den Auszügen von «Regionen rechnen» und «Grenzgürtel», kein eigener Download ----------
       - uses: actions/cache/restore@v4
-        id: strassen
         with:
-          path: data/raw/flix.osm.pbf
-          key: flix-strassen-${{ steps.monat.outputs.w }}
-      - name: Strassen aus den OSM-Auszügen
-        if: steps.strassen.outputs.cache-hit != 'true'
+          path: data/raw/switzerland.osm.pbf
+          key: pbf-ch-neueste
+          restore-keys: pbf-ch-
+          fail-on-cache-miss: false
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/raw/guertel-osm
+          key: guertel-osm-neueste
+          restore-keys: guertel-osm-
+      - name: Strassen zusammenstellen
         run: |
           sudo apt-get install -y -q osmium-tool
-          mkdir -p data/raw/t && cd data/raw/t
-          for g in switzerland liechtenstein germany/baden-wuerttemberg/freiburg-regbez germany/baden-wuerttemberg/tuebingen-regbez \
-                   germany/bayern/schwaben austria france/alsace france/franche-comte france/rhone-alpes italy/nord-ovest italy/nord-est; do
-            n=$(basename $g)
-            curl -fsSL --retry 5 --retry-delay 20 --retry-all-errors -o $n.pbf https://download.geofabrik.de/europe/$g-latest.osm.pbf
-            osmium extract -b 5.85,45.70,10.60,47.90 $n.pbf -o x.pbf -O
-            osmium tags-filter x.pbf w/highway=motorway,motorway_link,trunk,trunk_link,primary,primary_link,secondary,secondary_link,tertiary,tertiary_link,unclassified,busway \
-              -o teil-$n.osm.pbf -O
-            rm -f $n.pbf x.pbf
+          ls -l data/raw data/raw/guertel-osm
+          mkdir -p data/raw/t
+          for f in data/raw/switzerland.osm.pbf data/raw/guertel-osm/*.osm.pbf; do
+            osmium tags-filter $f w/highway=motorway,motorway_link,trunk,trunk_link,primary,primary_link,secondary,secondary_link,tertiary,tertiary_link,unclassified,busway \
+              -o data/raw/t/$(basename $f) -O
           done
-          osmium merge teil-*.osm.pbf -o ../flix.osm.pbf -O
-          ls -l ../flix.osm.pbf
-      - uses: actions/cache/save@v4
-        if: steps.strassen.outputs.cache-hit != 'true'
-        with:
-          path: data/raw/flix.osm.pbf
-          key: flix-strassen-${{ steps.monat.outputs.w }}
+          osmium merge data/raw/t/*.osm.pbf -o data/raw/flix.osm.pbf -O
+          ls -l data/raw/flix.osm.pbf
 
       - name: Fahrplan holen und rechnen
         run: |
