@@ -1,48 +1,489 @@
-+ git clone -q https://github.com/EPFL-LASUR/transitforge.git tf
-+ git -C tf checkout -q 582bd36e750c7ced06a74f91c5534e6ac86d7f79
-+ cd tf
-+ uv sync -q --frozen
-+ sudo apt-get update -q
-+ sudo apt-get install -y -q osmium-tool
-
-Running kernel seems to be up-to-date.
-
-No services need to be restarted.
-
-No containers need to be restarted.
-
-No user sessions are running outdated binaries.
-
-No VM guests are running outdated hypervisor (qemu) binaries on this host.
-+ osmium merge data/raw/switzerland.osm.pbf data/raw/grenze.osm.pbf -o data/raw/netz.osm.pbf -O
-+ mkdir -p data/work
-+ uv run --project tf python m/pipeline/build_network.py data/raw/netz.osm.pbf data/work/network.pkl
-1/4 Collecting route metadata...
-Found 7914 route variants
-2/4 Collecting route members...
-Required ways: 260673
-Required stop nodes: 60689
-3/4 Extracting stop coordinates...
-Collected 60144 stop coordinates
-4/4 Extracting route geometries...
-Collected 175175 way geometries
-WARNING: 85498 required ways had no geometry (outside extract bbox / incomplete). Affected routes will have gaps.
-Building final route objects...
-Built 7914 route variants
-Haltekanten ergänzt: 733 in 521 Varianten; Endpunkte: 672 in 648 von 7914 Varianten
-Lücken im Weg (ab 300 m): 292
-Saved network to data/work/network.pkl
-+ uv run --project tf python nurbahn.py
-{'trolleybus', 'light_rail', 'monorail', 'ferry', 'tram', 'subway', 'bus', 'train'}
-Saved network to diag/bahn.pkl
-+ ls -l data/work diag
-data/work:
-total 106316
--rw-r--r-- 1 runner runner 108849808 Dec 26 08:41 network.pkl
--rw-r--r-- 1 runner runner     15069 Dec 26 08:41 network.pkl.luecken.json
-
-diag:
-total 19504
--rw-r--r-- 1 runner runner 19947674 Dec 26 08:41 bahn.pkl
--rw-r--r-- 1 runner runner     1461 Dec 26 08:41 log.txt
--rw-r--r-- 1 runner runner    15069 Dec 26 08:41 network.pkl.luecken.json
+{'route_id': '91-1V-Y-j27-1', 'agency_id': '11', 'route_short_name': 'RJX', 'route_long_name': '', 'route_desc': 'RJX', 'route_type': '102'}
+{'route_id': '91-1V-Y-j27-1', 'service_id': 'TA+ps500', 'trip_id': '.ojp-91-1V-Y.1.TA.1.j27', 'trip_headsign': 'Sargans', 'trip_short_name': '13366', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100001:13366-001', 'hints': 'SC WR'}
+['arrival_time', 'departure_time', 'drop_off_type', 'pickup_type', 'stop_id', 'stop_sequence', 'trip_id']
+0 | EC | 10 | Zürich HB | 07:51:00 | Como S. Giovanni | Chiasso | 
+0 | EC | 10 | Zürich HB | 07:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 11 | Como S. Giovanni | 06:15:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 11 | Como S. Giovanni | 06:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 11 | Como S. Giovanni | 06:35:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 113 | Como S. Giovanni | 11:02:00 | Chiasso | Como S. Giovanni | 
+0 | EC | 115 | Como S. Giovanni | 07:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 115 | Como S. Giovanni | 08:33:00 | Zürich HB | Chiasso | 
+0 | EC | 115 | Como S. Giovanni | 08:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 117 | Como S. Giovanni | 11:02:00 | Chiasso | Como S. Giovanni | 
+0 | EC | 1172 | Basel Bad Bf | 16:46:00 | Basel SBB | Basel Bad Bf | 
+0 | EC | 1174 | Basel Bad Bf | 14:46:00 | Basel SBB | Basel Bad Bf | 
+0 | EC | 119 | Como S. Giovanni | 09:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 119 | Como S. Giovanni | 10:15:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 119 | Como S. Giovanni | 10:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 12 | Zürich HB | 08:51:00 | Como S. Giovanni | Chiasso | 
+3 | EC | 12 | Zürich HB | 08:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 120 | Zürich HB | 12:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 120 | Zürich HB | 14:45:00 | Arth-Goldau | Zürich HB | 
+0 | EC | 124 | Bellinzona | 14:51:00 | Como S. Giovanni | Bellinzona | 
+0 | EC | 124 | Zürich HB | 14:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 127 | Arth-Goldau | 14:33:00 | Zürich HB | Arth-Goldau | 
+0 | EC | 127 | Como S. Giovanni | 13:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 127 | Como S. Giovanni | 14:15:00 | Zürich HB | Como S. Giovanni | 
+14 | EC | 127 | Como S. Giovanni | 14:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 1279 | Basel SBB | 15:14:00 | Basel Bad Bf | Basel SBB | 
+0 | EC | 13 | Como S. Giovanni | 06:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 13 | Como S. Giovanni | 07:15:00 | Zürich HB | Como S. Giovanni | 
+3 | EC | 13 | Como S. Giovanni | 07:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 13 | Como S. Giovanni | 07:35:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 14 | Zürich HB | 09:51:00 | Como S. Giovanni | Chiasso | 
+3 | EC | 14 | Zürich HB | 09:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 142 | Genève | 14:48:00 | Domodossola (I) | Genève | 
+0 | EC | 143 | Domodossola (I) | 07:27:00 | Genève | Domodossola (I) | 
+4 | EC | 144 | Genève | 18:48:00 | Domodossola (I) | Genève | 
+0 | EC | 146 | Genève | 20:48:00 | Domodossola (I) | Genève | 
+4 | EC | 150 | Basel Bad Bf | 11:51:00 | Como S. Giovanni | Basel Bad Bf | 
+0 | EC | 150 | Zürich HB | 11:51:00 | Como S. Giovanni | Zürich HB | 
+40 | EC | 151 | Como S. Giovanni | 10:47:00 | Basel Bad Bf | Como S. Giovanni | 
+0 | EC | 151 | Como S. Giovanni | 12:15:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 163 | Feldkirch | 08:29:00 | Zürich HB | Feldkirch | 
+0 | EC | 163 | Feldkirch | 08:33:00 | Zürich HB | Feldkirch | 
+2 | EC | 163 | Feldkirch | 08:40:00 | Zürich HB | Feldkirch | 
+4 | EC | 164 | Zürich HB | 17:44:00 | Feldkirch | Zürich HB | 
+0 | EC | 17 | Como S. Giovanni | 08:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 17 | Como S. Giovanni | 09:15:00 | Zürich HB | Como S. Giovanni | 
+3 | EC | 17 | Como S. Giovanni | 09:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 17 | Como S. Giovanni | 09:35:00 | Zürich HB | Como S. Giovanni | 
+2 | EC | 173 | Como S. Giovanni | 15:04:00 | Basel SBB | Como S. Giovanni | 
+0 | EC | 173 | Como S. Giovanni | 15:30:00 | Olten | Como S. Giovanni | 
+2 | EC | 178 | Basel SBB | 10:58:00 | Como S. Giovanni | Basel SBB | 
+0 | EC | 178 | Olten | 10:58:00 | Como S. Giovanni | Olten | 
+80 | EC | 190 | Zürich HB | 17:00:00 | Bregenz | Zürich HB | 
+80 | EC | 191 | Bregenz | 11:32:00 | Zürich HB | Bregenz | 
+80 | EC | 192 | Zürich HB | 15:00:00 | Bregenz | Zürich HB | 
+80 | EC | 193 | Bregenz | 13:32:00 | Zürich HB | Bregenz | 
+80 | EC | 194 | Zürich HB | 13:00:00 | Bregenz | Zürich HB | 
+80 | EC | 195 | Bregenz | 15:32:00 | Zürich HB | Bregenz | 
+80 | EC | 196 | Zürich HB | 11:00:00 | Bregenz | Zürich HB | 
+80 | EC | 197 | Bregenz | 17:32:00 | Zürich HB | Bregenz | 
+80 | EC | 198 | Zürich HB | 09:00:00 | Bregenz | Zürich HB | 
+86 | EC | 199 | Bregenz | 19:32:00 | Zürich HB | Bregenz | 
+0 | EC | 21 | Como S. Giovanni | 11:15:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 21 | Como S. Giovanni | 11:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 21 | Como S. Giovanni | 11:35:00 | Zürich HB | Como S. Giovanni | 
+4 | EC | 22 | Zürich HB | 13:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 23 | Milano Centrale | 10:33:00 | Zürich HB | Milano Centrale | 
+0 | EC | 232 | Zürich HB | 18:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 24 | Zürich HB | 15:09:00 | Milano Centrale | Zürich HB | 
+0 | EC | 25 | Como S. Giovanni | 13:15:00 | Zürich HB | Como S. Giovanni | 
+4 | EC | 25 | Como S. Giovanni | 13:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 25 | Como S. Giovanni | 13:35:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 25 | Como S. Giovanni | 15:14:00 | Bellinzona | Como S. Giovanni | 
+4 | EC | 26 | Zürich HB | 15:51:00 | Como S. Giovanni | Zürich HB | 
+13 | EC | 28 | Zürich HB | 16:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 29 | Como S. Giovanni | 14:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 29 | Como S. Giovanni | 15:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 290 | Zürich HB | 07:00:00 | Bregenz | Zürich HB | 
+8 | EC | 30 | Zürich HB | 17:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 30035 | Arth-Goldau | 18:33:00 | Zürich HB | Arth-Goldau | 
+0 | EC | 30040 | Brig | 09:48:00 | Domodossola (I) | Brig | 
+0 | EC | 30041 | Domodossola (I) | 05:22:00 | Genève | Domodossola (I) | 
+0 | EC | 30041 | Domodossola (I) | 05:27:00 | Genève | Domodossola (I) | 
+0 | EC | 30045 | Domodossola (I) | 15:41:00 | Brig | Domodossola (I) | 
+0 | EC | 30046 | Genève | 20:48:00 | Domodossola (I) | Genève | 
+0 | EC | 30060 | Basel SBB | 08:48:00 | Domodossola (I) | Basel SBB | 
+0 | EC | 30061 | Domodossola (I) | 06:30:00 | Basel SBB | Domodossola (I) | 
+0 | EC | 30064 | Basel SBB | 16:48:00 | Domodossola (I) | Basel SBB | 
+0 | EC | 30065 | Domodossola (I) | 12:30:00 | Basel SBB | Domodossola (I) | 
+0 | EC | 30066 | Basel SBB | 19:48:00 | Domodossola (I) | Basel SBB | 
+0 | EC | 30067 | Domodossola (I) | 17:30:00 | Basel SBB | Domodossola (I) | 
+0 | EC | 30124 | Zürich HB | 16:45:00 | Arth-Goldau | Zürich HB | 
+0 | EC | 30146 | Genève | 20:48:00 | Domodossola (I) | Genève | 
+0 | EC | 31010 | Zürich HB | 08:05:00 | Chiasso | Zürich HB | 
+0 | EC | 31012 | Zürich HB | 09:05:00 | Chiasso | Zürich HB | 
+0 | EC | 31014 | Zürich HB | 10:05:00 | Chiasso | Zürich HB | 
+0 | EC | 315 | Como S. Giovanni | 07:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 315 | Como S. Giovanni | 08:15:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 315 | Como S. Giovanni | 08:33:00 | Zürich HB | Chiasso | 
+3 | EC | 315 | Como S. Giovanni | 08:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 315 | Como S. Giovanni | 08:35:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 317 | Como S. Giovanni | 11:02:00 | Chiasso | Como S. Giovanni | 
+0 | EC | 319 | Como S. Giovanni | 10:15:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 319 | Como S. Giovanni | 10:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 319 | Como S. Giovanni | 10:35:00 | Zürich HB | Como S. Giovanni | 
+4 | EC | 320 | Zürich HB | 12:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 321 | Como S. Giovanni | 11:02:00 | Chiasso | Como S. Giovanni | 
+0 | EC | 324 | Zürich HB | 14:51:00 | Como S. Giovanni | Zürich HB | 
+2 | EC | 327 | Como S. Giovanni | 14:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 327 | Como S. Giovanni | 14:35:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 329 | Como S. Giovanni | 14:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 329 | Como S. Giovanni | 15:15:00 | Zürich HB | Como S. Giovanni | 
+6 | EC | 329 | Como S. Giovanni | 15:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 329 | Como S. Giovanni | 15:35:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 33 | Como S. Giovanni | 16:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 33 | Como S. Giovanni | 17:15:00 | Zürich HB | Como S. Giovanni | 
+4 | EC | 33 | Como S. Giovanni | 17:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 33 | Como S. Giovanni | 17:35:00 | Zürich HB | Como S. Giovanni | 
+7 | EC | 332 | Zürich HB | 18:51:00 | Como S. Giovanni | Zürich HB | 
+4 | EC | 334 | Zürich HB | 19:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 34 | Zürich HB | 19:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 35 | Como S. Giovanni | 17:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 35 | Como S. Giovanni | 18:15:00 | Zürich HB | Como S. Giovanni | 
+4 | EC | 35 | Como S. Giovanni | 18:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 35 | Como S. Giovanni | 18:35:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 35 | Como S. Giovanni | 20:14:00 | Bellinzona | Como S. Giovanni | 
+23 | EC | 36 | Zürich HB | 20:51:00 | Como S. Giovanni | Zürich HB | 
+0 | EC | 37 | Como S. Giovanni | 18:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 37 | Como S. Giovanni | 19:15:00 | Zürich HB | Como S. Giovanni | 
+4 | EC | 37 | Como S. Giovanni | 19:33:00 | Zürich HB | Como S. Giovanni | 
+0 | EC | 37 | Como S. Giovanni | 19:35:00 | Zürich HB | Como S. Giovanni | 
+24 | EC | 4 | Basel Bad Bf | 14:46:00 | Basel SBB | Basel Bad Bf | 
+79 | EC | 40 | Genève | 09:48:00 | Domodossola (I) | Genève | 
+0 | EC | 41 | Domodossola (I) | 05:22:00 | Genève | Domodossola (I) | 
+26 | EC | 41 | Domodossola (I) | 05:27:00 | Genève | Domodossola (I) | 
+0 | EC | 42 | Genève | 14:48:00 | Domodossola (I) | Genève | 
+0 | EC | 43 | Domodossola (I) | 07:22:00 | Genève | Domodossola (I) | 
+2 | EC | 43 | Domodossola (I) | 07:27:00 | Genève | Domodossola (I) | 
+0 | EC | 44 | Genève | 18:48:00 | Domodossola (I) | Genève | 
+0 | EC | 45 | Domodossola (I) | 13:22:00 | Genève | Domodossola (I) | 
+73 | EC | 45 | Domodossola (I) | 13:27:00 | Genève | Domodossola (I) | 
+3 | EC | 458 | Zürich HB | 32:14:00 | Basel Bad Bf | Zürich HB | 
+0 | EC | 458 | Zürich HB | 32:26:00 | Basel Bad Bf | Zürich HB | 
+0 | EC | 459 | Basel Bad Bf | 18:12:00 | Zürich HB | Basel Bad Bf | 
+0 | EC | 459 | Basel Bad Bf | 18:24:00 | Zürich HB | Basel Bad Bf | 
+0 | EC | 459 | Basel Bad Bf | 18:25:00 | Zürich HB | Basel Bad Bf | 
+0 | EC | 459 | Basel Bad Bf | 18:52:00 | Zürich HB | Basel Bad Bf | 
+0 | EC | 459 | Basel Bad Bf | 19:18:00 | Zürich HB | Basel Bad Bf | 
+0 | EC | 459 | Basel Bad Bf | 19:58:00 | Zürich HB | Basel Bad Bf | 
+11 | EC | 459 | Basel Bad Bf | 19:59:00 | Zürich HB | Basel Bad Bf | 
+0 | EC | 459 | Singen (Hohentwiel) | 19:59:00 | Zürich HB | Singen (Hohentwiel) | 
+2 | EC | 46 | Genève | 20:48:00 | Domodossola (I) | Genève | 
+0 | EC | 47 | Domodossola (I) | 18:22:00 | Genève | Domodossola (I) | 
+68 | EC | 47 | Domodossola (I) | 18:27:00 | Genève | Domodossola (I) | 
+24 | EC | 5 | Basel SBB | 15:14:00 | Basel Bad Bf | Basel SBB | 
+0 | EC | 5320 | Basel Bad Bf | 14:34:00 | Zürich HB | Basel Bad Bf | 
+0 | EC | 5321 | Zürich HB | 10:47:00 | Basel Bad Bf | Zürich HB | 
+4 | EC | 60 | Basel SBB | 08:48:00 | Domodossola (I) | Basel SBB | 
+0 | EC | 60 | Brig | 08:48:00 | Domodossola (I) | Brig | 
+4 | EC | 61 | Domodossola (I) | 06:30:00 | Basel SBB | Domodossola (I) | 
+0 | EC | 61 | Domodossola (I) | 08:45:00 | Brig | Domodossola (I) | 
+0 | EC | 62 | Basel SBB | 12:48:00 | Domodossola (I) | Basel SBB | 
+0 | EC | 62 | Basel SBB | 13:18:00 | Brig | Basel SBB | 
+0 | EC | 62 | Brig | 12:48:00 | Domodossola (I) | Brig | 
+0 | EC | 63 | Brig | 10:30:00 | Basel SBB | Brig | 
+0 | EC | 63 | Domodossola (I) | 10:30:00 | Basel SBB | Domodossola (I) | 
+0 | EC | 63 | Domodossola (I) | 12:45:00 | Brig | Domodossola (I) | 
+4 | EC | 64 | Basel SBB | 16:48:00 | Domodossola (I) | Basel SBB | 
+0 | EC | 64 | Bern | 16:48:00 | Domodossola (I) | Bern | 
+4 | EC | 65 | Domodossola (I) | 12:30:00 | Basel SBB | Domodossola (I) | 
+0 | EC | 65 | Domodossola (I) | 14:45:00 | Brig | Domodossola (I) | 
+1 | EC | 66 | Basel SBB | 19:48:00 | Domodossola (I) | Basel SBB | 
+0 | EC | 66 | Bern | 19:48:00 | Domodossola (I) | Bern | 
+89 | EC | 67 | Domodossola (I) | 17:30:00 | Basel SBB | Domodossola (I) | 
+0 | EC | 67 | Domodossola (I) | 18:34:00 | Bern | Domodossola (I) | 
+24 | EC | 70 | Basel Bad Bf | 16:46:00 | Basel SBB | Basel Bad Bf | 
+0 | EC | 94 | Zürich HB | 23:00:00 | Bregenz | Zürich HB | 
+0 | EC | 95 | Bregenz | 05:32:00 | Zürich HB | Bregenz | 
+44 | EC | 96 | Zürich HB | 21:00:00 | Bregenz | Zürich HB | 
+80 | EC | 97 | Bregenz | 07:32:00 | Zürich HB | Bregenz | 
+80 | EC | 98 | Zürich HB | 19:00:00 | Bregenz | Zürich HB | 
+80 | EC | 99 | Bregenz | 09:32:00 | Zürich HB | Bregenz | 
+0 | ICE | 100 | Basel Bad Bf | 16:38:00 | Chur | Basel Bad Bf | 
+7 | ICE | 100 | Basel Bad Bf | 16:59:00 | Interlaken Ost | Basel Bad Bf | 
+0 | ICE | 101 | Basel SBB | 10:41:00 | Basel Bad Bf | Basel SBB | 
+43 | ICE | 101 | Brig | 10:41:00 | Basel Bad Bf | Brig | 
+4 | ICE | 102 | Basel Bad Bf | 14:38:00 | Chur | Basel Bad Bf | 
+0 | ICE | 102 | Basel Bad Bf | 15:58:00 | Zürich HB | Basel Bad Bf | 
+0 | ICE | 102 | Basel Bad Bf | 15:59:00 | Zürich HB | Basel Bad Bf | 
+10 | ICE | 103 | Basel SBB | 12:41:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 103 | Chur | 12:41:00 | Basel Bad Bf | Chur | 
+40 | ICE | 104 | Basel Bad Bf | 12:38:00 | Chur | Basel Bad Bf | 
+0 | ICE | 104 | Basel Bad Bf | 13:58:00 | Zürich HB | Basel Bad Bf | 
+0 | ICE | 104 | Basel Bad Bf | 13:59:00 | Zürich HB | Basel Bad Bf | 
+76 | ICE | 105 | Chur | 14:41:00 | Basel Bad Bf | Chur | 
+0 | ICE | 105 | Zürich HB | 14:41:00 | Basel Bad Bf | Zürich HB | 
+0 | ICE | 106 | Basel Bad Bf | 10:38:00 | Chur | Basel Bad Bf | 
+3 | ICE | 106 | Basel Bad Bf | 10:59:00 | Interlaken Ost | Basel Bad Bf | 
+2 | ICE | 1064 | Basel SBB | 20:12:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 1067 | Basel Bad Bf | 07:46:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 1067 | Basel Bad Bf | 08:30:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 107 | Basel SBB | 16:41:00 | Basel Bad Bf | Basel SBB | 
+9 | ICE | 107 | Brig | 16:41:00 | Basel Bad Bf | Brig | 
+0 | ICE | 107 | Chur | 16:41:00 | Basel Bad Bf | Chur | 
+0 | ICE | 1070 | Basel Bad Bf | 12:38:00 | Chur | Basel Bad Bf | 
+0 | ICE | 1071 | Basel SBB | 12:41:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 1072 | Basel Bad Bf | 10:59:00 | Interlaken Ost | Basel Bad Bf | 
+0 | ICE | 1073 | Chur | 14:41:00 | Basel Bad Bf | Chur | 
+0 | ICE | 1074 | Basel Bad Bf | 08:38:00 | Chur | Basel Bad Bf | 
+0 | ICE | 1075 | Brig | 16:41:00 | Basel Bad Bf | Brig | 
+0 | ICE | 1076 | Basel Bad Bf | 07:59:00 | Zürich HB | Basel Bad Bf | 
+0 | ICE | 1077 | Zürich HB | 18:41:00 | Basel Bad Bf | Zürich HB | 
+0 | ICE | 1078 | Basel Bad Bf | 07:16:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 1079 | Basel SBB | 20:41:00 | Basel Bad Bf | Basel SBB | 
+68 | ICE | 108 | Basel Bad Bf | 08:38:00 | Chur | Basel Bad Bf | 
+0 | ICE | 108 | Basel Bad Bf | 09:59:00 | Zürich HB | Basel Bad Bf | 
+3 | ICE | 109 | Zürich HB | 18:41:00 | Basel Bad Bf | Zürich HB | 
+0 | ICE | 1170 | Basel Bad Bf | 05:16:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 1171 | Basel SBB | 22:41:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 1173 | Basel SBB | 13:14:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 1176 | Basel Bad Bf | 12:46:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 1177 | Basel SBB | 17:14:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 1178 | Basel Bad Bf | 10:46:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 1179 | Basel SBB | 19:14:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 1270 | Basel Bad Bf | 08:46:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 1271 | Basel SBB | 21:14:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 1272 | Basel Bad Bf | 06:46:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 1273 | Basel SBB | 23:03:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 1274 | Basel Bad Bf | 04:46:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 1275 | Basel SBB | 25:03:00 | Basel Bad Bf | Basel SBB | 
+4 | ICE | 2 | Basel Bad Bf | 18:46:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 200 | Basel Bad Bf | 07:58:00 | Zürich HB | Basel Bad Bf | 
+3 | ICE | 200 | Basel Bad Bf | 07:59:00 | Zürich HB | Basel Bad Bf | 
+0 | ICE | 201 | Basel SBB | 20:41:00 | Basel Bad Bf | Basel SBB | 
+3 | ICE | 202 | Basel Bad Bf | 07:16:00 | Basel SBB | Basel Bad Bf | 
+5 | ICE | 203 | Basel SBB | 22:41:00 | Basel Bad Bf | Basel SBB | 
+2 | ICE | 204 | Basel Bad Bf | 05:16:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 2553 | Basel SBB | 01:03:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 266 | Basel SBB | 22:21:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 267 | Basel Bad Bf | 05:50:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 271 | Chur | 07:41:00 | Basel Bad Bf | Chur | 
+8 | ICE | 271 | Interlaken Ost | 07:41:00 | Basel Bad Bf | Interlaken Ost | 
+4 | ICE | 272 | Basel Bad Bf | 17:38:00 | Chur | Basel Bad Bf | 
+0 | ICE | 272 | Basel Bad Bf | 18:58:00 | Zürich HB | Basel Bad Bf | 
+0 | ICE | 272 | Basel Bad Bf | 18:59:00 | Zürich HB | Basel Bad Bf | 
+0 | ICE | 273 | Zürich HB | 08:41:00 | Basel Bad Bf | Zürich HB | 
+82 | ICE | 273 | Zürich HB | 32:41:00 | Basel Bad Bf | Zürich HB | 
+0 | ICE | 274 | Basel Bad Bf | 15:38:00 | Chur | Basel Bad Bf | 
+3 | ICE | 274 | Basel Bad Bf | 18:16:00 | Basel SBB | Basel Bad Bf | 
+4 | ICE | 275 | Chur | 09:41:00 | Basel Bad Bf | Chur | 
+0 | ICE | 275 | Zürich HB | 09:41:00 | Basel Bad Bf | Zürich HB | 
+4 | ICE | 276 | Basel Bad Bf | 13:45:00 | Brig | Basel Bad Bf | 
+0 | ICE | 276 | Basel Bad Bf | 16:16:00 | Basel SBB | Basel Bad Bf | 
+92 | ICE | 277 | Chur | 11:41:00 | Basel Bad Bf | Chur | 
+0 | ICE | 277 | Zürich HB | 11:41:00 | Basel Bad Bf | Zürich HB | 
+11 | ICE | 278 | Basel Bad Bf | 14:16:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 279 | Chur | 13:41:00 | Basel Bad Bf | Chur | 
+9 | ICE | 279 | Interlaken Ost | 13:41:00 | Basel Bad Bf | Interlaken Ost | 
+0 | ICE | 279 | Zürich HB | 13:41:00 | Basel Bad Bf | Zürich HB | 
+0 | ICE | 370 | Basel Bad Bf | 10:58:00 | Zürich HB | Basel Bad Bf | 
+3 | ICE | 370 | Basel Bad Bf | 10:59:00 | Zürich HB | Basel Bad Bf | 
+0 | ICE | 371 | Basel SBB | 15:41:00 | Basel Bad Bf | Basel SBB | 
+4 | ICE | 372 | Basel Bad Bf | 07:45:00 | Brig | Basel Bad Bf | 
+0 | ICE | 372 | Basel Bad Bf | 08:58:00 | Zürich HB | Basel Bad Bf | 
+6 | ICE | 373 | Chur | 17:41:00 | Basel Bad Bf | Chur | 
+0 | ICE | 373 | Zürich HB | 17:41:00 | Basel Bad Bf | Zürich HB | 
+15 | ICE | 374 | Basel Bad Bf | 05:59:00 | Interlaken Ost | Basel Bad Bf | 
+0 | ICE | 374 | Basel Bad Bf | 06:58:00 | Zürich HB | Basel Bad Bf | 
+0 | ICE | 375 | Basel SBB | 19:41:00 | Basel Bad Bf | Basel SBB | 
+14 | ICE | 375 | Interlaken Ost | 19:41:00 | Basel Bad Bf | Interlaken Ost | 
+0 | ICE | 375 | Zürich HB | 19:41:00 | Basel Bad Bf | Zürich HB | 
+11 | ICE | 376 | Basel Bad Bf | 06:16:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 377 | Basel SBB | 21:41:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 377 | Brig | 21:41:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 377 | Brig | 21:41:00 | Basel Bad Bf | Brig | 
+44 | ICE | 379 | Basel SBB | 23:42:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 379 | Basel SBB | 23:52:00 | Basel Bad Bf | Basel SBB | 
+3 | ICE | 6 | Basel Bad Bf | 10:46:00 | Basel SBB | Basel Bad Bf | 
+24 | ICE | 7 | Basel SBB | 19:14:00 | Basel Bad Bf | Basel SBB | 
+24 | ICE | 71 | Basel SBB | 13:14:00 | Basel Bad Bf | Basel SBB | 
+3 | ICE | 72 | Basel Bad Bf | 12:46:00 | Basel SBB | Basel Bad Bf | 
+24 | ICE | 73 | Basel SBB | 17:14:00 | Basel Bad Bf | Basel SBB | 
+24 | ICE | 74 | Basel Bad Bf | 08:46:00 | Basel SBB | Basel Bad Bf | 
+3 | ICE | 75 | Basel SBB | 21:14:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 75 | Interlaken Ost | 21:14:00 | Basel Bad Bf | Interlaken Ost | 
+0 | ICE | 75 | Spiez | 21:14:00 | Basel Bad Bf | Spiez | 
+5 | ICE | 76 | Basel Bad Bf | 04:46:00 | Basel SBB | Basel Bad Bf | 
+0 | ICE | 76 | Basel Bad Bf | 04:47:00 | Basel SBB | Basel Bad Bf | 
+2 | ICE | 77 | Basel SBB | 25:03:00 | Basel Bad Bf | Basel SBB | 
+0 | ICE | 8 | Basel Bad Bf | 06:46:00 | Basel SBB | Basel Bad Bf | 
+29 | ICE | 9 | Basel SBB | 23:03:00 | Basel Bad Bf | Basel SBB | 
+4 | NJ | 13464 | Zürich HB | 31:39:00 | Feldkirch | Zürich HB | 
+0 | NJ | 13465 | Feldkirch | 20:33:00 | Zürich HB | Feldkirch | 
+0 | NJ | 13465 | Feldkirch | 20:38:00 | Zürich HB | Feldkirch | 
+3 | NJ | 13465 | Feldkirch | 20:40:00 | Zürich HB | Feldkirch | 
+2 | NJ | 13466 | Zürich HB | 30:40:00 | Feldkirch | Zürich HB | 
+0 | NJ | 13467 | Feldkirch | 21:33:00 | Zürich HB | Feldkirch | 
+0 | NJ | 13467 | Feldkirch | 21:38:00 | Zürich HB | Feldkirch | 
+18 | NJ | 13467 | Feldkirch | 21:40:00 | Zürich HB | Feldkirch | 
+0 | NJ | 17786 | Zürich HB | 08:11:00 | Feldkirch | Zürich HB | 
+0 | NJ | 19780 | Zürich HB | 07:39:00 | Feldkirch | Zürich HB | 
+0 | NJ | 19782 | Zürich HB | 06:40:00 | Feldkirch | Zürich HB | 
+0 | NJ | 402 | Basel Bad Bf | 18:26:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 402 | Basel Bad Bf | 18:48:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 402 | Basel Bad Bf | 18:49:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 402 | Basel Bad Bf | 19:12:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 402 | Basel Bad Bf | 19:17:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 402 | Basel Bad Bf | 19:35:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 402 | Basel Bad Bf | 19:36:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 402 | Basel Bad Bf | 19:42:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 402 | Basel Bad Bf | 19:49:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 402 | Basel Bad Bf | 20:42:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 402 | Basel Bad Bf | 21:58:00 | Zürich HB | Basel Bad Bf | 
+3 | NJ | 402 | Basel Bad Bf | 21:59:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 402 | Singen (Hohentwiel) | 21:57:00 | Zürich HB | Singen (Hohentwiel) | 
+0 | NJ | 402 | Singen (Hohentwiel) | 21:59:00 | Zürich HB | Singen (Hohentwiel) | 
+5 | NJ | 403 | Zürich HB | 30:14:00 | Basel Bad Bf | Zürich HB | 
+0 | NJ | 403 | Zürich HB | 30:44:00 | Basel Bad Bf | Zürich HB | 
+0 | NJ | 403 | Zürich HB | 30:46:00 | Basel Bad Bf | Zürich HB | 
+0 | NJ | 403 | Zürich HB | 30:59:00 | Basel Bad Bf | Zürich HB | 
+0 | NJ | 403 | Zürich HB | 31:11:00 | Basel Bad Bf | Zürich HB | 
+0 | NJ | 403 | Zürich HB | 32:03:00 | Singen (Hohentwiel) | Zürich HB | 
+0 | NJ | 464 | Zürich HB | 31:39:00 | Feldkirch | Zürich HB | 
+0 | NJ | 465 | Feldkirch | 20:40:00 | Zürich HB | Feldkirch | 
+0 | NJ | 466 | Zürich HB | 30:40:00 | Feldkirch | Zürich HB | 
+5 | NJ | 467 | Feldkirch | 21:40:00 | Zürich HB | Feldkirch | 
+0 | NJ | 470 | Basel Bad Bf | 18:47:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 470 | Basel Bad Bf | 18:49:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 470 | Basel Bad Bf | 19:12:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 470 | Basel Bad Bf | 19:14:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 470 | Basel Bad Bf | 19:15:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 470 | Basel Bad Bf | 19:23:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 470 | Basel Bad Bf | 19:34:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 470 | Basel Bad Bf | 20:11:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 470 | Basel Bad Bf | 20:12:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 470 | Basel Bad Bf | 20:58:00 | Zürich HB | Basel Bad Bf | 
+5 | NJ | 470 | Basel Bad Bf | 20:59:00 | Zürich HB | Basel Bad Bf | 
+0 | NJ | 470 | Singen (Hohentwiel) | 20:59:00 | Zürich HB | Singen (Hohentwiel) | 
+4 | NJ | 471 | Zürich HB | 31:14:00 | Basel Bad Bf | Zürich HB | 
+0 | NJ | 471 | Zürich HB | 33:02:00 | Singen (Hohentwiel) | Zürich HB | 
+0 | RJX | 13160 | Sargans | 13:48:00 | Feldkirch | Sargans | 
+4 | RJX | 13160 | Zürich HB | 13:48:00 | Feldkirch | Zürich HB | 
+0 | RJX | 13161 | Feldkirch | 06:29:00 | Zürich HB | Feldkirch | 
+0 | RJX | 13161 | Feldkirch | 06:33:00 | Zürich HB | Feldkirch | 
+18 | RJX | 13161 | Feldkirch | 06:40:00 | Zürich HB | Feldkirch | 
+0 | RJX | 13162 | Sargans | 15:48:00 | Feldkirch | Sargans | 
+4 | RJX | 13162 | Zürich HB | 15:48:00 | Feldkirch | Zürich HB | 
+0 | RJX | 13165 | Feldkirch | 10:29:00 | Zürich HB | Feldkirch | 
+0 | RJX | 13165 | Feldkirch | 10:33:00 | Zürich HB | Feldkirch | 
+4 | RJX | 13165 | Feldkirch | 10:40:00 | Zürich HB | Feldkirch | 
+1 | RJX | 13166 | Zürich HB | 19:48:00 | Feldkirch | Zürich HB | 
+0 | RJX | 13167 | Feldkirch | 12:33:00 | Zürich HB | Feldkirch | 
+2 | RJX | 13167 | Feldkirch | 12:40:00 | Zürich HB | Feldkirch | 
+0 | RJX | 13167 | Feldkirch | 13:36:00 | Sargans | Feldkirch | 
+15 | RJX | 13168 | Zürich HB | 21:48:00 | Feldkirch | Zürich HB | 
+0 | RJX | 13169 | Feldkirch | 14:33:00 | Zürich HB | Feldkirch | 
+4 | RJX | 13169 | Feldkirch | 14:40:00 | Zürich HB | Feldkirch | 
+0 | RJX | 13169 | Feldkirch | 15:36:00 | Sargans | Feldkirch | 
+0 | RJX | 13366 | Sargans | 09:44:00 | Feldkirch | Sargans | 
+4 | RJX | 13366 | Zürich HB | 09:44:00 | Feldkirch | Zürich HB | 
+0 | RJX | 13367 | Feldkirch | 16:33:00 | Zürich HB | Feldkirch | 
+18 | RJX | 13367 | Feldkirch | 16:40:00 | Zürich HB | Feldkirch | 
+0 | RJX | 13367 | Feldkirch | 17:36:00 | Sargans | Feldkirch | 
+0 | RJX | 13368 | Sargans | 11:48:00 | Feldkirch | Sargans | 
+4 | RJX | 13368 | Zürich HB | 11:48:00 | Feldkirch | Zürich HB | 
+0 | RJX | 13369 | Feldkirch | 18:33:00 | Zürich HB | Feldkirch | 
+2 | RJX | 13369 | Feldkirch | 18:40:00 | Zürich HB | Feldkirch | 
+0 | RJX | 13369 | Feldkirch | 19:36:00 | Sargans | Feldkirch | 
+1 | RJX | 160 | Zürich HB | 13:48:00 | Feldkirch | Zürich HB | 
+0 | RJX | 161 | Feldkirch | 06:40:00 | Zürich HB | Feldkirch | 
+0 | RJX | 162 | Zürich HB | 15:48:00 | Feldkirch | Zürich HB | 
+0 | RJX | 165 | Feldkirch | 10:40:00 | Zürich HB | Feldkirch | 
+4 | RJX | 166 | Zürich HB | 19:48:00 | Feldkirch | Zürich HB | 
+0 | RJX | 167 | Feldkirch | 12:40:00 | Zürich HB | Feldkirch | 
+4 | RJX | 168 | Zürich HB | 21:48:00 | Feldkirch | Zürich HB | 
+0 | RJX | 169 | Feldkirch | 14:40:00 | Zürich HB | Feldkirch | 
+0 | RJX | 366 | Zürich HB | 09:44:00 | Feldkirch | Zürich HB | 
+0 | RJX | 367 | Feldkirch | 16:40:00 | Zürich HB | Feldkirch | 
+0 | RJX | 368 | Zürich HB | 11:48:00 | Feldkirch | Zürich HB | 
+0 | RJX | 369 | Feldkirch | 18:40:00 | Zürich HB | Feldkirch | 
+0 | TGV | 9203 | Basel SBB | 10:06:00 | Mulhouse | Basel SBB | 
+3 | TGV | 9203 | Zürich HB | 10:06:00 | Mulhouse | Zürich HB | 
+0 | TGV | 9203 | Zürich HB | 10:33:00 | Basel SBB | Zürich HB | 
+0 | TGV | 9206 | Mulhouse | 06:59:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9206 | Mulhouse | 07:23:00 | Zürich HB | Mulhouse | 
+4 | TGV | 9206 | Mulhouse | 07:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9206 | Paris Gare de Lyon | 06:59:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9206 | Paris Gare de Lyon | 07:10:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9206 | Paris Gare de Lyon | 07:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9210 | Basel SBB | 09:34:00 | Zürich HB | Basel SBB | 
+0 | TGV | 9210 | Mulhouse | 09:23:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9210 | Mulhouse | 09:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9210 | Mulhouse | 10:33:00 | Basel SBB | Mulhouse | 
+0 | TGV | 9210 | Paris Gare de Lyon | 09:10:00 | Zürich HB | Mulhouse | 
+8 | TGV | 9210 | Paris Gare de Lyon | 09:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9210 | Paris Gare de Lyon | 10:33:00 | Basel SBB | Mulhouse | 
+0 | TGV | 9211 | Basel SBB | 10:22:00 | Paris Gare de Lyon | Basel SBB | 
+3 | TGV | 9211 | Zürich HB | 10:22:00 | Paris Gare de Lyon | Zürich HB | 
+0 | TGV | 9213 | Basel SBB | 15:06:00 | Mulhouse | Basel SBB | 
+0 | TGV | 9213 | Zürich HB | 15:05:00 | Mulhouse | Zürich HB | 
+4 | TGV | 9213 | Zürich HB | 15:06:00 | Mulhouse | Zürich HB | 
+0 | TGV | 9213 | Zürich HB | 15:33:00 | Basel SBB | Zürich HB | 
+0 | TGV | 9215 | Basel SBB | 17:06:00 | Mulhouse | Basel SBB | 
+0 | TGV | 9215 | Basel SBB | 17:10:00 | Mulhouse | Basel SBB | 
+0 | TGV | 9215 | Zürich HB | 17:06:00 | Mulhouse | Zürich HB | 
+0 | TGV | 9218 | Mulhouse | 11:23:00 | Zürich HB | Mulhouse | 
+4 | TGV | 9218 | Mulhouse | 11:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9218 | Mulhouse | 12:33:00 | Basel SBB | Mulhouse | 
+0 | TGV | 9218 | Paris Gare de Lyon | 11:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9218 | Paris Gare de Lyon | 12:33:00 | Basel SBB | Mulhouse | 
+4 | TGV | 9219 | Zürich HB | 19:06:00 | Mulhouse | Zürich HB | 
+0 | TGV | 9222 | Mulhouse | 13:23:00 | Zürich HB | Mulhouse | 
+4 | TGV | 9222 | Mulhouse | 13:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9222 | Paris Gare de Lyon | 13:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9222 | Paris Gare de Lyon | 14:33:00 | Basel SBB | Mulhouse | 
+0 | TGV | 9223 | Zürich HB | 21:06:00 | Mulhouse | Zürich HB | 
+0 | TGV | 9223 | Zürich HB | 21:10:00 | Mulhouse | Zürich HB | 
+0 | TGV | 9226 | Mulhouse | 15:23:00 | Zürich HB | Mulhouse | 
+4 | TGV | 9226 | Mulhouse | 15:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9226 | Paris Gare de Lyon | 15:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9226 | Paris Gare de Lyon | 16:33:00 | Basel SBB | Mulhouse | 
+0 | TGV | 9234 | Basel SBB | 18:34:00 | Zürich HB | Basel SBB | 
+0 | TGV | 9234 | Mulhouse | 18:23:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9234 | Mulhouse | 18:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9234 | Paris Gare de Lyon | 18:34:00 | Zürich HB | Mulhouse | 
+0 | TGV | 9234 | Paris Gare de Lyon | 19:33:00 | Basel SBB | Mulhouse | 
+0 | TGV | 9261 | Lausanne | 10:41:00 | Frasne | Lausanne | 
+0 | TGV | 9264 | Frasne | 07:19:00 | Lausanne | Frasne | 
+0 | TGV | 9264 | Paris Gare de Lyon | 07:19:00 | Lausanne | Frasne | 
+34 | TGV | 9268 | Frasne | 12:19:00 | Lausanne | Frasne | 
+0 | TGV | 9268 | Paris Gare de Lyon | 12:19:00 | Lausanne | Frasne | 
+0 | TGV | 9269 | Lausanne | 14:41:00 | Frasne | Lausanne | 
+0 | TGV | 9270 | Frasne | 16:19:00 | Lausanne | Frasne | 
+0 | TGV | 9270 | Paris Gare de Lyon | 16:19:00 | Lausanne | Frasne | 
+0 | TGV | 9272 | Frasne | 18:19:00 | Lausanne | Frasne | 
+0 | TGV | 9277 | Lausanne | 20:39:00 | Frasne | Lausanne | 
+16 | TGV | 9753 | Lausanne | 16:50:00 | Bellegarde-sur-Valserine | Lausanne | 
+16 | TGV | 9756 | Bellegarde-sur-Valserine | 07:46:00 | Lausanne | Bellegarde-sur-Valserine | 
+0 | TGV | 9760 | Bellegarde-sur-Valserine | 06:28:00 | Genève | Bellegarde-sur-Valserine | 
+16 | TGV | 9760 | Bellegarde-sur-Valserine | 06:29:00 | Genève | Bellegarde-sur-Valserine | 
+2 | TGV | 9760 | Paris Gare de Lyon | 06:28:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9761 | Genève | 09:00:00 | Bellegarde-sur-Valserine | Genève | 
+0 | TGV | 9761 | Lausanne | 09:00:00 | Bellegarde-sur-Valserine | Lausanne | 
+0 | TGV | 9763 | Genève | 11:00:00 | Bellegarde-sur-Valserine | Genève | 
+0 | TGV | 9764 | Bellegarde-sur-Valserine | 08:21:00 | Genève | Bellegarde-sur-Valserine | 
+42 | TGV | 9764 | Bellegarde-sur-Valserine | 08:29:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9764 | Paris Gare de Lyon | 08:21:00 | Genève | Bellegarde-sur-Valserine | 
+2 | TGV | 9765 | Genève | 13:00:00 | Bellegarde-sur-Valserine | Genève | 
+0 | TGV | 9768 | Bellegarde-sur-Valserine | 09:46:00 | Lausanne | Bellegarde-sur-Valserine | 
+0 | TGV | 9768 | Bellegarde-sur-Valserine | 10:27:00 | Genève | Bellegarde-sur-Valserine | 
+6 | TGV | 9768 | Paris Gare de Lyon | 10:27:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9770 | Bellegarde-sur-Valserine | 12:27:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9770 | Bellegarde-sur-Valserine | 12:29:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9770 | Paris Gare de Lyon | 12:27:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9773 | Genève | 15:00:00 | Bellegarde-sur-Valserine | Genève | 
+0 | TGV | 9774 | Bellegarde-sur-Valserine | 13:25:00 | Lausanne | Bellegarde-sur-Valserine | 
+0 | TGV | 9774 | Bellegarde-sur-Valserine | 13:46:00 | Lausanne | Bellegarde-sur-Valserine | 
+0 | TGV | 9774 | Bellegarde-sur-Valserine | 14:27:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9774 | Paris Gare de Lyon | 14:27:00 | Genève | Bellegarde-sur-Valserine | 
+16 | TGV | 9775 | Genève | 17:00:00 | Bellegarde-sur-Valserine | Genève | 
+51 | TGV | 9775 | Lausanne | 17:00:00 | Bellegarde-sur-Valserine | Lausanne | 
+0 | TGV | 9776 | Bellegarde-sur-Valserine | 16:23:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9776 | Bellegarde-sur-Valserine | 16:29:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9776 | Paris Gare de Lyon | 16:23:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9777 | Genève | 19:00:00 | Bellegarde-sur-Valserine | Genève | 
+0 | TGV | 9777 | Genève | 20:11:00 | Bellegarde-sur-Valserine | Genève | 
+36 | TGV | 9777 | Lausanne | 19:00:00 | Bellegarde-sur-Valserine | Lausanne | 
+0 | TGV | 9780 | Bellegarde-sur-Valserine | 18:23:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9780 | Bellegarde-sur-Valserine | 18:29:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9780 | Paris Gare de Lyon | 18:23:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9781 | Genève | 21:02:00 | Bellegarde-sur-Valserine | Genève | 
+0 | TGV | 9784 | Bellegarde-sur-Valserine | 19:46:00 | Lausanne | Bellegarde-sur-Valserine | 
+0 | TGV | 9784 | Bellegarde-sur-Valserine | 20:26:00 | Genève | Bellegarde-sur-Valserine | 
+0 | TGV | 9784 | Paris Gare de Lyon | 20:26:00 | Genève | Bellegarde-sur-Valserine | 
+6 | TGV | 9789 | Genève | 23:00:00 | Bellegarde-sur-Valserine | Genève | 
+9 | TGV | 9789 | Genève | 23:02:00 | Bellegarde-sur-Valserine | Genève | 
+0 | TGV | 9795 | Genève | 13:00:00 | Bellegarde-sur-Valserine | Genève | 
+0 | TGV | 9796 | Paris Gare de Lyon | 08:21:00 | Genève | Bellegarde-sur-Valserine | 
+3 | TGV | 9870 | Basel SBB | 07:17:00 | Bruxelles-Midi | Basel SBB | 
+0 | TGV | 9888 | Bruxelles-Midi | 14:04:00 | Basel SBB | Bruxelles-Midi | 
+3 | TGV | 9888 | Bruxelles-Midi | 14:09:00 | Basel SBB | Bruxelles-Midi | 
+Bezugstage: {'w': ['2027-01-11', '2027-01-18', '2027-01-25', '2027-02-01', '2027-02-08', '2027-02-15', '2027-02-22', '2027-03-01', '2027-03-08', '2027-03-15'], 's': ['2027-08-16', '2027-08-23', '2027-08-30', '2027-09-06', '2027-09-13', '2027-09-20', '2027-09-27', '2027-10-04']}
+4562 Linien, 871639 Kurse an den Bezugstagen
+('IR15', 'train', 'Schweizerische Bundesbahnen SBB') {'w-mf': [407, 407, 407, 407, 406, 407, 407, 407, 408, 408], 'w-sa': [416, 416, 288, 416, 387, 281, 281, 420, 281, 405], 'w-so': [409, 409, 289, 410, 379, 282, 282, 418, 283, 402], 'w-nfr': [4, 4, 4, 4, 4, 4, 4, 6, 4, 4], 'w-nsa': [4, 4, 4, 4, 4, 4, 4, 6, 4, 4], 's-mf': [426, 426, 426, 426, 426, 426, 426, 426], 's-sa': [424, 424, 424, 424, 424, 424, 424, 424], 's-so': [420, 420, 420, 420, 420, 420, 420, 420], 's-nfr': [4, 4, 4, 4, 4, 4, 4, 4], 's-nsa': [4, 4, 4, 4, 4, 4, 4, 4]}
+('IC1', 'train', 'Schweizerische Bundesbahnen SBB') {'w-mf': [532, 532, 533, 533, 532, 533, 533, 533, 533, 533], 'w-sa': [387, 387, 429, 387, 387, 429, 429, 411, 429, 394], 'w-so': [385, 385, 425, 384, 384, 425, 425, 409, 425, 392], 'w-nfr': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'w-nsa': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 's-mf': [533, 533, 533, 533, 533, 533, 532, 532], 's-sa': [387, 387, 387, 387, 387, 387, 387, 387], 's-so': [385, 385, 385, 385, 385, 384, 384, 385], 's-nfr': [0, 0, 0, 0, 0, 0, 0, 0], 's-nsa': [0, 0, 0, 0, 0, 0, 0, 0]}
+26643 Muster, 43352 Halte; {'tram': 653, 'train': 5286, 'metro': 12, 'bus': 19618, 'funi': 119, 'seil': 627, 'ferry': 328}
