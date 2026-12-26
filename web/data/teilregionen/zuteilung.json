@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25",
+ "stand": "2026-12-26",
  "regionen": [
   {
    "id": "genf-waadt",
@@ -409,6 +409,14 @@
    "teilregion": "guertel"
   },
   {
+   "linie": "007/033",
+   "betreiber": "Stiefvater Fernreisen GmbH",
+   "name": [
+    "Flixbus 007/033: Hamburg ZOB => Zürich HB"
+   ],
+   "teilregion": "flix"
+  },
+  {
    "linie": "186",
    "betreiber": "Landbus Unterland",
    "name": [
@@ -481,10 +489,434 @@
    "teilregion": "guertel"
   },
   {
+   "linie": "N76",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N76: München ZOB => Torino, Vittorio Emanuele"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "076",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 076: München, ZOB => Torino, Vittorio Emanuele"
+   ],
+   "teilregion": "flix"
+  },
+  {
    "linie": "301",
    "betreiber": "Stadtbus Tuttlingen Klink GmbH",
    "name": [],
    "teilregion": "guertel"
+  },
+  {
+   "linie": "N831",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N831: Amsterdam Sloterdijk => Zürich HB, Carpark Sihlquai"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "283",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 283: Praha, ÚAN Florenc => Zürich, HB (Carpark Sihlquai)"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "X06",
+   "betreiber": "Albus München/Dr. Richard",
+   "name": [
+    "Flixbus X06: München ZOB => Zürich HB (Carpark Sihlquai)"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "076",
+   "betreiber": "Grüner Omnibusse GmbH",
+   "name": [
+    "Flixbus 076: Milano, Lampugnano => München, ZOB"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "108",
+   "betreiber": "Josy Transport",
+   "name": [
+    "Flixbus 108: Frankfurt (Main) Hbf => Zürich HB (Carpark Sihlquai)"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "141",
+   "betreiber": "Weiherer Reisen",
+   "name": [
+    "Flixbus 141: Berlin ZOB => Chur, Bf. (Postautostation)"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "206",
+   "betreiber": "Stiefvater Fernreisen GmbH",
+   "name": [
+    "Flixbus 206: Lörrach, Hbf. (Busbf.) => München ZOB"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N106",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N106: Lyon, Gerland => München ZOB"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "106",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 106: Lyon, Gerland => München ZOB"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N391",
+   "betreiber": "Umbrella Coach & Buses",
+   "name": [
+    "Flixbus N391: Budapest, Népliget => Freiburg im Breisgau, Hbf./ZOB"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "1725",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 1725: Genève, gare routière internationale => Torino, Vittorio Emanuele"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "1739",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 1739: Grenoble, Gare routière => Lausanne P+R Vélodrome"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "405",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 405: Genève, Gare routière internationale => Ljubljana, avtobusna postaja"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N405",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N405: Lausanne P+R Vélodrome => Venezia, Tronchetto"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "472",
+   "betreiber": "Tourismo Baranzelli",
+   "name": [
+    "Flixbus 472: Genève, Gare routière internationale => Verona, Porta Nuova"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N507",
+   "betreiber": "Dibiasi Bus",
+   "name": [
+    "Flixbus N507: Nice, Aéroport Terminal 2 => Stuttgart Airport Busterminal (SAB)"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "401",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 401: Venezia, Tronchetto => Zürich HB, Carpark Sihlquai"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N401",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N401: Strasbourg, Gare routière => Venezia, Tronchetto"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "417",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 417: Fribourg, BCF Arena => Udine, Autostazione"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "437",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 437: Fribourg, BCF Arena => Milano, Lampugnano"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "306",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 306: Lyon, Gerland => Ulm, Eberhard-Finckh-Straße"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N887",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N887: EuroAirport Basel => Zagreb, Autobusni kolodvor"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "492",
+   "betreiber": "Gruppo STAT Turismo",
+   "name": [
+    "Flixbus 492: Cannes, Le Cannet => München, ZOB"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "477",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 477: Bern, Car-Terminal Neufeld => Milano, Lampugnano"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "497",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 497: Milano, Lampugnano => Strasbourg, Gare routière"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "K188/E03",
+   "betreiber": "Eurobus",
+   "name": [
+    "Flixbus K188/E03: Basel, Bahnhof SBB => Zürich, Flughafen"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "K188",
+   "betreiber": "Eurobus",
+   "name": [
+    "Flixbus K188: EuroAirport Basel => Lugano, Via Ciani"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "470",
+   "betreiber": "Morandi Tour",
+   "name": [
+    "Flixbus 470: Torino, Vittorio Emanuele => Zürich HB (Carpark Sihlquai)"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "506",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 506: Bologna, Autostazione => Zürich HB (Carpark Sihlquai)"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "421",
+   "betreiber": "STAV Vigevano SPA",
+   "name": [
+    "Flixbus 421: Pescara, Terminal Bus => Zürich HB (Carpark Sihlquai)"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "107",
+   "betreiber": "Stiefvater Fernreisen GmbH",
+   "name": [
+    "Flixbus 107: Frankfurt (Main) Hauptbahnhof => Milano, Lampugnano"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N728",
+   "betreiber": "Gruppo STAT Turismo",
+   "name": [
+    "Flixbus N728: Barcelona Nord, Estació d'autobusos => München, ZOB"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "475",
+   "betreiber": "Eurobus",
+   "name": [
+    "Flixbus 475: Brescia, Autostazione => Yverdon-les-Bains, Avenue de la Gare"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "479",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 479: Milano, Lampugnano => Paris, Bercy Seine"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "495",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 495: Savona, Piazza, Aldo Moro => Zürich HB, Carpark Sihlquai"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "474",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 474: Genova, Fanti d'Italia/Principe => Lugano, Via Ciani"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "507",
+   "betreiber": "Garbellini s.r.l.",
+   "name": [
+    "Flixbus 507: Genève, gare routière internationale => Rimini, Centro Studi"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N788",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N788: Barcelona, ​​Aeropuerto Terminal 2 => Genève, gare routière Internationale"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N177",
+   "betreiber": "STAV Vigevano SPA",
+   "name": [
+    "Flixbus N177: Düsseldorf ZOB => Genua, Fanti d'Italia/Principe"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N33",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N33: Hamburg ZOB => Luzern, Landenberg"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N24",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N24: Hamburg ZOB => Milano, Lampugnano"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "024",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 024: Hamburg ZOB => Zürich HB"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "775",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 775: Metz, Busbahnhof => Zürich HB, Carpark Sihlquai"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N706",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N706: Bordeaux, Terres de Borde => Genève, gare routière internationale"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "1789",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 1789: Genève, gare routière internationale => Montpellier, gare routière Sabines"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "519",
+   "betreiber": "Sit s.r.l.",
+   "name": [
+    "Flixbus 519: Roma, Tiburtina => Zürich HB (Carpark Sihlquai)"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N524",
+   "betreiber": "Autoservizi Troiani s.r.l.",
+   "name": [
+    "Flixbus N524: Basel, Bahnhof SBB => Roma, Tiburtina"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "124",
+   "betreiber": "Schröder Reisen",
+   "name": [
+    "Flixbus 124: Stuttgart Airport Busterminal (SAB) => Zürich HB (Carpark Sihlquai)"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "1524",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 1524: Basel, Bahnhof SBB => Roma, Anagnina"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "006",
+   "betreiber": "Dr. Richard",
+   "name": [
+    "Flixbus 006(Südteil): Konstanz, Fährhafen => Zürich HB, Carpark Sihlquai"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "K997",
+   "betreiber": "Lubina Bus",
+   "name": [
+    "Flixbus K997(part BaWü): Freiburg im Breisgau, Hbf./ZOB => Konstanz, Fährhafen"
+   ],
+   "teilregion": "flix"
   },
   {
    "linie": "7324",
@@ -503,12 +935,68 @@
    "teilregion": "guertel"
   },
   {
+   "linie": "N99",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N99: Paris, Bercy Seine => Zürich HB (Carpark Sihlquai)"
+   ],
+   "teilregion": "flix"
+  },
+  {
    "linie": "LR 306",
    "betreiber": "Mobigo",
    "name": [
     "Morez <> Bois d'Amont"
    ],
    "teilregion": "guertel"
+  },
+  {
+   "linie": "476",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 476: Koblenz, Hbf. => Milano, Lampugnano"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N07",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N07: Essen, Hbf. => Milano, Lampugnano"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N474",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N474: Frankfurt (Main) Hauptbahnhof => Torino, Vittorio Emanuele"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "122",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 122: Frankfurt (Main) Hauptbahnhof => Lyon, Gerland"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N122",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N122: Frankfurt (Main) Hauptbahnhof => Lyon, Gerland"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N1156",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N1156: Zürich HB, Carpark Sihlquai → Lisboa, Sete Rios (Jardim Zoológico) (IC)"
+   ],
+   "teilregion": "flix"
   },
   {
    "linie": "212",
@@ -597,6 +1085,30 @@
     "Bus 7341"
    ],
    "teilregion": "guertel"
+  },
+  {
+   "linie": "027",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus 027: Karlsruhe Hauptbahnhof => Zürich HB (Carpark Sihlquai)"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N728",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N728: München → Milano"
+   ],
+   "teilregion": "flix"
+  },
+  {
+   "linie": "N507",
+   "betreiber": "Flixbus",
+   "name": [
+    "Flixbus N507: Schwenningen → Zürich"
+   ],
+   "teilregion": "flix"
   }
  ],
  "verschwunden": [
