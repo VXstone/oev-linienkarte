@@ -481,24 +481,6 @@ def durchfahrt(cs, c, rad):
     return best and (best[0], best[1])
 
 
-def bahnhof_vereinen(stations, routes):
-    """Teilbahnhöfe unter eigenem Namen («Bern RBS» neben «Bern»), an deren Mitte die Linien des Hauptbahnhofs vorbeiführen: topo legt
-    beide Gleise zusammen und lässt Linien am falschen Bahnhof enden. Darum gilt dort ein gemeinsamer Mittelpunkt.
-    -> {Name des Teilbahnhofs: (Name des Hauptbahnhofs, lon, lat)}"""
-    out = {}
-    for n1, x1, y1, r1 in stations:
-        for n2, x2, y2, _ in stations:
-            if not n2.startswith(n1 + " ") or math.hypot(*(a - b for a, b in zip(_to_m(x1, y1, y1), _to_m(x2, y2, y1)))) > 250:
-                continue
-            p = Point(x2, y2)
-            for r in routes:
-                namen = {(s.name or "").strip() for s in r.stops or []}
-                if n1 in namen and n2 not in namen and r.geometry is not None and r.geometry.distance(p) * 90000 < 60:
-                    out[n2] = (n1, x1, y1)
-                    break
-    return out
-
-
 class _Stop:
     __slots__ = ("name", "lon", "lat", "osm_id")
 
@@ -547,10 +529,6 @@ def main():
     if a.bahnhof_logisch:
         stations = rail_stations([r for r in net.routes.values()
                                   if MODES.get(r.route_type) in ("train", "metro") and MODES.get(r.route_type) in modes])
-        zusammen = bahnhof_vereinen(stations, [r for r in net.routes.values() if MODES.get(r.route_type) in ("train", "metro")])
-        stations = [(n, *zusammen[n][1:], max(rad, 60 + math.dist(_to_m(x, y, y), _to_m(*zusammen[n][1:], y)))) if n in zusammen else (n, x, y, rad)
-                    for n, x, y, rad in stations]
-        print("Teilbahnhöfe am Hauptbahnhof:", ", ".join(sorted(zusammen)), file=sys.stderr)
         print(f"{len(stations)} Bahnhöfe für den logischen Fahrweg", file=sys.stderr)
     def stuecke_von(r):
         """Linie an Datenlücken getrennt und auf den Ausschnitt zugeschnitten"""
@@ -624,8 +602,6 @@ def main():
             if stations and mode in ("train", "metro"):
                 p, moved = wege.get((rid, i), (p, {}))
                 stops = [_Stop(st, moved.get((st.name or "").strip())) for st in (r.stops or [])]
-                for st in stops:
-                    st.name = zusammen.get((st.name or "").strip(), (st.name,))[0]
             cuts = stop_cuts(p, stops)
             # Namenlose Halte nur am Linienende: unterwegs verdrängen sie den Namen des Bahnhofs auf demselben Knoten
             cuts = [c for k, c in enumerate(cuts) if c[2] or k in (0, len(cuts) - 1)]
