@@ -127,7 +127,8 @@ Luftseilbahnen, Gondeln, Sessellifte), ohne LOOM. Der Verlauf kommt aus OSM (`co
 `--achsen seil.geojson`), sonst eine Gerade.
 
 **Angebot (in der Karte einschaltbar):** `pipeline/gtfs_muster.py` zählt die Kurse je Haltefolge, `pipeline/takt.py` legt sie
-auf die Abschnitte (`web/data/teile/<teil>/takt.json`). Tagesarten: Mo–Fr, Sa, So, Nacht Fr/Sa und Nacht Sa/So (1.00–4.30 Uhr,
+auf die Abschnitte (`web/data/teile/<teil>/takt.json`). Fernzüge, die der Fahrplan nur als «ICE» führt, kommen über die Zugnummer zu ihrer Linie
+(`config/zugnummern.json`, bei jedem Fahrplanwechsel prüfen). Tagesarten: Mo–Fr, Sa, So, Nacht Fr/Sa und Nacht Sa/So (1.00–4.30 Uhr,
 alle Linien, die dann fahren); Saisons: Winter (Januar–März) und Sommer (Mitte August–Anfang Oktober). Bezug ist je
 Linie der Tag mit dem drittgrössten Angebot aus rund zehn Wochen, damit Bausperren und Zusatzkurse nicht durchschlagen. Die Strichstärke zeigt die Kurse je Richtung und Stunde von 7 bis 19 Uhr, nachts von 1.00 bis 4.30 Uhr.
 `pipeline/nachtzuege.py` ergänzt vorher die Nachtzüge (SN1, N7 …), die es in OSM nicht als Linie gibt.

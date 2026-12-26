@@ -300,9 +300,11 @@ def main():
                 alt.add(re.sub(r"\d.*", "", n))
         for t in alt - {n, ""}:
             zweit[art(x.L["mode"]), t].append(x)
+    # Fernzüge ohne Liniennummer («ICE»): Die Zugnummer sagt, zu welcher Linie sie gehören
+    zug_re = {nummer(l): re.compile(r) for l, r in json.load(open("config/zugnummern.json", encoding="utf-8"))["linien"].items()}
     treffer = ohne = 0
     fehl, nachts = collections.Counter(), collections.Counter()
-    for quelle, H, (nr, mo, wer, desc, _, folge, w) in ((q, M["halte"], z) for q, M in quellen.items() for z in M["muster"]):
+    for quelle, H, (nr, mo, wer, desc, zug, folge, w) in ((q, M["halte"], z) for q, M in quellen.items() for z in M["muster"]):
         n, g, wer = nummer(nr), nummer(KURZ.get(desc, desc)), kanon(wer)
         stufen = [nach.get((mo, n))]
         if mo in ("train", "funi", "seil"):
@@ -312,6 +314,9 @@ def main():
             stufen.append(nach.get((mo, "S" + n)) if re.fullmatch(r"N\d+", n) else None)      # Nacht-S-Bahn N1 – SN1
             stufen += [x.get((mo, re.sub(r"^R", "", n))) for x in (nach, zweit)]      # RL4 – L4 (Léman Express), R83 – CC83
             stufen.append(zweit.get((mo, g)) if g in FERN else None)
+        fest = [x for l, r in zug_re.items() if mo == "train" and zug.isdigit() and r.fullmatch(f"{nr} {zug}") for x in nach.get((mo, l), ())]
+        if fest:
+            stufen = [fest]
         best = None
         for kand in stufen:
             for x in kand or ():
@@ -319,7 +324,7 @@ def main():
                     continue
                 ks = [x.halt((H[h][2], H[h][1]), H[h][0], x.namen, FANG[mo]) for h in folge]
                 t = len({k for k in ks if k})
-                if t < 2 or t / len(folge) < (.3 if mo == "train" else .5):
+                if t < 2 or not fest and t / len(folge) < (.3 if mo == "train" else .5):
                     continue
                 q = t / len(folge) + (.25 if x.wer == wer else 0)
                 if best is None or q > best[0]:

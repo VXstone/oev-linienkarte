@@ -25,6 +25,8 @@ ART = [((0, 0), "tram"), ((900, 999), "tram"), ((1, 1), "metro"), ((400, 499), "
        ((5, 5), "funi"), ((7, 7), "funi"), ((1400, 1499), "funi"), ((6, 6), "seil"), ((1300, 1399), "seil")]
 FAELLE = ("mf", "sa", "so", "nfr", "nsa")
 
+GATTUNG = {"ICE", "EC", "TGV", "RJ", "RJX", "EN", "NJ"}      # Fernzüge, die im Schweizer Fahrplan keine Liniennummer haben
+
 
 def art(rt):
     return next((m for (a, b), m in ART if a <= int(rt) <= b), None)
@@ -100,7 +102,16 @@ def main():
         if a:
             linie[r["route_id"]] = ((r.get("route_short_name") or r.get("route_long_name") or "").strip(), a, agen.get(r.get("agency_id", ""), ""),
                                     (r.get("route_desc") or "").strip(), (r.get("route_long_name") or "").strip())
-    trips = {r["trip_id"]: (r["route_id"], r["service_id"]) for r in rd("trips.txt") if r["route_id"] in linie and aktiv.get(r["service_id"])}
+    trips = {}
+    for r in rd("trips.txt"):
+        rid = r["route_id"]
+        if rid not in linie or not aktiv.get(r["service_id"]):
+            continue
+        l, zug = linie[rid], (r.get("trip_short_name") or "").strip()
+        if l[1] == "train" and l[0] in GATTUNG and zug.isdigit():      # Fernzug ohne Liniennummer: Zugnummer merken (takt.py, config/zugnummern.json)
+            linie[rid, zug] = (*l[:4], zug)
+            rid = (rid, zug)
+        trips[r["trip_id"]] = (rid, r["service_id"])
     print(len(linie), "Linien,", len(trips), "Kurse an den Bezugstagen")
     halt, eltern = {}, {}
     for r in rd("stops.txt"):

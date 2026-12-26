@@ -1,0 +1,9 @@
+{
+ "_": "Züge, die der Schweizer Fahrplan nur als «ICE» oder «EC» führt: Zugnummer -> Linie der Karte (Label). Regulärer Ausdruck auf «Gattung Nummer». Belege: Zugläufe im Fahrplan 2027 (DB) und Liste der ICE-Linien; Entlastungszüge (107x, 117x, 127x) nach ihrer Fahrlage. Bei jedem Fahrplanwechsel prüfen.",
+ "linien": {
+  "ICE 12": "ICE (27|37)\\d",
+  "ICE 20": "(ICE|EC) ([2-9]|7\\d|117[2-9]|127\\d)",
+  "ICE 43": "ICE (10\\d|20\\d|107\\d|117[01])",
+  "ICE 60": "ICE (26|106)\\d"
+ }
+}
