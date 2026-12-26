@@ -5,14 +5,28 @@ on:
 permissions:
   contents: write
 jobs:
-  guertel:
+  bahn:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-24.04
     timeout-minutes: 45
+    env:
+      TRANSITFORGE_SHA: 582bd36e750c7ced06a74f91c5534e6ac86d7f79
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: main, path: m}
+      - uses: astral-sh/setup-uv@v6
+        with: {python-version: "3.13"}
+      - uses: actions/cache/restore@v4
+        with: {path: data/raw/switzerland.osm.pbf, key: pbf-ch-x, restore-keys: pbf-ch-}
+      - uses: actions/cache/restore@v4
+        with: {path: data/raw/grenze.osm.pbf, key: pbf-grenze2-x, restore-keys: pbf-grenze2-}
       - run: |
-          rm -rf diag; mkdir -p diag; pip install -q --break-system-packages requests
-          (python3 flix3.py; python3 marken.py) > diag/log.txt 2>&1 || true
+          rm -rf diag; mkdir -p diag; ( set -x
+          git clone -q https://github.com/EPFL-LASUR/transitforge.git tf; git -C tf checkout -q "$TRANSITFORGE_SHA"; (cd tf && uv sync -q --frozen)
+          sudo apt-get update -q >/dev/null; sudo apt-get install -y -q osmium-tool >/dev/null
+          osmium merge data/raw/switzerland.osm.pbf data/raw/grenze.osm.pbf -o data/raw/netz.osm.pbf -O
+          mkdir -p data/work; uv run --project tf python m/pipeline/build_network.py data/raw/netz.osm.pbf data/work/network.pkl
+          uv run --project tf python nurbahn.py; ls -l data/work diag ) > diag/log.txt 2>&1 || true
           git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f -A diag && git commit -qm "Diagnose: Flix CH, Marken" && git push
+          git add -f -A diag && git commit -qm "Diagnose: Bahnnetz" && git push
