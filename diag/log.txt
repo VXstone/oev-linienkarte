@@ -1,91 +1,48 @@
-[('calendar.txt', 2612158), ('calendar_dates.txt', 648598), ('routes.txt', 95178), ('agency.txt', 260), ('stop_times.txt', 29020224), ('trips.txt', 4328373), ('transfers.txt', 107), ('stops.txt', 234325), ('shapes.txt', 170197138), ('feed_info.txt', 151)]
-CH-Halte 24
-routes.txt 108
-trips.txt 2591
-stop_times.txt 22793
-calendar.txt 2591
-calendar_dates.txt 1221
-stops.txt 332
-shapes.txt 163999
-agency.txt 2
-vmobil None None  ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='www.vmobil.at', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeou 0
-asf 200 Homepage - ASF Autolinee   5
-stie None None verboten  0
-stps 200 Società Trasporti Pubblici di Sondrio |  Trasporti STPS   4
-sbg None None  ConnectionError(MaxRetryError("HTTPSConnectionPool(host='www.suedbadenbus.de', port=443): Max retries exceeded with url: /robots.txt (Caused by NewCon 0
-move 200 Move – Dein neuer Verbundtarif   0
-suedtirolmobil 200 südtirolmobil | Home   5
-lecco 200 Lecco Trasporti   5
-lecco2 200 Home - LineeLecco   5
-rab 200 Startseite - Meine-RAB   3
-rab2 200 DB Regio Bus Baden-Württemberg: Fahrpläne, Angebote, Tickets   2
-tut None None  SSLError(MaxRetryError("HTTPSConnectionPool(host='www.tuticket.de', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError 0
-arriva 200 Homepage - Arriva Italia - Aosta   7
-svap 200 Home | SVAP Società Valdostana Autoservizi Pubblici   4
-sweg 200 Herzlich willkommen bei der SWEG Südwestdeutsche Landesverkehrs-GmbH  | SWEG Webseite   6
-fnm 200 FNM Autoservizi S.p.A. &#8211; la vita in movimento   3
-perego None None  ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'www.peregoautoservizi.it\', port=443): Max retries exceeded with url: /robots.txt (Caused by 0
-perego2 500    0
-comazzi 200 Autoservizi Comazzi   4
-strauss 200 Strauss Reisen &#8211; Bewegt Menschen   4
-swk 200 Stadtwerke Konstanz – Ihr Rundum-Versorger am Bodensee   4
-vhb 200 Startseite - Verkehrsverbund Hegau-Bodensee   3
-lrakn 200 Home | Landkreis Konstanz   6
-distribus 200 Distribus Service de transport public de Saint-Louis Agglomération   4
-vvt 200 VVT | Verkehrsverbund Tirol   4
-singen 200 Stadtwerke Singen - Ihr Partner für Trinkwasser, Abwasser, Verkehr und Abfall in Singen   4
-solea 200 Transports Mulhouse et Agglomération : bus, tram, navette, ... | SOLEA   4
-gianolini None None  ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'www.gianolinibus.it\', port=443): Max retries exceeded with url: /robots.txt (Caused by Name 0
-ctb 200 CTB Bormio â Trasporto pubblico locale gratuito   1
-amsc 200 AMSC Azienda Multiservizi Comunali S.p.A. - Gallarate   5
-silvestri None None  TooManyRedirects('Exceeded 30 redirects.') 0
-wangen None None  SSLError(MaxRetryError("HTTPSConnectionPool(host='www.stadtbus-wangen.de', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(S 0
-schuler None None  ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'www.schuler-reisen.de\', port=443): Max retries exceeded with url: /robots.txt (Caused by Na 0
-sohler 200 Sohler Reisen - Busunternehmen in Wangen im Allgäu: Sohler Reisen   2
-svfn 200 Stadtverkehr Friedrichshafen   3
-lindau None None  ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'www.sv-lindau.de\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameRes 0
-chamonix 200 Chamonix Bus   2
-saf 200 Autoservizi Novara e VCO S.A.F. Duemila. Noleggio autobus e autolinee   4
-vita 200 V.I.T.A. S.p.A. bus operator leader in Valle d’Aosta   2
-bodo 200 Bus &amp; Bahn: Fahrpläne, Tickets, Infos und Service - bodo   4
-urbus 200 Saint-Claude.fr, la ville grandeur nature | Site officiel de la Ville de Saint-Claude, Hau   7
-varesine 200 HOME PAGE - Biglietteria Varesine   3
-tmr 200 TMR SA | Transports Martigny et Régions   3
-fart 200 LANDING PAGE - fartiamo   3
-aags 200 Startseite | Auto AG Schwyz   4
-zvb 200 Zugerland Verkehrsbetriebe   6
-afa 200 AFA Bus   7
-smc 200 SMC &#8211;  Compagnie de bus et de chemins de fer &#8211; Compagnie de bus et de chemins    5
-llb 403 Just a moment...   0
-asm 200 Aare Seeland mobil – Regionalverkehr, Transport, Ferien und Freizeit. | Aare Seeland mobil   5
-bsgu 200 AREMO – Busbetrieb Solothurn Grenchen und Umgebung AG: Unterwegs für die Region   3
-vbsh 200 Verkehrsbetriebe Schaffhausen - vbsh   3
-bus-ostschweiz None None  ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'www.bus-ostschweiz.ch\', port=443): Max retries exceeded with url: /robots.txt (Caused by Na 0
-vmcv 200 VMCV - VMCV   3
-sti 200 STI Bus AG – Ihr Buspartner in der Region Thun   4
-amsa 200 Autolinee bleniesi - Autolinee Bleniesi   6
-arl 200    4
-tl 200 Site tl momentanÃ©ment indisponible   0
-blag None None  SSLError(MaxRetryError('HTTPSConnectionPool(host=\'www.busland.ch\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCert 0
-tpc 200 Accueil &ndash; Transports Publics du Chablais   4
-arag 200 Reinigungsfirma Bern - ISO zertifiziert - arag ag   7
-tpn None None  ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'www.tpn.ch\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutio 0
-liemobil 200 LIEmobil Home – #bewegtalle | LIEmobil   2
-aagr None None  ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'www.aagr.ch\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResoluti 0
-travys 429 Vercel Security Checkpoint   0
-vbbiel 200 Mit uns fahren
-     | Verkehrsbetriebe Biel   4
-aut None None  ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'www.zugerland-verkehrsbetriebe.ch\', port=443): Max retries exceeded with url: /robots.txt ( 0
-snl 200 Società Navigazione del Lago di Lugano   2
-cj 200 Chemins de fer du Jura   4
-mbc 200 Accueil   1
-bob 200 Ferienziel unter Eiger, Mönch und Jungfrau | jungfrau.ch   6
-transn None None  ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))) 0
-thurbo 200 Die Regionalbahn in der Ostschweiz. | Thurbo   4
-sob 403 Attention Required! | Cloudflare   0
-rb 200 Rigi - Königin der Berge | Rigi   4
-eab None None  ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'www.eabus.ch\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolut 0
-sutu None None  SSLError(MaxRetryError('HTTPSConnectionPool(host=\'www.arosabergbahnen.com\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLErro 0
-vbd 200 Gemeinde Davos - Verkehrsbetrieb Davos   4
-bgb None None  ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'www.bgb-bus.ch\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResol 0
-hzl 200 Herzlich willkommen bei der SWEG Südwestdeutsche Landesverkehrs-GmbH  | SWEG Webseite   6
++ git clone -q https://github.com/EPFL-LASUR/transitforge.git tf
++ git -C tf checkout -q 582bd36e750c7ced06a74f91c5534e6ac86d7f79
++ cd tf
++ uv sync -q --frozen
++ sudo apt-get update -q
++ sudo apt-get install -y -q osmium-tool
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
++ osmium merge data/raw/switzerland.osm.pbf data/raw/grenze.osm.pbf -o data/raw/netz.osm.pbf -O
++ mkdir -p data/work
++ uv run --project tf python m/pipeline/build_network.py data/raw/netz.osm.pbf data/work/network.pkl
+1/4 Collecting route metadata...
+Found 7914 route variants
+2/4 Collecting route members...
+Required ways: 260673
+Required stop nodes: 60689
+3/4 Extracting stop coordinates...
+Collected 60144 stop coordinates
+4/4 Extracting route geometries...
+Collected 175175 way geometries
+WARNING: 85498 required ways had no geometry (outside extract bbox / incomplete). Affected routes will have gaps.
+Building final route objects...
+Built 7914 route variants
+Haltekanten ergänzt: 733 in 521 Varianten; Endpunkte: 672 in 648 von 7914 Varianten
+Lücken im Weg (ab 300 m): 292
+Saved network to data/work/network.pkl
++ uv run --project tf python nurbahn.py
+{'trolleybus', 'light_rail', 'monorail', 'ferry', 'tram', 'subway', 'bus', 'train'}
+Saved network to diag/bahn.pkl
++ ls -l data/work diag
+data/work:
+total 106316
+-rw-r--r-- 1 runner runner 108849808 Dec 26 08:41 network.pkl
+-rw-r--r-- 1 runner runner     15069 Dec 26 08:41 network.pkl.luecken.json
+
+diag:
+total 19504
+-rw-r--r-- 1 runner runner 19947674 Dec 26 08:41 bahn.pkl
+-rw-r--r-- 1 runner runner     1461 Dec 26 08:41 log.txt
+-rw-r--r-- 1 runner runner    15069 Dec 26 08:41 network.pkl.luecken.json
