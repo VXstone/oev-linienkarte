@@ -739,121 +739,161 @@
   "von": "Postauto",
   "name": "liniennetz oberwallis 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-oberwallis-2026-27.pdf?vs=6",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 30,
+  "zugeordnet": 28
  },
  {
   "von": "Postauto",
   "name": "liniennetz brig 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-brig-2026-27.pdf?vs=8",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 12,
+  "zugeordnet": 12
  },
  {
   "von": "Postauto",
   "name": "liniennetz fiesch und umgebung 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-fiesch-und-umgebung-2026-27.pdf?vs=2",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 4,
+  "zugeordnet": 4
  },
  {
   "von": "Postauto",
   "name": "liniennetz gampel loetschental 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-gampel-loetschental-2026-27.pdf?vs=2",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 3,
+  "zugeordnet": 3
  },
  {
   "von": "Postauto",
   "name": "liniennetz graechen st niklaus 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-graechen-st-niklaus-2026-27.pdf?vs=4",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 13,
+  "zugeordnet": 13
  },
  {
   "von": "Postauto",
   "name": "liniennetz saastal 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-saastal-2026-27.pdf?vs=2",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 13,
+  "zugeordnet": 12
  },
  {
   "von": "Postauto",
   "name": "liniennetz visp 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-visp-2026-27.pdf?vs=4",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 9,
+  "zugeordnet": 9
  },
  {
   "von": "Postauto",
   "name": "liniennetzplan bus sedunois sion",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetzplan-bus-sedunois-sion.pdf?vs=1",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": null,
+  "nummern_im_plan": 22,
+  "zugeordnet": 18
  },
  {
   "von": "Postauto",
   "name": "liniennetz ortsbus brig glis naters bitsch",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/wallis/liniennetz-ortsbus-brig-glis-naters-bitsch.pdf?vs=2",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13. Dezember 2026",
+  "nummern_im_plan": 11,
+  "zugeordnet": 11
  },
  {
   "von": "Postauto",
   "name": "liniennetz region entlebuch 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-entlebuch-2026-27.pdf?vs=1",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 11,
+  "zugeordnet": 11
  },
  {
   "von": "Postauto",
   "name": "liniennetz region entlebuch escholzmatt 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-entlebuch-escholzmatt-2026-27.pdf?vs=10",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 9,
+  "zugeordnet": 9
  },
  {
   "von": "Postauto",
   "name": "liniennetz region hinterland 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-hinterland-2026-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 19,
+  "zugeordnet": 19
  },
  {
   "von": "Postauto",
   "name": "liniennetz region hochdorf 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-hochdorf-2026-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 32,
+  "zugeordnet": 32
  },
  {
   "von": "Postauto",
   "name": "liniennetz region luzern agglomeration 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-luzern-agglomeration-2026-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 46,
+  "zugeordnet": 45
  },
  {
   "von": "Postauto",
   "name": "liniennetz region luzern ost 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-luzern-ost-2026-27.pdf?vs=8",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 40,
+  "zugeordnet": 40
  },
  {
   "von": "Postauto",
   "name": "liniennetz region luzern west 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-luzern-west-2026-27.pdf?vs=1",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 28,
+  "zugeordnet": 28
  },
  {
   "von": "Postauto",
   "name": "liniennetz region nidwalden uri 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-nidwalden-uri-2026-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 10,
+  "zugeordnet": 10
  },
  {
   "von": "Postauto",
   "name": "liniennetz region obwalden 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-obwalden-2026-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 15,
+  "zugeordnet": 14
  },
  {
   "von": "Postauto",
   "name": "liniennetz region obwalden nidwalden 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-obwalden-nidwalden-2026-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 18,
+  "zugeordnet": 17
  },
  {
   "von": "Postauto",
   "name": "liniennetz region sarnen 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-sarnen-2026-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 17,
+  "zugeordnet": 16
  },
  {
   "von": "Postauto",
