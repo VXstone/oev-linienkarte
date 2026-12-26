@@ -155,13 +155,16 @@ def kanten_einfuegen(route, glieder):
     return neu
 
 
-def enden_setzen(route, baum, rid):
+SCHIENE = {"train", "light_rail", "subway"}
+
+
+def enden_setzen(route, baum, rid, bahnhoefe=frozenset()):
     """Führt der Weg über den ersten/letzten Halt hinaus, dort einen Endpunkt setzen (Name: nächste Haltestelle)."""
     g = route.geometry
     cuts = stop_cuts(g, route.stops)
     if len(cuts) < 2:
         return 0
-    bahn, n = route.route_type == "train", 0
+    bahn, n = route.route_type in SCHIENE, 0
     for vorne, stueck, nachbar in ((True, substring(g, 0, cuts[0][0]), cuts[0]), (False, substring(g, cuts[-1][0], g.length), cuts[-1])):
         cs = list(stueck.coords)
         laenge = sum(_m(a, b) for a, b in zip(cs, cs[1:]))
@@ -178,7 +181,8 @@ def enden_setzen(route, baum, rid):
             d += 0 if HALTE[k][3] else ENDE_NAME_M      # bediente Haltestellen vor aufgehobenen
             if HALTE[k][2] == bahn and d < best:
                 name, best = HALTE[k][0], d
-        if slug(name) == nachbar[1]:
+        # Bahn: Wendegleise reichen oft bis neben eine Bus- oder Tramhaltestelle (IWB in Basel, Sihlquai in Zürich)
+        if slug(name) == nachbar[1] or bahn and name not in bahnhoefe:
             name = ""
         if not name and (bahn or laenge > ENDE_MAX_M):   # Bahn: am Rand des Auszugs abgeschnitten
             continue
@@ -191,11 +195,12 @@ def enden_setzen(route, baum, rid):
 def haltestellen_ergaenzen(net, glieder):
     baum = STRtree([h[1] for h in HALTE])
     z = collections.Counter()
+    bahnhoefe = {s.name for r in net.routes.values() if r.route_type in SCHIENE for s in r.stops or [] if s.name}
     for rid, r in net.routes.items():
         if r.geometry is None or r.geometry.is_empty:
             continue
         k = kanten_einfuegen(r, glieder.get(rid, []))
-        e = enden_setzen(r, baum, rid)
+        e = enden_setzen(r, baum, rid, bahnhoefe)
         z["kanten"] += k
         z["linien_kanten"] += k > 0
         z["enden"] += e

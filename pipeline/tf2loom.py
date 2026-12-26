@@ -33,7 +33,7 @@ except ImportError:   # nur Farben neu verteilen (farben_neu.py) geht auch ohne
     TransitRouteNetwork = None
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from bahnwege import logisch  # noqa: E402
+from bahnwege import entwirren, logisch  # noqa: E402
 
 MODES = {
     "train": "train",
@@ -547,6 +547,8 @@ def main():
     skipped = 0
     stations = []
     if a.bahnhof_logisch:
+        gleise = [r for r in net.routes.values() if MODES.get(r.route_type) == "train" and "train" in modes and r.geometry is not None]
+        print("Ungeordnete Relationen neu gelegt:", ", ".join(f"{r.ref or r.name} ({r.osm_id})" if hasattr(r, "osm_id") else str(r.ref or r.name) for r in entwirren(gleise, luecken)), file=sys.stderr)
         stations = rail_stations([r for r in net.routes.values()
                                   if MODES.get(r.route_type) in ("train", "metro") and MODES.get(r.route_type) in modes])
         print(f"{len(stations)} Bahnhöfe für den logischen Fahrweg", file=sys.stderr)

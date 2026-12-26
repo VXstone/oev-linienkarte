@@ -9,6 +9,7 @@ Donnerbühl). Hier:
    daneben liegen. Verlassen wird der gemeinsame Weg dort, wo sich die Gleise zuletzt berühren (TRENN_M): an der wirklichen Verzweigung.
 """
 import collections
+import heapq
 import math
 import sys
 
@@ -33,6 +34,9 @@ def sauber(cs):
     return [cs[0]] + [q for p, q in zip(cs, cs[1:]) if math.hypot(q[0] - p[0], q[1] - p[1]) > .5]
 
 
+ARM_M, LUECKE_M, AST_M, WIRR = 120, 45, 1000, 2.5      # siehe aeste() und entwirren()
+
+
 def anker(line, namen, bahnhoefe, baum, durchfahrt):
     """[(d0, d1, k)]: auf diesem Stück der Linie gilt die Mitte von Bahnhof k"""
     cs, iv = list(line.coords), []
@@ -42,6 +46,9 @@ def anker(line, namen, bahnhoefe, baum, durchfahrt):
         r = rad if haelt else DURCHFAHRT_M
         if line.distance(Point(x, y)) < r and (d := durchfahrt(cs, (x, y), r)):
             iv.append((not haelt, d[0], d[1], int(k)))
+    # liegen zwei Äste desselben Bahnhofs in Reichweite, gilt der nähere
+    ab = {k: line.distance(Point(*bahnhoefe[k][1:3])) for *_, k in iv}
+    iv = [t for t in iv if not any(ab[k] < ab[t[3]] and bahnhoefe[k][0] == bahnhoefe[t[3]][0] and d0 < t[2] and d1 > t[1] for _, d0, d1, k in iv)]
     aus = []
     for _, d0, d1, k in sorted(iv):                 # Halte vor Durchfahrten; überlappt sich etwas, gilt das erste
         if all(d1 <= a or d0 >= b for a, b, _ in aus):
@@ -76,6 +83,100 @@ def angleichen(neu, gelegt):
     return sauber(list(substring(LineString(alt), 0, a).coords) + rest)
 
 
+def aeste(B, linien, namen):
+    """Perrons auf zwei Ästen (Bern Wankdorf: Thun und Olten/Biel; Herisau, Auvernier): Liegen die Perrons in Gruppen mit einer Lücke von
+    LUECKE_M und laufen die Gruppen auseinander, bekommt jeder Ast eine eigene Mitte. Sonst müsste ein Teil der Züge für die gemeinsame
+    Mitte einen Spitz fahren. Voraussetzung: Die Äste sind beidseits getrennt, oder auf dem Ast fahren auch Züge ohne Halt, die an der
+    gemeinsamen Mitte vorbeigingen. Sonst (Sargans, Arth-Goldau) genügt eine Mitte. Ein breites Gleisfeld (Bern, Zürich) hat keine Lücke und bleibt ein Bahnhof. Hängt die neuen Mitten an B an."""
+    baum, neu = STRtree([Point(b[1], b[2]) for b in B]), {}
+    durch = collections.defaultdict(list)
+    je = collections.defaultdict(list)
+    for key, g in linien.items():
+        for k in baum.query(g, predicate="dwithin", distance=460):
+            if B[k][0] in namen[key] and g.distance(c := Point(*B[k][1:3])) < B[k][3]:
+                d = g.project(c)
+                if ARM_M < d < g.length - ARM_M:        # nur durchfahrende Linien, nicht im Bahnhof endende
+                    je[int(k)].append((g.interpolate(d).coords[0], g, d))
+            elif B[k][0] not in namen[key]:
+                durch[int(k)].append(g)
+    for k, xs in je.items():
+        gruppen = []
+        for x in xs:
+            nah = [q for q in gruppen if any(math.dist(x[0], y[0]) < LUECKE_M for y in q)]
+            for q in nah:
+                gruppen.remove(q)
+            gruppen.append([x] + [y for q in nah for y in q])
+        gruppen.sort(key=len, reverse=True)
+        for q in gruppen[1:]:
+            weit = []
+            haupt = unary_union([g for _, g, _ in gruppen[0]])
+            for r in (-AST_M, AST_M):
+                ab = sorted(haupt.distance(g.interpolate(min(max(d + r, 0), g.length))) for _, g, d in q)
+                weit.append(ab[len(ab) // 2])
+            mitte = lambda z: (sum(p[0] for p, *_ in z) / len(z), sum(p[1] for p, *_ in z) / len(z))
+            ast, c = Point(*mitte(q)), Point(*B[k][1:3])
+            vorbei = any(g.distance(ast) < TRENN_M and g.distance(c) > DURCHFAHRT_M - 15 for g in durch[k])
+            if len(q) > 1 and max(weit) > ABSTAND_M and (vorbei or min(weit) > 2 * TRENN_M):
+                neu[len(B)] = k
+                B.append((B[k][0], *mitte(q), 60))
+                B[k] = (B[k][0], *mitte(gruppen[0]), B[k][3])
+    return neu
+
+
+def entwirren(routen, luecken=frozenset()):
+    """Alte OSM-Relationen zählen die Gleise beider Richtungen ungeordnet auf (151 Genf–Bellegarde: 213 statt 30 km), der Zug hüpft dann
+    hin und her. Ist eine Linie WIRR-mal so lang wie ihre Ausdehnung, gilt der kürzeste Weg über ihre eigenen Gleise zwischen den
+    beiden entferntesten Halten; Lücken füllen die Gleise der andern Linien. -> Liste der geänderten Relationen"""
+    seg = lambda r: [(p[:2], q[:2]) for g in getattr(r.geometry, "geoms", [r.geometry]) for p, q in zip(g.coords, g.coords[1:])
+                     if (p[:2], q[:2]) not in luecken and (q[:2], p[:2]) not in luecken]
+    lang = lambda p, q: math.dist(m(*p), m(*q))
+    wirr = []
+    for r in routen:
+        x0, y0, x1, y1 = r.geometry.bounds
+        if len(r.stops or []) > 1 and sum(lang(p, q) for p, q in seg(r)) > WIRR * lang((x0, y0), (x1, y1)):
+            wirr.append(r)
+    netz = collections.defaultdict(dict)
+    for r in routen if wirr else ():
+        if r not in wirr:
+            for p, q in seg(r):
+                netz[p][q] = netz[q][p] = 1.3 * lang(p, q)
+    orte = collections.Counter((s.name, round(s.lon, 4), round(s.lat, 4)) for r in routen if wirr and r not in wirr for s in r.stops or [] if s.name)
+    aus = []
+    for r in wirr:
+        eigen = collections.defaultdict(dict)
+        for p, q in seg(r):
+            if lang(p, q) < 1000:                       # längere Stücke sind Sprünge zwischen ungeordneten Wegen oder Tunnel im Netz
+                eigen[p][q] = eigen[q][p] = lang(p, q)
+        a, b = max(((s, t) for s in r.stops for t in r.stops), key=lambda z: lang((z[0].lon, z[0].lat), (z[1].lon, z[1].lat)))
+        a, b = (min(eigen, key=lambda p: lang(p, (s.lon, s.lat))) for s in (a, b))
+        dist, vor, q = {a: 0}, {}, [(0, a)]
+        while q:
+            d, x = heapq.heappop(q)
+            if x == b:
+                break
+            if d > dist[x]:
+                continue
+            for y, l in [*eigen.get(x, {}).items(), *netz.get(x, {}).items()]:
+                if d + l < dist.get(y, math.inf):
+                    dist[y], vor[y] = d + l, x
+                    heapq.heappush(q, (d + l, y))
+        if b not in vor:
+            continue
+        w = [b]
+        while w[-1] != a:
+            w.append(vor[w[-1]])
+        r.geometry = LineString(w[::-1])
+        halte = {}
+        for s in r.stops:           # alte Relationen, alte Namen («Genève» statt «Genève-Cornavin»): so heissen lassen wie bei den andern Linien
+            nah = [(z, n) for (n, x, y), z in orte.items() if s.name != n and lang((x, y), (s.lon, s.lat)) < 200 and s.name and n.startswith(s.name)]
+            s.name = max(nah)[1] if nah and not any(n == s.name for n, _, _ in orte) else s.name
+            if s.name and r.geometry.distance(Point(s.lon, s.lat)) < .004:
+                halte.setdefault(s.name, s)
+        r.stops[:] = sorted(halte.values(), key=lambda s: r.geometry.project(Point(s.lon, s.lat)))
+        aus.append(r)
+    return aus
+
+
 def bahnhofteile(B, linien, an, namen):
     """{Teilbahnhof: Hauptbahnhof}, wenn der Teil («Zürich Hauptbahnhof (Löwenstrasse)») gleich heisst, nahe liegt und seine Linien auf
     denselben Strecken ankommen. Nicht z. B. Bern RBS und Zürich SZU: eigene Strecke, eigener Bahnhof."""
@@ -107,9 +208,11 @@ def logisch(teile, bahnhoefe, durchfahrt):
     """teile: {Schlüssel: (LineString in Grad, Haltenamen)}; bahnhoefe: [(Name, lon, lat, Radius m)]
     -> {Schlüssel: (LineString in Grad, {Haltename: (lon, lat)})}"""
     B = [(n, *m(x, y), r) for n, x, y, r in bahnhoefe]
-    baum = STRtree([Point(b[1], b[2]) for b in B])
     plan, zahl = {}, collections.Counter()
     linien = {key: LineString([m(*c[:2]) for c in g.coords]) for key, (g, _) in teile.items()}
+    neu = aeste(B, linien, {key: n for key, (_, n) in teile.items()})
+    print("Bahnhöfe mit Perrons auf zwei Ästen:", ", ".join(sorted(B[k][0] for k in neu)), file=sys.stderr)
+    baum = STRtree([Point(b[1], b[2]) for b in B])
     alle_an = {key: anker(linien[key], namen, B, baum, durchfahrt) for key, (_, namen) in teile.items()}
     haupt = bahnhofteile(B, linien, alle_an, {key: n for key, (_, n) in teile.items()})
     print("Bahnhofteile mit gemeinsamer Zufahrt:", ", ".join(sorted(B[t][0] for t in haupt)), file=sys.stderr)
@@ -164,5 +267,5 @@ def logisch(teile, bahnhoefe, durchfahrt):
         cs = [grad(*c) for c in cs]
         cs = [cs[0]] + [q for p, q in zip(cs, cs[1:]) if p != q] if cs else cs
         if len(cs) > 1:
-            aus[key] = (LineString(cs), {bahnhoefe[k][0]: grad(*B[k][1:3]) for *_, k in an})
+            aus[key] = (LineString(cs), {B[k][0]: grad(*B[k][1:3]) for *_, k in an})
     return aus
