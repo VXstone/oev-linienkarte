@@ -80,7 +80,8 @@ def rechne(r, d, a, work, binp, nur_linien=None):
                        check=True)
         if count(g) == 0:
             continue
-        if r.get("verschmelzen"):      # viele lange Linien auf denselben Strassen (flix.py)
+        # Linien, die Punkt für Punkt gleich liegen: Bahn (bahnwege.py) und Fernbusse (flix.py)
+        if r.get("verschmelzen", bool(set(grp) & {"train", "metro"})):
             subprocess.run([sys.executable, str(ROOT / "pipeline/verschmelzen.py"), str(g)], check=True)
         topo_cmd = [str(binp / "topo"), "-d", str(r.get("topo_d", 30))]
         if r.get("topo_smooth", 0):

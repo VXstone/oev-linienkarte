@@ -26,10 +26,14 @@ import numpy as np
 from shapely import STRtree
 from shapely.geometry import LineString, MultiLineString, Point, box
 from shapely.ops import substring, unary_union
+
 try:
     from transitforge import TransitRouteNetwork
 except ImportError:   # nur Farben neu verteilen (farben_neu.py) geht auch ohne
     TransitRouteNetwork = None
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from bahnwege import logisch  # noqa: E402
 
 MODES = {
     "train": "train",
@@ -450,35 +454,49 @@ def rail_stations(routes):
     return out
 
 
-def snap_through_stations(line, stops, stations):
-    """Linie innerhalb jedes Bahnhofskreises gerade durch den Bahnhofsmittelpunkt führen.
-    Gibt (neue Linie, {Haltestellenname: (lon, lat)}) zurück."""
-    lat0 = line.coords[0][1]
-    lm = LineString([_to_m(x, y, lat0) for x, y in line.coords])
-    moved = {}
-    names = {(s.name or "").strip() for s in stops or []}
-    for name, clon, clat, rad in stations:
-        if name not in names:
+WENDE_M = 1500   # so weit darf ein Zug aus dem Bahnhof hinausfahren und zurückkommen (Wendegleis), ohne dass es als zweite Durchfahrt gilt
+
+
+def durchfahrt(cs, c, rad):
+    """(Anfang, Ende) in Metern entlang der Linie, zwischen denen sie im Bahnhofskreis liegt. Wendet ein Zug im Bahnhof (Bern: IC 6,
+    IC 8, IC 61 …), gehört das Wendegleis samt Rückfahrt dazu, sonst zeichnen wir es als eigenen Fahrweg."""
+    iv, s0, best = [], 0.0, None
+    for (x0, y0), (x1, y1) in zip(cs, cs[1:]):
+        dx, dy = x1 - x0, y1 - y0
+        L = math.hypot(dx, dy)
+        if L == 0:
             continue
-        C = Point(_to_m(clon, clat, lat0))
-        if lm.distance(C) > rad:
-            continue
-        inside = lm.intersection(C.buffer(rad, 32))
-        pieces = [inside] if isinstance(inside, LineString) else [g for g in getattr(inside, "geoms", []) if isinstance(g, LineString)]
-        pieces = [pc for pc in pieces if not pc.is_empty and len(pc.coords) >= 2]
-        if not pieces:
-            continue
-        pc = min(pieces, key=lambda g: g.distance(C))
-        d0, d1 = sorted((lm.project(Point(pc.coords[0])), lm.project(Point(pc.coords[-1]))))
-        head = list(substring(lm, 0, d0).coords) if d0 > 0.5 else []
-        tail = list(substring(lm, d1, lm.length).coords) if d1 < lm.length - 0.5 else []
-        coords = head + [(C.x, C.y)] + tail
-        dedup = [coords[0]] + [c for a, c in zip(coords, coords[1:]) if math.hypot(c[0] - a[0], c[1] - a[1]) > 0.01]
-        if len(dedup) < 2:
-            continue
-        lm = LineString(dedup)
-        moved[name] = (clon, clat)
-    return LineString([_from_m(x, y, lat0) for x, y in lm.coords]), moved
+        t = -((x0 - c[0]) * dx + (y0 - c[1]) * dy) / L                 # Fusspunkt des Lots von C, in Metern ab x0
+        h2 = rad ** 2 - ((x0 - c[0]) ** 2 + (y0 - c[1]) ** 2 - t * t)
+        if h2 > 0:
+            u, v = max(0.0, t - math.sqrt(h2)), min(L, t + math.sqrt(h2))
+            if u < v:
+                nah = math.hypot(x0 + dx * min(max(t, 0), L) / L - c[0], y0 + dy * min(max(t, 0), L) / L - c[1])
+                if iv and s0 + u - iv[-1][1] <= WENDE_M:
+                    iv[-1] = [iv[-1][0], s0 + v, min(iv[-1][2], nah)]
+                else:
+                    iv.append([s0 + u, s0 + v, nah])
+        s0 += L
+    best = min(iv, key=lambda i: i[2], default=None)
+    return best and (best[0], best[1])
+
+
+def bahnhof_vereinen(stations, routes):
+    """Teilbahnhöfe unter eigenem Namen («Bern RBS» neben «Bern»), an deren Mitte die Linien des Hauptbahnhofs vorbeiführen: topo legt
+    beide Gleise zusammen und lässt Linien am falschen Bahnhof enden. Darum gilt dort ein gemeinsamer Mittelpunkt.
+    -> {Name des Teilbahnhofs: (Name des Hauptbahnhofs, lon, lat)}"""
+    out = {}
+    for n1, x1, y1, r1 in stations:
+        for n2, x2, y2, _ in stations:
+            if not n2.startswith(n1 + " ") or math.hypot(*(a - b for a, b in zip(_to_m(x1, y1, y1), _to_m(x2, y2, y1)))) > 250:
+                continue
+            p = Point(x2, y2)
+            for r in routes:
+                namen = {(s.name or "").strip() for s in r.stops or []}
+                if n1 in namen and n2 not in namen and r.geometry is not None and r.geometry.distance(p) * 90000 < 60:
+                    out[n2] = (n1, x1, y1)
+                    break
+    return out
 
 
 class _Stop:
@@ -529,7 +547,34 @@ def main():
     if a.bahnhof_logisch:
         stations = rail_stations([r for r in net.routes.values()
                                   if MODES.get(r.route_type) in ("train", "metro") and MODES.get(r.route_type) in modes])
+        zusammen = bahnhof_vereinen(stations, [r for r in net.routes.values() if MODES.get(r.route_type) in ("train", "metro")])
+        stations = [(n, *zusammen[n][1:], max(rad, 60 + math.dist(_to_m(x, y, y), _to_m(*zusammen[n][1:], y)))) if n in zusammen else (n, x, y, rad)
+                    for n, x, y, rad in stations]
+        print("Teilbahnhöfe am Hauptbahnhof:", ", ".join(sorted(zusammen)), file=sys.stderr)
         print(f"{len(stations)} Bahnhöfe für den logischen Fahrweg", file=sys.stderr)
+    def stuecke_von(r):
+        """Linie an Datenlücken getrennt und auf den Ausschnitt zugeschnitten"""
+        g = r.geometry
+        teile = [t for q in ([g] if isinstance(g, LineString) else g.geoms) for t in an_luecken_trennen(q, luecken)]
+        if len(teile) > 1:   # kurze Reste ohne Haltestelle zwischen zwei Lücken weglassen
+            teile = [t for t in teile if len(stop_cuts(t, r.stops)) >= 2 or t.length > .02] or [max(teile, key=lambda t: t.length)]
+        if not teile:
+            return None
+        g = teile[0] if len(teile) == 1 else MultiLineString(teile)
+        if clip is not None:
+            if not g.intersects(clip):
+                return None
+            g = MultiLineString([p for q in ([g] if isinstance(g, LineString) else g.geoms) for p in zuschneiden(q, s, w, n, e)])
+        parts = [g] if isinstance(g, LineString) else list(getattr(g, "geoms", []))
+        parts = [p for p in parts if isinstance(p, LineString) and len(p.coords) >= 2]
+        return parts
+
+    wege = {}
+    if stations:       # Bahn: ein logischer Fahrweg je Strecke, siehe bahnwege.py
+        roh = {(rid, i): (p, {(st.name or "").strip() for st in r.stops or []})
+               for rid, r in net.routes.items() if MODES.get(r.route_type) in modes & {"train", "metro"} and r.geometry is not None
+               for i, p in enumerate(stuecke_von(r) or [])}
+        wege = logisch(roh, stations, durchfahrt)
     cluster = line_clusters(net, modes, aliases)
     for rid, r in net.routes.items():
         mode = MODES.get(r.route_type)
@@ -540,19 +585,9 @@ def main():
         lid = slug(f"{mode}_{who}_{ref}") + cluster.get(rid, "")
         if nur is not None and lid not in nur:
             continue
-        g = r.geometry
-        teile = [t for q in ([g] if isinstance(g, LineString) else g.geoms) for t in an_luecken_trennen(q, luecken)]
-        if len(teile) > 1:   # kurze Reste ohne Haltestelle zwischen zwei Lücken weglassen
-            teile = [t for t in teile if len(stop_cuts(t, r.stops)) >= 2 or t.length > .02] or [max(teile, key=lambda t: t.length)]
-        if not teile:
+        parts = stuecke_von(r)
+        if parts is None:
             continue
-        g = teile[0] if len(teile) == 1 else MultiLineString(teile)
-        if clip is not None:
-            if not g.intersects(clip):
-                continue
-            g = MultiLineString([p for q in ([g] if isinstance(g, LineString) else g.geoms) for p in zuschneiden(q, s, w, n, e)])
-        parts = [g] if isinstance(g, LineString) else list(getattr(g, "geoms", []))
-        parts = [p for p in parts if isinstance(p, LineString) and len(p.coords) >= 2]
         if not parts:
             skipped += 1
             continue
@@ -587,8 +622,10 @@ def main():
         for i, p in enumerate(parts):
             stops = r.stops
             if stations and mode in ("train", "metro"):
-                p, moved = snap_through_stations(p, r.stops, stations)
+                p, moved = wege.get((rid, i), (p, {}))
                 stops = [_Stop(st, moved.get((st.name or "").strip())) for st in (r.stops or [])]
+                for st in stops:
+                    st.name = zusammen.get((st.name or "").strip(), (st.name,))[0]
             cuts = stop_cuts(p, stops)
             # Namenlose Halte nur am Linienende: unterwegs verdrängen sie den Namen des Bahnhofs auf demselben Knoten
             cuts = [c for k, c in enumerate(cuts) if c[2] or k in (0, len(cuts) - 1)]

@@ -445,8 +445,19 @@ function knaeuel(Z){
   for(const [,w,e] of K){
     const a=wurzel(e.from),b=wurzel(e.to);if(a===b)continue;
     const p=px(a),q=px(b),n=[Math.min(p[0],q[0]),Math.min(p[1],q[1]),Math.max(p[2],q[2]),Math.max(p[3],q[3])];
-    if(Math.hypot(n[2]-n[0],n[3]-n[1])>2*w)continue;
+    if(Math.hypot(n[2]-n[0],n[3]-n[1])>3.2*w)continue;
     eltern.set(b,a);box.set(a,n);
+  }
+  // Schlaufen, die aus einem Knäuel hinaus- und gleich wieder hineinführen, gehören dazu
+  const nb=new Map();for(const {e} of Z)for(const [x,y] of[[e.from,e.to],[e.to,e.from]]){if(!nb.has(x))nb.set(x,new Set());nb.get(x).add(y)}
+  const im=new Set([...eltern.keys(),...eltern.values()]);
+  for(let neu=true;neu;){
+    neu=false;
+    for(const [n,m] of nb){
+      if(im.has(n)||m.size<2||!nodes.has(n))continue;
+      const w=new Set([...m].map(x=>im.has(x)?wurzel(x):x));
+      if(w.size===1){eltern.set(n,[...w][0]);im.add(n);neu=true}
+    }
   }
   gruppe=new Map();const je=new Map();
   for(const n of new Set([...eltern.keys(),...eltern.values()])){const w=wurzel(n);if(!je.has(w))je.set(w,{id:"k:"+w,nids:new Set()});je.get(w).nids.add(n);gruppe.set(n,je.get(w))}
@@ -492,18 +503,20 @@ function draw(){
       const w=ws[i],d=total/2-acc-w/2;acc+=w+G;
       const op=offsetLine(tp,d);push(id,kl[i],op);
       stuecke.push({id,e,op,n:vis.length,w,l:op.slice(1).reduce((a,q,j)=>a+len(sub(q,op[j])),0)});
-      for(const [nid,p,t] of [[ga?ga.id:e.from,op[0],tStart],[gb?gb.id:e.to,op[op.length-1],tEnd]]){
+      for(const [nid,p,t,q] of [[ga?ga.id:e.from,op[0],tStart,tp[0]],[gb?gb.id:e.to,op[op.length-1],tEnd,tp[tp.length-1]]]){
         if(!ends.has(nid))ends.set(nid,new Map());const m=ends.get(nid);
-        if(!m.has(id))m.set(id,[]);m.get(id).push({p,t,k:kl[i]});
+        if(!m.has(id))m.set(id,[]);m.get(id).push({p,t,k:kl[i],q});
       }
     });
   }
   // Bögen an Knoten: Enden derselben Linie paarweise verbinden, die geradeste Fortsetzung zuerst
   const mitte=new Map();for(const k of gruppe.values())mitte.set(k.id,k.p);
   for(const [nid,m] of ends) for(const [id,arr] of m){
-    if(arr.length<2){   // endet im Knäuel: gerade weiter bis auf die Höhe der Mitte
-      const c=mitte.get(nid),a=arr[0],v=c&&sub(c,a.p),d=c?Math.min(v.x*a.t.x+v.y*a.t.y,len(v)):0;
-      if(d>1)push(id,a.k,[a.p,add(a.p,mul(a.t,d))]);
+    if(arr.length<2){   // endet im Knäuel: im Bogen bis zur Mitte, im Bündel weiterhin nebeneinander
+      const c=mitte.get(nid),a=arr[0];if(!c)continue;
+      const v=sub(c,a.q),n=len(v);if(n<4||v.x*a.t.x+v.y*a.t.y<0)continue;
+      const u=mul(v,1/n),quer=(a.p.x-a.q.x)*-a.t.y+(a.p.y-a.q.y)*a.t.x;
+      push(id,a.k,bezier(a.p,a.t,add(c,mul(P(-u.y,u.x),quer)),mul(u,-1)));
       continue;
     }
     const used=new Set(),pairs=[];
