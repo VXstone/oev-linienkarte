@@ -2,6 +2,7 @@
   "_info": "Verschiedene Schreibweisen desselben Betreibers in OSM (Tag operator) auf einen Namen zusammenlegen. Vergleich ohne Gross-/Kleinschreibung. Linien desselben Betreibers mit gleicher Nummer werden dadurch zu einer Linie. Weitere Zusammenlegungen kommen automatisch aus dem Fahrplan (betreiber_auto.json, pipeline/betreiber_abgleich.py); Einträge hier gehen vor. Name auf sich selbst = nicht zusammenlegen.",
   "namen": {
     "SVB": "Bernmobil",
+    "Treni Regionali Ticino Lombardia": "TILO",
     "BERNMOBIL": "Bernmobil",
     "Städtische Verkehrsbetriebe Bern": "Bernmobil",
     "PAG": "PostAuto AG",

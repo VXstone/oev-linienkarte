@@ -123,6 +123,26 @@ def line_clusters(net, modes, aliases):
     return out
 
 
+def gegenzuege(net):
+    """Fernzüge, bei denen OSM je Richtung eine eigene Zugnummer führt («EC 98: Zürich => München», «EC 99: München => Zürich»),
+    zu einer Linie «EC 98/99» machen. Nur eindeutige Paare: jede Nummer kommt genau einmal vor."""
+    je, zahl, paare = {}, {}, []
+    for rid, r in net.routes.items():
+        ref = (r.ref or "").strip()
+        zahl[ref] = zahl.get(ref, 0) + 1
+        a = re.fullmatch(r"(EC|EN|IC|ICE|NJ|RJ|RJX|TGV) ?(\d+)", ref)
+        b = re.fullmatch(r"[^:]+: *(.+?) *(?:=>|→) *([^=→]+?) *", r.name or "")
+        if a and b and MODES.get(r.route_type) == "train":
+            je.setdefault((a[1], r.operator, b[1], b[2]), []).append((int(a[2]), ref, r))
+    for (art, wer, von, nach), hin in je.items():
+        her = je.get((art, wer, nach, von), [])
+        if von < nach and len(hin) == len(her) == 1 and hin[0][1] != her[0][1] and zahl[hin[0][1]] == zahl[her[0][1]] == 1:
+            x, y = sorted((hin[0][0], her[0][0]))
+            hin[0][2].ref = her[0][2].ref = f"{art} {x}/{y}"
+            paare.append(hin[0][2].ref)
+    return paare
+
+
 def cached_colours(pbf):
     """read_colours mit Zwischenspeicher neben der PBF (jede Teilregion braucht dieselben Farben)."""
     cache = pathlib.Path(str(pbf) + ".farben.json")
@@ -553,6 +573,8 @@ def main():
                for rid, r in net.routes.items() if MODES.get(r.route_type) in modes & {"train", "metro"} and r.geometry is not None
                for i, p in enumerate(stuecke_von(r) or [])}
         wege = logisch(roh, stations, durchfahrt)
+    if paare := gegenzuege(net):
+        print("Gegenzüge zusammengelegt:", ", ".join(paare), file=sys.stderr)
     cluster = line_clusters(net, modes, aliases)
     for rid, r in net.routes.items():
         mode = MODES.get(r.route_type)
