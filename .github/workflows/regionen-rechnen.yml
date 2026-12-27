@@ -168,7 +168,7 @@ jobs:
         if: hashFiles('data/raw/gtfs.zip') != ''
         continue-on-error: true
         run: |
-          python3 pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz
+          python3 pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz --zusatz
           uv run --project tools/transitforge python pipeline/fahrplan_linien.py data/work/network.pkl data/work/muster.json.gz \
             data/raw/netz.osm.pbf --betreiber config/betreiber.json --bericht web/data/teile/fahrplan_linien.md
 

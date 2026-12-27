@@ -1,0 +1,71 @@
+{
+ "_": "Linien, die im Schweizer Fahrplan (GTFS) fehlen. gtfs_muster.py hängt sie an, alles Weitere läuft wie bei den andern Linien. kurse: gewöhnliches Angebot je Betriebstag [Winter, Sommer]. Jede Saison prüfen.",
+ "linien": [
+  {
+   "nummer": "1",
+   "betreiber": "Ortsbus Zuoz",
+   "art": "bus",
+   "farbe": "3aaa35",
+   "stand": "Winter 2026/27, 19.12.2026–13.3.2027",
+   "quelle": "https://www.zuoz.ch/de/aktuell/schwarzes-brett/detail/bus-dal-loe",
+   "fahrten": [
+    {
+     "halte": ["Punt Maillart", "Allegra", "Vuorcha", "Staziun", "Stradun", "Chastlatsch suot", "Chaunt da Crusch", "Brünaida", "Chastlatsch sur", "Stradun", "San Bastiaun", "Plaz", "Lift Survih", "Mulin", "Banca Chantunela", "Aenania", "Convict", "Staziun", "Allegra"],
+     "kurse": [13, 0]
+    },
+    {
+     "halte": ["Punt Maillart", "Allegra", "Vuorcha", "Staziun", "Stradun", "Chastlatsch suot", "Chaunt da Crusch", "Brünaida", "Chastlatsch sur", "Stradun"],
+     "kurse": [1, 0]
+    },
+    {
+     "halte": ["Punt Maillart", "Allegra", "Vuorcha", "Staziun", "Stradun", "Chastlatsch suot", "Chaunt da Crusch", "Brünaida", "Chastlatsch sur"],
+     "kurse": [1, 0]
+    }
+   ]
+  },
+  {
+   "nummer": "2",
+   "betreiber": "Ortsbus Zuoz",
+   "art": "bus",
+   "farbe": "fcc200",
+   "stand": "Winter 2026/27, 25.12.2026–3.1.2027 und 23.1.–13.3.2027",
+   "quelle": "https://www.zuoz.ch/de/aktuell/schwarzes-brett/detail/bus-dal-loe",
+   "fahrten": [
+    {
+     "halte": ["Chaunt da Crusch", "Brünaida", "Chastlatsch sur", "Stradun", "San Bastiaun", "Plaz", "Lift Survih", "Mulin", "Banca Chantunela", "Aenania", "Convict", "Staziun", "Allegra", "Punt Maillart", "Allegra", "Vuorcha", "Staziun", "Stradun", "Chastlatsch suot"],
+     "kurse": [13, 0]
+    },
+    {
+     "halte": ["Chaunt da Crusch", "Brünaida", "Chastlatsch sur", "Stradun", "San Bastiaun", "Plaz", "Lift Survih", "Mulin", "Banca Chantunela", "Aenania", "Convict", "Staziun", "Allegra", "Punt Maillart"],
+     "kurse": [1, 0]
+    },
+    {
+     "halte": ["Chaunt da Crusch", "Brünaida", "Chastlatsch sur", "Stradun"],
+     "kurse": [1, 0]
+    }
+   ]
+  }
+ ],
+ "halte": {
+  "Ortsbus Zuoz": {
+   "_": "Lage aus OSM und Fahrzeiten abgeleitet; geschätzt: Punt Maillart, Vuorcha, Aenania, Mulin, Chastlatsch sur. Mit dem Ortsplan der Gemeinde vergleichen.",
+   "ort": "Zuoz",
+   "Punt Maillart": [46.5971, 9.9625],
+   "Allegra": [46.5988, 9.9621],
+   "Vuorcha": [46.6006, 9.9632],
+   "Staziun": [46.60014, 9.96118],
+   "Stradun": [46.599, 9.9576],
+   "Chastlatsch suot": [46.59767, 9.95533],
+   "Chaunt da Crusch": [46.5968, 9.95125],
+   "Brünaida": [46.5969, 9.9497],
+   "Chastlatsch sur": [46.59799, 9.95313],
+   "San Bastiaun": [46.5999, 9.959],
+   "Plaz": [46.6023, 9.959],
+   "Lift Survih": [46.6018, 9.9554],
+   "Mulin": [46.604, 9.9585],
+   "Banca Chantunela": [46.60285, 9.9599],
+   "Aenania": [46.6035, 9.9606],
+   "Convict": [46.6025, 9.9626]
+  }
+ }
+}

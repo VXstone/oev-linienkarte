@@ -52,7 +52,7 @@ jobs:
       - name: Fahrtmuster, Seilbahnen und Takt je Abschnitt
         run: |
           mkdir -p data/work
-          python3 pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz
+          python3 pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz --zusatz
           python3 pipeline/seilbahnen.py data/work/muster.json.gz
           python3 pipeline/nachtzuege.py data/work/muster.json.gz
           python3 pipeline/takt.py data/work/muster.json.gz

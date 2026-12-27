@@ -1,6 +1,6 @@
 """Fasst den Fahrplan (GTFS) zu Fahrtmustern zusammen: je Linie und Haltefolge die Anzahl Kurse je Tagesart und Saison.
 
-Aufruf: python pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz
+Aufruf: python pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz [--zusatz: dazu config/zusatzlinien.json]
 
 Tagesarten: Mo–Fr (Di–Do als Bezug), Sa, So jeweils Tag (Betriebstag bis 1 Uhr), dazu die Nächte Fr/Sa und Sa/So
 (1.00–4.30 Uhr nach der Fahrtmitte, alle Linien, die dann fahren – auch Taglinien). Saisons: Winter (Januar–März), Sommer (Mitte August–Anfang Oktober,
@@ -45,6 +45,23 @@ def bezugstage(von, bis):
                 w.append(mo)
         out[s] = w
     return out
+
+
+def zusatz(erg, pfad="config/zusatzlinien.json"):
+    """Linien anhängen, die im Schweizer Fahrplan fehlen (Ortsbus Zuoz)"""
+    Z, nr = json.load(open(pfad, encoding="utf-8")), {}
+    for l in Z["linien"]:
+        halte = Z["halte"][l["betreiber"]]
+        for f in l["fahrten"]:
+            folge = []
+            for h in f["halte"]:
+                if (l["betreiber"], h) not in nr:
+                    nr[l["betreiber"], h] = len(erg["halte"])
+                    erg["halte"].append([f"{halte['ort']}, {h}", *halte[h], 1])
+                folge.append(nr[l["betreiber"], h])
+            w, s = f["kurse"]
+            erg["muster"].append([l["nummer"], l["art"], l["betreiber"], "B", "", folge, [w] * 6 + [0, 0] + [s] * 6 + [0, 0]])
+    print("Zusatzlinien:", ", ".join(f"{l['betreiber']} {l['nummer']}" for l in Z["linien"]))
 
 
 def main():
@@ -197,6 +214,8 @@ def main():
             out[key] = w
     erg = {"wochen": {s: [str(m) for m in ws] for s, ws in wochen.items()}, "halte": hl,
            "muster": [[*l, list(f), w] for (l, f), w in out.items()]}
+    if "--zusatz" in sys.argv:
+        zusatz(erg)
     with gzip.open(ziel, "wt", encoding="utf-8") as fh:
         json.dump(erg, fh, ensure_ascii=False, separators=(",", ":"))
     print(len(erg["muster"]), "Muster,", len(hl), "Halte;", dict(collections.Counter(x[1] for x in erg["muster"])))

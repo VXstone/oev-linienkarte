@@ -149,6 +149,9 @@ und legt sie auf die OSM-Strassen, Teil `flix`. Die Flix-Linien aus OSM fallen w
 **Einseitig bediente Haltestellen:** Fahren Kurse einer Linie in der Gegenrichtung ohne Halt vorbei, steht im Haltesymbol ein Pfeil
 (ab Zoom 14,5, wenn alle sichtbaren Linien dort gleich halten) und beim Antippen «hält nur Richtung …» (`einseitig` in takt.json).
 
+**Zusatzlinien:** Linien, die auch im Schweizer Fahrplan fehlen, stehen in `config/zusatzlinien.json` (Halte, Kurse, Farbe, Quelle), z. B. der
+Gratis-Ortsbus Zuoz. Den Fahrweg sucht `fahrplan_linien.py` wie bei den andern. Jede Saison prüfen.
+
 **Restanzen in OSM:** `pipeline/osm_restanzen.py` schreibt `web/data/teile/osm_restanzen.md`: Linien, die in OSM stehen, aber keinen Kurs
 im Fahrplan haben, mit den Linien, die heute dort fahren. Weggenommen oder umnummeriert wird nur, was nach Prüfung in
 `config/osm_restanzen.json` steht.

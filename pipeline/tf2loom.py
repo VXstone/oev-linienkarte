@@ -166,6 +166,12 @@ def restanzen(net, path="config/osm_restanzen.json"):
             r.ref, r.name = x["neu"], x.get("name") or (r.name or "").replace(r.ref or "", x["neu"])
 
 
+def zusatzlinien(path="config/zusatzlinien.json"):
+    """Linien, die im Schweizer Fahrplan fehlen (gtfs_muster.py --zusatz) -> {(Betreiber, Nummer): Eintrag}"""
+    p = pathlib.Path(path)
+    return {(z["betreiber"], z["nummer"]): z for z in json.load(open(p, encoding="utf-8"))["linien"]} if p.exists() else {}
+
+
 def load_rules(path):
     if not path:
         return []
@@ -173,6 +179,8 @@ def load_rules(path):
     auto = pathlib.Path(path).with_name("farben_auto.json")   # aus Plänen automatisch gelesen, nach den Regeln von Hand
     if auto.exists():
         rules += json.load(open(auto, encoding="utf-8"))["regeln"]
+    rules = [{"name": f"{z['betreiber']}, {z['stand'].split(',')[0]}", "url": z["quelle"], "route": [z["art"]], "betreiber": f"^{re.escape(z['betreiber'])}\\b", "bbox": [45, 5, 49, 11],
+              "farben": {z["nummer"]: z["farbe"]}} for z in zusatzlinien().values()] + rules
     for r in rules:
         r["_re"] = re.compile(r["betreiber"], re.I)
     return rules
@@ -557,6 +565,7 @@ def main():
         s, w, n, e = map(float, a.bbox.split(","))
         clip = box(w, s, e, n)
 
+    zusatz = zusatzlinien()
     feats, lines = [], {}
     skipped = 0
     stations = []
@@ -625,6 +634,8 @@ def main():
         if r.name and r.name not in L["namen"]:
             L["namen"].append(r.name)
         L["relationen"].append(rid)
+        if (who, ref) in zusatz:
+            L["link"] = zusatz[who, ref]["quelle"]
         L["verlauf"] = "Fahrplan" if all(x < -1_000_000 for x in L["relationen"]) else "OSM"   # siehe fahrplan_linien.py
         # erster und letzter Halt: bei Wendeschlaufen ist die Endstation im Graph nicht als Ende erkennbar
         for st in {id(h): h for h in (r.stops or [])[:1] + (r.stops or [])[-1:]}.values():
