@@ -1,4 +1,4 @@
-Vollständigkeit: 4286 Linien geprüft, 16 mit fehlenden Haltestellen (25 Halte); 0.43 % des Wegs nicht gezeichnet
+Vollständigkeit: 4287 Linien geprüft, 16 mit fehlenden Haltestellen (25 Halte); 0.43 % des Wegs nicht gezeichnet
    bus_LLB_481: 5 – Leukerbad Gemmi-Bahnen, Leukerbad, La Bohème, Leukerbad, Diana, Leukerbad, Obere Maressen, Leukerbad, Lärchenwald
    bus_PostAuto_AG_811: 4 – Laatsch/Laudes, Calvenbrücke, Laatsch, Calvenbrücke - Laudes, Ponte di Calva, Glurns, Tauferer Tor - Glorenza, Porta Tubre, Mals, Bahnhof - Malles Venosta, Stazione
    ferry_NLM_LA: 2 – Angera, Arona Molo 3
