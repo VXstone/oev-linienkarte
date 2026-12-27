@@ -33,4 +33,5 @@ $RUN pipeline/run_regions.py --network test/out/test.pkl --pbf test/out/test.osm
      --config test/regionen_test.json --out test/out/web --work test/out/work --teile-config test/teilregionen_test.json --only teile
 python3 test/check_teile.py test/out/web/teile || exit 1
 python3 test/check_zugnummern.py || exit 1
+$RUN test/check_doppelkanten.py || exit 1
 $RUN test/check_farben.py || exit 1

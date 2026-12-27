@@ -32,7 +32,7 @@
    "quelle": "https://www.zuoz.ch/de/aktuell/schwarzes-brett/detail/bus-dal-loe",
    "fahrten": [
     {
-     "halte": ["Chaunt da Crusch", "Brünaida", "Chastlatsch sur", "Stradun", "San Bastiaun", "Plaz", "Lift Survih", "Mulin", "Banca Chantunela", "Aenania", "Convict", "Staziun", "Allegra", "Punt Maillart", "Allegra", "Vuorcha", "Staziun", "Stradun", "Chastlatsch suot"],
+     "halte": ["Chaunt da Crusch", "Brünaida", "Chastlatsch sur", "Stradun", "San Bastiaun", "Plaz", "Lift Survih", "Mulin", "Banca Chantunela", "Aenania", "Convict", "Staziun", "Allegra", "Punt Maillart", "Allegra", "Vuorcha", "Staziun", "Stradun", "Chastlatsch suot", "Chaunt da Crusch"],
      "kurse": [13, 0]
     },
     {
@@ -93,8 +93,7 @@
     "nach": "Punt Maillart",
     "ueber": [
      [46.6, 9.9634],
-     [46.599, 9.96365],
-     [46.59689, 9.96365]
+     [46.599, 9.96365]
     ]
    }
   ]

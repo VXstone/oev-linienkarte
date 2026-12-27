@@ -16,6 +16,7 @@ Zwei Ausgaben:
               label und color durchreicht.
 """
 import argparse
+import collections
 import json
 import pathlib
 import math
@@ -450,6 +451,41 @@ def merge_nodes(feats, radius_m=10):
     return out
 
 
+def doppelkanten_teilen(feats, ab_m=40):
+    """LOOM kennt je Knotenpaar nur eine Kante: Verbinden zwei verschiedene Strassen dieselben zwei Haltestellen (Ortsbus Zuoz, Schlaufe
+    Allegra – Punt Maillart), ginge eine davon verloren. Weicht eine Kante um mehr als ab_m von den andern ab, bekommt sie einen
+    namenlosen Knoten an der entferntesten Stelle."""
+    paare, neu, n = collections.defaultdict(list), [], 0
+    for f in feats:
+        if f["geometry"]["type"] == "LineString" and f["properties"]["from"] != f["properties"]["to"]:
+            paare[frozenset((f["properties"]["from"], f["properties"]["to"]))].append(f)
+    for fs in paare.values():
+        wege = []
+        for f in fs:
+            cs = f["geometry"]["coordinates"]
+            kx = math.cos(math.radians(cs[0][1]))
+            xy = [(x * 111320 * kx, y * 110540) for x, y in cs]
+            weit = None
+            for w in wege:
+                ab = [w.distance(Point(q)) for q in xy]
+                i = max(range(len(ab)), key=ab.__getitem__)
+                if weit is None or ab[i] < weit[0]:
+                    weit = (ab[i], i)
+            if weit is None or weit[0] > ab_m:
+                wege.append(LineString(xy))
+            if weit is None or weit[0] <= ab_m:
+                continue
+            p, i = f["properties"], weit[1]
+            k = f"t{p['id']}"
+            neu.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": list(cs[i])}, "properties": {"id": k}})
+            neu.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": cs[i:]}, "properties": {**p, "id": p["id"] + "t", "from": k}})
+            f["geometry"]["coordinates"], p["to"] = cs[:i + 1], k
+            n += 1
+    if n:
+        print(f"{n} Doppelkanten geteilt")
+    return feats + neu
+
+
 # ---------- Logischer Fahrweg durch Bahnhöfe (nur Bahn) ----------
 # In grossen Bahnhöfen fährt jede Relation über ihr eigenes Perrongleis und ihre eigene
 # Weichenstrasse; topo kann diese 30–150 m auseinanderliegenden Gleise nicht zusammenlegen,
@@ -696,6 +732,8 @@ def main():
 
     namen_uebernehmen(feats)
     feats = merge_nodes(feats, a.halt_radius)
+    if not modes & {"train", "metro"}:      # Bahn: verschmelzen.py zerlegt die Gleise ohnehin
+        feats = doppelkanten_teilen(feats)
     # topo fasst beim Wiedereinfügen alle Haltestellen mit gleichem Namen im ganzen Graphen
     # zu einer Gruppe zusammen und fügt je Gruppe höchstens 3 wieder ein (StatInserter,
     # MAX_INSERTS). Gleichnamige Haltestellen an verschiedenen Orten (zweimal «Weiermatt»)
