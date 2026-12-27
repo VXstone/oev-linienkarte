@@ -899,19 +899,25 @@
   "von": "Postauto",
   "name": "liniennetz region sursee 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-sursee-2026-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 34,
+  "zugeordnet": 34
  },
  {
   "von": "Postauto",
   "name": "liniennetz region willisau 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-willisau-2026-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 25,
+  "zugeordnet": 25
  },
  {
   "von": "Postauto",
   "name": "liniennetz region wolhusen entlebuch 2026 27",
   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-wolhusen-entlebuch-2026-27.pdf?vs=7",
-  "fehler": "folgt in einem der nächsten Läufe"
+  "stand": "13.12.2026",
+  "nummern_im_plan": 18,
+  "zugeordnet": 18
  },
  {
   "von": "ZVV",

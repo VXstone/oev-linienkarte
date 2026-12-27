@@ -3682,81 +3682,6 @@
    ]
   },
   {
-   "name": "ZVV – Regionalnetz 32 (13.12.2026)",
-   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/32-regionalnetz.pdf",
-   "route": [
-    "bus",
-    "trolleybus",
-    "tram"
-   ],
-   "betreiber": ".",
-   "bbox": [
-    47.401,
-    8.638,
-    47.59,
-    8.901
-   ],
-   "farben": {
-    "1": "afca00",
-    "10": "103d8f",
-    "2": "e3000b",
-    "3": "05a535",
-    "4": "fbb900",
-    "5": "0068b4",
-    "7": "e82d89"
-   },
-   "linien": [
-    "bus_SBW_1",
-    "bus_SBW_10",
-    "bus_SBW_2",
-    "bus_SBW_3",
-    "bus_SBW_4",
-    "bus_SBW_5",
-    "bus_SBW_7"
-   ]
-  },
-  {
-   "name": "ZVV – Regionalnetz 32 (13.12.2026)",
-   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/32-regionalnetz.pdf",
-   "route": [
-    "bus",
-    "trolleybus",
-    "tram"
-   ],
-   "betreiber": ".",
-   "bbox": [
-    47.401,
-    8.638,
-    47.59,
-    8.901
-   ],
-   "nur_ohne_osm": true,
-   "farben": {
-    "610": "85c2eb",
-    "611": "85c2eb",
-    "612": "85c2eb",
-    "615": "85c2eb",
-    "674": "85c2eb",
-    "676": "85c2eb",
-    "680": "85c2eb",
-    "681": "85c2eb",
-    "682": "85c2eb",
-    "9": "e77a00"
-   },
-   "linien": [
-    "bus_PostAuto_AG_612~47.57_8.73",
-    "bus_PostAuto_AG_615",
-    "bus_PostAuto_AG_676",
-    "bus_PostAuto_AG_680",
-    "bus_PostAuto_AG_681~47.50_8.88",
-    "bus_PostAuto_AG_682~47.47_8.86",
-    "bus_SBW_610",
-    "bus_SBW_611",
-    "bus_SBW_674",
-    "bus_SBW_9"
-   ]
-  },
-  {
    "name": "Postauto – liniennetzplan kreuzlingen ost 27 (13. Dezember 2026)",
    "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-kreuzlingen-ost-27.pdf?vs=7",
    "route": [
@@ -5166,6 +5091,87 @@
     "bus_VZO_992",
     "bus_VZO_993",
     "bus_VZO_994"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 28 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/28-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.407,
+    8.556,
+    47.629,
+    8.827
+   ],
+   "farben": {
+    "1": "afca00",
+    "2": "e3000b",
+    "3": "05a535",
+    "5": "0068b4",
+    "7": "e82d89"
+   },
+   "linien": [
+    "bus_SBW_1",
+    "bus_SBW_2",
+    "bus_SBW_3",
+    "bus_SBW_5",
+    "bus_SBW_7"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 28 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/28-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.407,
+    8.556,
+    47.629,
+    8.827
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "10": "103d8f",
+    "12": "8c501b",
+    "4": "fbb900",
+    "529": "85c2eb",
+    "605": "85c2eb",
+    "612": "85c2eb",
+    "623": "85c2eb",
+    "670": "85c2eb",
+    "671": "85c2eb",
+    "674": "85c2eb",
+    "675": "85c2eb",
+    "676": "85c2eb",
+    "677": "85c2eb",
+    "679": "85c2eb",
+    "680": "85c2eb"
+   },
+   "linien": [
+    "bus_PostAuto_AG_529",
+    "bus_PostAuto_AG_605",
+    "bus_PostAuto_AG_612~47.57_8.73",
+    "bus_PostAuto_AG_623~47.62_8.69",
+    "bus_PostAuto_AG_670~47.54_8.65",
+    "bus_PostAuto_AG_671",
+    "bus_PostAuto_AG_675",
+    "bus_PostAuto_AG_676",
+    "bus_PostAuto_AG_677",
+    "bus_PostAuto_AG_679",
+    "bus_PostAuto_AG_680",
+    "bus_SBW_10",
+    "bus_SBW_4",
+    "bus_SBW_674",
+    "tram_VBZ_12"
    ]
   },
   {
@@ -6992,6 +6998,83 @@
    ]
   },
   {
+   "name": "Postauto – liniennetz region wolhusen entlebuch 2026 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-wolhusen-entlebuch-2026-27.pdf?vs=7",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.823,
+    8.006,
+    47.085,
+    8.308
+   ],
+   "farben": {
+    "344": "0068b2",
+    "361": "0068b2"
+   },
+   "linien": [
+    "bus_PostAuto_AG_344~46.89_8.23",
+    "bus_PostAuto_AG_361"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz region wolhusen entlebuch 2026 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-wolhusen-entlebuch-2026-27.pdf?vs=7",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    46.823,
+    8.006,
+    47.085,
+    8.308
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "211": "0068b2",
+    "212": "0068b2",
+    "214": "0068b2",
+    "221": "0068b2",
+    "231": "0068b2",
+    "232": "0068b2",
+    "233": "0068b2",
+    "234": "0068b2",
+    "241": "0068b2",
+    "345": "0068b2",
+    "346": "0068b2",
+    "362": "0068b2",
+    "363": "0068b2",
+    "40": "0068b2",
+    "41": "0068b2",
+    "71": "0068b2"
+   },
+   "linien": [
+    "bus_AAGR_40",
+    "bus_AAGR_41",
+    "bus_ARAG_212",
+    "bus_PostAuto_AG_211",
+    "bus_PostAuto_AG_214~47.04_8.24",
+    "bus_PostAuto_AG_221~47.03_8.06",
+    "bus_PostAuto_AG_231~47.01_8.07",
+    "bus_PostAuto_AG_232",
+    "bus_PostAuto_AG_233",
+    "bus_PostAuto_AG_234",
+    "bus_PostAuto_AG_241",
+    "bus_PostAuto_AG_345~46.88_8.22",
+    "bus_PostAuto_AG_346~46.90_8.24",
+    "bus_PostAuto_AG_362~46.83_8.15",
+    "bus_PostAuto_AG_363~46.83_8.14",
+    "bus_PostAuto_AG_71~47.03_8.25"
+   ]
+  },
+  {
    "name": "Postauto – liniennetz region hochdorf 2026 27 (13.12.2026)",
    "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-hochdorf-2026-27.pdf?vs=7",
    "route": [
@@ -7173,6 +7256,206 @@
     "bus_PostAuto_AG_282",
     "bus_PostAuto_AG_80",
     "bus_PostAuto_AG_82"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz region willisau 2026 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-willisau-2026-27.pdf?vs=7",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.019,
+    7.869,
+    47.286,
+    8.172
+   ],
+   "farben": {
+    "271": "0068b2",
+    "275": "0068b2",
+    "277": "0068b2",
+    "608": "0068b2",
+    "63": "0068b2",
+    "66": "0068b2",
+    "80": "0068b2"
+   },
+   "linien": [
+    "bus_ARAG_63",
+    "bus_ARAG_66",
+    "bus_AVA_608",
+    "bus_PostAuto_AG_271",
+    "bus_PostAuto_AG_275",
+    "bus_PostAuto_AG_277",
+    "bus_PostAuto_AG_80"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz region willisau 2026 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-willisau-2026-27.pdf?vs=7",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.019,
+    7.869,
+    47.286,
+    8.172
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "212": "0068b2",
+    "221": "0068b2",
+    "261": "0068b2",
+    "272": "0068b2",
+    "281": "0068b2",
+    "282": "0068b2",
+    "60": "0068b2",
+    "604": "0068b2",
+    "605": "0068b2",
+    "609": "0068b2",
+    "61": "0068b2",
+    "62": "0068b2",
+    "64": "0068b2",
+    "81": "0068b2",
+    "82": "0068b2",
+    "83": "0068b2",
+    "85": "0068b2",
+    "86": "0068b2"
+   },
+   "linien": [
+    "bus_ARAG_212",
+    "bus_ARAG_60",
+    "bus_ARAG_61",
+    "bus_ARAG_62",
+    "bus_ARAG_64",
+    "bus_AVA_604",
+    "bus_AVA_605",
+    "bus_AVA_609",
+    "bus_PostAuto_AG_221~47.03_8.06",
+    "bus_PostAuto_AG_261",
+    "bus_PostAuto_AG_272",
+    "bus_PostAuto_AG_281",
+    "bus_PostAuto_AG_282",
+    "bus_PostAuto_AG_81~47.19_8.14",
+    "bus_PostAuto_AG_82",
+    "bus_PostAuto_AG_83",
+    "bus_PostAuto_AG_85",
+    "bus_PostAuto_AG_86"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz region sursee 2026 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-sursee-2026-27.pdf?vs=7",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.006,
+    7.972,
+    47.248,
+    8.308
+   ],
+   "farben": {
+    "66": "0068b2",
+    "85": "0068b2"
+   },
+   "linien": [
+    "bus_ARAG_66",
+    "bus_PostAuto_AG_85"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetz region sursee 2026 27 (13.12.2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-sursee-2026-27.pdf?vs=7",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.006,
+    7.972,
+    47.248,
+    8.308
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "105": "0068b2",
+    "211": "0068b2",
+    "212": "0068b2",
+    "214": "0068b2",
+    "221": "0068b2",
+    "271": "0068b2",
+    "275": "0068b2",
+    "277": "0068b2",
+    "398": "0068b2",
+    "399": "0068b2",
+    "40": "0068b2",
+    "41": "0068b2",
+    "46": "0068b2",
+    "50": "0068b2",
+    "52": "0068b2",
+    "60": "0068b2",
+    "61": "0068b2",
+    "62": "0068b2",
+    "63": "0068b2",
+    "64": "0068b2",
+    "65": "0068b2",
+    "70": "0068b2",
+    "72": "0068b2",
+    "80": "0068b2",
+    "81": "0068b2",
+    "82": "0068b2",
+    "83": "0068b2",
+    "84": "0068b2",
+    "86": "0068b2",
+    "87": "0068b2",
+    "88": "0068b2",
+    "89": "0068b2"
+   },
+   "linien": [
+    "bus_AAGR_40",
+    "bus_AAGR_41",
+    "bus_AAGR_46",
+    "bus_AAGR_50",
+    "bus_AAGR_52",
+    "bus_ARAG_212",
+    "bus_ARAG_60",
+    "bus_ARAG_61",
+    "bus_ARAG_62",
+    "bus_ARAG_63",
+    "bus_ARAG_64",
+    "bus_ARAG_65",
+    "bus_PostAuto_AG_211",
+    "bus_PostAuto_AG_214~47.04_8.24",
+    "bus_PostAuto_AG_221~47.03_8.06",
+    "bus_PostAuto_AG_271",
+    "bus_PostAuto_AG_275",
+    "bus_PostAuto_AG_277",
+    "bus_PostAuto_AG_398",
+    "bus_PostAuto_AG_399",
+    "bus_PostAuto_AG_70",
+    "bus_PostAuto_AG_72",
+    "bus_PostAuto_AG_80",
+    "bus_PostAuto_AG_81~47.19_8.14",
+    "bus_PostAuto_AG_82",
+    "bus_PostAuto_AG_83",
+    "bus_PostAuto_AG_84",
+    "bus_PostAuto_AG_86",
+    "bus_PostAuto_AG_87",
+    "bus_PostAuto_AG_88",
+    "bus_PostAuto_AG_89~47.15_8.18",
+    "bus_ZVB_105"
    ]
   },
   {
@@ -8150,6 +8433,91 @@
    ]
   },
   {
+   "name": "Postauto – liniennetzplan kreuzlingen west 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-kreuzlingen-west-27.pdf?vs=7",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.424,
+    8.943,
+    47.659,
+    9.385
+   ],
+   "farben": {
+    "722": "91b6d4",
+    "832": "91b6d4",
+    "833": "91b6d4",
+    "902": "fbba00",
+    "905": "91b6d4",
+    "906": "91b6d4",
+    "907": "ed6da6",
+    "920": "91b6d4",
+    "921": "91b6d4",
+    "923": "91b6d4",
+    "924": "91b6d4",
+    "925": "91b6d4",
+    "931": "91b6d4",
+    "932": "91b6d4"
+   },
+   "linien": [
+    "bus_PostAuto_AG_722",
+    "bus_PostAuto_AG_832",
+    "bus_PostAuto_AG_833",
+    "bus_PostAuto_AG_920",
+    "bus_PostAuto_AG_921~47.61_9.13",
+    "bus_PostAuto_AG_923",
+    "bus_PostAuto_AG_924",
+    "bus_PostAuto_AG_925~47.63_9.22",
+    "bus_PostAuto_AG_931",
+    "bus_PostAuto_AG_932",
+    "bus_VSK_902",
+    "bus_VSK_905",
+    "bus_VSK_906",
+    "bus_VSK_907"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan kreuzlingen west 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-kreuzlingen-west-27.pdf?vs=7",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.424,
+    8.943,
+    47.659,
+    9.385
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "829": "91b6d4",
+    "838": "91b6d4",
+    "9": "75b828",
+    "901": "ffdd00",
+    "903": "75b828",
+    "908": "91b6d4",
+    "936": "91b6d4",
+    "943": "91b6d4"
+   },
+   "linien": [
+    "bus_BOS_943",
+    "bus_PostAuto_AG_829",
+    "bus_PostAuto_AG_838",
+    "bus_PostAuto_AG_908",
+    "bus_PostAuto_AG_936",
+    "bus_VBSG_9",
+    "bus_VSK_901",
+    "bus_VSK_903"
+   ]
+  },
+  {
    "name": "ZVV – Regionalnetz 41 (13.12.2026)",
    "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/41-regionalnetz.pdf",
    "route": [
@@ -8729,6 +9097,81 @@
    ]
   },
   {
+   "name": "ZVV – Regionalnetz 32 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/32-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.401,
+    8.638,
+    47.739,
+    9.004
+   ],
+   "farben": {
+    "1": "afca00",
+    "10": "103d8f",
+    "2": "e3000b",
+    "3": "05a535",
+    "4": "fbb900",
+    "5": "0068b4",
+    "7": "e82d89"
+   },
+   "linien": [
+    "bus_SBW_1",
+    "bus_SBW_10",
+    "bus_SBW_2",
+    "bus_SBW_3",
+    "bus_SBW_4",
+    "bus_SBW_7",
+    "bus_Verkehrsbetriebe_Radolfzell_5"
+   ]
+  },
+  {
+   "name": "ZVV – Regionalnetz 32 (13.12.2026)",
+   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/32-regionalnetz.pdf",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.401,
+    8.638,
+    47.739,
+    9.004
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "610": "85c2eb",
+    "611": "85c2eb",
+    "612": "85c2eb",
+    "615": "85c2eb",
+    "674": "85c2eb",
+    "676": "85c2eb",
+    "680": "85c2eb",
+    "681": "85c2eb",
+    "682": "85c2eb",
+    "9": "e77a00"
+   },
+   "linien": [
+    "bus_PostAuto_AG_612~47.57_8.73",
+    "bus_PostAuto_AG_615",
+    "bus_PostAuto_AG_676",
+    "bus_PostAuto_AG_680",
+    "bus_PostAuto_AG_681~47.50_8.88",
+    "bus_PostAuto_AG_682~47.47_8.86",
+    "bus_SBW_610",
+    "bus_SBW_611",
+    "bus_SBW_674",
+    "bus_SBW_9"
+   ]
+  },
+  {
    "name": "Postauto – liniennetz region luzern ost 2026 27 (13.12.2026)",
    "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/zentralschweiz/liniennetz-region-luzern-ost-2026-27.pdf?vs=8",
    "route": [
@@ -8847,91 +9290,6 @@
     "bus_ZVB_648",
     "bus_ZVB_651",
     "bus_ZVB_652"
-   ]
-  },
-  {
-   "name": "Postauto – liniennetzplan kreuzlingen west 27 (13. Dezember 2026)",
-   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-kreuzlingen-west-27.pdf?vs=7",
-   "route": [
-    "bus",
-    "trolleybus",
-    "tram"
-   ],
-   "betreiber": ".",
-   "bbox": [
-    47.519,
-    8.817,
-    47.793,
-    9.273
-   ],
-   "farben": {
-    "722": "91b6d4",
-    "832": "91b6d4",
-    "833": "91b6d4",
-    "902": "fbba00",
-    "905": "91b6d4",
-    "906": "91b6d4",
-    "907": "ed6da6",
-    "920": "91b6d4",
-    "921": "91b6d4",
-    "923": "91b6d4",
-    "924": "91b6d4",
-    "925": "91b6d4",
-    "931": "91b6d4",
-    "932": "91b6d4"
-   },
-   "linien": [
-    "bus_PostAuto_AG_722",
-    "bus_PostAuto_AG_832",
-    "bus_PostAuto_AG_833",
-    "bus_PostAuto_AG_920",
-    "bus_PostAuto_AG_921~47.61_9.13",
-    "bus_PostAuto_AG_923",
-    "bus_PostAuto_AG_924",
-    "bus_PostAuto_AG_925~47.63_9.22",
-    "bus_PostAuto_AG_931",
-    "bus_PostAuto_AG_932",
-    "bus_VSK_902",
-    "bus_VSK_905",
-    "bus_VSK_906",
-    "bus_VSK_907"
-   ]
-  },
-  {
-   "name": "Postauto – liniennetzplan kreuzlingen west 27 (13. Dezember 2026)",
-   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-kreuzlingen-west-27.pdf?vs=7",
-   "route": [
-    "bus",
-    "trolleybus",
-    "tram"
-   ],
-   "betreiber": ".",
-   "bbox": [
-    47.519,
-    8.817,
-    47.793,
-    9.273
-   ],
-   "nur_ohne_osm": true,
-   "farben": {
-    "829": "91b6d4",
-    "838": "91b6d4",
-    "9": "75b828",
-    "901": "ffdd00",
-    "903": "75b828",
-    "908": "91b6d4",
-    "936": "91b6d4",
-    "943": "91b6d4"
-   },
-   "linien": [
-    "bus_BOS_943",
-    "bus_PostAuto_AG_829",
-    "bus_PostAuto_AG_838",
-    "bus_PostAuto_AG_908",
-    "bus_PostAuto_AG_936",
-    "bus_Stadtwerke_Singen_9",
-    "bus_VSK_901",
-    "bus_VSK_903"
    ]
   },
   {
@@ -9249,87 +9607,6 @@
     "bus_VBZ_99",
     "tram_VBZ_10",
     "tram_VBZ_3"
-   ]
-  },
-  {
-   "name": "ZVV – Regionalnetz 28 (13.12.2026)",
-   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/28-regionalnetz.pdf",
-   "route": [
-    "bus",
-    "trolleybus",
-    "tram"
-   ],
-   "betreiber": ".",
-   "bbox": [
-    47.407,
-    8.556,
-    47.739,
-    9.004
-   ],
-   "farben": {
-    "1": "afca00",
-    "2": "e3000b",
-    "3": "05a535",
-    "5": "0068b4",
-    "7": "e82d89"
-   },
-   "linien": [
-    "bus_SBW_1",
-    "bus_SBW_2",
-    "bus_SBW_3",
-    "bus_SBW_7",
-    "bus_Verkehrsbetriebe_Radolfzell_5"
-   ]
-  },
-  {
-   "name": "ZVV – Regionalnetz 28 (13.12.2026)",
-   "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/28-regionalnetz.pdf",
-   "route": [
-    "bus",
-    "trolleybus",
-    "tram"
-   ],
-   "betreiber": ".",
-   "bbox": [
-    47.407,
-    8.556,
-    47.739,
-    9.004
-   ],
-   "nur_ohne_osm": true,
-   "farben": {
-    "10": "103d8f",
-    "12": "8c501b",
-    "4": "fbb900",
-    "529": "85c2eb",
-    "605": "85c2eb",
-    "612": "85c2eb",
-    "623": "85c2eb",
-    "670": "85c2eb",
-    "671": "85c2eb",
-    "674": "85c2eb",
-    "675": "85c2eb",
-    "676": "85c2eb",
-    "677": "85c2eb",
-    "679": "85c2eb",
-    "680": "85c2eb"
-   },
-   "linien": [
-    "bus_PostAuto_AG_529",
-    "bus_PostAuto_AG_605",
-    "bus_PostAuto_AG_612~47.57_8.73",
-    "bus_PostAuto_AG_623~47.62_8.69",
-    "bus_PostAuto_AG_670~47.54_8.65",
-    "bus_PostAuto_AG_671",
-    "bus_PostAuto_AG_675",
-    "bus_PostAuto_AG_676",
-    "bus_PostAuto_AG_677",
-    "bus_PostAuto_AG_679",
-    "bus_PostAuto_AG_680",
-    "bus_SBW_10",
-    "bus_SBW_4",
-    "bus_SBW_674",
-    "tram_VBZ_12"
    ]
   },
   {
