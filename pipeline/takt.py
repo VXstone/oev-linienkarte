@@ -43,6 +43,9 @@ def art(mode):
     return {"night": "bus", "coach": "bus"}.get(mode, mode)
 
 
+FERN_WEITER = {"EC", "ECE", "IC", "ICE", "RJ", "RJX", "NJ", "EN", "TGV"}
+
+
 class Linie:
     """Teilgraph einer Linie: Knoten, Abschnitte, kürzeste Wege zwischen Halten"""
     def __init__(self, L):
@@ -94,6 +97,21 @@ class Linie:
                 if n not in ks and m(self.pos[n], orte[j]) < m(self.pos[ks[i]], orte[j]):
                     ks[j] = n
         return ks
+
+    def weiter(self, ks, inland):
+        """Der Schweizer Fahrplan führt Fernzüge nur bis zum Grenzbahnhof (EC bis Domodossola). Geht die Linie dort bis zum Kartenrand
+        weiter, fahren sie auch dort. -> [(vorletzter Knoten des Kurses, Knoten am Kartenrand, vorne?)]"""
+        offen = [n for n, e in self.g.items() if len({x[0] for x in e}) == 1 and not self.namen.get(n) and n not in ks]
+        aus = []
+        for i, j, vorne in ((0, 1, True), (-1, -2, False)):
+            if offen and len(ks) > 1 and not inland[i] and ks[i] and ks[j] and ks[i] != ks[j]:
+                vor = {k for k, _ in self.weg(ks[j], ks[i]) or ()}
+                for n in sorted(offen, key=lambda n: m(self.pos[n], self.pos[ks[i]])):
+                    nach = self.weg(ks[i], n)
+                    if nach and not vor & {k for k, _ in nach}:
+                        aus.append((n, vorne))
+                        break
+        return aus
 
     def weg(self, a, b):
         if (a, b) in self.cache:
@@ -354,6 +372,9 @@ def main():
                 nachts[wer, nr] += max(w[6], w[7])
             continue
         x, ks = best[2], [k for k in best[3] if k]
+        if mo == "train" and desc in FERN_WEITER:
+            for n, vorne in x.weiter(best[3], [len(H[h]) < 4 or H[h][3] for h in folge]):
+                ks = [n, *ks] if vorne else [*ks, n]
         if mo in ("bus", "tram") and max(w[:6] + w[8:14]):
             x.fahrten.append((folge, best[3], max(w[:6] + w[8:14])))
         gez = {}

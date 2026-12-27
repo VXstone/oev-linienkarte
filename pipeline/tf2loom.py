@@ -254,6 +254,7 @@ def rule_colour(rules, route, center, who_canon="", ersatz=False, lid=None):
     return None, None
 
 
+RAND_AB = .003          # Grad, ca. 300 m: so weit muss der letzte Halt vom Kartenrand weg sein
 MAX_STOP_DIST = 0.0012  # Grad, ca. 100 m: weiter entfernte Haltestellen gehören nicht zu diesem Teilstück
 
 
@@ -694,6 +695,13 @@ def main():
                 cuts.pop(0)
             while len(cuts) > 2 and not cuts[-1][2] and cuts[-2][2] and cuts[-1][0] - cuts[-2][0] < NAMENLOS_NAH:
                 cuts.pop()
+            # Die Linie fährt über den Kartenrand hinaus (EC Domodossola – Milano): bis dorthin zeichnen, nicht nur bis zum letzten Halt
+            am_rand = lambda q: clip is not None and min(abs(q[0] - w), abs(q[0] - e), abs(q[1] - s), abs(q[1] - n)) < 1e-4
+            if len(cuts) >= 2:
+                if am_rand(p.coords[0]) and cuts[0][0] > RAND_AB:
+                    cuts.insert(0, (0.0, f"end_{rid}_{i}_a", ""))
+                if am_rand(p.coords[-1]) and p.length - cuts[-1][0] > RAND_AB:
+                    cuts.append((p.length, f"end_{rid}_{i}_b", ""))
             if len(cuts) < 2:
                 # ohne brauchbare Haltestellen: Endpunkte als Haltestellen
                 # Name leer lassen: der Start-/Zielname der Linie stimmt am zugeschnittenen Ende nicht
