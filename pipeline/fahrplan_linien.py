@@ -228,6 +228,14 @@ class Strassen:
         return cs
 
 
+def zwischenpunkte(pfad="config/zusatzlinien.json"):
+    """Vorgegebene Zwischenpunkte der Zusatzlinien -> {(Betreiber, Halt, nächster Halt): [(lon, lat)]}"""
+    if not pathlib.Path(pfad).exists():
+        return {}
+    Z = json.load(open(pfad, encoding="utf-8"))
+    return {(b, f"{Z['halte'][b]['ort']}, {w['von']}", f"{Z['halte'][b]['ort']}, {w['nach']}"): [(x, y) for y, x in w["ueber"]] for b, ws in Z.get("wege", {}).items() for w in ws}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("network")
@@ -318,6 +326,7 @@ def main():
                         i, j = int((p[0] + (q[0] - p[0]) * k / n) / RASTER), int((p[1] + (q[1] - p[1]) * k / n) / RASTER)
                         zellen.update((i + dx, j + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1))
         S = Strassen(a.pbf, zellen, t == "tram")
+        ueber = zwischenpunkte()
         print(f"  {t}: {len(auftrag)} Linien, Strassennetz {len(S.pos)} Punkte", flush=True)
         for (art, wer, nr), (rel, ms, q) in sorted(auftrag, key=lambda x: (x[0][1], nummer(x[0][2]))):
             wahl, da = [], set()
@@ -329,7 +338,10 @@ def main():
                 wahl.append((f, k))
             gebaut = []
             for f, k in wahl[:12]:
-                cs = S.linie([H[h][0] for h in f])
+                pts = [H[f[0]][0]]
+                for x, y in zip(f, f[1:]):
+                    pts += [*ueber.get((wer, H[x][2], H[y][2]), ()), H[y][0]]
+                cs = S.linie(pts)
                 if cs and len(cs) > 1:
                     gebaut.append((f, cs))
             if not gebaut or len(gebaut) < .5 * len(wahl[:12]):
