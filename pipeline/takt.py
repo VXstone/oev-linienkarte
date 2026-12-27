@@ -4,7 +4,8 @@ Aufruf: python pipeline/takt.py data/work/muster.json.gz [--teile web/data/teile
 
 Ergebnis je Teil: takt.json = {"n": Anzahl Abschnitte, "profile": [[16 Zahlen], …], "kanten": [[Profil je Linie in
 LOOM-Reihenfolge], …], "einweg": {Abschnitt: [Richtung je Linie]},
-"einseitig": {Knoten: {Linie: [Fahrtrichtung in Grad, Ziel]}}}; -1 = Linie ohne passenden Fahrplan. Zahlen: Kurse je Richtung, wie in gtfs_muster.py
+"einseitig": {Knoten: {Linie: [Fahrtrichtung in Grad, Ziel]}},
+"gesperrt": {Abschnitt: {Linie: "w"|"s"}} = in dieser Saison Bahnersatz, die Kurse sind die der andern Saison}; -1 = Linie ohne passenden Fahrplan. Zahlen: Kurse je Richtung, wie in gtfs_muster.py
 (Winter, dann Sommer: Mo–Fr 7–19, Mo–Fr ganz, Sa 7–19, Sa ganz, So 7–19, So ganz, Nacht Fr/Sa, Nacht Sa/So).
 """
 import argparse
@@ -248,6 +249,43 @@ def einseitig(x, H, geo, fest):
     return {v: z[:2] for v, z in out.items()}
 
 
+def regelfahrplan(bahnen, quellen):
+    """Lange Sperren: Fährt auf einem Bahnabschnitt eine ganze Saison lang kein Zug, dafür laut Fahrplan ein Bahnersatz, gelten die Kurse
+    der andern Saison (Regelfahrplan). Echte Saisonbahnen haben keinen Bahnersatz und bleiben leer.
+    bahnen: [(Linie, Teil)] -> {(Teil, Abschnitt): {Linie: "w" oder "s"}}"""
+    ersatz = collections.defaultdict(list)
+    for q, M in quellen.items():
+        for nr, mo, wer, desc, zug, folge, w in M["muster"]:
+            if mo == "bus" and (desc == "EV" or "ersatzverkehr" in wer.lower()):
+                ersatz[q].append((M["halte"], folge, w))
+    tag = lambda x, k, o: max((max(z[o:o + 6]) for z in x.n.get(k, {}).values()), default=0)
+    faehrt = collections.Counter()
+    for x, t in bahnen:
+        for k in x.n:
+            for o in (0, 8):
+                faehrt[t, k, o] += tag(x, k, o)
+    out = collections.defaultdict(dict)
+    for x, t in bahnen:
+        for o, saison in ((0, "w"), (8, "s")):
+            leer = {k for k in x.n if not faehrt[t, k, o] and tag(x, k, 8 - o) >= 3}
+            for H, folge, w in ersatz[x.quelle] if leer else ():
+                if max(w[o:o + 6]) < 1:
+                    continue
+                ks = [n for n in (x.halt((H[h][2], H[h][1]), H[h][0], x.namen, 500) for h in folge) if n]
+                for a, b in zip(ks, ks[1:]):
+                    for k, _ in (x.weg(a, b) or ()) if a != b else ():
+                        if k in leer:
+                            out[t, k][x.id] = saison
+    for x, t in bahnen:
+        for k in x.n:
+            s = out.get((t, k), {}).get(x.id)
+            if s:
+                o = 0 if s == "w" else 8
+                # neue Listen: kanten_erben teilt sie zwischen Abschnitten
+                x.n[k] = {r: [*z[8:], *z[8:]] if o == 0 else [*z[:8], *z[:8]] for r, z in x.n[k].items()}
+    return out
+
+
 def richtung(c, stuecke):
     """1 = Abschnitt liegt auf einer Schlaufe, die in Zeichenrichtung gefahren wird, 2 = umgekehrt, 0 = nicht oder unklar"""
     ja = nein = n = 0
@@ -396,6 +434,9 @@ def main():
         for k in x.kanten:
             if (id(x), k) in erbe:
                 x.n[k] = erbe[id(x), k]
+    gesperrt = regelfahrplan([(x, t) for t, (_, li, _) in teile.items() for x in li.values() if x.L["mode"] == "train" and x.n], quellen)
+    print("Ganze Saison gesperrt, Regelfahrplan gezeigt: " + (", ".join(f"{i} ({'Winter' if s == 'w' else 'Sommer'}) {n} Abschnitte" for (i, s), n in
+          collections.Counter(z for v in gesperrt.values() for z in v.items()).items()) or "nichts"))
     print(f"Andere Haltekante oder Fahrbahn: {geerbt} Stücke mit den Kursen des Nachbarabschnitts")
     for t, (ka, li, geo) in teile.items():
         einweg, aus_osm, anders = {}, 0, 0
@@ -431,7 +472,8 @@ def main():
             fest = {k: einweg[k][ka[k].index(i)] for k in x.kanten if k in einweg}
             for v, z in einseitig(x, quellen[x.quelle]["halte"], geo, fest).items():
                 seite[v][i] = z
-        json.dump({"n": len(ka), "profile": liste, "kanten": kanten, "einweg": einweg, "einseitig": seite}, open(base / t / "takt.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+        json.dump({"n": len(ka), "profile": liste, "kanten": kanten, "einweg": einweg, "einseitig": seite,
+                   "gesperrt": {k: v for (q, k), v in gesperrt.items() if q == t}}, open(base / t / "takt.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         leer = sum(1 for x in li.values() if x.n for k in x.kanten if k not in x.n)
         print(f"  {t}: {nl} von {len(li)} Linien mit Fahrplan, {leer} von {sum(len(x.kanten) for x in li.values() if x.n)} Abschnitten ohne Kurs, {len(liste)} Profile; Richtung in Schlaufen aus OSM: {aus_osm} (anders als Fahrplan: {anders}); {len(seite)} Haltestellen nur in einer Richtung bedient")
 
