@@ -3,25 +3,18 @@ on:
   push:
     branches: [diagnose]
 permissions:
-  contents: write
+  contents: read
 jobs:
-  ice:
-    if: github.actor != 'github-actions[bot]'
+  zuoz:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: {ref: main, path: m}
-      - id: g
-        run: |
-          U=$(cd m && python3 pipeline/gtfs_find.py); echo "k=gtfs-$(basename "$U" .zip)" >> $GITHUB_OUTPUT; echo "u=$U" >> $GITHUB_OUTPUT
-      - uses: actions/cache/restore@v4
-        id: c
-        with: {path: data/raw/gtfs.zip, key: "${{ steps.g.outputs.k }}"}
       - run: |
-          mkdir -p data/raw; [ -f data/raw/gtfs.zip ] || curl -fL --retry 3 -o data/raw/gtfs.zip "${{ steps.g.outputs.u }}"
-          python3 ice.py data/raw/gtfs.zip > diag/log.txt 2>&1 || true
-          cp data/raw/gtfs.zip /tmp/g.zip; (cd m && python3 pipeline/gtfs_muster.py /tmp/g.zip ../diag/muster.json.gz) >> diag/log.txt 2>&1 || true
-          git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f -A diag && git commit -qm "Diagnose: ICE" && git push
+          mkdir o; sudo apt-get update -q && sudo apt-get install -y -q osmium-tool poppler-utils
+          curl -fL --retry 2 -o ch.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
+          osmium extract -b 9.935,46.585,9.985,46.615 ch.pbf -o o/zuoz.osm.pbf
+          B=https://www.zuoz.ch/fileadmin/user_upload/Zuoz_Dokumente/Aktuell/Tevla_naira
+          curl -fL -o p.pdf "$B/Ortsplan_Busroute_2026-2027_fuer_Homepage_Zuoz.pdf" && pdftoppm -r 200 -png p.pdf o/plan || echo kein Plan
+          ls -la o
+      - uses: actions/upload-artifact@v4
+        with: {name: zuoz, path: o, retention-days: 1}
