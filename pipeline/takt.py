@@ -81,6 +81,20 @@ class Linie:
                         best = (d, n)
         return best and best[1]
 
+    def rand(self, ks, orte, inland):
+        """Der nächste Halt liegt im Ausland ausserhalb der Karte (Genf – Bellegarde): Der Zug fährt bis zum abgeschnittenen Linienende am Kartenrand"""
+        offen = [n for n, e in self.g.items() if len({x[0] for x in e}) == 1 and not self.namen.get(n)]
+        da = [i for i, k in enumerate(ks) if k]
+        if not offen or not da:
+            return ks
+        ks = list(ks)
+        for i, j in ((da[0], da[0] - 1), (da[-1], da[-1] + 1)):
+            if 0 <= j < len(ks) and not inland[j]:
+                n = min(offen, key=lambda n: m(self.pos[n], orte[j]))
+                if n not in ks and m(self.pos[n], orte[j]) < m(self.pos[ks[i]], orte[j]):
+                    ks[j] = n
+        return ks
+
     def weg(self, a, b):
         if (a, b) in self.cache:
             return self.cache[a, b]
@@ -323,6 +337,8 @@ def main():
                 if x.quelle != quelle:
                     continue
                 ks = [x.halt((H[h][2], H[h][1]), H[h][0], x.namen, FANG[mo]) for h in folge]
+                if mo == "train" and None in ks:
+                    ks = x.rand(ks, [(H[h][2], H[h][1]) for h in folge], [len(H[h]) < 4 or H[h][3] for h in folge])
                 t = len({k for k in ks if k})
                 if t < 2 or not fest and t / len(folge) < (.3 if mo == "train" else .5):
                     continue
