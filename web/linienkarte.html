@@ -385,7 +385,7 @@ function kursTabelle(id,ll){
 function kurse(id){
   const v=[];for(const e of edges){const i=e.tk?e.order.indexOf(id):-1;if(i>=0&&e.tk[i]>=0&&!e.tp[e.tk[i]].leer)v.push([e.tp[e.tk[i]],(e.bb[2]-e.bb[0])*1.45+e.bb[3]-e.bb[1]])}
   if(!v.length)return null;
-  const o=ang.s==="s"?8:0,ges=v.reduce((a,x)=>a+x[1],0);
+  const o=ang&&ang.s==="s"?8:0,ges=v.reduce((a,x)=>a+x[1],0);
   return Object.keys(TAGE).map(t=>{const j=o+TAGE[t][1];v.sort((a,b)=>a[0][j]-b[0][j]);let a=0;for(const x of v){a+=x[1];if(a>=.8*ges)return x[0][j]}return v[v.length-1][0][j]});
 }
 function angZeigen(){
