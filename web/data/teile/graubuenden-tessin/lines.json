@@ -14828,6 +14828,82 @@
   ],
   "verlauf": "Fahrplan"
  },
+ "bus_Ortsbus_Zuoz_1": {
+  "id": "bus_Ortsbus_Zuoz_1",
+  "label": "1",
+  "color": "3aaa35",
+  "farbquelle": "Ortsbus Zuoz, Winter 2026/27",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Ortsbus Zuoz",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.5983,
+   9.9558
+  ],
+  "betreiber_osm": [
+   "Ortsbus Zuoz"
+  ],
+  "namen": [
+   "Bus 1: Zuoz, Punt Maillart → Zuoz, Allegra"
+  ],
+  "relationen": [
+   -1000231
+  ],
+  "enden": [
+   [
+    46.5971,
+    9.9625,
+    "Punt Maillart"
+   ],
+   [
+    46.5988,
+    9.9621,
+    "Allegra"
+   ]
+  ],
+  "link": "https://www.zuoz.ch/de/aktuell/schwarzes-brett/detail/bus-dal-loe",
+  "verlauf": "Fahrplan"
+ },
+ "bus_Ortsbus_Zuoz_2": {
+  "id": "bus_Ortsbus_Zuoz_2",
+  "label": "2",
+  "color": "fcc200",
+  "farbquelle": "Ortsbus Zuoz, Winter 2026/27",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Ortsbus Zuoz",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.6031,
+   9.9628
+  ],
+  "betreiber_osm": [
+   "Ortsbus Zuoz"
+  ],
+  "namen": [
+   "Bus 2: Zuoz, Chaunt da Crusch → Zuoz, Chastlatsch suot"
+  ],
+  "relationen": [
+   -1000232
+  ],
+  "enden": [
+   [
+    46.5968,
+    9.9512,
+    "Chaunt da Crusch"
+   ],
+   [
+    46.5977,
+    9.9553,
+    "Chastlatsch suot"
+   ]
+  ],
+  "link": "https://www.zuoz.ch/de/aktuell/schwarzes-brett/detail/bus-dal-loe",
+  "verlauf": "Fahrplan"
+ },
  "bus_PostAuto_AG_122~46.82_9.26": {
   "id": "bus_PostAuto_AG_122~46.82_9.26",
   "label": "122",
@@ -14850,8 +14926,8 @@
    "Bus 122: Laax GR, Bergbahnen → Laax GR, Cons"
   ],
   "relationen": [
-   -1000241,
-   -1000242
+   -1000243,
+   -1000244
   ],
   "enden": [
    [
@@ -14888,8 +14964,8 @@
    "Bus 191: Lenzerheide/Lai, Clavadoiras → Lenzerheide/Lai, Clavadoiras"
   ],
   "relationen": [
-   -1000251,
-   -1000252
+   -1000253,
+   -1000254
   ],
   "enden": [
    [
@@ -14924,10 +15000,10 @@
    "Bus 218: Schiers, Bahnhof → Pany, Börtji"
   ],
   "relationen": [
-   -1000261,
-   -1000262,
    -1000263,
-   -1000264
+   -1000264,
+   -1000265,
+   -1000266
   ],
   "enden": [
    [
@@ -14977,10 +15053,10 @@
    "Bus 30: Untervaz, Dorf → Trimmis, Churweg"
   ],
   "relationen": [
-   -1000267,
-   -1000268,
    -1000269,
-   -1000270
+   -1000270,
+   -1000271,
+   -1000272
   ],
   "enden": [
    [
@@ -15030,13 +15106,13 @@
    "Bus 411: Flims Dorf, Wohnheim Plaids → Laax GR, Demvitg"
   ],
   "relationen": [
-   -1000294,
-   -1000295,
    -1000296,
    -1000297,
    -1000298,
    -1000299,
-   -1000300
+   -1000300,
+   -1000301,
+   -1000302
   ],
   "enden": [
    [
@@ -15091,11 +15167,11 @@
    "Bus 440: Carnago, Arbustello → Taverne-Torricella, Stazione"
   ],
   "relationen": [
-   -1000303,
-   -1000306,
-   -1000309,
-   -1000310,
-   -1000312
+   -1000305,
+   -1000308,
+   -1000311,
+   -1000312,
+   -1000314
   ],
   "enden": [
    [
@@ -15150,11 +15226,11 @@
    "Bus 443: Lugano, Autosilo Balestra → Comano, Chiesa"
   ],
   "relationen": [
-   -1000313,
-   -1000314,
    -1000315,
    -1000316,
-   -1000319
+   -1000317,
+   -1000318,
+   -1000321
   ],
   "enden": [
    [
@@ -15207,8 +15283,8 @@
    "Bus 443: Degen, vitg → Morissen, center communal"
   ],
   "relationen": [
-   -1000317,
-   -1000318
+   -1000319,
+   -1000320
   ],
   "enden": [
    [
@@ -15245,10 +15321,10 @@
    "Bus 462: Breil/Brigels, Plaun Rueun → Breil/Brigels, Plaun Rueun"
   ],
   "relationen": [
-   -1000328,
-   -1000329,
    -1000330,
-   -1000331
+   -1000331,
+   -1000332,
+   -1000333
   ],
   "enden": [
    [
@@ -15280,11 +15356,11 @@
    "Bus 474: Rabius-Surrein, staziun → Rabius-Surrein, staziun"
   ],
   "relationen": [
-   -1000333,
-   -1000334,
    -1000335,
    -1000336,
-   -1000337
+   -1000337,
+   -1000338,
+   -1000339
   ],
   "enden": [
    [
@@ -15318,9 +15394,9 @@
    "Bus 571: Stierva, vischnanca → Alvaschein, vischnanca"
   ],
   "relationen": [
-   -1000387,
-   -1000388,
-   -1000389
+   -1000389,
+   -1000390,
+   -1000391
   ],
   "enden": [
    [
@@ -15363,8 +15439,8 @@
    "Bus 572: Filisur, Bahnhof → Churwalden, Witi"
   ],
   "relationen": [
-   -1000392,
-   -1000393
+   -1000394,
+   -1000395
   ],
   "enden": [
    [
@@ -15409,10 +15485,10 @@
    "Bus 577: Thusis, Bahnhof → Savognin, posta"
   ],
   "relationen": [
-   -1000395,
-   -1000396,
    -1000397,
-   -1000398
+   -1000398,
+   -1000399,
+   -1000400
   ],
   "enden": [
    [
@@ -15460,8 +15536,8 @@
    "Bus 708: Li Curt, Selva → Poschiavo, Stazione"
   ],
   "relationen": [
-   -1000457,
-   -1000458
+   -1000459,
+   -1000460
   ],
   "enden": [
    [
@@ -15500,10 +15576,10 @@
    "Bus 709: S. Carlo GR, Privilasco → Poschiavo, Stazione"
   ],
   "relationen": [
-   -1000459,
-   -1000460,
    -1000461,
-   -1000462
+   -1000462,
+   -1000463,
+   -1000464
   ],
   "enden": [
    [
@@ -15545,8 +15621,8 @@
    "Bus N1: Bellinzona, Stazione → Bellinzona, Stazione"
   ],
   "relationen": [
-   -1000492,
-   -1000493
+   -1000494,
+   -1000495
   ],
   "enden": [
    [
@@ -15580,9 +15656,9 @@
    "Bus N2: Giubiasco, Piazza → Bellinzona, Stazione"
   ],
   "relationen": [
-   -1000496,
-   -1000497,
-   -1000498
+   -1000498,
+   -1000499,
+   -1000500
   ],
   "enden": [
    [
@@ -15620,8 +15696,8 @@
    "Bus N3: Bellinzona, Stazione → Bellinzona, Stazione"
   ],
   "relationen": [
-   -1000526,
-   -1000527
+   -1000528,
+   -1000529
   ],
   "enden": [
    [
@@ -15658,7 +15734,7 @@
    "Bus S10: Mendrisio, Stazione → Lugano, Stazione Nord"
   ],
   "relationen": [
-   -1000557
+   -1000559
   ],
   "enden": [
    [
@@ -15696,8 +15772,8 @@
    "Bus 33: Klosters Platz, Bahnhof → Landquart, Bahnhof"
   ],
   "relationen": [
-   -1000571,
-   -1000572
+   -1000573,
+   -1000574
   ],
   "enden": [
    [
@@ -15740,9 +15816,9 @@
    "Bus 35: Landquart, Bahnhof → Chur, Bahnhofplatz"
   ],
   "relationen": [
-   -1000573,
-   -1000574,
-   -1000575
+   -1000575,
+   -1000576,
+   -1000577
   ],
   "enden": [
    [
@@ -15785,8 +15861,8 @@
    "Bus 40: Arosa, Bahnhof → Chur, Bahnhofplatz"
   ],
   "relationen": [
-   -1000576,
-   -1000577
+   -1000578,
+   -1000579
   ],
   "enden": [
    [
@@ -15823,7 +15899,7 @@
    "Bus 570: Thusis, Bahnhof → Bergün/Bravuogn, staziun"
   ],
   "relationen": [
-   -1000578
+   -1000580
   ],
   "enden": [
    [
@@ -15863,10 +15939,10 @@
    "Bus 613: Susch, staziun → Zuoz, staziun"
   ],
   "relationen": [
-   -1000579,
-   -1000580,
    -1000581,
-   -1000582
+   -1000582,
+   -1000583,
+   -1000584
   ],
   "enden": [
    [
@@ -15911,11 +15987,11 @@
    "Bus 702: Tirano, Stazione → S. Carlo GR, Percosta"
   ],
   "relationen": [
-   -1000583,
-   -1000584,
    -1000585,
    -1000586,
-   -1000587
+   -1000587,
+   -1000588,
+   -1000589
   ],
   "enden": [
    [
@@ -15965,10 +16041,10 @@
    "Bus 850: Scuol-Tarasp, staziun → Susch, staziun"
   ],
   "relationen": [
-   -1000588,
-   -1000589,
    -1000590,
-   -1000591
+   -1000591,
+   -1000592,
+   -1000593
   ],
   "enden": [
    [
@@ -16014,12 +16090,12 @@
    "Bus 43: St. Peter Fatschel, Hochwang → Peist, Schulhaus"
   ],
   "relationen": [
-   -1000624,
-   -1000625,
    -1000626,
    -1000627,
    -1000628,
-   -1000629
+   -1000629,
+   -1000630,
+   -1000631
   ],
   "enden": [
    [
@@ -16068,9 +16144,9 @@
    "Bus 584: Salouf, Cre digl Lai → Savognin, pendicularas/Bahnen"
   ],
   "relationen": [
-   -1000781,
-   -1000782,
-   -1000783
+   -1000783,
+   -1000784,
+   -1000785
   ],
   "enden": [
    [
@@ -16116,11 +16192,11 @@
    "Bus 585: Parsonz, Radons → Savognin, pendicularas/Bahnen"
   ],
   "relationen": [
-   -1000784,
-   -1000785,
    -1000786,
    -1000787,
-   -1000788
+   -1000788,
+   -1000789,
+   -1000790
   ],
   "enden": [
    [
@@ -16169,9 +16245,9 @@
    "Bus 587: Savognin, pendicularas/Bahnen → Salouf, Munter"
   ],
   "relationen": [
-   -1000789,
-   -1000790,
-   -1000791
+   -1000791,
+   -1000792,
+   -1000793
   ],
   "enden": [
    [
@@ -16214,8 +16290,8 @@
    "Bus 588: Tinizong, Pensa → Savognin, posta"
   ],
   "relationen": [
-   -1000792,
-   -1000793
+   -1000794,
+   -1000795
   ],
   "enden": [
    [
@@ -16252,7 +16328,7 @@
    "Bus 589: Savognin, posta → Savognin, Plang la Curvanera"
   ],
   "relationen": [
-   -1000794
+   -1000796
   ],
   "enden": [
    [
@@ -16290,8 +16366,8 @@
    "Bus 599: Bivio, La Foppa Septimer → Bivio, posta"
   ],
   "relationen": [
-   -1000795,
-   -1000796
+   -1000797,
+   -1000798
   ],
   "enden": [
    [
@@ -16329,8 +16405,8 @@
    "Bus 305: Davos Dorf, Pischabahn → Davos Dorf, Seehofseeli"
   ],
   "relationen": [
-   -1000798,
-   -1000799
+   -1000800,
+   -1000801
   ],
   "enden": [
    [
@@ -16369,9 +16445,9 @@
    "Bus N31: Klosters Platz, Bahnhof → Davos Platz, Bahnhof"
   ],
   "relationen": [
-   -1000800,
-   -1000801,
-   -1000802
+   -1000802,
+   -1000803,
+   -1000804
   ],
   "enden": [
    [
@@ -16424,8 +16500,6 @@
    "Bus N34: Davos Platz, Bahnhof → Davos Wiesen, Kirche"
   ],
   "relationen": [
-   -1000803,
-   -1000804,
    -1000805,
    -1000806,
    -1000807,
@@ -16435,7 +16509,9 @@
    -1000811,
    -1000812,
    -1000813,
-   -1000814
+   -1000814,
+   -1000815,
+   -1000816
   ],
   "enden": [
    [
@@ -16513,8 +16589,8 @@
    "Bus 557: Sufers, Lai da Vons → Andeer, Rofflaschlucht"
   ],
   "relationen": [
-   -1000908,
-   -1000909
+   -1000910,
+   -1000911
   ],
   "enden": [
    [
@@ -16554,10 +16630,10 @@
    "Bus 475: Runcahez Val Sumvitg → Rabius, vitg"
   ],
   "relationen": [
-   -1000925,
-   -1000926,
    -1000927,
-   -1000928
+   -1000928,
+   -1000929,
+   -1000930
   ],
   "enden": [
    [

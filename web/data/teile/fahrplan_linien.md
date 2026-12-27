@@ -88,6 +88,8 @@ steht, gilt wieder OSM.
 | Office du tourisme de Leysin | 171 | neu (fehlt in OSM) | 0% | Leysin-Feydey, gare – Leysin, Les Esserts-Fontaine |
 | Ortsbus Vals | 436 | neu (fehlt in OSM) | 0% | Vals, Talstation – Vals, Tiefbauamt |
 | Ortsbus Vals | 437 | neu (fehlt in OSM) | 0% | Vals, Platz – Vals, Talstation |
+| Ortsbus Zuoz | 1 | neu (fehlt in OSM) | 0% | Zuoz, Punt Maillart – Zuoz, Allegra |
+| Ortsbus Zuoz | 2 | neu (fehlt in OSM) | 0% | Zuoz, Chaunt da Crusch – Zuoz, Chastlatsch suot |
 | PostAuto AG | 12 | ersetzt (OSM veraltet) | 42% | Aproz, village – Sion, SUVA |
 | PostAuto AG | 122 | ersetzt (OSM veraltet) | 11% | Kerzers, Bahnhof – Düdingen, Bahnhof |
 | PostAuto AG | 15 | neu (fehlt in OSM) | 0% | Sion, Chanoine Berchtold – Uvrier, Le Pont |
