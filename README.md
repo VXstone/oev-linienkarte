@@ -149,6 +149,10 @@ und legt sie auf die OSM-Strassen, Teil `flix`. Die Flix-Linien aus OSM fallen w
 **Einseitig bediente Haltestellen:** Fahren Kurse einer Linie in der Gegenrichtung ohne Halt vorbei, steht im Haltesymbol ein Pfeil
 (ab Zoom 14,5, wenn alle sichtbaren Linien dort gleich halten) und beim Antippen «hält nur Richtung …» (`einseitig` in takt.json).
 
+**Restanzen in OSM:** `pipeline/osm_restanzen.py` schreibt `web/data/teile/osm_restanzen.md`: Linien, die in OSM stehen, aber keinen Kurs
+im Fahrplan haben, mit den Linien, die heute dort fahren. Weggenommen oder umnummeriert wird nur, was nach Prüfung in
+`config/osm_restanzen.json` steht.
+
 **Kontrollliste OSM:** `pipeline/osm_relikte.py` schreibt `web/data/teile/osm_relikte.md`: Endstücke, die in OSM gezeichnet sind, auf
 denen laut Fahrplan aber nie ein Kurs fährt (Beispiel: 322 Hinterfultigen, Sonnhalde). Gelöscht wird nichts automatisch.
 

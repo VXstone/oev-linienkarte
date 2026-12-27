@@ -8,7 +8,7 @@ import sys
 
 Z = {l: re.compile(r) for l, r in json.load(open("config/zugnummern.json", encoding="utf-8"))["linien"].items()}
 soll = {"ICE 379": "ICE 12", "ICE 276": "ICE 12", "ICE 9": "ICE 20", "EC 70": "ICE 20", "ICE 1178": "ICE 20", "ICE 202": "ICE 43", "ICE 104": "ICE 43",
-        "ICE 1171": "ICE 43", "ICE 1064": "ICE 60", "EC 150": None, "EC 99": None, "ICE 2553": None}
+        "ICE 1171": "ICE 43", "ICE 1064": "ICE 60", "TGV 9756": "Lyria", "TGV 9768": "622E", "TGV 9261": None, "EC 150": None, "EC 99": None, "ICE 2553": None}
 for zug, l in soll.items():
     ist = [k for k, r in Z.items() if r.fullmatch(zug)]
     assert ist == ([l] if l else []), (zug, ist)

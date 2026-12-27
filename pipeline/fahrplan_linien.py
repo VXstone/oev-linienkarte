@@ -5,7 +5,7 @@ Aufruf (nach build_network.py):
         --betreiber config/betreiber.json --bericht web/data/teile/fahrplan_linien.md
 
 Anlass: Am 13.12.2026 hat Luzern sein ganzes Busnetz umgestellt, OSM zeigte danach noch wochenlang das alte.
-Allgemeine Regel, je Linie (Betreiber + Nummer) und nur für Linien, die überwiegend in der Schweiz halten:
+Allgemeine Regel, je Linie (Betreiber + Nummer) und nur für Linien, die überwiegend in der Schweiz halten (ohne Bahnersatz):
 - Decken die OSM-Varianten weniger als DECKUNG der Kurse ab, gelten sie als veraltet und werden durch den Fahrplan ersetzt.
   Abgedeckt ist ein Kurs, wenn die Haltefolge stimmt oder der gezeichnete Weg an fast allen Halten vorbeiführt. Gibt es die Linie in OSM gar nicht, kommt sie neu dazu.
 - Hat ein Betreiber mindestens UMBAU ersetzte oder neue Linien am selben Ort, ist sein Netz umgebaut: Dann fallen dort auch die
@@ -254,15 +254,15 @@ def main():
             for n in x[1]:
                 je_nr[art, n].append(x)
     fpl = collections.defaultdict(list)
-    for nr, art, wer, _, _, folge, w in M["muster"]:
-        if art in ("bus", "tram") and nummer(nr):
+    for nr, art, wer, desc, _, folge, w in M["muster"]:
+        if art in ("bus", "tram") and nummer(nr) and desc != "EV" and "ersatzverkehr" not in wer.lower():
             fpl[art, canonical(wer, alias), nr].append((folge, sum(w[1:12:2]) + sum(w[6:8]) + w[9] + w[11] + w[13] + sum(w[14:16])))
     ersetzt, neu, weg, nur_osm = {}, {}, {}, []
     ort = lambda r: r.geometry.centroid.coords[0]
     for (art, wer, nr), ms in fpl.items():
         folgen = [h for f, _ in ms for h in f]
-        if sum(H[h][3] for h in folgen) < .6 * len(folgen) or not osm.get((art, wer)):
-            continue      # Ausland, oder Betreiber gibt es auf der Karte nicht (Schul- und Bahnersatzbusse usw.)
+        if sum(H[h][3] for h in folgen) < .6 * len(folgen) or not osm.get((art, wer)) and sum(k for _, k in ms) < MIN_KURSE:
+            continue      # Ausland, oder Betreiber ohne Linie in OSM und fast ohne Kurse
         if box and not all(box[1] < H[h][0][0] < box[3] and box[0] < H[h][0][1] < box[2] for h in folgen):
             continue
         # Dieselbe Nummer gibt es bei einem Betreiber mehrmals (Postauto 631): nur Varianten in der Nähe

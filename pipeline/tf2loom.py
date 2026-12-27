@@ -153,6 +153,19 @@ def cached_colours(pbf):
     return c
 
 
+def restanzen(net, path="config/osm_restanzen.json"):
+    """Veraltete OSM-Einträge, von Hand geprüft: weglassen oder mit der heutigen Nummer führen (Vorschläge: osm_restanzen.py)"""
+    if not pathlib.Path(path).exists():
+        return
+    R = json.load(open(path, encoding="utf-8"))
+    for x in R["weg"]:
+        for rid in x["relationen"]:
+            net.routes.pop(rid, None)
+    for x in R["neue_nummer"]:
+        for r in filter(None, (net.routes.get(rid) for rid in x["relationen"])):
+            r.ref, r.name = x["neu"], x.get("name") or (r.name or "").replace(r.ref or "", x["neu"])
+
+
 def load_rules(path):
     if not path:
         return []
@@ -531,6 +544,7 @@ def main():
     a = ap.parse_args()
 
     net = TransitRouteNetwork.load(a.network)
+    restanzen(net)
     colours = cached_colours(a.pbf) if a.pbf else {}
     rules = load_rules(a.farben)
     hausfarben = load_betreiberfarben(a.farben)

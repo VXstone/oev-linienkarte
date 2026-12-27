@@ -1,0 +1,12 @@
+{
+ "_": "Alte Einträge in OSM, von Hand geprüft. «weg»: im Fahrplan nichts Ähnliches oder doppelt, erscheint nicht auf der Karte. «neue_nummer»: Zug fährt noch, OSM führt die alte Nummer. Vorschläge liefert web/data/teile/osm_restanzen.md.",
+ "weg": [
+  {"linie": "SBB 151 Genève – Bellegarde", "relationen": [4533789], "grund": "Nummer kommt im Fahrplan nicht vor, sieht nach altem Fahrplanfeld aus. Auf der Strecke fahren L6, TER und TGV, alle eigens erfasst."},
+  {"linie": "TGV 750 Genève – Lyon – Marseille – Nice", "relationen": [3876792], "grund": "Kein direkter Zug bis Nizza im Fahrplan; doppelt zum Lyria Genève – Marseille (Relation 5948662)."}
+ ],
+ "neue_nummer": [
+  {"linie": "TGV 519 Paris – Saint-Gervais", "neu": "621I", "relationen": [3989312], "grund": "Im Fahrplan 2027 fährt dieselbe Strecke als 621I."},
+  {"linie": "TGV 521 Paris – Évian", "neu": "621H", "relationen": [3989313], "grund": "Im Fahrplan 2027 fährt dieselbe Strecke als 621H."},
+  {"linie": "Lyria Nice – Genève", "neu": "Lyria", "name": "TGV Lyria: Genève – Lyon – Marseille (Sommer)", "relationen": [5948662], "grund": "Direkter Lyria nur noch bis Marseille, im Sommerhalbjahr (Zug 9756 und Gegenzug)."}
+ ]
+}
