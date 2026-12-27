@@ -1,9 +1,11 @@
-Vollständigkeit: 4195 Linien geprüft, 9 mit fehlenden Haltestellen (18 Halte); 0.57 % des Wegs nicht gezeichnet
+Vollständigkeit: 4284 Linien geprüft, 11 mit fehlenden Haltestellen (20 Halte); 0.56 % des Wegs nicht gezeichnet
    bus_LLB_481: 5 – Leukerbad Gemmi-Bahnen, Leukerbad, La Bohème, Leukerbad, Diana, Leukerbad, Obere Maressen, Leukerbad, Lärchenwald
    bus_PostAuto_AG_811: 4 – Laatsch/Laudes, Calvenbrücke, Laatsch, Calvenbrücke - Laudes, Ponte di Calva, Glurns, Tauferer Tor - Glorenza, Porta Tubre, Mals, Bahnhof - Malles Venosta, Stazione
    ferry_NLM_LA: 2 – Angera, Arona Molo 3
    bus_S_dbadenbus_7334: 2 – Waldshut Busbahnhof, Hans-Thoma-Schule
+   ferry_ZSG_Limmatschiff: 1 – Zürichhorn (See)
    ferry_SBS_DLE: 1 – ?
+   bus_TPL_17: 1 – Scuole Fano
    bus_TMR_5: 1 – Sonalon
    bus_PostAuto_AG_921: 1 – Pfunds Kajetansbrücke
    bus_PostAuto_AG_121~46.34_6.91: 1 – 16
