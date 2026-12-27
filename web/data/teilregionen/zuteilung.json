@@ -1109,22 +1109,6 @@
     "Flixbus N507: Schwenningen → Zürich"
    ],
    "teilregion": "flix"
-  },
-  {
-   "linie": "1",
-   "betreiber": "Ortsbus Zuoz",
-   "name": [
-    "Bus 1: Zuoz, Punt Maillart → Zuoz, Allegra"
-   ],
-   "teilregion": "graubuenden-tessin"
-  },
-  {
-   "linie": "2",
-   "betreiber": "Ortsbus Zuoz",
-   "name": [
-    "Bus 2: Zuoz, Chaunt da Crusch → Zuoz, Chastlatsch suot"
-   ],
-   "teilregion": "graubuenden-tessin"
   }
  ],
  "verschwunden": [

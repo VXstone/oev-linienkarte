@@ -14839,28 +14839,23 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.5983,
-   9.9558
+   46.599,
+   9.9576
   ],
   "betreiber_osm": [
    "Ortsbus Zuoz"
   ],
   "namen": [
-   "Bus 1: Zuoz, Punt Maillart → Zuoz, Allegra"
+   "Bus 1: Zuoz, Punt Maillart → Zuoz, Punt Maillart"
   ],
   "relationen": [
    -1000231
   ],
   "enden": [
    [
-    46.5971,
-    9.9625,
+    46.5969,
+    9.9632,
     "Punt Maillart"
-   ],
-   [
-    46.5988,
-    9.9621,
-    "Allegra"
    ]
   ],
   "link": "https://www.zuoz.ch/de/aktuell/schwarzes-brett/detail/bus-dal-loe",
@@ -14877,8 +14872,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.6031,
-   9.9628
+   46.6015,
+   9.9625
   ],
   "betreiber_osm": [
    "Ortsbus Zuoz"
@@ -14891,13 +14886,13 @@
   ],
   "enden": [
    [
-    46.5968,
-    9.9512,
+    46.596,
+    9.9513,
     "Chaunt da Crusch"
    ],
    [
-    46.5977,
-    9.9553,
+    46.5979,
+    9.9555,
     "Chastlatsch suot"
    ]
   ],
