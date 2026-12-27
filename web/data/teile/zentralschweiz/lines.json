@@ -13922,11 +13922,11 @@
    "Bus 314: Seelisberg, Bahnhof → Stans, Bahnhof"
   ],
   "relationen": [
-   -1000271,
-   -1000272,
    -1000273,
    -1000274,
-   -1000275
+   -1000275,
+   -1000276,
+   -1000277
   ],
   "enden": [
    [
@@ -13974,8 +13974,8 @@
    "Bus 315: Ennetbürgen, Dorf → Stans, Bahnhof"
   ],
   "relationen": [
-   -1000279,
-   -1000280
+   -1000281,
+   -1000282
   ],
   "enden": [
    [
@@ -14013,8 +14013,8 @@
    "Bus 316: Stans, Bahnhof → Ennetbürgen, Dorf"
   ],
   "relationen": [
-   -1000283,
-   -1000284
+   -1000285,
+   -1000286
   ],
   "enden": [
    [
@@ -14053,9 +14053,9 @@
    "Bus 33: Adligenswil, Widspüel → Luzern, Bahnhof"
   ],
   "relationen": [
-   -1000285,
-   -1000286,
-   -1000289
+   -1000287,
+   -1000288,
+   -1000291
   ],
   "enden": [
    [
@@ -14097,9 +14097,9 @@
    "Bus 57: Uetendorf, Bahnhof → Uetendorf, Bahnhof"
   ],
   "relationen": [
-   -1000382,
-   -1000383,
-   -1000384
+   -1000384,
+   -1000385,
+   -1000386
   ],
   "enden": [
    [
@@ -14131,7 +14131,7 @@
    "Bus 572: Trachslau, Kirche → Einsiedeln, Rüti-Säge"
   ],
   "relationen": [
-   -1000394
+   -1000396
   ],
   "enden": [
    [
@@ -14168,7 +14168,7 @@
    "Bus 58: Uetendorf, Bahnhof → Uetendorf, Bahnhof"
   ],
   "relationen": [
-   -1000399
+   -1000401
   ],
   "enden": [
    [
@@ -14204,14 +14204,14 @@
    "Bus 61: Aeschiried, Schulhaus → Spiez, Bahnhof"
   ],
   "relationen": [
-   -1000408,
-   -1000409,
    -1000410,
    -1000411,
    -1000412,
-   -1000415,
+   -1000413,
+   -1000414,
    -1000417,
-   -1000418
+   -1000419,
+   -1000420
   ],
   "enden": [
    [
@@ -14265,9 +14265,9 @@
    "Bus 62: Spiez, Bahnhof → Hondrich, Schulhaus"
   ],
   "relationen": [
-   -1000419,
-   -1000420,
-   -1000423
+   -1000421,
+   -1000422,
+   -1000425
   ],
   "enden": [
    [
@@ -14309,7 +14309,7 @@
    "Bus M26: Thun, Bahnhof → Oey-Diemtigen, Bahnhof"
   ],
   "relationen": [
-   -1000482
+   -1000484
   ],
   "enden": [
    [
@@ -14347,8 +14347,8 @@
    "Bus M42: Interlaken West, Bahnhof → Innertkirchen, Grimseltor"
   ],
   "relationen": [
-   -1000487,
-   -1000488
+   -1000489,
+   -1000490
   ],
   "enden": [
    [
@@ -14386,8 +14386,8 @@
    "Bus N44: Emmetten, Post → Stans, Bahnhof"
   ],
   "relationen": [
-   -1000528,
-   -1000529
+   -1000530,
+   -1000531
   ],
   "enden": [
    [
@@ -14425,8 +14425,8 @@
    "Bus N5: Sarnen, Bahnhof → Luzern, Bahnhof"
   ],
   "relationen": [
-   -1000530,
-   -1000531
+   -1000532,
+   -1000533
   ],
   "enden": [
    [
@@ -14463,8 +14463,8 @@
    "Bus N55: Sarnen, Bahnhof → Wilen (Sarnen), Dorf"
   ],
   "relationen": [
-   -1000532,
-   -1000533
+   -1000534,
+   -1000535
   ],
   "enden": [
    [
@@ -14504,10 +14504,10 @@
    "Bus N66: Schangnau, Dorf → Wolhusen, Bahnhof"
   ],
   "relationen": [
-   -1000536,
-   -1000537,
    -1000538,
-   -1000539
+   -1000539,
+   -1000540,
+   -1000541
   ],
   "enden": [
    [
@@ -14550,8 +14550,8 @@
    "Bus N72: Neuenkirch, Lippenrüti → Luzern, Bahnhof"
   ],
   "relationen": [
-   -1000540,
-   -1000541
+   -1000542,
+   -1000543
   ],
   "enden": [
    [
@@ -14591,10 +14591,10 @@
    "Bus N73: Rotkreuz, Bahnhof Süd → Adligenswil, Widspüel"
   ],
   "relationen": [
-   -1000546,
-   -1000547,
    -1000548,
-   -1000549
+   -1000549,
+   -1000550,
+   -1000551
   ],
   "enden": [
    [
@@ -14642,8 +14642,8 @@
    "Bus N80: Altishofen, Unterdorf → Sursee, Bahnhof"
   ],
   "relationen": [
-   -1000550,
-   -1000551
+   -1000552,
+   -1000553
   ],
   "enden": [
    [
@@ -14681,8 +14681,8 @@
    "Bus N84: Sursee, Bahnhof → Neuenkirch, Lippenrüti"
   ],
   "relationen": [
-   -1000552,
-   -1000553
+   -1000554,
+   -1000555
   ],
   "enden": [
    [
@@ -14726,9 +14726,9 @@
    "Bus N85: Triengen, Gisler → Sursee, Bahnhof"
   ],
   "relationen": [
-   -1000554,
-   -1000555,
-   -1000556
+   -1000556,
+   -1000557,
+   -1000558
   ],
   "enden": [
    [
@@ -14772,9 +14772,9 @@
    "Bus M23: Heimenschwand, Post → Thun, Bahnhof"
   ],
   "relationen": [
-   -1000604,
-   -1000605,
-   -1000606
+   -1000606,
+   -1000607,
+   -1000608
   ],
   "enden": [
    [
@@ -14817,8 +14817,8 @@
    "Bus M24: Heiligenschwendi, Reha Zentrum → Thun, Bahnhof"
   ],
   "relationen": [
-   -1000607,
-   -1000608
+   -1000609,
+   -1000610
   ],
   "enden": [
    [
@@ -14856,9 +14856,9 @@
    "Bus M25: Merligen, Beatus → Thun, Bahnhof"
   ],
   "relationen": [
-   -1000609,
-   -1000610,
-   -1000611
+   -1000611,
+   -1000612,
+   -1000613
   ],
   "enden": [
    [
@@ -14896,8 +14896,8 @@
    "Bus M27: Blumenstein, Dorf → Thun, Bahnhof"
   ],
   "relationen": [
-   -1000612,
-   -1000613
+   -1000614,
+   -1000615
   ],
   "enden": [
    [
@@ -14939,7 +14939,7 @@
    "Bus M28: Thun, Bahnhof → Thierachern, Wegweiser"
   ],
   "relationen": [
-   -1000614
+   -1000616
   ],
   "enden": [
    [
@@ -14978,10 +14978,10 @@
    "Bus M40: Interlaken West, Bahnhof → Thun, Bahnhof"
   ],
   "relationen": [
-   -1000615,
-   -1000616,
    -1000617,
-   -1000618
+   -1000618,
+   -1000619,
+   -1000620
   ],
   "enden": [
    [
@@ -15029,8 +15029,8 @@
    "Bus 159: Hasliberg Wasserwendi, Twing → Hasliberg Wasserwendi, Bidmi"
   ],
   "relationen": [
-   -1000779,
-   -1000780
+   -1000781,
+   -1000782
   ],
   "enden": [
    [
@@ -15068,8 +15068,8 @@
    "Bus 12: Emmenbrücke, Bahnhof Süd → Kriens, Busschleife"
   ],
   "relationen": [
-   -1000815,
-   -1000816
+   -1000817,
+   -1000818
   ],
   "enden": [
    [
@@ -15115,11 +15115,11 @@
    "Bus 20: Meggen, Tschädigen → Luzern, Bahnhof"
   ],
   "relationen": [
-   -1000817,
-   -1000818,
    -1000819,
    -1000820,
-   -1000821
+   -1000821,
+   -1000822,
+   -1000823
   ],
   "enden": [
    [
@@ -15167,8 +15167,8 @@
    "Bus 21: Emmenbrücke, Bahnhof Süd → Ebikon, Bahnhof"
   ],
   "relationen": [
-   -1000822,
-   -1000823
+   -1000824,
+   -1000825
   ],
   "enden": [
    [
@@ -15211,8 +15211,8 @@
    "Bus 3: Luzern, Gasshof → Luzern, Büttenenhalde"
   ],
   "relationen": [
-   -1000824,
-   -1000825
+   -1000826,
+   -1000827
   ],
   "enden": [
    [
@@ -15250,9 +15250,9 @@
    "Bus 31: Horw, Spitz → Kriens, Pilatusbahn"
   ],
   "relationen": [
-   -1000826,
-   -1000827,
-   -1000828
+   -1000828,
+   -1000829,
+   -1000830
   ],
   "enden": [
    [
@@ -15292,10 +15292,10 @@
    "Bus 32: Horw, Spitz → Luzern, Bahnhof"
   ],
   "relationen": [
-   -1000829,
-   -1000830,
    -1000831,
-   -1000832
+   -1000832,
+   -1000833,
+   -1000834
   ],
   "enden": [
    [
@@ -15345,10 +15345,10 @@
    "Bus 4: Luzern, Weinbergli → Luzern, Würzenbach"
   ],
   "relationen": [
-   -1000833,
-   -1000834,
    -1000835,
-   -1000836
+   -1000836,
+   -1000837,
+   -1000838
   ],
   "enden": [
    [
@@ -15398,11 +15398,11 @@
    "Bus 5: Luzern, Maihof → Luzern, Hubelmatt"
   ],
   "relationen": [
-   -1000837,
-   -1000838,
    -1000839,
    -1000840,
-   -1000841
+   -1000841,
+   -1000842,
+   -1000843
   ],
   "enden": [
    [
@@ -15450,8 +15450,8 @@
    "Bus 8: Luzern, Friedental → Luzern, Hirtenhof"
   ],
   "relationen": [
-   -1000842,
-   -1000843
+   -1000844,
+   -1000845
   ],
   "enden": [
    [
@@ -15490,9 +15490,9 @@
    "Bus 9: Luzern, Matthof → Luzern, Gasshof"
   ],
   "relationen": [
-   -1000844,
-   -1000845,
-   -1000846
+   -1000846,
+   -1000847,
+   -1000848
   ],
   "enden": [
    [
@@ -15538,13 +15538,13 @@
    "Bus N1: Perlen, Fabrik → Obernau, Dorf"
   ],
   "relationen": [
-   -1000847,
-   -1000848,
    -1000849,
    -1000850,
    -1000851,
    -1000852,
-   -1000853
+   -1000853,
+   -1000854,
+   -1000855
   ],
   "enden": [
    [
@@ -15592,8 +15592,8 @@
    "Bus N13: Luzern, Bahnhof → Luzern, Gasshof"
   ],
   "relationen": [
-   -1000854,
-   -1000855
+   -1000856,
+   -1000857
   ],
   "enden": [
    [
@@ -15631,8 +15631,8 @@
    "Bus N2: Luzern, Bahnhof → Emmen, Kasernenstrasse"
   ],
   "relationen": [
-   -1000856,
-   -1000857
+   -1000858,
+   -1000859
   ],
   "enden": [
    [
@@ -15670,8 +15670,8 @@
    "Bus N20: Luzern, Bahnhof → Horw, Zentrum"
   ],
   "relationen": [
-   -1000858,
-   -1000859
+   -1000860,
+   -1000861
   ],
   "enden": [
    [
@@ -15715,9 +15715,9 @@
    "Bus N3: Arth-Goldau, Bahnhof → Luzern, Bahnhof"
   ],
   "relationen": [
-   -1000860,
-   -1000861,
-   -1000862
+   -1000862,
+   -1000863,
+   -1000864
   ],
   "enden": [
    [
@@ -15765,9 +15765,9 @@
    "Bus N30: Luzern, Büttenenhalde → Luzern, Bahnhof"
   ],
   "relationen": [
-   -1000863,
-   -1000864,
-   -1000865
+   -1000865,
+   -1000866,
+   -1000867
   ],
   "enden": [
    [
@@ -15815,9 +15815,9 @@
    "Bus N32: Horw, Zentrum → Luzern, Bahnhof"
   ],
   "relationen": [
-   -1000866,
-   -1000867,
-   -1000868
+   -1000868,
+   -1000869,
+   -1000870
   ],
   "enden": [
    [
@@ -15860,8 +15860,8 @@
    "Bus N4: Luzern, Bahnhof → Stans, Bahnhof"
   ],
   "relationen": [
-   -1000869,
-   -1000870
+   -1000871,
+   -1000872
   ],
   "enden": [
    [
@@ -15899,9 +15899,9 @@
    "Bus N6: Menznau, Bahnhof → Luzern, Bahnhof"
   ],
   "relationen": [
-   -1000871,
-   -1000872,
-   -1000873
+   -1000873,
+   -1000874,
+   -1000875
   ],
   "enden": [
    [
@@ -15944,8 +15944,8 @@
    "Bus 391: Alp Lütholdsmatt → Alpnach Dorf, Bahnhof"
   ],
   "relationen": [
-   -1000906,
-   -1000907
+   -1000908,
+   -1000909
   ],
   "enden": [
    [
@@ -15982,7 +15982,7 @@
    "Bus 470: Lungern, Dorfkapelle → Giswil, Bahnhof"
   ],
   "relationen": [
-   -1000929
+   -1000931
   ],
   "enden": [
    [
@@ -16020,8 +16020,8 @@
    "Bus 480: Wolfenschiessen, Bahnhof → Engelberg, Bahnhof"
   ],
   "relationen": [
-   -1000930,
-   -1000931
+   -1000932,
+   -1000933
   ],
   "enden": [
    [
@@ -16059,8 +16059,8 @@
    "Bus 526: Rotkreuz, Bahnhof Nord → Brunnen, Bahnhof"
   ],
   "relationen": [
-   -1000932,
-   -1000933
+   -1000934,
+   -1000935
   ],
   "enden": [
    [
@@ -16100,10 +16100,10 @@
    "Bus 619: Unterägeri, Chlösterli → Unterägeri, Zentrum"
   ],
   "relationen": [
-   -1000934,
-   -1000935,
    -1000936,
-   -1000937
+   -1000937,
+   -1000938,
+   -1000939
   ],
   "enden": [
    [
@@ -16148,10 +16148,10 @@
    "Bus N5: Walchwil, Bahnhof → Zug, Bahnhofplatz"
   ],
   "relationen": [
-   -1000938,
-   -1000939,
    -1000940,
-   -1000941
+   -1000941,
+   -1000942,
+   -1000943
   ],
   "enden": [
    [
@@ -16196,12 +16196,12 @@
    "Bus N6: Mühlau, Dorf → Zug, Bahnhofplatz"
   ],
   "relationen": [
-   -1000942,
-   -1000943,
    -1000944,
    -1000945,
    -1000946,
-   -1000947
+   -1000947,
+   -1000948,
+   -1000949
   ],
   "enden": [
    [

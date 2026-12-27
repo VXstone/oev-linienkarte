@@ -14872,14 +14872,14 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.6015,
-   9.9625
+   46.5999,
+   9.9608
   ],
   "betreiber_osm": [
    "Ortsbus Zuoz"
   ],
   "namen": [
-   "Bus 2: Zuoz, Chaunt da Crusch → Zuoz, Chastlatsch suot"
+   "Bus 2: Zuoz, Chaunt da Crusch → Zuoz, Chaunt da Crusch"
   ],
   "relationen": [
    -1000232
@@ -14889,11 +14889,6 @@
     46.596,
     9.9513,
     "Chaunt da Crusch"
-   ],
-   [
-    46.5979,
-    9.9555,
-    "Chastlatsch suot"
    ]
   ],
   "link": "https://www.zuoz.ch/de/aktuell/schwarzes-brett/detail/bus-dal-loe",

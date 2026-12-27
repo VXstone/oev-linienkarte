@@ -6674,8 +6674,8 @@
    "Bus 12: Sion, SUVA → Aproz, village"
   ],
   "relationen": [
-   -1000231,
-   -1000232
+   -1000233,
+   -1000234
   ],
   "enden": [
    [
@@ -6713,8 +6713,8 @@
    "Bus 15: Uvrier, Ecole → Sion, Chanoine Berchtold"
   ],
   "relationen": [
-   -1000243,
-   -1000244
+   -1000245,
+   -1000246
   ],
   "enden": [
    [
@@ -6758,9 +6758,9 @@
    "Bus 314: Chamoson-St-Pierre-de-C., gare → Ovronnaz, Centre therm. Melley"
   ],
   "relationen": [
-   -1000276,
-   -1000277,
-   -1000278
+   -1000278,
+   -1000279,
+   -1000280
   ],
   "enden": [
    [
@@ -6803,8 +6803,8 @@
    "Bus 315: Vétroz, Botza → Châteauneuf-Conthey, gare"
   ],
   "relationen": [
-   -1000281,
-   -1000282
+   -1000283,
+   -1000284
   ],
   "enden": [
    [
@@ -6842,8 +6842,8 @@
    "Bus 411: Sion, poste/gare → Sierre/Siders, gare routière"
   ],
   "relationen": [
-   -1000292,
-   -1000293
+   -1000294,
+   -1000295
   ],
   "enden": [
    [
@@ -6881,8 +6881,8 @@
    "Bus 590: Fafleralp → Blatten (Lötschen),Weissenried"
   ],
   "relationen": [
-   -1000400,
-   -1000401
+   -1000402,
+   -1000403
   ],
   "enden": [
    [
@@ -6920,10 +6920,10 @@
    "Bus 592: Hohtenn, Dorf → Gampel-Steg, Bahnhof"
   ],
   "relationen": [
-   -1000402,
-   -1000403,
    -1000404,
-   -1000405
+   -1000405,
+   -1000406,
+   -1000407
   ],
   "enden": [
    [
@@ -6961,8 +6961,8 @@
    "Bus 600: Salgesch, Bahnhof → Naters, Massegga"
   ],
   "relationen": [
-   -1000406,
-   -1000407
+   -1000408,
+   -1000409
   ],
   "enden": [
    [
@@ -7007,10 +7007,10 @@
    "Bus 643: Mattmark → Saas-Fee, Busterminal"
   ],
   "relationen": [
-   -1000430,
-   -1000431,
    -1000432,
-   -1000433
+   -1000433,
+   -1000434,
+   -1000435
   ],
   "enden": [
    [
@@ -7058,10 +7058,10 @@
    "Bus 644: Saas-Fee, Parkplatz Nord → Saas-Fee, AlpinExpress"
   ],
   "relationen": [
-   -1000434,
-   -1000435,
    -1000436,
-   -1000437
+   -1000437,
+   -1000438,
+   -1000439
   ],
   "enden": [
    [
@@ -7098,7 +7098,7 @@
    "Bus 692: Oberwald VS, Schulhaus → Münster VS, Schulhaus"
   ],
   "relationen": [
-   -1000456
+   -1000458
   ],
   "enden": [
    [
@@ -7135,7 +7135,7 @@
    "Bus 529: Ergisch, Dorf → Unterbäch (Bergstation)"
   ],
   "relationen": [
-   -1000570
+   -1000572
   ],
   "enden": [
    [
@@ -7172,7 +7172,7 @@
    "Bus 517: Staldenried, Z'Furrersch Hüs → Staldenried, Räbwier"
   ],
   "relationen": [
-   -1000630
+   -1000632
   ],
   "enden": [
    [
@@ -7212,10 +7212,10 @@
    "Bus 210: Orsières, gare → Le Grand-St-Bernard, Hospice"
   ],
   "relationen": [
-   -1000643,
-   -1000644,
    -1000645,
-   -1000646
+   -1000646,
+   -1000647,
+   -1000648
   ],
   "enden": [
    [
@@ -7259,9 +7259,9 @@
    "Bus 256: Bonatchiesse → Lourtier, Cabane Brunet"
   ],
   "relationen": [
-   -1000658,
-   -1000659,
-   -1000660
+   -1000660,
+   -1000661,
+   -1000662
   ],
   "enden": [
    [
@@ -7304,8 +7304,8 @@
    "Bus 258: Le Châble VS, gare → Verbier, station poste"
   ],
   "relationen": [
-   -1000661,
-   -1000662
+   -1000663,
+   -1000664
   ],
   "enden": [
    [
@@ -7350,10 +7350,10 @@
    "Bus 274: Petit Vichères, Le Chapelet → Orsières, gare"
   ],
   "relationen": [
-   -1000663,
-   -1000664,
    -1000665,
-   -1000666
+   -1000666,
+   -1000667,
+   -1000668
   ],
   "enden": [
    [
@@ -7396,8 +7396,8 @@
    "Bus 276: La Fouly VS, Télésiège → Praz-de-Fort, Branche d'en-Bas"
   ],
   "relationen": [
-   -1000667,
-   -1000668
+   -1000669,
+   -1000670
   ],
   "enden": [
    [
@@ -7436,9 +7436,9 @@
    "Bus 6: Verbier, Carrefour → Verbier, Mondzeu"
   ],
   "relationen": [
-   -1000669,
-   -1000670,
-   -1000671
+   -1000671,
+   -1000672,
+   -1000673
   ],
   "enden": [
    [
@@ -7482,9 +7482,9 @@
    "Bus 365: Veysonnaz, parking Magrappé → Veysonnaz, bif. Clèbes"
   ],
   "relationen": [
-   -1000776,
-   -1000777,
-   -1000778
+   -1000778,
+   -1000779,
+   -1000780
   ],
   "enden": [
    [
@@ -7532,8 +7532,8 @@
    "Tram 580: Riffelalp, Station → Riffelalp, Hotel"
   ],
   "relationen": [
-   -1001093,
-   -1001094
+   -1001095,
+   -1001096
   ],
   "enden": [
    [
