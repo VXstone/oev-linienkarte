@@ -3,18 +3,17 @@ on:
   push:
     branches: [diagnose]
 permissions:
-  contents: read
+  contents: write
 jobs:
   zuoz:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - run: |
-          mkdir o; sudo apt-get update -q && sudo apt-get install -y -q osmium-tool poppler-utils
+          mkdir o; sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
           curl -fL --retry 2 -o ch.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
           osmium extract -b 9.935,46.585,9.985,46.615 ch.pbf -o o/zuoz.osm.pbf
-          B=https://www.zuoz.ch/fileadmin/user_upload/Zuoz_Dokumente/Aktuell/Tevla_naira
-          curl -fL -o p.pdf "$B/Ortsplan_Busroute_2026-2027_fuer_Homepage_Zuoz.pdf" && pdftoppm -r 200 -png p.pdf o/plan || echo kein Plan
-          ls -la o
-      - uses: actions/upload-artifact@v4
-        with: {name: zuoz, path: o, retention-days: 1}
+          git clone -q --depth 1 -b diagnose https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} r
+          cp o/zuoz.osm.pbf r/diag/; cd r; git config user.name linienkarte-bot; git config user.email actions@users.noreply.github.com
+          git add -f diag/zuoz.osm.pbf; git commit -qm "Diagnose: OSM Zuoz"; git push -q
