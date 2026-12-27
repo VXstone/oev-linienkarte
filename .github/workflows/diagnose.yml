@@ -5,15 +5,16 @@ on:
 permissions:
   contents: write
 jobs:
-  zuoz:
+  stresa:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: main, path: m}
       - run: |
-          mkdir o; sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
-          curl -fL --retry 2 -o ch.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
-          osmium extract -b 9.935,46.585,9.985,46.615 ch.pbf -o o/zuoz.osm.pbf
-          git clone -q --depth 1 -b diagnose https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} r
-          cp o/zuoz.osm.pbf r/diag/; cd r; git config user.name linienkarte-bot; git config user.email actions@users.noreply.github.com
-          git add -f diag/zuoz.osm.pbf; git commit -qm "Diagnose: OSM Zuoz"; git push -q
+          U=$(cd m && python3 pipeline/gtfs_find.py); curl -fL --retry 3 -o /tmp/g.zip "$U"
+          python3 stresa.py /tmp/g.zip > diag/log.txt 2>&1 || true
+          git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -f diag/log.txt && git commit -qm "Diagnose: Stresa" && git push -q
