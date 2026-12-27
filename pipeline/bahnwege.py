@@ -65,7 +65,7 @@ def folgen(neu, alt):
         q = A.distance(p)
         if q > ABSTAND_M:
             break
-        if q < TRENN_M or d + SCHRITT_M > N.length:
+        if q < TRENN_M or d + SCHRITT_M > N.length and q < DURCHFAHRT_M:      # Endhalt auf eigenem Ast (Wankdorf): vorher abzweigen
             a = A.project(p)
             if .8 * d - 60 < a < 1.25 * d + 60 and a >= best[1]:
                 best = (d, a)
