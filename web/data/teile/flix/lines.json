@@ -11,7 +11,7 @@
   "osm_farbe": null,
   "mitte": [
    47.5246,
-   8.71
+   8.7102
   ],
   "betreiber_osm": [
    "Flixbus"
@@ -1359,8 +1359,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.1963,
-   6.1659
+   46.1951,
+   6.1695
   ],
   "betreiber_osm": [
    "Flixbus"
@@ -2154,6 +2154,44 @@
   "verlauf": "Fahrplan von Flix",
   "link": "https://www.flixbus.ch/"
  },
+ "bus_Flixbus_N1156B": {
+  "id": "bus_Flixbus_N1156B",
+  "label": "N1156B",
+  "color": "73d700",
+  "farbquelle": "Hausfarbe",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "Flixbus",
+  "network": null,
+  "osm_farbe": null,
+  "mitte": [
+   46.0353,
+   6.0896
+  ],
+  "betreiber_osm": [
+   "Flixbus"
+  ],
+  "namen": [
+   "Flixbus N1156B: Lisbon (Jardim Zoologico) → Geneva (central bus station)"
+  ],
+  "relationen": [
+   -3000071
+  ],
+  "enden": [
+   [
+    38.7424,
+    -9.1678,
+    "Lisbon (Jardim Zoologico)"
+   ],
+   [
+    46.2085,
+    6.1469,
+    "Geneva (central bus station)"
+   ]
+  ],
+  "verlauf": "Fahrplan von Flix",
+  "link": "https://www.flixbus.ch/"
+ },
  "bus_Flixbus_N1157": {
   "id": "bus_Flixbus_N1157",
   "label": "N1157",
@@ -2175,7 +2213,7 @@
    "Flixbus N1157: Porto (TIC - Campanhã) → Sion (Rue Traversière)"
   ],
   "relationen": [
-   -3000071
+   -3000072
   ],
   "enden": [
    [
@@ -2213,7 +2251,7 @@
    "Flixbus N122: Lyon (Gerland Bus Station) → Dortmund central bus station"
   ],
   "relationen": [
-   -3000072
+   -3000073
   ],
   "enden": [
    [
@@ -2251,7 +2289,7 @@
    "Flixbus N1290: Bus Station Zürich (Carparkplatz Sihlquai) → Medyka, Border Crossing"
   ],
   "relationen": [
-   -3000073
+   -3000074
   ],
   "enden": [
    [
@@ -2289,7 +2327,7 @@
    "Flixbus N1304: Bus Station Zürich (Carparkplatz Sihlquai) → Warsaw, Bus Station West"
   ],
   "relationen": [
-   -3000074
+   -3000075
   ],
   "enden": [
    [
@@ -2327,8 +2365,8 @@
    "Flixbus N1308: Bialystok, Bus Station → Milan (Lampugnano bus station)"
   ],
   "relationen": [
-   -3000075,
-   -3000076
+   -3000076,
+   -3000077
   ],
   "enden": [
    [
@@ -2366,7 +2404,7 @@
    "Flixbus N1479: Milan (Lampugnano bus station) → Paris (Bercy Seine)"
   ],
   "relationen": [
-   -3000077
+   -3000078
   ],
   "enden": [
    [
@@ -2404,7 +2442,7 @@
    "Flixbus N1503: Naples (FS Park Stazione Centrale) → Paris (Pershing - Porte Maillot)"
   ],
   "relationen": [
-   -3000078
+   -3000079
   ],
   "enden": [
    [
@@ -2442,7 +2480,7 @@
    "Flixbus N1524: Rome Tiburtina Bus station → Lausanne (P+R Vélodrome)"
   ],
   "relationen": [
-   -3000079
+   -3000080
   ],
   "enden": [
    [
@@ -2470,8 +2508,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.6767,
-   6.5708
+   46.673,
+   6.57
   ],
   "betreiber_osm": [
    "Flixbus"
@@ -2480,8 +2518,8 @@
    "Flixbus N1529: Milan (Lampugnano bus station) → Paris (Bercy Seine)"
   ],
   "relationen": [
-   -3000080,
-   -3000081
+   -3000081,
+   -3000082
   ],
   "enden": [
    [
@@ -2519,7 +2557,7 @@
    "Flixbus N1620: Marseille (Saint-Charles) → Stuttgart Airport Busterminal (SAB)"
   ],
   "relationen": [
-   -3000082
+   -3000083
   ],
   "enden": [
    [
@@ -2557,7 +2595,7 @@
    "Flixbus N177: Genoa (Fanti d'Italia/Principe bus station) → Düsseldorf central bus station"
   ],
   "relationen": [
-   -3000083
+   -3000084
   ],
   "enden": [
    [
@@ -2595,7 +2633,7 @@
    "Flixbus N184: Prague (Central Bus Station Florenc) → Milan (Lampugnano bus station)"
   ],
   "relationen": [
-   -3000084
+   -3000085
   ],
   "enden": [
    [
@@ -2633,7 +2671,7 @@
    "Flixbus N1909: Lyon (Gerland Bus Station) → Belgrade bus station"
   ],
   "relationen": [
-   -3000085
+   -3000086
   ],
   "enden": [
    [
@@ -2671,7 +2709,7 @@
    "Flixbus N191: Paris (Pershing - Porte Maillot) → Przemysl, Bus Station"
   ],
   "relationen": [
-   -3000086
+   -3000087
   ],
   "enden": [
    [
@@ -2709,7 +2747,7 @@
    "Flixbus N199: Prague (Central Bus Station Florenc) → Paris (Bercy Seine)"
   ],
   "relationen": [
-   -3000087
+   -3000088
   ],
   "enden": [
    [
@@ -2747,7 +2785,7 @@
    "Flixbus N24: Milan (Lampugnano bus station) → Hamburg central bus station"
   ],
   "relationen": [
-   -3000088
+   -3000089
   ],
   "enden": [
    [
@@ -2785,7 +2823,7 @@
    "Flixbus N33: Luzern (Landenberg) → Hamburg central bus station"
   ],
   "relationen": [
-   -3000089
+   -3000090
   ],
   "enden": [
    [
@@ -2823,7 +2861,7 @@
    "Flixbus N401: Venice Mestre (Stazione FS) → Strasbourg"
   ],
   "relationen": [
-   -3000090
+   -3000091
   ],
   "enden": [
    [
@@ -2861,7 +2899,7 @@
    "Flixbus N405: Venice (Tronchetto) → Geneva (central bus station)"
   ],
   "relationen": [
-   -3000091
+   -3000092
   ],
   "enden": [
    [
@@ -2899,7 +2937,7 @@
    "Flixbus N42: Zurich Airport bus station → Berlin central bus station"
   ],
   "relationen": [
-   -3000092
+   -3000093
   ],
   "enden": [
    [
@@ -2937,7 +2975,7 @@
    "Flixbus N436: Lecce → Bus Station Zürich (Carparkplatz Sihlquai)"
   ],
   "relationen": [
-   -3000093
+   -3000094
   ],
   "enden": [
    [
@@ -2975,7 +3013,7 @@
    "Flixbus N473: Bergamo (Bus Station) → Eindhoven Station (John F. Kennedylaan)"
   ],
   "relationen": [
-   -3000094
+   -3000095
   ],
   "enden": [
    [
@@ -3013,8 +3051,8 @@
    "Flixbus N474: Frankfurt central train station → Turin (Vittorio Emanuele)"
   ],
   "relationen": [
-   -3000095,
-   -3000096
+   -3000096,
+   -3000097
   ],
   "enden": [
    [
@@ -3052,7 +3090,7 @@
    "Flixbus N487: Milan (Lampugnano bus station) → Amsterdam Sloterdijk"
   ],
   "relationen": [
-   -3000097
+   -3000098
   ],
   "enden": [
    [
@@ -3090,7 +3128,7 @@
    "Flixbus N504: Perugia (Piazza Partigiani) → Geneva (central bus station)"
   ],
   "relationen": [
-   -3000098
+   -3000099
   ],
   "enden": [
    [
@@ -3128,7 +3166,7 @@
    "Flixbus N506: Genoa (Fanti d'Italia/Principe bus station) → Brussels-North train station"
   ],
   "relationen": [
-   -3000099
+   -3000100
   ],
   "enden": [
    [
@@ -3166,7 +3204,7 @@
    "Flixbus N508: Nice Airport (Bus Station - Terminal 1) → Frankfurt central train station"
   ],
   "relationen": [
-   -3000100
+   -3000101
   ],
   "enden": [
    [
@@ -3204,7 +3242,7 @@
    "Flixbus N524: Rome Tiburtina Bus station → Basel SBB (Meret Oppenheim-Street)"
   ],
   "relationen": [
-   -3000101
+   -3000102
   ],
   "enden": [
    [
@@ -3242,7 +3280,7 @@
    "Flixbus N706: Geneva (central bus station) → Bordeaux (Saint-Jean - Paludate)"
   ],
   "relationen": [
-   -3000102
+   -3000103
   ],
   "enden": [
    [
@@ -3280,7 +3318,7 @@
    "Flixbus N7099: Paris Charles de Gaulle Airport (Central Bus Station) → Bus Station Zürich (Carparkplatz Sihlquai)"
   ],
   "relationen": [
-   -3000103
+   -3000104
   ],
   "enden": [
    [
@@ -3318,7 +3356,7 @@
    "Flixbus N739: Genoa (Fanti d'Italia/Principe bus station) → Geneva (central bus station)"
   ],
   "relationen": [
-   -3000104
+   -3000105
   ],
   "enden": [
    [
@@ -3356,7 +3394,7 @@
    "Flixbus N7479: Rome Tiburtina Bus station → Paris (Bercy Seine)"
   ],
   "relationen": [
-   -3000105
+   -3000106
   ],
   "enden": [
    [
@@ -3394,7 +3432,7 @@
    "Flixbus N7487: Milan (Lampugnano bus station) → Amsterdam Sloterdijk"
   ],
   "relationen": [
-   -3000106
+   -3000107
   ],
   "enden": [
    [
@@ -3432,8 +3470,8 @@
    "Flixbus N76: Turin (Vittorio Emanuele) → Nuremberg central bus station (Willy-Brandt-Platz)"
   ],
   "relationen": [
-   -3000107,
-   -3000108
+   -3000108,
+   -3000109
   ],
   "enden": [
    [
@@ -3471,7 +3509,7 @@
    "Flixbus N7716: Toulouse (Central Bus Station Pierre Sémard) → Geneva (central bus station)"
   ],
   "relationen": [
-   -3000109
+   -3000110
   ],
   "enden": [
    [
@@ -3509,7 +3547,7 @@
    "Flixbus N7744: Rennes (Central bus station) → Geneva (central bus station)"
   ],
   "relationen": [
-   -3000110
+   -3000111
   ],
   "enden": [
    [
@@ -3547,7 +3585,7 @@
    "Flixbus N7788: Barcelona (Bus Terminal Nord) → Geneva (central bus station)"
   ],
   "relationen": [
-   -3000111
+   -3000112
   ],
   "enden": [
    [
@@ -3585,7 +3623,7 @@
    "Flixbus N788: Barcelona (Airport Josep Tarradellas - El Prat - T2C) → Geneva (central bus station)"
   ],
   "relationen": [
-   -3000112
+   -3000113
   ],
   "enden": [
    [
@@ -3623,7 +3661,7 @@
    "Flixbus N799: Paris (Bercy Seine) → Bern (Neufeld car terminal)"
   ],
   "relationen": [
-   -3000113
+   -3000114
   ],
   "enden": [
    [
@@ -3661,7 +3699,7 @@
    "Flixbus N831: Amsterdam Sloterdijk → Bus Station Zürich (Carparkplatz Sihlquai)"
   ],
   "relationen": [
-   -3000114
+   -3000115
   ],
   "enden": [
    [
@@ -3699,7 +3737,7 @@
    "Flixbus N836: Milan (Lampugnano bus station) → Amsterdam Sloterdijk"
   ],
   "relationen": [
-   -3000115
+   -3000116
   ],
   "enden": [
    [
@@ -3737,7 +3775,7 @@
    "Flixbus N837: Bus Station Zürich (Carparkplatz Sihlquai) → Antwerp Rooseveltplaats (B5)"
   ],
   "relationen": [
-   -3000116
+   -3000117
   ],
   "enden": [
    [
@@ -3775,7 +3813,7 @@
    "Flixbus N839: Grenoble (Central Bus Station) → Brussels-North train station"
   ],
   "relationen": [
-   -3000117
+   -3000118
   ],
   "enden": [
    [
@@ -3813,7 +3851,7 @@
    "Flixbus N846: Milan (Lampugnano bus station) → The Hague (Central Station)"
   ],
   "relationen": [
-   -3000118
+   -3000119
   ],
   "enden": [
    [
@@ -3851,7 +3889,7 @@
    "Flixbus N872: Barcelona (Bus Terminal Nord) → Prague (Central Bus Station Florenc)"
   ],
   "relationen": [
-   -3000119
+   -3000120
   ],
   "enden": [
    [
@@ -3889,7 +3927,7 @@
    "Flixbus N882: Marseille (Saint-Charles) → Szeged (Autóbuszállomás)"
   ],
   "relationen": [
-   -3000120
+   -3000121
   ],
   "enden": [
    [
@@ -3927,7 +3965,7 @@
    "Flixbus N953: Lyon (Gerland Bus Station) → Zagreb (Bus Station)"
   ],
   "relationen": [
-   -3000121
+   -3000122
   ],
   "enden": [
    [
@@ -3955,8 +3993,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.507,
-   8.5327
+   47.508,
+   8.5316
   ],
   "betreiber_osm": [
    "Flixbus"
@@ -3965,7 +4003,8 @@
    "Flixbus N99: Paris (Bercy Seine) → Ravensburg ZOB"
   ],
   "relationen": [
-   -3000122
+   -3000123,
+   -3000124
   ],
   "enden": [
    [
@@ -4003,7 +4042,7 @@
    "Flixbus S1629: Lyon (Gerland Bus Station) → Evian-les-Bains"
   ],
   "relationen": [
-   -3000123
+   -3000125
   ],
   "enden": [
    [
@@ -4041,9 +4080,9 @@
    "Flixbus S500: Geneva (central bus station) → Chamonix"
   ],
   "relationen": [
-   -3000124,
-   -3000125,
-   -3000126
+   -3000126,
+   -3000127,
+   -3000128
   ],
   "enden": [
    [
@@ -4081,7 +4120,7 @@
    "Flixbus X06: Bus Station Zürich (Carparkplatz Sihlquai) → Munich central bus station"
   ],
   "relationen": [
-   -3000127
+   -3000129
   ],
   "enden": [
    [
