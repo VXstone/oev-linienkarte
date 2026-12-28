@@ -271,8 +271,8 @@
    "SNCF Voyageurs"
   ],
   "namen": [
-   "TER P50 : Belfort → Épinal",
-   "TER P50 : Épinal → Belfort"
+   "P50 : Belfort → Épinal",
+   "P50 : Épinal → Belfort"
   ],
   "relationen": [
    6395307,
@@ -316,8 +316,8 @@
    "SNCF Voyageurs"
   ],
   "namen": [
-   "TER P45 : Belfort → Vesoul",
-   "TER P45 : Vesoul → Belfort"
+   "P45 : Belfort → Vesoul",
+   "P45 : Vesoul → Belfort"
   ],
   "relationen": [
    6395460,
@@ -361,8 +361,8 @@
    "SNCF Voyageurs"
   ],
   "namen": [
-   "TER C5: Delle => Belfort",
-   "TER C5: Belfort => Delle"
+   "C5: Delle => Belfort",
+   "C5: Belfort => Delle"
   ],
   "relationen": [
    11622035,

@@ -1067,16 +1067,16 @@
  "bus_VVV_Vorarlberg_162": {
   "id": "bus_VVV_Vorarlberg_162",
   "label": "162",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "f1e800",
+  "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VVV Vorarlberg",
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   47.417,
-   9.683
+   47.4171,
+   9.6819
   ],
   "betreiber_osm": [
    "VVV Vorarlberg"
@@ -1102,7 +1102,8 @@
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.vmobil.at/"
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
  },
  "bus_VVV_Vorarlberg_163": {
   "id": "bus_VVV_Vorarlberg_163",
@@ -1148,7 +1149,7 @@
  "bus_VVV_Vorarlberg_166": {
   "id": "bus_VVV_Vorarlberg_166",
   "label": "166",
-  "color": "f033a3",
+  "color": "f1e800",
   "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
@@ -1189,8 +1190,8 @@
  "bus_VVV_Vorarlberg_168": {
   "id": "bus_VVV_Vorarlberg_168",
   "label": "168",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
+  "color": "f1e800",
+  "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
   "betreiber": "VVV Vorarlberg",
@@ -1224,7 +1225,8 @@
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.vmobil.at/"
+  "link": "https://www.vmobil.at/",
+  "farbe_fest": true
  },
  "bus_VVV_Vorarlberg_170": {
   "id": "bus_VVV_Vorarlberg_170",
