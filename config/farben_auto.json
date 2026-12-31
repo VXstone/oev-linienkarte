@@ -4211,6 +4211,83 @@
    ]
   },
   {
+   "name": "Postauto – liniennetzplan sarganserland 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-sarganserland-27.pdf?vs=7",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.018,
+    9.232,
+    47.21,
+    9.524
+   ],
+   "farben": {
+    "400": "91b6d4",
+    "412": "91b6d4",
+    "429": "91b6d4",
+    "430": "91b6d4",
+    "431": "91b6d4",
+    "432": "91b6d4",
+    "433": "91b6d4",
+    "440": "91b6d4",
+    "441": "91b6d4",
+    "442": "91b6d4",
+    "790": "91b6d4"
+   },
+   "linien": [
+    "bus_BOS_400",
+    "bus_BOS_412",
+    "bus_BOS_429",
+    "bus_BOS_430",
+    "bus_BOS_431",
+    "bus_BOS_432",
+    "bus_BOS_433",
+    "bus_BOS_442",
+    "bus_PostAuto_AG_440~47.08_9.35",
+    "bus_PostAuto_AG_441",
+    "bus_PostAuto_AG_790"
+   ]
+  },
+  {
+   "name": "Postauto – liniennetzplan sarganserland 27 (13. Dezember 2026)",
+   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-sarganserland-27.pdf?vs=7",
+   "route": [
+    "bus",
+    "trolleybus",
+    "tram"
+   ],
+   "betreiber": ".",
+   "bbox": [
+    47.018,
+    9.232,
+    47.21,
+    9.524
+   ],
+   "nur_ohne_osm": true,
+   "farben": {
+    "11": "fdc300",
+    "403": "751d4f",
+    "420": "91b6d4",
+    "443": "91b6d4",
+    "444": "91b6d4",
+    "445": "91b6d4",
+    "797": "91b6d4"
+   },
+   "linien": [
+    "bus_BOS_403",
+    "bus_BOS_420",
+    "bus_BOS_443",
+    "bus_BOS_444",
+    "bus_BOS_445",
+    "bus_PostAuto_AG_797",
+    "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_11"
+   ]
+  },
+  {
    "name": "ZVV – Regionalnetz 27 (13.12.2026)",
    "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/27-regionalnetz.pdf",
    "route": [
@@ -8430,83 +8507,6 @@
     "bus_VZO_952",
     "bus_VZO_955",
     "bus_VZO_970"
-   ]
-  },
-  {
-   "name": "Postauto – liniennetzplan sarganserland 27 (13. Dezember 2026)",
-   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-sarganserland-27.pdf?vs=7",
-   "route": [
-    "bus",
-    "trolleybus",
-    "tram"
-   ],
-   "betreiber": ".",
-   "bbox": [
-    46.833,
-    9.232,
-    47.21,
-    9.507
-   ],
-   "farben": {
-    "400": "91b6d4",
-    "412": "91b6d4",
-    "429": "91b6d4",
-    "430": "91b6d4",
-    "431": "91b6d4",
-    "432": "91b6d4",
-    "433": "91b6d4",
-    "440": "91b6d4",
-    "441": "91b6d4",
-    "442": "91b6d4",
-    "790": "91b6d4"
-   },
-   "linien": [
-    "bus_BOS_400",
-    "bus_BOS_412",
-    "bus_BOS_429",
-    "bus_BOS_430",
-    "bus_BOS_431",
-    "bus_BOS_432",
-    "bus_BOS_433",
-    "bus_BOS_442",
-    "bus_PostAuto_AG_440~47.08_9.35",
-    "bus_PostAuto_AG_441",
-    "bus_PostAuto_AG_790"
-   ]
-  },
-  {
-   "name": "Postauto – liniennetzplan sarganserland 27 (13. Dezember 2026)",
-   "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-sarganserland-27.pdf?vs=7",
-   "route": [
-    "bus",
-    "trolleybus",
-    "tram"
-   ],
-   "betreiber": ".",
-   "bbox": [
-    46.833,
-    9.232,
-    47.21,
-    9.507
-   ],
-   "nur_ohne_osm": true,
-   "farben": {
-    "11": "fdc300",
-    "403": "751d4f",
-    "420": "91b6d4",
-    "443": "91b6d4",
-    "444": "91b6d4",
-    "445": "91b6d4",
-    "797": "91b6d4"
-   },
-   "linien": [
-    "bus_BOS_403",
-    "bus_BOS_420",
-    "bus_BOS_443",
-    "bus_BOS_444",
-    "bus_BOS_445",
-    "bus_BuS_11",
-    "bus_PostAuto_AG_797"
    ]
   },
   {
