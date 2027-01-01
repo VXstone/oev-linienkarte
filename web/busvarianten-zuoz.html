@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Busvarianten Zuoz</title>
+<meta name="claude:search" content="Animierte Karte der Busvarianten für Zuoz. Man wählt zwischen dem Basisfahrplan und den Varianten A, B, C sowie A + C, spielt einen Werktag ab, zoomt und verschiebt die Karte, blendet Linien einzeln ein und aus und tippt eine Haltestelle an, um ihre Abfahrten zu sehen. Busse und Züge bewegen sich auf einer hellen Dorfkarte über einem dunklen Steuerpult. Im Jetzt-Modus läuft die Karte mit der aktuellen Uhrzeit und dem Fahrplan des Tages. Auch: Fahrplansimulation, Liniennetz-Animation, Ortsbus.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d131b);--ink:light-dark(#2a1826,#f6eef3);--mut:light-dark(#6b5866,#bfaab9);--land:light-dark(#f4f1ea,#2b1f29);--road:light-dark(#d5cfc3,#4d3d49);--halo:light-dark(#f4f1ea,#2b1f29);--inn:light-dark(#9fd0e6,#2f6379);--rail:light-dark(#85797f,#98868f);--dock:#43203a;--c608:light-dark(#8f4f7e,#cf8fbd);--c613:light-dark(#e2571b,#ff7d45);--o1:light-dark(#178048,#3dbb78);--o2:#f5c518;--zug:light-dark(#c8202c,#f0545f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}button,select,input{font:inherit}:focus-visible{outline:3px solid var(--c613);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{padding:18px max(16px,calc(50vw - 620px)) 12px}
+h1{font-size:clamp(25px,4.6vw,44px);line-height:1.05;font-weight:700}
+#kopf{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;max-width:620px}#live{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--c613);background:none;color:var(--ink);font-weight:700;cursor:pointer;display:flex;align-items:center;gap:8px}#live i{width:10px;height:10px;border-radius:50%;background:var(--c613)}#live[aria-pressed=true]{background:var(--c613);color:light-dark(#fff,#1d131b)}#live[aria-pressed=true] i{background:currentColor}
+.jetzt #play,.jetzt #reihe label,.jetzt #tempo{display:none}.jetzt #zeit{pointer-events:none}.sp{color:var(--zug)}.pk{color:var(--o1)}#hx .sp{color:#ffb3a0}#datum{display:none;font-size:15px;text-align:right}.jetzt #datum{display:block}
+#var{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1.2fr;gap:6px;max-width:620px}
+#var button{min-height:44px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:8px;font-weight:600;padding:0 4px;cursor:pointer}
+#var button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#txt{margin-top:10px;max-width:68ch;min-height:3em}
+</style>
+<header><div id="kopf"><h1>Busvarianten Zuoz</h1><button id="live" aria-pressed="false"><i></i>Jetzt</button></div><div id="var" role="group" aria-label="Variante"></div><p id="txt" aria-live="polite"></p><div id="ecke"><div id="lin" role="group" aria-label="Linien ein- und ausblenden"></div></div></header>
+<style>
+#karte{position:relative;background:var(--land)}
+#svg{display:block;width:100%;height:max(320px,calc(100svh - 436px))}
+#ecke{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#lin{display:flex;gap:5px;flex:0 1 auto}
+#ecke button{min-height:44px;border-radius:8px;font-weight:700;cursor:pointer;padding:0 10px;white-space:nowrap}
+#zoom{position:absolute;left:max(6px,calc(50vw - 620px));top:6px;min-height:44px;border:0;border-radius:8px;padding:0 9px;font-weight:600;cursor:pointer;background:var(--bg);color:var(--ink)}#lin button{border:2px solid var(--f);background:var(--f)}
+#lin button[aria-pressed=false]{background:none!important;color:var(--mut)!important;text-decoration:line-through}
+#pm{position:absolute;right:max(6px,calc(50vw - 620px));bottom:8px;display:grid;gap:4px}#pm button{width:44px;height:44px;border:0;border-radius:8px;background:var(--bg);color:var(--ink);font-size:26px;line-height:1;cursor:pointer}#pm button:disabled{opacity:.45}#svg{cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}#svg.nah{touch-action:none}#svg.zieht{cursor:grabbing}
+.h{cursor:pointer}.h:focus{outline:none}.h:focus-visible .k,.h:hover .k{stroke:var(--c613)}#mob{pointer-events:none}
+#svg text{font-weight:600;fill:var(--ink)}
+</style>
+<div id="karte"><svg id="svg" role="group" aria-label="Karte von Zuoz, Haltestellen anwählbar"><g id="fix"></g><g id="mob"></g></svg><button id="zoom">Übersicht</button><div id="pm"><button id="plus" aria-label="Vergrössern">+</button><button id="minus" aria-label="Verkleinern">−</button></div></div>
+<style>
+#pult{position:sticky;bottom:0;z-index:2;background:var(--dock);color:#fff;padding:10px max(16px,calc(50vw - 620px)) max(12px,env(safe-area-inset-bottom))}
+#reihe{display:flex;align-items:center;gap:12px}
+#play{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:#43203a;cursor:pointer;display:grid;place-items:center}
+#play svg{width:24px;fill:currentColor}
+#uhr{font-size:38px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums;flex:1}
+#tempo{min-height:44px;border-radius:8px;border:2px solid #b790ab;background:#43203a;color:#fff;padding:0 8px;font-size:16px}
+#band{position:relative;height:18px;margin:10px 11px 0}
+#band i{position:absolute;top:0;bottom:0;width:3px;margin-left:-1.5px;border-radius:2px}
+#zeit{display:block;width:100%;height:32px;margin:0;accent-color:#fff;cursor:pointer}
+#std{display:flex;justify-content:space-between;font-size:13px;color:#e6d3df;padding:0 2px}
+#hs{display:flex;gap:4px 12px;align-items:center;margin-top:8px;min-height:28px;overflow:hidden}#hn{white-space:nowrap;flex:none}#hx{display:flex;flex-wrap:wrap;gap:0 12px;height:26px;overflow:hidden;line-height:26px;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}#hx>span{flex:none}#hx .nr{min-width:0;font-size:13px;padding:1px 5px;margin-right:4px}
+</style>
+<section id="pult" aria-label="Zeitsteuerung"><div id="reihe"><button id="play" aria-label="Abspielen"></button><div id="uhr">09:00</div><div id="datum"></div><label for="tempo" style="font-size:14px">Tempo</label><select id="tempo"><option value=".5">½ Min./s</option><option value="1">1 Min./s</option><option value="2" selected>2 Min./s</option><option value="5">5 Min./s</option><option value="15">15 Min./s</option></select></div>
+<div id="hs"><b id="hn"></b><div id="hx"></div></div><div id="band"></div><input id="zeit" type="range" min="420" max="1170" step="0.5" value="540" aria-label="Uhrzeit"><div id="std"><span>7</span><span>9.30</span><span>12</span><span>14.30</span><span>17</span><span>19.30</span></div></section>
+<style>
+#info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px 44px;padding:28px max(16px,calc(50vw - 620px)) 20px}
+#info h2{font-size:20px;line-height:1.2;margin-bottom:10px}
+#zahl{display:grid;gap:10px}#zahl b{display:block;font-size:30px;line-height:1.1}#zahl span{color:var(--mut)}
+#nx div,#jetzt div{display:flex;gap:10px;align-items:center;min-height:36px}
+.nr{flex:none;min-width:48px;text-align:center;border-radius:6px;color:#fff;font-weight:700;padding:2px 7px}
+#alle{min-height:44px;margin-top:8px;border:2px solid var(--ink);border-radius:8px;background:none;color:var(--ink);font-weight:600;padding:0 14px;cursor:pointer}#hi{color:var(--mut);margin:-4px 0 6px}#hi:empty{display:none}#nx{max-height:420px;overflow-y:auto}#nx .weg{color:var(--mut);opacity:.7}#nx em{margin-left:auto;font-style:normal;color:var(--mut);white-space:nowrap}
+#nx time{font-weight:700;font-variant-numeric:tabular-nums}
+footer{padding:18px max(16px,calc(50vw - 620px)) 40px;color:var(--mut);font-size:15px}footer p{max-width:72ch;margin-bottom:8px}
+</style>
+<main id="info"><section><h2 id="nt"></h2><p id="hi"></p><div id="nx"></div><button id="alle" aria-expanded="false">Alle Abfahrten des Tages</button></section><section><h2>Jetzt unterwegs</h2><div id="jetzt"></div></section><section><h2>Ganzer Tag</h2><div id="zahl"></div></section></main>
+<footer><p>Der Jetzt-Modus nimmt die aktuelle Uhrzeit und den Fahrplan des heutigen Tages, mit Feiertagen, Festtagsregelung des 613 und Betriebstagen des Ortsbusses. Ausfälle zeigt er nicht, etwa wenn der Ortsbus bei Lawinensprengungen stillsteht.</p><p>Beispieltag: Werktag in der Wintersaison mit beiden Ortsbussen, etwa Montag, 25. Januar 2027. Ortsbus und 608 fahren nach dem Fahrplan 2026/27.</p><p>Die Züge sind für den ganzen Tag im gleichen Stundentakt angenommen.</p><p>Grosse Kreise sind Halte von 608 oder 613 in der gewählten Variante, kleine bedient nur der Ortsbus. In den Varianten sind für den grossen Bus San Bastiaun, Plaz, Aguêl und Staziun als Halte angenommen. Chaunt da Crusch gibt es zweimal: Der Ortsbus hält im Quartier, der 608 an der Hauptstrasse, keine 20 Meter vom Ortsbushalt Chastlatsch suot bei der Talstation. Diese beiden sind darum ein Punkt.</p><p>Fahrzeiten der Varianten und Mehrkosten sind Schätzungen aus der Studie. In B und C behält der 608 seine Ankunft in Zuoz und fährt entsprechend später weiter. Strassen und Haltestellen sind aus dem Ortsplan übertragen, auf einige Meter genau.</p></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+// Geometrie (Kartenpunkte); dritte Zahl = Minute am Halt
+const J=[293,1558],STAZ=[692,1368],PLAZ=[437,1005],SANB=[425,1300],AGU=[863,633],CONV=[905,985];
+const SUED=[[-687,2530],[-529,2405],[-413,2279],[-338,2152],[-111,1886],[-33,1802],[97,1697],[150,1640],J];
+const ZUM=[[330,1578],[410,1550],[612,1452],[650,1420]];            // Stradun -> Staziun
+const AUF1=[[312,1532],[385,1430]],AUF2=[[430,1200],[428,1100]];     // Via Maistra
+const KERN=[[475,890],[505,830],[565,715],[640,630],[745,585],[850,578]];
+const AB=[[930,835],[942,885]],AB2=[[835,1165],[780,1265],[725,1310]];
+const OST=[[850,578],[885,565],[1060,540],[1290,485]];
+const r=a=>[...a].reverse(),t=(p,m)=>[p[0],p[1],m];
+const DURCH=(a,b,c,d,e)=>[...AUF1,t(SANB,a),...AUF2,t(PLAZ,b),...KERN,t(AGU,c),...AB,CONV,...AB2,t(STAZ,e)];
+const SUEDZU=(a,b,c)=>SUED.map((p,i)=>i==0?t(p,a):i==4?t(p,b):i==8?t(p,c):p);
+const HIN=[...SUEDZU(-3,-1,-.5),...ZUM,t(STAZ,0),...r(AB2),CONV,...r(AB),t(AGU,1),...OST.slice(0,3),t(OST[3],2.6)];
+const HER=[t(OST[3],-2.6),...r(OST.slice(0,3)),t(AGU,-1),...AB,CONV,...AB2,t(STAZ,0),...r(ZUM),J,...r(SUED).slice(1,4),t(SUED[4],1),...r(SUED).slice(5,8),t(SUED[0],3)];
+const B608=[...SUEDZU(-3,-1,-.4),...DURCH(.6,1.6,3,3.4,4),[650,1420],[612,1452],[460,1528],[380,1432],t(SANB,6.8),...AUF2,t(PLAZ,8),...KERN.slice(0,5),t([850,578],10),...OST.slice(1,3),t(OST[3],11.6)];
+const C608=[...SUEDZU(-3,-1,-.4),...DURCH(.6,1.6,3,3.4,4),...r(AB2),CONV,...r(AB),t(AGU,5),...OST.slice(0,3),t(OST[3],6.6)];
+const AN613=[...SUEDZU(-3,-1,-.5),...ZUM,t(STAZ,0)];
+const AB613=[t(STAZ,0),...r(ZUM),J,...r(SUED).slice(1,4),t(SUED[4],1),...r(SUED).slice(5,8),t(SUED[0],3)];
+const RUNDE=[t(STAZ,0),...r(ZUM),t(J,2),...DURCH(3,4,6.2,7,8)];
+const RING=[[937,2070,0],[657,1789],[837,1587,2],[998,1386],[929,1240,3],[835,1165],[780,1265],[725,1310],t(STAZ,5),...r(ZUM),t(J,7),[150,1640],[97,1697],[-33,1802],[-111,1886,8],[-338,2152],[-464,2173],[-550,2243],[-683,2289,10],[-758,2237],[-938,2215],[-756,2048,11],[-635,1922],[-549,1872,12],[-171,1801],[-33,1802],[97,1697],[150,1640],t(J,15),...AUF1,t(SANB,16),...AUF2,t(PLAZ,17),[375,995],[100,970,19],[110,790],[258,688,21],[380,870],[382,915],[375,995],PLAZ,[505,830,23],[565,715],[640,630,24],[745,585],[850,578],AGU,...AB,t(CONV,25),...AB2,t(STAZ,26),[650,1420],[612,1452],[510,1640],[657,1789],[837,1587,28],[998,1386],[1015,1505],[918,1787],[1029,2000],[937,2070,30]];
+const GLEIS=[[-771,2557],[-572,2432],[-428,2307],[-252,2083],[-35,1859],[135,1795],[225,1760],[430,1718],[600,1590],[700,1430],[830,1190],[940,950],[1060,795],[1290,540]];
+const INN=[[1955,1064],[1675,1117],[1392,1255],[1175,1464],[1070,1675],[1004,1929],[857,2125],[627,2321],[452,2545]];
+const WEGE=[SUED,[J,...ZUM,STAZ,...r(AB2),CONV,...r(AB),AGU,OST[0]],[J,...AUF1,SANB,...AUF2,PLAZ,...KERN],OST,[[612,1452],[460,1528],[380,1432]],[PLAZ,[375,995],[100,970],[110,790],[258,688],[380,870],[382,915],[375,995]],[[-300,950],[100,970]],[PLAZ,[620,1060],[735,1240],[725,1310]],[[505,830],[620,885],[670,965],[745,1060],[770,1180],[735,1240]],[[745,1060],[865,990]],[[258,688],[275,560],[440,400]],RING];
+
+// Weg vorbereiten: Distanz je Punkt, Zeitstützen
+const weg=p=>{let s=0;const d=p.map((q,i)=>i?s+=Math.hypot(q[0]-p[i-1][0],q[1]-p[i-1][1]):0),k=[];p.forEach((q,i)=>q.length>2&&k.push([q[2],d[i]]));return{p,d,k}};
+const punkt=(w,s)=>{let i=1;while(i<w.d.length-1&&w.d[i]<s)i++;const a=w.p[i-1],b=w.p[i],L=w.d[i]-w.d[i-1]||1,f=Math.min(1,Math.max(0,(s-w.d[i-1])/L));return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]};
+const ort=(w,m)=>{const k=w.k;let i=1;while(i<k.length-1&&k[i][0]<m)i++;const[a,x]=k[i-1],[b,y]=k[i];let f=Math.min(1,Math.max(0,(m-a)/(b-a)));f=.45*f+.55*f*f*(3-2*f);const s=x+(y-x)*f,L=w.d.at(-1),u=punkt(w,Math.max(0,s-16)),v=punkt(w,Math.min(L,s+16));return{p:punkt(w,s),w:Math.atan2(v[1]-u[1],v[0]-u[0]),s}};
+const W={HIN,HER,B608,C608,AN613,AB613,RUNDE,RING};for(const n in W)W[n]=weg(W[n]);
+const wg=weg(GLEIS),sg=wg.d[9];
+
+// Haltestellen: Name, Punkt, Textseite, Texthöhe, auf kleiner Übersicht beschriftet
+const HALT={plaz:['Plaz',PLAZ,1,-.5,1],staz:['Staziun',STAZ,-1,1.4,1],sanb:['San Bastiaun',SANB,1,.4],agu:['Aguêl',AGU,1,-.3],conv:['Convict',CONV,-1,.3],stra:['Stradun',J,-1,-.7],lift:['Lift Survih',[100,970],1,1.7,1],mul:['Mulin',[258,688],1,-.6],banca:['Banca Chantunela',[505,830],1,.7],aen:['Aenania',[640,630],-1,-.5],cdc:['Chaunt da Crusch',[-683,2289],1,1.5,1,'Halt des Ortsbusses im Quartier. Der gleichnamige Halt des 608 liegt an der Hauptstrasse bei Chastlatsch suot.'],brue:['Brünaida',[-756,2048],-1,0],csur:['Chastlatsch sur',[-549,1872],-1,-.6],csuot:['Chastlatsch suot',[-111,1886],1,1.1,1,'Bei der Talstation des Chastlatsch-Lifts. Der 608 hält praktisch am selben Ort, sein Halt heisst Chaunt da Crusch.','608: Chaunt da Crusch'],all:['Allegra',[837,1587],-1,.3],vuo:['Vuorcha',[929,1240],1,.3],pm:['Punt Maillart',[937,2070],-1,1.2,1]};
+const RH=[['pm',0],['all',2],['vuo',3],['staz',5],['stra',7],['csuot',8],['cdc',10],['brue',11],['csur',12],['stra',15],['sanb',16],['plaz',17],['lift',19],['mul',21],['banca',23],['aen',24],['conv',25],['staz',26],['all',28]];
+const SH={HIN:{csuot:-1,staz:0,agu:1},HER:{agu:-1,staz:0,csuot:1},B608:{csuot:-1,sanb:[.6,6.8],plaz:[1.6,8],agu:3,staz:4},C608:{csuot:-1,sanb:.6,plaz:1.6,agu:[3,5],staz:4},AN613:{},AB613:{staz:0},RUNDE:{staz:0,sanb:3,plaz:4,agu:6.2}};
+const LIN={608:'--c608',613:'--c613','Bus 1':'--o1','Bus 2':'--o2',Zug:'--zug'};
+// Fahrplan
+const z=(h,m)=>h*60+m,std=(a,b,m)=>Array.from({length:b-a+1},(_,i)=>z(a+i,m));
+const WEST=[z(7,31),...[8,9,11,12,13,15,16,17].flatMap(h=>[z(h,1),z(h,31)]),z(10,1),z(14,1),z(18,1),z(19,1)];
+const OSTZ=[...std(7,18,31),...[7,8,9,12,13,14,16,17].map(h=>z(h,1))];
+const KURZ=new Set([8,9,12,13,14,16,17].map(h=>z(h,1)));
+const AN=std(9,18,6),AUS=std(9,18,53),RUND=[1,25,35];   // Runden: Minuten nach Ankunft :06
+const VAR={
+ basis:{n:'Basis',t:'608 und 613 fahren am Dorfkern vorbei. Ihn bedient allein der Ortsbus, und nur bis kurz nach 16 Uhr.',k:'–',f:'Wie heute'},
+ a:{n:'A',t:'Der 613 nutzt seine Wendezeit für drei Runden pro Stunde: Bahnhof, Stradun, Plaz, Aguêl, Bahnhof.',a:1,k:'CHF 23’000–140’000',f:'+0'},
+ b:{n:'B',t:'Der 608 Richtung S-chanf fährt zweimal durch den Kern, vor und nach dem Bahnhof. Das kostet rund 9 Minuten.',o:'B608',k:'CHF 400’000–650’000',f:'+1'},
+ c:{n:'C',t:'Der 608 Richtung S-chanf fährt einmal via Plaz zum Bahnhof. Das kostet rund 4 Minuten und passt in den Umlauf.',o:'C608',k:'CHF 8’000–14’000',f:'+0'},
+ ac:{n:'A + C',t:'Empfehlung: Der 613 verbindet Bahnhof und Kern, der 608 fährt Richtung S-chanf einmal via Plaz.',a:1,o:'C608',k:'CHF 31’000–154’000',f:'+0'}};
+const DIENST=[{n:'Bus 1',c:'--o1',ph:-5,f:[[z(8,55),z(12,40)],[z(13,25),z(16,37)]]},{n:'Bus 2',c:'--o2',ph:15,f:[[z(8,55),z(13,15)],[z(13,55),z(16,30)]]}];
+const MUSTER={west:WEST,ost:OSTZ,ziel:()=>'St. Moritz',dienst:DIENST};   // Beispieltag der Varianten
+const fahrten=(v,t=MUSTER)=>{const V=VAR[v],o=[],f=(n,w,x,z)=>o.push({n,c:LIN[n],h:w,w:W[w],x,z,d:0,a:x+W[w].k[0][0],b:x+W[w].k.at(-1)[0]});
+ t.west.forEach(x=>f('608','HER',x,'Chamues-ch'));t.ost.forEach(x=>f('608',V.o||'HIN',x,KURZ.has(x)?'S-chanf':'Cinuos-chel'));
+ if(!t.leer){AN.forEach(x=>{f('613','AN613',x,'Zuoz Staziun');if(V.a)RUND.forEach(r=>f('613','RUNDE',x+r,'Dorfschlaufe'))});
+ AUS.forEach(x=>f('613','AB613',x,t.ziel(x)))}return o};
+// Echter Kalendertag, d = 'JJJJ-MM-TT', w = Wochentag (0 = So)
+const FEST=new Set(['2026-12-25','2026-12-26','2027-01-01','2027-03-26','2027-03-29','2027-05-06','2027-05-17','2027-08-01']);
+const tag=(d,w)=>{const zw=(a,b)=>d>=a&&d<=b,so=w==0||w==6||FEST.has(d),leer=!zw('2026-11-28','2027-06-04'),D=[];
+ if(zw('2026-12-19','2027-03-13')&&d!='2027-01-16'&&d!='2027-03-01')D.push(zw('2027-01-04','2027-01-22')?{...DIENST[0],f:[[z(8,55),z(16,37)]]}:DIENST[0]);
+ if((zw('2026-12-25','2027-01-03')||zw('2027-01-23','2027-03-13'))&&d!='2027-03-01')D.push(DIENST[1]);
+ return{leer,so,west:leer?[]:so?std(9,18,1):WEST,ost:leer?[]:so?std(8,17,31):OSTZ,ziel:x=>zw('2026-12-25','2027-01-03')&&x>=z(13,53)?'Samedan':'St. Moritz',dienst:D}};
+const ZUEGE=[];for(let h=7;h<20;h++)for(const[m,r,n]of[[11,1,'RE3 Landquart'],[29,1,'R15 Scuol'],[29,-1,'R15 Pontresina'],[50,-1,'RE3 St. Moritz']])ZUEGE.push({x:z(h,m),r,n,d:0});
+
+let v='basis',T=540,an=!matchMedia('(prefers-reduced-motion:reduce)').matches,ganz=false,hs='plaz',alle=false,F=[],P=[],K=1,plan=MUSTER,live=false,heute='',stand=0;
+const ein={608:true,613:true,'Bus 1':true,'Bus 2':true,Zug:true};const ortsbus=()=>ein['Bus 1']||ein['Bus 2'];
+const uhr=m=>{m=Math.floor(m+1e-6);return String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
+const farbe=c=>`background:var(${c});${c=='--o2'?'color:#2a1826':'color:light-dark(#fff,#1d131b)'}`;
+// alle Abfahrten an einer Haltestelle
+const abfahrten=h=>{const o=[];
+ for(const f of F)if(ein[f.n])[].concat(SH[f.h][h]??[]).forEach(m=>o.push({m:f.x+m+f.d,s:f.x+m,d:f.d,p:f.p,n:f.n,c:f.c,z:f.z}));
+ for(const d of plan.dienst)if(ein[d.n])RH.forEach(([id,q],i)=>{if(id==h)for(let m=d.ph+q;m<1200;m+=30)if(d.f.some(([a,b])=>m>=a&&m<b))o.push({m,n:d.n,c:d.c,z:HALT[RH[(i+1)%RH.length][0]][0]})});
+ if(h=='staz'&&ein.Zug)ZUEGE.forEach(a=>o.push({m:a.x+a.d,s:a.x,d:a.d,p:a.p,n:a.n.split(' ')[0],c:'--zug',z:a.n.slice(a.n.indexOf(' ')+1)}));
+ return o.filter(a=>a.m>=420&&a.m<=1170).sort((a,b)=>a.m-b.m)};
+const gross=h=>F.some(f=>ein[f.n]&&(SH[f.h][h]!==undefined||f.h=='AN613'&&h=='staz')),klein=h=>ortsbus()&&RH.some(a=>a[0]==h);
+const linie=(p,c,w,x='')=>`<polyline points="${p.map(q=>q[0]+','+q[1]).join(' ')}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${x}/>`;
+// Kartenausschnitt: Mitte und Massstab (Karteneinheiten pro Pixel)
+const blick={x:0,y:0,k:1},KMIN=.35;let sicht0=false;
+const boxK=b=>Math.max(b[2]/$('svg').clientWidth,b[3]/$('svg').clientHeight),GANZ=[-960,540,2180,1850],DORF=[40,520,1010,1130],kmax=()=>boxK(GANZ)*1.25;
+const passe=()=>{const b=ganz?GANZ:DORF;blick.k=boxK(b);blick.x=b[0]+b[2]/2;blick.y=b[1]+b[3]/2};
+const mitte=()=>{blick.x=Math.min(1250,Math.max(-900,blick.x));blick.y=Math.min(2450,Math.max(520,blick.y))};
+// Zoom um Faktor f, der Kartenpunkt unter (px,py) bleibt stehen
+const zoome=(f,px,py)=>{const s=$('svg'),w=s.clientWidth,h=s.clientHeight;px??=w/2;py??=h/2;const k=Math.min(kmax(),Math.max(KMIN,blick.k*f)),d=blick.k-k;blick.x+=(px-w/2)*d;blick.y+=(py-h/2)*d;blick.k=k;sicht0=true;mitte();malen()};
+let wartet=0;const malen=()=>{wartet||=requestAnimationFrame(()=>{wartet=0;karte();zeichne()})};
+function karte(){
+ const s=$('svg'),w=s.clientWidth,h=s.clientHeight;if(!w)return;
+ if(!sicht0)passe();K=blick.k;const vw=w*K,vh=h*K,x0=blick.x-vw/2,y0=blick.y-vh/2,V=VAR[v],eng=K>4.5;
+ s.setAttribute('viewBox',[x0,y0,vw,vh].join(' '));s.classList.toggle('nah',sicht0);$('plus').disabled=K<=KMIN;$('minus').disabled=K>=kmax();
+ let g=linie(INN,'var(--inn)',70);
+ g+=WEGE.map(p=>linie(p,'var(--road)',Math.max(20,5*K))).join('')+linie(GLEIS,'var(--rail)',5*K)+linie(GLEIS,'var(--land)',2.4*K,`style="stroke-dasharray:${7*K} ${7*K};stroke-linecap:butt"`);
+ if(ortsbus())g+=linie(RING,'var(--o1)',3*K,'opacity=".75"');
+ if(ein[608])g+=linie(HER,'var(--c608)',4.5*K,'opacity=".8"');if(ein[613])g+=linie(AB613,'var(--c613)',2*K);if(ein[608]&&V.o)g+=linie(W[V.o].p,'var(--c608)',6*K,'opacity=".9"');
+ if(V.a&&ein[613])g+=linie(RUNDE,'var(--c613)',(V.o&&ein[608]?2.6:6)*K);
+ g+=Object.entries(HALT).map(([id,[n,p,r,dy,wi,,zwei]])=>{const G=gross(id),k=klein(id),an=id==hs,R=(G?6.5:4)*K,sicht=p[0]>x0+8*K&&p[0]<x0+vw-8*K&&p[1]>y0+8*K&&p[1]<y0+vh-8*K;
+  return`<g class="h" data-h="${id}" role="button" tabindex="${sicht?0:-1}" aria-label="Abfahrten ${n}" ${G||k||an?'':'opacity=".45"'}>${an?`<circle cx="${p[0]}" cy="${p[1]}" r="${R+5*K}" fill="var(--ink)" opacity=".9"/>`:''}<circle cx="${p[0]}" cy="${p[1]}" r="${20*K}" fill="transparent"/><circle class="k" cx="${p[0]}" cy="${p[1]}" r="${R}" fill="var(--bg)" stroke="${G?'var(--ink)':'var(--o1)'}" stroke-width="${(G?3:2)*K}"/>`+(!sicht||eng&&!wi&&!an?'':`<text x="${p[0]+r*13*K}" y="${p[1]+dy*12*K+4*K}" text-anchor="${r>0?'start':'end'}" style="font-size:${(G||an?14.5:13)*K}px;font-weight:${G||an?700:500};stroke:var(--halo);stroke-width:${4*K}px;paint-order:stroke;stroke-linejoin:round">${n}${zwei&&ein[608]?`<tspan x="${p[0]+r*13*K}" dy="${15*K}" font-size="${13*K}">${zwei}</tspan>`:''}</text>`)+'</g>'}).join('');
+ $('fix').innerHTML=g}
+function bus(p,w,n,c,leise){const q=[p[0]-Math.sin(w)*9*K,p[1]+Math.cos(w)*9*K],t=c=='--o2'?'#2a1826':'light-dark(#fff,#1d131b)',b=n.length>3?23:17;
+ return`<g transform="translate(${q[0].toFixed(1)},${q[1].toFixed(1)}) scale(${K})" ${leise?'opacity=".6"':''}>${leise?'':`<path d="M0,-9 L${b+9},0 L0,9Z" fill="var(${c})" stroke="var(--bg)" stroke-width="1.5" transform="rotate(${(w*57.3).toFixed(0)})"/>`}<rect x="${-b}" y="-11" width="${2*b}" height="22" rx="6" fill="var(${c})" stroke="var(--bg)" stroke-width="2"/><text text-anchor="middle" y="5" style="font-size:14px;font-weight:700;fill:${t}">${n}</text></g>`}
+function zug(x,r){const d=T-x;if(Math.abs(d)>2)return'';const a=Math.abs(d)<.35?0:(Math.abs(d)-.35)*Math.sign(d),s=sg+r*a*Math.abs(a)**.35*820,q=[];for(let i=-3;i<=3;i++){const e=s+i*26;if(e>0&&e<wg.d.at(-1))q.push(punkt(wg,e))}return q.length>1?linie(q,'var(--bg)',11*K)+linie(q,'var(--zug)',7.5*K):''}
+function zeichne(){
+ const jetzt=[];let g=ein.Zug?ZUEGE.map(a=>zug(a.x+a.d,a.r)).join(''):'';
+ for(const d of plan.dienst)if(ein[d.n]&&d.f.some(([a,b])=>T>=a&&T<=b)){const o=ort(W.RING,((T-d.ph)%30+30)%30);g+=bus(o.p,o.w,d.n,d.c);jetzt.push([d.n,d.c,'auf der Ortsrunde'])}
+ let f613=0;for(const f of F)if(ein[f.n]&&T>=f.a+f.d&&T<f.b+f.d){const o=ort(f.w,T-f.x-f.d);g+=bus(o.p,o.w,f.n,f.c);if(f.n=='613')f613=1;jetzt.push([f.n,f.c,f.z=='Dorfschlaufe'?'auf der Dorfschlaufe':'nach '+f.z])}
+ const i=plan.leer?-1:AN.findIndex((a,i)=>T>=a&&T<AUS[i]);
+ if(ein[613]&&i>=0&&!f613){g+=bus([775,1400],0,'613','--c613',1);const n=F.filter(f=>f.n=='613'&&f.x+f.d>T).sort((a,b)=>a.x-b.x)[0];jetzt.push(['613','--c613','steht am Bahnhof, fährt '+uhr(n?n.x+n.d:T)])}
+ if(ein.Zug)ZUEGE.forEach(a=>Math.abs(T-a.x-a.d)<1.6&&jetzt.push(['Zug','--zug',a.n]));
+ $('mob').innerHTML=g;$('uhr').textContent=uhr(T);if(document.activeElement!==$('zeit')||an)$('zeit').value=T;
+ $('zeit').setAttribute('aria-valuetext',uhr(T));
+ const s=jetzt.map(([n,c,x])=>`<div><span class="nr" style="${farbe(c)}">${n}</span>${x}</div>`).join('')||'<div>Gerade nichts unterwegs</div>';if($('jetzt')._s!==s)$('jetzt').innerHTML=$('jetzt')._s=s;
+ tafel()}
+const schild=p=>`<span class="nr" style="${farbe(p.c)}">${p.n}</span>`;
+const LEER=()=>plan.leer?'Für heute ist kein Busfahrplan hinterlegt.':T<420||T>1170?'Hinterlegt ist nur der Tagesbetrieb von 7 bis 19.30 Uhr.':P.length?'Heute keine Abfahrt mehr bis 19.30 Uhr':'Hier fährt heute keine der gewählten Linien';
+function tafel(){const t=Math.floor(T+1e-6),k=P.filter(p=>Math.floor(p.m+1e-6)>=t),setz=(i,h)=>{if($(i)._s!==h)$(i).innerHTML=$(i)._s=h};
+ setz('hx',k.slice(0,4).map(p=>`<span>${schild(p)}${uhr(p.s??p.m)}${p.d?` <b class="sp">+${p.d}</b>`:''}</span>`).join('')||`<span>${live&&(T<420||T>1170)?'Fahrplan nur 7–19.30 Uhr hinterlegt':P.length?'heute keine Abfahrt mehr':'keine Abfahrt der gewählten Linien'}</span>`);
+ setz('nx',(alle?P:k.slice(0,6)).map(p=>{const d=Math.floor(p.m+1e-6)-t;return`<div class="${d<0?'weg':''}"><time>${uhr(p.s??p.m)}</time>${p.d?`<b class="sp">+${p.d}</b>`:p.p?'<b class="pk" title="Live: pünktlich">✓</b>':''}${schild(p)}<span>${p.z}</span>${d<0?'':`<em>${d?'in '+d+' Min.':'jetzt'}</em>`}</div>`}).join('')||`<div>${live?LEER():P.length?'Heute keine Abfahrt mehr':'Hier fährt keine der gewählten Linien'}</div>`)}
+// Jetzt-Modus: Uhrzeit und Datum in Zuoz
+const jetztCH=()=>{const q=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Zurich',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'}).formatToParts(new Date()).map(a=>[a.type,a.value]));return{d:`${q.year}-${q.month}-${q.day}`,m:+q.hour*60+ +q.minute+q.second/60,w:new Date(Date.UTC(q.year,q.month-1,q.day)).getUTCDay()}};
+const LAGE=()=>{const o=plan.dienst.map(d=>d.n.slice(4));
+ return(plan.leer?'Für heute ist kein Busfahrplan hinterlegt. ':`${plan.so?'Wochenend- und Feiertagsfahrplan':'Werktagsfahrplan'}, ${o.length?'Ortsbus mit Bus '+o.join(' und '):'heute kein Ortsbus'}. `)+(stand?`Live, Stand ${uhr(stand)}, Ortsbus nach Plan.`:LIVEFAEHIG?'Live-Daten nicht erreichbar, Zeiten nach Plan.':'Zeiten nach Plan, ohne Verspätungen.')};
+// Live-Verspätungen: transport.opendata.ch. In Claude sind fremde Server gesperrt, dort gilt der Plan.
+const LIVEFAEHIG=!window.claude,API='https://transport.opendata.ch/v1/stationboard?limit=30&station=';let uhrwerk=0;
+const min=t=>{const q=/T(\d\d):(\d\d)/.exec(t);return q?+q[1]*60+ +q[2]:-1};
+const holen=async()=>{if(!LIVEFAEHIG||!live||document.hidden)return;try{
+ const[b,g]=await Promise.all(['8587889','8509258'].map(async i=>{const a=await fetch(API+i);if(!a.ok)throw a.status;return(await a.json()).stationboard}));
+ if(!live)return;const ok=e=>e.stop?.departure?.startsWith(heute);
+ for(const e of b.filter(ok)){const m=min(e.stop.departure),f=F.find(f=>f.n==e.number&&f.x==m&&(f.n=='613'?f.h=='AB613':(f.h=='HER')==/Chamues/.test(e.to)));if(f){f.p=e.stop.prognosis?.departure!=null;f.d=Math.max(0,e.stop.delay|0)}}
+ for(const e of g.filter(ok)){const m=min(e.stop.departure),f=ZUEGE.find(f=>f.x==m&&e.to.startsWith(f.n.slice(f.n.indexOf(' ')+1)));if(f){f.p=e.stop.prognosis?.departure!=null;f.d=Math.max(0,e.stop.delay|0)}}
+ stand=jetztCH().m}catch{if(!stand||jetztCH().m-stand>5){stand=0;F.concat(ZUEGE).forEach(f=>{f.d=0;f.p=false})}}neu()};
+const tick=()=>{const q=jetztCH();T=q.m;if(q.d!=heute){heute=q.d;plan=tag(q.d,q.w);F=[];ZUEGE.forEach(a=>{a.d=0;a.p=false});$('datum').textContent=new Date(q.d+'T12:00').toLocaleDateString('de-CH',{weekday:'short',day:'numeric',month:'long'});neu()}else zeichne()};
+const an1=()=>{live=true;an=false;v='basis';heute='';knopf();tick();holen();clearInterval(uhrwerk);uhrwerk=setInterval(holen,60000)};
+const aus=()=>{live=false;plan=MUSTER;stand=0;F=[];clearInterval(uhrwerk);ZUEGE.forEach(a=>{a.d=0;a.p=false});T=Math.min(1170,Math.max(420,T))};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&live){tick();holen()}});
+function neu(){const V=VAR[v],alt=F;F=fahrten(v,plan);if(live)F.forEach(f=>{const a=alt.find(q=>q.n==f.n&&q.h==f.h&&q.x==f.x);if(a){f.d=a.d;f.p=a.p}});P=abfahrten(hs);document.body.classList.toggle('jetzt',live);$('live').setAttribute('aria-pressed',live);const N=HALT[hs][0],B=P.filter(p=>p.c!='--zug');
+ $('var').innerHTML=Object.entries(VAR).map(([k,a])=>`<button id="v-${k}" data-v="${k}" aria-pressed="${!live&&k==v}">${a.n}</button>`).join('');$('txt').textContent=live?LAGE():V.t;
+ $('band').innerHTML=P.map(p=>`<i style="left:${(p.m-420)/7.5}%;background:${{'--o1':'#3dbb78','--o2':'#f5c518','--c613':'#ff7d45','--c608':'#e3a6d2','--zug':'#ff8b94'}[p.c]}"></i>`).join('');
+ $('hn').textContent=N;$('nt').textContent='Abfahrten '+N;$('hi').textContent=HALT[hs][5]||'';$('alle').textContent=alle?'Nur die nächsten':'Alle Abfahrten des Tages';$('alle').setAttribute('aria-expanded',alle);
+ $('lin').innerHTML=Object.entries(LIN).map(([n,c])=>`<button data-l="${n}" aria-pressed="${ein[n]}" style="--f:var(${c});${farbe(c)}">${n}</button>`).join('');
+ $('zahl').innerHTML=[[B.length,'Busabfahrten '+N],[B.length?uhr(B.at(-1).m):'–','letzter Bus ab '+N],...(live?[]:[[V.k,'Mehrkosten pro Jahr, Schätzung'],[V.f,'zusätzliche Fahrzeuge']])].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+ karte();zeichne()}
+const knopf=()=>{$('play').innerHTML=an?'<svg viewBox="0 0 24 24"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg>':'<svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg>';$('play').setAttribute('aria-label',an?'Pause':'Abspielen')};
+$('var').onclick=e=>{const k=e.target.dataset.v;if(k){if(live)aus();v=k;neu();$('v-'+k).focus({preventScroll:true})}};
+$('live').onclick=()=>{if(live){aus();neu()}else an1()};
+$('play').onclick=()=>{an=!an;if(an&&T>=1170)T=420;knopf()};
+$('zeit').oninput=e=>{T=+e.target.value;zeichne()};
+$('zoom').onclick=()=>{ganz=!ganz;sicht0=false;$('zoom').textContent=ganz?'Dorfkern':'Übersicht';karte();zeichne()};
+$('lin').onclick=e=>{const n=e.target.dataset.l;if(n){ein[n]=!ein[n];neu();document.querySelector(`[data-l="${n}"]`).focus({preventScroll:true})}};
+$('plus').onclick=()=>zoome(1/1.5);$('minus').onclick=()=>zoome(1.5);
+$('svg').addEventListener('wheel',e=>{e.preventDefault();const b=$('svg').getBoundingClientRect();zoome(Math.exp(Math.max(-60,Math.min(60,e.deltaY*(e.deltaMode?20:1)))*(e.ctrlKey?.012:.004)),e.clientX-b.left,e.clientY-b.top)},{passive:false});
+const fin=new Map();let zog=false,weit=0;
+$('svg').onpointerdown=e=>{if(!fin.size){zog=false;weit=0}fin.set(e.pointerId,[e.clientX,e.clientY])};
+addEventListener('pointermove',e=>{const a=fin.get(e.pointerId);if(!a)return;const n=[e.clientX,e.clientY];
+ if(fin.size==1){if(e.pointerType=='touch'&&!sicht0)return;weit+=Math.hypot(n[0]-a[0],n[1]-a[1]);if(weit>6){zog=true;$('svg').classList.add('zieht');blick.x-=(n[0]-a[0])*blick.k;blick.y-=(n[1]-a[1])*blick.k;sicht0=true;mitte();malen()}}
+ else if(fin.size==2){zog=true;const o=[...fin].find(q=>q[0]!=e.pointerId)[1],b=$('svg').getBoundingClientRect(),d=(p,q)=>Math.max(20,Math.hypot(p[0]-q[0],p[1]-q[1]));
+  blick.x-=(n[0]-a[0])/2*blick.k;blick.y-=(n[1]-a[1])/2*blick.k;zoome(d(a,o)/d(n,o),(n[0]+o[0])/2-b.left,(n[1]+o[1])/2-b.top)}
+ fin.set(e.pointerId,n)});
+for(const x of['pointerup','pointercancel'])addEventListener(x,e=>{fin.delete(e.pointerId);if(!fin.size)$('svg').classList.remove('zieht')});
+// zwei Finger gehören der Karte, auch wenn einer davon scrollen dürfte
+$('svg').addEventListener('touchmove',e=>{if(e.touches.length>1&&e.cancelable)e.preventDefault()},{passive:false});
+const waehle=e=>{if(e.type=='click'&&zog)return;const h=e.target.closest?.('[data-h]')?.dataset.h;if(h){hs=h;neu();return h}};
+$('fix').onclick=waehle;$('fix').onkeydown=e=>{if(e.key=='Enter'||e.key==' '){const h=waehle(e);if(h){e.preventDefault();document.querySelector(`[data-h="${h}"]`).focus()}}};
+$('alle').onclick=()=>{alle=!alle;neu()};
+const ro=new ResizeObserver(()=>{karte();zeichne()});
+let l=0,lt=0;const lauf=n=>{const d=Math.min(.1,(n-l)/1000);l=n;if(live){if(n-lt>250){lt=n;tick()}}else if(an){T+=d*$('tempo').value;if(T>=1170){T=1170;an=false;knopf()}zeichne()}requestAnimationFrame(lauf)};
+const start=d=>{if(d?.v=='heute')d.v='basis';if(d&&VAR[d.v]){v=d.v;T=d.T;Object.assign(ein,d.ein);if(d.blick){Object.assign(blick,d.blick);sicht0=d.sicht0}if(HALT[d.hs])hs=d.hs;ganz=d.ganz;an=d.an;$('tempo').value=d.s;$('zoom').textContent=ganz?'Dorfkern':'Übersicht'}knopf();if(d?.live||location.hash=='#jetzt-modus')an1();else neu();ro.observe($('svg'));requestAnimationFrame(lauf)};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({live,v,T,ein,hs,ganz,blick,sicht0,an,s:$('tempo').value}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
