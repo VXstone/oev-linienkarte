@@ -99,7 +99,7 @@ jobs:
         if: steps.pbfcache.outputs.cache-hit != 'true'
         run: |
           mkdir -p data/raw
-          curl -fL --retry 3 -o data/raw/switzerland.osm.pbf "$PBF_URL"
+          curl -fL --retry 8 --retry-all-errors --retry-delay 30 -o data/raw/switzerland.osm.pbf "$PBF_URL"      # am 28.12.2026 scheiterte der Lauf an einem kurzen Ausfall
           ls -lh data/raw
 
       # Der Auszug Schweiz endet an der Grenze. Fehlende Wege der Linien (Rafz–Neuhausen, Léman Express …) aus den

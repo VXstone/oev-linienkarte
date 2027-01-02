@@ -23,6 +23,7 @@ import re
 import unicodedata
 
 from bahnersatz import zusammen
+from einrichtung import Gitter
 from seilbahnen import KURZ
 
 FANG = {"train": 600, "metro": 250, "tram": 200, "bus": 250, "ferry": 500, "funi": 400, "seil": 600}
@@ -304,8 +305,8 @@ def regelfahrplan(bahnen, quellen):
     return out
 
 
-def richtung(c, stuecke):
-    """1 = Abschnitt liegt auf einer Schlaufe, die in Zeichenrichtung gefahren wird, 2 = umgekehrt, 0 = nicht oder unklar"""
+def richtung(c, G):
+    """1 = Abschnitt liegt auf einem Stück, das nur in Zeichenrichtung gefahren wird, 2 = umgekehrt, 0 = nicht oder unklar (G: Gitter der Stücke)"""
     ja = nein = n = 0
     for a, b in zip(c, c[1:]):
         l = m(a, b)
@@ -317,7 +318,7 @@ def richtung(c, stuecke):
             p = (a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f)
             n += 1
             hin = her = False
-            for x1, y1, x2, y2 in stuecke:
+            for (x1, y1), (x2, y2) in G.nahe(p, 20):
                 ux, uy, vx, vy = (x2 - x1) * 76000, (y2 - y1) * 111000, (p[0] - x1) * 76000, (p[1] - y1) * 111000
                 q = ux * ux + uy * uy
                 if not q:
@@ -408,11 +409,12 @@ def main():
         for x in li.values():
             x.ohne_halt, x.quelle = ohne_halt, d.name if d.name in quellen else None
         alle += [(x, namen, i) for i, x in li.items()]
-        # Fahrtrichtung in Schlaufen aus OSM: Der Fahrplan nennt nur die Halte, der kürzeste Weg führt sonst auf der falschen Seite durch
+        # Fahrtrichtung in Schlaufen und auf getrennten Hin- und Rückwegen aus OSM: Der Fahrplan nennt nur die Halte, der kürzeste Weg führt sonst auf der falschen Seite durch
         # die Schlaufe (STI 3 Heimberg Bahnhof – Dornhalde)
-        for i in li.keys() & SL.keys():
+        for i in sorted(li.keys() & SL.keys()):
+            G = Gitter([((x1, y1), (x2, y2)) for x1, y1, x2, y2 in SL[i]])
             for k in li[i].kanten:
-                q = richtung(geo[k], SL[i])
+                q = richtung(geo[k], G)
                 if q:
                     osm_ri[d.name, k, i] = q
                     li[i].gegen.add((k, 2 - q))

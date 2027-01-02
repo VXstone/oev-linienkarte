@@ -4,7 +4,9 @@ Aufruf: python pipeline/schlaufen.py routen.osm.pbf data/work/schlaufen.json [--
 
 Eine Schlaufe ist ein Stück, bei dem die Linie an denselben Punkt zurückkommt, ohne denselben Weg zurückzufahren: Stichfahrt mit
 Schlaufe am Ende (354 in Schneisingen Oberdorf) oder Endschlaufe (Hinfahrt und Rückfahrt aneinandergehängt). Behalten wird nur, was
-alle Varianten der Linie gleich herum fahren. Ergebnis: {Linie: [[lon1, lat1, lon2, lat2], …]}, gerichtet.
+alle Varianten der Linie gleich herum fahren. Dazu alle Stücke, auf denen Hin- und Rückweg getrennt sind (einrichtung.py); bei Linien aus
+dem Fahrplan stehen sie in lines.json («richtung»). Ergebnis: {Linie: [[lon1, lat1, lon2, lat2], …]}, gerichtet; Stücke, die gleich daneben in
+beiden Richtungen befahren werden, stehen in beiden Richtungen darin und verhindern dort einen Pfeil.
 """
 import argparse
 import collections
@@ -13,6 +15,8 @@ import math
 import pathlib
 
 import osmium
+
+from einrichtung import aus_text, einrichtung
 
 MIN_M, MAX_M = 120, 4000
 
@@ -73,11 +77,12 @@ def main():
     ap.add_argument("ziel")
     ap.add_argument("--teile", default="web/data/teile")
     a = ap.parse_args()
-    linien = collections.defaultdict(set)
+    linien, plan = collections.defaultdict(set), collections.defaultdict(set)
     for f in sorted(pathlib.Path(a.teile).glob("*/lines.json")):
         for i, L in json.load(open(f, encoding="utf-8")).items():
             if L["mode"] not in ("train", "funi", "seil", "ferry"):
                 linien[i] |= {int(r) for r in L.get("relationen") or ()}
+                plan[i].update(aus_text(L.get("richtung")))
     soll = set().union(*linien.values())
     W, P, R = {}, {}, {}
     for o in osmium.FileProcessor(a.pbf).with_locations():
@@ -102,7 +107,7 @@ def main():
                 k = k[::-1]
             ks.append(k)
         K[r] = ks
-    erg = {}
+    erg, dazu = {}, 0
     for i, rs in linien.items():
         ks = [k for r in rs for k in K.get(r, ())]
         gefahren = {q for k in ks for q in zip(k, k[1:])}
@@ -113,12 +118,14 @@ def main():
             for s in rs:
                 if r != s and K.get(r) and K.get(s) and K[r][-1][-1] == K[s][0][0]:
                     ring.update(schlaufen(K[r][-1] + K[s][0][1:], P))
-        gut = [[*P[x], *P[y]] for x, y in ring if (y, x) not in gefahren]
+        nur, daneben = einrichtung([[P[x] for x in k] for k in ks])
+        dazu += bool(nur)
+        gut = [[*a, *b] for a, b in sorted({(P[x], P[y]) for x, y in ring if (y, x) not in gefahren} | nur | daneben | plan[i])]
         if gut:
             erg[i] = [[round(v, 6) for v in g] for g in gut]
     pathlib.Path(a.ziel).parent.mkdir(parents=True, exist_ok=True)
     json.dump(erg, open(a.ziel, "w"), separators=(",", ":"))
-    print(f"Schlaufen: {len(erg)} von {len(linien)} Linien mit eindeutiger Fahrtrichtung; {len(R)} von {len(soll)} OSM-Linien gelesen, {verkehrt} Folgen umgedreht")
+    print(f"Schlaufen: {len(erg)} von {len(linien)} Linien mit eindeutiger Fahrtrichtung, davon {dazu} mit getrenntem Hin- und Rückweg in OSM und {sum(map(bool, plan.values()))} aus dem Fahrplan; {len(R)} von {len(soll)} OSM-Linien gelesen, {verkehrt} Folgen umgedreht")
 
 
 if __name__ == "__main__":

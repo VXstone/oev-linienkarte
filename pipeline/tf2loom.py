@@ -35,6 +35,7 @@ except ImportError:   # nur Farben neu verteilen (farben_neu.py) geht auch ohne
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from bahnwege import entwirren, logisch  # noqa: E402
+from einrichtung import als_text, einrichtung  # noqa: E402
 
 MODES = {
     "train": "train",
@@ -638,6 +639,7 @@ def main():
     if paare := gegenzuege(net):
         print("Gegenzüge zusammengelegt:", ", ".join(paare), file=sys.stderr)
     cluster = line_clusters(net, modes, aliases)
+    fahrwege = collections.defaultdict(list)      # Linien aus dem Fahrplan: Fahrwege in Fahrtrichtung
     for rid, r in net.routes.items():
         mode = MODES.get(r.route_type)
         if mode not in modes or r.geometry is None:
@@ -673,6 +675,8 @@ def main():
         L["relationen"].append(rid)
         if (who, ref) in zusatz:
             L["link"] = zusatz[who, ref]["quelle"]
+        if rid < -1_000_000 and isinstance(r.geometry, LineString):
+            fahrwege[lid].append([(round(x, 6), round(y, 6)) for x, y in r.geometry.coords])
         L["verlauf"] = "Fahrplan" if all(x < -1_000_000 for x in L["relationen"]) else "OSM"   # siehe fahrplan_linien.py
         # erster und letzter Halt: bei Wendeschlaufen ist die Endstation im Graph nicht als Ende erkennbar
         for st in {id(h): h for h in (r.stops or [])[:1] + (r.stops or [])[-1:]}.values():
@@ -732,6 +736,11 @@ def main():
                     feats.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": [list(c) for c in cs]},
                                   "properties": {"id": f"e{rid}_{i}_{k}_{j}", "from": knoten[cs[0]], "to": knoten[cs[-1]],
                                                  "lines": [{"id": lid, "label": ref, "color": L["color"]}]}})
+
+    for lid, folgen in fahrwege.items():      # für die Pfeile, siehe schlaufen.py
+        nur, daneben = einrichtung(folgen)
+        if nur:
+            lines[lid]["richtung"] = als_text(nur | daneben)
 
     # Farbe einer Linie überall gleich (erste bekannte gewinnt)
     for f in feats:

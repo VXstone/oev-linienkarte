@@ -154,7 +154,9 @@ grenzüberschreitende Linien und die TPG bleiben im Schweizer Teil.
 und legt sie auf die OSM-Strassen, Teil `flix`. Die Flix-Linien aus OSM fallen weg (Regel in `config/teilregionen.json`).
 
 **Fahrtrichtung in Schlaufen:** Der Fahrplan nennt nur die Halte. Wie herum eine Schlaufe gefahren wird, liest
-`pipeline/schlaufen.py` aus der Reihenfolge der Wege in den OSM-Linien; `takt.py` setzt danach die Pfeile (`einweg`).
+`pipeline/schlaufen.py` aus der Reihenfolge der Wege in den OSM-Linien; `takt.py` setzt danach die Pfeile (`einweg`). Dasselbe gilt überall, wo
+Hin- und Rückweg getrennt sind (`pipeline/einrichtung.py`: 602 bei Celerina). Linien aus dem Fahrplan bringen ihre Richtung aus dem gerechneten
+Fahrweg mit (Feld `richtung` in lines.json, aus `tf2loom.py`).
 
 **Einseitig bediente Haltestellen:** Fahren Kurse einer Linie in der Gegenrichtung ohne Halt vorbei, steht im Haltesymbol ein Pfeil
 (ab Zoom 14,5, wenn alle sichtbaren Linien dort gleich halten) und beim Antippen «hält nur Richtung …» (`einseitig` in takt.json).
