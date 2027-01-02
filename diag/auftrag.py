@@ -13,3 +13,4 @@ for l,f in F.items():
     a,b=einrichtung(f)
     if a: out[l]=als_text(a|b)
 json.dump(out,open("diag/plan.json","w"));print(len(F),"Linien aus dem Fahrplan,",len(out),"mit Richtung")
+#2
