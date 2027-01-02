@@ -14,7 +14,6 @@ steht, gilt wieder OSM.
 | AFA | 242 | neu (fehlt in OSM) | 0% | Kandersteg, Bahnhof – Kandersteg, Talstat. Oeschinen |
 | AFA | 275 | neu (fehlt in OSM) | 0% | Matten i.S., Dorf – St. Stephan, Lengebrand |
 | AFA | M45 | neu (fehlt in OSM) | 0% | Adelboden, Post – Spiez, Bahnhof |
-| ARAG | 66 | ersetzt (OSM veraltet) | 14% | Sursee, Bahnhof – Willisau, Rossgassmoos |
 | ARAG | N60 | neu (fehlt in OSM) | 0% | Grosswangen, Post – Rothenburg Station, Bhf. West |
 | ARAG | N63 | neu (fehlt in OSM) | 0% | Sursee, Bahnhof – Willisau, Käppelimatt |
 | ASm | M12 | neu (fehlt in OSM) | 0% | Bern, Bahnhof – Langenthal, Tell/Kantonalbank |
@@ -26,7 +25,7 @@ steht, gilt wieder OSM.
 | BLAG | M14 | neu (fehlt in OSM) | 0% | Hasle-Rüegsau, Bahnhof – Sumiswald, Post |
 | BLAG | M20 | neu (fehlt in OSM) | 0% | Langnau i.E., Bahnhof – Trubschachen, Bahnhof |
 | BOS | 435 | neu (fehlt in OSM) | 0% | Heiligkreuz (Mels), Untergasse – Wangs, Talstation Pizolbahn |
-| BOS | 700 | neu (fehlt in OSM) | 0% | Wil SG, Bahnhof – Wil SG, Gruben |
+| BOS | 700 | nicht gezeichnet (Rufbus in der Fläche) | 0% | Wil SG, Bahnhof – Wil SG, Gruben |
 | BOS | N32 | neu (fehlt in OSM) | 0% | Heerbrugg, Bahnhof – Sennwald, Post |
 | BOS | N50 | neu (fehlt in OSM) | 0% | Gossau SG, Bahnhof – Sulgen, Bahnhof |
 | BOS | N8 | neu (fehlt in OSM) | 0% | Ermatingen, Bahnhof – Kreuzlingen, Bahnhof |
@@ -45,12 +44,7 @@ steht, gilt wieder OSM.
 | Bernmobil | M85 | neu (fehlt in OSM) | 0% | Bern, Bahnhof – Bern, Brünnenstrasse |
 | Bernmobil | M87 | neu (fehlt in OSM) | 0% | Bern, Bahnhof – Wahlendorf, Wendeplatz |
 | BuS | 12 | neu (fehlt in OSM) | 0% | Chur, Bahnhofplatz – Domat/Ems, Marchesa |
-| BuS | 2 | ersetzt (OSM veraltet) | 0% | Chur, Lachen – Chur, Kalchbühl |
-| BuS | 30 | neu (fehlt in OSM) | 0% | Chur, Austrasse – Trimmis, Deutsche Strasse |
-| BuS | 31 | neu (fehlt in OSM) | 0% | Haldenstein, Usserdorfstrasse – Chur, Austrasse |
-| BuS | 32 | neu (fehlt in OSM) | 0% | Chur, Austrasse – Chur, Hof Masans |
 | BuS | 39 | neu (fehlt in OSM) | 0% | Grüsch, Talstation Danusa – Schiers, Hinterdorf |
-| BuS | 6 | ersetzt (OSM veraltet) | 3% | Chur, Kleinwaldegg – Chur, City West |
 | BuS | 610 | neu (fehlt in OSM) | 0% | Maloja, Posta – Pontresina, Bahnhof |
 | BuS | 611 | neu (fehlt in OSM) | 0% | Samedan, Bahnhof – S-chanf, Chesa cumünela |
 | BuS | 83 | neu (fehlt in OSM) | 0% | Felsberg, Post – Tamins, Oberdorf |
@@ -98,15 +92,10 @@ steht, gilt wieder OSM.
 | PostAuto AG | 191 | ersetzt (OSM veraltet) | 40% | Lenzerheide/Lai, Clavadoiras – Lenzerheide/Lai, Clavadoiras |
 | PostAuto AG | 218 | neu (fehlt in OSM) | 0% | Pany, Dorf – Schiers, Bahnhof |
 | PostAuto AG | 270 | neu (fehlt in OSM) | 0% | Boltigen, Bahnhof – Zweisimmen, Bahnhof Ost |
-| PostAuto AG | 30 | neu (fehlt in OSM) | 0% | Chur, Austrasse – Untervaz, Giesacker |
-| PostAuto AG | 314 | ersetzt (OSM veraltet) | 16% | Stans, Bahnhof – Emmetten, Post |
-| PostAuto AG | 315 | neu (fehlt in OSM) | 0% | Stans, Bahnhof – Ennetbürgen, Dorf |
-| PostAuto AG | 316 | neu (fehlt in OSM) | 0% | Ennetbürgen, Dorf – Stans, Bahnhof |
-| PostAuto AG | 33 | ersetzt (OSM veraltet) | 36% | Kriens, Busschleife – Adligenswil, Widspüel |
 | PostAuto AG | 384 | neu (fehlt in OSM) | 0% | Palézieux-Village, centre – St-Martin FR, village |
 | PostAuto AG | 411 | ersetzt (OSM veraltet) | 42% | Sierre/Siders, gare routière – Sion, poste/gare |
 | PostAuto AG | 440 | ersetzt (OSM veraltet) | 49% | Echallens, gare – Moudon, gare |
-| PostAuto AG | 443 | ersetzt (OSM veraltet) | 29% | Lugano, Autosilo Balestra – Tesserete, Stazione |
+| PostAuto AG | 443 | ersetzt (OSM veraltet) | 31% | Lugano, Autosilo Balestra – Tesserete, Stazione |
 | PostAuto AG | 460 | neu (fehlt in OSM) | 0% | Villaz-St-Pierre, gare – Avry-Matran, gare |
 | PostAuto AG | 462 | ersetzt (OSM veraltet) | 34% | Romont FR, gare – Avry-Matran, gare |
 | PostAuto AG | 474 | neu (fehlt in OSM) | 0% | Rabius-Surrein, staziun – Rabius-Surrein, staziun |
@@ -121,8 +110,8 @@ steht, gilt wieder OSM.
 | PostAuto AG | 564 | neu (fehlt in OSM) | 0% | Granges-près-Marnand, gare – Sédeilles, village |
 | PostAuto AG | 565 | neu (fehlt in OSM) | 0% | Granges-près-Marnand, gare – Lucens, gare |
 | PostAuto AG | 57 | neu (fehlt in OSM) | 0% | Uetendorf, Bahnhof – Uetendorf, Bahnhof |
-| PostAuto AG | 571 | ersetzt (OSM veraltet) | 6% | Fétigny, Pré de Ville – Payerne, Grandes Rayes |
-| PostAuto AG | 572 | ersetzt (OSM veraltet) | 1% | Payerne, hôpital – Payerne, Aéropôle |
+| PostAuto AG | 571 | ersetzt (OSM veraltet) | 2% | Fétigny, Pré de Ville – Payerne, Grandes Rayes |
+| PostAuto AG | 572 | ersetzt (OSM veraltet) | 0% | Payerne, hôpital – Payerne, Aéropôle |
 | PostAuto AG | 577 | neu (fehlt in OSM) | 0% | Thusis, Bahnhof – Bivio, posta |
 | PostAuto AG | 58 | neu (fehlt in OSM) | 0% | Uetendorf, Bahnhof – Uetendorf, Bahnhof |
 | PostAuto AG | 590 | neu (fehlt in OSM) | 0% | Blatten (Lötschen),Weissenried – Fafleralp |
@@ -141,7 +130,6 @@ steht, gilt wieder OSM.
 | PostAuto AG | 709 | neu (fehlt in OSM) | 0% | Li Curt, Prada – S. Carlo GR, Privilasco |
 | PostAuto AG | 715 | neu (fehlt in OSM) | 0% | St-George, village – Allaman, gare |
 | PostAuto AG | 845 | neu (fehlt in OSM) | 0% | Gimel, La Vernette – Rolle, gare nord |
-| PostAuto AG | 936 | neu (fehlt in OSM) | 0% | Weinfelden, Bahnhof – Weinfelden, Muggenwinkel |
 | PostAuto AG | E | neu (fehlt in OSM) | 0% | Bülach, Bahnhof – Bülach, Kantonsschule |
 | PostAuto AG | M16 | neu (fehlt in OSM) | 0% | Bern, Bahnhof – Riggisberg, Post |
 | PostAuto AG | M26 | neu (fehlt in OSM) | 0% | Thun, Bahnhof – Oey-Diemtigen, Bahnhof |
@@ -180,7 +168,7 @@ steht, gilt wieder OSM.
 | Raron-Unterbäch | 529 | neu (fehlt in OSM) | 0% | Unterbäch (Bergstation) – Ergisch, Dorf |
 | RhB | 33 | neu (fehlt in OSM) | 0% | Landquart, Bahnhof – Davos Platz, Bahnhof |
 | RhB | 35 | neu (fehlt in OSM) | 0% | Chur, Bahnhofplatz – Landquart, Bahnhof |
-| RhB | 40 | neu (fehlt in OSM) | 0% | Chur, Bahnhofplatz – Arosa, Bahnhof |
+| RhB | 40 | neu (fehlt in OSM) | 0% | Arosa, Bahnhof – Chur, Bahnhofplatz |
 | RhB | 570 | neu (fehlt in OSM) | 0% | Thusis, Bahnhof – Bergün/Bravuogn, staziun |
 | RhB | 613 | neu (fehlt in OSM) | 0% | Zuoz, staziun – St. Moritz, Bahnhof |
 | RhB | 702 | ersetzt (OSM veraltet) | 20% | Poschiavo, Stazione – Tirano, Stazione |
@@ -198,7 +186,6 @@ steht, gilt wieder OSM.
 | SZU | E | neu (fehlt in OSM) | 0% | Wädenswil, Schmiedstube – Hütten, Schöntal |
 | Sesselbahn Fatschel - Triemel | 43 | neu (fehlt in OSM) | 0% | Pagig, Dorf – St. Peter Fatschel, Hochwang |
 | Stalden-Gspon | 517 | neu (fehlt in OSM) | 0% | Staldenried, Z'Furrersch Hüs – Staldenried, Räbwier |
-| TL | 5 | neu (fehlt in OSM) | 0% | Lausanne, Flon – Renens VD, gare |
 | TL | N1 | neu (fehlt in OSM) | 0% | Le Mont-sur-L., Grand-Mont – Lausanne, St-François |
 | TL | N2 | neu (fehlt in OSM) | 0% | Lausanne, Vers-chez-les-Blanc – Lausanne, St-François |
 | TL | N3 | neu (fehlt in OSM) | 0% | Lausanne, Praz-Séchaud – Lausanne, St-François |
@@ -236,17 +223,12 @@ steht, gilt wieder OSM.
 | TPC | 165 | neu (fehlt in OSM) | 0% | Gryon, La Cergnat – Alpe des Chaux, Frience |
 | TPC | 81 | kein Fahrweg gefunden | 32% | Val-d'Illiez, gare – Les Crosets, télésièges |
 | TPC | 82 | entfernt (im Fahrplan nicht mehr vorhanden) | – |  |
-| TPG | 30+ | neu (fehlt in OSM) | 0% | Genève, gare Cornavin – Hermance, village |
-| TPG | 30 | neu (fehlt in OSM) | 0% | Genève, Rive – Hermance, village |
 | TPG | 34 | ersetzt (OSM veraltet) | 0% | Choulex, village – Chêne-Bougeries, Conches place |
-| TPG | 35+ | neu (fehlt in OSM) | 0% | Genève, gare Cornavin – Veigy, douane (F) |
-| TPG | 35 | neu (fehlt in OSM) | 0% | Genève, Rive – Veigy, douane (F) |
-| TPG | 36 | neu (fehlt in OSM) | 0% | Gy, temple – Genève, Rive |
+| TPG | 35+ | ersetzt (OSM veraltet) | 0% | Genève, gare Cornavin – Veigy, douane (F) |
 | TPG | 41 | ersetzt (OSM veraltet) | 20% | Carouge GE, Tours – Chêne-Bourg, gare |
 | TPG | 54 | ersetzt (OSM veraltet) | 0% | Vernier, Parfumerie – Versoix, Centre sportif |
 | TPG | 55 | ersetzt (OSM veraltet) | 4% | Genève-Aéroport, Terminal – Chavannes-des-Bois |
 | TPG | 71 | ersetzt (OSM veraltet) | 0% | Meyrin, Citadelle – Satigny, gare |
-| TPG | 76 | ersetzt (OSM veraltet) | 0% | Confignon, croisée – Athenaz, école |
 | TPG | 84 | neu (fehlt in OSM) | 0% | Plan-les-Ouates, ZIPLO – Viry, église |
 | TPG | A1 | neu (fehlt in OSM) | 0% | Carouge GE, Rondeau – Grand-Saconnex, Fret |
 | TPG | A2 | neu (fehlt in OSM) | 0% | Genève, Nations – Genève-Aéroport, Terminal |
@@ -269,20 +251,8 @@ steht, gilt wieder OSM.
 | Trägerverein Historische Postautos | 272 | neu (fehlt in OSM) | 0% | Langnau i.E., Bahnhof – Biglen, Bahnhof |
 | VBD | 305 | neu (fehlt in OSM) | 0% | Davos Dorf, Seehofseeli – Davos Dorf, Pischabahn |
 | VBD | N31 | neu (fehlt in OSM) | 0% | Klosters Platz, Bahnhof – Davos Wolfgang (Bus) |
-| VBD | N34 | neu (fehlt in OSM) | 0% | Davos Dorf, Bahnhof – Davos Dischma, Dürrboden |
-| VBL | 10 | entfernt (im Fahrplan nicht mehr vorhanden) | – |  |
-| VBL | 12 | ersetzt (OSM veraltet) | 0% | Kriens, Busschleife – Emmenbrücke, Bahnhof Süd |
-| VBL | 16 | entfernt (im Fahrplan nicht mehr vorhanden) | – |  |
-| VBL | 19 | entfernt (im Fahrplan nicht mehr vorhanden) | – |  |
-| VBL | 20 | ersetzt (OSM veraltet) | 3% | Meggen, Tschädigen – Horw, Ennethorw |
-| VBL | 21 | ersetzt (OSM veraltet) | 0% | Ebikon, Bahnhof – Emmenbrücke, Bahnhof Süd |
-| VBL | 24 | entfernt (im Fahrplan nicht mehr vorhanden) | – |  |
-| VBL | 3 | ersetzt (OSM veraltet) | 2% | Luzern, Büttenenhalde – Luzern, Gasshof |
-| VBL | 31 | neu (fehlt in OSM) | 0% | Kriens, Pilatusbahn – Horw, Spitz |
-| VBL | 32 | neu (fehlt in OSM) | 0% | Kriens, Sidhalde – Luzern, Bahnhof |
-| VBL | 4 | ersetzt (OSM veraltet) | 0% | Luzern, Würzenbach – Luzern, Gasshof |
-| VBL | 5 | ersetzt (OSM veraltet) | 0% | Luzern, Hubelmatt – Luzern, Bahnhof |
-| VBL | 8 | ersetzt (OSM veraltet) | 6% | Luzern, Hirtenhof – Luzern, Friedental |
+| VBD | N34 | nicht gezeichnet (Rufbus in der Fläche) | 0% | Davos Dorf, Bahnhof – Davos Dischma, Dürrboden |
+| VBL | 5 | neu (fehlt in OSM) | 0% | Luzern, Hubelmatt – Luzern, Bahnhof |
 | VBL | 9 | neu (fehlt in OSM) | 0% | Luzern Littau, Bahnhof – Luzern, Matthof |
 | VBL | N1 | neu (fehlt in OSM) | 0% | Obernau, Dorf – Perlen, Fabrik |
 | VBL | N13 | neu (fehlt in OSM) | 0% | Luzern, Gasshof – Luzern, Bahnhof |
@@ -298,7 +268,6 @@ steht, gilt wieder OSM.
 | VBSH | 41 | neu (fehlt in OSM) | 0% | Siblingen, Am Stei – Siblingen, Randenhaus |
 | VBSH | 42 | neu (fehlt in OSM) | 0% | Hemmental, Dorfplatz – Hemmental, Mäserich (Randen) |
 | VBSH | 8R | neu (fehlt in OSM) | 0% | Schaffhausen, Bahnhof – Schaffhausen, Im Freien |
-| VBSH | N77 | ersetzt (OSM veraltet) | 44% | Schaffhausen, Bahnhof – Trasadingen, Langwis |
 | VBZ | 315 | neu (fehlt in OSM) | 0% | Spreitenbach, Glattler – Kindhausen AG |
 | VBZ | E | neu (fehlt in OSM) | 0% | Zürich Oerlikon, Bahnhof Ost – Zürich, ETH/Universitätsspital |
 | VMCV | 208 | ersetzt (OSM veraltet) | 6% | Chailly-Montreux, Poneyre – La Tour-de-Peilz, centre |
@@ -404,12 +373,6 @@ Diese Linien kennt der Fahrplan an diesem Ort nicht. Sie bleiben auf der Karte.
 - BOGG EV9: Bus EV9: Olten → Sissach
 - BOGG EV9: Bus EV9: Sissach → Olten
 - BOGG S23: Bus S23: Däniken → Dulliken → Däniken
-- BOS 335: Bus 335: Altstätten SG → Büchel bei Rüthi (Rheintal)
-- BOS 335: Bus 335: Altstätten SG → Oberriet SG
-- BOS 335: Bus 335: Altstätten SG, Bahnhof → Stadt
-- BOS 335: Bus 335: Altstätten SG, Stadt → Bahnhof
-- BOS 335: Bus 335: Büchel bei Rüthi (Rheintal) → Altstätten SG
-- BOS 335: Bus 335: Oberriet SG → Altstätten SG
 - BOS 403: Bus 403: Buchserberg, Berghaus → Buchs SG → Räfis, Bäckereistrasse
 - BOS 403: Bus 403: Räfis, Bäckereistrasse → Buchs SG → Buchserberg, Berghaus
 - BOS 410: Bus 410: Buchs SG → Gams
@@ -465,20 +428,22 @@ Diese Linien kennt der Fahrplan an diesem Ort nicht. Sie bleiben auf der Karte.
 - PostAuto AG 227: Bus 227: Partnun => St. Antönien, Garstett
 - PostAuto AG 227: Bus 227: St. Antönien, Garstett => Partnun
 - PostAuto AG 228: Bus 228: Gafia => St. Antönien
+- PostAuto AG 228: Bus 228: Heiden → Oberegg AI → Landmark
+- PostAuto AG 228: Bus 228: Heiden → Oberegg AI → Leuchen
+- PostAuto AG 228: Bus 228: Heiden → Oberegg AI → Mohren
+- PostAuto AG 228: Bus 228: Heiden → Oberegg AI → Sonderegg
 - PostAuto AG 228: Bus 228: St. Antönien => Gafia
 - PostAuto AG 31.061: 
 - PostAuto AG 31.062: 
 - PostAuto AG 31.063: Bus 63 Aeschi => Spiez
 - PostAuto AG 31.067: 
 - PostAuto AG 31.162: Bus 162
+- PostAuto AG 31: Bus 31: Austrasse - Haldenstein
+- PostAuto AG 31: Bus 31: Haldenstein - Austrasse
+- PostAuto AG 32: Bus 32: Austrasse - Hof Masans
+- PostAuto AG 32: Bus 32: Hof Masans - Austrasse
 - PostAuto AG 382: Bus 382: Arolla, poste => Les Haudères, centre
 - PostAuto AG 382: Bus 382: Les Haudères, centre => Arolla, poste
-- PostAuto AG 3: Bus 3: Austrasse - Stelleweg - Haldenstein
-- PostAuto AG 3: Bus 3: Austrasse - Trimmis - Untervaz
-- PostAuto AG 3: Bus 3: Chur - Trimmis, Cholplatzweg
-- PostAuto AG 3: Bus 3: Haldenstein - Austrasse
-- PostAuto AG 3: Bus 3: Trimmis, Cholplatzweg - Chur
-- PostAuto AG 3: Bus 3: Untervaz - Austrasse
 - PostAuto AG 404: Bus 404: Imschlacht => Laax
 - PostAuto AG 404: Bus 404: Laax => Imschlacht
 - PostAuto AG 420: Bus 420: Chavornay => Champ-de-Vaud => Echallens
@@ -495,6 +460,8 @@ Diese Linien kennt der Fahrplan an diesem Ort nicht. Sie bleiben auf der Karte.
 - PostAuto AG 457: Bus 457: Vissoie->Vercorin
 - PostAuto AG 522: Bus 522: Erlach → Vinelz → Ins
 - PostAuto AG 522: Bus 522: Ins → Vinelz → Erlach
+- PostAuto AG 522: Bus 522: Rongellen => Thusis
+- PostAuto AG 522: Bus 522: Thusis => Rongellen
 - PostAuto AG 523: Bus 523: Erlach → Ins
 - PostAuto AG 523: Bus 523: Ins → Erlach
 - PostAuto AG 524: Bus 524: Erlach → Vinelz → Tschugg → Ins
@@ -562,29 +529,16 @@ Diese Linien kennt der Fahrplan an diesem Ort nicht. Sie bleiben auf der Karte.
 - TP2A A: Bus TAD A : Grande Pièce → Pas-de-l'Échelle Gare
 - TP2A A: Bus TAD A : Pas-de-l'Échelle Gare → Châtelaine
 - TP2A A: Bus TAD A : Pas-de-l'Échelle Gare → Grande Pièce
-- TPG 29: 
-- TPG 29: Bus 29: Versoix -> Collonge-Bellerive
+- TPG 130: Bus 130: Genève, gare Cornavin → Hermance, village
+- TPG 130: Bus 130: Hermance, village → Genève, gare Cornavin
+- TPG 135: Bus 135: Genève, gare Cornavin → Veigy, douane
+- TPG 135: Bus 135: Veigy, douane → Genève, gare Cornavin
+- TPG 29: Bus 29: Collonge-Bellerive, Bois-Caran → Versoix, Bécassine
+- TPG 29: Bus 29: Versoix, Bécassine → Collonge-Bellerive, Bois-Caran
 - TPG 56: Bus 56: Genève-Aéroport-Terminal → Hôpital de La Tour
 - TPG 56: Bus 56: Hôpital de La Tour → Genève-Aéroport-Terminal
 - TPG 86: Bus 86: Annemasse-Gare Rotonde → Presinge-Village
 - TPG 86: Bus 86: Presinge-Village → Annemasse-Gare Rotonde
-- TPG A: Bus A: Gy-Temple → Rive
-- TPG A: Bus A: Gy-Temple → Vandoeuvres-Village
-- TPG A: Bus A: Rive → Gy-Temple
-- TPG E+: Bus E+: Gare Cornavin → Hermance-Village
-- TPG E+: Bus E+: Hermance-Village → Gare Cornavin
-- TPG E: Bus E: Hermance-Village → Rive
-- TPG E: Bus E: Rive → Hermance-Village
-- TPG G+: Bus G+: Gare Cornavin → Veigy-Douane
-- TPG G+: Bus G+: Veigy-Douane → Gare Cornavin
-- TPG G: Bus G: Rive → Corsier-Village → Veigy-Douane
-- TPG G: Bus G: Rive → Corsier-Village → Veigy-Village
-- TPG G: Bus G: Rive → Veigy-Douane
-- TPG G: Bus G: Veigy-Douane → Corsier-Village → Rive
-- TPG G: Bus G: Veigy-Douane → Rive
-- TPG G: Bus G: Veigy-Village → Corsier-Village → Rive
-- TPG L: Bus L: Athenaz-Ecole → Confignon-Croisée
-- TPG L: Bus L: Confignon-Croisée → Athenaz-Ecole
 - TPN 891: Bus 891: Coppet → Chavannes-de-Bogis → Céligny → Coppet
 - TRAVYS B11: Bus B11: Chavornay → Orbe
 - TRAVYS B11: Bus B11: Orbe → Chavornay
@@ -594,6 +548,7 @@ Diese Linien kennt der Fahrplan an diesem Ort nicht. Sie bleiben auf der Karte.
 - VBD 308: Bus 308: Sertig => Davos Platz
 - VBD 310: Bus 310: Davos Glaris => Davos Monstein
 - VBD 310: Bus 310: Davos Monstein => Davos Glaris
+- VBL 10: Bus 10: Kriens, Dattenberg → Luzern, Bahnhof
 - VBSG Bäderbus: Bäderbus: Bahnhof → Dreilinden
 - VBSG Bäderbus: Bäderbus: Dreilinden → Bahnhof
 - VBZ 12: Tram 12: Bahnhof Stettbach → Zürich Flughafen, Fracht
@@ -617,15 +572,7 @@ Diese Linien kennt der Fahrplan an diesem Ort nicht. Sie bleiben auf der Karte.
 - tpf 256: Bus 256: Bulle => Broc-Fabrique
 - tpf 266: Bus 266: Bulle => Montbovon
 - tpf 266: Bus 266: Montbovon => Bulle
-- tpf 361: Bus 361: Fribourg => Rosé => Corserey => Grolley => Fribourg
-- tpf 361: Bus 361: Fribourg => Rosé => Corserey => Rosé => Grolley => Fribourg
 - tpf 8: Bus 8: Corminboeuf, anc. poste → Givisiez, Place d'Affry → Marly, piscine
 - tpf 8: Bus 8: Corminboeuf, anc. poste → Givisiez, gare → Marly, piscine
 - tpf 8: Bus 8: Marly, Piscine → Givisiez, Place d'Affry → Corminboeuf, anc. poste
 - tpf 8: Bus 8: Marly, piscine → Givisiez, gare → Corminboeuf, anc. poste
-- transN 352: Bus 352: Gare → Hôpital
-- transN 352: Bus 352: Hôpital → Gare
-- transN 353: Bus 353: Foulets → Gare
-- transN 353: Bus 353: Gare → Patinoire → Foulets
-- transN 354: Bus 354: Eplatures Nord → Gare
-- transN 354: Bus 354: Gare → Eplatures Nord

@@ -472,38 +472,69 @@
   ],
   "verlauf": "OSM"
  },
- "bus_PostAuto_AG_3": {
-  "id": "bus_PostAuto_AG_3",
-  "label": "3",
-  "color": "cc433c",
-  "farbquelle": "OSM",
+ "bus_BuS_2": {
+  "id": "bus_BuS_2",
+  "label": "2",
+  "color": "ffe600",
+  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BuS",
+  "network": "CH-GR",
+  "osm_farbe": "f8cd46",
+  "mitte": [
+   46.8526,
+   9.5146
+  ],
+  "betreiber_osm": [
+   "BuS"
+  ],
+  "namen": [
+   "Bus 2: Chur West - Chur, Lachen",
+   "Bus 2: Chur, Lachen - Chur West"
+  ],
+  "relationen": [
+   157108,
+   9065063
+  ],
+  "enden": [
+   [
+    46.8465,
+    9.5119,
+    "Kalchbühl"
+   ],
+   [
+    46.8634,
+    9.5273,
+    "Lachen"
+   ]
+  ],
+  "verlauf": "OSM"
+ },
+ "bus_PostAuto_AG_30": {
+  "id": "bus_PostAuto_AG_30",
+  "label": "30",
+  "color": "ed1b34",
+  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
   "mode": "bus",
   "route": "bus",
   "betreiber": "PostAuto AG",
   "network": "CH-GR",
   "osm_farbe": "cc433c",
   "mitte": [
-   46.8951,
-   9.5511
+   46.8962,
+   9.5577
   ],
   "betreiber_osm": [
    "PAG"
   ],
   "namen": [
-   "Bus 3: Austrasse - Trimmis - Untervaz",
-   "Bus 3: Austrasse - Stelleweg - Haldenstein",
-   "Bus 3: Haldenstein - Austrasse",
-   "Bus 3: Untervaz - Austrasse",
-   "Bus 3: Trimmis, Cholplatzweg - Chur",
-   "Bus 3: Chur - Trimmis, Cholplatzweg"
+   "Bus 30: Austrasse - Trimmis - Untervaz",
+   "Bus 30: Untervaz - Austrasse"
   ],
   "relationen": [
    157109,
-   9166565,
-   9167898,
-   9168540,
-   12190675,
-   12190676
+   9168540
   ],
   "enden": [
    [
@@ -515,16 +546,6 @@
     46.9281,
     9.535,
     "Untervaz, Dorf"
-   ],
-   [
-    46.8756,
-    9.5235,
-    "Haldenstein, Usserdorfstrasse"
-   ],
-   [
-    46.9018,
-    9.5552,
-    "Cholplatzweg"
    ]
   ],
   "verlauf": "OSM"
@@ -3377,8 +3398,8 @@
   ],
   "verlauf": "OSM"
  },
- "bus_PostAuto_AG_3~46.18_9.01": {
-  "id": "bus_PostAuto_AG_3~46.18_9.01",
+ "bus_PostAuto_AG_3": {
+  "id": "bus_PostAuto_AG_3",
   "label": "3",
   "color": "ffcc00",
   "farbquelle": "Hausfarbe",
@@ -4035,8 +4056,8 @@
   "network": "Arcobaleno",
   "osm_farbe": "ffcc00",
   "mitte": [
-   45.8579,
-   9.0203
+   45.8571,
+   9.0204
   ],
   "betreiber_osm": [
    "PAG"
@@ -4056,14 +4077,9 @@
     "Sagno Paese"
    ],
    [
-    45.8464,
-    9.0043,
-    "Balerna Stazione"
-   ],
-   [
-    45.8463,
-    9.0043,
-    "Balerna Stazione"
+    45.8397,
+    9.0037,
+    "Balerna, Industrie"
    ]
   ],
   "verlauf": "OSM"
@@ -4408,8 +4424,8 @@
   "network": "Arcobaleno",
   "osm_farbe": "ffcc00",
   "mitte": [
-   45.8413,
-   8.9784
+   45.8402,
+   8.9803
   ],
   "betreiber_osm": [
    "PAG"
@@ -4655,6 +4671,54 @@
     46.7243,
     9.5578,
     "Lenzerheide/Lai, Tankstelle"
+   ]
+  ],
+  "verlauf": "OSM"
+ },
+ "bus_BuS_6": {
+  "id": "bus_BuS_6",
+  "label": "6",
+  "color": "0facca",
+  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "BuS",
+  "network": "CH-GR",
+  "osm_farbe": "439cd9",
+  "mitte": [
+   46.8526,
+   9.5287
+  ],
+  "betreiber_osm": [
+   "BuS"
+  ],
+  "namen": [
+   "Bus 6: Fürstenwald - City West",
+   "Bus 6: Citiy West - Fürstenwald",
+   "Bus 6: City West - Kleinwaldegg",
+   "Bus 6: Kleinwaldegg - City West"
+  ],
+  "relationen": [
+   6866269,
+   9065062,
+   9065064,
+   9177708
+  ],
+  "enden": [
+   [
+    46.8705,
+    9.5441,
+    "Fürstenwald"
+   ],
+   [
+    46.847,
+    9.509,
+    "City West"
+   ],
+   [
+    46.8604,
+    9.5464,
+    "Kleinwaldegg"
    ]
   ],
   "verlauf": "OSM"
@@ -4909,8 +4973,8 @@
   "network": null,
   "osm_farbe": "ffcc00",
   "mitte": [
-   46.7618,
-   9.146
+   46.7623,
+   9.1459
   ],
   "betreiber_osm": [
    "PAG"
@@ -5055,8 +5119,8 @@
   ],
   "verlauf": "OSM"
  },
- "bus_PostAuto_AG_120~46.44_8.82": {
-  "id": "bus_PostAuto_AG_120~46.44_8.82",
+ "bus_PostAuto_AG_120~46.44_8.81": {
+  "id": "bus_PostAuto_AG_120~46.44_8.81",
   "label": "120",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -5066,15 +5130,15 @@
   "network": "Arcobaleno",
   "osm_farbe": "ffcc00",
   "mitte": [
-   46.4587,
-   8.828
+   46.4591,
+   8.8278
   ],
   "betreiber_osm": [
    "PAG"
   ],
   "namen": [
-   "Bus 120: Osogna → Airolo",
-   "Bus 120: Airolo → Osogna"
+   "Bus 120: Lodrino → Airolo",
+   "Bus 120: Airolo → Lodrino"
   ],
   "relationen": [
    8960792,
@@ -5082,24 +5146,14 @@
   ],
   "enden": [
    [
-    46.3084,
-    8.9883,
-    "Toboga"
+    46.2967,
+    8.9835,
+    "Bivio per Cresciano"
    ],
    [
-    46.5277,
-    8.6084,
-    "Airolo Stazione"
-   ],
-   [
-    46.5277,
-    8.6085,
-    "Airolo Stazione"
-   ],
-   [
-    46.3109,
-    8.9853,
-    "Maestos"
+    46.5242,
+    8.6018,
+    "Airolo, Caseificio/Funivia"
    ]
   ],
   "verlauf": "OSM"
@@ -5156,18 +5210,18 @@
    [
     46.4778,
     8.8016,
-    "Faido Posta"
+    "Faido Piazza S. Franscini"
    ],
    [
     46.4777,
     8.8015,
-    "Faido Posta"
+    "Faido Piazza S. Franscini"
    ]
   ],
   "verlauf": "OSM"
  },
- "bus_PostAuto_AG_116": {
-  "id": "bus_PostAuto_AG_116",
+ "bus_PostAuto_AG_116~46.52_8.69": {
+  "id": "bus_PostAuto_AG_116~46.52_8.69",
   "label": "116",
   "color": "ffcc00",
   "farbquelle": "OSM",
@@ -5248,7 +5302,7 @@
    [
     46.4777,
     8.8015,
-    "Faido Posta"
+    "Faido Piazza S. Franscini"
    ],
    [
     46.4935,
@@ -5263,7 +5317,7 @@
    [
     46.4778,
     8.8016,
-    "Faido Posta"
+    "Faido Piazza S. Franscini"
    ]
   ],
   "verlauf": "OSM"
@@ -5878,6 +5932,45 @@
   ],
   "verlauf": "OSM"
  },
+ "bus_PostAuto_AG_31": {
+  "id": "bus_PostAuto_AG_31",
+  "label": "31",
+  "color": "ed1b34",
+  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "osm_farbe": "cc433c",
+  "mitte": [
+   46.858,
+   9.5346
+  ],
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 31: Austrasse - Haldenstein",
+   "Bus 31: Haldenstein - Austrasse"
+  ],
+  "relationen": [
+   9166565,
+   9167898
+  ],
+  "enden": [
+   [
+    46.8629,
+    9.5156,
+    "Austrasse"
+   ],
+   [
+    46.8756,
+    9.5235,
+    "Haldenstein, Usserdorfstrasse"
+   ]
+  ],
+  "verlauf": "OSM"
+ },
  "bus_BuS_9": {
   "id": "bus_BuS_9",
   "label": "9",
@@ -6428,6 +6521,50 @@
     46.6382,
     10.0215,
     "Cinuos-chel-Brail Staziun"
+   ]
+  ],
+  "verlauf": "OSM"
+ },
+ "bus_PostAuto_AG_32~46.86_9.53": {
+  "id": "bus_PostAuto_AG_32~46.86_9.53",
+  "label": "32",
+  "color": "ed1b34",
+  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "CH-GR",
+  "osm_farbe": "cc433c",
+  "mitte": [
+   46.8538,
+   9.5312
+  ],
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 32: Hof Masans - Austrasse",
+   "Bus 32: Austrasse - Hof Masans"
+  ],
+  "relationen": [
+   12190675,
+   12190676
+  ],
+  "enden": [
+   [
+    46.8712,
+    9.5341,
+    "Hof Masans"
+   ],
+   [
+    46.8629,
+    9.5156,
+    "Austrasse"
+   ],
+   [
+    46.8713,
+    9.5343,
+    "Hof Masans"
    ]
   ],
   "verlauf": "OSM"
@@ -8903,8 +9040,8 @@
   "network": null,
   "osm_farbe": "ffcc00",
   "mitte": [
-   46.7464,
-   9.0964
+   46.7465,
+   9.0956
   ],
   "betreiber_osm": [
    "PAG"
@@ -9637,7 +9774,7 @@
   ],
   "enden": [
    [
-    46.6626,
+    46.6625,
     9.542,
     "Stierva"
    ],
@@ -9690,7 +9827,7 @@
     "Savognin, Posta"
    ],
    [
-    46.6626,
+    46.6625,
     9.542,
     "Stierva"
    ],
@@ -10838,28 +10975,30 @@
   "network": "Arcobaleno",
   "osm_farbe": "ffcc00",
   "mitte": [
-   45.9934,
-   8.7955
+   45.9935,
+   8.7954
   ],
   "betreiber_osm": [
    "PAG"
   ],
   "namen": [
+   "Bus 429: Luino => Ponte Tresa",
    "Bus 429: Ponte Tresa => Luino"
   ],
   "relationen": [
-   14612368
+   14612368,
+   23141698
   ],
   "enden": [
+   [
+    45.9974,
+    8.7377,
+    "Stazione FS"
+   ],
    [
     45.9699,
     8.8606,
     "Ponte Tresa"
-   ],
-   [
-    46.0032,
-    8.7428,
-    "Luino, Piazza Libertà, Imbarcadero"
    ]
   ],
   "verlauf": "OSM"
@@ -10926,10 +11065,12 @@
    "PAG"
   ],
   "namen": [
-   "Bus 426: Ponte Tresa, FLP => Sessa => Novaggio"
+   "Bus 426: Ponte Tresa, FLP => Sessa => Novaggio",
+   "Bus 426: Novaggio => Sessa => Ponte Tresa, FLP"
   ],
   "relationen": [
-   14628778
+   14628778,
+   23161421
   ],
   "enden": [
    [
@@ -13118,8 +13259,8 @@
   "network": "Transreno",
   "osm_farbe": "ffcc00",
   "mitte": [
-   46.8246,
-   9.4082
+   46.8281,
+   9.4086
   ],
   "betreiber_osm": [
    "PAG"
@@ -13870,8 +14011,8 @@
    "Bus 12: Domat/Ems, Marchesa → Chur, Bahnhofplatz"
   ],
   "relationen": [
-   -1000108,
-   -1000109
+   -1000092,
+   -1000093
   ],
   "enden": [
    [
@@ -13888,164 +14029,6 @@
     46.8531,
     9.5297,
     "Bahnhofplatz"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_BuS_2": {
-  "id": "bus_BuS_2",
-  "label": "2",
-  "color": "ffe600",
-  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "BuS",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.8528,
-   9.514
-  ],
-  "betreiber_osm": [
-   "BuS"
-  ],
-  "namen": [
-   "Bus 2: Chur, Lachen → Chur, Kalchbühl",
-   "Bus 2: Chur, Kalchbühl → Chur, Lachen"
-  ],
-  "relationen": [
-   -1000110,
-   -1000111,
-   -1000112,
-   -1000113
-  ],
-  "enden": [
-   [
-    46.8634,
-    9.5273,
-    "Lachen"
-   ],
-   [
-    46.8465,
-    9.5119,
-    "Kalchbühl"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_BuS_30": {
-  "id": "bus_BuS_30",
-  "label": "30",
-  "color": "ed1b34",
-  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "BuS",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.8767,
-   9.5364
-  ],
-  "betreiber_osm": [
-   "BuS"
-  ],
-  "namen": [
-   "Bus 30: Chur, Austrasse → Trimmis, Deutsche Strasse",
-   "Bus 30: Trimmis, Deutsche Strasse → Chur, Austrasse"
-  ],
-  "relationen": [
-   -1000114,
-   -1000115
-  ],
-  "enden": [
-   [
-    46.8632,
-    9.5161,
-    "Austrasse"
-   ],
-   [
-    46.9028,
-    9.5552,
-    "Deutsche Strasse"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_BuS_31": {
-  "id": "bus_BuS_31",
-  "label": "31",
-  "color": "ed1b34",
-  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "BuS",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.8572,
-   9.5345
-  ],
-  "betreiber_osm": [
-   "BuS"
-  ],
-  "namen": [
-   "Bus 31: Haldenstein, Usserdorfstrasse → Chur, Austrasse",
-   "Bus 31: Chur, Austrasse → Haldenstein, Usserdorfstrasse"
-  ],
-  "relationen": [
-   -1000116,
-   -1000117
-  ],
-  "enden": [
-   [
-    46.8756,
-    9.5235,
-    "Usserdorfstrasse"
-   ],
-   [
-    46.8632,
-    9.5161,
-    "Austrasse"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_BuS_32": {
-  "id": "bus_BuS_32",
-  "label": "32",
-  "color": "ed1b34",
-  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "BuS",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.8532,
-   9.5314
-  ],
-  "betreiber_osm": [
-   "BuS"
-  ],
-  "namen": [
-   "Bus 32: Chur, Austrasse → Chur, Hof Masans",
-   "Bus 32: Chur, Hof Masans → Chur, Austrasse"
-  ],
-  "relationen": [
-   -1000118,
-   -1000119
-  ],
-  "enden": [
-   [
-    46.8632,
-    9.5161,
-    "Austrasse"
-   ],
-   [
-    46.8713,
-    9.5343,
-    "Hof Masans"
    ]
   ],
   "verlauf": "Fahrplan"
@@ -14076,12 +14059,12 @@
    "Bus 39: Grüsch, Talstation Danusa → Chur, Bahnhofplatz"
   ],
   "relationen": [
-   -1000120,
-   -1000121,
-   -1000122,
-   -1000123,
-   -1000124,
-   -1000125
+   -1000094,
+   -1000095,
+   -1000096,
+   -1000097,
+   -1000098,
+   -1000099
   ],
   "enden": [
    [
@@ -14108,54 +14091,6 @@
     46.8531,
     9.5297,
     "Bahnhofplatz"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_BuS_6": {
-  "id": "bus_BuS_6",
-  "label": "6",
-  "color": "0facca",
-  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "BuS",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.8524,
-   9.528
-  ],
-  "betreiber_osm": [
-   "BuS"
-  ],
-  "namen": [
-   "Bus 6: Chur, Kleinwaldegg → Chur, City West",
-   "Bus 6: Chur, City West → Chur, Kleinwaldegg",
-   "Bus 6: Chur, City West → Chur, Fürstenwald",
-   "Bus 6: Chur, Fürstenwald → Chur, City West"
-  ],
-  "relationen": [
-   -1000126,
-   -1000127,
-   -1000128,
-   -1000129
-  ],
-  "enden": [
-   [
-    46.8605,
-    9.5464,
-    "Kleinwaldegg"
-   ],
-   [
-    46.847,
-    9.509,
-    "City West"
-   ],
-   [
-    46.8705,
-    9.544,
-    "Fürstenwald"
    ]
   ],
   "verlauf": "Fahrplan"
@@ -14187,15 +14122,15 @@
    "Bus 610: St. Moritz, Bahnhof → Pontresina, Bahnhof"
   ],
   "relationen": [
-   -1000130,
-   -1000131,
-   -1000132,
-   -1000133,
-   -1000134,
-   -1000135,
-   -1000136,
-   -1000137,
-   -1000138
+   -1000100,
+   -1000101,
+   -1000102,
+   -1000103,
+   -1000104,
+   -1000105,
+   -1000106,
+   -1000107,
+   -1000108
   ],
   "enden": [
    [
@@ -14248,8 +14183,8 @@
    "Bus 611: S-chanf, Chesa cumünela → Samedan, Bahnhof"
   ],
   "relationen": [
-   -1000139,
-   -1000140
+   -1000109,
+   -1000110
   ],
   "enden": [
    [
@@ -14292,8 +14227,8 @@
    "Bus 83: Tamins, Oberdorf → Felsberg, Post"
   ],
   "relationen": [
-   -1000141,
-   -1000142
+   -1000111,
+   -1000112
   ],
   "enden": [
    [
@@ -14332,9 +14267,9 @@
    "Bus N1: Domat/Ems, Chemie → Chur, Bahnhofplatz"
   ],
   "relationen": [
-   -1000143,
-   -1000144,
-   -1000145
+   -1000113,
+   -1000114,
+   -1000115
   ],
   "enden": [
    [
@@ -14383,9 +14318,9 @@
    "Bus N13: Chur, Bahnhofplatz → Maienfeld, Bahnhof"
   ],
   "relationen": [
-   -1000146,
-   -1000147,
-   -1000148
+   -1000116,
+   -1000117,
+   -1000118
   ],
   "enden": [
    [
@@ -14422,8 +14357,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.8629,
-   9.5255
+   46.8624,
+   9.5256
   ],
   "betreiber_osm": [
    "BuS"
@@ -14432,7 +14367,7 @@
    "Bus N21: Chur, Bahnhofplatz → Chur, Fortunastrasse"
   ],
   "relationen": [
-   -1000149
+   -1000119
   ],
   "enden": [
    [
@@ -14459,8 +14394,8 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.8618,
-   9.5411
+   46.8616,
+   9.5412
   ],
   "betreiber_osm": [
    "BuS"
@@ -14469,7 +14404,7 @@
    "Bus N24: Chur, Bahnhofplatz → Chur, Bahnhofplatz"
   ],
   "relationen": [
-   -1000150
+   -1000120
   ],
   "enden": [
    [
@@ -14506,7 +14441,7 @@
    "Bus N30: Chur, Bahnhofplatz → Untervaz, Gaidla"
   ],
   "relationen": [
-   -1000151
+   -1000121
   ],
   "enden": [
    [
@@ -14544,8 +14479,8 @@
    "Bus N33: Davos Platz, Bahnhof → Chur, Bahnhofplatz"
   ],
   "relationen": [
-   -1000152,
-   -1000153
+   -1000122,
+   -1000123
   ],
   "enden": [
    [
@@ -14587,7 +14522,7 @@
    "Bus N35: Chur, Bahnhofplatz → Landquart, Bahnhof"
   ],
   "relationen": [
-   -1000154
+   -1000124
   ],
   "enden": [
    [
@@ -14625,8 +14560,8 @@
    "Bus 614: Celerina, Talstation → Celerina, Buogl"
   ],
   "relationen": [
-   -1000175,
-   -1000176
+   -1000145,
+   -1000146
   ],
   "enden": [
    [
@@ -14664,8 +14599,8 @@
    "Bus 615: Celerina, Cresta Run → Celerina, Talstation"
   ],
   "relationen": [
-   -1000177,
-   -1000178
+   -1000147,
+   -1000148
   ],
   "enden": [
    [
@@ -14711,11 +14646,11 @@
    "Bus 45: Disentis/Mustér, staziun/posta → Andermatt, Bahnhofplatz"
   ],
   "relationen": [
-   -1000201,
-   -1000202,
-   -1000203,
-   -1000204,
-   -1000205
+   -1000171,
+   -1000172,
+   -1000173,
+   -1000174,
+   -1000175
   ],
   "enden": [
    [
@@ -14765,10 +14700,10 @@
    "Bus 436: Vals, Talstation → Vals, Camp"
   ],
   "relationen": [
-   -1000225,
-   -1000226,
-   -1000227,
-   -1000228
+   -1000195,
+   -1000196,
+   -1000197,
+   -1000198
   ],
   "enden": [
    [
@@ -14811,8 +14746,8 @@
    "Bus 437: Vals, Talstation → Vals, Platz"
   ],
   "relationen": [
-   -1000229,
-   -1000230
+   -1000199,
+   -1000200
   ],
   "enden": [
    [
@@ -14849,7 +14784,7 @@
    "Bus 1: Zuoz, Punt Maillart → Zuoz, Punt Maillart"
   ],
   "relationen": [
-   -1000231
+   -1000201
   ],
   "enden": [
    [
@@ -14882,7 +14817,7 @@
    "Bus 2: Zuoz, Chaunt da Crusch → Zuoz, Chaunt da Crusch"
   ],
   "relationen": [
-   -1000232
+   -1000202
   ],
   "enden": [
    [
@@ -14916,8 +14851,8 @@
    "Bus 122: Laax GR, Bergbahnen → Laax GR, Cons"
   ],
   "relationen": [
-   -1000243,
-   -1000244
+   -1000213,
+   -1000214
   ],
   "enden": [
    [
@@ -14954,8 +14889,8 @@
    "Bus 191: Lenzerheide/Lai, Clavadoiras → Lenzerheide/Lai, Clavadoiras"
   ],
   "relationen": [
-   -1000253,
-   -1000254
+   -1000223,
+   -1000224
   ],
   "enden": [
    [
@@ -14990,10 +14925,10 @@
    "Bus 218: Schiers, Bahnhof → Pany, Börtji"
   ],
   "relationen": [
-   -1000263,
-   -1000264,
-   -1000265,
-   -1000266
+   -1000233,
+   -1000234,
+   -1000235,
+   -1000236
   ],
   "enden": [
    [
@@ -15015,59 +14950,6 @@
     46.9675,
     9.6886,
     "Bahnhof"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_PostAuto_AG_30": {
-  "id": "bus_PostAuto_AG_30",
-  "label": "30",
-  "color": "ed1b34",
-  "farbquelle": "Transreno Zonenplan Chur (ab 13.12.2026)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.8957,
-   9.5535
-  ],
-  "betreiber_osm": [
-   "PostAuto AG"
-  ],
-  "namen": [
-   "Bus 30: Chur, Austrasse → Untervaz, Giesacker",
-   "Bus 30: Untervaz, Dorf → Chur, Austrasse",
-   "Bus 30: Trimmis, Churweg → Untervaz, Dorf",
-   "Bus 30: Untervaz, Dorf → Trimmis, Churweg"
-  ],
-  "relationen": [
-   -1000269,
-   -1000270,
-   -1000271,
-   -1000272
-  ],
-  "enden": [
-   [
-    46.8632,
-    9.5161,
-    "Austrasse"
-   ],
-   [
-    46.9307,
-    9.5371,
-    "Giesacker"
-   ],
-   [
-    46.9282,
-    9.5349,
-    "Dorf"
-   ],
-   [
-    46.8971,
-    9.5589,
-    "Churweg"
    ]
   ],
   "verlauf": "Fahrplan"
@@ -15096,13 +14978,13 @@
    "Bus 411: Flims Dorf, Wohnheim Plaids → Laax GR, Demvitg"
   ],
   "relationen": [
-   -1000296,
-   -1000297,
-   -1000298,
-   -1000299,
-   -1000300,
-   -1000301,
-   -1000302
+   -1000243,
+   -1000244,
+   -1000245,
+   -1000246,
+   -1000247,
+   -1000248,
+   -1000249
   ],
   "enden": [
    [
@@ -15157,11 +15039,11 @@
    "Bus 440: Carnago, Arbustello → Taverne-Torricella, Stazione"
   ],
   "relationen": [
-   -1000305,
-   -1000308,
-   -1000311,
-   -1000312,
-   -1000314
+   -1000252,
+   -1000255,
+   -1000258,
+   -1000259,
+   -1000261
   ],
   "enden": [
    [
@@ -15216,11 +15098,11 @@
    "Bus 443: Lugano, Autosilo Balestra → Comano, Chiesa"
   ],
   "relationen": [
-   -1000315,
-   -1000316,
-   -1000317,
-   -1000318,
-   -1000321
+   -1000262,
+   -1000263,
+   -1000264,
+   -1000265,
+   -1000268
   ],
   "enden": [
    [
@@ -15273,8 +15155,8 @@
    "Bus 443: Degen, vitg → Morissen, center communal"
   ],
   "relationen": [
-   -1000319,
-   -1000320
+   -1000266,
+   -1000267
   ],
   "enden": [
    [
@@ -15311,10 +15193,10 @@
    "Bus 462: Breil/Brigels, Plaun Rueun → Breil/Brigels, Plaun Rueun"
   ],
   "relationen": [
-   -1000330,
-   -1000331,
-   -1000332,
-   -1000333
+   -1000277,
+   -1000278,
+   -1000279,
+   -1000280
   ],
   "enden": [
    [
@@ -15346,11 +15228,11 @@
    "Bus 474: Rabius-Surrein, staziun → Rabius-Surrein, staziun"
   ],
   "relationen": [
-   -1000335,
-   -1000336,
-   -1000337,
-   -1000338,
-   -1000339
+   -1000282,
+   -1000283,
+   -1000284,
+   -1000285,
+   -1000286
   ],
   "enden": [
    [
@@ -15380,13 +15262,11 @@
   ],
   "namen": [
    "Bus 571: Alvaschein, vischnanca → Stierva, vischnanca",
-   "Bus 571: Stierva, vischnanca → Tiefencastel, staziun",
    "Bus 571: Stierva, vischnanca → Alvaschein, vischnanca"
   ],
   "relationen": [
-   -1000389,
-   -1000390,
-   -1000391
+   -1000336,
+   -1000337
   ],
   "enden": [
    [
@@ -15398,11 +15278,6 @@
     46.6626,
     9.542,
     "vischnanca"
-   ],
-   [
-    46.6638,
-    9.5729,
-    "staziun"
    ]
   ],
   "verlauf": "Fahrplan"
@@ -15429,8 +15304,8 @@
    "Bus 572: Filisur, Bahnhof → Churwalden, Witi"
   ],
   "relationen": [
-   -1000394,
-   -1000395
+   -1000340,
+   -1000341
   ],
   "enden": [
    [
@@ -15471,14 +15346,12 @@
   "namen": [
    "Bus 577: Thusis, Bahnhof → Bivio, posta",
    "Bus 577: Savognin, posta → Thusis, Bahnhof",
-   "Bus 577: Savognin, pendicularas/Bahnen → Thusis, Bahnhof",
-   "Bus 577: Thusis, Bahnhof → Savognin, posta"
+   "Bus 577: Savognin, pendicularas/Bahnen → Thusis, Bahnhof"
   ],
   "relationen": [
-   -1000397,
-   -1000398,
-   -1000399,
-   -1000400
+   -1000343,
+   -1000344,
+   -1000345
   ],
   "enden": [
    [
@@ -15526,8 +15399,8 @@
    "Bus 708: Li Curt, Selva → Poschiavo, Stazione"
   ],
   "relationen": [
-   -1000459,
-   -1000460
+   -1000404,
+   -1000405
   ],
   "enden": [
    [
@@ -15566,10 +15439,10 @@
    "Bus 709: S. Carlo GR, Privilasco → Poschiavo, Stazione"
   ],
   "relationen": [
-   -1000461,
-   -1000462,
-   -1000463,
-   -1000464
+   -1000406,
+   -1000407,
+   -1000408,
+   -1000409
   ],
   "enden": [
    [
@@ -15611,8 +15484,8 @@
    "Bus N1: Bellinzona, Stazione → Bellinzona, Stazione"
   ],
   "relationen": [
-   -1000494,
-   -1000495
+   -1000437,
+   -1000438
   ],
   "enden": [
    [
@@ -15646,9 +15519,9 @@
    "Bus N2: Giubiasco, Piazza → Bellinzona, Stazione"
   ],
   "relationen": [
-   -1000498,
-   -1000499,
-   -1000500
+   -1000441,
+   -1000442,
+   -1000443
   ],
   "enden": [
    [
@@ -15686,8 +15559,8 @@
    "Bus N3: Bellinzona, Stazione → Bellinzona, Stazione"
   ],
   "relationen": [
-   -1000528,
-   -1000529
+   -1000471,
+   -1000472
   ],
   "enden": [
    [
@@ -15724,7 +15597,7 @@
    "Bus S10: Mendrisio, Stazione → Lugano, Stazione Nord"
   ],
   "relationen": [
-   -1000559
+   -1000502
   ],
   "enden": [
    [
@@ -15762,8 +15635,8 @@
    "Bus 33: Klosters Platz, Bahnhof → Landquart, Bahnhof"
   ],
   "relationen": [
-   -1000573,
-   -1000574
+   -1000516,
+   -1000517
   ],
   "enden": [
    [
@@ -15806,9 +15679,9 @@
    "Bus 35: Landquart, Bahnhof → Chur, Bahnhofplatz"
   ],
   "relationen": [
-   -1000575,
-   -1000576,
-   -1000577
+   -1000518,
+   -1000519,
+   -1000520
   ],
   "enden": [
    [
@@ -15840,30 +15713,30 @@
   "network": null,
   "osm_farbe": null,
   "mitte": [
-   46.8325,
-   9.6528
+   46.8324,
+   9.6529
   ],
   "betreiber_osm": [
    "RhB"
   ],
   "namen": [
-   "Bus 40: Chur, Bahnhofplatz → Arosa, Bahnhof",
-   "Bus 40: Arosa, Bahnhof → Chur, Bahnhofplatz"
+   "Bus 40: Arosa, Bahnhof → Chur, Bahnhofplatz",
+   "Bus 40: Chur, Bahnhofplatz → Arosa, Bahnhof"
   ],
   "relationen": [
-   -1000578,
-   -1000579
+   -1000521,
+   -1000522
   ],
   "enden": [
-   [
-    46.8531,
-    9.5294,
-    "Bahnhofplatz"
-   ],
    [
     46.784,
     9.6795,
     "Bahnhof"
+   ],
+   [
+    46.8531,
+    9.5294,
+    "Bahnhofplatz"
    ]
   ],
   "verlauf": "Fahrplan"
@@ -15889,7 +15762,7 @@
    "Bus 570: Thusis, Bahnhof → Bergün/Bravuogn, staziun"
   ],
   "relationen": [
-   -1000580
+   -1000523
   ],
   "enden": [
    [
@@ -15929,10 +15802,10 @@
    "Bus 613: Susch, staziun → Zuoz, staziun"
   ],
   "relationen": [
-   -1000581,
-   -1000582,
-   -1000583,
-   -1000584
+   -1000524,
+   -1000525,
+   -1000526,
+   -1000527
   ],
   "enden": [
    [
@@ -15977,11 +15850,11 @@
    "Bus 702: Tirano, Stazione → S. Carlo GR, Percosta"
   ],
   "relationen": [
-   -1000585,
-   -1000586,
-   -1000587,
-   -1000588,
-   -1000589
+   -1000528,
+   -1000529,
+   -1000530,
+   -1000531,
+   -1000532
   ],
   "enden": [
    [
@@ -16031,10 +15904,10 @@
    "Bus 850: Scuol-Tarasp, staziun → Susch, staziun"
   ],
   "relationen": [
-   -1000590,
-   -1000591,
-   -1000592,
-   -1000593
+   -1000533,
+   -1000534,
+   -1000535,
+   -1000536
   ],
   "enden": [
    [
@@ -16080,12 +15953,12 @@
    "Bus 43: St. Peter Fatschel, Hochwang → Peist, Schulhaus"
   ],
   "relationen": [
-   -1000626,
-   -1000627,
-   -1000628,
-   -1000629,
-   -1000630,
-   -1000631
+   -1000569,
+   -1000570,
+   -1000571,
+   -1000572,
+   -1000573,
+   -1000574
   ],
   "enden": [
    [
@@ -16134,9 +16007,9 @@
    "Bus 584: Salouf, Cre digl Lai → Savognin, pendicularas/Bahnen"
   ],
   "relationen": [
-   -1000783,
-   -1000784,
-   -1000785
+   -1000711,
+   -1000712,
+   -1000713
   ],
   "enden": [
    [
@@ -16182,11 +16055,11 @@
    "Bus 585: Parsonz, Radons → Savognin, pendicularas/Bahnen"
   ],
   "relationen": [
-   -1000786,
-   -1000787,
-   -1000788,
-   -1000789,
-   -1000790
+   -1000714,
+   -1000715,
+   -1000716,
+   -1000717,
+   -1000718
   ],
   "enden": [
    [
@@ -16235,9 +16108,9 @@
    "Bus 587: Savognin, pendicularas/Bahnen → Salouf, Munter"
   ],
   "relationen": [
-   -1000791,
-   -1000792,
-   -1000793
+   -1000719,
+   -1000720,
+   -1000721
   ],
   "enden": [
    [
@@ -16280,8 +16153,8 @@
    "Bus 588: Tinizong, Pensa → Savognin, posta"
   ],
   "relationen": [
-   -1000794,
-   -1000795
+   -1000722,
+   -1000723
   ],
   "enden": [
    [
@@ -16318,7 +16191,7 @@
    "Bus 589: Savognin, posta → Savognin, Plang la Curvanera"
   ],
   "relationen": [
-   -1000796
+   -1000724
   ],
   "enden": [
    [
@@ -16356,8 +16229,8 @@
    "Bus 599: Bivio, La Foppa Septimer → Bivio, posta"
   ],
   "relationen": [
-   -1000797,
-   -1000798
+   -1000725,
+   -1000726
   ],
   "enden": [
    [
@@ -16395,8 +16268,8 @@
    "Bus 305: Davos Dorf, Pischabahn → Davos Dorf, Seehofseeli"
   ],
   "relationen": [
-   -1000800,
-   -1000801
+   -1000728,
+   -1000729
   ],
   "enden": [
    [
@@ -16435,9 +16308,9 @@
    "Bus N31: Klosters Platz, Bahnhof → Davos Platz, Bahnhof"
   ],
   "relationen": [
-   -1000802,
-   -1000803,
-   -1000804
+   -1000730,
+   -1000731,
+   -1000732
   ],
   "enden": [
    [
@@ -16453,105 +16326,6 @@
    [
     46.7919,
     9.8206,
-    "Bahnhof"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_VBD_N34": {
-  "id": "bus_VBD_N34",
-  "label": "N34",
-  "color": "0666ba",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "VBD",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   46.7703,
-   9.8838
-  ],
-  "betreiber_osm": [
-   "VBD"
-  ],
-  "namen": [
-   "Bus N34: Davos Dorf, Bahnhof → Davos Dischma, Dürrboden",
-   "Bus N34: Davos Dischma, Dürrboden → Davos Dorf, Bahnhof",
-   "Bus N34: Sertig, Sand → Davos Platz, Bahnhof",
-   "Bus N34: Davos Platz, Bahnhof → Sertig, Sand",
-   "Bus N34: Davos Wiesen, Kirche → Saas i.P., Dorfplatz",
-   "Bus N34: Davos Monstein, Dorf → Davos Platz, Bahnhof",
-   "Bus N34: Davos Platz, Bahnhof → Davos Monstein, Dorf",
-   "Bus N34: Saas i.P., Dorfplatz → Davos Wiesen, Kirche",
-   "Bus N34: Davos Dorf, Bahnhof → Davos Dorf, Pischabahn",
-   "Bus N34: Davos Dorf, Pischabahn → Davos Dorf, Bahnhof",
-   "Bus N34: Klosters, Monbiel Parkplatz → Klosters Platz, Bahnhof",
-   "Bus N34: Davos Platz, Bahnhof → Davos Wiesen, Kirche"
-  ],
-  "relationen": [
-   -1000805,
-   -1000806,
-   -1000807,
-   -1000808,
-   -1000809,
-   -1000810,
-   -1000811,
-   -1000812,
-   -1000813,
-   -1000814,
-   -1000815,
-   -1000816
-  ],
-  "enden": [
-   [
-    46.8098,
-    9.8418,
-    "Bahnhof"
-   ],
-   [
-    46.721,
-    9.9218,
-    "Dürrboden"
-   ],
-   [
-    46.7208,
-    9.8496,
-    "Sand"
-   ],
-   [
-    46.7919,
-    9.8206,
-    "Bahnhof"
-   ],
-   [
-    46.7034,
-    9.7137,
-    "Kirche"
-   ],
-   [
-    46.9112,
-    9.8059,
-    "Dorfplatz"
-   ],
-   [
-    46.7128,
-    9.7699,
-    "Dorf"
-   ],
-   [
-    46.8023,
-    9.896,
-    "Pischabahn"
-   ],
-   [
-    46.8609,
-    9.9222,
-    "Monbiel Parkplatz"
-   ],
-   [
-    46.869,
-    9.8812,
     "Bahnhof"
    ]
   ],
@@ -16579,8 +16353,8 @@
    "Bus 557: Sufers, Lai da Vons → Andeer, Rofflaschlucht"
   ],
   "relationen": [
-   -1000910,
-   -1000911
+   -1000799,
+   -1000800
   ],
   "enden": [
    [
@@ -16620,10 +16394,10 @@
    "Bus 475: Runcahez Val Sumvitg → Rabius, vitg"
   ],
   "relationen": [
-   -1000927,
-   -1000928,
-   -1000929,
-   -1000930
+   -1000816,
+   -1000817,
+   -1000818,
+   -1000819
   ],
   "enden": [
    [

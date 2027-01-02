@@ -956,83 +956,6 @@
   ],
   "verlauf": "OSM"
  },
- "bus_BOS_335": {
-  "id": "bus_BOS_335",
-  "label": "335",
-  "color": "0000ff",
-  "farbquelle": "OSM",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "BOS",
-  "network": "Ostwind",
-  "osm_farbe": "0000ff",
-  "mitte": [
-   47.3427,
-   9.5655
-  ],
-  "betreiber_osm": [
-   "BOS/rtb"
-  ],
-  "namen": [
-   "Bus 335: Büchel bei Rüthi (Rheintal) → Altstätten SG",
-   "Bus 335: Altstätten SG → Büchel bei Rüthi (Rheintal)",
-   "Bus 335: Altstätten SG, Stadt → Bahnhof",
-   "Bus 335: Altstätten SG, Bahnhof → Stadt",
-   "Bus 335: Altstätten SG → Oberriet SG",
-   "Bus 335: Oberriet SG → Altstätten SG"
-  ],
-  "relationen": [
-   2219692,
-   10947035,
-   11988664,
-   20421739,
-   20421740,
-   20421741
-  ],
-  "enden": [
-   [
-    47.286,
-    9.5418,
-    "Büchel bei Rüthi"
-   ],
-   [
-    47.3772,
-    9.5381,
-    "Altstätten Stadt"
-   ],
-   [
-    47.3772,
-    9.5382,
-    "Altstätten Stadt"
-   ],
-   [
-    47.286,
-    9.5419,
-    "Büchel bei Rüthi"
-   ],
-   [
-    47.374,
-    9.5564,
-    "Altstätten Bahnhof"
-   ],
-   [
-    47.374,
-    9.5563,
-    "Altstätten Bahnhof"
-   ],
-   [
-    47.3232,
-    9.5713,
-    "Oberriet Bahnhof"
-   ],
-   [
-    47.3232,
-    9.5712,
-    "Oberriet Bahnhof"
-   ]
-  ],
-  "verlauf": "OSM"
- },
  "bus_BOS_411": {
   "id": "bus_BOS_411",
   "label": "411",
@@ -1044,8 +967,8 @@
   "network": "Ostwind",
   "osm_farbe": null,
   "mitte": [
-   47.2267,
-   9.4526
+   47.2152,
+   9.4478
   ],
   "betreiber_osm": [
    "BOS/bsw"
@@ -1504,6 +1427,11 @@
     "Herbstäcker"
    ],
    [
+    47.6835,
+    8.6129,
+    "Rhytech"
+   ],
+   [
     47.7074,
     8.6513,
     "Waldfriedhof"
@@ -1743,8 +1671,8 @@
   "network": "Ostwind;ZVV",
   "osm_farbe": "ffcc00",
   "mitte": [
-   47.6609,
-   8.7025
+   47.6498,
+   8.7097
   ],
   "betreiber_osm": [
    "PAG"
@@ -1764,14 +1692,9 @@
     "Marthalen Bahnhof"
    ],
    [
-    47.6854,
-    8.7527,
-    "Diessenhofen Bahnhof"
-   ],
-   [
-    47.6855,
-    8.7527,
-    "Diessenhofen Bahnhof"
+    47.6911,
+    8.7364,
+    "St. Katharinental"
    ]
   ],
   "verlauf": "OSM"
@@ -1795,13 +1718,11 @@
   ],
   "namen": [
    "Bus 3: Krummacker → Bahnhof → Riet → Sommerwies",
-   "Bus 3: Sommerwies → Riet → Bahnhof → Krummacker",
-   "Bus 3: Sommerwies → Bahnhof → Krummacker"
+   "Bus 3: Sommerwies → Riet → Bahnhof → Krummacker"
   ],
   "relationen": [
    3006175,
-   9522074,
-   12075858
+   9522074
   ],
   "enden": [
    [
@@ -1943,9 +1864,9 @@
     "Schaffhausen Bahnhof"
    ],
    [
-    47.6804,
-    8.6187,
-    "Neuhausen Zentrum"
+    47.6835,
+    8.6129,
+    "Rhytech"
    ],
    [
     47.6809,
@@ -2188,6 +2109,11 @@
     47.7666,
     8.5354,
     "Beggingen Dorf"
+   ],
+   [
+    47.6835,
+    8.6129,
+    "Rhytech"
    ],
    [
     47.7144,
@@ -4408,15 +4334,13 @@
    "Bus 823: Frauenfeld → Hüttwilen → Diessenhofen",
    "Bus 823: Hüttwilen, Oberdorf → Frauenfeld",
    "Bus 823: Frauenfeld → Hüttwilen, Oberdorf",
-   "Bus 823: Diessenhofen → Hüttwilen → Frauenfeld",
-   "Bus 823: Frauenfeld → Nussbaumen TG, Schulhaus"
+   "Bus 823: Diessenhofen → Hüttwilen → Frauenfeld"
   ],
   "relationen": [
    4831236,
    10608577,
    10608578,
-   10608579,
-   11897288
+   10608579
   ],
   "enden": [
    [
@@ -4443,11 +4367,6 @@
     47.6855,
     8.7527,
     "Diessenhofen Bahnhof"
-   ],
-   [
-    47.6251,
-    8.827,
-    "Nussbaumen Schulhaus"
    ]
   ],
   "verlauf": "OSM"
@@ -4496,11 +4415,11 @@
   ],
   "verlauf": "OSM"
  },
- "bus_PostAuto_AG_836": {
-  "id": "bus_PostAuto_AG_836",
+ "bus_PostAuto_AG_836~47.54_8.87": {
+  "id": "bus_PostAuto_AG_836~47.54_8.87",
   "label": "836",
-  "color": "91b6d4",
-  "farbquelle": "Postauto – liniennetzplan frauenfeld west 27 (13. Dezember 2026)",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
   "mode": "bus",
   "route": "bus",
   "betreiber": "PostAuto AG",
@@ -4515,13 +4434,11 @@
   ],
   "namen": [
    "Bus 836: Frauenfeld → Islikon",
-   "Bus 836: Islikon → Frauenfeld",
-   "Bus 836: Frauenfeld → Gachnang, Katholische Kirche"
+   "Bus 836: Islikon → Frauenfeld"
   ],
   "relationen": [
    4831385,
-   10605142,
-   11897283
+   10605142
   ],
   "enden": [
    [
@@ -4538,11 +4455,6 @@
     47.5573,
     8.8955,
     "Frauenfeld Bahnhof"
-   ],
-   [
-    47.5416,
-    8.8483,
-    "Katholische Kirche"
    ]
   ],
   "verlauf": "OSM"
@@ -4588,9 +4500,14 @@
     "Tägerschen Bahnhof"
    ],
    [
-    47.5214,
-    9.0333,
-    "Tobel-Affeltrangen Bahnhof"
+    47.5574,
+    8.8963,
+    "Frauenfeld Bahnhof"
+   ],
+   [
+    47.5576,
+    8.896,
+    "Frauenfeld Bahnhof"
    ]
   ],
   "verlauf": "OSM"
@@ -5678,15 +5595,15 @@
   "network": "Ostwind",
   "osm_farbe": "0000ff",
   "mitte": [
-   47.3983,
-   9.5839
+   47.3949,
+   9.5753
   ],
   "betreiber_osm": [
    "BOS/rtb"
   ],
   "namen": [
    "Bus 301: Altstätten SG, Rathaus → Heerbrugg",
-   "Bus 301: Heerbrugg → Altstätten SG, Rathaus"
+   "Bus 301: Heerbrugg → Altstätten SG"
   ],
   "relationen": [
    7409110,
@@ -5694,14 +5611,19 @@
   ],
   "enden": [
    [
-    47.3779,
-    9.5419,
-    "Altstätten Rathaus"
+    47.374,
+    9.5563,
+    "Altstätten Bahnhof"
    ],
    [
     47.4108,
     9.6278,
     "Heerbrugg Bahnhof"
+   ],
+   [
+    47.374,
+    9.5564,
+    "Altstätten Bahnhof"
    ]
   ],
   "verlauf": "OSM"
@@ -5889,8 +5811,8 @@
   "network": "Ostwind",
   "osm_farbe": "ffcc00",
   "mitte": [
-   47.5757,
-   9.2221
+   47.5777,
+   9.223
   ],
   "betreiber_osm": [
    "PAG"
@@ -6254,12 +6176,16 @@
    "PAG"
   ],
   "namen": [
+   "Bus 833: Weinfelden → Lipperswil → Ermatingen",
+   "Bus 833: Ermatingen → Lipperswil → Weinfelden",
    "Bus 833: Weinfelden → Ermatingen",
    "Bus 833: Ermatingen → Weinfelden"
   ],
   "relationen": [
    8264209,
-   10663744
+   10663744,
+   23151307,
+   23151308
   ],
   "enden": [
    [
@@ -6564,15 +6490,15 @@
   "network": "Ostwind",
   "osm_farbe": "ffcc00",
   "mitte": [
-   47.6149,
-   8.9815
+   47.6315,
+   8.9723
   ],
   "betreiber_osm": [
    "PAG"
   ],
   "namen": [
-   "Bus 831: Müllheim-Wigoltingen → Homburg",
-   "Bus 831: Homburg → Müllheim-Wigoltingen"
+   "Bus 831: Müllheim-Wigoltingen → Homburg → Raperswilen",
+   "Bus 831: Raperswilen → Homburg → Müllheim-Wigoltingen"
   ],
   "relationen": [
    8889705,
@@ -6585,14 +6511,14 @@
     "Müllheim-Wigoltingen Bahnhof"
    ],
    [
-    47.6345,
-    9.0053,
-    "Homburg Dorf"
+    47.6353,
+    9.0439,
+    "Raperswilen Schulhaus"
    ],
    [
-    47.6346,
-    9.0052,
-    "Homburg Dorf"
+    47.6354,
+    9.044,
+    "Raperswilen Schulhaus"
    ]
   ],
   "verlauf": "OSM"
@@ -6608,8 +6534,8 @@
   "network": "Ostwind",
   "osm_farbe": "ffcc00",
   "mitte": [
-   47.6165,
-   9.0605
+   47.6166,
+   9.0606
   ],
   "betreiber_osm": [
    "PAG"
@@ -6970,8 +6896,8 @@
   "network": "Ostwind",
   "osm_farbe": "ffcc00",
   "mitte": [
-   47.6485,
-   8.7105
+   47.647,
+   8.7223
   ],
   "betreiber_osm": [
    "PAG"
@@ -6991,14 +6917,9 @@
     "Schlatt Bahnhof"
    ],
    [
-    47.6854,
-    8.7527,
-    "Diessenhofen Bahnhof"
-   ],
-   [
-    47.6855,
-    8.7527,
-    "Diessenhofen Bahnhof"
+    47.6911,
+    8.7364,
+    "St. Katharinental"
    ]
   ],
   "verlauf": "OSM"
@@ -7272,7 +7193,7 @@
   "osm_farbe": "f78b11",
   "mitte": [
    47.4163,
-   9.266
+   9.2659
   ],
   "betreiber_osm": [
    "REGO"
@@ -7638,7 +7559,7 @@
   "osm_farbe": "ffcc00",
   "mitte": [
    47.5955,
-   8.953
+   8.9529
   ],
   "betreiber_osm": [
    "PAG"
@@ -7712,9 +7633,9 @@
     "Rheineck Bahnhof"
    ],
    [
-    47.4397,
-    9.4198,
-    "Schuppis"
+    47.4235,
+    9.371,
+    "St. Gallen Bahnhof"
    ]
   ],
   "verlauf": "OSM"
@@ -9145,6 +9066,50 @@
   ],
   "verlauf": "OSM"
  },
+ "bus_VBSH_N77": {
+  "id": "bus_VBSH_N77",
+  "label": "N77",
+  "color": "000000",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "VBSH",
+  "network": "Ostwind",
+  "osm_farbe": "000000",
+  "mitte": [
+   47.6842,
+   8.5175
+  ],
+  "betreiber_osm": [
+   "VBSH"
+  ],
+  "namen": [
+   "Bus N77: Trasadingen → Schaffhausen",
+   "Bus N77: Schaffhausen → Trasadingen"
+  ],
+  "relationen": [
+   10949828,
+   10949829
+  ],
+  "enden": [
+   [
+    47.666,
+    8.4342,
+    "Langwis"
+   ],
+   [
+    47.6989,
+    8.6334,
+    "Schaffhausen Bahnhof"
+   ],
+   [
+    47.666,
+    8.4341,
+    "Langwis"
+   ]
+  ],
+  "verlauf": "OSM"
+ },
  "bus_BOS_431": {
   "id": "bus_BOS_431",
   "label": "431",
@@ -9437,8 +9402,8 @@
   "network": "Ostwind",
   "osm_farbe": "0000ff",
   "mitte": [
-   47.3626,
-   9.534
+   47.3673,
+   9.5363
   ],
   "betreiber_osm": [
    "BOS/rtb"
@@ -11258,6 +11223,11 @@
     47.4789,
     9.4936,
     "Rorschach Hafen (See)"
+   ],
+   [
+    47.5437,
+    9.6822,
+    "3"
    ]
   ],
   "verlauf": "OSM"
@@ -11433,6 +11403,11 @@
    19000974
   ],
   "enden": [
+   [
+    47.5437,
+    9.6822,
+    "3"
+   ],
    [
     47.4789,
     9.4936,
@@ -12054,15 +12029,15 @@
   "network": "Ostwind",
   "osm_farbe": "33b652",
   "mitte": [
-   47.412,
-   9.2426
+   47.4154,
+   9.2419
   ],
   "betreiber_osm": [
    "REGO"
   ],
   "namen": [
-   "Bus 150: Gossau SG, Bahnhof → Gossau SG, Eichen",
-   "Bus 150: Gossau SG, Eichen → Gossau SG, Bahnhof"
+   "Bus 150: Gossau SG, Bahnhof → Gossau SG, Sommerau",
+   "Bus 150: Gossau SG, Sommerau → Gossau SG, Bahnhof"
   ],
   "relationen": [
    19985811,
@@ -12075,14 +12050,9 @@
     "Gossau Bahnhof"
    ],
    [
-    47.4181,
-    9.2356,
-    "Eichen"
-   ],
-   [
-    47.418,
-    9.2356,
-    "Eichen"
+    47.4223,
+    9.2376,
+    "Sommerau"
    ],
    [
     47.412,
@@ -12353,6 +12323,45 @@
   ],
   "verlauf": "OSM"
  },
+ "bus_PostAuto_AG_936": {
+  "id": "bus_PostAuto_AG_936",
+  "label": "936",
+  "color": "ffcc00",
+  "farbquelle": "OSM",
+  "mode": "bus",
+  "route": "bus",
+  "betreiber": "PostAuto AG",
+  "network": "Ostwind",
+  "osm_farbe": "ffcc00",
+  "mitte": [
+   47.5638,
+   9.1231
+  ],
+  "betreiber_osm": [
+   "PAG"
+  ],
+  "namen": [
+   "Bus 936: Weinfelden, Muggenwinkel → Bahnhof",
+   "Bus 936: Weinfelden, Bahnhof → Muggenwinkel"
+  ],
+  "relationen": [
+   23144593,
+   23144595
+  ],
+  "enden": [
+   [
+    47.5605,
+    9.113,
+    "Muggenwinkel"
+   ],
+   [
+    47.5666,
+    9.106,
+    "Weinfelden Bahnhof"
+   ]
+  ],
+  "verlauf": "OSM"
+ },
  "bus_Automobildienst_Appenzeller_Bahnen_841": {
   "id": "bus_Automobildienst_Appenzeller_Bahnen_841",
   "label": "841",
@@ -12374,7 +12383,7 @@
    "Bus 841: Münchwilen TG, Bahnhof Süd → Frauenfeld, Kantonsschule"
   ],
   "relationen": [
-   -1000033
+   -1000029
   ],
   "enden": [
    [
@@ -12412,8 +12421,8 @@
    "Bus B21: Trogen, Bahnhof → Appenzell, Bahnhof"
   ],
   "relationen": [
-   -1000034,
-   -1000035
+   -1000030,
+   -1000031
   ],
   "enden": [
    [
@@ -12451,8 +12460,8 @@
    "Bus B23: Wasserauen, Bahnhof → Appenzell, Bahnhof"
   ],
   "relationen": [
-   -1000036,
-   -1000037
+   -1000032,
+   -1000033
   ],
   "enden": [
    [
@@ -12490,8 +12499,8 @@
    "Bus B24: Altstätten SG, Stadt → Gais, Bahnhof"
   ],
   "relationen": [
-   -1000038,
-   -1000039
+   -1000034,
+   -1000035
   ],
   "enden": [
    [
@@ -12529,8 +12538,8 @@
    "Bus 435: Wangs, Talstation Pizolbahn → Heiligkreuz (Mels), Untergasse"
   ],
   "relationen": [
-   -1000049,
-   -1000050
+   -1000045,
+   -1000046
   ],
   "enden": [
    [
@@ -12542,105 +12551,6 @@
     47.0287,
     9.4323,
     "Talstation Pizolbahn"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_BOS_700": {
-  "id": "bus_BOS_700",
-  "label": "700",
-  "color": "8f8f8a",
-  "farbquelle": "unbekannt",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "BOS",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   47.4709,
-   9.0466
-  ],
-  "betreiber_osm": [
-   "BOS"
-  ],
-  "namen": [
-   "Bus 700: Wil SG, Bahnhof → Wil SG, Gruben",
-   "Bus 700: Wil SG, Bahnhof → Wil SG, Wilerwald",
-   "Bus 700: Wil SG, Bahnhof → Wilen bei Wil, Gemeindezentrum",
-   "Bus 700: Wil SG, Bahnhof → Bronschhofen, Himmelrich",
-   "Bus 700: Wil SG, Bahnhof → Wil SG, Reuttistrasse",
-   "Bus 700: Wil SG, Bahnhof → Wil SG, Neulanden",
-   "Bus 700: Wil SG, Bahnhof → Rossrüti, Altersheim",
-   "Bus 700: Wil SG, Reuttistrasse → Wil SG, Bahnhof",
-   "Bus 700: Wil SG, Wilerwald → Wil SG, Bahnhof",
-   "Bus 700: Bronschhofen, Himmelrich → Wil SG, Bahnhof",
-   "Bus 700: Wilen bei Wil, Gemeindezentrum → Wil SG, Bahnhof",
-   "Bus 700: Wil SG, Neugruben → Wil SG, Bahnhof"
-  ],
-  "relationen": [
-   -1000051,
-   -1000052,
-   -1000053,
-   -1000054,
-   -1000055,
-   -1000056,
-   -1000057,
-   -1000058,
-   -1000059,
-   -1000060,
-   -1000061,
-   -1000062
-  ],
-  "enden": [
-   [
-    47.4627,
-    9.0417,
-    "Bahnhof"
-   ],
-   [
-    47.4732,
-    9.0508,
-    "Gruben"
-   ],
-   [
-    47.4648,
-    9.0672,
-    "Wilerwald"
-   ],
-   [
-    47.4522,
-    9.033,
-    "Gemeindezentrum"
-   ],
-   [
-    47.4832,
-    9.0347,
-    "Himmelrich"
-   ],
-   [
-    47.4592,
-    9.0558,
-    "Reuttistrasse"
-   ],
-   [
-    47.4682,
-    9.0587,
-    "Neulanden"
-   ],
-   [
-    47.4737,
-    9.0606,
-    "Altersheim"
-   ],
-   [
-    47.4627,
-    9.0413,
-    "Bahnhof"
-   ],
-   [
-    47.4754,
-    9.0542,
-    "Neugruben"
    ]
   ],
   "verlauf": "Fahrplan"
@@ -12669,10 +12579,10 @@
    "Bus N32: Oberriet SG, Oberdorf → Heerbrugg, Bahnhof"
   ],
   "relationen": [
-   -1000063,
-   -1000064,
-   -1000065,
-   -1000066
+   -1000047,
+   -1000048,
+   -1000049,
+   -1000050
   ],
   "enden": [
    [
@@ -12725,8 +12635,8 @@
    "Bus N50: Sulgen, Bahnhof → Gossau SG, Bahnhof"
   ],
   "relationen": [
-   -1000067,
-   -1000068
+   -1000051,
+   -1000052
   ],
   "enden": [
    [
@@ -12766,10 +12676,10 @@
    "Bus N8: Kreuzlingen, Bahnhof → Mannenbach-Salenstein, Bahnhof"
   ],
   "relationen": [
-   -1000069,
-   -1000070,
-   -1000071,
-   -1000072
+   -1000053,
+   -1000054,
+   -1000055,
+   -1000056
   ],
   "enden": [
    [
@@ -12816,7 +12726,7 @@
    "Bus N36: Chur, Bahnhofplatz → Gams, Zentrum"
   ],
   "relationen": [
-   -1000155
+   -1000125
   ],
   "enden": [
    [
@@ -12856,12 +12766,12 @@
    "Bus 191: Appenzell, Bahnhof → Eggerstanden, Kirche"
   ],
   "relationen": [
-   -1000255,
-   -1000256,
-   -1000259,
-   -1000260,
-   -1000261,
-   -1000262
+   -1000225,
+   -1000226,
+   -1000229,
+   -1000230,
+   -1000231,
+   -1000232
   ],
   "enden": [
    [
@@ -12903,52 +12813,13 @@
    "Bus 440: Flums, Bahnhof → Flums, Bahnhof"
   ],
   "relationen": [
-   -1000306
+   -1000253
   ],
   "enden": [
    [
     47.0964,
     9.3479,
     "Bahnhof"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_PostAuto_AG_936": {
-  "id": "bus_PostAuto_AG_936",
-  "label": "936",
-  "color": "91b6d4",
-  "farbquelle": "Postauto – liniennetzplan kreuzlingen ost 27 (13. Dezember 2026)",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "PostAuto AG",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   47.5657,
-   9.1219
-  ],
-  "betreiber_osm": [
-   "PostAuto AG"
-  ],
-  "namen": [
-   "Bus 936: Weinfelden, Bahnhof → Weinfelden, Muggenwinkel",
-   "Bus 936: Weinfelden, Muggenwinkel → Weinfelden, Bahnhof"
-  ],
-  "relationen": [
-   -1000469,
-   -1000470
-  ],
-  "enden": [
-   [
-    47.5666,
-    9.106,
-    "Bahnhof"
-   ],
-   [
-    47.5605,
-    9.113,
-    "Muggenwinkel"
    ]
   ],
   "verlauf": "Fahrplan"
@@ -12977,10 +12848,10 @@
    "Bus N24: Rheineck, Bahnhof → St. Gallen, Bahnhof"
   ],
   "relationen": [
-   -1000517,
-   -1000519,
-   -1000520,
-   -1000521
+   -1000460,
+   -1000462,
+   -1000463,
+   -1000464
   ],
   "enden": [
    [
@@ -13023,8 +12894,8 @@
    "Bus N6: St. Gallen, Bach St. Georgen → St. Gallen, Bahnhof"
   ],
   "relationen": [
-   -1000536,
-   -1000537
+   -1000479,
+   -1000480
   ],
   "enden": [
    [
@@ -13061,8 +12932,8 @@
    "Bus 945: Arbon, Bahnhof Ost → Arbon, Bahnhof Ost"
   ],
   "relationen": [
-   -1000560,
-   -1000561
+   -1000503,
+   -1000504
   ],
   "enden": [
    [
@@ -13095,8 +12966,8 @@
    "Bus 23: Gossau SG, Bahnhof → Urnäsch, Bahnhof"
   ],
   "relationen": [
-   -1000568,
-   -1000569
+   -1000511,
+   -1000512
   ],
   "enden": [
    [
@@ -13134,8 +13005,8 @@
    "Bus 72: Uzwil, Bahnhof → Wil SG, Bahnhof"
   ],
   "relationen": [
-   -1000570,
-   -1000571
+   -1000513,
+   -1000514
   ],
   "enden": [
    [
@@ -13174,9 +13045,9 @@
    "Bus NT: Frauenfeld, Bahnhof → Frauenfeld, Marktplatz"
   ],
   "relationen": [
-   -1000594,
-   -1000595,
-   -1000596
+   -1000537,
+   -1000538,
+   -1000539
   ],
   "enden": [
    [
@@ -13224,8 +13095,8 @@
    "Bus 24R: Opfertshofen SH, Reiatstube → Thayngen, Bahnhof"
   ],
   "relationen": [
-   -1000876,
-   -1000877
+   -1000768,
+   -1000769
   ],
   "enden": [
    [
@@ -13263,8 +13134,8 @@
    "Bus 28R: Beringen, Bahnhof → Guntmadingen, Dorf"
   ],
   "relationen": [
-   -1000878,
-   -1000879
+   -1000770,
+   -1000771
   ],
   "enden": [
    [
@@ -13302,8 +13173,8 @@
    "Bus 41: Siblingen, Randenhaus → Siblingen, Am Stei"
   ],
   "relationen": [
-   -1000880,
-   -1000881
+   -1000772,
+   -1000773
   ],
   "enden": [
    [
@@ -13341,8 +13212,8 @@
    "Bus 42: Hemmental, Mäserich (Randen) → Hemmental, Dorfplatz"
   ],
   "relationen": [
-   -1000882,
-   -1000883
+   -1000774,
+   -1000775
   ],
   "enden": [
    [
@@ -13379,7 +13250,7 @@
    "Bus 8R: Schaffhausen, Bahnhof → Schaffhausen, Im Freien"
   ],
   "relationen": [
-   -1000884
+   -1000776
   ],
   "enden": [
    [
@@ -13391,46 +13262,6 @@
     47.6916,
     8.6612,
     "Im Freien"
-   ]
-  ],
-  "verlauf": "Fahrplan"
- },
- "bus_VBSH_N77": {
-  "id": "bus_VBSH_N77",
-  "label": "N77",
-  "color": "f0d800",
-  "farbquelle": "Hausfarbe",
-  "mode": "bus",
-  "route": "bus",
-  "betreiber": "VBSH",
-  "network": null,
-  "osm_farbe": null,
-  "mitte": [
-   47.7011,
-   8.4814
-  ],
-  "betreiber_osm": [
-   "VBSH"
-  ],
-  "namen": [
-   "Bus N77: Schaffhausen, Bahnhof → Trasadingen, Langwis",
-   "Bus N77: Trasadingen, Langwis → Schaffhausen, Bahnhof"
-  ],
-  "relationen": [
-   -1000885,
-   -1000886,
-   -1000887
-  ],
-  "enden": [
-   [
-    47.6992,
-    8.6338,
-    "Bahnhof"
-   ],
-   [
-    47.666,
-    8.4341,
-    "Langwis"
    ]
   ],
   "verlauf": "Fahrplan"
@@ -13458,9 +13289,9 @@
    "Bus 14: Vaduz, Post → Feldkirch, Bahnhof"
   ],
   "relationen": [
-   -1000912,
-   -1000913,
-   -1000914
+   -1000801,
+   -1000802,
+   -1000803
   ],
   "enden": [
    [
@@ -13512,7 +13343,7 @@
    "Bus B: Schaanwald, Zollamt → Vaduz, Post"
   ],
   "relationen": [
-   -1000915
+   -1000804
   ],
   "enden": [
    [
@@ -13549,7 +13380,7 @@
    "Bus C: Balzers, Schlossweg → Vaduz, Post"
   ],
   "relationen": [
-   -1000916
+   -1000805
   ],
   "enden": [
    [
@@ -13586,7 +13417,7 @@
    "Bus N1: Feldkirch, Busplatz → Balzers, Schlossweg"
   ],
   "relationen": [
-   -1000917
+   -1000806
   ],
   "enden": [
    [

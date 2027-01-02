@@ -1,17 +1,259 @@
-Vollständigkeit: 4287 Linien geprüft, 16 mit fehlenden Haltestellen (25 Halte); 0.43 % des Wegs nicht gezeichnet
+Vollständigkeit: 4241 Linien geprüft, 258 mit fehlenden Haltestellen (6387 Halte); 1.92 % des Wegs nicht gezeichnet
+   bus_PostAuto_AG_E: 92 – Stazione, Via Pellandini, Viale Portone, Piazza Orico, SAMB, Ramarro
+   bus_PostAuto_AG_62: 89 – Bahnhof, OPC, Fracht, Zum Wilden Mann, Kaserne Ost, Sporthalle Ruebisbach
+   bus_PostAuto_AG_N73: 80 – Bahnhof, Bundesplatz, Zytglogge, Villette, Muri bei Bern, Hübeliweg
+   bus_TPG_35: 79 – Bahnhof, Kantonalbank, Bundesplatz, Brünigstrasse, Tiefe, Steghof
+   bus_ZVB_N6: 76 – gare rout., Richemond/gare, Bethléem, Vignettaz-Daler, Bertigny, Villars-sur-Glâne,Villars-Vert
+   bus_PostAuto_AG_N85: 76 – Beatus, Kreuz, Vorderdorf, Bäregg, Ralligen, Stampbach
+   bus_PostAuto_AG_644: 74 – Dorf, Sandbühl, Illiswil, Gemeindehaus, Bennenboden, Bernstrasse
+   bus_ZVB_N5: 69 – Bahnhof, Mühlegasse, Abzw. Gurz., Käserei, Löwenberg Einkaufsztr., Bernstrasse
+   bus_VBL_5: 69 – Villars-sur-Glâne,Petit-Moncor, Belle-Croix, Fenetta, Coulat, Blés-d'Or, Berra
+   bus_tpf_478: 67 – Place Pury, gare nord, Rocher, Plan, Verger-Rond, Av. des Cadolles
+   bus_PostAuto_AG_181: 67 – Bahnhof/Post, Spital, Casanova, Caglia Liunga, vitg, Caltgera
+   bus_Bernmobil_M83: 66 – Talstation Danusa, Ingerloch, Bahnhof, Oberdorf, Sonnmatt, Marktplatz
+   bus_tpf_455: 65 – Place Pury, Marin Centre, Les Motteresses, collège, Le Verger, gare
+   bus_PostAuto_AG_N66: 63 – Bahnhof, Hauptpost, Schlosspark, Ochsen, Alterszentrum Park, Talackerstrasse
+   bus_TPC_105: 62 – église, P+R (F), douane, Bois-de-By, Faubourg, Pré-Polly
+   bus_tpf_201: 61 – anc. poste, village, Amont, Montaubert, rte des Fluides, rte du Bleuet
+   bus_PostAuto_AG_684: 59 – Bahnhof, Zentrum, Aescherstrasse, Gemeindehaus, Heligenmattstrasse, Stockacker
+   bus_PostAuto_AG_61: 58 – village, Côte-Malherbe, Côte Réviol, En Péry-Béliaux, Le Signal, place de L'Union
+   bus_RBS_M70: 57 – Bahnhof, Rugenpark, Dorf, Tracht, Schulhaus, West
+   bus_PostAuto_AG_M42: 55 – Obertorplatz, Bahnhof, Bibenlos, Kaserne, Stockweier, Fischbacherstr.
+   bus_PostAuto_AG_643: 55 – Grimseltor, Winkel, Lammi, Dorf, Meiringen,Alpbach Sportanlagen, Alpbach Parkplatz
+   bus_TPN_812: 53 – Bahnhof, Kantonalbank, Bundesplatz, Brünigstrasse, Tiefe, Steghof
+   bus_TPC_108: 53 – Les Esserts, Bandol, Galeries du Loup, Maison Onésienne, Bois Carrien, marché
+   bus_TPG_41: 52 – Bahnhof, Kantonalbank, Pilatusplatz, Moosegg, Paulusplatz, Eichhof
+   bus_VBL_32: 51 – Bahnhof, Klosterstrasse, Gätzli, Fuchsenen, Diesel, Erlen
+   bus_BSGU_M52: 51 – Bahnhof, Dorf, Post, Heggidorn, Längägerten, Chrummacher
+   bus_PostAuto_AG_538: 49 – Dorf, Eggi, Bäckerei, Bahnhof, Kirche, Feldegg
+   bus_PostAuto_AG_440: 48 – Collège Sous-Ville, gare, Pré-Vert, route du Lac, L'Eau-Noire, école
+   bus_tpf_263: 46 – gare rout., bluefactory, Rte de la Glâne, Le Moléson, Daillettes, Planafaye
+   bus_VBL_31: 46 – Chlösterli, Zentrum, Bahnhofplatz, Postplatz, Kolinplatz, Theater Casino
+   bus_TPC_119: 46 – grottes, Les Baraquettes, Toscane, La Promenade, place de la Liberté, poste
+   bus_TPC_101: 46 – douane (F), douane, Maisons-Neuves, Le Soleil, Pallanterie, Bois-Galland
+   bus_PostAuto_AG_560: 45 – La Motte, Ocourt, Moulin-du-Doubs, Bellefontaine, Chamsat, bif. sur Seleute
+   bus_PostAuto_AG_12: 45 – Dorf, Hadereggstrasse, Skilift, Raggalia, Castannastrasse, Geissgrind
+   bus_BLAG_M20: 45 – Talstation Pizolbahn, Huob, Verrucano, Bahnhofstrasse, Bahnhof, Staatsstr.
+   bus_TPG_36: 44 – Weitblick, Bahnhof, Schlosshof, Wilweg, Dorf, Ronmatt
+   bus_PostAuto_AG_572~46.83_6.93: 44 – Laiterie, croisée, village, La Rustériaz, Les Roches, collège
+   bus_Office_du_tourisme_de_Leysin_170: 44 – Ecole, Diva, sud, Lienne, Le Pont, centre commercial
+   bus_SZU_E: 43 – gare CFF, Trollietta, gare, Poisieux, En Place, église
+   bus_TPG_84: 42 – Bahnhof, Dorf, Feld, Post, Sumpf, Räbe
+   bus_PostAuto_AG_N23: 42 – Bahnhof, Rössli, Lindenhof, Rapp, Wilfeld, Thurbrücke
+   bus_PostAuto_AG_33: 42 – Bahnhof, Nassenwil, Bahnhof Süd, Alte Post, Ziegelbrückstr., Badstrasse
+   bus_TPC_102: 41 – Parfumerie, Bois-Chébé, Bouleaux, Progrès, village, marché
+   bus_PostAuto_AG_N72: 41 – Bahnhof, Postbrücke, Sternenplatz, Schwäbis, Sonnenfeld, Schule Bernstr.
+   bus_tpf_3: 40 – gare rout., Liselotte-Spreng, bluefactory, Beaumont, Champriond, Derrey
+   bus_PostAuto_AG_N24~47.25_8.49: 40 – Bahnhofplatz, Alexanderplatz, Quader Center, Quaderwiese, Rigahaus, Kreuzgasse
+   bus_tpf_259: 39 – gare, Le Rupan, La Cuvigne, village, Le Battiau, Montessinge
+   bus_PostAuto_AG_670: 39 – Stazione, Via Pellandini, Viale Portone, Piazza Orico, SAMB, Via Borromini
+   bus_PostAuto_AG_564: 39 – gare, porte St-Pierre, l'écluse, Lorette, village, école
+   bus_BLAG_M14: 39 – Bahnhof, Hotel Emmental, Gerbeplatz, Sonnweg, Schwimmbad, Bäraugrund
+   bus_TPC_114: 38 – gare, Chez-le-Maître, La Golisse, place du village, village, Mont d'Orzeires
+   bus_PostAuto_AG_M32: 38 – Postautostation, Schlossbergplatz, Lindenplatz, Schadenmühle, Sonnmatt, Ziegelhau
+   bus_Bernmobil_M84: 38 – Bahnhof, Post, Punt Ota Sur, Schlossgarage, Sportpavillon, Godin
+   bus_tpf_13: 37 – gare rout., St-Pierre, Tilleul/Cathédrale, Bourg, Pont-Zaehringen, Stadtberg
+   bus_VBL_N1: 37 – La Berra, village, Le Pratzey, bif., bif. Praroman, Villarsel-sur-Marly
+   bus_Bernmobil_M15: 37 – Brünnenstrasse, Stapfenacker, Fellerstrasse, Blumenfeld, Bethlehem Kirche, Untermattweg
+   bus_tpf_10: 36 – gare, Station, Schloss, Hafen, Bahnhof, Hôpital
+   bus_PostAuto_AG_N73~47.54_8.30: 36 – Bahnhof, Bundesplatz, Zytglogge, Villette, Muri bei Bern, Hübeliweg
+   bus_PostAuto_AG_N72~47.08_8.25: 36 – Bahnhof, Postbrücke, Sternenplatz, Schwäbis, Sonnenfeld, Schule Bernstr.
+   bus_VBL_N3: 35 – anc. poste, village, Amont, Montaubert, rte des Fluides, rte du Bleuet
+   bus_PostAuto_AG_661: 35 – gare, Rte de Courgenay, Vauches/Perche, Patinoire, Voyeboeuf, Pierre Percée
+   bus_Bernmobil_M85: 35 – Bahnhof, Serlas, Schulhausplatz, Caspar Badrutt, Via Aruons, Via Salet
+   bus_Bernmobil_M75: 35 – Hinterdorf, Palottis, Arälja, Güllen, Oberdorf, Bahnhof
+   bus_tpf_125: 34 – Dorf, St. Michael, Pfandmatta, Abzw., Niedermonten, Weissenbach
+   bus_TPG_55: 34 – Kasernenstrasse, Emmenfeld, Kirche, Sternen, Lindenfeldring, Fichtenstrasse
+   bus_PostAuto_AG_533: 34 – Witi, Rathaus, Bergbahnen, Rüti, Post, Obertor/Heimberg
+   bus_PostAuto_AG_384: 34 – Bahnhof, Dorfmitte, Schulhaus, Feldstrasse, Rössliplatz, Dorfplatz
+   bus_VBL_N20: 33 – télécabine, Le Chêne, La Tzintre, Charmey (Gruyère),La Fulateyre, piscine, Ancienne-Papeterie
+   bus_TPC_103: 33 – Terminal, gare-Arena, Palexpo, place, mairie, CS Blanché
+   bus_PostAuto_AG_M16: 33 – Bahnhof, Viadukt, Markt, Emsern, Sageli, Schulhaus
+   bus_VBL_4: 32 – Bahnhofplatz, Aabachstrasse, Stadion, Stampfi, Brüggli, Lorzen
+   bus_TMR_6: 32 – village, Chevrier, Champ-Dollon, Champ-Dollon-Sud, Pont-Bochet, Hôpital Trois-Chêne
+   bus_PostAuto_AG_M26: 32 – Dorf, Grunachen, Wald, Untergasse, Laui, Mösli
+   bus_PostAuto_AG_62~46.66_7.70: 32 – Dorf, Zürcherstrasse, Breite, Alte Brücke, Aubrücke, Hard
+   bus_PostAuto_AG_270: 32 – vitg, Rumein, Rampa, Sumsiaras, posta, Cuschnaus
+   bus_PostAuto_AG_191~46.23_6.99: 32 – gare, La Prairie, av. de Bussy, Le Vallon, Belflori, croisée
+   bus_PostAuto_AG_122: 32 – gare routière, Chemin des Pins, Oasis, TechnoArk, poste, maison bourgeoisiale
+   bus_TMR_258: 31 – cimetière, La Palette, Hôtel du Soleil, Aiglon Collège, rte du Roc, télécabine
+   bus_PostAuto_AG_670~47.54_8.65: 31 – Bahnhof, Spital, Spreite, Diga, Kirche, Hornbach
+   bus_TPG_76: 30 – Bahnhof, Schwanenplatz, Luzernerhof, Casino-Palace, Europe, Dietschiberg
+   bus_TMR_274: 30 – télécabine, gare, Regina, Le Bristol, centre, Hôtels
+   bus_TMR_256: 30 – tennis, Hôtels, télécabine, rte du Roc, temple, patinoire
+   bus_TMR_230: 30 – Le Châtel, Stand, L'Allex, temple, La Ruaz, place de la gare
+   bus_PostAuto_AG_M86: 30 – Bahnhof, Schwanenplatz, Luzernerhof, Brüelstrasse, Schlösslihalde, Schädrütihalde
+   bus_ARAG_66: 30 – Post, Ed.-Huberstrasse, Rot, Guglern, Stalten, Soppenstig
+   bus_TPC_104: 29 – Citadelle, Stierlin, Marais-Long, Sainte-Cécile, mairie, Vaudagne
+   bus_TL_N3: 29 – gare, village, La Tine, Rte du Pas, rte du Stade, Ch. des Bains
+   bus_RBS_M21: 29 – Bahnhof, Rugenpark, Dorf, Tracht, Schulhaus, West
+   bus_PostAuto_AG_673: 29 – gare, église, bif. Chaux-d'Abel, village, La Joux-Perret, Bahnhof
+   bus_tpf_267: 28 – gare rout., Liselotte-Spreng, bluefactory, Beaumont, Champriond, Derrey
+   bus_TPG_A3: 28 – Bahnhof, Kantonalbank, Bundesplatz, Werkhofstrasse, Weinbergli, Eisfeldstrasse
+   bus_PostAuto_AG_N10: 28 – Unterdorf, Kreisel, Bahnhof West, Käserei, Neubühl, St. Mauritz
+   bus_PostAuto_AG_314: 28 – village, poste, Pré Terrapon, Le Renaillé, gare, Station Radio
+   bus_ARAG_N60: 28 – Bahnhof, Käserei, Gemeindehaus, Wydenhof, Utzenstorf, Koppigenstrasse
+   bus_VBL_8: 27 – Gantrischweg, Briegli, Weiermatt, Leimacker, Chännelmatt, Käsereistrasse
+   bus_TPC_106: 27 – P+R, croisée, La Dode, Salle communale, Maison Onésienne, Bois Carrien
+   bus_TL_N4: 27 – gare CFF, Trollietta, gare, place centrale, Vieux-Pont, Combasse
+   bus_PostAuto_AG_N84: 27 – Bahnhof, Freienhof, Lauitor, Thunerhof, Hofstetten, Bächimatt
+   bus_PostAuto_AG_N80: 27 – Bahnhof, Postbrücke, Sternenplatz, Berntor, Rebgässli, Lauenen
+   bus_PostAuto_AG_715: 27 – Bahnhof, Kronenplatz, Bezirksspital, Stigeli, Weinberg, Lilienberg
+   bus_PostAuto_AG_571~46.81_6.93: 27 – gare, 4 Marronniers, Les Bains, Champs-Lovats, Zone industrielle sud, Le Bas-des-Monts
+   bus_BVB_EV21: 27 – Bahnhof, Louelemoos, Dorfzentrum, Tennis, Flamingo, Striten
+   bus_TL_N5: 26 – sous-gare, Courtraits, rte du Chablais, gare, Les Ilettes, Vers le Nant de Choëx
+   bus_STI_M23: 26 – station poste, Pra Michaud, Crettaz Cô, fromagerie, Les Colonnes, Médières
+   bus_PostAuto_AG_M31: 26 – Bahnhof, Kantonalbank, Pilatusplatz, Hirzenhof, Kasernenplatz, Gütsch
+   bus_PostAuto_AG_560~46.86_6.92: 26 – Post, Alleestrasse, Längenboden, Stuhlegg, Dorf, Tschuppen
+   bus_PostAuto_AG_536: 26 – posta, Cresta, vischnanca, Dafora, Burvagn, staziun
+   bus_BSGU_M54: 26 – Bahnhof, Hirschengraben, Kocherpark, Kaufmännischer Verband, Loryplatz, Schlossmatte
+   bus_BSGU_M30: 26 – Bahnhof, Hirschengraben, Kocherpark, Kaufmännischer Verband, Loryplatz, Schlossmatte
+   bus_PostAuto_AG_N21: 25 – Gisler, Post, Forum, Dorf, Grund, Triengenacker
+   bus_PostAuto_AG_57: 25 – Parkplatz Nord, Busterminal, AlpinExpress, gare, poste, village
+   bus_PostAuto_AG_411~46.25_7.46: 25 – Bahnhof Süd, Biäsche, Restaurant Bahnhof, Dorf, Oberdorf, Stutz
+   bus_Gander_Autocar_S_rl_188: 25 – Schulhaus, Dorf, Bahnhof, Dorfplatz, Kirche, Baschi
+   bus_TPC_112: 24 – gare, Chez-le-Maître, La Golisse, place du village, village, Mont d'Orzeires
+   bus_PostAuto_AG_N22~47.30_8.42: 24 – Bahnhof, Bollwerk, Gewerbeschule, Lorraine, Wyleregg, Breitfeld
+   bus_PostAuto_AG_N22: 24 – Bahnhof, Bahnhofplatz, Kreuz, Schulhaus Ost, Erlachplatz, Geisshubel
+   bus_PostAuto_AG_15: 24 – Pinut Milchseilbahn, Dorf, Kirche, Spielplatz Plaids, Wohnheim Plaids, Denter Vias
+   bus_VMCV_208: 23 – gare, village, Crêt-près-S.,Champ-de-l'Eglise, Bremudens, école, Planches-Tuchet
+   bus_TMR_276: 23 – La Cergnat, Les Combes, Le Chardon Bleu, Les Saves, chemin du Proulard, Rabou
+   bus_TMR_210: 23 – Les Neyres Chapelle, Les Neyres Raccot, rte des Neyres, hôpital, Malévoz, gare
+   bus_RBS_M72: 23 – Spitzen, Wässeri, Kirche, Wolfisbühl, Strickler, Neuhaus
+   bus_OSF_501: 23 – Dorf, Bangerten, Neue Balmbergstrasse, Dorfplatz, Grüngli, Feuerwehrmagazin
+   bus_Jacquet_Autocars_274: 23 – gare, Esplanade-Kumon, American School, Miremont, place du Marché, télécabine Berneuse
+   bus_VBZ_E: 22 – centre, Bellière, Le Scé, Les Creuses, Les Moilles, village
+   bus_TL_N2: 22 – école, Chez Pratey, Les Bessettes, Massillon, Tarpa, Le Boiron
+   bus_PostAuto_AG_562: 22 – Lorette, l'écluse, porte St-Pierre, gare, Bahnhof, Niesenbrücke
+   bus_PostAuto_AG_561: 22 – Schulhaus, Kapelle, Chemihütte, Ebenen, Wachthubel, Friedegg
+   bus_PostAuto_AG_12~46.22_7.35: 22 – Dorf, Schulhaus, Strilserrank, Spondatöbeli, Terfals, Oberdorf
+   bus_BSGU_M11: 22 – Geils, Bergläger, Gilbach des Alpes, Bundesplatz, Zytglogge, Villette
+   bus_ASm_M12: 22 – Bahnhof, Adlerplatz, Kreuzhof, Hirschberg Station, Meistersrüte, Stofel
+   bus_TPG_30: 21 – Seehofseeli, Bahnhof, Stilli, Bedra, Pischabahn, Landhaus
+   bus_TL_N1: 21 – gare CFF, Trollietta, gare, place centrale, Vieux-Pont, Combasse
+   bus_Gemeinde_Wildhaus_Alt_St_Johann_795: 21 – All In, Atlantic, Alphitta, Etoile, Royal, Allalin
+   bus_OSF_503: 20 – Bahnhof, Mühlegasse, Abzw. Gurz., Dorf, Post, Schoren
+   bus_Bernmobil_M18: 20 – Bahnhofplatz, Postplatz, Malteser, Brambrüeschb./Stadthalle, Kaserne/Kornquader, Strassenverkehrsamt
+   bus_VBL_9: 19 – Les Gottes, Les Prays-Camping, Le Closalet, Le Pra, Centre, St-Michel
+   bus_PostAuto_AG_N5: 19 – Stazione, Strada, Municipio, Piazzo Fermata, Scuole, Cantone
+   bus_PostAuto_AG_N23~47.33_8.48: 19 – Bahnhof, Hirschenkreuzung, Auerhof, Scheidweg, Säge, Langelen
+   bus_PostAuto_AG_462~46.76_6.98: 19 – gare, poste, village, Grange-des-Bois, Vers la Croix, Les Sapelettes
+   bus_OSF_504: 19 – Cons, Via Plauna, Bergbahnen, Chanoine Berchtold, Matze, St-Guérin Ouest
+   bus_OSF_502: 19 – Hauptbahnhof, Baseltor, St. Katharinen, Bahnhof, Bei den Weihern, Dietrich
+   bus_ARAG_N63: 19 – Tell/Kantonalbank, Wiesenstrasse, Bahnhof, Zelgli, Dreilinden, Unterdorf
+   bus_TPG_71: 18 – Zentrum, Kirchweg, Wegscheide, Waldegg, Zihlmattweg, Bahnhof
+   bus_STI_M40: 18 – Grand-Pré, Artisans, Golf, Pautex, Pré d'Emoz/écoles, ch. des Lieugex
+   bus_PostAuto_AG_M55: 18 – Bahnhof, Schwanenplatz, Luzernerhof, Brüelstrasse, Schlösslihalde, Schädrütihalde
+   bus_PostAuto_AG_565: 18 – Mattmark, Eienalp, Zermeiggern, Waldegg, Sportplatz, Dorfplatz
+   bus_PostAuto_AG_547: 18 – Schiffstation, Parkplatz Regez, Sodmatte, Des Alpes, Oberlandstrasse, Bahnhof
+   bus_Gander_Autocar_S_rl_189: 18 – staziun/posta, Cucagna, Funsd./Clava., center sport, Via Alpsu, via Alpsu
+   bus_Bernmobil_M87: 18 – Bahnhof, Serlas, Schulhausplatz, Kulm, Bären, Cresta Kulm
+   bus_TRAVYS_685: 17 – Mäserich (Randen), Kreuzweg (Randen), Dorfplatz, Bahnhof, Lindli, Rebhangstr.
+   bus_PostAuto_AG_692: 17 – poste, école, bif. Pré-Piat, La Matenne, village, Dos des Laves
+   bus_PostAuto_AG_534: 17 – Kirche, Rüti-Säge, Bahnhof, staziun, vischnanca, Burvagn
+   bus_B_rgerbus_Kleindietwil_Oeschenbach_Walterswil_90: 17 – plage, route du Lac, Pré-Vert, gare, Joli-Val, Bois de Châtel
+   bus_TPG_A4: 16 – Zentrum, Bahnhof, Steinibach, Pilatusmarkt, Wiggenhof, Grabenhof
+   bus_STI_M27: 16 – Médran, La Tinte, Ransou, Les Creux, Nifortsié, Planalui
+   bus_PostAuto_AG_N44: 16 – Stazione, Zalende, Strada, Pergola, Municipio, Piazzo Fermata
+   bus_PostAuto_AG_N22~47.18_8.92: 16 – Bahnhof, Rest. Utiger, Solothurnstrasse, Schmiedgässli, Zentrum, Rest. Kreuz
+   bus_PostAuto_AG_460: 16 – gare, village, La Croisée, Planche-Perte, Le Cachet, Les Râpes
+   bus_PostAuto_AG_315: 16 – Esplanade Arruffens, gare, Les Chavannes-sous-Romont, Les Rochettes-PAA, Farzin, village
+   bus_Bergbahnen_Adelboden_AG_233: 16 – Brünnenstrasse, Bümpliz Post, Bümpliz Höhe, Bümpliz Unterführung, Bahnhof, Hirschengraben
+   bus_BSGU_M53: 16 – Kreisel/Bahnhof, Dorf, Metzgerhüsi, Filzfabrik, Längmatt, Lindhalde
+   bus_tpf_237: 15 – Le Dally, St-Vincent, gare, Les Kâ, village, centre
+   bus_tpf_236: 15 – gare routière, St-Denis, Centre, Ronclina, village, gare
+   bus_ZVB_619: 15 – CO, Le Paon, gare, Faubourg, école, La Tornalla
+   bus_Verein_Bus_alpin_391: 15 – école, village, bif., Les Planches, La Vernase, Forestel
+   bus_TPG_54: 15 – Gasshof, Schützenhaus, Blattenmoos, Michaelshof, Längweiher, Rönnimoosrain
+   bus_Office_du_tourisme_de_Leysin_171: 15 – Clavadoiras, Post, Skischulplatz, Val Sporz, Central, Fadail/Lido
+   bus_VBL_N6: 14 – école primaire, Esplanade Arruffens, gare, hôpital, village, La Bioleyre
+   bus_VBL_N32: 14 – gare, CO de la Glâne, Parqueterie, village, foyer, école
+   bus_VBL_N30: 14 – gare, village, Crêt-près-S.,Champ-de-l'Eglise, Bremudens, école, Les Ecasseys
+   bus_PostAuto_AG_73: 14 – Widspüel, Luzern Bahnhof, Kantonalbank, Pilatusplatz, Moosegg, Paulusplatz
+   bus_PostAuto_AG_61~47.36_7.12: 14 – Kantonsschule, Bahnhof, Schwimmbad, Post, Schulhaus Hof, Staltigstrasse
+   bus_PostAuto_AG_590: 14 – Montchoisi, hôpital, poste, gare, collège, croisée Agiez
+   bus_B_rgerbus_Gondiswil_Huttwil_Ufhusen_492: 14 – collège, Bois de Châtel, Joli-Val, Bibracte, Montmezard, Hôtel de Ville
+   bus_VZO_871: 13 – village, Musée romain, Ressudens, poste, école, bif.
+   bus_VBZ_315: 13 – gare, centre, Bellière, L'Epine, Pra de Plan, Fruence
+   bus_TMR_226: 13 – Mines de Sel, bif. Salaz, Le Chavalet, Planche-de-Fy, En Bellin, rte d'Aigle
+   bus_TMR_225: 13 – place de la gare, temple, L'Allex, Servanne, Pont-Neuf, Résidence
+   bus_TL_N6: 13 – Les Fannes, Pl. Laiterie, village, Lac Vernay/campings, Clos de l'Ombren, Le Torrent
+   bus_Verkehrsbetriebe_Biel_M35: 12 – gare rout., CO, village, Mussillens, La Vounaise, Nord
+   bus_Verkehrsbetriebe_Biel_M34: 12 – poste, école, Les Forges, La Gaité (Champtauroz), église, village
+   bus_VZO_879: 12 – gare rout., CO, La Corbière, bif., école, village
+   bus_Taxi_Bau_und_Traxarbeiten_Willi_Schaad_159: 12 – Poneyre, Vallon, gymnase, Gregnolet, Pérouge, Gérénaz
+   bus_TSD_asdt_365: 12 – Kindhausen AG, Eichholz, Vorbühl, Bernold, Bergli, Rietwies
+   bus_TPG_A2: 12 – Büttenenhalde, Büttenen, Eggen, Giseli, Brüelstrasse, Bahnhof
+   bus_TPG_A1: 12 – Büttenenhalde, Büttenen, Eggen, Giseli, Brüelstrasse, Bahnhof
+   bus_Stalden_Gspon_517: 12 – gare, Novassales, Dents-du-Midi, Grand-Chêne, Charmettes, Valerette
+   bus_STI_M25: 12 – Le Chapelet, hameau, Liddes, gare, Branche d'en-Bas, Branche en-Haut
+   bus_PostAuto_AG_592: 12 – Stazione, Madreda, Selva, Prada, Capitell, St. Antonio Ex Asilo
+   bus_PostAuto_AG_156: 12 – Demvitg, Marcau, Rancho, Bergbahnen, Staderas, Camping
+   bus_Gemeinde_Wildhaus_Alt_St_Johann_793: 12 – Spielbodenbahn, AlpinExpress, Gletscherbrücke, Dorfplatz, Central, Allalin
+   bus_STI_M15: 11 – Col-de-la-Forclaz, village, Frontière, gare, Cabane Brunet, parking Servay
+   bus_Gemeinde_Wildhaus_Alt_St_Johann_794: 11 – All In, Atlantic, Alphitta, Etoile, Royal, Allalin
+   bus_Verkehrsbetriebe_Biel_M33: 10 – gare rout., village, Mussillens, La Vounaise, Nord, église
+   bus_Verkehrsbetriebe_Biel_M31: 10 – gare, aérodrome, école, anc. poste, La Chavane, Morens FR
+   bus_VBL_N13: 10 – gare routière, St-Denis, Centre, Ronclina, village, gare
+   bus_VBL_20: 10 – Runcahez Val Sumvitg, Bogn Tenigia / Tenigerbad, Val, vitg, staziun, Dorfkapelle
+   bus_TPC_165: 10 – La Foppa Septimer, posta, Bahnhof, Moosbad, Hotel, Kurhaus
+   bus_TPC_110: 10 – gare, Usine à Gaz, La Banderolle, Sadex, Les Abériaux, hôpital
+   bus_STI_M13: 10 – Le Tinderet, Le Carre, gare, Le Crêtelet, Damont le Bioley, bif.
+   bus_PostAuto_AG_58: 10 – gare, En Fochau, laiterie, L'Epine, Vers-le-Pont, Champ de la Pierre
+   bus_Dampfbahn_Verein_Z_rcher_Oberland_B: 10 – P+R Hopital Findrol, Rieu, Terrassière, Métropole, Mont-Blanc, poste
+   bus_tpf_479: 9 – Station, Hotel, Bahnhof Ost, Sternen Oerlikon, Salersteig, Berninaplatz
+   bus_VMCV_N20: 9 – place du Pommeré, village, croisée, Nant, poste, gare
+   bus_TPG_34: 9 – Hubelmatt, Mönchweg, Breitenlachen, Steghof, Tiefe, Brünigstrasse
+   bus_STI_M28: 9 – Carrefour, Savoleyres, La Marlénaz, Route du Golf, Pleyeuse, Nifortsié
+   bus_PostAuto_AG_314~46.19_7.23: 9 – Plaun Rueun, Pundual, casa communala, La Platta, Crest la Crusch, Cadruvi
+   bus_Intertours_ME_S_rl_533: 9 – télécabine Berneuse, Central Résidence, gare, Grand Hôtel (virage), place du Marché, Maison de Commune
+   bus_Ernst_Marti_AG_540: 9 – Rieu, Terrassière, Métropole, Mont-Blanc, poste, Varembé
+   bus_B_rgerbus_R_derswil_473: 9 – P+R Hopital Findrol, Rieu, Terrassière, Métropole, Mont-Blanc, poste
+   bus_VMCV_N21: 8 – Dorf, Kirche, Kleinguschelmuth, Gross Guschelmuth, Schulhaus, Studenmatt
+   bus_VBL_N2: 8 – Prâ Dêrê, aérodrome, Les Gottes, Charmey (Gruyère),La Fulateyre, Mooser, La Tzintre
+   bus_TPC_109: 8 – gare, centre, Monthoux, Champs Blancs, centre comm., Chavannes-des-Bois
+   bus_ZVB_526: 7 – gare, Faubourg, école, La Tornalla, centre, Fin de Plan
+   bus_VBL_N4: 7 – village, La Bioleyre, hôpital, gare, Les Echervettes, Esplanade Arruffens
+   bus_TRAVYS_613: 7 – Bahnhof, Dorf, Am Stei, Randenhaus, Dorfplatz, Kreuzweg (Randen)
+   bus_TPN_817: 7 – Reiatstube, Dorf, Reiatschulhaus, Hüttenleben, Fallenwiese, Weierli
+   bus_Raron_Unterb_ch_529: 7 – Hochwang, Oberbofel, Unterbofel, Abzw., Rathaus, Bahnhof
+   bus_PostAuto_AG_316: 7 – staziun, Via Surrein, scola, vitg, Reits, Giachentrina
+   bus_PostAuto_AG_315~46.21_7.29: 7 – staziun, vitg, Giachentrina, Reits, Casa Sogn Giusep, Via Surrein
+   bus_MGB_43: 7 – Platz, Chalchofa, Euja, Mura, Peilerbrücke, Kreuz
+   bus_VBL_21: 6 – Bahnhof Nord, Birkenstrasse, Blegi, Bahnhof, Klinik Adelheid, Zentrum
+   bus_TPG_A6: 6 – Bahnhof, Eichhof, Paulusplatz, Moosegg, Pilatusplatz, Kantonalbank
+   bus_TPC_164: 6 – vischnanca, posta, pendicularas/Bahnen, Tga Communala, Soras, La Foppa Septimer
+   bus_PostAuto_AG_572~47.11_8.73: 6 – Naturzentrum Thurauen, Unterdorf, Ellikerbrücke, Altes Schulhaus, Thurbrücke Alten, Bahnhof
+   bus_Busbetrieb_Oberems_Gruben_2246: 6 – Befang, Schönau, Thurgüetliweg, Bergbahnen, Dusi, Kollersweidstrasse
+   bus_Busbetrieb_Kandersteg_Gasterntal_240: 6 – Bergbahnen, Thurgüetliweg, Schönau, Befang, Kollersweidstrasse, Dusi
+   bus_ZB_Bus_Fahrplanbed_rfnisse_480: 5 – centre, La Tornalla, école, Faubourg, gare
+   bus_VBL_12: 5 – Runcahez Val Sumvitg, Bogn Tenigia / Tenigerbad, Val, vitg, staziun
+   bus_TPC_163: 5 – Radons, Tigignas, vischnanca, posta, pendicularas/Bahnen
+   bus_TPC_162: 5 – pendicularas/Bahnen, posta, vischnanca, Tigignas, Radons
    bus_LLB_481: 5 – Leukerbad Gemmi-Bahnen, Leukerbad, La Bohème, Leukerbad, Diana, Leukerbad, Obere Maressen, Leukerbad, Lärchenwald
+   bus_VBL_30: 4 – Emmenbrücke Bahnhof Süd, Frohburg, Schiff, Fluhmühle
+   bus_Tr_gerverein_Historische_Postautos_272: 4 – Rofflaschlucht, Festung Crestawald, Underem Dorf, Dorf
+   bus_STI_M24: 4 – Le Chapelet, hameau, Liddes, gare
+   bus_PostAuto_AG_N26: 4 – staziun, vih, Bahnhof, Chesa cumünela
    bus_PostAuto_AG_811: 4 – Laatsch/Laudes, Calvenbrücke, Laatsch, Calvenbrücke - Laudes, Ponte di Calva, Glurns, Tauferer Tor - Glorenza, Porta Tubre, Mals, Bahnhof - Malles Venosta, Stazione
+   bus_PostAuto_AG_600: 4 – Privilasco, Curtinell, Stazione, Solch
+   bus_ZB_Bus_Fahrplanbed_rfnisse_470: 3 – CO, école, village
+   bus_VBL_3: 3 – Zentrum, Klinik Adelheid, Chlösterli
+   bus_PostAuto_AG_845: 3 – Brasserie, Bellevue, gare
    ferry_NLM_LA: 2 – Angera, Arona Molo 3
    bus_S_dbadenbus_7334: 2 – Waldshut Busbahnhof, Hans-Thoma-Schule
-   bus_tpf_N5: 1 – gare rout.
-   bus_tpf_N3: 1 – gare rout.
-   bus_tpf_N25: 1 – gare rout.
-   bus_tpf_N21: 1 – gare rout.
-   bus_tpf_N12: 1 – gare rout.
-   bus_tpf_N11: 1 – gare rout.
-   bus_tpf_236: 1 – gare rout.
+   bus_PostAuto_AG_556: 2 – Zürichstrasse Nord, Kobiboden
+   bus_PostAuto_AG_555: 2 – Zürichstrasse Nord, Kobiboden
+   bus_PostAuto_AG_33~47.28_7.15: 2 – Bahnhof, Industrie
+   bus_BOGG_508: 2 – Alte Strasse, Industriestrasse
+   bus_AAGR_46: 2 – Emmenbrücke, Luzern Ibach, ?
+   bus_tpf_120: 1 – Tafers, Spital
    bus_TMR_5: 1 – Sonalon
+   bus_PostAuto_AG_N55: 1 – staziun
    bus_PostAuto_AG_921: 1 – Pfunds Kajetansbrücke
+   bus_PostAuto_AG_86: 1 – Badrain
+   bus_PostAuto_AG_513: 1 – Au
+   bus_PostAuto_AG_232: 1 – Pfrundmatt
+   bus_PostAuto_AG_231~47.01_8.07: 1 – Pfrundmatt
    bus_PostAuto_AG_121~46.34_6.91: 1 – 16
-   bus_OBSM_609: 1 – Youth Hostel
    bus_BOGG_506: 1 – Wisen Kirche
