@@ -8,7 +8,8 @@ nach den Schulferien, wenn die Bergbahnen noch fahren). Bezug ist je Linie und F
 aus rund zehn Wochen: So zählt das normale Angebot, auch wenn die Strecke an vielen Wochenenden wegen Bauarbeiten gesperrt
 ist, und einzelne Tage mit Zusatzkursen (Fasnacht, Fussball) schlagen nicht durch.
 
-Kurse auf Bestellung (Rufbus, siehe auf_bestellung) stehen als eigene Muster mit der Gattung «RUB».
+Kurse auf Bestellung (Rufbus, siehe auf_bestellung) stehen als eigene Muster mit der Gattung «RUB», versteckter Bahnersatz (bahnersatz.py,
+nur mit --zusatz) mit der Gattung «ERS» und den Kursen dazu in "ersatz": {Nummer des Musters: [Kurs, …]}.
 
 Zahlen je Muster, je Saison: [Mo–Fr 7–19 Uhr, Mo–Fr ganzer Tag, Sa 7–19, Sa ganz, So 7–19, So ganz, Nacht Fr/Sa, Nacht Sa/So]
 """
@@ -21,6 +22,8 @@ import json
 import re
 import sys
 import zipfile
+
+from bahnersatz import finden
 
 ART = [((0, 0), "tram"), ((900, 999), "tram"), ((1, 1), "metro"), ((400, 499), "metro"), ((2, 2), "train"), ((100, 199), "train"),
        ((3, 3), "bus"), ((11, 11), "bus"), ((200, 299), "bus"), ((700, 799), "bus"), ((4, 4), "ferry"), ((1000, 1099), "ferry"), ((1200, 1200), "ferry"),
@@ -105,15 +108,24 @@ def main():
     ohne = {s for s, ws in wochen.items() if len(ws) < 4} if any(len(ws) >= 4 for ws in wochen.values()) else {"s"}      # Fahrplan reicht nicht so weit: andere Saison gilt auch hier
     print("Bezugstage:", {s: [str(m) for m in ws] for s, ws in wochen.items()})
     aktiv = collections.defaultdict(set)      # service_id -> {(fall, art)}
+    ersatz_suchen = "--zusatz" in sys.argv      # nur im Schweizer Fahrplan
+    voll, n_tage = collections.defaultdict(int), (bis - von).days + 1      # service_id -> alle Verkehrstage als Bitfolge ab «von»
+    je_wt = [sum(1 << i for i in range((w - von.weekday()) % 7, n_tage, 7)) for w in range(7)]
     wt = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
     for r in kal:
         a, b = d(r["start_date"]), d(r["end_date"])
+        if ersatz_suchen and min(b, bis) >= a:
+            spanne = (1 << (min(b, bis) - von).days + 1) - (1 << (a - von).days)
+            voll[r["service_id"]] = sum(je_wt[w] for w in range(7) if r[wt[w]] == "1") & spanne
         for t, l in tage.items():
             if a <= t <= b and r[wt[t.weekday()]] == "1":
                 aktiv[r["service_id"]].update((t, *x) for x in l)
     if "calendar_dates.txt" in z.namelist():
         for r in rd("calendar_dates.txt"):
             t = d(r["date"])
+            if ersatz_suchen and von <= t <= bis:
+                bit = 1 << (t - von).days
+                voll[r["service_id"]] = voll[r["service_id"]] | bit if r["exception_type"] == "1" else voll[r["service_id"]] & ~bit
             if t in tage:
                 e = {(t, *x) for x in tage[t]}
                 if r["exception_type"] == "1":
@@ -127,9 +139,11 @@ def main():
         if a:
             linie[r["route_id"]] = ((r.get("route_short_name") or r.get("route_long_name") or "").strip(), a, agen.get(r.get("agency_id", ""), ""),
                                     (r.get("route_desc") or "").strip(), (r.get("route_long_name") or "").strip())
-    trips = {}
+    trips, zuege = {}, {}
     for r in rd("trips.txt"):
         rid = r["route_id"]
+        if ersatz_suchen and rid in linie and linie[rid][1] == "train" and voll.get(r["service_id"]):
+            zuege[r["trip_id"]] = (linie[rid][0] or linie[rid][3], voll[r["service_id"]])      # auch Züge, die an keinem Bezugstag fahren
         if rid not in linie or not aktiv.get(r["service_id"]):
             continue
         l, zug = linie[rid], (r.get("trip_short_name") or "").strip()
@@ -159,6 +173,8 @@ def main():
             return
         h = (folge[0][2] + folge[-1][2]) / 2      # Mitte der Fahrt
         m = muster[linie[rid], stops]
+        if trip in ersatz and ersatz[trip] not in ers_kurse[linie[rid], stops]:
+            ers_kurse[linie[rid], stops].append(ersatz[trip])
         for _, i, wie in aktiv[sid]:
             if wie == "tag" and 4.5 <= h < 25:
                 m[i][1] += 1
@@ -175,7 +191,7 @@ def main():
         offen = {}
         for x in r:
             t = x[it]
-            if t not in trips:
+            if t not in trips and t not in zuege:
                 continue
             if t != akt:
                 if akt is not None:
@@ -184,11 +200,24 @@ def main():
             folge.append((int(x[isq]), x[ist], std(x[idp] or x[iar])))
         if akt is not None:
             offen.setdefault(akt, []).extend(folge)
+    ersatz = {}
+    if ersatz_suchen:
+        folge_von = lambda f: [(s, h) for _, s, h in sorted((x for x in f if x[1] in halt), key=lambda x: x[0])]
+        busse = [(t, linie[trips[t][0]][:3], voll[trips[t][1]], folge_von(f)) for t, f in offen.items()
+                 if t in trips and linie[trips[t][0]][1] == "bus" and linie[trips[t][0]][3] not in ("EV", "RUB")]
+        ersatz = finden(busse, [(*zuege[t], folge_von(f)) for t, f in offen.items() if t in zuege], halt, von, n_tage)
+        del busse
+        for t in ersatz:
+            rid, sid = trips[t]
+            linie[rid, "ERS"] = (*linie[rid][:3], "ERS", linie[rid][4])
+            trips[t] = ((rid, "ERS"), sid)
+    ers_kurse = collections.defaultdict(list)      # (Linie, Halte) -> Ersatzkurse
     for t, f in offen.items():
-        fertig(t, f)
+        if t in trips:
+            fertig(t, f)
     # Bezugstag je Linie und Fall wählen, Muster mit gleichen Haltestellen-Namen zusammenfassen
     hid, hl, out = {}, [], collections.defaultdict(lambda: [0] * 16)
-    summe = {}
+    summe, ers = {}, collections.defaultdict(list)
     for (l, stops), m in muster.items():
         folge = []
         for s in stops:
@@ -201,6 +230,7 @@ def main():
         key = (l, tuple(folge))
         if key not in summe:
             summe[key] = [[0, 0] for _ in faelle]
+        ers[key] += [x for x in ers_kurse.get((l, stops), ()) if x not in ers[key]]
         for i, (a, b) in enumerate(m):
             summe[key][i][0] += a
             summe[key][i][1] += b
@@ -224,7 +254,11 @@ def main():
         if any(w):
             out[key] = w
     erg = {"wochen": {s: [str(m) for m in ws] for s, ws in wochen.items()}, "halte": hl,
-           "muster": [[*l, list(f), w] for (l, f), w in out.items()]}
+           "muster": [[*l, list(f), w] for (l, f), w in out.items()],
+           "ersatz": {n: ers[key] for n, key in enumerate(out) if ers[key]}}
+    for n, x in erg["ersatz"].items():
+        m = erg["muster"][n]
+        print("Bahnersatz:", m[2], m[0], hl[m[5][0]][0], "–", hl[m[5][-1]][0], *(f"{k['tage']} {k['zeit']} {k['von']}–{k['bis']} statt {'/'.join(k['zug'])}" for k in x), sep=" | ")
     if "--zusatz" in sys.argv:
         zusatz(erg)
     with gzip.open(ziel, "wt", encoding="utf-8") as fh:

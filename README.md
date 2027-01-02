@@ -107,6 +107,10 @@ Nachtlinien, erscheint er als «… Tag» und «… Nacht».
 `pipeline/gtfs_muster.py`). Sie zählen nicht als Kurse; Linien, die nur so fahren, sind eine eigene Gruppe und gestrichelt. Rufangebote in der
 Fläche, die nicht in OSM stehen (N34 Davos, 700 Wil), werden nicht gezeichnet (`flaeche()` in `pipeline/fahrplan_linien.py`).
 
+**Bahnersatz** – Ersatzkurse mit Gattung EV werden nicht gezeichnet. Steht ein Ersatz im Fahrplan als gewöhnlicher Bus (RhB 613 Zuoz – Susch, 570),
+erkennt ihn `pipeline/bahnersatz.py`: Er hält an Bahnhöfen, und genau an seinen Verkehrstagen fehlt der Zug, der sonst zur fast gleichen Zeit fährt.
+Abschnitte, auf denen eine Linie nur so fährt, sind gestrichelt und im Fenster der Linie mit Zeitraum beschriftet (Feld `ersatz` in lines.json).
+
 ## Rechnen
 
 **Auf GitHub:** Reiter *Actions* → *Regionen rechnen* → *Run workflow*. Optional

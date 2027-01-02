@@ -35,6 +35,7 @@ python3 test/check_teile.py test/out/web/teile || exit 1
 python3 test/check_zugnummern.py || exit 1
 python3 test/check_sperren.py || exit 1
 python3 test/check_rufnacht.py || exit 1
+python3 test/check_bahnersatz.py || exit 1
 $RUN test/check_rufflaeche.py || exit 1
 $RUN test/check_doppelkanten.py || exit 1
 $RUN test/check_farben.py || exit 1

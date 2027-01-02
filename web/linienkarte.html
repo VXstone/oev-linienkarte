@@ -204,6 +204,7 @@ function parse(graph,meta,px){
   }
   for(const l of Object.values(LN))if(l.mode==="bus"&&(px==="fernbus:"||isFern(l)))l.mode="coach";else if(l.ruf)l.mode="ruf";else if(isNight(l)){l.zug=l.mode==="train";l.mode="night"}
   for(const l of Object.values(LN)){l.css="#"+String(l.color||"8f8f8a").replace(/^#/,"");l.strich=kraeftig(l.css)}
+  for(const l of Object.values(LN))for(const k of l.ersatz?l.ersatz.k:[])if(E[k]&&E[k].order.includes(l.id))(E[k].ers||(E[k].ers=new Set())).add(l.id);   // fährt hier nur als Bahnersatz
   schlaufen(E);
   return{edges:E,nodes:N,lines:LN};
 }
@@ -368,12 +369,21 @@ const anders=(w,s)=>w!==s&&(!w||!s||Math.abs(w-s)>=3&&Math.abs(w-s)>=.2*Math.max
 const saison=(w,s)=>anders(w,s)?`Winter: ${w||"–"} · Sommer: ${s||"–"}`:`Sommer + Winter: ${ang&&ang.s==="s"?s:w}`;
 const zuText=()=>zuBei?`${zuBei==="w"?"Im Winter":"Im Sommer"} wegen Bauarbeiten Bahnersatz, gezeigt ist der Regelfahrplan`:"";
 const RUF="Rufbus, fährt nur auf Bestellung";
+// Bahnersatz, der im Fahrplan als gewöhnlicher Bus steht (pipeline/bahnersatz.py): gilt nur auf den Abschnitten in e.ers
+function ersatzBei(id,ll){
+  const x=lines[id].ersatz;if(!x||!ll)return null;
+  const p=map.latLngToLayerPoint(ll);let da=false,bd=1e9;
+  for(const e of edges){if(!e.order.includes(id))continue;const d=abstand(p,e.ll.map(q=>map.latLngToLayerPoint(q)));if(d<bd){bd=d;da=!!e.ers&&e.ers.has(id)}}
+  return da?x:null;
+}
+const tagMon=d=>{const[j,m,t]=d.split("-");return`${+t}.${+m}.`},ersatzText=x=>`Bahnersatz ${tagMon(x.von)} bis ${tagMon(x.bis)}${x.bis.slice(0,4)}, anstelle ${x.zug.length?"des "+esc(x.zug.join(", ")):"der Bahn"}`;
 function tipp(id,k){
   const l=lines[id],t=ang?ang.t:"mf",j=TAGE[t][1],p=zeiger&&profilBei(id,zeiger);let z="";
   if(p)z=kabel(l)&&Math.max(...p)<6?"fährt laufend":`${TNAME[t]}, Kurse je Richtung<br>${saison(p[j],p[8+j])}${zuBei?"<br>"+zuText():""}`;
   else if(rufBei||l.mode==="ruf")z=RUF;
   else if(zeiger&&hatPlan(id))z="hier kein Kurs im Fahrplan";
   else if(ang&&!k)z=KT[0];
+  const er=ersatzBei(id,zeiger);if(er)z=ersatzText(er)+(z?"<br>"+z:"");
   return`<b>${esc(l.label)}</b> · ${esc(l.betreiber)}<br>${(l.namen||[]).slice(0,2).map(esc).join("<br>")}${z?"<br>"+z:""}`;
 }
 function kursTabelle(id,ll){
@@ -480,13 +490,14 @@ function draw(){
   const W=+$("w").value*s,G=+$("gap").value*s;
   const parts=new Map();   // Linie -> Klasse des Takts (ohne Angebot immer 3) -> [[latlng...],...]
   const ends=new Map();    // Knoten -> Linie -> [{p, t}]  (t: Richtung vom Abschnitt in den Knoten hinein)
-  const breite=(id,k)=>Math.max(k<2?.6:.8,W*(MW[lines[id].mode]||1)*kw(k));
+  // Klasse mit ,5 = Bahnersatz (gestrichelt), sonst gleich breit
+  const breite=(id,k)=>Math.max(k<2?.6:.8,W*(MW[lines[id].mode]||1)*kw(Math.floor(k)));
   const push=(id,k,pts)=>{if(!parts.has(id))parts.set(id,new Map());const m=parts.get(id);if(!m.has(k))m.set(k,[]);m.get(k).push(pts.map(q=>map.layerPointToLatLng(L.point(q.x,q.y))))};
   const Z=[];
   for(const e of edges){
     if(!hits(e.bb,area))continue;
     const vis=[],kl=[];
-    e.order.forEach((id,i)=>{if(!visible(id))return;let k=klasse(e,i,lines[id]);if(k<0){if(id!==hl)return;k=0}vis.push(id);kl.push(k)});
+    e.order.forEach((id,i)=>{if(!visible(id))return;let k=klasse(e,i,lines[id]);if(k<0){if(id!==hl)return;k=0}vis.push(id);kl.push(e.ers&&e.ers.has(id)?k+.5:k)});
     if(!vis.length)continue;
     const ws=vis.map((id,i)=>breite(id,kl[i]));
     Z.push({e,vis,kl,ws,total:ws.reduce((a,w)=>a+w,0)+G*(vis.length-1)});
@@ -545,8 +556,8 @@ function draw(){
   for(const id of ids){
     const l=lines[id],kl=[...parts.get(id)].sort((a,b)=>a[0]-b[0]);
     if(id===hl)for(const [k,g] of kl){const h=L.polyline(g,{renderer:R,interactive:false,color:"#1d1d1b",weight:breite(id,k)+7,opacity:.85,lineCap:"round",lineJoin:"round"});h.addTo(map);drawn.push(h)}
-    for(const [k,g] of kl){
-      const w=breite(id,k),dash=k===1?"7 5":l.mode==="seil"?"9 4":l.mode==="ruf"?"4 4":null;
+    for(const [kx,g] of kl){
+      const k=Math.floor(kx),w=breite(id,k),dash=kx>k||l.mode==="ruf"&&k!==1?"4 4":k===1?"7 5":l.mode==="seil"?"9 4":null;
       const pl=L.polyline(g,{renderer:R,color:l.strich,weight:Math.max(id===hl?3:0,w),opacity:hl&&id!==hl?.3:k?.95:.4,lineCap:dash?"butt":"round",lineJoin:"round",dashArray:dash});
       pl.bindTooltip(()=>tipp(id,k),{sticky:true});
       pl.on("click",e=>{L.DomEvent.stopPropagation(e);pl.closeTooltip();const n=nahe(e.latlng);lineInfo(n[0]||id,e.latlng,n)});
@@ -778,7 +789,8 @@ async function lineInfo(id,ll,auch){
   const f=l.link?[]:(await einmal("data/teile/fahrplanfelder.json"))[id]||[];
   await ladeTakt(partOf(id));
   if(pop!==p)return;
-  p.setContent(kopf+kursTabelle(id,ll)+(l.link?`<h3>Fahrplan</h3><a href="${esc(l.link)}" target="_blank" rel="noopener">${esc(l.betreiber)}: ${esc(new URL(l.link).hostname.replace(/^www\./,""))}</a>`:f.length?`<h3>${f.length>1?"Fahrplanfelder":"Fahrplanfeld"} (PDF)</h3><ul>${f.map(([n,t])=>`<li><a href="${FELD(n)}" target="_blank" rel="noopener"><b>${esc(n)}</b> ${esc(t.length>90?t.slice(0,88)+" …":t)}</a></li>`).join("")}</ul>`
+  const er=ersatzBei(id,ll);
+  p.setContent(kopf+(er?`<h3>Bahnersatz</h3><div>${ersatzText(er).slice(11)}. Ohne Bestellung, nur an diesen Tagen:</div>${er.fahrten.map(([t,ab,z])=>`<div>${esc(t)} ab ${esc(ab)} ${esc(z.join(", "))}</div>`).join("")}`:"")+kursTabelle(id,ll)+(l.link?`<h3>Fahrplan</h3><a href="${esc(l.link)}" target="_blank" rel="noopener">${esc(l.betreiber)}: ${esc(new URL(l.link).hostname.replace(/^www\./,""))}</a>`:f.length?`<h3>${f.length>1?"Fahrplanfelder":"Fahrplanfeld"} (PDF)</h3><ul>${f.map(([n,t])=>`<li><a href="${FELD(n)}" target="_blank" rel="noopener"><b>${esc(n)}</b> ${esc(t.length>90?t.slice(0,88)+" …":t)}</a></li>`).join("")}</ul>`
     :`<h3>Fahrplanfeld</h3><small>Nicht eindeutig zugeordnet.</small> <a href="${FELDER}" target="_blank" rel="noopener">Selber suchen</a>`)+fuss);
 }
 async function stopInfo(st){

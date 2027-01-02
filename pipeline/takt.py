@@ -9,7 +9,8 @@ LOOM-Reihenfolge], …], "einweg": {Abschnitt: [Richtung je Linie]},
 "gesperrt": {Abschnitt: {Linie: "w"|"s"}} = in dieser Saison Bahnersatz, die Kurse sind die der andern Saison}; -1 = Linie ohne passenden Fahrplan. Zahlen: Kurse je Richtung, wie in gtfs_muster.py
 (Winter, dann Sommer: Mo–Fr 7–19, Mo–Fr ganz, Sa 7–19, Sa ganz, So 7–19, So ganz, Nacht Fr/Sa, Nacht Sa/So).
 
-Dazu in lines.json je Linie: "nacht" = Nachtlinie nach Fahrplan (nachtlinie), "ruf" = fährt nur auf Bestellung.
+Dazu in lines.json je Linie: "nacht" = Nachtlinie nach Fahrplan (nachtlinie), "ruf" = fährt nur auf Bestellung,
+"ersatz" = versteckter Bahnersatz (bahnersatz.py): {"k": [Abschnitte, auf denen die Linie nur als Ersatz fährt], "von", "bis", "zug", "fahrten"}.
 """
 import argparse
 import collections
@@ -21,6 +22,7 @@ import pathlib
 import re
 import unicodedata
 
+from bahnersatz import zusammen
 from seilbahnen import KURZ
 
 FANG = {"train": 600, "metro": 250, "tram": 200, "bus": 250, "ferry": 500, "funi": 400, "seil": 600}
@@ -65,6 +67,7 @@ class Linie:
         self.cache, self.n = {}, {}      # n[kante] = {richtung: [16]}
         self.gitter = None
         self.w, self.bn, self.ruf = [0] * 16, 0, set()      # Kurse der ganzen Linie, davon Nachtbus (BN); Abschnitte mit Kursen auf Bestellung
+        self.ers, self.fest, self.ers_kurse = set(), set(), []      # Abschnitte mit Bahnersatz, mit gewöhnlichen Kursen; je Ersatzkurs (Abschnitte, Angaben)
         self.gegen = set()               # (Abschnitt, Richtung) entgegen der Fahrtrichtung einer Schlaufe
         self.fahrten, self.enden = [], {}      # je Fahrtmuster (Halte, Knoten je Halt, Kurse); Endknoten je Abschnitt
 
@@ -327,8 +330,23 @@ def richtung(c, stuecke):
     return 1 if ja > .7 * n and not nein else 2 if nein > .7 * n and not ja else 0
 
 
+def nur_ersatz(x):
+    """Abschnitte, auf denen eine Linie nur als Bahnersatz fährt; Haltekanten ohne eigenen Kurs (kanten_erben) halten es wie ihre Nachbarn"""
+    nur = x.ers - x.fest
+    offen = [k for k in x.kanten if k not in x.ers and k not in x.fest]
+    while nur:
+        am = lambda m: {v for k in m for v in x.enden[k]}
+        a, b = am(nur), am(x.fest)
+        neu = [k for k in offen if set(x.enden[k]) & a and not set(x.enden[k]) & b]
+        if not neu:
+            break
+        nur |= set(neu)
+        offen = [k for k in offen if k not in nur]
+    return sorted(nur)
+
+
 def merken(pfad, li):
-    """Nachtlinien und Rufbusse in lines.json vermerken"""
+    """Nachtlinien, Rufbusse und Bahnersatz in lines.json vermerken"""
     L = json.load(open(pfad, encoding="utf-8"))
     vorher = json.dumps(L)
     for i, l in L.items():
@@ -337,7 +355,11 @@ def merken(pfad, li):
             l.pop(feld, None)
             if ja:
                 l[feld] = True
-    for feld in ("nacht", "ruf"):
+        l.pop("ersatz", None)
+        k = nur_ersatz(x) if x else []
+        if k:
+            l["ersatz"] = {**zusammen([z for ks, z in x.ers_kurse if ks & set(k)]), "k": k}
+    for feld in ("nacht", "ruf", "ersatz"):
         da = [f"{l['betreiber']} {l['label']}" for l in L.values() if l.get(feld)]
         if da:
             print(f"  {pfad.parent.name}, {feld}: {', '.join(da)}")
@@ -415,7 +437,7 @@ def main():
     zug_re = {nummer(l): re.compile(r) for l, r in json.load(open("config/zugnummern.json", encoding="utf-8"))["linien"].items()}
     treffer = ohne = 0
     fehl, nachts = collections.Counter(), collections.Counter()
-    for quelle, H, (nr, mo, wer, desc, zug, folge, w) in ((q, M["halte"], z) for q, M in quellen.items() for z in M["muster"]):
+    for quelle, H, ers, (nr, mo, wer, desc, zug, folge, w) in ((q, M["halte"], M.get("ersatz", {}).get(str(j)), z) for q, M in quellen.items() for j, z in enumerate(M["muster"])):
         n, g, wer = nummer(nr), nummer(KURZ.get(desc, desc)), kanon(wer)
         stufen = [nach.get((mo, n))]
         if mo in ("train", "funi", "seil"):
@@ -466,6 +488,8 @@ def main():
         for p, q in zip(ks, ks[1:]):
             if p != q:
                 gez.update(dict.fromkeys(x.weg(p, q) or ()))
+        (x.ers if ers else x.fest).update(k for k, _ in gez)
+        x.ers_kurse += [(set(k for k, _ in gez), z) for z in ers or ()]
         for k, r in gez:
             z = x.n.setdefault(k, {}).setdefault(r, [0] * 16)
             # Stichfahrt (hinein und wieder heraus): derselbe Kurs zählt sonst in beiden Richtungen, also doppelt
