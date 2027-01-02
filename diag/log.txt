@@ -1,74 +1,1013 @@
-agency.txt 37202 agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone
-routes.txt 196315 route_id,agency_id,route_short_name,route_long_name,route_desc,route_type
-trips.txt 184885984 route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,original_trip_id,hints
-stops.txt 13419928 stop_id,stop_name,stop_lat,stop_lon,location_type,parent_station,platform_code,original_stop_id,didok
-calendar.txt 1910834 service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
-calendar_dates.txt 94999848 service_id,date,exception_type
-transfers.txt 59982439 from_stop_id,to_stop_id,from_route_id,to_route_id,from_trip_id,to_trip_id,transfer_type,min_transfer_time,service_id
-feed_info.txt 158 feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version
-frequencies.txt 102774 trip_id,start_time,end_time,headway_secs,exact_times
-stop_times.txt 1767736136 trip_id,arrival_time,departure_time,stop_id,stop_sequence,pickup_type,drop_off_type
-Arten: [(('700', 'B'), 2892), (('705', 'BN'), 210), (('106', 'TER'), 174), (('109', 'S'), 160), (('1300', 'PB'), 136), (('700', 'EV'), 132), (('106', 'R'), 99), (('1300', 'GB'), 96), (('715', 'RUB'), 84), (('106', 'RE'), 75), (('1300', 'SL'), 70), (('1000', 'BAT'), 59), (('1400', 'FUN'), 56), (('117', 'EXT'), 50), (('103', 'IR'), 47), (('900', 'T'), 46), (('101', 'TGV'), 42), (('102', 'IC'), 29), (('109', 'SN'), 28), (('106', 'RB'), 13), (('116', 'CC'), 13), (('702', 'EXB'), 11), (('107', 'PE'), 10), (('102', 'EC'), 7), (('1500', 'TX'), 6), (('102', 'ICE'), 5), (('1000', 'FAE'), 4), (('105', 'NJ'), 3), (('117', 'AG'), 2), (('401', 'M'), 2), (('710', 'BP'), 2), (('1303', 'ASC'), 2), (('102', 'RJX'), 1), (('100', 'ZUG'), 1), (('202', 'CAR'), 1)]
-N34: [{'route_id': '92-N34-A-j27-1', 'agency_id': '740', 'route_short_name': 'N34', 'route_long_name': '', 'route_desc': 'B', 'route_type': '700'}]
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.1.j27', 'trip_headsign': 'Klosters Platz, Bahnhof', 'trip_short_name': '31907', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:da7f0794-8077-4908-99f3-cb17075a829b', 'hints': 'GN PH RR TX VN TC-000801'}
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.10.j27', 'trip_headsign': 'Davos Dischma, Dürrboden', 'trip_short_name': '31929', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:919ea6a6-887c-40f1-9c7a-9a2552ca0a90', 'hints': 'GN PH RR TX VN'}
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.11.j27', 'trip_headsign': 'Davos Dischma, Dürrboden', 'trip_short_name': '31925', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:dee72c88-c448-4f33-9e4a-17e3e6cc0ceb', 'hints': 'GN PH RR TX VN'}
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.12.j27', 'trip_headsign': 'Davos Dischma, Dürrboden', 'trip_short_name': '31903', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:21356a83-6ccd-468f-91ac-5ee6817c44c5', 'hints': 'GN PH RR TX VN'}
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.13.j27', 'trip_headsign': 'Davos Dischma, Dürrboden', 'trip_short_name': '31917', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:db399106-33f8-4623-a189-a960716e7577', 'hints': 'GN PH RR TX VN'}
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.14.j27', 'trip_headsign': 'Davos Dischma, Dürrboden', 'trip_short_name': '31909', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:75d2d293-3978-4208-a8de-1210e5ef7f19', 'hints': 'GN PH RR TX VN'}
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.15.j27', 'trip_headsign': 'Davos Wiesen, Kirche', 'trip_short_name': '31905', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:9bd5f5c3-6660-4d68-af85-43dbd62496f7', 'hints': 'GN PH RR TX VN TC-000801'}
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.16.j27', 'trip_headsign': 'Sertig, Sand', 'trip_short_name': '31923', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:fe0647ac-0ff1-4dc0-b369-307a42686636', 'hints': 'GN PH RR TX VN TC-000801'}
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.17.j27', 'trip_headsign': 'Sertig, Sand', 'trip_short_name': '31915', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:2ac8b0d4-f427-464e-a63e-8f0d692f4f6c', 'hints': 'GN PH RR TX VN TC-000801'}
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.18.j27', 'trip_headsign': 'Sertig, Sand', 'trip_short_name': '31933', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:28e01be9-5ee6-42c5-888c-59c26a456526', 'hints': 'GN PH RR TX VN TC-000801'}
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.19.j27', 'trip_headsign': 'Sertig, Sand', 'trip_short_name': '31941', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:9d5de805-cd78-49e4-be93-f77dfc988252', 'hints': 'GN PH RR TX VN TC-000801'}
-   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.2.j27', 'trip_headsign': 'Davos Dorf, Pischabahn', 'trip_short_name': '31937', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:9a322b48-9606-4b1e-9f20-faf6dc5a5ea8', 'hints': 'GN PH RR TX VN'}
-Ein-/Ausstieg gesamt: [('00', 19925953), ('10', 139784), ('01', 48416)]
-N34 TA ('Davos Dorf, Bahnhof', '20:00:00') ('Davos Dischma, Dürrboden', '20:30:00') 5 {'00'}
-N34 TA ('Davos Dorf, Bahnhof', '21:00:00') ('Davos Dischma, Dürrboden', '21:30:00') 5 {'00'}
-N34 TA ('Davos Platz, Bahnhof', '21:05:00') ('Davos Wiesen, Kirche', '21:23:00') 11 {'00'}
-N34 TA ('Klosters, Monbiel Parkplatz', '21:15:00') ('Klosters Platz, Bahnhof', '21:25:00') 2 {'00'}
-N34 TA ('Sertig, Sand', '21:22:00') ('Davos Platz, Bahnhof', '21:47:00') 13 {'00'}
-N34 TA ('Davos Dischma, Dürrboden', '21:34:00') ('Davos Dorf, Bahnhof', '21:59:00') 5 {'00'}
-N34 TA ('Klosters Platz, Bahnhof', '21:35:00') ('Klosters, Monbiel Parkplatz', '21:45:00') 2 {'00'}
-N34 TA ('Davos Wiesen, Kirche', '21:35:00') ('Davos Platz, Bahnhof', '21:55:00') 12 {'00'}
-N34 TA ('Davos Dorf, Bahnhof', '22:00:00') ('Davos Dischma, Dürrboden', '22:30:00') 5 {'00'}
-N34 TA ('Davos Dorf, Bahnhof', '22:00:00') ('Davos Dorf, Pischabahn', '22:10:00') 4 {'00'}
-N34 TA ('Davos Platz, Bahnhof', '22:05:00') ('Sertig, Sand', '22:20:00') 13 {'00'}
-N34 TA ('Davos Platz, Bahnhof', '22:05:00') ('Davos Monstein, Dorf', '22:25:00') 4 {'00'}
-N34 TA ('Davos Dorf, Pischabahn', '22:10:00') ('Davos Dorf, Bahnhof', '22:16:00') 4 {'00'}
-N34 TA ('Sertig, Sand', '22:22:00') ('Davos Platz, Bahnhof', '22:47:00') 13 {'00'}
-N34 TA ('Davos Monstein, Dorf', '22:25:00') ('Davos Platz, Bahnhof', '22:40:00') 4 {'00'}
-N34 TA ('Davos Dorf, Bahnhof', '22:30:00') ('Davos Dischma, Dürrboden', '23:00:00') 5 {'00'}
-N34 TA ('Davos Wiesen, Kirche', '22:30:00') ('Saas i.P., Dorfplatz', '23:27:00') 36 {'00'}
-N34 TA ('Davos Dischma, Dürrboden', '22:34:00') ('Davos Dorf, Bahnhof', '22:59:00') 5 {'00'}
-N34 TA ('Davos Dorf, Bahnhof', '23:00:00') ('Davos Dischma, Dürrboden', '23:30:00') 5 {'00'}
-N34 TA ('Davos Platz, Bahnhof', '23:05:00') ('Sertig, Sand', '23:20:00') 13 {'00'}
-N34 TA ('Davos Platz, Bahnhof', '23:05:00') ('Davos Monstein, Dorf', '23:25:00') 4 {'00'}
-N34 TA ('Sertig, Sand', '23:22:00') ('Davos Platz, Bahnhof', '23:47:00') 13 {'00'}
-N34 TA ('Davos Monstein, Dorf', '23:25:00') ('Davos Platz, Bahnhof', '23:40:00') 4 {'00'}
-N34 TA ('Davos Dorf, Bahnhof', '23:30:00') ('Davos Dischma, Dürrboden', '24:00:00') 5 {'00'}
-N34 TA ('Saas i.P., Dorfplatz', '23:30:00') ('Davos Wiesen, Kirche', '24:26:00') 34 {'00'}
-N34 TA ('Davos Wiesen, Kirche', '23:30:00') ('Saas i.P., Dorfplatz', '24:27:00') 36 {'00'}
-N34 TA ('Davos Dischma, Dürrboden', '23:34:00') ('Davos Dorf, Bahnhof', '23:59:00') 5 {'00'}
-N34 TA ('Davos Dorf, Bahnhof', '24:00:00') ('Davos Dischma, Dürrboden', '24:30:00') 5 {'00'}
-N34 TA ('Davos Platz, Bahnhof', '24:05:00') ('Sertig, Sand', '24:20:00') 13 {'00'}
-N34 TA ('Davos Platz, Bahnhof', '24:05:00') ('Davos Monstein, Dorf', '24:25:00') 4 {'00'}
-N34 TA ('Sertig, Sand', '24:22:00') ('Davos Platz, Bahnhof', '24:47:00') 13 {'00'}
-N34 TA ('Davos Monstein, Dorf', '24:25:00') ('Davos Platz, Bahnhof', '24:40:00') 4 {'00'}
-N34 TA ('Saas i.P., Dorfplatz', '24:30:00') ('Davos Wiesen, Kirche', '25:26:00') 34 {'00'}
-N34 TA ('Davos Wiesen, Kirche', '24:30:00') ('Saas i.P., Dorfplatz', '25:27:00') 36 {'00'}
-N34 TA ('Davos Dischma, Dürrboden', '24:34:00') ('Davos Dorf, Bahnhof', '24:59:00') 5 {'00'}
-N34 TA ('Davos Dorf, Bahnhof', '25:00:00') ('Davos Dorf, Pischabahn', '25:06:00') 4 {'00'}
-N34 TA ('Davos Dorf, Pischabahn', '25:07:00') ('Davos Dorf, Bahnhof', '25:13:00') 4 {'00'}
-N34 TA ('Sertig, Sand', '25:12:00') ('Davos Platz, Bahnhof', '25:37:00') 13 {'00'}
-N34 TA ('Davos Wiesen, Kirche', '25:30:00') ('Saas i.P., Dorfplatz', '26:27:00') 36 {'00'}
-N34 TA ('Davos Dorf, Bahnhof', '25:30:00') ('Davos Dischma, Dürrboden', '26:00:00') 5 {'00'}
-N34 TA ('Davos Platz, Bahnhof', '26:00:00') ('Sertig, Sand', '26:12:00') 13 {'00'}
-N34 TA ('Davos Dischma, Dürrboden', '26:00:00') ('Davos Dorf, Bahnhof', '26:25:00') 5 {'00'}
-Schlaufen: 1528 von 3786 Linien mit eindeutiger Fahrtrichtung; 6284 von 9032 OSM-Linien gelesen, 79 Folgen umgedreht
-Bezugstage: {'w': ['2027-01-11', '2027-01-18', '2027-01-25', '2027-02-01', '2027-02-08', '2027-02-15', '2027-02-22', '2027-03-01', '2027-03-08', '2027-03-15'], 's': ['2027-08-16', '2027-08-23', '2027-08-30', '2027-09-06', '2027-09-13', '2027-09-20', '2027-09-27', '2027-10-04']}
-4816 Linien, 871639 Kurse an den Bezugstagen
-('IR15', 'train', 'Schweizerische Bundesbahnen SBB') {'w-mf': [407, 407, 407, 407, 406, 407, 407, 407, 408, 408], 'w-sa': [416, 416, 288, 416, 387, 281, 281, 420, 281, 405], 'w-so': [409, 409, 289, 410, 379, 282, 282, 418, 283, 402], 'w-nfr': [4, 4, 4, 4, 4, 4, 4, 6, 4, 4], 'w-nsa': [4, 4, 4, 4, 4, 4, 4, 6, 4, 4], 's-mf': [426, 426, 426, 426, 426, 426, 426, 426], 's-sa': [424, 424, 424, 424, 424, 424, 424, 424], 's-so': [420, 420, 420, 420, 420, 420, 420, 420], 's-nfr': [4, 4, 4, 4, 4, 4, 4, 4], 's-nsa': [4, 4, 4, 4, 4, 4, 4, 4]}
-('IC1', 'train', 'Schweizerische Bundesbahnen SBB') {'w-mf': [532, 532, 533, 533, 532, 533, 533, 533, 533, 533], 'w-sa': [387, 387, 429, 387, 387, 429, 429, 411, 429, 394], 'w-so': [385, 385, 425, 384, 384, 425, 425, 409, 425, 392], 'w-nfr': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'w-nsa': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 's-mf': [533, 533, 533, 533, 533, 533, 532, 532], 's-sa': [387, 387, 387, 387, 387, 387, 387, 387], 's-so': [385, 385, 385, 385, 385, 384, 384, 385], 's-nfr': [0, 0, 0, 0, 0, 0, 0, 0], 's-nsa': [0, 0, 0, 0, 0, 0, 0, 0]}
-Zusatzlinien: Ortsbus Zuoz 1, Ortsbus Zuoz 2
-26827 Muster, 43368 Halte; {'tram': 653, 'train': 5464, 'metro': 12, 'bus': 19624, 'funi': 119, 'seil': 627, 'ferry': 328}
+Counter({'B': 943257, 'EV': 14050, 'BN': 8881, 'RUB': 6870, 'EXB': 1350, 'BP': 30})
+NF {'B': 769886, 'EXB': 976, 'RUB': 124, 'EV': 13776, 'BN': 8521}
+VB {'B': 146257, 'RUB': 65, 'BN': 1911, 'EV': 1193}
+PH {'B': 134275, 'RUB': 4113, 'EXB': 109, 'EV': 225, 'BP': 2, 'BN': 316}
+GR {'B': 96509, 'RUB': 50, 'EV': 5143, 'BN': 190}
+VN {'B': 56469, 'EV': 8866, 'RUB': 2085, 'BP': 30, 'BN': 59}
+TC-00 {'B': 33879, 'RUB': 336, 'BN': 3193}
+HL {'B': 24519, 'EXB': 265, 'EV': 25, 'BN': 44, 'RUB': 1435, 'BP': 28}
+2 {'B': 23623, 'BN': 114}
+PL {'B': 14038, 'RUB': 1627, 'EV': 447}
+VR {'B': 15612, 'EV': 44, 'EXB': 83, 'RUB': 182}
+RR {'RUB': 6487, 'B': 2416, 'BP': 30, 'EV': 1}
+GN {'B': 6917, 'RUB': 1151}
+TX {'B': 1964, 'RUB': 3595, 'BN': 34}
+GL {'B': 2668, 'RUB': 2188, 'BN': 34}
+VS {'B': 3754}
+Z {'B': 296, 'RUB': 2273, 'BP': 2}
+BL {'EV': 1339}
+AR {'RUB': 1018, 'B': 321}
+XR {'RUB': 1163, 'B': 12}
+TC {'RUB': 1121}
+SB {'B': 699, 'RUB': 154, 'BN': 97}
+KB {'B': 817, 'RUB': 14}
+BE {'EV': 314}
+SV {'EV': 48, 'B': 34}
+TG {'B': 74}
+TD {'B': 52}
+BH {'B': 9}
+HN {'B': 4}
+ZM {'EV': 2}
+--- Linien mit PH, RR oder TX
+H|Service d'automobiles TMR|210|B|{'alle': 1020, 'PH': 1020, 'VN': 548}
+H|Service d'automobiles TMR|211|B|{'alle': 24, 'PH': 24, 'VN': 12}
+H|Service d'automobiles TMR|226|B|{'alle': 60, 'PH': 60}
+H|Service d'automobiles TMR|230|B|{'alle': 8, 'PH': 8}
+H|Service d'automobiles TMR|241|B|{'alle': 195, 'PH': 195, 'VN': 75}
+H|Service d'automobiles TMR|242|B|{'alle': 582, 'PH': 582, 'VN': 200}
+H|Service d'automobiles TMR|243|B|{'alle': 21, 'PH': 21, 'VN': 21}
+H|Service d'automobiles TMR|251|B|{'alle': 604, 'PH': 604, 'VN': 206}
+H|Service d'automobiles TMR|252|B|{'alle': 653, 'PH': 653, 'VN': 223}
+H|Service d'automobiles TMR|253|B|{'alle': 937, 'PH': 937, 'VN': 286}
+H|Service d'automobiles TMR|256|B|{'alle': 50, 'PH': 50}
+H|Service d'automobiles TMR|258|B|{'alle': 2, 'PH': 2, 'VN': 2}
+H|Service d'automobiles TMR|271|B|{'alle': 1149, 'PH': 1149, 'VN': 610}
+H|Service d'automobiles TMR|272|B|{'alle': 1234, 'PH': 1234, 'VN': 658}
+H|Service d'automobiles TMR|273|B|{'alle': 330, 'PH': 330, 'VN': 180}
+H|Service d'automobiles TMR|274|B|{'alle': 88, 'PH': 88}
+H|Service d'automobiles TMR|276|B|{'alle': 308, 'PH': 308}
+H|Service d'automobiles TMR|277|B|{'alle': 220, 'PH': 220}
+H|Service d'automobiles TRN (rvt Auto)|591|B|{'alle': 8, 'PH': 8}
+H|Service d'automobiles TRN (vr)|426|B|{'alle': 10, 'PH': 10}
+H|Walker's Söhne Urnerboden|551|B|{'alle': 6, 'PH': 6, 'RR': 6}
+H|AFA Bus AG|275|B|{'alle': 25, 'PH': 25}
+H|AFA Bus AG|282|B|{'alle': 22, 'PH': 22}
+H|AFA Bus AG|283|B|{'alle': 44, 'PH': 20}
+H|AFA Bus AG|289|B|{'alle': 19, 'VN': 18, 'PH': 1}
+H|Aargau Verkehr AG|340|B|{'alle': 254, 'PH': 254}
+H|Aargau Verkehr AG|601|B|{'alle': 255, 'PH': 255}
+H|Aargau Verkehr AG|602|B|{'alle': 20, 'PH': 20}
+H|Aargau Verkehr AG|603|B|{'alle': 342, 'PH': 342}
+H|Aargau Verkehr AG|604|B|{'alle': 58, 'PH': 58}
+H|Aargau Verkehr AG|605|B|{'alle': 231, 'PH': 231}
+H|Aargau Verkehr AG|606|B|{'alle': 254, 'PH': 254}
+H|Aargau Verkehr AG|608|B|{'alle': 167, 'PH': 167}
+H|Aargau Verkehr AG|609|B|{'alle': 132, 'PH': 132}
+H|Aargau Verkehr AG|611|B|{'alle': 12, 'PH': 12}
+H|Aargau Verkehr AG|612|B|{'alle': 144, 'PH': 144}
+H|Aargau Verkehr AG|613|B|{'alle': 246, 'PH': 246}
+H|Aargau Verkehr AG|628|B|{'alle': 4, 'PH': 4}
+H|Aargau Verkehr AG|N28|BN|{'alle': 6, 'PH': 6}
+H|Aargau Verkehr AG|N60|B|{'alle': 4, 'PH': 4}
+H|Aargau Verkehr AG|N60|BN|{'alle': 4, 'PH': 4}
+H|Aletsch-Express Riederalp-Bettmeralp|641|B|{'alle': 70, 'PH': 70}
+H|Auto AG Schwyz|501|B|{'alle': 12417, 'VN': 47, 'PH': 48}
+H|Auto AG Schwyz|535|B|{'alle': 1054, 'PH': 1054, 'VN': 1054, 'GN': 247}
+H|Auto AG Schwyz|541|B|{'alle': 1108, 'PH': 1108, 'VN': 1108}
+H|Auto AG Schwyz|E|B|{'alle': 23, 'PH': 1}
+H|Auto AG Uri|412|B|{'alle': 137, 'VN': 136, 'PH': 1}
+H|Autobetrieb Sernftal|545|B|{'alle': 145, 'RR': 25}
+H|Autobetrieb Sernftal|554|RUB|{'alle': 126, 'PH': 126}
+H|Autobusbetrieb LEE|231|RUB|{'alle': 22, 'PH': 22}
+H|Autolinee FART|8|B|{'alle': 1048, 'PH': 1048, 'VN': 1048}
+H|Automobildienst SZU|137|B|{'alle': 36, 'PH': 36}
+H|Automobildienst SZU|170|B|{'alle': 358, 'PH': 294}
+H|Automobildienst SZU|N29|BN|{'alle': 49, 'PH': 14}
+H|Automobiles CJ|123|B|{'alle': 32, 'PH': 32}
+H|Autotransports de la Vallée de Joux|690|B|{'alle': 206, 'PH': 206}
+H|Autoverkehr RhB|33|B|{'alle': 2, 'PH': 2}
+H|Autoverkehr RhB|35|B|{'alle': 16, 'PH': 16}
+H|Autoverkehr RhB|40|B|{'alle': 7, 'PH': 7, 'TX': 2, 'VN': 2, 'RR': 2}
+H|Autoverkehr RhB|420|B|{'alle': 37, 'VN': 10, 'GN': 9, 'PH': 1}
+H|Autoverkehr RhB|570|B|{'alle': 2, 'PH': 2, 'VN': 2, 'GN': 2}
+H|Autoverkehr RhB|850|B|{'alle': 16, 'PH': 16}
+H|Autoverkehr RhB|BEX|B|{'alle': 2, 'PH': 2, 'VN': 2, 'RR': 2}
+H|Autoverkehr RhB|BEX|BP|{'alle': 2, 'PH': 2, 'VN': 2, 'RR': 2}
+H|Autoverkehr RhB|GEX|B|{'alle': 4, 'PH': 4, 'VN': 4, 'RR': 4}
+H|BLS Netz AG Ersatzverkehr|EV|EV|{'alle': 4, 'PH': 4, 'VN': 4}
+H|BLS Netz AG Ersatzverkehr|EV1|EV|{'alle': 252, 'PH': 12}
+H|Baselland Transport|106|B|{'alle': 87, 'PH': 8, 'TX': 8}
+H|Baselland Transport|107|B|{'alle': 180, 'PH': 3, 'TX': 3}
+H|Baselland Transport|109|B|{'alle': 35, 'PH': 14}
+H|Baselland Transport|110|B|{'alle': 24, 'PH': 24, 'TX': 24}
+H|Baselland Transport|92|B|{'alle': 128, 'PH': 110}
+H|Baselland Transport|93|B|{'alle': 138, 'PH': 108}
+H|Basler Verkehrsbetriebe|38|B|{'alle': 1189, 'PH': 12}
+H|Basler Verkehrsbetriebe|EV21|B|{'alle': 345, 'PH': 345}
+H|Bergbahnen Adelboden AG|233|B|{'alle': 32, 'PH': 32}
+H|Bergbahnen Adelboden AG|234|B|{'alle': 41, 'PH': 41}
+H|Bus Buchserberg|403|B|{'alle': 119, 'TX': 2, 'RR': 2}
+H|Bus Ostschweiz|302|B|{'alle': 489, 'TX': 71}
+H|Bus Ostschweiz|435|B|{'alle': 278, 'PH': 278, 'VN': 278}
+H|Bus Ostschweiz|700|RUB|{'alle': 2188, 'PH': 2188, 'TX': 2188, 'RR': 2188}
+H|Bus Ostschweiz|739|B|{'alle': 336, 'PH': 336, 'TX': 336, 'VN': 336}
+H|Bus Ostschweiz|761|B|{'alle': 160, 'PH': 160, 'VN': 160}
+H|Bus Ostschweiz|N8|BN|{'alle': 34, 'TX': 34}
+H|Bus alpin Lombachalp|107|B|{'alle': 14, 'PH': 14, 'RR': 10}
+H|Bus de la commune de Riddes|393|B|{'alle': 43, 'PH': 43, 'VN': 19}
+H|Bus de la commune de Riddes|394|B|{'alle': 92, 'PH': 92, 'VN': 92}
+H|Bus und Service AG (Chur)|11|B|{'alle': 196, 'PH': 4}
+H|Busbetrieb Gemeinde Bergün|591|B|{'alle': 36, 'PH': 36, 'TX': 36}
+H|Busbetrieb Gemeinde Bergün|591|RUB|{'alle': 29, 'PH': 29, 'TX': 29, 'RR': 29}
+H|Busbetrieb Gemeinde Bergün|592|RUB|{'alle': 6, 'PH': 6, 'VN': 6, 'RR': 6}
+H|Busbetrieb Kandersteg - Gasterntal|240|B|{'alle': 15, 'PH': 15, 'RR': 15}
+H|Busbetrieb Oberems-Gruben|2246|B|{'alle': 10, 'PH': 10, 'RR': 2}
+H|Busbetrieb Solothurn Grenchen und Umgebung|1|B|{'alle': 4534, 'PH': 4534}
+H|Busbetrieb Solothurn Grenchen und Umgebung|10|B|{'alle': 720, 'PH': 720}
+H|Busbetrieb Solothurn Grenchen und Umgebung|15|B|{'alle': 732, 'PH': 732}
+H|Busbetrieb Solothurn Grenchen und Umgebung|16|B|{'alle': 742, 'PH': 742}
+H|Busbetrieb Solothurn Grenchen und Umgebung|2|B|{'alle': 3320, 'PH': 3320}
+H|Busbetrieb Solothurn Grenchen und Umgebung|20|B|{'alle': 1638, 'PH': 1638}
+H|Busbetrieb Solothurn Grenchen und Umgebung|21|B|{'alle': 4522, 'PH': 4522}
+H|Busbetrieb Solothurn Grenchen und Umgebung|22|B|{'alle': 2888, 'PH': 2888}
+H|Busbetrieb Solothurn Grenchen und Umgebung|23|B|{'alle': 1528, 'PH': 1528}
+H|Busbetrieb Solothurn Grenchen und Umgebung|24|B|{'alle': 2792, 'PH': 2792}
+H|Busbetrieb Solothurn Grenchen und Umgebung|25|B|{'alle': 1748, 'PH': 1748}
+H|Busbetrieb Solothurn Grenchen und Umgebung|26|B|{'alle': 1868, 'PH': 1868}
+H|Busbetrieb Solothurn Grenchen und Umgebung|27|B|{'alle': 90, 'PH': 90}
+H|Busbetrieb Solothurn Grenchen und Umgebung|3|B|{'alle': 2544, 'PH': 2544}
+H|Busbetrieb Solothurn Grenchen und Umgebung|4|B|{'alle': 2778, 'PH': 2778}
+H|Busbetrieb Solothurn Grenchen und Umgebung|5|B|{'alle': 1816, 'PH': 1816}
+H|Busbetrieb Solothurn Grenchen und Umgebung|6|B|{'alle': 2852, 'PH': 2852}
+H|Busbetrieb Solothurn Grenchen und Umgebung|7|B|{'alle': 1090, 'PH': 1090}
+H|Busbetrieb Solothurn Grenchen und Umgebung|9|B|{'alle': 1624, 'PH': 1624}
+H|Bürgerbus Gondiswil-Huttwil-Ufhusen|492|RUB|{'alle': 28, 'PH': 28, 'RR': 28}
+H|Bürgerbus Kleindietwil-Oeschenbach-Walterswil|90|B|{'alle': 14, 'PH': 14}
+H|Bürgerbus Rüderswil|473|B|{'alle': 17, 'PH': 17}
+H|Dampfbahn-Verein Zürcher Oberland|B|B|{'alle': 12, 'PH': 12, 'VN': 12}
+H|DistriBus|1|B|{'alle': 68, 'PH': 68}
+H|DistriBus|10|B|{'alle': 6, 'PH': 6}
+H|DistriBus|101|B|{'alle': 1, 'PH': 1}
+H|DistriBus|102|B|{'alle': 1, 'PH': 1}
+H|DistriBus|103|B|{'alle': 1, 'PH': 1}
+H|DistriBus|104|B|{'alle': 1, 'PH': 1}
+H|DistriBus|105|B|{'alle': 1, 'PH': 1}
+H|DistriBus|106|B|{'alle': 4, 'PH': 4}
+H|DistriBus|107|B|{'alle': 4, 'PH': 4}
+H|DistriBus|108|B|{'alle': 2, 'PH': 2}
+H|DistriBus|109|B|{'alle': 3, 'PH': 3}
+H|DistriBus|11|B|{'alle': 244, 'PH': 244}
+H|DistriBus|111|B|{'alle': 6, 'PH': 6}
+H|DistriBus|112|B|{'alle': 4, 'PH': 4}
+H|DistriBus|113|B|{'alle': 2, 'PH': 2}
+H|DistriBus|12|B|{'alle': 5, 'PH': 5}
+H|DistriBus|121|B|{'alle': 5, 'PH': 5}
+H|DistriBus|122|B|{'alle': 8, 'PH': 8}
+H|DistriBus|123|B|{'alle': 7, 'PH': 7}
+H|DistriBus|124|B|{'alle': 1, 'PH': 1}
+H|DistriBus|124+25|B|{'alle': 4, 'PH': 4}
+H|DistriBus|125|B|{'alle': 1, 'PH': 1}
+H|DistriBus|126|B|{'alle': 5, 'PH': 5}
+H|DistriBus|128|B|{'alle': 5, 'PH': 5}
+H|DistriBus|13|B|{'alle': 5, 'PH': 5}
+H|DistriBus|14|B|{'alle': 13, 'PH': 13}
+H|DistriBus|15|B|{'alle': 5, 'PH': 5}
+H|DistriBus|151|B|{'alle': 5, 'PH': 5}
+H|DistriBus|152|B|{'alle': 5, 'PH': 5}
+H|DistriBus|154|B|{'alle': 5, 'PH': 5}
+H|DistriBus|155|B|{'alle': 5, 'PH': 5}
+H|DistriBus|156|B|{'alle': 5, 'PH': 5}
+H|DistriBus|161|B|{'alle': 3, 'PH': 3}
+H|DistriBus|162|B|{'alle': 4, 'PH': 4}
+H|DistriBus|163|B|{'alle': 3, 'PH': 3}
+H|DistriBus|164|B|{'alle': 11, 'PH': 11}
+H|DistriBus|2|B|{'alle': 70, 'PH': 70}
+H|DistriBus|5|B|{'alle': 13, 'PH': 13}
+H|DistriBus|6|B|{'alle': 50, 'PH': 50}
+H|DistriBus|603|B|{'alle': 81, 'PH': 81}
+H|DistriBus|604|B|{'alle': 153, 'PH': 153}
+H|DistriBus|608|B|{'alle': 40, 'PH': 40}
+H|DistriBus|9|B|{'alle': 10, 'PH': 10}
+H|Elektrobus Zermatt|571|B|{'alle': 195, 'PH': 195}
+H|Elektrobus Zermatt|572|B|{'alle': 109, 'PH': 109}
+H|Evian|01|B|{'alle': 75, 'PH': 75}
+H|Evian|02|B|{'alle': 78, 'PH': 78}
+H|Evian|03|B|{'alle': 40, 'PH': 40}
+H|Evian|04|B|{'alle': 73, 'PH': 73}
+H|Evian|05|B|{'alle': 59, 'PH': 59}
+H|Evian|11B|B|{'alle': 24, 'PH': 24}
+H|Evian|11T|B|{'alle': 20, 'PH': 20}
+H|Evian|12|B|{'alle': 67, 'PH': 67}
+H|Evian|21|B|{'alle': 56, 'PH': 56}
+H|Evian|22|B|{'alle': 9, 'PH': 9}
+H|FPLAN BOD RAB OMP|101|B|{'alle': 6, 'RR': 6}
+H|FPLAN BOD RAB OMP|102|B|{'alle': 112, 'RR': 6}
+H|FPLAN BOD RAB OMP|103|B|{'alle': 26, 'RR': 2}
+H|FPLAN BOD RAB OMP|104|B|{'alle': 43, 'RR': 4}
+H|FPLAN BOD RAB OMP|105.1|B|{'alle': 6, 'RR': 6}
+H|FPLAN BOD RAB OMP|105.2|B|{'alle': 6, 'RR': 6}
+H|FPLAN BOD RAB OMP|3|B|{'alle': 821, 'RR': 32}
+H|FPLAN BOD RAB OMP|5|B|{'alle': 733, 'RR': 62}
+H|FPLAN BOD RAB OMP|685|RUB|{'alle': 30, 'RR': 30}
+H|FPLAN VHB SBP|1|B|{'alle': 305, 'PH': 305}
+H|FPLAN VHB SBP|10|B|{'alle': 48, 'PH': 48}
+H|FPLAN VHB SBP|100|B|{'alle': 85, 'PH': 85}
+H|FPLAN VHB SBP|100|RUB|{'alle': 66, 'TC': 66, 'RR': 66}
+H|FPLAN VHB SBP|100S|B|{'alle': 3, 'PH': 3}
+H|FPLAN VHB SBP|101|B|{'alle': 49, 'PH': 49}
+H|FPLAN VHB SBP|101|RUB|{'alle': 61, 'PH': 20, 'TC': 41, 'RR': 41}
+H|FPLAN VHB SBP|101S|B|{'alle': 12, 'PH': 12}
+H|FPLAN VHB SBP|102|RUB|{'alle': 78, 'TC': 78, 'RR': 47}
+H|FPLAN VHB SBP|102S|B|{'alle': 15, 'PH': 15}
+H|FPLAN VHB SBP|103|B|{'alle': 20, 'PH': 20}
+H|FPLAN VHB SBP|104|B|{'alle': 74, 'PH': 74}
+H|FPLAN VHB SBP|104|RUB|{'alle': 74, 'TC': 74, 'RR': 66}
+H|FPLAN VHB SBP|105|B|{'alle': 237, 'PH': 237}
+H|FPLAN VHB SBP|105|RUB|{'alle': 14, 'TC': 14, 'RR': 14}
+H|FPLAN VHB SBP|106|B|{'alle': 15, 'PH': 15}
+H|FPLAN VHB SBP|11|B|{'alle': 74, 'PH': 74}
+H|FPLAN VHB SBP|12|B|{'alle': 190, 'PH': 190}
+H|FPLAN VHB SBP|12/3|B|{'alle': 21, 'PH': 21}
+H|FPLAN VHB SBP|13|B|{'alle': 226, 'PH': 226}
+H|FPLAN VHB SBP|14|B|{'alle': 171, 'PH': 171}
+H|FPLAN VHB SBP|15|B|{'alle': 11, 'PH': 11}
+H|FPLAN VHB SBP|2|B|{'alle': 257, 'PH': 257}
+H|FPLAN VHB SBP|200|B|{'alle': 195, 'PH': 195}
+H|FPLAN VHB SBP|200S|B|{'alle': 14, 'PH': 14}
+H|FPLAN VHB SBP|201|B|{'alle': 43, 'PH': 43}
+H|FPLAN VHB SBP|201|RUB|{'alle': 98, 'TC': 98, 'RR': 98}
+H|FPLAN VHB SBP|202|B|{'alle': 120, 'PH': 120}
+H|FPLAN VHB SBP|202|RUB|{'alle': 48, 'TC': 48, 'RR': 48}
+H|FPLAN VHB SBP|203|B|{'alle': 207, 'PH': 207}
+H|FPLAN VHB SBP|203|RUB|{'alle': 222, 'TC': 218, 'RR': 218}
+H|FPLAN VHB SBP|203S|B|{'alle': 28, 'PH': 28}
+H|FPLAN VHB SBP|204|B|{'alle': 204, 'PH': 204}
+H|FPLAN VHB SBP|204|RUB|{'alle': 6, 'TC': 6, 'RR': 6}
+H|FPLAN VHB SBP|205|B|{'alle': 20, 'PH': 20}
+H|FPLAN VHB SBP|3|B|{'alle': 336, 'PH': 336}
+H|FPLAN VHB SBP|300|B|{'alle': 136, 'PH': 136}
+H|FPLAN VHB SBP|300|RUB|{'alle': 25, 'TC': 23, 'RR': 23}
+H|FPLAN VHB SBP|301|B|{'alle': 64, 'PH': 64}
+H|FPLAN VHB SBP|301|RUB|{'alle': 89, 'TC': 58, 'RR': 58}
+H|FPLAN VHB SBP|302|B|{'alle': 152, 'PH': 152}
+H|FPLAN VHB SBP|302|RUB|{'alle': 60, 'TC': 59, 'RR': 59, 'PH': 1}
+H|FPLAN VHB SBP|303|B|{'alle': 72, 'PH': 72}
+H|FPLAN VHB SBP|303|RUB|{'alle': 108, 'TC': 108, 'RR': 108}
+H|FPLAN VHB SBP|304|B|{'alle': 26, 'PH': 26}
+H|FPLAN VHB SBP|304|RUB|{'alle': 25, 'TC': 25, 'RR': 25}
+H|FPLAN VHB SBP|305|B|{'alle': 55, 'PH': 55}
+H|FPLAN VHB SBP|305|RUB|{'alle': 49, 'TC': 49, 'RR': 49}
+H|FPLAN VHB SBP|306|B|{'alle': 68, 'PH': 68}
+H|FPLAN VHB SBP|307|B|{'alle': 38, 'PH': 38}
+H|FPLAN VHB SBP|307|RUB|{'alle': 44, 'TC': 44, 'RR': 44}
+H|FPLAN VHB SBP|308|B|{'alle': 7, 'PH': 7}
+H|FPLAN VHB SBP|4|B|{'alle': 387, 'PH': 387}
+H|FPLAN VHB SBP|400|B|{'alle': 158, 'PH': 158}
+H|FPLAN VHB SBP|400|RUB|{'alle': 54, 'TC': 54, 'RR': 54}
+H|FPLAN VHB SBP|401|B|{'alle': 148, 'PH': 148}
+H|FPLAN VHB SBP|401|RUB|{'alle': 45, 'TC': 45, 'RR': 45}
+H|FPLAN VHB SBP|402|B|{'alle': 181, 'PH': 181}
+H|FPLAN VHB SBP|402|RUB|{'alle': 9, 'TC': 9, 'RR': 9}
+H|FPLAN VHB SBP|403|B|{'alle': 189, 'PH': 189}
+H|FPLAN VHB SBP|403|RUB|{'alle': 4, 'TC': 4, 'RR': 4}
+H|FPLAN VHB SBP|404|B|{'alle': 44, 'PH': 44}
+H|FPLAN VHB SBP|5|B|{'alle': 434, 'PH': 434}
+H|FPLAN VHB SBP|6|B|{'alle': 414, 'PH': 414}
+H|FPLAN VHB SBP|7|B|{'alle': 70, 'PH': 70}
+H|FPLAN VHB SBP|9|B|{'alle': 279, 'PH': 279}
+H|FPLAN VHB SBP|CS|B|{'alle': 64, 'PH': 64}
+H|Gander Autocar Sàrl|188|B|{'alle': 29, 'PH': 29}
+H|Gander Autocar Sàrl|189|B|{'alle': 7, 'PH': 7}
+H|Gemeinde Luzein|226|B|{'alle': 56, 'VN': 56, 'RR': 56}
+H|Gemeinde Luzein|227|B|{'alle': 42, 'VN': 42, 'RR': 42}
+H|Gemeinde Luzein|228|B|{'alle': 14, 'VN': 14, 'RR': 14}
+H|Gemeinde Surses - Cumegn Surses|188|B|{'alle': 10, 'PH': 10}
+H|Jacquet Autocars|274|B|{'alle': 26, 'PH': 26}
+H|La Punt Ferien|593|RUB|{'alle': 8, 'RR': 8}
+H|Matterhorn Gotthard Bahn (fo)|45|B|{'alle': 16, 'PH': 16, 'VN': 16}
+H|Ortsbus Andermatt|422|B|{'alle': 34, 'PH': 1}
+H|Ortsbus Saas-Fee|501|B|{'alle': 325, 'PH': 325}
+H|Ortsbus Saas-Fee|502|B|{'alle': 137, 'PH': 137}
+H|Ortsbus Saas-Fee|503|B|{'alle': 189, 'PH': 189}
+H|Ortsbus Saas-Fee|504|B|{'alle': 182, 'PH': 182}
+H|PostAuto AG (Bus Commune Sion)|15|B|{'alle': 18, 'PH': 18}
+H|PostAuto AG|1|B|{'alle': 2834, 'PH': 606, 'TX': 44}
+H|PostAuto AG|11|B|{'alle': 169, 'PH': 169}
+H|PostAuto AG|110|B|{'alle': 431, 'RR': 28}
+H|PostAuto AG|111|B|{'alle': 986, 'PH': 285, 'VN': 201, 'GN': 84}
+H|PostAuto AG|112|B|{'alle': 848, 'PH': 241, 'VN': 147}
+H|PostAuto AG|113|B|{'alle': 493, 'PH': 493, 'VN': 189}
+H|PostAuto AG|114|B|{'alle': 787, 'PH': 287, 'VN': 287}
+H|PostAuto AG|115|B|{'alle': 720, 'PH': 84, 'VN': 84}
+H|PostAuto AG|116|B|{'alle': 559, 'PH': 196, 'VN': 56}
+H|PostAuto AG|117|B|{'alle': 887, 'PH': 472, 'VN': 140}
+H|PostAuto AG|118|B|{'alle': 968, 'PH': 528, 'VN': 278}
+H|PostAuto AG|119|B|{'alle': 633, 'PH': 219}
+H|PostAuto AG|121|B|{'alle': 1421, 'PH': 125, 'VN': 125}
+H|PostAuto AG|122|B|{'alle': 334, 'PH': 84, 'VN': 84}
+H|PostAuto AG|123|B|{'alle': 203, 'PH': 203, 'VN': 203, 'GN': 12}
+H|PostAuto AG|124|B|{'alle': 254, 'PH': 236, 'VN': 236}
+H|PostAuto AG|125|B|{'alle': 229, 'PH': 84}
+H|PostAuto AG|130|B|{'alle': 758, 'PH': 457}
+H|PostAuto AG|131|B|{'alle': 896, 'PH': 245, 'VN': 379}
+H|PostAuto AG|142|B|{'alle': 658, 'PH': 146, 'TX': 10, 'VN': 136}
+H|PostAuto AG|156|B|{'alle': 2, 'PH': 2}
+H|PostAuto AG|156|BN|{'alle': 4, 'PH': 4}
+H|PostAuto AG|182|B|{'alle': 1615, 'PH': 135, 'TX': 15, 'VN': 135, 'GN': 15}
+H|PostAuto AG|182|RUB|{'alle': 456, 'VN': 449, 'TX': 449, 'GN': 449, 'RR': 456, 'PH': 5}
+H|PostAuto AG|183|B|{'alle': 566, 'PH': 67, 'TX': 67, 'VN': 67, 'GN': 28}
+H|PostAuto AG|183|RUB|{'alle': 4, 'PH': 4, 'GN': 4, 'RR': 4, 'VN': 4, 'TX': 4}
+H|PostAuto AG|184|RUB|{'alle': 93, 'PH': 93, 'GN': 93, 'RR': 93, 'VN': 93, 'TX': 93}
+H|PostAuto AG|191|B|{'alle': 1106, 'PH': 807, 'VN': 759, 'TX': 48}
+H|PostAuto AG|193|B|{'alle': 246, 'PH': 32, 'TX': 32, 'RR': 18}
+H|PostAuto AG|193|RUB|{'alle': 180, 'RR': 180}
+H|PostAuto AG|2|B|{'alle': 2286, 'PH': 912}
+H|PostAuto AG|20|B|{'alle': 370, 'PH': 370}
+H|PostAuto AG|201|B|{'alle': 1219, 'PH': 21, 'VN': 21}
+H|PostAuto AG|202|B|{'alle': 126, 'PH': 36, 'VN': 20, 'RR': 16}
+H|PostAuto AG|202|RUB|{'alle': 5, 'RR': 5}
+H|PostAuto AG|203|B|{'alle': 55, 'PH': 15, 'VN': 15}
+H|PostAuto AG|21|B|{'alle': 326, 'PH': 326, 'RR': 18}
+H|PostAuto AG|211|B|{'alle': 1033, 'RR': 84, 'PH': 5, 'VN': 5}
+H|PostAuto AG|215|RUB|{'alle': 5, 'RR': 5}
+H|PostAuto AG|216|RUB|{'alle': 5, 'RR': 5}
+H|PostAuto AG|217|B|{'alle': 1660, 'PH': 663}
+H|PostAuto AG|22|B|{'alle': 667, 'PH': 667, 'RR': 74}
+H|PostAuto AG|220|B|{'alle': 923, 'PH': 85, 'RR': 5, 'VN': 2, 'TX': 10}
+H|PostAuto AG|223|B|{'alle': 1274, 'PH': 119, 'TX': 53, 'VN': 65, 'RR': 31}
+H|PostAuto AG|227|B|{'alle': 527, 'PH': 119}
+H|PostAuto AG|228|RUB|{'alle': 71, 'PH': 71}
+H|PostAuto AG|232|B|{'alle': 620, 'PH': 374, 'VN': 374}
+H|PostAuto AG|234|B|{'alle': 238, 'PH': 206, 'VN': 206}
+H|PostAuto AG|235|B|{'alle': 1112, 'PH': 497, 'VN': 497}
+H|PostAuto AG|237|B|{'alle': 98, 'PH': 98, 'TX': 98, 'VN': 98}
+H|PostAuto AG|24|B|{'alle': 322, 'PH': 322}
+H|PostAuto AG|24|BN|{'alle': 16, 'PH': 16}
+H|PostAuto AG|25|B|{'alle': 434, 'PH': 434, 'RR': 38}
+H|PostAuto AG|27|B|{'alle': 493, 'PH': 493}
+H|PostAuto AG|270|B|{'alle': 96, 'PH': 96, 'VN': 96}
+H|PostAuto AG|3|B|{'alle': 2492, 'PH': 44, 'TX': 44}
+H|PostAuto AG|311|B|{'alle': 2319, 'RR': 28}
+H|PostAuto AG|314|B|{'alle': 563, 'PH': 153}
+H|PostAuto AG|32|B|{'alle': 346, 'PH': 346}
+H|PostAuto AG|33|B|{'alle': 352, 'PH': 352}
+H|PostAuto AG|331|B|{'alle': 1232, 'PH': 95, 'VN': 95}
+H|PostAuto AG|332|B|{'alle': 1736, 'PH': 102, 'VN': 54}
+H|PostAuto AG|334|B|{'alle': 1150, 'PH': 120, 'VN': 120}
+H|PostAuto AG|335|B|{'alle': 478, 'PH': 61, 'VN': 61}
+H|PostAuto AG|34|B|{'alle': 293, 'PH': 293}
+H|PostAuto AG|34|BN|{'alle': 18, 'PH': 18}
+H|PostAuto AG|343|B|{'alle': 868, 'PH': 257}
+H|PostAuto AG|344|B|{'alle': 688, 'PH': 473}
+H|PostAuto AG|35|B|{'alle': 29, 'PH': 29}
+H|PostAuto AG|352|B|{'alle': 740, 'PH': 38}
+H|PostAuto AG|357|B|{'alle': 1050, 'PH': 112, 'VN': 112}
+H|PostAuto AG|358|B|{'alle': 295, 'PH': 104, 'VN': 104}
+H|PostAuto AG|360|B|{'alle': 864, 'PH': 11}
+H|PostAuto AG|372|B|{'alle': 320, 'PH': 10, 'TX': 10}
+H|PostAuto AG|380|B|{'alle': 196, 'PH': 196}
+H|PostAuto AG|381|B|{'alle': 981, 'PH': 240}
+H|PostAuto AG|382|B|{'alle': 272, 'PH': 70}
+H|PostAuto AG|383|B|{'alle': 446, 'PH': 146}
+H|PostAuto AG|385|B|{'alle': 404, 'PH': 135}
+H|PostAuto AG|392|B|{'alle': 441, 'PH': 441, 'TX': 4}
+H|PostAuto AG|4|B|{'alle': 1143, 'PH': 44, 'TX': 44, 'VN': 241}
+H|PostAuto AG|401|B|{'alle': 411, 'PH': 176}
+H|PostAuto AG|403|B|{'alle': 173, 'PH': 173}
+H|PostAuto AG|405|B|{'alle': 162, 'PH': 162, 'VN': 162, 'RR': 7}
+H|PostAuto AG|405|RUB|{'alle': 62, 'PH': 62, 'VN': 62, 'RR': 62}
+H|PostAuto AG|41|B|{'alle': 496, 'PH': 496}
+H|PostAuto AG|41|RUB|{'alle': 85, 'PH': 85, 'GN': 45, 'RR': 85, 'VN': 85, 'TX': 85}
+H|PostAuto AG|411|B|{'alle': 1345, 'PH': 981}
+H|PostAuto AG|411|RUB|{'alle': 8, 'PH': 8, 'RR': 8}
+H|PostAuto AG|42|B|{'alle': 228, 'PH': 228}
+H|PostAuto AG|42|RUB|{'alle': 67, 'PH': 67, 'TX': 67, 'VN': 67, 'RR': 67}
+H|PostAuto AG|420|B|{'alle': 188, 'PH': 20}
+H|PostAuto AG|421|B|{'alle': 255, 'PH': 148, 'VN': 107}
+H|PostAuto AG|422|B|{'alle': 516, 'PH': 171, 'GN': 5}
+H|PostAuto AG|422|RUB|{'alle': 13, 'PH': 13, 'RR': 13}
+H|PostAuto AG|423|B|{'alle': 474, 'VN': 10, 'RR': 5}
+H|PostAuto AG|423|RUB|{'alle': 61, 'VN': 61, 'RR': 61}
+H|PostAuto AG|424|B|{'alle': 894, 'PH': 631}
+H|PostAuto AG|424|BN|{'alle': 7, 'PH': 7}
+H|PostAuto AG|424|RUB|{'alle': 20, 'PH': 20, 'RR': 20}
+H|PostAuto AG|427|B|{'alle': 197, 'PH': 15}
+H|PostAuto AG|431|B|{'alle': 2098, 'PH': 355}
+H|PostAuto AG|431|RUB|{'alle': 6, 'PH': 6, 'RR': 6}
+H|PostAuto AG|432|RUB|{'alle': 110, 'VN': 110, 'RR': 110}
+H|PostAuto AG|434|RUB|{'alle': 51, 'VN': 51, 'RR': 51}
+H|PostAuto AG|441|B|{'alle': 1093, 'PH': 278, 'VN': 48, 'RR': 10}
+H|PostAuto AG|441|RUB|{'alle': 119, 'PH': 6, 'RR': 119, 'VN': 113}
+H|PostAuto AG|442|B|{'alle': 527, 'PH': 95, 'VN': 95, 'RR': 25}
+H|PostAuto AG|442|RUB|{'alle': 5, 'PH': 5, 'VN': 5, 'RR': 5}
+H|PostAuto AG|443|RUB|{'alle': 55, 'VN': 55, 'RR': 55}
+H|PostAuto AG|451|B|{'alle': 1531, 'PH': 679, 'RR': 10}
+H|PostAuto AG|452|B|{'alle': 475, 'PH': 189}
+H|PostAuto AG|461|B|{'alle': 263, 'PH': 263, 'RR': 10}
+H|PostAuto AG|461|RUB|{'alle': 17, 'PH': 17, 'RR': 17}
+H|PostAuto AG|462|B|{'alle': 327, 'PH': 168}
+H|PostAuto AG|471|RUB|{'alle': 102, 'VN': 102, 'RR': 102}
+H|PostAuto AG|472|RUB|{'alle': 142, 'VN': 142, 'RR': 142}
+H|PostAuto AG|474|B|{'alle': 56, 'PH': 56}
+H|PostAuto AG|482|RUB|{'alle': 52, 'VN': 52, 'TX': 52, 'RR': 52}
+H|PostAuto AG|491|B|{'alle': 455, 'PH': 455}
+H|PostAuto AG|5|B|{'alle': 2257, 'PH': 44, 'TX': 44}
+H|PostAuto AG|50|B|{'alle': 159, 'PH': 159}
+H|PostAuto AG|501|B|{'alle': 1243, 'PH': 40}
+H|PostAuto AG|501|RUB|{'alle': 194, 'PH': 194, 'GN': 82, 'RR': 194, 'VN': 82, 'TX': 82}
+H|PostAuto AG|51|B|{'alle': 282, 'PH': 282}
+H|PostAuto AG|511|RUB|{'alle': 28, 'PH': 28, 'GN': 28, 'RR': 28, 'VN': 28, 'TX': 28}
+H|PostAuto AG|513|B|{'alle': 2433, 'PH': 495}
+H|PostAuto AG|513|RUB|{'alle': 63, 'PH': 63, 'GN': 33, 'RR': 63, 'VN': 63, 'TX': 63}
+H|PostAuto AG|516|B|{'alle': 156, 'PH': 156, 'VN': 156}
+H|PostAuto AG|52|B|{'alle': 148, 'PH': 148}
+H|PostAuto AG|521|B|{'alle': 3513, 'PH': 345, 'VN': 180}
+H|PostAuto AG|521|RUB|{'alle': 51, 'PH': 51, 'GN': 14, 'RR': 51, 'VN': 14, 'TX': 14}
+H|PostAuto AG|522|B|{'alle': 4016, 'PH': 292, 'VN': 292}
+H|PostAuto AG|522|RUB|{'alle': 98, 'PH': 98, 'GN': 98, 'RR': 98, 'VN': 98, 'TX': 98}
+H|PostAuto AG|531|RUB|{'alle': 70, 'PH': 70, 'GN': 70, 'RR': 70, 'VN': 70, 'TX': 70}
+H|PostAuto AG|532|B|{'alle': 569, 'PH': 308}
+H|PostAuto AG|532|RUB|{'alle': 84, 'PH': 84, 'GN': 84, 'RR': 84, 'VN': 84, 'TX': 84}
+H|PostAuto AG|533|B|{'alle': 72, 'PH': 72, 'TX': 72, 'VN': 72, 'RR': 72}
+H|PostAuto AG|534|B|{'alle': 72, 'PH': 72, 'TX': 72, 'VN': 72, 'RR': 72}
+H|PostAuto AG|541|RUB|{'alle': 42, 'PH': 42, 'GN': 42, 'RR': 42, 'VN': 42, 'TX': 42}
+H|PostAuto AG|542|B|{'alle': 399, 'PH': 315, 'VN': 315, 'GN': 315}
+H|PostAuto AG|546|B|{'alle': 93, 'RR': 25}
+H|PostAuto AG|552|B|{'alle': 327, 'PH': 2}
+H|PostAuto AG|552|RUB|{'alle': 5, 'PH': 5, 'GN': 5, 'RR': 5, 'VN': 5, 'TX': 5}
+H|PostAuto AG|570|RUB|{'alle': 5, 'PH': 5, 'GN': 5, 'RR': 5, 'VN': 5, 'TX': 5}
+H|PostAuto AG|571|B|{'alle': 434, 'PH': 15, 'TX': 15, 'VN': 15, 'GN': 15}
+H|PostAuto AG|571|RUB|{'alle': 82, 'PH': 56, 'GN': 56, 'RR': 82, 'VN': 56, 'TX': 56}
+H|PostAuto AG|572|RUB|{'alle': 33, 'PH': 33, 'GN': 33, 'RR': 33, 'VN': 33, 'TX': 33}
+H|PostAuto AG|577|B|{'alle': 276, 'PH': 10, 'TX': 10, 'VN': 5, 'GN': 10}
+H|PostAuto AG|577|RUB|{'alle': 10, 'PH': 10, 'GN': 10, 'RR': 10, 'VN': 10, 'TX': 10}
+H|PostAuto AG|581|B|{'alle': 290, 'PH': 15, 'TX': 15, 'VN': 15, 'GN': 15}
+H|PostAuto AG|581|RUB|{'alle': 8, 'RR': 8}
+H|PostAuto AG|590|B|{'alle': 441, 'VN': 441, 'GN': 441, 'RR': 441}
+H|PostAuto AG|6|B|{'alle': 628, 'PH': 628}
+H|PostAuto AG|6|BN|{'alle': 16, 'PH': 16}
+H|PostAuto AG|600|B|{'alle': 6, 'PH': 6}
+H|PostAuto AG|604|B|{'alle': 1608, 'PH': 1608}
+H|PostAuto AG|604|EXB|{'alle': 98, 'PH': 98}
+H|PostAuto AG|61|B|{'alle': 485, 'PH': 51}
+H|PostAuto AG|611|B|{'alle': 393, 'PH': 90, 'VN': 5}
+H|PostAuto AG|612|B|{'alle': 1386, 'PH': 586, 'VN': 15}
+H|PostAuto AG|613|B|{'alle': 714, 'PH': 714}
+H|PostAuto AG|62|B|{'alle': 577, 'PH': 246}
+H|PostAuto AG|624|B|{'alle': 1002, 'PH': 252}
+H|PostAuto AG|624|RUB|{'alle': 63, 'PH': 63, 'RR': 63}
+H|PostAuto AG|631|BP|{'alle': 28, 'VN': 28, 'RR': 28}
+H|PostAuto AG|633|B|{'alle': 571, 'PH': 46, 'RR': 46}
+H|PostAuto AG|642|B|{'alle': 616, 'PH': 616}
+H|PostAuto AG|643|B|{'alle': 605, 'PH': 605}
+H|PostAuto AG|652|B|{'alle': 613, 'RR': 7}
+H|PostAuto AG|653|B|{'alle': 126, 'PH': 126, 'RR': 56}
+H|PostAuto AG|692|B|{'alle': 20, 'PH': 20}
+H|PostAuto AG|7|B|{'alle': 743, 'PH': 743}
+H|PostAuto AG|7|BN|{'alle': 24, 'PH': 24}
+H|PostAuto AG|70|B|{'alle': 587, 'PH': 55}
+H|PostAuto AG|702|RUB|{'alle': 120, 'RR': 120}
+H|PostAuto AG|703|RUB|{'alle': 98, 'PH': 98, 'RR': 98}
+H|PostAuto AG|704|B|{'alle': 133, 'PH': 133}
+H|PostAuto AG|708|RUB|{'alle': 28, 'PH': 28, 'RR': 28}
+H|PostAuto AG|709|B|{'alle': 45, 'PH': 45}
+H|PostAuto AG|71|B|{'alle': 595, 'PH': 299}
+H|PostAuto AG|71|BN|{'alle': 8, 'PH': 8}
+H|PostAuto AG|711|RUB|{'alle': 50, 'PH': 50, 'RR': 50}
+H|PostAuto AG|712|B|{'alle': 87, 'PH': 87}
+H|PostAuto AG|712|RUB|{'alle': 105, 'PH': 105, 'RR': 105}
+H|PostAuto AG|713|RUB|{'alle': 56, 'PH': 56, 'RR': 56}
+H|PostAuto AG|72|B|{'alle': 520, 'PH': 210}
+H|PostAuto AG|72|BN|{'alle': 8, 'PH': 8}
+H|PostAuto AG|721|B|{'alle': 224, 'TX': 10, 'RR': 10}
+H|PostAuto AG|722|B|{'alle': 847, 'TX': 63}
+H|PostAuto AG|73|B|{'alle': 1295, 'PH': 276}
+H|PostAuto AG|73|BN|{'alle': 8, 'PH': 8}
+H|PostAuto AG|74|B|{'alle': 204, 'PH': 204}
+H|PostAuto AG|74|BN|{'alle': 8, 'PH': 8}
+H|PostAuto AG|75|B|{'alle': 249, 'PH': 249}
+H|PostAuto AG|75|BN|{'alle': 8, 'PH': 8}
+H|PostAuto AG|76|B|{'alle': 230, 'PH': 230}
+H|PostAuto AG|76|BN|{'alle': 8, 'PH': 8}
+H|PostAuto AG|766|B|{'alle': 404, 'RR': 131}
+H|PostAuto AG|77|B|{'alle': 685, 'PH': 685}
+H|PostAuto AG|77|BN|{'alle': 8, 'PH': 8}
+H|PostAuto AG|78|B|{'alle': 110, 'PH': 110}
+H|PostAuto AG|79|B|{'alle': 40, 'PH': 40}
+H|PostAuto AG|8|B|{'alle': 874, 'PH': 622}
+H|PostAuto AG|80|B|{'alle': 230, 'PH': 100}
+H|PostAuto AG|80|EXB|{'alle': 10, 'PH': 10}
+H|PostAuto AG|81|B|{'alle': 1148, 'PH': 849, 'TX': 5, 'VN': 5, 'RR': 5}
+H|PostAuto AG|811|B|{'alle': 639, 'VN': 14, 'RR': 11, 'PH': 35}
+H|PostAuto AG|812|B|{'alle': 124, 'PH': 124}
+H|PostAuto AG|821|B|{'alle': 21, 'RR': 21}
+H|PostAuto AG|822|B|{'alle': 223, 'TX': 26}
+H|PostAuto AG|831|B|{'alle': 480, 'RR': 8}
+H|PostAuto AG|835|B|{'alle': 557, 'TX': 31, 'RR': 31}
+H|PostAuto AG|836|B|{'alle': 600, 'TX': 31, 'RR': 31}
+H|PostAuto AG|838|B|{'alle': 245, 'TX': 26}
+H|PostAuto AG|840|B|{'alle': 299, 'TX': 5, 'RR': 5}
+H|PostAuto AG|851|B|{'alle': 524, 'PH': 524}
+H|PostAuto AG|9|B|{'alle': 339, 'PH': 304}
+H|PostAuto AG|913|B|{'alle': 113, 'PH': 113}
+H|PostAuto AG|921|B|{'alle': 2129, 'TX': 26, 'PH': 1893}
+H|PostAuto AG|922|B|{'alle': 311, 'PH': 311, 'TX': 311, 'VN': 311, 'RR': 311}
+H|PostAuto AG|922|RUB|{'alle': 38, 'PH': 38, 'TX': 38, 'VN': 38, 'RR': 38}
+H|PostAuto AG|923|B|{'alle': 2290, 'PH': 1494}
+H|PostAuto AG|925|B|{'alle': 175, 'PH': 77}
+H|PostAuto AG|931|B|{'alle': 576, 'PH': 398}
+H|PostAuto AG|932|B|{'alle': 225, 'PH': 225, 'TX': 26}
+H|PostAuto AG|941|B|{'alle': 348, 'PH': 348}
+H|PostAuto AG|951|B|{'alle': 763, 'PH': 763}
+H|PostAuto AG|952|B|{'alle': 1223, 'PH': 1223}
+H|PostAuto AG|M31|B|{'alle': 6, 'PH': 6}
+H|PostAuto AG|M31|BN|{'alle': 8, 'PH': 8}
+H|PostAuto AG|N10|B|{'alle': 2, 'PH': 2}
+H|PostAuto AG|N10|BN|{'alle': 6, 'PH': 6}
+H|PostAuto AG|N21|B|{'alle': 8, 'PH': 8}
+H|PostAuto AG|N21|BN|{'alle': 32, 'PH': 32}
+H|PostAuto AG|N22|BN|{'alle': 103, 'PH': 24}
+H|PostAuto AG|N23|B|{'alle': 8, 'PH': 8}
+H|PostAuto AG|N23|BN|{'alle': 90, 'PH': 8}
+H|PostAuto AG|N26|BN|{'alle': 24, 'PH': 24}
+H|PostAuto AG|N56|B|{'alle': 25, 'PH': 25}
+H|PostAuto AG|N60|BN|{'alle': 24, 'PH': 6}
+H|Raron-Unterbäch|529|RUB|{'alle': 6, 'PH': 6, 'RR': 6}
+H|RegionAlps Bus|483|B|{'alle': 29, 'PH': 29}
+H|Rhätische Bahn Ersatzverkehr|EV1|EV|{'alle': 5, 'PH': 4}
+H|Rhätische Bahn Ersatzverkehr|EV2|EV|{'alle': 6, 'PH': 4}
+H|Rhätische Bahn Ersatzverkehr|EV3|EV|{'alle': 14, 'PH': 1}
+H|Rhätische Bahn Ersatzverkehr|EV4|EV|{'alle': 10, 'PH': 1}
+H|Rhätische Bahn Ersatzverkehr|EV5|EV|{'alle': 1, 'PH': 1}
+H|Rhäzüns-Feldis/Veulden|EV|EV|{'alle': 12, 'PH': 12, 'RR': 1}
+H|SBB Infrastruktur AG Ersatzverkehr|EV1|B|{'alle': 1, 'PH': 1}
+H|SBB Infrastruktur AG Ersatzverkehr|EV1|EV|{'alle': 3609, 'VN': 2626, 'PH': 63}
+H|SBB Infrastruktur AG Ersatzverkehr|EV2|EV|{'alle': 1910, 'VN': 1253, 'PH': 28}
+H|SBB Infrastruktur AG Ersatzverkehr|EV4|EV|{'alle': 766, 'PH': 95, 'VN': 286}
+H|STI Bus AG|22|B|{'alle': 23, 'PH': 23, 'VN': 22}
+H|SWEG Südwestdeutsche Landesverkehrs-GmbH|10|B|{'alle': 52, 'RR': 18}
+H|SWEG Südwestdeutsche Landesverkehrs-GmbH|16|B|{'alle': 254, 'RR': 27}
+H|SWEG Südwestdeutsche Landesverkehrs-GmbH|17|B|{'alle': 242, 'RR': 66}
+H|SWEG Südwestdeutsche Landesverkehrs-GmbH|7|B|{'alle': 235, 'RR': 15}
+H|SWEG Südwestdeutsche Landesverkehrs-GmbH|8|B|{'alle': 42, 'RR': 42}
+H|SWEG Südwestdeutsche Landesverkehrs-GmbH|9|B|{'alle': 42, 'RR': 42}
+H|Schiffahrtsunternehmung Silsersee|621|B|{'alle': 21, 'PH': 21}
+H|Sesselbahn Fatschel - Triemel|43|B|{'alle': 146, 'PH': 146}
+H|Société Nationale des Chemins de fer Français|C1|B|{'alle': 35, 'PH': 35}
+H|Société Nationale des Chemins de fer Français|C10|B|{'alle': 28, 'PH': 28}
+H|Société Nationale des Chemins de fer Français|C12|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|C13|B|{'alle': 8, 'PH': 8}
+H|Société Nationale des Chemins de fer Français|C15|B|{'alle': 2, 'PH': 2}
+H|Société Nationale des Chemins de fer Français|C18|B|{'alle': 6, 'PH': 6}
+H|Société Nationale des Chemins de fer Français|C19|B|{'alle': 14, 'PH': 14}
+H|Société Nationale des Chemins de fer Français|C2|B|{'alle': 2, 'PH': 2}
+H|Société Nationale des Chemins de fer Français|C20+|B|{'alle': 1, 'PH': 1}
+H|Société Nationale des Chemins de fer Français|C21|B|{'alle': 17, 'PH': 17}
+H|Société Nationale des Chemins de fer Français|C23|B|{'alle': 12, 'PH': 12}
+H|Société Nationale des Chemins de fer Français|C23+|B|{'alle': 12, 'PH': 12}
+H|Société Nationale des Chemins de fer Français|C24|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|C24+|B|{'alle': 118, 'PH': 118}
+H|Société Nationale des Chemins de fer Français|C25|B|{'alle': 2, 'PH': 2}
+H|Société Nationale des Chemins de fer Français|C29|B|{'alle': 30, 'PH': 30}
+H|Société Nationale des Chemins de fer Français|C30|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|C33|B|{'alle': 30, 'PH': 30}
+H|Société Nationale des Chemins de fer Français|C35|B|{'alle': 10, 'PH': 10}
+H|Société Nationale des Chemins de fer Français|C35+|B|{'alle': 2, 'PH': 2}
+H|Société Nationale des Chemins de fer Français|C38|B|{'alle': 8, 'PH': 8}
+H|Société Nationale des Chemins de fer Français|C42+|B|{'alle': 2, 'PH': 2}
+H|Société Nationale des Chemins de fer Français|C43|B|{'alle': 39, 'PH': 39}
+H|Société Nationale des Chemins de fer Français|C43+|B|{'alle': 14, 'PH': 14}
+H|Société Nationale des Chemins de fer Français|C44|B|{'alle': 5, 'PH': 5}
+H|Société Nationale des Chemins de fer Français|C46+|B|{'alle': 3, 'PH': 3}
+H|Société Nationale des Chemins de fer Français|C50+|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|C53|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|C6|B|{'alle': 10, 'PH': 10}
+H|Société Nationale des Chemins de fer Français|C70+|B|{'alle': 1, 'PH': 1}
+H|Société Nationale des Chemins de fer Français|C76|B|{'alle': 1, 'PH': 1}
+H|Société Nationale des Chemins de fer Français|E01|B|{'alle': 217, 'PH': 217}
+H|Société Nationale des Chemins de fer Français|E02|B|{'alle': 46, 'PH': 46}
+H|Société Nationale des Chemins de fer Français|E03|B|{'alle': 36, 'PH': 36}
+H|Société Nationale des Chemins de fer Français|E04|B|{'alle': 10, 'PH': 10}
+H|Société Nationale des Chemins de fer Français|E06|B|{'alle': 10, 'PH': 10}
+H|Société Nationale des Chemins de fer Français|E07|B|{'alle': 18, 'PH': 18}
+H|Société Nationale des Chemins de fer Français|E08|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|E09|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|E12|B|{'alle': 14, 'PH': 14}
+H|Société Nationale des Chemins de fer Français|E13|B|{'alle': 10, 'PH': 10}
+H|Société Nationale des Chemins de fer Français|E15|B|{'alle': 9, 'PH': 9}
+H|Société Nationale des Chemins de fer Français|E16|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|K12|B|{'alle': 10, 'PH': 10}
+H|Société Nationale des Chemins de fer Français|K150|B|{'alle': 17, 'PH': 17}
+H|Société Nationale des Chemins de fer Français|K2|B|{'alle': 2, 'PH': 2}
+H|Société Nationale des Chemins de fer Français|K21|B|{'alle': 21, 'PH': 21}
+H|Société Nationale des Chemins de fer Français|K23|B|{'alle': 31, 'PH': 31}
+H|Société Nationale des Chemins de fer Français|K3|B|{'alle': 50, 'PH': 50}
+H|Société Nationale des Chemins de fer Français|K31|B|{'alle': 9, 'PH': 9}
+H|Société Nationale des Chemins de fer Français|K45|B|{'alle': 9, 'PH': 9}
+H|Société Nationale des Chemins de fer Français|K59|B|{'alle': 2, 'PH': 2}
+H|Société Nationale des Chemins de fer Français|K6|B|{'alle': 32, 'PH': 32}
+H|Société Nationale des Chemins de fer Français|K60|B|{'alle': 6, 'PH': 6}
+H|Société Nationale des Chemins de fer Français|K61|B|{'alle': 24, 'PH': 24}
+H|Société Nationale des Chemins de fer Français|K7|B|{'alle': 7, 'PH': 7}
+H|Société Nationale des Chemins de fer Français|K839|B|{'alle': 60, 'PH': 60}
+H|Société Nationale des Chemins de fer Français|K903|B|{'alle': 91, 'PH': 91}
+H|Société Nationale des Chemins de fer Français|K940|B|{'alle': 13, 'PH': 13}
+H|Société Nationale des Chemins de fer Français|K941|B|{'alle': 44, 'PH': 44}
+H|Société Nationale des Chemins de fer Français|L1|B|{'alle': 14, 'PH': 14}
+H|Société Nationale des Chemins de fer Français|L2|B|{'alle': 31, 'PH': 31}
+H|Société Nationale des Chemins de fer Français|L25|B|{'alle': 10, 'PH': 10}
+H|Société Nationale des Chemins de fer Français|L3|B|{'alle': 2, 'PH': 2}
+H|Société Nationale des Chemins de fer Français|P1|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|P13|B|{'alle': 76, 'PH': 76}
+H|Société Nationale des Chemins de fer Français|P14|B|{'alle': 23, 'PH': 23}
+H|Société Nationale des Chemins de fer Français|P15|B|{'alle': 70, 'PH': 70}
+H|Société Nationale des Chemins de fer Français|P16|B|{'alle': 26, 'PH': 26}
+H|Société Nationale des Chemins de fer Français|P17|B|{'alle': 1, 'PH': 1}
+H|Société Nationale des Chemins de fer Français|P173|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|P2|B|{'alle': 6, 'PH': 6}
+H|Société Nationale des Chemins de fer Français|P20|B|{'alle': 2, 'PH': 2}
+H|Société Nationale des Chemins de fer Français|P22|B|{'alle': 36, 'PH': 36}
+H|Société Nationale des Chemins de fer Français|P23|B|{'alle': 10, 'PH': 10}
+H|Société Nationale des Chemins de fer Français|P24|B|{'alle': 8, 'PH': 8}
+H|Société Nationale des Chemins de fer Français|P25|B|{'alle': 10, 'PH': 10}
+H|Société Nationale des Chemins de fer Français|P28|B|{'alle': 27, 'PH': 27}
+H|Société Nationale des Chemins de fer Français|P29|B|{'alle': 28, 'PH': 28}
+H|Société Nationale des Chemins de fer Français|P31|B|{'alle': 39, 'PH': 39}
+H|Société Nationale des Chemins de fer Français|P32|B|{'alle': 2, 'PH': 2}
+H|Société Nationale des Chemins de fer Français|P33|B|{'alle': 9, 'PH': 9}
+H|Société Nationale des Chemins de fer Français|P34|B|{'alle': 34, 'PH': 34}
+H|Société Nationale des Chemins de fer Français|P36|B|{'alle': 59, 'PH': 59}
+H|Société Nationale des Chemins de fer Français|P37|B|{'alle': 26, 'PH': 26}
+H|Société Nationale des Chemins de fer Français|P4|B|{'alle': 3, 'PH': 3}
+H|Société Nationale des Chemins de fer Français|P41|B|{'alle': 53, 'PH': 53}
+H|Société Nationale des Chemins de fer Français|P42|B|{'alle': 13, 'PH': 13}
+H|Société Nationale des Chemins de fer Français|P45|B|{'alle': 31, 'PH': 31}
+H|Société Nationale des Chemins de fer Français|P47|B|{'alle': 1, 'PH': 1}
+H|Société Nationale des Chemins de fer Français|P50|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|P51|B|{'alle': 28, 'PH': 28}
+H|Société Nationale des Chemins de fer Français|P52|B|{'alle': 25, 'PH': 25}
+H|Société Nationale des Chemins de fer Français|P53|B|{'alle': 202, 'PH': 202}
+H|Société Nationale des Chemins de fer Français|P560|B|{'alle': 37, 'PH': 37}
+H|Société Nationale des Chemins de fer Français|P57|B|{'alle': 30, 'PH': 30}
+H|Société Nationale des Chemins de fer Français|P58|B|{'alle': 22, 'PH': 22}
+H|Société Nationale des Chemins de fer Français|P64|B|{'alle': 14, 'PH': 14}
+H|Société Nationale des Chemins de fer Français|P66|B|{'alle': 20, 'PH': 20}
+H|Société Nationale des Chemins de fer Français|P70|B|{'alle': 22, 'PH': 22}
+H|Société Nationale des Chemins de fer Français|P72|B|{'alle': 48, 'PH': 48}
+H|Société Nationale des Chemins de fer Français|P73|B|{'alle': 14, 'PH': 14}
+H|Société Nationale des Chemins de fer Français|P75|B|{'alle': 49, 'PH': 49}
+H|Société Nationale des Chemins de fer Français|P76|B|{'alle': 4, 'PH': 4}
+H|Société Nationale des Chemins de fer Français|P77|B|{'alle': 16, 'PH': 16}
+H|Société Nationale des Chemins de fer Français|P78|B|{'alle': 26, 'PH': 26}
+H|Société Nationale des Chemins de fer Français|P8|B|{'alle': 18, 'PH': 18}
+H|Société Nationale des Chemins de fer Français|P81|B|{'alle': 6, 'PH': 6}
+H|Société Nationale des Chemins de fer Français|P810|B|{'alle': 106, 'PH': 106}
+H|Société Nationale des Chemins de fer Français|P811|B|{'alle': 150, 'PH': 150}
+H|Société Nationale des Chemins de fer Français|P813|B|{'alle': 11, 'PH': 11}
+H|Société Nationale des Chemins de fer Français|P814|B|{'alle': 30, 'PH': 30}
+H|Société Nationale des Chemins de fer Français|P815|B|{'alle': 36, 'PH': 36}
+H|Société Nationale des Chemins de fer Français|P816|B|{'alle': 82, 'PH': 82}
+H|Société Nationale des Chemins de fer Français|P817|B|{'alle': 94, 'PH': 94}
+H|Société Nationale des Chemins de fer Français|P818|B|{'alle': 35, 'PH': 35}
+H|Société Nationale des Chemins de fer Français|P831|B|{'alle': 39, 'PH': 39}
+H|Société Nationale des Chemins de fer Français|P833|B|{'alle': 13, 'PH': 13}
+H|Société Nationale des Chemins de fer Français|P834|B|{'alle': 5, 'PH': 5}
+H|Société Nationale des Chemins de fer Français|P835|B|{'alle': 34, 'PH': 34}
+H|Société Nationale des Chemins de fer Français|P836|B|{'alle': 24, 'PH': 24}
+H|Société Nationale des Chemins de fer Français|P85|B|{'alle': 119, 'PH': 119}
+H|Société Nationale des Chemins de fer Français|P851|B|{'alle': 115, 'PH': 115}
+H|Société Nationale des Chemins de fer Français|P853|B|{'alle': 34, 'PH': 34}
+H|Société Nationale des Chemins de fer Français|P88|B|{'alle': 24, 'PH': 24}
+H|Société Nationale des Chemins de fer Français|P910|B|{'alle': 21, 'PH': 21}
+H|Société Nationale des Chemins de fer Français|P920|B|{'alle': 47, 'PH': 47}
+H|Société Nationale des Chemins de fer Français|X13|B|{'alle': 25, 'PH': 25}
+H|Société Nationale des Chemins de fer Français|X18|B|{'alle': 53, 'PH': 53}
+H|Société Nationale des Chemins de fer Français|X25|B|{'alle': 23, 'PH': 23}
+H|Société Nationale des Chemins de fer Français|X33|B|{'alle': 64, 'PH': 64}
+H|Société Nationale des Chemins de fer Français|X36|B|{'alle': 16, 'PH': 16}
+H|Société Nationale des Chemins de fer Français|X37|B|{'alle': 20, 'PH': 20}
+H|Société Nationale des Chemins de fer Français|X38|B|{'alle': 24, 'PH': 24}
+H|Société Nationale des Chemins de fer Français|X51|B|{'alle': 45, 'PH': 45}
+H|Société Nationale des Chemins de fer Français|X73|B|{'alle': 103, 'PH': 103}
+H|Société Nationale des Chemins de fer Français|X74|B|{'alle': 38, 'PH': 38}
+H|Société Nationale des Chemins de fer Français|X75|B|{'alle': 30, 'PH': 30}
+H|Société Nationale des Chemins de fer Français|X76|B|{'alle': 6, 'PH': 6}
+H|Sportbahnen Melchsee-Frutt (lsm)|349|B|{'alle': 16, 'PH': 16}
+H|Stadtbus Frauenfeld|NT|B|{'alle': 165, 'PH': 165, 'TX': 165}
+H|Stalden-Gspon|517|B|{'alle': 1, 'PH': 1, 'RR': 1}
+H|Taxi, Bau- und Traxarbeiten Willi Schaad|159|B|{'alle': 2, 'PH': 2}
+H|Theytaz Excursions Sion|365|B|{'alle': 20, 'PH': 20}
+H|Theytaz Excursions Sion|371|B|{'alle': 12, 'PH': 12}
+H|Theytaz Excursions Sion|372|B|{'alle': 47, 'PH': 47}
+H|Theytaz Excursions Sion|373|B|{'alle': 34, 'PH': 34}
+H|Theytaz Excursions Sion|374|B|{'alle': 15, 'PH': 15}
+H|Tourismus Val Surses Savognin Bivio AG|584|B|{'alle': 4, 'PH': 4}
+H|Tourismus Val Surses Savognin Bivio AG|585|B|{'alle': 8, 'PH': 8}
+H|Tourismus Val Surses Savognin Bivio AG|586|B|{'alle': 2, 'PH': 2}
+H|Tourismus Val Surses Savognin Bivio AG|587|B|{'alle': 8, 'PH': 8}
+H|Tourismus Val Surses Savognin Bivio AG|588|B|{'alle': 4, 'PH': 4}
+H|Tourismus Val Surses Savognin Bivio AG|589|B|{'alle': 4, 'PH': 4}
+H|Tourismus Val Surses Savognin Bivio AG|599|B|{'alle': 2, 'PH': 2}
+H|Transports Publics Neuchâtelois SA (tn)|421|B|{'alle': 88, 'PH': 88}
+H|Transports Publics de la Région Lausannoise sa|42|B|{'alle': 438, 'PH': 438}
+H|Transports Publics de la Région Lausannoise sa|44|B|{'alle': 368, 'PH': 368}
+H|Transports Publics de la Région Lausannoise sa|48|B|{'alle': 775, 'PH': 775}
+H|Transports Publics de la Région Lausannoise sa|49|B|{'alle': 423, 'PH': 423}
+H|Transports Publics de la Région Lausannoise sa|68|B|{'alle': 228, 'PH': 228, 'VN': 228}
+H|Transports Publics de la Région Lausannoise sa|69|B|{'alle': 64, 'PH': 64, 'VN': 64}
+H|Transports Vallée de Joux-Yverdon-Ste-Croix|615|B|{'alle': 492, 'PH': 36, 'VN': 36}
+H|Transports de Martigny et Régions Ersatzverkehr|EV1|B|{'alle': 431, 'PH': 431}
+H|Transports de Martigny et Régions Ersatzverkehr|EV2|B|{'alle': 393, 'PH': 393}
+H|Transports de Martigny et Régions Ersatzverkehr|EV3|B|{'alle': 201, 'PH': 201}
+H|Transports de Martigny et Régions Ersatzverkehr|EV4|B|{'alle': 199, 'PH': 199}
+H|Trägerverein Historische Postautos|272|B|{'alle': 6, 'PH': 6, 'VN': 6}
+H|Verein Bus alpin|391|B|{'alle': 6, 'PH': 6, 'RR': 6}
+H|Verein Naturpark Beverin|553|B|{'alle': 10, 'RR': 8}
+H|Verein Naturpark Beverin|557|B|{'alle': 4, 'PH': 4, 'RR': 4}
+H|Verkehrsbetrieb LIECHTENSTEINmobil|36|B|{'alle': 280, 'PH': 280}
+H|Verkehrsbetrieb LIECHTENSTEINmobil|38|B|{'alle': 1, 'PH': 1}
+H|Verkehrsbetrieb der Landschaft Davos|305|B|{'alle': 36, 'PH': 36}
+H|Verkehrsbetrieb der Landschaft Davos|312|B|{'alle': 14, 'PH': 14}
+H|Verkehrsbetrieb der Landschaft Davos|N34|B|{'alle': 42, 'PH': 42, 'GN': 42, 'RR': 42, 'VN': 42, 'TX': 42}
+H|Verkehrsbetriebe Glattal|797|B|{'alle': 154, 'RR': 26}
+H|Verkehrsbetriebe Glattal|E|B|{'alle': 309, 'PH': 30, 'RR': 30}
+H|Verkehrsbetriebe Kreuzlingen|901|B|{'alle': 373, 'PH': 373}
+H|Verkehrsbetriebe Kreuzlingen|902|B|{'alle': 557, 'PH': 557}
+H|Verkehrsbetriebe Kreuzlingen|903|B|{'alle': 91, 'PH': 91}
+H|Verkehrsbetriebe Kreuzlingen|905|B|{'alle': 21, 'PH': 21}
+H|Verkehrsbetriebe Kreuzlingen|906|B|{'alle': 12, 'PH': 12}
+H|Verkehrsbetriebe Kreuzlingen|907|B|{'alle': 171, 'PH': 171}
+H|Verkehrsbetriebe Luzern AG|22|B|{'alle': 461, 'PH': 3}
+H|Verkehrsbetriebe Schaffhausen|21|B|{'alle': 439, 'PH': 1}
+H|Verkehrsbetriebe Schaffhausen|24R|B|{'alle': 14, 'PH': 14, 'RR': 14}
+H|Verkehrsbetriebe Schaffhausen|28R|B|{'alle': 61, 'PH': 61, 'RR': 61}
+H|Verkehrsbetriebe Schaffhausen|8R|B|{'alle': 12, 'PH': 12, 'RR': 12}
+H|Verkehrsbetriebe Zürich|23|B|{'alle': 102, 'PH': 102}
+H|Verkehrsbetriebe Zürich|91|B|{'alle': 156, 'PH': 156}
+H|Verkehrsbetriebe Zürichsee und Oberland|871|RUB|{'alle': 29, 'RR': 29}
+H|Verkehrsbetriebe Zürichsee und Oberland|878|RUB|{'alle': 21, 'PH': 21}
+H|Verkehrsbetriebe Zürichsee und Oberland|879|RUB|{'alle': 27, 'PH': 27, 'RR': 27}
+H|Verkehrsbetriebe Zürichsee und Oberland|882|B|{'alle': 201, 'PH': 29}
+H|Verkehrsbetriebe Zürichsee und Oberland|883|B|{'alle': 20, 'PH': 20}
+H|Verkehrsbetriebe Zürichsee und Oberland|884|B|{'alle': 549, 'PH': 43}
+H|Verkehrsbetriebe Zürichsee und Oberland|993|B|{'alle': 208, 'PH': 10}
+H|Verkehrsverbund Vorarlberg|101|B|{'alle': 29, 'PH': 29}
+H|Verkehrsverbund Vorarlberg|102|B|{'alle': 64, 'PH': 64}
+H|Verkehrsverbund Vorarlberg|103|B|{'alle': 65, 'PH': 65}
+H|Verkehrsverbund Vorarlberg|104|B|{'alle': 133, 'PH': 133}
+H|Verkehrsverbund Vorarlberg|105|B|{'alle': 168, 'PH': 168}
+H|Verkehrsverbund Vorarlberg|118|B|{'alle': 30, 'PH': 30}
+H|Verkehrsverbund Vorarlberg|119|B|{'alle': 26, 'PH': 26}
+H|Verkehrsverbund Vorarlberg|120|B|{'alle': 84, 'PH': 84}
+H|Verkehrsverbund Vorarlberg|121|B|{'alle': 70, 'PH': 70}
+H|Verkehrsverbund Vorarlberg|124|B|{'alle': 12, 'PH': 12}
+H|Verkehrsverbund Vorarlberg|125|B|{'alle': 89, 'PH': 89}
+H|Verkehrsverbund Vorarlberg|126|B|{'alle': 57, 'PH': 57}
+H|Verkehrsverbund Vorarlberg|127|B|{'alle': 29, 'PH': 29}
+H|Verkehrsverbund Vorarlberg|128|B|{'alle': 32, 'PH': 32}
+H|Verkehrsverbund Vorarlberg|130|B|{'alle': 103, 'PH': 103}
+H|Verkehrsverbund Vorarlberg|131|B|{'alle': 98, 'PH': 98}
+H|Verkehrsverbund Vorarlberg|132|B|{'alle': 55, 'PH': 55}
+H|Verkehrsverbund Vorarlberg|135|B|{'alle': 70, 'PH': 70}
+H|Verkehrsverbund Vorarlberg|14|B|{'alle': 7, 'PH': 7}
+H|Verkehrsverbund Vorarlberg|140|B|{'alle': 86, 'PH': 86}
+H|Verkehrsverbund Vorarlberg|141|B|{'alle': 100, 'PH': 100}
+H|Verkehrsverbund Vorarlberg|145|B|{'alle': 59, 'PH': 59}
+H|Verkehrsverbund Vorarlberg|148|B|{'alle': 87, 'PH': 87}
+H|Verkehrsverbund Vorarlberg|149|B|{'alle': 58, 'PH': 58}
+H|Verkehrsverbund Vorarlberg|150|B|{'alle': 111, 'PH': 111}
+H|Verkehrsverbund Vorarlberg|151|B|{'alle': 113, 'PH': 113}
+H|Verkehrsverbund Vorarlberg|152|B|{'alle': 58, 'PH': 58}
+H|Verkehrsverbund Vorarlberg|158|B|{'alle': 23, 'PH': 23}
+H|Verkehrsverbund Vorarlberg|159|B|{'alle': 23, 'PH': 23}
+H|Verkehrsverbund Vorarlberg|160|B|{'alle': 105, 'PH': 105}
+H|Verkehrsverbund Vorarlberg|161|B|{'alle': 97, 'PH': 97}
+H|Verkehrsverbund Vorarlberg|162|B|{'alle': 58, 'PH': 58}
+H|Verkehrsverbund Vorarlberg|163|B|{'alle': 77, 'PH': 77}
+H|Verkehrsverbund Vorarlberg|164|B|{'alle': 74, 'PH': 74}
+H|Verkehrsverbund Vorarlberg|166|B|{'alle': 56, 'PH': 56}
+H|Verkehrsverbund Vorarlberg|168|B|{'alle': 30, 'PH': 30}
+H|Verkehrsverbund Vorarlberg|170|B|{'alle': 53, 'PH': 53}
+H|Verkehrsverbund Vorarlberg|171|B|{'alle': 53, 'PH': 53}
+H|Verkehrsverbund Vorarlberg|174|B|{'alle': 24, 'PH': 24}
+H|Verkehrsverbund Vorarlberg|175|B|{'alle': 78, 'PH': 78}
+H|Verkehrsverbund Vorarlberg|176|B|{'alle': 20, 'PH': 20}
+H|Verkehrsverbund Vorarlberg|180|B|{'alle': 115, 'PH': 115}
+H|Verkehrsverbund Vorarlberg|181|B|{'alle': 73, 'PH': 73}
+H|Verkehrsverbund Vorarlberg|182|B|{'alle': 55, 'PH': 55}
+H|Verkehrsverbund Vorarlberg|184|B|{'alle': 64, 'PH': 64}
+H|Verkehrsverbund Vorarlberg|185|B|{'alle': 103, 'PH': 103}
+H|Verkehrsverbund Vorarlberg|186|B|{'alle': 136, 'PH': 136}
+H|Verkehrsverbund Vorarlberg|201|B|{'alle': 119, 'PH': 119}
+H|Verkehrsverbund Vorarlberg|202|B|{'alle': 97, 'PH': 97}
+H|Verkehrsverbund Vorarlberg|203|B|{'alle': 96, 'PH': 96}
+H|Verkehrsverbund Vorarlberg|204|B|{'alle': 121, 'PH': 121}
+H|Verkehrsverbund Vorarlberg|205|B|{'alle': 68, 'PH': 68}
+H|Verkehrsverbund Vorarlberg|206|B|{'alle': 56, 'PH': 56}
+H|Verkehrsverbund Vorarlberg|207|B|{'alle': 123, 'PH': 123}
+H|Verkehrsverbund Vorarlberg|208|B|{'alle': 142, 'PH': 142}
+H|Verkehrsverbund Vorarlberg|209|B|{'alle': 65, 'PH': 65}
+H|Verkehrsverbund Vorarlberg|210|B|{'alle': 53, 'PH': 53}
+H|Verkehrsverbund Vorarlberg|211|B|{'alle': 65, 'PH': 65}
+H|Verkehrsverbund Vorarlberg|301|B|{'alle': 98, 'PH': 98}
+H|Verkehrsverbund Vorarlberg|302|B|{'alle': 30, 'PH': 30}
+H|Verkehrsverbund Vorarlberg|303|B|{'alle': 15, 'PH': 15}
+H|Verkehrsverbund Vorarlberg|304|B|{'alle': 58, 'PH': 58}
+H|Verkehrsverbund Vorarlberg|305|B|{'alle': 58, 'PH': 58}
+H|Verkehrsverbund Vorarlberg|306|B|{'alle': 40, 'PH': 40}
+H|Verkehrsverbund Vorarlberg|307|B|{'alle': 60, 'PH': 60}
+H|Verkehrsverbund Vorarlberg|401|B|{'alle': 199, 'PH': 199}
+H|Verkehrsverbund Vorarlberg|402|B|{'alle': 199, 'PH': 199}
+H|Verkehrsverbund Vorarlberg|403|B|{'alle': 114, 'PH': 114}
+H|Verkehrsverbund Vorarlberg|404|B|{'alle': 165, 'PH': 165}
+H|Verkehrsverbund Vorarlberg|405|B|{'alle': 84, 'PH': 84}
+H|Verkehrsverbund Vorarlberg|406|B|{'alle': 106, 'PH': 106}
+H|Verkehrsverbund Vorarlberg|407|B|{'alle': 29, 'PH': 29}
+H|Verkehrsverbund Vorarlberg|408|B|{'alle': 29, 'PH': 29}
+H|Verkehrsverbund Vorarlberg|409|B|{'alle': 27, 'PH': 27}
+H|Verkehrsverbund Vorarlberg|414|B|{'alle': 81, 'PH': 81}
+H|Verkehrsverbund Vorarlberg|425|B|{'alle': 156, 'PH': 156}
+H|Verkehrsverbund Vorarlberg|427|B|{'alle': 17, 'PH': 17}
+H|Verkehrsverbund Vorarlberg|428|B|{'alle': 66, 'PH': 66}
+H|Verkehrsverbund Vorarlberg|430|B|{'alle': 80, 'PH': 80}
+H|Verkehrsverbund Vorarlberg|440|B|{'alle': 64, 'PH': 64}
+H|Verkehrsverbund Vorarlberg|445|B|{'alle': 100, 'PH': 100}
+H|Verkehrsverbund Vorarlberg|450|B|{'alle': 84, 'PH': 84}
+H|Verkehrsverbund Vorarlberg|455|B|{'alle': 80, 'PH': 80}
+H|Verkehrsverbund Vorarlberg|460|B|{'alle': 102, 'PH': 102}
+H|Verkehrsverbund Vorarlberg|461|B|{'alle': 30, 'PH': 30}
+H|Verkehrsverbund Vorarlberg|462|B|{'alle': 66, 'PH': 66}
+H|Verkehrsverbund Vorarlberg|470|B|{'alle': 16, 'PH': 16}
+H|Verkehrsverbund Vorarlberg|480|B|{'alle': 109, 'PH': 109}
+H|Verkehrsverbund Vorarlberg|485|B|{'alle': 56, 'PH': 56}
+H|Verkehrsverbund Vorarlberg|492|B|{'alle': 36, 'PH': 36}
+H|Verkehrsverbund Vorarlberg|493|B|{'alle': 30, 'PH': 30}
+H|Verkehrsverbund Vorarlberg|494|B|{'alle': 38, 'PH': 38}
+H|Verkehrsverbund Vorarlberg|495|B|{'alle': 63, 'PH': 63}
+H|Verkehrsverbund Vorarlberg|496|B|{'alle': 40, 'PH': 40}
+H|Verkehrsverbund Vorarlberg|497|B|{'alle': 10, 'PH': 10}
+H|Verkehrsverbund Vorarlberg|501|B|{'alle': 31, 'PH': 31}
+H|Verkehrsverbund Vorarlberg|502|B|{'alle': 15, 'PH': 15}
+H|Verkehrsverbund Vorarlberg|503|B|{'alle': 27, 'PH': 27}
+H|Verkehrsverbund Vorarlberg|504|B|{'alle': 75, 'PH': 75}
+H|Verkehrsverbund Vorarlberg|520|B|{'alle': 25, 'PH': 25}
+H|Verkehrsverbund Vorarlberg|521|B|{'alle': 13, 'PH': 13}
+H|Verkehrsverbund Vorarlberg|524|B|{'alle': 5, 'PH': 5}
+H|Verkehrsverbund Vorarlberg|525|B|{'alle': 24, 'PH': 24}
+H|Verkehrsverbund Vorarlberg|530|B|{'alle': 34, 'PH': 34}
+H|Verkehrsverbund Vorarlberg|531|B|{'alle': 24, 'PH': 24}
+H|Verkehrsverbund Vorarlberg|532|B|{'alle': 23, 'PH': 23}
+H|Verkehrsverbund Vorarlberg|534|B|{'alle': 35, 'PH': 35}
+H|Verkehrsverbund Vorarlberg|535|B|{'alle': 26, 'PH': 26}
+H|Verkehrsverbund Vorarlberg|540|B|{'alle': 29, 'PH': 29}
+H|Verkehrsverbund Vorarlberg|545|B|{'alle': 23, 'PH': 23}
+H|Verkehrsverbund Vorarlberg|550|B|{'alle': 60, 'PH': 60}
+H|Verkehrsverbund Vorarlberg|551|B|{'alle': 19, 'PH': 19}
+H|Verkehrsverbund Vorarlberg|560|B|{'alle': 57, 'PH': 57}
+H|Verkehrsverbund Vorarlberg|561|B|{'alle': 51, 'PH': 51}
+H|Verkehrsverbund Vorarlberg|565|B|{'alle': 55, 'PH': 55}
+H|Verkehrsverbund Vorarlberg|570|B|{'alle': 49, 'PH': 49}
+H|Verkehrsverbund Vorarlberg|571|B|{'alle': 25, 'PH': 25}
+H|Verkehrsverbund Vorarlberg|575|B|{'alle': 55, 'PH': 55}
+H|Verkehrsverbund Vorarlberg|576|B|{'alle': 14, 'PH': 14}
+H|Verkehrsverbund Vorarlberg|580|B|{'alle': 115, 'PH': 115}
+H|Verkehrsverbund Vorarlberg|581|B|{'alle': 18, 'PH': 18}
+H|Verkehrsverbund Vorarlberg|601|B|{'alle': 52, 'PH': 52}
+H|Verkehrsverbund Vorarlberg|602|B|{'alle': 24, 'PH': 24}
+H|Verkehrsverbund Vorarlberg|603|B|{'alle': 28, 'PH': 28}
+H|Verkehrsverbund Vorarlberg|605|B|{'alle': 13, 'PH': 13}
+H|Verkehrsverbund Vorarlberg|621|B|{'alle': 28, 'PH': 28}
+H|Verkehrsverbund Vorarlberg|622|B|{'alle': 21, 'PH': 21}
+H|Verkehrsverbund Vorarlberg|623|B|{'alle': 6, 'PH': 6}
+H|Verkehrsverbund Vorarlberg|624|B|{'alle': 8, 'PH': 8}
+H|Verkehrsverbund Vorarlberg|640|B|{'alle': 50, 'PH': 50}
+H|Verkehrsverbund Vorarlberg|641|B|{'alle': 12, 'PH': 12}
+H|Verkehrsverbund Vorarlberg|650|B|{'alle': 112, 'PH': 112}
+H|Verkehrsverbund Vorarlberg|651|B|{'alle': 4, 'PH': 4}
+H|Verkehrsverbund Vorarlberg|670|B|{'alle': 32, 'PH': 32}
+H|Verkehrsverbund Vorarlberg|680|B|{'alle': 48, 'PH': 48}
+H|Verkehrsverbund Vorarlberg|701|B|{'alle': 193, 'PH': 193}
+H|Verkehrsverbund Vorarlberg|702|B|{'alle': 178, 'PH': 178}
+H|Verkehrsverbund Vorarlberg|703|B|{'alle': 141, 'PH': 141}
+H|Verkehrsverbund Vorarlberg|704|B|{'alle': 128, 'PH': 128}
+H|Verkehrsverbund Vorarlberg|705|B|{'alle': 30, 'PH': 30}
+H|Verkehrsverbund Vorarlberg|706|B|{'alle': 12, 'PH': 12}
+H|Verkehrsverbund Vorarlberg|707|B|{'alle': 22, 'PH': 22}
+H|Verkehrsverbund Vorarlberg|708|B|{'alle': 42, 'PH': 42}
+H|Verkehrsverbund Vorarlberg|709|B|{'alle': 22, 'PH': 22}
+H|Verkehrsverbund Vorarlberg|711|B|{'alle': 50, 'PH': 50}
+H|Verkehrsverbund Vorarlberg|720|B|{'alle': 140, 'PH': 140}
+H|Verkehrsverbund Vorarlberg|750|B|{'alle': 76, 'PH': 76}
+H|Verkehrsverbund Vorarlberg|760|B|{'alle': 57, 'PH': 57}
+H|Verkehrsverbund Vorarlberg|801|B|{'alle': 46, 'PH': 46}
+H|Verkehrsverbund Vorarlberg|820|B|{'alle': 74, 'PH': 74}
+H|Verkehrsverbund Vorarlberg|821|B|{'alle': 26, 'PH': 26}
+H|Verkehrsverbund Vorarlberg|822|B|{'alle': 36, 'PH': 36}
+H|Verkehrsverbund Vorarlberg|823|B|{'alle': 43, 'PH': 43}
+H|Verkehrsverbund Vorarlberg|824|B|{'alle': 3, 'PH': 3}
+H|Verkehrsverbund Vorarlberg|825|B|{'alle': 3, 'PH': 3}
+H|Verkehrsverbund Vorarlberg|827|B|{'alle': 22, 'PH': 22}
+H|Verkehrsverbund Vorarlberg|830|B|{'alle': 49, 'PH': 49}
+H|Verkehrsverbund Vorarlberg|831|B|{'alle': 71, 'PH': 71}
+H|Verkehrsverbund Vorarlberg|832|B|{'alle': 20, 'PH': 20}
+H|Verkehrsverbund Vorarlberg|833|B|{'alle': 11, 'PH': 11}
+H|Verkehrsverbund Vorarlberg|840|B|{'alle': 39, 'PH': 39}
+H|Verkehrsverbund Vorarlberg|850|B|{'alle': 82, 'PH': 82}
+H|Verkehrsverbund Vorarlberg|851|B|{'alle': 23, 'PH': 23}
+H|Verkehrsverbund Vorarlberg|852|B|{'alle': 73, 'PH': 73}
+H|Verkehrsverbund Vorarlberg|860|B|{'alle': 46, 'PH': 46}
+H|Verkehrsverbund Vorarlberg|870|B|{'alle': 110, 'PH': 110}
+H|Verkehrsverbund Vorarlberg|890|B|{'alle': 114, 'PH': 114}
+H|Verkehrsverbund Vorarlberg|891|B|{'alle': 35, 'PH': 35}
+H|Verkehrsverbund Vorarlberg|N1|B|{'alle': 2, 'PH': 2}
+H|Verkehrsverbund Vorarlberg|N2|B|{'alle': 2, 'PH': 2}
+H|Verkehrsverbund Vorarlberg|N6|B|{'alle': 16, 'PH': 16}
+H|Verkehrsverbund Vorarlberg|SK|B|{'alle': 64, 'PH': 64}
+H|Vischnaunca Sumvitg|475|B|{'alle': 8, 'PH': 8, 'TX': 8, 'RR': 8}
+H|Zugerland Verkehrsbetriebe|101|B|{'alle': 67, 'PH': 67}
+H|Zugerland Verkehrsbetriebe|105|B|{'alle': 115, 'PH': 115}
+H|Zugerland Verkehrsbetriebe|106|B|{'alle': 93, 'PH': 93}
+H|Zugerland Verkehrsbetriebe|107|B|{'alle': 107, 'PH': 107}
+H|Zugerland Verkehrsbetriebe|109|B|{'alle': 12, 'PH': 12}
+H|Zugerland Verkehrsbetriebe|347|B|{'alle': 134, 'PH': 134}
+H|Zugerland Verkehrsbetriebe|348|B|{'alle': 131, 'PH': 131}
+H|Zugerland Verkehrsbetriebe|525|B|{'alle': 108, 'PH': 108}
+H|Zugerland Verkehrsbetriebe|526|B|{'alle': 22, 'PH': 22}
+H|Zugerland Verkehrsbetriebe|601|B|{'alle': 380, 'PH': 380}
+H|Zugerland Verkehrsbetriebe|602|B|{'alle': 255, 'PH': 255}
+H|Zugerland Verkehrsbetriebe|602|EXB|{'alle': 1, 'PH': 1}
+H|Zugerland Verkehrsbetriebe|603|B|{'alle': 421, 'PH': 421}
+H|Zugerland Verkehrsbetriebe|604|B|{'alle': 340, 'PH': 340}
+H|Zugerland Verkehrsbetriebe|605|B|{'alle': 128, 'PH': 128}
+H|Zugerland Verkehrsbetriebe|607|B|{'alle': 214, 'PH': 214}
+H|Zugerland Verkehrsbetriebe|609|B|{'alle': 192, 'PH': 192}
+H|Zugerland Verkehrsbetriebe|610|B|{'alle': 172, 'PH': 172}
+H|Zugerland Verkehrsbetriebe|611|B|{'alle': 391, 'PH': 391}
+H|Zugerland Verkehrsbetriebe|612|B|{'alle': 31, 'PH': 31}
+H|Zugerland Verkehrsbetriebe|613|B|{'alle': 325, 'PH': 325}
+H|Zugerland Verkehrsbetriebe|614|B|{'alle': 157, 'PH': 157}
+H|Zugerland Verkehrsbetriebe|616|B|{'alle': 62, 'PH': 62}
+H|Zugerland Verkehrsbetriebe|622|B|{'alle': 232, 'PH': 232}
+H|Zugerland Verkehrsbetriebe|626|B|{'alle': 8, 'PH': 8}
+H|Zugerland Verkehrsbetriebe|627|B|{'alle': 18, 'PH': 18}
+H|Zugerland Verkehrsbetriebe|631|B|{'alle': 250, 'PH': 250}
+H|Zugerland Verkehrsbetriebe|632|B|{'alle': 136, 'PH': 136}
+H|Zugerland Verkehrsbetriebe|633|B|{'alle': 46, 'PH': 46}
+H|Zugerland Verkehrsbetriebe|634|B|{'alle': 248, 'PH': 248}
+H|Zugerland Verkehrsbetriebe|636|B|{'alle': 283, 'PH': 283}
+H|Zugerland Verkehrsbetriebe|641|B|{'alle': 350, 'PH': 350}
+H|Zugerland Verkehrsbetriebe|642|B|{'alle': 250, 'PH': 250}
+H|Zugerland Verkehrsbetriebe|643|B|{'alle': 369, 'PH': 369}
+H|Zugerland Verkehrsbetriebe|644|B|{'alle': 116, 'PH': 116}
+H|Zugerland Verkehrsbetriebe|648|B|{'alle': 284, 'PH': 284}
+H|Zugerland Verkehrsbetriebe|651|B|{'alle': 176, 'PH': 176}
+H|Zugerland Verkehrsbetriebe|652|B|{'alle': 118, 'PH': 118}
+H|Zugerland Verkehrsbetriebe|653|B|{'alle': 314, 'PH': 314}
+H|Zugerland Verkehrsbetriebe|N1|BN|{'alle': 6, 'PH': 6}
+H|Zugerland Verkehrsbetriebe|N2|BN|{'alle': 6, 'PH': 6}
+H|Zugerland Verkehrsbetriebe|N3|BN|{'alle': 6, 'PH': 6}
+H|Zugerland Verkehrsbetriebe|N4|BN|{'alle': 6, 'PH': 6}
+H|Zugerland Verkehrsbetriebe|N5|BN|{'alle': 13, 'PH': 13}
+H|Zugerland Verkehrsbetriebe|N6|BN|{'alle': 6, 'PH': 6}
+--- RUB ohne
+U|Autobetrieb Sernftal|554|RUB|{'alle': 126, 'PH': 126}
+U|Autobusbetrieb LEE|231|RUB|{'alle': 22, 'PH': 22}
+U|Bus Ostschweiz|331|RUB|{'alle': 36}
+U|FPLAN BOD RAB OMP|101|RUB|{'alle': 4}
+U|FPLAN BOD RAB OMP|103|RUB|{'alle': 6}
+U|FPLAN BOD RAB OMP|685|RUB|{'alle': 30, 'RR': 30}
+U|FPLAN VHB SBP|100|RUB|{'alle': 66, 'TC': 66, 'RR': 66}
+U|FPLAN VHB SBP|102|RUB|{'alle': 78, 'TC': 78, 'RR': 47}
+U|FPLAN VHB SBP|104|RUB|{'alle': 74, 'TC': 74, 'RR': 66}
+U|FPLAN VHB SBP|105|RUB|{'alle': 14, 'TC': 14, 'RR': 14}
+U|FPLAN VHB SBP|201|RUB|{'alle': 98, 'TC': 98, 'RR': 98}
+U|FPLAN VHB SBP|202|RUB|{'alle': 48, 'TC': 48, 'RR': 48}
+U|FPLAN VHB SBP|203|RUB|{'alle': 222, 'TC': 218, 'RR': 218}
+U|FPLAN VHB SBP|204|RUB|{'alle': 6, 'TC': 6, 'RR': 6}
+U|FPLAN VHB SBP|300|RUB|{'alle': 25, 'TC': 23, 'RR': 23}
+U|FPLAN VHB SBP|301|RUB|{'alle': 89, 'TC': 58, 'RR': 58}
+U|FPLAN VHB SBP|303|RUB|{'alle': 108, 'TC': 108, 'RR': 108}
+U|FPLAN VHB SBP|304|RUB|{'alle': 25, 'TC': 25, 'RR': 25}
+U|FPLAN VHB SBP|305|RUB|{'alle': 49, 'TC': 49, 'RR': 49}
+U|FPLAN VHB SBP|307|RUB|{'alle': 44, 'TC': 44, 'RR': 44}
+U|FPLAN VHB SBP|400|RUB|{'alle': 54, 'TC': 54, 'RR': 54}
+U|FPLAN VHB SBP|401|RUB|{'alle': 45, 'TC': 45, 'RR': 45}
+U|FPLAN VHB SBP|402|RUB|{'alle': 9, 'TC': 9, 'RR': 9}
+U|FPLAN VHB SBP|403|RUB|{'alle': 4, 'TC': 4, 'RR': 4}
+U|La Punt Ferien|593|RUB|{'alle': 8, 'RR': 8}
+U|PostAuto AG|193|RUB|{'alle': 180, 'RR': 180}
+U|PostAuto AG|202|RUB|{'alle': 5, 'RR': 5}
+U|PostAuto AG|215|RUB|{'alle': 5, 'RR': 5}
+U|PostAuto AG|216|RUB|{'alle': 5, 'RR': 5}
+U|PostAuto AG|228|RUB|{'alle': 71, 'PH': 71}
+U|PostAuto AG|423|RUB|{'alle': 61, 'VN': 61, 'RR': 61}
+U|PostAuto AG|432|RUB|{'alle': 110, 'VN': 110, 'RR': 110}
+U|PostAuto AG|434|RUB|{'alle': 51, 'VN': 51, 'RR': 51}
+U|PostAuto AG|443|RUB|{'alle': 55, 'VN': 55, 'RR': 55}
+U|PostAuto AG|471|RUB|{'alle': 102, 'VN': 102, 'RR': 102}
+U|PostAuto AG|472|RUB|{'alle': 142, 'VN': 142, 'RR': 142}
+U|PostAuto AG|482|RUB|{'alle': 52, 'VN': 52, 'TX': 52, 'RR': 52}
+U|PostAuto AG|581|RUB|{'alle': 8, 'RR': 8}
+U|PostAuto AG|702|RUB|{'alle': 120, 'RR': 120}
+U|Verkehrsbetriebe Zürichsee und Oberland|871|RUB|{'alle': 29, 'RR': 29}
+U|Verkehrsbetriebe Zürichsee und Oberland|878|RUB|{'alle': 21, 'PH': 21}
