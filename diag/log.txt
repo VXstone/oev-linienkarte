@@ -1,0 +1,42 @@
+total 700244
+-rw-r--r-- 1 runner runner 139507605 Dec 21 10:48 gtfs.zip
+-rw-r--r-- 1 runner runner  22850735 Dec 28 16:06 routen.osm.pbf
+-rw-r--r-- 1 runner runner 554684534 Jan  2 15:46 switzerland.osm.pbf
+Schlaufen: 1818 von 3781 Linien mit eindeutiger Fahrtrichtung, davon 1676 mit getrenntem Hin- und Rückweg in OSM und 0 aus dem Fahrplan; 6298 von 8850 OSM-Linien gelesen, 80 Folgen umgedreht
+
+real	0m51.085s
+user	0m51.151s
+sys	0m0.413s
+Bezugstage: {'w': ['2027-01-11', '2027-01-18', '2027-01-25', '2027-02-01', '2027-02-08', '2027-02-15', '2027-02-22', '2027-03-01', '2027-03-08', '2027-03-15'], 's': ['2027-08-16', '2027-08-23', '2027-08-30', '2027-09-06', '2027-09-13', '2027-09-20', '2027-09-27', '2027-10-04']}
+4830 Linien, 871639 Kurse an den Bezugstagen
+('IR15', 'train', 'Schweizerische Bundesbahnen SBB') {'w-mf': [407, 407, 407, 407, 406, 407, 407, 407, 408, 408], 'w-sa': [416, 416, 288, 416, 387, 281, 281, 420, 281, 405], 'w-so': [409, 409, 289, 410, 379, 282, 282, 418, 283, 402], 'w-nfr': [4, 4, 4, 4, 4, 4, 4, 6, 4, 4], 'w-nsa': [4, 4, 4, 4, 4, 4, 4, 6, 4, 4], 's-mf': [426, 426, 426, 426, 426, 426, 426, 426], 's-sa': [424, 424, 424, 424, 424, 424, 424, 424], 's-so': [420, 420, 420, 420, 420, 420, 420, 420], 's-nfr': [4, 4, 4, 4, 4, 4, 4, 4], 's-nsa': [4, 4, 4, 4, 4, 4, 4, 4]}
+('IC1', 'train', 'Schweizerische Bundesbahnen SBB') {'w-mf': [532, 532, 533, 533, 532, 533, 533, 533, 533, 533], 'w-sa': [387, 387, 429, 387, 387, 429, 429, 411, 429, 394], 'w-so': [385, 385, 425, 384, 384, 425, 425, 409, 425, 392], 'w-nfr': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'w-nsa': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 's-mf': [533, 533, 533, 533, 533, 533, 532, 532], 's-sa': [387, 387, 387, 387, 387, 387, 387, 387], 's-so': [385, 385, 385, 385, 385, 384, 384, 385], 's-nfr': [0, 0, 0, 0, 0, 0, 0, 0], 's-nsa': [0, 0, 0, 0, 0, 0, 0, 0]}
+Bahnersatz: | Autoverkehr RhB | 570 | Thusis, Bahnhof | – | Bergün/Bravuogn, staziun | So–Do 21.34 2027-05-09–2027-11-11 statt IR38
+Bahnersatz: | Autoverkehr RhB | 570 | Bergün/Bravuogn, staziun | – | Thusis, Bahnhof | Mo–Fr 5.39 2027-05-10–2027-11-12 statt IR38
+Bahnersatz: | Autoverkehr RhB | 613 | Susch, staziun | – | Zuoz, staziun | So–Do 21.00 2027-05-17–2027-11-04 statt R15 | So–Do 22.00 2027-05-17–2027-11-04 statt R15
+Bahnersatz: | Autoverkehr RhB | 613 | Susch, staziun | – | St. Moritz, Bahnhof | So–Do 23.00 2027-05-17–2027-11-04 statt R15
+Bahnersatz: | Autoverkehr RhB | 613 | St. Moritz, Bahnhof | – | Samedan, Bahnhof | So–Do 0.02 2027-05-17–2027-11-04 statt IR38
+Bahnersatz: | Autoverkehr RhB | 613 | Zuoz, staziun | – | Susch, staziun | So–Do 22.31 2027-05-17–2027-11-04 statt R15 | So–Do 20.31 2027-05-17–2027-11-04 statt R15 | So–Do 21.31 2027-05-17–2027-11-04 statt R15
+Zusatzlinien: Ortsbus Zuoz 1, Ortsbus Zuoz 2
+26837 Muster, 43368 Halte; {'tram': 653, 'train': 5464, 'metro': 12, 'bus': 19634, 'funi': 119, 'seil': 627, 'ferry': 328}
+1/4 Collecting route metadata...
+Found 7893 route variants
+2/4 Collecting route members...
+Required ways: 261259
+Required stop nodes: 60830
+3/4 Extracting stop coordinates...
+Collected 56528 stop coordinates
+4/4 Extracting route geometries...
+Collected 148375 way geometries
+WARNING: 112884 required ways had no geometry (outside extract bbox / incomplete). Affected routes will have gaps.
+Building final route objects...
+Built 7893 route variants
+Haltekanten ergänzt: 574 in 429 Varianten; Endpunkte: 899 in 833 von 7893 Varianten
+Lücken im Weg (ab 300 m): 142
+Saved network to data/work/network.pkl
+Fahrplan ↔ OSM: 295 Linien fehlen in OSM, 71 veraltet; Netzumbau bei ['TPC', 'TMR']
+  bus: 362 Linien, Strassennetz 5076327 Punkte
+  tram: 4 Linien, Strassennetz 10491 Punkte
+Saved network to data/work/network.pkl
+Aus dem Fahrplan: PostAuto AG 75, tpf 46, TPC 16, BuS 13, TPG 12, VBL 11, TMR 9, STI 8, Bernmobil 7, RhB 7, TL 6, Tourismus Val Surses Savognin Bivio AG 6, BSGU 5, VBSH 5, transN 5, AFA 4, Automobildienst Appenzeller Bahnen 4, BOS 4, OSF 4, Verkehrsbetriebe Biel 4, ZVB 4, AAGS 3, Gemeinde Wildhaus-Alt St. Johann 3, RBS 3, VBZ 3, VMCV 3, ARAG 2, BLAG 2, BVB 2, Gander Autocar Sàrl 2, Gemeinde Celerina/Schlarigna 2, MGB 2, Office du tourisme de Leysin 2, Ortsbus Vals 2, Ortsbus Zuoz 2, REGO 2, TPN 2, TRAVYS 2, VBD 2, VZO 2, ZB Bus Fahrplanbedürfnisse 2, AAGR 1, ASL 1, ASm 1, Bergbahnen Adelboden AG 1, Busbetrieb Kandersteg - Gasterntal 1, Busbetrieb Oberems-Gruben 1, Bürgerbus Gondiswil-Huttwil-Ufhusen 1, Bürgerbus Kleindietwil-Oeschenbach-Walterswil 1, Bürgerbus Rüderswil 1, Dampfbahn-Verein Zürcher Oberland 1, Ernst Marti AG 1, Intertours ME Sàrl 1, Jacquet Autocars 1, RBL 1, Raron-Unterbäch 1, SBF 1, SZU 1, Sesselbahn Fatschel - Triemel 1, Stalden-Gspon 1, TSD-asdt 1, Taxi, Bau- und Traxarbeiten Willi Schaad 1, Trägerverein Historische Postautos 1, Verein Bus alpin 1, Verein Naturpark Beverin 1, Vischnaunca Sumvitg 1, Riffelalp Resort AG Zermatt 1
+348 Linien aus dem Fahrplan, 226 mit Richtung
