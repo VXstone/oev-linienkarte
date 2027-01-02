@@ -8,6 +8,8 @@ nach den Schulferien, wenn die Bergbahnen noch fahren). Bezug ist je Linie und F
 aus rund zehn Wochen: So zählt das normale Angebot, auch wenn die Strecke an vielen Wochenenden wegen Bauarbeiten gesperrt
 ist, und einzelne Tage mit Zusatzkursen (Fasnacht, Fussball) schlagen nicht durch.
 
+Kurse auf Bestellung (Rufbus, siehe auf_bestellung) stehen als eigene Muster mit der Gattung «RUB».
+
 Zahlen je Muster, je Saison: [Mo–Fr 7–19 Uhr, Mo–Fr ganzer Tag, Sa 7–19, Sa ganz, So 7–19, So ganz, Nacht Fr/Sa, Nacht Sa/So]
 """
 import collections
@@ -30,6 +32,12 @@ GATTUNG = {"ICE", "EC", "TGV", "RJ", "RJX", "EN", "NJ"}      # Fernzüge, die im
 
 def art(rt):
     return next((m for (a, b), m in ART if a <= int(rt) <= b), None)
+
+
+def auf_bestellung(gattung, hinweise):
+    """Rufbus: Gattung RUB, oder der Kurs ist im Fahrplan als Taxi (TX) mit Reservationspflicht (RR) gekennzeichnet (N34 Davos läuft dort
+    unter der Gattung «Bus»). RR allein genügt nicht: Das haben auch Reisebusse mit Platzreservation (Bernina-Express-Bus)."""
+    return gattung == "RUB" or {"RR", "TX"} <= set((hinweise or "").split())
 
 
 def bezugstage(von, bis):
@@ -128,6 +136,9 @@ def main():
         if l[1] == "train" and l[0] in GATTUNG and zug.isdigit():      # Fernzug ohne Liniennummer: Zugnummer merken (takt.py, config/zugnummern.json)
             linie[rid, zug] = (*l[:4], zug)
             rid = (rid, zug)
+        if l[1] == "bus" and l[3] != "RUB" and auf_bestellung(l[3], r.get("hints")):
+            linie[rid, "RUB"] = (*l[:3], "RUB", l[4])
+            rid = (rid, "RUB")
         trips[r["trip_id"]] = (rid, r["service_id"])
     print(len(linie), "Linien,", len(trips), "Kurse an den Bezugstagen")
     halt, eltern = {}, {}

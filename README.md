@@ -97,9 +97,15 @@ in der OSM-Relation aber fehlen (z. B. Bus 29 Sportweg/Thomasweg), OSM-Halte ohn
 Fahrplan sowie Linien, die nur in OSM oder nur im Fahrplan vorkommen. Die Karte zeigt eine
 Zusammenfassung mit Link in der Fusszeile. Ein Fehler beim Fahrplan blockiert die Karte nicht.
 
-**Nachtlinien** – in der Karte (`web/linienkarte.html`, Funktion `isNight`): Nummer
+**Nachtlinien** – nach Fahrplan (`nachtlinie()` in `pipeline/takt.py`, Feld `nacht` in lines.json): kein Kurs von 7 bis 19 Uhr, aber Kurse in den
+Nächten Fr/Sa oder Sa/So, und entweder als Nachtbus geführt (Gattung BN) oder Mo–Fr und So gar nicht unterwegs. Abend- und Frühlinien bleiben beim Tag.
+Dazu in der Karte (`web/linienkarte.html`, Funktion `isNight`): Nummer
 M1–M999 oder N1–N99, oder Name mit «Moonliner»/«Nachtbus». Hat ein Betreiber Tag- und
 Nachtlinien, erscheint er als «… Tag» und «… Nacht».
+
+**Rufbusse** – Kurse mit Gattung RUB oder mit den Hinweisen TX (Taxi) und RR (Reservation nötig) fahren nur auf Bestellung (`auf_bestellung()` in
+`pipeline/gtfs_muster.py`). Sie zählen nicht als Kurse; Linien, die nur so fahren, sind eine eigene Gruppe und gestrichelt. Rufangebote in der
+Fläche, die nicht in OSM stehen (N34 Davos, 700 Wil), werden nicht gezeichnet (`flaeche()` in `pipeline/fahrplan_linien.py`).
 
 ## Rechnen
 

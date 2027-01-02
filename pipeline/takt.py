@@ -5,8 +5,11 @@ Aufruf: python pipeline/takt.py data/work/muster.json.gz [--teile web/data/teile
 Ergebnis je Teil: takt.json = {"n": Anzahl Abschnitte, "profile": [[16 Zahlen], …], "kanten": [[Profil je Linie in
 LOOM-Reihenfolge], …], "einweg": {Abschnitt: [Richtung je Linie]},
 "einseitig": {Knoten: {Linie: [Fahrtrichtung in Grad, Ziel]}},
+"ruf": {Abschnitt: [Linien]} = hier fahren (auch) Kurse auf Bestellung, sie zählen nicht als Kurse,
 "gesperrt": {Abschnitt: {Linie: "w"|"s"}} = in dieser Saison Bahnersatz, die Kurse sind die der andern Saison}; -1 = Linie ohne passenden Fahrplan. Zahlen: Kurse je Richtung, wie in gtfs_muster.py
 (Winter, dann Sommer: Mo–Fr 7–19, Mo–Fr ganz, Sa 7–19, Sa ganz, So 7–19, So ganz, Nacht Fr/Sa, Nacht Sa/So).
+
+Dazu in lines.json je Linie: "nacht" = Nachtlinie nach Fahrplan (nachtlinie), "ruf" = fährt nur auf Bestellung.
 """
 import argparse
 import collections
@@ -22,6 +25,7 @@ from seilbahnen import KURZ
 
 FANG = {"train": 600, "metro": 250, "tram": 200, "bus": 250, "ferry": 500, "funi": 400, "seil": 600}
 NULL = [0] * 16
+GEGEN = 4                         # so viel länger zählt ein Abschnitt entgegen der Fahrtrichtung der Schlaufe
 ERBE_M, WENDE_M = 400, 1000      # Wendeschlaufen und reine Haltekanten dürfen länger sein
 FERN = {"IC", "ICE", "EC", "TGV", "RJ", "RJX", "EN", "NJ"}
 
@@ -47,12 +51,21 @@ def art(mode):
 FERN_WEITER = {"EC", "ECE", "IC", "ICE", "RJ", "RJX", "NJ", "EN", "TGV"}
 
 
+def nachtlinie(w, bn, alle):
+    """Bus oder Tram ohne Kurs zwischen 7 und 19 Uhr, aber mit Kursen in den Wochenendnächten: Nachtlinie, wenn der Fahrplan sie als Nachtbus
+    führt (Gattung BN, BuS 610) oder wenn sie Mo–Fr und So gar nicht fährt (RhB 33). Abend- und Frühlinien mit einem Kurs nach 1 Uhr
+    (Bernmobil 30, Aérobus Genf) bleiben beim Tag."""
+    return not any(w[i] for i in (0, 2, 4, 8, 10, 12)) and any(w[i] for i in (6, 7, 14, 15)) and (bn > .5 * alle or not any(w[i] for i in (1, 5, 9, 13)))
+
+
 class Linie:
     """Teilgraph einer Linie: Knoten, Abschnitte, kürzeste Wege zwischen Halten"""
     def __init__(self, L):
         self.L, self.g, self.pos, self.kanten = L, collections.defaultdict(list), {}, []
         self.cache, self.n = {}, {}      # n[kante] = {richtung: [16]}
         self.gitter = None
+        self.w, self.bn, self.ruf = [0] * 16, 0, set()      # Kurse der ganzen Linie, davon Nachtbus (BN); Abschnitte mit Kursen auf Bestellung
+        self.gegen = set()               # (Abschnitt, Richtung) entgegen der Fahrtrichtung einer Schlaufe
         self.fahrten, self.enden = [], {}      # je Fahrtmuster (Halte, Knoten je Halt, Kurse); Endknoten je Abschnitt
 
     def dazu(self, k, a, b, laenge, pa, pb):
@@ -118,7 +131,7 @@ class Linie:
         if (a, b) in self.cache:
             return self.cache[a, b]
         ziel = b
-        grenze = 3 * m(self.pos[a], self.pos[b]) + 2500
+        grenze = (3 * m(self.pos[a], self.pos[b]) + 2500) * (GEGEN if self.gegen else 1)
         dist, vor, q, i = {a: 0}, {}, [(0, 0, a)], 0
         while q:
             d, _, x = heapq.heappop(q)
@@ -127,6 +140,8 @@ class Linie:
             if d > dist[x]:
                 continue
             for y, l, k, r in self.g[x]:
+                if (k, r) in self.gegen:
+                    l *= GEGEN
                 if d + l < dist.get(y, grenze):
                     dist[y], vor[y] = d + l, (x, k, r)
                     i += 1
@@ -312,6 +327,24 @@ def richtung(c, stuecke):
     return 1 if ja > .7 * n and not nein else 2 if nein > .7 * n and not ja else 0
 
 
+def merken(pfad, li):
+    """Nachtlinien und Rufbusse in lines.json vermerken"""
+    L = json.load(open(pfad, encoding="utf-8"))
+    vorher = json.dumps(L)
+    for i, l in L.items():
+        x = li.get(i)
+        for feld, ja in (("nacht", x and l["mode"] in ("bus", "tram") and nachtlinie(x.w, x.bn, sum(x.w))), ("ruf", x and x.ruf and not any(x.w))):
+            l.pop(feld, None)
+            if ja:
+                l[feld] = True
+    for feld in ("nacht", "ruf"):
+        da = [f"{l['betreiber']} {l['label']}" for l in L.values() if l.get(feld)]
+        if da:
+            print(f"  {pfad.parent.name}, {feld}: {', '.join(da)}")
+    if json.dumps(L) != vorher:
+        json.dump(L, open(pfad, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("muster")
@@ -330,7 +363,7 @@ def main():
     kanon = lambda n: alias.get((n or "").lower(), n or "")
     SL = json.load(open(a.schlaufen)) if pathlib.Path(a.schlaufen).exists() else {}
     base = pathlib.Path(a.teile)
-    alle, teile = [], {}
+    alle, teile, osm_ri = [], {}, {}
     for d in sorted(p for p in base.iterdir() if (p / "loom.json").exists()):
         F = json.load(open(d / "loom.json", encoding="utf-8"))["features"]
         LN = json.load(open(d / "lines.json", encoding="utf-8"))
@@ -353,6 +386,14 @@ def main():
         for x in li.values():
             x.ohne_halt, x.quelle = ohne_halt, d.name if d.name in quellen else None
         alle += [(x, namen, i) for i, x in li.items()]
+        # Fahrtrichtung in Schlaufen aus OSM: Der Fahrplan nennt nur die Halte, der kürzeste Weg führt sonst auf der falschen Seite durch
+        # die Schlaufe (STI 3 Heimberg Bahnhof – Dornhalde)
+        for i in li.keys() & SL.keys():
+            for k in li[i].kanten:
+                q = richtung(geo[k], SL[i])
+                if q:
+                    osm_ri[d.name, k, i] = q
+                    li[i].gegen.add((k, 2 - q))
     nach, zweit = collections.defaultdict(list), collections.defaultdict(list)
     for x, namen, i in alle:
         x.wer, x.namen, x.id = kanon(x.L["betreiber"]), namen, i
@@ -414,7 +455,13 @@ def main():
             for n, vorne in x.weiter(best[3], [len(H[h]) < 4 or H[h][3] for h in folge]):
                 ks = [n, *ks] if vorne else [*ks, n]
         if mo in ("bus", "tram") and max(w[:6] + w[8:14]):
-            x.fahrten.append((folge, best[3], max(w[:6] + w[8:14])))
+            if desc != "RUB":
+                x.fahrten.append((folge, best[3], max(w[:6] + w[8:14])))
+        if desc == "RUB":
+            x.ruf.update(k for p, q in zip(ks, ks[1:]) if p != q for k, _ in x.weg(p, q) or ())
+            continue
+        x.w = [a + b for a, b in zip(x.w, w)]
+        x.bn += sum(w) * (desc == "BN")
         gez = {}
         for p, q in zip(ks, ks[1:]):
             if p != q:
@@ -459,7 +506,7 @@ def main():
             hin_her = [[sum(li[i].n.get(k, {}).get(r, NULL)) if i in li else 0 for r in (0, 1)] for i in ids]
             e = [1 if h > 10 * r else 2 if r > 10 * h else 0 for h, r in hin_her]
             for j, i in enumerate(ids):
-                q = i in li and i in SL and any(li[i].n.get(k, {}).values()) and richtung(geo[k], SL[i])
+                q = i in li and i in SL and any(li[i].n.get(k, {}).values()) and osm_ri.get((t, k, i))
                 if q and q != e[j]:
                     aus_osm, anders = aus_osm + 1, anders + (e[j] > 0)
                     if a.zeigen and e[j]:
@@ -472,8 +519,13 @@ def main():
             fest = {k: einweg[k][ka[k].index(i)] for k in x.kanten if k in einweg}
             for v, z in einseitig(x, quellen[x.quelle]["halte"], geo, fest).items():
                 seite[v][i] = z
+        ruf = collections.defaultdict(list)
+        for i, x in li.items():
+            for k in sorted(x.ruf):
+                ruf[k].append(i)
+        merken(base / t / "lines.json", li)
         json.dump({"n": len(ka), "profile": liste, "kanten": kanten, "einweg": einweg, "einseitig": seite,
-                   "gesperrt": {k: v for (q, k), v in gesperrt.items() if q == t}}, open(base / t / "takt.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+                   "ruf": {k: sorted(v) for k, v in sorted(ruf.items())}, "gesperrt": {k: v for (q, k), v in gesperrt.items() if q == t}}, open(base / t / "takt.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         leer = sum(1 for x in li.values() if x.n for k in x.kanten if k not in x.n)
         print(f"  {t}: {nl} von {len(li)} Linien mit Fahrplan, {leer} von {sum(len(x.kanten) for x in li.values() if x.n)} Abschnitten ohne Kurs, {len(liste)} Profile; Richtung in Schlaufen aus OSM: {aus_osm} (anders als Fahrplan: {anders}); {len(seite)} Haltestellen nur in einer Richtung bedient")
 
