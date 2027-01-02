@@ -1,0 +1,74 @@
+agency.txt 37202 agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone
+routes.txt 196315 route_id,agency_id,route_short_name,route_long_name,route_desc,route_type
+trips.txt 184885984 route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,original_trip_id,hints
+stops.txt 13419928 stop_id,stop_name,stop_lat,stop_lon,location_type,parent_station,platform_code,original_stop_id,didok
+calendar.txt 1910834 service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+calendar_dates.txt 94999848 service_id,date,exception_type
+transfers.txt 59982439 from_stop_id,to_stop_id,from_route_id,to_route_id,from_trip_id,to_trip_id,transfer_type,min_transfer_time,service_id
+feed_info.txt 158 feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version
+frequencies.txt 102774 trip_id,start_time,end_time,headway_secs,exact_times
+stop_times.txt 1767736136 trip_id,arrival_time,departure_time,stop_id,stop_sequence,pickup_type,drop_off_type
+Arten: [(('700', 'B'), 2892), (('705', 'BN'), 210), (('106', 'TER'), 174), (('109', 'S'), 160), (('1300', 'PB'), 136), (('700', 'EV'), 132), (('106', 'R'), 99), (('1300', 'GB'), 96), (('715', 'RUB'), 84), (('106', 'RE'), 75), (('1300', 'SL'), 70), (('1000', 'BAT'), 59), (('1400', 'FUN'), 56), (('117', 'EXT'), 50), (('103', 'IR'), 47), (('900', 'T'), 46), (('101', 'TGV'), 42), (('102', 'IC'), 29), (('109', 'SN'), 28), (('106', 'RB'), 13), (('116', 'CC'), 13), (('702', 'EXB'), 11), (('107', 'PE'), 10), (('102', 'EC'), 7), (('1500', 'TX'), 6), (('102', 'ICE'), 5), (('1000', 'FAE'), 4), (('105', 'NJ'), 3), (('117', 'AG'), 2), (('401', 'M'), 2), (('710', 'BP'), 2), (('1303', 'ASC'), 2), (('102', 'RJX'), 1), (('100', 'ZUG'), 1), (('202', 'CAR'), 1)]
+N34: [{'route_id': '92-N34-A-j27-1', 'agency_id': '740', 'route_short_name': 'N34', 'route_long_name': '', 'route_desc': 'B', 'route_type': '700'}]
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.1.j27', 'trip_headsign': 'Klosters Platz, Bahnhof', 'trip_short_name': '31907', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:da7f0794-8077-4908-99f3-cb17075a829b', 'hints': 'GN PH RR TX VN TC-000801'}
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.10.j27', 'trip_headsign': 'Davos Dischma, Dürrboden', 'trip_short_name': '31929', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:919ea6a6-887c-40f1-9c7a-9a2552ca0a90', 'hints': 'GN PH RR TX VN'}
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.11.j27', 'trip_headsign': 'Davos Dischma, Dürrboden', 'trip_short_name': '31925', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:dee72c88-c448-4f33-9e4a-17e3e6cc0ceb', 'hints': 'GN PH RR TX VN'}
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.12.j27', 'trip_headsign': 'Davos Dischma, Dürrboden', 'trip_short_name': '31903', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:21356a83-6ccd-468f-91ac-5ee6817c44c5', 'hints': 'GN PH RR TX VN'}
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.13.j27', 'trip_headsign': 'Davos Dischma, Dürrboden', 'trip_short_name': '31917', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:db399106-33f8-4623-a189-a960716e7577', 'hints': 'GN PH RR TX VN'}
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.14.j27', 'trip_headsign': 'Davos Dischma, Dürrboden', 'trip_short_name': '31909', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:75d2d293-3978-4208-a8de-1210e5ef7f19', 'hints': 'GN PH RR TX VN'}
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.15.j27', 'trip_headsign': 'Davos Wiesen, Kirche', 'trip_short_name': '31905', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:9bd5f5c3-6660-4d68-af85-43dbd62496f7', 'hints': 'GN PH RR TX VN TC-000801'}
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.16.j27', 'trip_headsign': 'Sertig, Sand', 'trip_short_name': '31923', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:fe0647ac-0ff1-4dc0-b369-307a42686636', 'hints': 'GN PH RR TX VN TC-000801'}
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.17.j27', 'trip_headsign': 'Sertig, Sand', 'trip_short_name': '31915', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:2ac8b0d4-f427-464e-a63e-8f0d692f4f6c', 'hints': 'GN PH RR TX VN TC-000801'}
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.18.j27', 'trip_headsign': 'Sertig, Sand', 'trip_short_name': '31933', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:28e01be9-5ee6-42c5-888c-59c26a456526', 'hints': 'GN PH RR TX VN TC-000801'}
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.19.j27', 'trip_headsign': 'Sertig, Sand', 'trip_short_name': '31941', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:9d5de805-cd78-49e4-be93-f77dfc988252', 'hints': 'GN PH RR TX VN TC-000801'}
+   {'route_id': '92-N34-A-j27-1', 'service_id': 'TA', 'trip_id': '.ojp-92-N34-A.1.TA.2.j27', 'trip_headsign': 'Davos Dorf, Pischabahn', 'trip_short_name': '31937', 'direction_id': '0', 'block_id': '', 'original_trip_id': 'ch:1:sjyid:100542:plan:9a322b48-9606-4b1e-9f20-faf6dc5a5ea8', 'hints': 'GN PH RR TX VN'}
+Ein-/Ausstieg gesamt: [('00', 19925953), ('10', 139784), ('01', 48416)]
+N34 TA ('Davos Dorf, Bahnhof', '20:00:00') ('Davos Dischma, Dürrboden', '20:30:00') 5 {'00'}
+N34 TA ('Davos Dorf, Bahnhof', '21:00:00') ('Davos Dischma, Dürrboden', '21:30:00') 5 {'00'}
+N34 TA ('Davos Platz, Bahnhof', '21:05:00') ('Davos Wiesen, Kirche', '21:23:00') 11 {'00'}
+N34 TA ('Klosters, Monbiel Parkplatz', '21:15:00') ('Klosters Platz, Bahnhof', '21:25:00') 2 {'00'}
+N34 TA ('Sertig, Sand', '21:22:00') ('Davos Platz, Bahnhof', '21:47:00') 13 {'00'}
+N34 TA ('Davos Dischma, Dürrboden', '21:34:00') ('Davos Dorf, Bahnhof', '21:59:00') 5 {'00'}
+N34 TA ('Klosters Platz, Bahnhof', '21:35:00') ('Klosters, Monbiel Parkplatz', '21:45:00') 2 {'00'}
+N34 TA ('Davos Wiesen, Kirche', '21:35:00') ('Davos Platz, Bahnhof', '21:55:00') 12 {'00'}
+N34 TA ('Davos Dorf, Bahnhof', '22:00:00') ('Davos Dischma, Dürrboden', '22:30:00') 5 {'00'}
+N34 TA ('Davos Dorf, Bahnhof', '22:00:00') ('Davos Dorf, Pischabahn', '22:10:00') 4 {'00'}
+N34 TA ('Davos Platz, Bahnhof', '22:05:00') ('Sertig, Sand', '22:20:00') 13 {'00'}
+N34 TA ('Davos Platz, Bahnhof', '22:05:00') ('Davos Monstein, Dorf', '22:25:00') 4 {'00'}
+N34 TA ('Davos Dorf, Pischabahn', '22:10:00') ('Davos Dorf, Bahnhof', '22:16:00') 4 {'00'}
+N34 TA ('Sertig, Sand', '22:22:00') ('Davos Platz, Bahnhof', '22:47:00') 13 {'00'}
+N34 TA ('Davos Monstein, Dorf', '22:25:00') ('Davos Platz, Bahnhof', '22:40:00') 4 {'00'}
+N34 TA ('Davos Dorf, Bahnhof', '22:30:00') ('Davos Dischma, Dürrboden', '23:00:00') 5 {'00'}
+N34 TA ('Davos Wiesen, Kirche', '22:30:00') ('Saas i.P., Dorfplatz', '23:27:00') 36 {'00'}
+N34 TA ('Davos Dischma, Dürrboden', '22:34:00') ('Davos Dorf, Bahnhof', '22:59:00') 5 {'00'}
+N34 TA ('Davos Dorf, Bahnhof', '23:00:00') ('Davos Dischma, Dürrboden', '23:30:00') 5 {'00'}
+N34 TA ('Davos Platz, Bahnhof', '23:05:00') ('Sertig, Sand', '23:20:00') 13 {'00'}
+N34 TA ('Davos Platz, Bahnhof', '23:05:00') ('Davos Monstein, Dorf', '23:25:00') 4 {'00'}
+N34 TA ('Sertig, Sand', '23:22:00') ('Davos Platz, Bahnhof', '23:47:00') 13 {'00'}
+N34 TA ('Davos Monstein, Dorf', '23:25:00') ('Davos Platz, Bahnhof', '23:40:00') 4 {'00'}
+N34 TA ('Davos Dorf, Bahnhof', '23:30:00') ('Davos Dischma, Dürrboden', '24:00:00') 5 {'00'}
+N34 TA ('Saas i.P., Dorfplatz', '23:30:00') ('Davos Wiesen, Kirche', '24:26:00') 34 {'00'}
+N34 TA ('Davos Wiesen, Kirche', '23:30:00') ('Saas i.P., Dorfplatz', '24:27:00') 36 {'00'}
+N34 TA ('Davos Dischma, Dürrboden', '23:34:00') ('Davos Dorf, Bahnhof', '23:59:00') 5 {'00'}
+N34 TA ('Davos Dorf, Bahnhof', '24:00:00') ('Davos Dischma, Dürrboden', '24:30:00') 5 {'00'}
+N34 TA ('Davos Platz, Bahnhof', '24:05:00') ('Sertig, Sand', '24:20:00') 13 {'00'}
+N34 TA ('Davos Platz, Bahnhof', '24:05:00') ('Davos Monstein, Dorf', '24:25:00') 4 {'00'}
+N34 TA ('Sertig, Sand', '24:22:00') ('Davos Platz, Bahnhof', '24:47:00') 13 {'00'}
+N34 TA ('Davos Monstein, Dorf', '24:25:00') ('Davos Platz, Bahnhof', '24:40:00') 4 {'00'}
+N34 TA ('Saas i.P., Dorfplatz', '24:30:00') ('Davos Wiesen, Kirche', '25:26:00') 34 {'00'}
+N34 TA ('Davos Wiesen, Kirche', '24:30:00') ('Saas i.P., Dorfplatz', '25:27:00') 36 {'00'}
+N34 TA ('Davos Dischma, Dürrboden', '24:34:00') ('Davos Dorf, Bahnhof', '24:59:00') 5 {'00'}
+N34 TA ('Davos Dorf, Bahnhof', '25:00:00') ('Davos Dorf, Pischabahn', '25:06:00') 4 {'00'}
+N34 TA ('Davos Dorf, Pischabahn', '25:07:00') ('Davos Dorf, Bahnhof', '25:13:00') 4 {'00'}
+N34 TA ('Sertig, Sand', '25:12:00') ('Davos Platz, Bahnhof', '25:37:00') 13 {'00'}
+N34 TA ('Davos Wiesen, Kirche', '25:30:00') ('Saas i.P., Dorfplatz', '26:27:00') 36 {'00'}
+N34 TA ('Davos Dorf, Bahnhof', '25:30:00') ('Davos Dischma, Dürrboden', '26:00:00') 5 {'00'}
+N34 TA ('Davos Platz, Bahnhof', '26:00:00') ('Sertig, Sand', '26:12:00') 13 {'00'}
+N34 TA ('Davos Dischma, Dürrboden', '26:00:00') ('Davos Dorf, Bahnhof', '26:25:00') 5 {'00'}
+Schlaufen: 1528 von 3786 Linien mit eindeutiger Fahrtrichtung; 6284 von 9032 OSM-Linien gelesen, 79 Folgen umgedreht
+Bezugstage: {'w': ['2027-01-11', '2027-01-18', '2027-01-25', '2027-02-01', '2027-02-08', '2027-02-15', '2027-02-22', '2027-03-01', '2027-03-08', '2027-03-15'], 's': ['2027-08-16', '2027-08-23', '2027-08-30', '2027-09-06', '2027-09-13', '2027-09-20', '2027-09-27', '2027-10-04']}
+4816 Linien, 871639 Kurse an den Bezugstagen
+('IR15', 'train', 'Schweizerische Bundesbahnen SBB') {'w-mf': [407, 407, 407, 407, 406, 407, 407, 407, 408, 408], 'w-sa': [416, 416, 288, 416, 387, 281, 281, 420, 281, 405], 'w-so': [409, 409, 289, 410, 379, 282, 282, 418, 283, 402], 'w-nfr': [4, 4, 4, 4, 4, 4, 4, 6, 4, 4], 'w-nsa': [4, 4, 4, 4, 4, 4, 4, 6, 4, 4], 's-mf': [426, 426, 426, 426, 426, 426, 426, 426], 's-sa': [424, 424, 424, 424, 424, 424, 424, 424], 's-so': [420, 420, 420, 420, 420, 420, 420, 420], 's-nfr': [4, 4, 4, 4, 4, 4, 4, 4], 's-nsa': [4, 4, 4, 4, 4, 4, 4, 4]}
+('IC1', 'train', 'Schweizerische Bundesbahnen SBB') {'w-mf': [532, 532, 533, 533, 532, 533, 533, 533, 533, 533], 'w-sa': [387, 387, 429, 387, 387, 429, 429, 411, 429, 394], 'w-so': [385, 385, 425, 384, 384, 425, 425, 409, 425, 392], 'w-nfr': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'w-nsa': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 's-mf': [533, 533, 533, 533, 533, 533, 532, 532], 's-sa': [387, 387, 387, 387, 387, 387, 387, 387], 's-so': [385, 385, 385, 385, 385, 384, 384, 385], 's-nfr': [0, 0, 0, 0, 0, 0, 0, 0], 's-nsa': [0, 0, 0, 0, 0, 0, 0, 0]}
+Zusatzlinien: Ortsbus Zuoz 1, Ortsbus Zuoz 2
+26827 Muster, 43368 Halte; {'tram': 653, 'train': 5464, 'metro': 12, 'bus': 19624, 'funi': 119, 'seil': 627, 'ferry': 328}
