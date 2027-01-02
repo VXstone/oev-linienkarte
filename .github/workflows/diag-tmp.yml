@@ -1,0 +1,36 @@
+name: Diagnose (vorübergehend)
+on:
+  push:
+    branches: ["claude/project-thread-v3cojb"]
+    paths: ["diag/auftrag.py"]
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with: {python-version: "3.13"}
+      - run: |
+          git clone -q https://github.com/EPFL-LASUR/transitforge.git tools/transitforge && git -C tools/transitforge checkout -q 582bd36e750c7ced06a74f91c5534e6ac86d7f79 && cd tools/transitforge && uv sync -q --frozen
+      - id: gtfs
+        run: |
+          URL=$(python3 pipeline/gtfs_find.py); echo "url=$URL" >> "$GITHUB_OUTPUT"; echo "key=gtfs-$(basename "$URL" .zip)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v4
+        with: {path: data/raw/gtfs.zip, key: "${{ steps.gtfs.outputs.key }}"}
+      - uses: actions/cache/restore@v4
+        with: {path: data/raw/routen.osm.pbf, key: routen-ch-x, restore-keys: routen-ch-}
+      - uses: actions/cache/restore@v4
+        with: {path: data/raw/switzerland.osm.pbf, key: pbf-ch-x, restore-keys: pbf-ch-}
+      - run: |
+          mkdir -p data/raw data/work diag; ls -l data/raw > diag/log.txt
+          test -s data/raw/gtfs.zip || curl -fsSL --retry 5 -o data/raw/gtfs.zip "${{ steps.gtfs.outputs.url }}"
+          test -s data/raw/switzerland.osm.pbf || curl -fsSL --retry 5 --retry-all-errors -o data/raw/switzerland.osm.pbf https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
+          R="uv run -q --project tools/transitforge python"
+          ( time $R pipeline/schlaufen.py data/raw/routen.osm.pbf diag/schlaufen.json ) >> diag/log.txt 2>&1 || true
+          ( python3 pipeline/gtfs_muster.py data/raw/gtfs.zip data/work/muster.json.gz --zusatz && $R pipeline/build_network.py data/raw/switzerland.osm.pbf data/work/network.pkl && $R pipeline/fahrplan_linien.py data/work/network.pkl data/work/muster.json.gz data/raw/switzerland.osm.pbf --betreiber config/betreiber.json && $R diag/auftrag.py ) 2>&1 | tail -40 >> diag/log.txt || true
+          gzip -f diag/schlaufen.json || true
+          git config user.name "linienkarte-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -f diag && git commit -qm "Diagnose: Ergebnis" && git push -q
