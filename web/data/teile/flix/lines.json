@@ -1031,7 +1031,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_401": {
   "id": "bus_Flixbus_401",
@@ -2000,7 +2001,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N106": {
   "id": "bus_Flixbus_N106",
@@ -2266,7 +2268,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N1290": {
   "id": "bus_Flixbus_N1290",
@@ -2342,7 +2345,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N1308": {
   "id": "bus_Flixbus_N1308",
@@ -2419,7 +2423,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N1503": {
   "id": "bus_Flixbus_N1503",
@@ -2876,7 +2881,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N405": {
   "id": "bus_Flixbus_N405",
@@ -3105,7 +3111,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N504": {
   "id": "bus_Flixbus_N504",
@@ -3257,7 +3264,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N706": {
   "id": "bus_Flixbus_N706",
@@ -3486,7 +3494,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N7716": {
   "id": "bus_Flixbus_N7716",
@@ -3524,7 +3533,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N7744": {
   "id": "bus_Flixbus_N7744",
@@ -3638,7 +3648,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N799": {
   "id": "bus_Flixbus_N799",
@@ -3714,7 +3725,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N836": {
   "id": "bus_Flixbus_N836",
@@ -3866,7 +3878,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N872": {
   "id": "bus_Flixbus_N872",
@@ -3980,7 +3993,8 @@
    ]
   ],
   "verlauf": "Fahrplan von Flix",
-  "link": "https://www.flixbus.ch/"
+  "link": "https://www.flixbus.ch/",
+  "nacht": true
  },
  "bus_Flixbus_N99": {
   "id": "bus_Flixbus_N99",

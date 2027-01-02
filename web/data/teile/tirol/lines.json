@@ -497,7 +497,8 @@
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.suedtirolmobil.info/"
+  "link": "https://www.suedtirolmobil.info/",
+  "nacht": true
  },
  "bus_s_dtirolmobil_263": {
   "id": "bus_s_dtirolmobil_263",
@@ -1224,7 +1225,8 @@
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.suedtirolmobil.info/"
+  "link": "https://www.suedtirolmobil.info/",
+  "nacht": true
  },
  "bus_s_dtirolmobil_S1": {
   "id": "bus_s_dtirolmobil_S1",

@@ -4046,7 +4046,8 @@
     "Mohren"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "ruf": true
  },
  "bus_VBSG_10": {
   "id": "bus_VBSG_10",
@@ -7675,7 +7676,8 @@
     "Rietweg"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_PostAuto_AG_N69": {
   "id": "bus_PostAuto_AG_N69",
@@ -7714,7 +7716,8 @@
     "Marthalen Bahnhof"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_PostAuto_AG_254": {
   "id": "bus_PostAuto_AG_254",
@@ -9064,7 +9067,8 @@
     "Schaffhausen Bahnhof"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_VBSH_N77": {
   "id": "bus_VBSH_N77",
@@ -9108,7 +9112,8 @@
     "Langwis"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_BOS_431": {
   "id": "bus_BOS_431",
@@ -10298,7 +10303,8 @@
     "Triesenberg Guferwald"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_N2": {
   "id": "bus_Verkehrsbetrieb_LIECHTENSTEINmobil_N2",
@@ -10335,7 +10341,8 @@
     "Feldkirch Busplatz"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "ferry_BSB_3": {
   "id": "ferry_BSB_3",
@@ -11002,7 +11009,8 @@
     "Schaffhausen Bahnhof"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_VBSH_N4": {
   "id": "bus_VBSH_N4",
@@ -11041,7 +11049,8 @@
     "Schaffhausen Bahnhof"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_VBSH_N2": {
   "id": "bus_VBSH_N2",
@@ -11085,7 +11094,8 @@
     "Schaffhausen Bahnhof"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_VBSH_N1": {
   "id": "bus_VBSH_N1",
@@ -11124,7 +11134,8 @@
     "Schaffhausen Bahnhof"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_BOS_352": {
   "id": "bus_BOS_352",
@@ -12238,7 +12249,8 @@
     "Lichtensteig Bahnhof"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_REGO_N72": {
   "id": "bus_REGO_N72",
@@ -12321,7 +12333,8 @@
     "Heerbrugg Bahnhof"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_PostAuto_AG_936": {
   "id": "bus_PostAuto_AG_936",
@@ -12436,7 +12449,8 @@
     "Bahnhof"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_Automobildienst_Appenzeller_Bahnen_B23": {
   "id": "bus_Automobildienst_Appenzeller_Bahnen_B23",
@@ -12611,7 +12625,8 @@
     "Oberdorf"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_BOS_N50": {
   "id": "bus_BOS_N50",
@@ -12650,7 +12665,8 @@
     "Bahnhof"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_BOS_N8": {
   "id": "bus_BOS_N8",
@@ -12703,7 +12719,8 @@
     "Bahnhof"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_BuS_N36": {
   "id": "bus_BuS_N36",
@@ -12740,7 +12757,8 @@
     "Zentrum"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_PostAuto_AG_191": {
   "id": "bus_PostAuto_AG_191",
@@ -12870,7 +12888,8 @@
     "Bahnhof"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_PostAuto_AG_N6": {
   "id": "bus_PostAuto_AG_N6",
@@ -12909,7 +12928,8 @@
     "Bach St. Georgen"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_RBL_945": {
   "id": "bus_RBL_945",
@@ -12981,7 +13001,8 @@
     "Bahnhof"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_REGO_72": {
   "id": "bus_REGO_72",
@@ -13020,7 +13041,8 @@
     "Bahnhof"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_SBF_NT": {
   "id": "bus_SBF_NT",
@@ -13431,6 +13453,7 @@
     "Schlossweg"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  }
 }

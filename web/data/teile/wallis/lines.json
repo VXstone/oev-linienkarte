@@ -6981,7 +6981,8 @@
     "Massegga"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_PostAuto_AG_643": {
   "id": "bus_PostAuto_AG_643",
@@ -7149,7 +7150,8 @@
     "Unterbäch (Bergstation)"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "ruf": true
  },
  "bus_Stalden_Gspon_517": {
   "id": "bus_Stalden_Gspon_517",
@@ -7324,7 +7326,8 @@
     "gare"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_TMR_274": {
   "id": "bus_TMR_274",

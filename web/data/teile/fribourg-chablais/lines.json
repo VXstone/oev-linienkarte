@@ -4354,7 +4354,8 @@
     "Monthey-Ville Gare"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "nacht": true
  },
  "bus_PostAuto_AG_121~46.34_6.91": {
   "id": "bus_PostAuto_AG_121~46.34_6.91",
@@ -6329,7 +6330,8 @@
     "gare"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_VMCV_N21": {
   "id": "bus_VMCV_N21",
@@ -6368,7 +6370,8 @@
     "gare"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_10": {
   "id": "bus_tpf_10",
@@ -7452,7 +7455,8 @@
     "gare rout."
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N11": {
   "id": "bus_tpf_N11",
@@ -7484,7 +7488,8 @@
     "gare rout."
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N12": {
   "id": "bus_tpf_N12",
@@ -7523,7 +7528,8 @@
     "gare"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N13": {
   "id": "bus_tpf_N13",
@@ -7560,7 +7566,8 @@
     "gare rout."
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N14": {
   "id": "bus_tpf_N14",
@@ -7599,7 +7606,8 @@
     "Musée romain"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N15": {
   "id": "bus_tpf_N15",
@@ -7643,7 +7651,8 @@
     "gare rout."
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N16": {
   "id": "bus_tpf_N16",
@@ -7682,7 +7691,8 @@
     "Dorf"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N17": {
   "id": "bus_tpf_N17",
@@ -7727,7 +7737,8 @@
     "gare rout."
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N2": {
   "id": "bus_tpf_N2",
@@ -7771,7 +7782,8 @@
     "gare rout."
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N21": {
   "id": "bus_tpf_N21",
@@ -7815,7 +7827,8 @@
     "gare routière"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N22": {
   "id": "bus_tpf_N22",
@@ -7859,7 +7872,8 @@
     "gare routière"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N23": {
   "id": "bus_tpf_N23",
@@ -7903,7 +7917,8 @@
     "gare routière"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N24": {
   "id": "bus_tpf_N24",
@@ -7947,7 +7962,8 @@
     "gare routière"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N25": {
   "id": "bus_tpf_N25",
@@ -7991,7 +8007,8 @@
     "gare routière"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N26": {
   "id": "bus_tpf_N26",
@@ -8035,7 +8052,8 @@
     "gare routière"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N3": {
   "id": "bus_tpf_N3",
@@ -8093,7 +8111,8 @@
     "église"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_tpf_N5": {
   "id": "bus_tpf_N5",
@@ -8137,6 +8156,7 @@
     "gare rout."
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  }
 }

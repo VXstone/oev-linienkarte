@@ -6833,7 +6833,8 @@
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.vmobil.at/"
+  "link": "https://www.vmobil.at/",
+  "nacht": true
  },
  "bus_VVV_Vorarlberg_N2": {
   "id": "bus_VVV_Vorarlberg_N2",
@@ -6878,7 +6879,8 @@
    ]
   ],
   "verlauf": "Fahrplan des Betreibers",
-  "link": "https://www.vmobil.at/"
+  "link": "https://www.vmobil.at/",
+  "nacht": true
  },
  "bus_VVV_Vorarlberg_N6": {
   "id": "bus_VVV_Vorarlberg_N6",

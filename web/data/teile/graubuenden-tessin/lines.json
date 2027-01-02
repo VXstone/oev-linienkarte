@@ -1543,7 +1543,8 @@
     "Bergün/Bravuogn, Tuors Chants"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "ruf": true
  },
  "bus_BGB_591": {
   "id": "bus_BGB_591",
@@ -9237,7 +9238,8 @@
     "Disentis/Mustér, staziun/posta"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "ruf": true
  },
  "bus_PostAuto_AG_491": {
   "id": "bus_PostAuto_AG_491",
@@ -9547,7 +9549,8 @@
     "Thusis, Bahnhof"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "ruf": true
  },
  "bus_PostAuto_AG_531": {
   "id": "bus_PostAuto_AG_531",
@@ -9914,7 +9917,8 @@
     "Chamues-ch Plaz"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "ruf": true
  },
  "bus_BuS_602": {
   "id": "bus_BuS_602",
@@ -10075,7 +10079,8 @@
     "Alp Camp"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "ruf": true
  },
  "bus_ASL_705": {
   "id": "bus_ASL_705",
@@ -10222,7 +10227,8 @@
     "Viano Paese"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "ruf": true
  },
  "bus_PostAuto_AG_712": {
   "id": "bus_PostAuto_AG_712",
@@ -10310,7 +10316,8 @@
     "Brusio Posta"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "ruf": true
  },
  "bus_RhB_BE": {
   "id": "bus_RhB_BE",
@@ -10554,7 +10561,8 @@
     "Ftan Cumün"
    ]
   ],
-  "verlauf": "OSM"
+  "verlauf": "OSM",
+  "ruf": true
  },
  "bus_PostAuto_AG_951": {
   "id": "bus_PostAuto_AG_951",
@@ -14159,7 +14167,8 @@
     "Posta"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_BuS_611": {
   "id": "bus_BuS_611",
@@ -14203,7 +14212,8 @@
     "Bahnhof"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_BuS_83": {
   "id": "bus_BuS_83",
@@ -14344,7 +14354,8 @@
     "Bahnhof"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_BuS_N21": {
   "id": "bus_BuS_N21",
@@ -14455,7 +14466,8 @@
     "Gaidla"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_BuS_N33": {
   "id": "bus_BuS_N33",
@@ -14499,7 +14511,8 @@
     "Bahnhofplatz"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_BuS_N35": {
   "id": "bus_BuS_N35",
@@ -15414,7 +15427,8 @@
     "Selva"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "ruf": true
  },
  "bus_PostAuto_AG_709": {
   "id": "bus_PostAuto_AG_709",
@@ -15494,7 +15508,8 @@
     "Stazione"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_PostAuto_AG_N2": {
   "id": "bus_PostAuto_AG_N2",
@@ -15535,7 +15550,8 @@
     "Stazione"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_PostAuto_AG_N3": {
   "id": "bus_PostAuto_AG_N3",
@@ -15574,7 +15590,8 @@
     "Stazione"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_PostAuto_AG_S10": {
   "id": "bus_PostAuto_AG_S10",
@@ -15655,7 +15672,8 @@
     "Bahnhof"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_RhB_35": {
   "id": "bus_RhB_35",
@@ -16329,7 +16347,8 @@
     "Bahnhof"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "nacht": true
  },
  "bus_Verein_Naturpark_Beverin_557": {
   "id": "bus_Verein_Naturpark_Beverin_557",
@@ -16416,6 +16435,7 @@
     "vitg"
    ]
   ],
-  "verlauf": "Fahrplan"
+  "verlauf": "Fahrplan",
+  "ruf": true
  }
 }
