@@ -10,6 +10,8 @@ Allgemeine Regel, je Linie (Betreiber + Nummer) und nur für Linien, die überwi
   Abgedeckt ist ein Kurs, wenn die Haltefolge stimmt oder der gezeichnete Weg an fast allen Halten vorbeiführt. Gibt es die Linie in OSM gar nicht, kommt sie neu dazu.
 - Hat ein Betreiber mindestens UMBAU ersetzte oder neue Linien am selben Ort, ist sein Netz umgebaut: Dann fallen dort auch die
   Linien weg, deren Nummer der Fahrplan nicht mehr kennt. Sonst stehen solche Linien nur im Bericht.
+- Rufbusse (Gattung RUB, siehe gtfs_muster.py) zählen nur, wenn die Linie sonst keine Kurse hat. Bedienen sie eine Fläche statt einer Strecke
+  (kein Kurs fährt mindestens FLAECHE aller Halte an, N34 Davos, 700 Wil), werden sie nicht gezeichnet.
 Der Fahrweg ist der günstigste Weg über die OSM-Strassen von Halt zu Halt; Strassen mit Busverkehr haben Vortritt.
 Sobald OSM nachgeführt ist, gilt wieder OSM: Es bleibt nichts von Hand zurückzunehmen.
 """
@@ -33,6 +35,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from tf2loom import MODES, canonical, load_aliases  # noqa: E402
 
 DECKUNG, UMBAU, TREFFER = .5, 5, .8
+FLAECHE = .7
 MIN_KURSE = 3          # Varianten mit weniger Kursen (Summe über alle Tagesarten) nur, wenn sie die einzigen sind
 HALT_M, FANG_M = 150, 70
 WEG_NAH = .0012        # Grad, rund 110 m
@@ -75,6 +78,17 @@ def deckt(stops, folge):
         if best is not None and best - pos < 8 + (pos < 0) * 999:
             pos, n = best, n + 1
     return n / len(folge)
+
+
+def nur_bestellung(ms):
+    """Muster [(Gattung, Haltefolge, Kurse)] einer Linie -> ([(Haltefolge, Kurse)], nur auf Bestellung?); feste Kurse gehen vor"""
+    fest = [(f, k) for d, f, k in ms if d != "RUB"]
+    return fest or [(f, k) for _, f, k in ms], not fest
+
+
+def flaeche(ms, name):
+    """Rufangebot in der Fläche: Selbst der längste Kurs bedient nur einen Teil der Haltestellen, es gibt also keine Linie zu zeichnen"""
+    return max(len({name(h) for h in f}) for f, _ in ms) < FLAECHE * len({name(h) for f, _ in ms for h in f})
 
 
 class Strassen:
@@ -264,8 +278,11 @@ def main():
     fpl = collections.defaultdict(list)
     for nr, art, wer, desc, _, folge, w in M["muster"]:
         if art in ("bus", "tram") and nummer(nr) and desc != "EV" and "ersatzverkehr" not in wer.lower():
-            fpl[art, canonical(wer, alias), nr].append((folge, sum(w[1:12:2]) + sum(w[6:8]) + w[9] + w[11] + w[13] + sum(w[14:16])))
-    ersetzt, neu, weg, nur_osm = {}, {}, {}, []
+            fpl[art, canonical(wer, alias), nr].append((desc, folge, sum(w[1:12:2]) + sum(w[6:8]) + w[9] + w[11] + w[13] + sum(w[14:16])))
+    ruf = {}
+    for k, ms in fpl.items():
+        fpl[k], ruf[k] = nur_bestellung(ms)
+    ersetzt, neu, weg, nur_osm, bericht = {}, {}, {}, [], []
     ort = lambda r: r.geometry.centroid.coords[0]
     for (art, wer, nr), ms in fpl.items():
         folgen = [h for f, _ in ms for h in f]
@@ -290,6 +307,10 @@ def main():
                 gut += k
         if gut / ges >= DECKUNG:
             continue
+        if ruf[art, wer, nr] and (rel or flaeche(ms, lambda h: H[h][2])):      # in OSM gezeichnete Rufbusse bleiben, wie sie sind
+            if not rel:
+                bericht.append((wer, nr, "nicht gezeichnet (Rufbus in der Fläche)", 0, ms))
+            continue
         (ersetzt if rel else neu)[art, wer, nr] = ([x[0] for x in rel], ms, gut / ges)
     # Netzumbau: Linien des Betreibers, die der Fahrplan nicht mehr kennt
     je = collections.defaultdict(list)
@@ -311,7 +332,7 @@ def main():
     print(f"Fahrplan ↔ OSM: {len(neu)} Linien fehlen in OSM, {len(ersetzt)} veraltet; Netzumbau bei {[k[1] for k in weg]}")
 
     # Strassen rund um die gebrauchten Haltefolgen
-    bericht, nr_neu, namen = [], -1_000_000, collections.Counter()
+    nr_neu, namen = -1_000_000, collections.Counter()
     for t in ("bus", "tram"):
         auftrag = [(k, v) for k, v in [*ersetzt.items(), *neu.items()] if k[0] == t]
         if not auftrag:

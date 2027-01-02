@@ -16,7 +16,7 @@ from takt import FANG, art, m, nummer
 
 GRUPPEN = {
     "strecke": ("Vermutliche Restanzen: Auf der Strecke fahren heute andere Linien", "Die Nummer kommt hier im Fahrplan nicht vor, die Halte bedient eine andere Linie. Wahrscheinlich umbenannt, ersetzt oder doppelt erfasst."),
-    "leer": ("Kein Kurs auf der Strecke", "Weder die Nummer noch eine andere Linie bedient diese Halte. Aufgehoben, oder Rufbus, Museumsbahn, Ausflugs- und Ersatzverkehr, der im Fahrplan fehlt."),
+    "leer": ("Kein Kurs auf der Strecke", "Weder die Nummer noch eine andere Linie bedient diese Halte. Aufgehoben, oder Museumsbahn, Ausflugs- und Ersatzverkehr, der im Fahrplan fehlt."),
     "anders": ("Schiffe, Stand- und Zahnradbahnen", "Der Fahrplan führt sie meist nur unter der Nummer des Fahrplanfelds. Selten eine Restanz, eher eine Lücke in unserer Zuordnung."),
     "nummer": ("Nummer vorhanden, Zuordnung unklar", "Die Nummer fährt in dieser Gegend, passt aber nicht auf den Verlauf in OSM. Geänderte Strecke in OSM oder Lücke in unserer Zuordnung."),
 }
@@ -56,6 +56,7 @@ def main():
                     mit.add(x["id"])
                 halte[x["id"]].update(v for v in (p["from"], p["to"]) if N[v]["properties"].get("station_label")
                                       and x["id"] not in (N[v]["properties"].get("not_serving") or ()))
+        mit.update(x for z in T.get("ruf", {}).values() for x in z)      # fährt auf Bestellung
         for i, l in L.items():
             if i in mit or l.get("verlauf") != "OSM" or not halte[i]:
                 continue
